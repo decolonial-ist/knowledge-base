@@ -233,6 +233,7 @@ class KnowledgeBase:
                             **self.tri(p["description"], "mapping description", True),
                             **{f"contributors ({l})": self.contribs(p.get("contributors"), l) for l in LANGS},
                             "created": self.date(p.get("created")), "last modified": self.date(p.get("modified")),
+                            "version": str(p.get("version") or "1.0"),
                             "file": p.get("file", ""), "procedure ID": str(p.get("id") or "")})
             return out
         raise KeyError(f"лист «{sheet}» загрузчику неизвестен")
@@ -244,7 +245,8 @@ class KnowledgeBase:
         # «file» - колонка только файловой базы: путь файла сущности для кнопки «Предложить правку»
         header = HEADERS[kind] + (["file"] if kind != "Список материалов" else [])
         if kind == "procedures":
-            header = header + ["procedure ID"]   # номер процедуры «кампания.техника» - экспортёр ставит его на связи
+            # номер процедуры «кампания.техника» и версия её файла - экспортёр ставит их на связи
+            header = header + ["procedure ID", "version"]
         rows = [[r.get(h, "") for h in header] for r in self.rows(sheet)]
         df = pd.DataFrame(rows, columns=header, dtype=str)
         return df.replace("", pd.NA)

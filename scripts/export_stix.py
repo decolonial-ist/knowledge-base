@@ -984,9 +984,10 @@ def build(lang, now):
 
     # --- 3. СВЯЗИ (RELATIONSHIPS) ---
     def add_rel(src, target, rel_type, desc="", desc_ru="", people=None, contributors=None, source_file=None,
-                procedure=None, carry_text=True):
+                procedure=None, carry_text=True, created=None, modified=None, version=None):
         # carry_text=False - связь процедуры без текста: текст и сноски лежат один раз, на связи
         # «кампания - техника» с тем же x_decolonial_procedure. Идентификатор считается как раньше, от русского текста.
+        # created, modified, version - из файла процедуры: сайт показывает их на её странице. Без них - момент экспорта и 1.0.
         safe_desc = str(desc).strip() if pd.notna(desc) and str(desc).strip() != '' else ""
         rel_refs = extract_refs(safe_desc, bibliography, debug_ctx=f"Связь {src}->{target} [{lang}]", verbose=verbose) if carry_text else []
 
@@ -997,7 +998,7 @@ def build(lang, now):
         rid = get_id("relationship", f"{rel_type}_{src}_{target}_{desc_hash}")
 
         if rid not in processed_rel_ids:
-            props = {"x_mitre_version": "1.0", "x_mitre_modified_by_ref": admin.id, "x_mitre_attack_spec_version": "3.3.0"}
+            props = {"x_mitre_version": version or "1.0", "x_mitre_modified_by_ref": admin.id, "x_mitre_attack_spec_version": "3.3.0"}
             # народ процедурной вкладки, породившей связь: сайт использует его,
             # чтобы точно фильтровать примеры процедур по народам
             if people:
@@ -1015,7 +1016,7 @@ def build(lang, now):
                 description=safe_desc if carry_text else None,
                 external_references=rel_refs if rel_refs else None,
                 custom_properties=props,
-                created_by_ref=admin.id, created=now, modified=now, allow_custom=True
+                created_by_ref=admin.id, created=created or now, modified=modified or now, allow_custom=True
             ))
             processed_rel_ids.add(rid)
 
@@ -1060,7 +1061,12 @@ def build(lang, now):
         # одна связь, «кампания - техника»; остальные ссылаются на неё номером. Нет номера (чтение
         # из таблицы) или нет главной связи - текст остаётся на всех связях, как раньше.
         proc_id = cell(r, 'procedure ID') or None
-        by_ref = dict(procedure=proc_id, carry_text=not (proc_id and c_id and t_id))
+        # даты и версия файла процедуры - на каждой её связи; пустая дата - момент экспорта
+        stamp = dict(created=sheet_date(r, 'created', now), modified=sheet_date(r, 'last modified', now),
+                     version=sheet_version(r))
+        # STIX не допускает дату правки раньше даты создания: в таком файле берётся дата создания
+        stamp["modified"] = max(stamp["created"], stamp["modified"])
+        by_ref = dict(procedure=proc_id, carry_text=not (proc_id and c_id and t_id), **stamp)
 
         # 1. СВЯЗЬ: Группа -> Софт (Чтобы софт был в профиле группы)
         for g_id in g_ids:
@@ -1076,7 +1082,7 @@ def build(lang, now):
         if c_id and t_id:
             add_rel(c_id, t_id, "uses", mapping_description, mapping_description_ru, people=people_name,
                     contributors=proc_contribs, source_file=source_file_prop(r).get("x_decolonial_file"),
-                    procedure=proc_id)
+                    procedure=proc_id, **stamp)
             # внутрилистовые дубли пары кампания+техника (правило 1×1×1 народ);
             # та же пара в листах РАЗНЫХ народов — законный мультидомен, не считается
             proc_pairs.setdefault((label, c_name, t_name), []).append(i + 2)
