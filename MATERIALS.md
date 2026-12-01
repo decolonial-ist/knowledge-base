@@ -15,7 +15,7 @@
 | 25 | Єфіменко Г. Г., Кульчицький С. В., Пиріг Р. Я., Скальський В. В., Якубова Л. Д. | Україна й українці в постімперську добу (1917—1939) | 2021 | [25](https://archive.decolonial.ist/25) |
 | 26 | Beda Media | Хроника первой российской войны в Чечне | 2026 | [26](https://archive.decolonial.ist/26) |
 | 27 | Орлов О. П., Черкасов А. В. | Россия - Чечня - цепь ошибок и преступлений. 1994—1996 | 2010 | [27](https://archive.decolonial.ist/27) |
-| 30 | Захаров Е. Ю. | ДИССИДЕНТСКОЕ ДВИЖЕНИЕ В УКРАИНЕ (1954 – 1987) | 2026 | [30](https://archive.decolonial.ist/30) |
+| 30 | Захаров Е. Ю. | ДИССИДЕНТСКОЕ ДВИЖЕНИЕ В УКРАИНЕ (1954 – 1987) | 2021 | [30](https://archive.decolonial.ist/30) |
 | 31 | Riddle Russia | Карательная психиатрия в России: назад в СССР? | 2020 | [31](https://archive.decolonial.ist/31) |
 | 32 | MITRE ATT&CK® | 2015 Ukraine Electric Power Attack | 2023 | [32](https://archive.decolonial.ist/32) |
 | 33 | MITRE ATT&CK® | 2016 Ukraine Electric Power Attack | 2023 | [33](https://archive.decolonial.ist/33) |
@@ -52,14 +52,14 @@
 | 107 | Кавказская археографическая комиссия | Акты собранные Кавказскою археографическою комиссиею. Том X (1844-1854) | 1885 | [107](https://archive.decolonial.ist/107) |
 | 108 | Кавказская археографическая комиссия | Акты собранные Кавказскою археографическою комиссиею. Том XI (1854-1856) | 1888 | [108](https://archive.decolonial.ist/108) |
 | 109 | Кавказская археографическая комиссия | Акты собранные Кавказскою археографическою комиссиею. Том XII (1856-1862) | 1904 | [109](https://archive.decolonial.ist/109) |
-| 114 | Дубровин Н. Ф. | История войны и владычества русских на Кавказе. Том 5 | 1871 | [114](https://archive.decolonial.ist/114) |
+| 114 | Дубровин Н. Ф. | История войны и владычества русских на Кавказе. Том 5 | 1887 | [114](https://archive.decolonial.ist/114) |
 | 116 | Волконский Н. А. | Война на Восточном Кавказе с 1824 по 1834 г. в связи с мюридизмом | 1886 | [116](https://archive.decolonial.ist/116) |
 | 119 | Волконский Н. А. | Погром Чечни (1852) | 1880 | [119](https://archive.decolonial.ist/119) |
 | 121 | Волконский Н. А. | 1858 год в Чечне | 1879 | [121](https://archive.decolonial.ist/121) |
 | 122 | Полторацкий В. А. | Воспоминания | 1895 | [122](https://archive.decolonial.ist/122) |
 | 123 | Гаджи-Али | Сказание очевидца о Шамиле | 1873 | [123](https://archive.decolonial.ist/123) |
 | 125 | Ахмадов Я. З., Хасмагомадов Э. Х. | История Чечни в XIX-XX веках | 2005 | [125](https://archive.decolonial.ist/125) |
-| 126 | Гаджиев В. Г., Рамазанов X. X. | Движение горцев северо-восточного Кавказа в 20-50 гг. XIX века: сборник документов | 1959 | [126](https://archive.decolonial.ist/126) |
+| 126 | Гаджиев В. Г., Рамазанов Х. Х. | Движение горцев северо-восточного Кавказа в 20-50 гг. XIX века: сборник документов | 1959 | [126](https://archive.decolonial.ist/126) |
 | 127 | Айдамиров А. А. | Хронология истории Чечено-Ингушетии | 1991 | [127](https://archive.decolonial.ist/127) |
 | 128 | Мухаммад Тахир аль-Карахи | Блеск дагестанских шашек в некоторых шамилевских битвах | 1941 | [128](https://archive.decolonial.ist/128) |
 | 129 | Покровский Н. И. | Кавказские войны и имамат Шамиля | 2009 | [129](https://archive.decolonial.ist/129) |
@@ -84,7 +84,7 @@
 | 153 | Александр II | Эмский указ | 1876 | [153](https://archive.decolonial.ist/153) |
 | 154 | Достоевский Ф. М. | Дневник писателя | 1877 | [154](https://archive.decolonial.ist/154) |
 | 155 | Соловьёв С. М. | История России с древнейших времён | 1879 | [155](https://archive.decolonial.ist/155) |
-| 156 | Костомаров Н. И. | Мазепинці | 1885 | [156](https://archive.decolonial.ist/156) |
+| 156 | Костомаров Н. И. | Мазепинцы | 1885 | [156](https://archive.decolonial.ist/156) |
 | 157 | Булич С. К. | Малорусское наречие | 1896 | [157](https://archive.decolonial.ist/157) |
 | 158 | Анна Иоанновна | Кіевская старина № 10 | 1905 | [158](https://archive.decolonial.ist/158) |
 | 159 | Императорская Академия наук | Об отмене стеснений малорусского печатного слова | 1905 | [159](https://archive.decolonial.ist/159) |
@@ -128,14 +128,14 @@
 | 197 | Якубова Л. Д., Головченко В., Аркуша О. та ін. | Національне питання в Україні ХХ – початку ХХІ ст. | 2012 | [197](https://archive.decolonial.ist/197) |
 | 198 | Верховна Рада України | Про засади державної мовної політики | 2012 | [198](https://archive.decolonial.ist/198) |
 | 199 | Інститут історії України НАН України | Україна в міжнародних відносинах | 2012 | [199](https://archive.decolonial.ist/199) |
-| 200 | Кальницький М. Б. | Наша пісня гарна й нова? | 2013 | [200](https://archive.decolonial.ist/200) |
+| 200 | Кальницький М. Б. | Наша пісня гарна й нова? | 2015 | [200](https://archive.decolonial.ist/200) |
 | 201 | Тарасов А. | Норильский завет | 2013 | [201](https://archive.decolonial.ist/201) |
 | 202 | United Nations General Assembly | Territorial integrity of Ukraine (A/RES/68/262) | 2014 | [202](https://archive.decolonial.ist/202) |
 | 203 | Путин В. В. | Прямая линия с Владимиром Путиным | 2014 | [203](https://archive.decolonial.ist/203) |
 | 204 | Путин В. В. | Федеральный закон № 36-ФЗ о ратификации договора с Республикой Крым | 2014 | [204](https://archive.decolonial.ist/204) |
 | 205 | kpi.ua | Ювілей Т. Г. Шевченка і студентські заворушення в Києві | 2014 | [205](https://archive.decolonial.ist/205) |
 | 206 | Дух О. З. | Василіяни в дослідженнях Наукового товариства ім. Шевченка | 2015 | [206](https://archive.decolonial.ist/206) |
-| 207 | Сєров Д. О., Таїрова-Яковлева Т. Г. | Смерть П. Полуботка в Петербурзі | 2015 | [207](https://archive.decolonial.ist/207) |
+| 207 | Серов Д. О., Таирова-Яковлева Т. Г. | Смерть П. Полуботка в Петербурзі | 2015 | [207](https://archive.decolonial.ist/207) |
 | 208 | Ямамото К. | Политический национализм М. Н. Каткова | 2018 | [208](https://archive.decolonial.ist/208) |
 | 209 | Іов (Геча) | Російська анафема Мазепи є неканонічною | 2018 | [209](https://archive.decolonial.ist/209) |
 | 210 | Гирич І. Б. | Що замовчують екскурсоводи у Києво-Печерській лаврі | 2018 | [210](https://archive.decolonial.ist/210) |
@@ -153,8 +153,8 @@
 | 227 | Toler A. | The Kremlin's Shifting, Self-Contradicting Narratives on MH17 | 2018 | [227](https://archive.decolonial.ist/227) |
 | 228 | Stern J. | The Russian-Ukrainian gas crisis of January 2006 | 2006 | [228](https://archive.decolonial.ist/228) |
 | 229 | Stern J., Pirani S., Yafimava K. | The Russo-Ukrainian gas dispute of January 2009 | 2009 | [229](https://archive.decolonial.ist/229) |
-| 231 | International Federation for Human Rights (FIDH) | Ukraine: The Forgotten Victims | 2014 | [231](https://archive.decolonial.ist/231) |
-| 232 | Овсієнко В. В. | Інтерв'ю Василя Овсієнка | 2011 | [232](https://archive.decolonial.ist/232) |
+| 231 | International Federation for Human Rights | Ukraine: The Forgotten Victims | 2014 | [231](https://archive.decolonial.ist/231) |
+| 232 | Захаров Б. | Інтерв'ю Василя Овсієнка | 2011 | [232](https://archive.decolonial.ist/232) |
 | 233 | MALYN.MEDIA | Брав участь у спробі вшанувати Героїв Базару | 2023 | [233](https://archive.decolonial.ist/233) |
 | 234 | Радіо Свобода | Виктор Янукович и Владимир Путин достигли компромисса в Москве | 2013 | [234](https://archive.decolonial.ist/234) |
 | 235 | Сталин И., Молотов В. М. | Директива ЦК ВКП(б) и СНК СССР № 65/ш | 1933 | [235](https://archive.decolonial.ist/235) |
@@ -213,8 +213,8 @@
 | 333 | Россия, Речь Посполитая | Договор о Вечном мире с Польшей | 1686 | [333](https://archive.decolonial.ist/333) |
 | 334 | Інститут історії України НАН України | Енциклопедія історії України: Т. 10 | 2013 | [334](https://archive.decolonial.ist/334) |
 | 360 | Государственный комитет обороны СССР | Постановление ГКО СССР № 5074сс | 1944 | [360](https://archive.decolonial.ist/360) |
-| 361 | Національний музей історії України | Пам'ятник Богдану Хмельницькому в Києві | 2026 | [361](https://archive.decolonial.ist/361) |
-| 362 | Український інститут національної пам'яті | 1876 - підписано Емський указ | 2026 | [362](https://archive.decolonial.ist/362) |
+| 361 | Національний музей історії України | Пам'ятник Богдану Хмельницькому в Києві | 2022 | [361](https://archive.decolonial.ist/361) |
+| 362 | Український інститут національної пам'яті | 1876 - підписано Емський указ | 2020 | [362](https://archive.decolonial.ist/362) |
 | 363 | Академія наук УРСР | Історія міст і сіл Української РСР. Київська область | 1971 | [363](https://archive.decolonial.ist/363) |
 | 364 | Переяслав.City | Куди подінуть пам'ятник «возз'єднання» у Переяславі | 2022 | [364](https://archive.decolonial.ist/364) |
 | 365 | Ігнатенко О., Товкайло М. | Геть від Москви чи навіки разом? Що робити з пам'ятниками, які виконують роль ідеологічної отрути | 2020 | [365](https://archive.decolonial.ist/365) |
@@ -237,7 +237,7 @@
 | 402 | Берия Л. П. | Инструкция НКВД СССР о порядке переселения польских осадников из западных областей УССР и БССР (утв. пост. СНК СССР № 2122-617сс) | 1939 | [402](https://archive.decolonial.ist/402) |
 | 403 | Президиум Центрального комитета КПСС | Постановление Президиума ЦК КПСС «О политическом и хозяйственном состоянии западных областей Украинской ССР» | 1953 | [403](https://archive.decolonial.ist/403) |
 | 404 | Верховный Совет СССР | Закон «Об укреплении связи школы с жизнью и о дальнейшем развитии системы народного образования в СССР» | 1958 | [404](https://archive.decolonial.ist/404) |
-| 407 | Гудшон, Губчевский | Памятник царю-освободителю императору Александру II | 2026 | [407](https://archive.decolonial.ist/407) |
+| 407 | Гудшон, Губчевский | Памятник царю-освободителю императору Александру II | 1911 | [407](https://archive.decolonial.ist/407) |
 | 408 | Грукач В. О. | Інститут генерал-губернаторства у Правобережній Україні | 2015 | [408](https://archive.decolonial.ist/408) |
 | 409 | Гирич І. Б. | Монументальна пропаганда часів Російської імперії | 2019 | [409](https://archive.decolonial.ist/409) |
 | 410 | Платонова А., Хоменко С. | Украинка обнаружила свою фотографию с детьми в вышиванках на билборде в поддержку аннексии Херсона | 2022 | [410](https://archive.decolonial.ist/410) |
@@ -246,13 +246,13 @@
 | 415 | Огієнко І. (митрополит Іларіон) | Українська церква: Нариси з історії української православної церкви (гл. XIII. Як цариця Катерина обмосковлювала Церкву Українську) | 1993 | [415](https://archive.decolonial.ist/415) |
 | 416 | Николай II | Указ об утверждении временного Положения о военной цензуре | 1914 | [416](https://archive.decolonial.ist/416) |
 | 417 | Марусик Т. П. | Школа і мова. Про доплати вчителям мови/язика нині і в минулому | 2018 | [417](https://archive.decolonial.ist/417) |
-| 418 | Міллер О. І. | Український вопрос в Российской империи | 2013 | [418](https://archive.decolonial.ist/418) |
+| 418 | Миллер А. И. | Украинский вопрос в Российской империи | 2013 | [418](https://archive.decolonial.ist/418) |
 | 419 | Півторак Г. П. | Тернистий шлях українства (у складі «Походження українців, росіян, білорусів та їхніх мов») | 2001 | [419](https://archive.decolonial.ist/419) |
 | 420 | Інститут національних відносин і політології НАН України, Інститут історії України НАН України | Німці в Україні. 20—30-ті рр. XX ст. | 1994 | [420](https://archive.decolonial.ist/420) |
 | 421 | Организационное бюро Центрального комитета ВКП(б) | О ликвидации национальных школ и национальных отделений в школах | 1938 | [421](https://archive.decolonial.ist/421) |
 | 422 | Организационное бюро Центрального комитета ВКП(б) | О ликвидации национальных районов и сельсоветов | 1938 | [422](https://archive.decolonial.ist/422) |
 | 423 | Центральный комитет ВКП(б) и Совет народных комиссаров СССР | Об обязательном изучении русского языка в школах национальных республик и областей | 1938 | [423](https://archive.decolonial.ist/423) |
-| 424 | OldKyiv | Памятник Святой Ользі | 2026 | [424](https://archive.decolonial.ist/424) |
+| 424 | OldKyiv | Памятник Святой Ольге | 2019 | [424](https://archive.decolonial.ist/424) |
 | 425 | Федорова Л. Д. | Київський відділ Імператорського російського воєнно-історичного товариства | 2007 | [425](https://archive.decolonial.ist/425) |
 | 428 | Горбик В. О. та ін. | Каталог-довідник пам'яток історії та культури України: м. Київ | 2007 | [428](https://archive.decolonial.ist/428) |
 | 429 | Щітківський І. | «Исторический путь» у Києві | 1926 | [429](https://archive.decolonial.ist/429) |
@@ -270,7 +270,7 @@
 | 449 | Второе отделение Собственной Е. И. В. канцелярии | Полное собрание законов Российской империи. Собрание второе. Том XXX, отделение 1 (1855) | 1856 | [449](https://archive.decolonial.ist/449) |
 | 450 | Інститут історії України АН УРСР | Кирило-Мефодіївське товариство: У 3 т. | 1990 | [450](https://archive.decolonial.ist/450) |
 | 453 | Kurier Galicyjski | Zapomniany pomnik | 2012 | [453](https://archive.decolonial.ist/453) |
-| 454 | Луцький О. І. | «Радянізація» Львова: вересень 1939 - червень 1941 рр. | 2026 | [454](https://archive.decolonial.ist/454) |
+| 454 | Луцький О. І. | «Радянізація» Львова: вересень 1939 - червень 1941 рр. | 2016 | [454](https://archive.decolonial.ist/454) |
 | 455 | Суспільне Харків | «Борітеся - поборете»: історія плаката з рядками Шевченка, який росіяни заклеїли під час окупації Балаклії | 2023 | [455](https://archive.decolonial.ist/455) |
 | 456 | 0629.com.ua | У Маріуполі окупанти встановили пам'ятник «бабці з червоною ганчіркою» | 2022 | [456](https://archive.decolonial.ist/456) |
 | 459 | Інститут історії України НАН України | Україна: хроніка ХХ століття. 1946-1960 | 2005 | [459](https://archive.decolonial.ist/459) |
@@ -282,12 +282,12 @@
 | 465 | Ежов Н. И. | Оперативный приказ НКВД СССР № 00485 | 1937 | [465](https://archive.decolonial.ist/465) |
 | 466 | Ежов Н. И. | Оперативный приказ НКВД СССР № 00439 | 1937 | [466](https://archive.decolonial.ist/466) |
 | 467 | Укркінохроніка | Радянська Україна. Кіножурнал № 49 | 1961 | [467](https://archive.decolonial.ist/467) |
-| 468 | Центр міської історії Центрально-Східної Європи | View on the Monument to the Soviet Constitution, Lviv 1940 | 2026 | [468](https://archive.decolonial.ist/468) |
+| 468 | Центр міської історії Центрально-Східної Європи | View on the Monument to the Soviet Constitution, Lviv 1940 | 2024 | [468](https://archive.decolonial.ist/468) |
 | 469 | Інформатор Переяслав | У столиці демонтують скульптуру-символ возз'єднання України з росією. А що в Переяславі? | 2022 | [469](https://archive.decolonial.ist/469) |
-| 470 | Фокус (focus.ua) | В освобожденной Белозерке Херсонской области срывают плакаты «Россия здесь навсегда» | 2022 | [470](https://archive.decolonial.ist/470) |
+| 470 | Фокус | В освобожденной Белозерке Херсонской области срывают плакаты «Россия здесь навсегда» | 2022 | [470](https://archive.decolonial.ist/470) |
 | 471 | Назаренко | Сводные данные об арестованных и осужденных органами НКВД УССР за время с 1 октября 1936 года по 1-е июля 1938 года | 1938 | [471](https://archive.decolonial.ist/471) |
 | 472 | Гаагская мирная конференция | Конвенция о законах и обычаях сухопутной войны | 1907 | [472](https://archive.decolonial.ist/472) |
-| 473 | Russia Matters (Belfer Center, Harvard Kennedy School) | The Russia-Ukraine War Report Card, May 13, 2026 | 2026 | [473](https://archive.decolonial.ist/473) |
+| 473 | Russia Matters | The Russia-Ukraine War Report Card, May 13, 2026 | 2026 | [473](https://archive.decolonial.ist/473) |
 | 474 | Кокурин А. И., Петров Н. В. | Лубянка. Органы ВЧК-ОГПУ-НКВД-НКГБ-МГБ-МВД-КГБ. 1917-1991 | 2003 | [474](https://archive.decolonial.ist/474) |
 | 475 | Большая советская энциклопедия | Гикало | 1971 | [475](https://archive.decolonial.ist/475) |
 | 476 | Информационный отдел ОГПУ | Совершенно секретно: Лубянка - Сталину о положении в стране. Том 3, 1925 год | 2002 | [476](https://archive.decolonial.ist/476) |
@@ -315,7 +315,7 @@
 | 502 | Середа М. Т. | Останні дні збройної боротьби (21.XI.1920 — 21.XI.1930) | 1930 | [502](https://archive.decolonial.ist/502) |
 | 504 | ЦГАСА | Директивы командования фронтов Красной армии (1917–1922). Т. 2 | 1972 | [504](https://archive.decolonial.ist/504) |
 | 505 | Андрусяк М. | Останній відступ (Спомини М. Андрусяка) | 1930 | [505](https://archive.decolonial.ist/505) |
-| 533 | Козлов В. А. (рук.), Бенвенути Ф., Козлова М. Е., Полян П. М., Шеремет В. И. | Вайнахи и имперская власть | 2011 | [533](https://archive.decolonial.ist/533) |
+| 533 | Козлов В. А., Бенвенути Ф., Козлова М. Е., Полян П. М., Шеремет В. И. | Вайнахи и имперская власть | 2011 | [533](https://archive.decolonial.ist/533) |
 | 534 | Заурбек Х. | Горцы под игом коммунистов | 1927 | [534](https://archive.decolonial.ist/534) |
 | 535 | Евдокимов Е. Г. | Доклад Евдокимова о политическом состоянии национальных областей | 1928 | [535](https://archive.decolonial.ist/535) |
 | 536 | Народный комиссариат внутренних дел РСФСР и Народный комиссариат просвещения РСФСР | Инструкция о преподавании мусульманского вероучения | 1925 | [536](https://archive.decolonial.ist/536) |
@@ -375,7 +375,7 @@
 | 594 | Ленин В. И. | Телеграмма Х. Г. Раковскому | 1919 | [594](https://archive.decolonial.ist/594) |
 | 595 | Ленин В. И. | Телеграмма Х. Г. Раковскому, А. Г. Шлихтеру, Н. И. Подвойскому | 1919 | [595](https://archive.decolonial.ist/595) |
 | 596 | Иваницкий | Телеграмма из Могилева-Подольского в Бюро украинской печати | 1919 | [596](https://archive.decolonial.ist/596) |
-| 597 | Алинин К. (псевдоним) | Чека. Личные воспоминания об Одесской чрезвычайке | 1919 | [597](https://archive.decolonial.ist/597) |
+| 597 | Алинин К. | Чека. Личные воспоминания об Одесской чрезвычайке | 1919 | [597](https://archive.decolonial.ist/597) |
 | 600 | Известия Юга | Сообщение о решении III съезда Советов Донецкого и Криворожского бассейнов в Харькове объединиться с делегатами Советов, прибывшими из Киева, и провозгласить себя Всеукраинским съездом Советов | 1917 | [600](https://archive.decolonial.ist/600) |
 | 601 | I Всеукраинский съезд Советов | Резолюции I Всеукраинского съезда Советов | 1917 | [601](https://archive.decolonial.ist/601) |
 | 602 | ЦИК Советов Украины | Извещение ЦИК Советов Украины | 1917 | [602](https://archive.decolonial.ist/602) |
@@ -437,8 +437,8 @@
 | 704 | Ельцин Б. Н. | Распоряжение Президента РСФСР № 38-рп О направлении делегации РСФСР в Чечено-Ингушскую Республику | 1991 | [704](https://archive.decolonial.ist/704) |
 | 705 | Верховный Совет РСФСР | Постановление ВС РСФСР № 1733-I О положении в Чечено-Ингушской Республике | 1991 | [705](https://archive.decolonial.ist/705) |
 | 706 | Президиум Исполкома Общенационального конгресса чеченского народа | Постановление Президиума Исполкома ОКЧН от 09.10.1991 | 1991 | [706](https://archive.decolonial.ist/706) |
-| 707 | ИНИОН РАН (хрестоматия «Политические отношения и политический процесс в современной России») | Чечня 1990-1991: хроника и документы | 2007 | [707](https://archive.decolonial.ist/707) |
-| 708 | Временный Совет Чеченской Республики (председатель Х. С. Ахмадов) | Постановление Временного Совета Чеченской Республики О прекращении деятельности Комитета Государственной безопасности Чечено-Ингушской Республики | 1991 | [708](https://archive.decolonial.ist/708) |
+| 707 | ИНИОН РАН | Чечня 1990-1991: хроника и документы | 2007 | [707](https://archive.decolonial.ist/707) |
+| 708 | Временный Совет Чеченской Республики | Постановление Временного Совета Чеченской Республики О прекращении деятельности Комитета Государственной безопасности Чечено-Ингушской Республики | 1991 | [708](https://archive.decolonial.ist/708) |
 | 709 | Филатов С. А. | Совершенно несекретно | 1999 | [709](https://archive.decolonial.ist/709) |
 | 710 | Dunlop J. B. | Russia Confronts Chechnya: Roots of a Separatist Conflict | 1998 | [710](https://archive.decolonial.ist/710) |
 | 712 | Дудаева А. | Миллион первый | 2002 | [712](https://archive.decolonial.ist/712) |
@@ -453,14 +453,14 @@
 | 739 | Комиссия ООН по правам человека | Extrajudicial, summary or arbitrary executions. Report by the Special Rapporteur, Bacre Waly Ndiaye (E/CN.4/1996/4) | 1996 | [739](https://archive.decolonial.ist/739) |
 | 747 | Центральное телевидение России | Обращение Президента РФ Б. Н. Ельцина к гражданам в связи с ситуацией в Чечне (телеэфир 27 декабря 1994 года) | 1994 | [747](https://archive.decolonial.ist/747) |
 | 799 | Черномырдин В., Лебедь А., Яндарбиев З., Закаев А. | Заявление от 3 октября 1996 года, подписанное руководителями делегаций на переговорах в Москве | 1996 | [799](https://archive.decolonial.ist/799) |
-| 919 | Kovalev S. (Сергей Ковалёв) | Death in Chechnya | 1995 | [919](https://archive.decolonial.ist/919) |
+| 919 | Ковалёв С. | Death in Chechnya | 1995 | [919](https://archive.decolonial.ist/919) |
 | 921 | Правозащитный центр «Мемориал» | За спинами мирных жителей. Захват заложников и использование гражданского населения в качестве «живого щита» федеральными войсками России в ходе вооруженного конфликта в Чечне | 1996 | [921](https://archive.decolonial.ist/921) |
 | 922 | Наблюдательная миссия правозащитных общественных организаций в зоне вооруженного конфликта в Чечне | Условия содержания задержанных в зоне вооруженного конфликта в Чеченской Республике. Обращение с задержанными | 1995 | [922](https://archive.decolonial.ist/922) |
 | 985 | Ельцин Б. Н. | Указ Президента Российской Федерации № 2200 О восстановлении федеральных территориальных органов исполнительной власти на территории Чеченской Республики | 1994 | [985](https://archive.decolonial.ist/985) |
 | 986 | Международный неправительственный трибунал по делу о преступлениях против человечности и военных преступлениях в Чеченской Республике. Комитет обвинителей | Война в Чечне: Международный трибунал: Материалы опроса свидетелей: Первая сессия | 1996 | [986](https://archive.decolonial.ist/986) |
 | 987 | Трусевич О., Черкасов А. В. | Неизвестный солдат кавказской войны, 1994-1996: Потери российских войск: погибшие, пропавшие без вести, пленные | 1997 | [987](https://archive.decolonial.ist/987) |
 | 988 | Международный неправительственный трибунал по делу о преступлениях против человечности и военных преступлениях в Чеченской Республике. Комитет обвинителей | Материалы опроса свидетелей. Вторая сессия. Москва, 20-24 апреля 1996 года. Дополнительные слушания. Третья сессия. Прага, 24-26 мая 1996 года | 1997 | [988](https://archive.decolonial.ist/988) |
-| 1038 | Commission on Security and Cooperation in Europe (U.S. Helsinki Commission) | Hearing on Chechnya (CSCE 104-1-6) | 1995 | [1038](https://archive.decolonial.ist/1038) |
+| 1038 | Commission on Security and Cooperation in Europe | Hearing on Chechnya (CSCE 104-1-6) | 1995 | [1038](https://archive.decolonial.ist/1038) |
 | 1039 | Hearst D. | Chechen capital on war alert after raid | 1994 | [1039](https://archive.decolonial.ist/1039) |
 | 1042 | Краснопольский К. | Чеченцы тренируются в Волгограде | 1994 | [1042](https://archive.decolonial.ist/1042) |
 | 1043 | Камышев Д. | Наступление было непродолжительным | 1994 | [1043](https://archive.decolonial.ist/1043) |
@@ -490,10 +490,10 @@
 | 1149 | Парламентская ассамблея ОБСЕ | Ottawa Declaration of the OSCE Parliamentary Assembly and Resolutions Adopted by the OSCE Parliamentary Assembly at the Fourth Annual Session, Ottawa, 8 July 1995 | 1995 | [1149](https://archive.decolonial.ist/1149) |
 | 1152 | Human Rights Watch/Helsinki | Russia/Chechnya: Report to the 1996 OSCE Review Conference | 1996 | [1152](https://archive.decolonial.ist/1152) |
 | 1156 | История ЧРИ | Грозный после штурма города 26 ноября 1994 года | 1994 | [1156](https://archive.decolonial.ist/1156) |
-| 1158 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-228) | 1994 | [1158](https://archive.decolonial.ist/1158) |
-| 1159 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-229) | 1994 | [1159](https://archive.decolonial.ist/1159) |
-| 1160 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-136) | 1996 | [1160](https://archive.decolonial.ist/1160) |
-| 1161 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-146) | 1996 | [1161](https://archive.decolonial.ist/1161) |
+| 1158 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-228) | 1994 | [1158](https://archive.decolonial.ist/1158) |
+| 1159 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-229) | 1994 | [1159](https://archive.decolonial.ist/1159) |
+| 1160 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-136) | 1996 | [1160](https://archive.decolonial.ist/1160) |
+| 1161 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-146) | 1996 | [1161](https://archive.decolonial.ist/1161) |
 | 1162 | Amnesty International | RUSSIAN FEDERATION: Ethnic Chechens in Moscow (UA 182/96, EUR 46/33/96) | 1996 | [1162](https://archive.decolonial.ist/1162) |
 | 1163 | Огонёк | Хроника високосного года: октябрь 1996 | 1996 | [1163](https://archive.decolonial.ist/1163) |
 | 1164 | Ельцин Б. Н. | Указ Президента Российской Федерации от 23 ноября 1996 г. № 1590 «О мерах по обеспечению дальнейшего мирного урегулирования в Чеченской Республике» | 1996 | [1164](https://archive.decolonial.ist/1164) |
@@ -508,17 +508,17 @@
 | 1253 | Human Rights Watch | Human Rights Watch World Report 1997: The Russian Federation | 1997 | [1253](https://archive.decolonial.ist/1253) |
 | 1256 | Ельцин Б. Н. | Указ Президента Российской Федерации от 2 ноября 1993 г. № 1815 «О мерах по предупреждению бродяжничества и попрошайничества» | 1993 | [1256](https://archive.decolonial.ist/1256) |
 | 1257 | Inter Press Service | RUSSIA-CHECHNYA: Russian Troops Win Control of Presidential Palace | 1995 | [1257](https://archive.decolonial.ist/1257) |
-| 1259 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-149) | 1996 | [1259](https://archive.decolonial.ist/1259) |
-| 1260 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-162) | 1996 | [1260](https://archive.decolonial.ist/1260) |
-| 1266 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-148) | 1996 | [1266](https://archive.decolonial.ist/1266) |
-| 1270 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-161) | 1996 | [1270](https://archive.decolonial.ist/1270) |
-| 1271 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-163) | 1996 | [1271](https://archive.decolonial.ist/1271) |
-| 1272 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-164) | 1996 | [1272](https://archive.decolonial.ist/1272) |
+| 1259 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-149) | 1996 | [1259](https://archive.decolonial.ist/1259) |
+| 1260 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-162) | 1996 | [1260](https://archive.decolonial.ist/1260) |
+| 1266 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-148) | 1996 | [1266](https://archive.decolonial.ist/1266) |
+| 1270 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-161) | 1996 | [1270](https://archive.decolonial.ist/1270) |
+| 1271 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-163) | 1996 | [1271](https://archive.decolonial.ist/1271) |
+| 1272 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-164) | 1996 | [1272](https://archive.decolonial.ist/1272) |
 | 1273 | Amnesty International | RUSSIAN FEDERATION - CHECHEN REPUBLIC: Civilians trapped in Grozny (EXTRA 127/96, EUR 46/36/96) | 1996 | [1273](https://archive.decolonial.ist/1273) |
 | 1274 | Amnesty International | RUSSIAN FEDERATION - CHECHEN REPUBLIC: Civilians under bombardment in Komsomolskoye (EUR 46/37/96) | 1996 | [1274](https://archive.decolonial.ist/1274) |
 | 1275 | Amnesty International | CHECHEN REPUBLIC - RUSSIAN FEDERATION: "Disappearance" / Possible extrajudicial execution (UA 196/96, EUR 46/35/96) | 1996 | [1275](https://archive.decolonial.ist/1275) |
 | 1276 | The White House, Office of the Press Secretary | Remarks by President Clinton and President Yeltsin in a Joint Press Conference | 1995 | [1276](https://archive.decolonial.ist/1276) |
-| 1278 | RFE/RL Newsline (редакция Radio Free Europe / Radio Liberty) | RFE/RL Newsline, 9 May 1996 | 1996 | [1278](https://archive.decolonial.ist/1278) |
+| 1278 | RFE/RL Newsline | RFE/RL Newsline, 9 May 1996 | 1996 | [1278](https://archive.decolonial.ist/1278) |
 | 1279 | Radio Free Europe/Radio Liberty | Russia Detains Widow of Late Chechen Rebel Leader | 1996 | [1279](https://archive.decolonial.ist/1279) |
 | 1293 | Amnesty International | Russia: Amnesty calls on Russian authorities to release or charge Chechen detainees | 1995 | [1293](https://archive.decolonial.ist/1293) |
 | 1294 | Капустина Ю. | План Ельцина по Чечне | 1996 | [1294](https://archive.decolonial.ist/1294) |
@@ -546,53 +546,53 @@
 | 1334 | Gray M. | Grozny Falls | 1995 | [1334](https://archive.decolonial.ist/1334) |
 | 1335 | Committee to Protect Journalists | Attacks on the Press in 1995: Central Europe and the Republics of the Former Soviet Union | 1996 | [1335](https://archive.decolonial.ist/1335) |
 | 1337 | Vanhee J., Peltoniemi J., Almas P. | World Vision Team Re-Enters Sernovodsk. Trip shows shocking conditions in Sernovodsk and in Grozni hospital | 1995 | [1337](https://archive.decolonial.ist/1337) |
-| 1338 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-172) | 1994 | [1338](https://archive.decolonial.ist/1338) |
-| 1339 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-227) | 1994 | [1339](https://archive.decolonial.ist/1339) |
-| 1340 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-230) | 1994 | [1340](https://archive.decolonial.ist/1340) |
-| 1341 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-232) | 1994 | [1341](https://archive.decolonial.ist/1341) |
-| 1342 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-243) | 1994 | [1342](https://archive.decolonial.ist/1342) |
-| 1343 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-244) | 1994 | [1343](https://archive.decolonial.ist/1343) |
-| 1344 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-250) | 1994 | [1344](https://archive.decolonial.ist/1344) |
-| 1345 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-034) | 1995 | [1345](https://archive.decolonial.ist/1345) |
-| 1346 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-082) | 1995 | [1346](https://archive.decolonial.ist/1346) |
-| 1347 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-098) | 1995 | [1347](https://archive.decolonial.ist/1347) |
-| 1348 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-195) | 1995 | [1348](https://archive.decolonial.ist/1348) |
-| 1349 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-196) | 1995 | [1349](https://archive.decolonial.ist/1349) |
-| 1351 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-241) | 1995 | [1351](https://archive.decolonial.ist/1351) |
-| 1352 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-242) | 1995 | [1352](https://archive.decolonial.ist/1352) |
-| 1354 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-249) | 1995 | [1354](https://archive.decolonial.ist/1354) |
-| 1355 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-014) | 1996 | [1355](https://archive.decolonial.ist/1355) |
-| 1356 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-044) | 1996 | [1356](https://archive.decolonial.ist/1356) |
-| 1357 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-063) | 1996 | [1357](https://archive.decolonial.ist/1357) |
-| 1359 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-083) | 1996 | [1359](https://archive.decolonial.ist/1359) |
-| 1360 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-087) | 1996 | [1360](https://archive.decolonial.ist/1360) |
-| 1361 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-092) | 1996 | [1361](https://archive.decolonial.ist/1361) |
-| 1362 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-108) | 1996 | [1362](https://archive.decolonial.ist/1362) |
-| 1363 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-137) | 1996 | [1363](https://archive.decolonial.ist/1363) |
-| 1364 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-139) | 1996 | [1364](https://archive.decolonial.ist/1364) |
-| 1365 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-140) | 1996 | [1365](https://archive.decolonial.ist/1365) |
-| 1366 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-156) | 1996 | [1366](https://archive.decolonial.ist/1366) |
-| 1367 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-158) | 1996 | [1367](https://archive.decolonial.ist/1367) |
-| 1369 | OMRI Daily Digest (Open Media Research Institute) | OMRI Daily Digest, 2 February 1995 | 1995 | [1369](https://archive.decolonial.ist/1369) |
-| 1373 | OMRI Daily Digest (Open Media Research Institute) | OMRI Daily Digest, 22 May 1995 | 1995 | [1373](https://archive.decolonial.ist/1373) |
+| 1338 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-172) | 1994 | [1338](https://archive.decolonial.ist/1338) |
+| 1339 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-227) | 1994 | [1339](https://archive.decolonial.ist/1339) |
+| 1340 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-230) | 1994 | [1340](https://archive.decolonial.ist/1340) |
+| 1341 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-232) | 1994 | [1341](https://archive.decolonial.ist/1341) |
+| 1342 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-243) | 1994 | [1342](https://archive.decolonial.ist/1342) |
+| 1343 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-244) | 1994 | [1343](https://archive.decolonial.ist/1343) |
+| 1344 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-250) | 1994 | [1344](https://archive.decolonial.ist/1344) |
+| 1345 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-034) | 1995 | [1345](https://archive.decolonial.ist/1345) |
+| 1346 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-082) | 1995 | [1346](https://archive.decolonial.ist/1346) |
+| 1347 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-098) | 1995 | [1347](https://archive.decolonial.ist/1347) |
+| 1348 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-195) | 1995 | [1348](https://archive.decolonial.ist/1348) |
+| 1349 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-196) | 1995 | [1349](https://archive.decolonial.ist/1349) |
+| 1351 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-241) | 1995 | [1351](https://archive.decolonial.ist/1351) |
+| 1352 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-242) | 1995 | [1352](https://archive.decolonial.ist/1352) |
+| 1354 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-249) | 1995 | [1354](https://archive.decolonial.ist/1354) |
+| 1355 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-014) | 1996 | [1355](https://archive.decolonial.ist/1355) |
+| 1356 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-044) | 1996 | [1356](https://archive.decolonial.ist/1356) |
+| 1357 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-063) | 1996 | [1357](https://archive.decolonial.ist/1357) |
+| 1359 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-083) | 1996 | [1359](https://archive.decolonial.ist/1359) |
+| 1360 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-087) | 1996 | [1360](https://archive.decolonial.ist/1360) |
+| 1361 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-092) | 1996 | [1361](https://archive.decolonial.ist/1361) |
+| 1362 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-108) | 1996 | [1362](https://archive.decolonial.ist/1362) |
+| 1363 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-137) | 1996 | [1363](https://archive.decolonial.ist/1363) |
+| 1364 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-139) | 1996 | [1364](https://archive.decolonial.ist/1364) |
+| 1365 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-140) | 1996 | [1365](https://archive.decolonial.ist/1365) |
+| 1366 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-156) | 1996 | [1366](https://archive.decolonial.ist/1366) |
+| 1367 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-158) | 1996 | [1367](https://archive.decolonial.ist/1367) |
+| 1369 | Open Media Research Institute | OMRI Daily Digest, 2 February 1995 | 1995 | [1369](https://archive.decolonial.ist/1369) |
+| 1373 | Open Media Research Institute | OMRI Daily Digest, 22 May 1995 | 1995 | [1373](https://archive.decolonial.ist/1373) |
 | 1375 | Gall C. | OSCE Group Reports Bilateral Rights Abuses | 1995 | [1375](https://archive.decolonial.ist/1375) |
 | 1380 | Ельцин Б. Н. | Обращение Президента РФ к гражданам России от 11 декабря 1994 г. О введении на территорию Чеченской Республики подразделений войск МВД и Минобороны России | 1994 | [1380](https://archive.decolonial.ist/1380) |
 | 1381 | Binet L. | War Crimes and Politics of Terror in Chechnya 1994-2004. MSF Speaks Out | 2014 | [1381](https://archive.decolonial.ist/1381) |
 | 1382 | Radio Free Europe/Radio Liberty | OSCE Faces Problems In Chechnya | 1996 | [1382](https://archive.decolonial.ist/1382) |
-| 1385 | RFE/RL Newsline (редакция Radio Free Europe / Radio Liberty) | RFE/RL Newsline, 28 March 1996 | 1996 | [1385](https://archive.decolonial.ist/1385) |
+| 1385 | RFE/RL Newsline | RFE/RL Newsline, 28 March 1996 | 1996 | [1385](https://archive.decolonial.ist/1385) |
 | 1388 | The Jamestown Foundation | Will Lebed Discipline Tikhomirov? | 1996 | [1388](https://archive.decolonial.ist/1388) |
-| 1389 | RFE/RL Newsline (редакция Radio Free Europe / Radio Liberty) | RFE/RL Newsline, 10 June 1996 | 1996 | [1389](https://archive.decolonial.ist/1389) |
+| 1389 | RFE/RL Newsline | RFE/RL Newsline, 10 June 1996 | 1996 | [1389](https://archive.decolonial.ist/1389) |
 | 1395 | Amnesty International | CHECHEN REPUBLIC - RUSSIAN FEDERATION: Civilians under Russian bombardment - continued fear for safety of civilians in Shali (EUR 46/24/96) | 1996 | [1395](https://archive.decolonial.ist/1395) |
 | 1402 | Amnesty International | CHECHEN REPUBLIC - RUSSIAN FEDERATION: Civilians in Sernovodsk (EXTRA 34/96, EUR 46/13/96) | 1996 | [1402](https://archive.decolonial.ist/1402) |
 | 1403 | Amnesty International | CHECHEN REPUBLIC - RUSSIAN FEDERATION: Civilians in Sernovodsk (EUR 46/14/96) | 1996 | [1403](https://archive.decolonial.ist/1403) |
 | 1407 | Международный комитет Красного Креста | Russian Federation/Northen Caucasus: Drinking water scarce in Grozny | 1996 | [1407](https://archive.decolonial.ist/1407) |
-| 1410 | OMRI Daily Digest (Open Media Research Institute) | OMRI Daily Digest, 20 January 1995 | 1995 | [1410](https://archive.decolonial.ist/1410) |
-| 1411 | OMRI Daily Digest (Open Media Research Institute) | OMRI Daily Digest, 19 May 1995 | 1995 | [1411](https://archive.decolonial.ist/1411) |
-| 1414 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-191) | 1994 | [1414](https://archive.decolonial.ist/1414) |
-| 1415 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-231) | 1994 | [1415](https://archive.decolonial.ist/1415) |
-| 1418 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-141) | 1995 | [1418](https://archive.decolonial.ist/1418) |
-| 1420 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-094) | 1996 | [1420](https://archive.decolonial.ist/1420) |
-| 1421 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-145) | 1996 | [1421](https://archive.decolonial.ist/1421) |
+| 1410 | Open Media Research Institute | OMRI Daily Digest, 20 January 1995 | 1995 | [1410](https://archive.decolonial.ist/1410) |
+| 1411 | Open Media Research Institute | OMRI Daily Digest, 19 May 1995 | 1995 | [1411](https://archive.decolonial.ist/1411) |
+| 1414 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-191) | 1994 | [1414](https://archive.decolonial.ist/1414) |
+| 1415 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-231) | 1994 | [1415](https://archive.decolonial.ist/1415) |
+| 1418 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-141) | 1995 | [1418](https://archive.decolonial.ist/1418) |
+| 1420 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-094) | 1996 | [1420](https://archive.decolonial.ist/1420) |
+| 1421 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-145) | 1996 | [1421](https://archive.decolonial.ist/1421) |
 | 1423 | Ельцин Б. Н. | Указ Президента Российской Федерации от 27.01.1995 г. № 79 Об обеспечении условий для воссоздания конституционных органов власти в Чеченской Республике | 1995 | [1423](https://archive.decolonial.ist/1423) |
 | 1424 | Игорев М. | Покушение на Джохара Дудаева | 1994 | [1424](https://archive.decolonial.ist/1424) |
 | 1425 | Камышев Д. и др. | Под огнем Москвы оказались переговоры | 1994 | [1425](https://archive.decolonial.ist/1425) |
@@ -601,19 +601,21 @@
 | 1428 | Reuters | Dawn raiders seize Chechens | 1996 | [1428](https://archive.decolonial.ist/1428) |
 | 1429 | Рабочая группа ООН по насильственным или недобровольным исчезновениям | Report of the Working Group on Enforced or Involuntary Disappearances (E/CN.4/1997/34) | 1996 | [1429](https://archive.decolonial.ist/1429) |
 | 1430 | Рабочая группа ООН по насильственным или недобровольным исчезновениям | Report of the Working Group on Enforced or Involuntary Disappearances (E/CN.4/1998/43) | 1998 | [1430](https://archive.decolonial.ist/1430) |
-| 1431 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-003) | 1995 | [1431](https://archive.decolonial.ist/1431) |
-| 1432 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-119) | 1995 | [1432](https://archive.decolonial.ist/1432) |
-| 1433 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-144) | 1995 | [1433](https://archive.decolonial.ist/1433) |
-| 1434 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-198) | 1995 | [1434](https://archive.decolonial.ist/1434) |
-| 1435 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-199) | 1995 | [1435](https://archive.decolonial.ist/1435) |
-| 1436 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-95-201) | 1995 | [1436](https://archive.decolonial.ist/1436) |
-| 1437 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-062) | 1996 | [1437](https://archive.decolonial.ist/1437) |
+| 1431 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-003) | 1995 | [1431](https://archive.decolonial.ist/1431) |
+| 1432 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-119) | 1995 | [1432](https://archive.decolonial.ist/1432) |
+| 1433 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-144) | 1995 | [1433](https://archive.decolonial.ist/1433) |
+| 1434 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-198) | 1995 | [1434](https://archive.decolonial.ist/1434) |
+| 1435 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-199) | 1995 | [1435](https://archive.decolonial.ist/1435) |
+| 1436 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-201) | 1995 | [1436](https://archive.decolonial.ist/1436) |
+| 1437 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-062) | 1996 | [1437](https://archive.decolonial.ist/1437) |
 | 1580 | Сосламбеков Ю. | Чечня (Нохчичьо) - взгляд изнутри | 1995 | [1580](https://archive.decolonial.ist/1580) |
 | 1608 | Gall C. | Hunt for War Dead Mired in Mistrust | 1995 | [1608](https://archive.decolonial.ist/1608) |
-| 1609 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-96-080) | 1996 | [1609](https://archive.decolonial.ist/1609) |
+| 1609 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-080) | 1996 | [1609](https://archive.decolonial.ist/1609) |
 | 1611 | The Globe and Mail | Grozny's war-torn treasures | 2002 | [1611](https://archive.decolonial.ist/1611) |
 | 1613 | Doukaev A. | Chechnya's Literary Pyre | 2004 | [1613](https://archive.decolonial.ist/1613) |
-| 2375 | Foreign Broadcast Information Service (FBIS) | Daily Report: Central Eurasia (FBIS-SOV-94-197) | 1994 | [2375](https://archive.decolonial.ist/2375) |
+| 2229 | Office of the United Nations High Commissioner for Human Rights (HRMMU) | Arbitrary detention, torture and ill-treatment in the context of armed conflict in eastern Ukraine, 2014-2021 | 2021 | [2229](https://archive.decolonial.ist/2229) |
+| 2286 | Office of the United Nations High Commissioner for Human Rights (HRMMU) | Treatment of prisoners of war and persons hors de combat in the context of the armed attack by the Russian Federation against Ukraine, 24 February 2022 – 23 February 2023 | 2023 | [2286](https://archive.decolonial.ist/2286) |
+| 2375 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-197) | 1994 | [2375](https://archive.decolonial.ist/2375) |
 | 2380 | Коммерсантъ | Войны с Чечней | 2001 | [2380](https://archive.decolonial.ist/2380) |
 | 2381 | Ведомости | Первая чеченская война: хроника конфликта | 2024 | [2381](https://archive.decolonial.ist/2381) |
 | 2382 | РИА Новости | Первая чеченская кампания 1994-1996 годов | 2014 | [2382](https://archive.decolonial.ist/2382) |
