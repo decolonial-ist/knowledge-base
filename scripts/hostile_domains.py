@@ -52,9 +52,32 @@ HOSTILE_ZONES = frozenset(
 )
 
 # --- Ярус C: домены на международных зонах ------------------------------------
-# Основание помечено в комментарии; в код оно не едет — реестр ведётся в
-# HOSTILE_DOMAINS.md, здесь только исполнение.
-HOSTILE_DOMAINS = frozenset
+# Основание группы - в комментарии над ней.
+HOSTILE_DOMAINS = frozenset([
+    # государственные СМИ России из санкционных списков ЕС
+    "rt.com", "ruptly.tv", "rtd.xyz", "rtde.tech", "esrt.online", "esrt.press",
+    "sputnikglobe.com", "sputniknews.com",
+    "rossiyasegodnya.com", "tass.com",
+    "news-front.info", "southfront.org", "strategic-culture.org",
+    "journal-neo.org", "orientalreview.org", "katehon.com", "eadaily.com",
+    # сервисы компаний под контролем российского государственного капитала
+    "vk.com", "ok.ru", "mail.ru", "dzen.ru",
+    "yandex.com", "yandex.ru", "ya.ru", "auto.ru", "kinopoisk.ru",
+    "rutube.ru",
+    "sber.ru", "sberbank.ru", "sberbank.com",
+    # компании из санкционных списков Украины
+    "kaspersky.com", "kaspersky.ru", "drweb.com", "drweb.ru",
+    # Русская православная церковь (резолюции ПАСЕ)
+    "patriarchia.ru",
+    # органы самопровозглашённой администрации Приднестровья
+    "gospmr.org", "vspmr.org",
+    # российские площадки на международных зонах: хостинг и логи под контролем России
+    "historyrussia.org",          # с поддоменом docs.historyrussia.org
+    "apsnyteka.org",              # библиотека оккупированной Абхазии
+    "scepsis.net",
+    "na5ballov.pro", "royallib.com", "loveread.ec", "rulit.me",
+    "rev-lib.com", "vostlit.info", "istmat.org",
+])
 
 # --- Белый список: ЕДИНСТВЕННОЕ, что кликабельно ------------------------------
 # Точное совпадение или поддомен по точечной границе. Семейство Викимедиа держим
@@ -129,7 +152,10 @@ def _host_of(url):
     s = str(url or "").strip()
     if not s:
         return ""
-    p = urlsplit(s)
+    try:
+        p = urlsplit(s)
+    except ValueError:                    # битый адрес («http://[2001:db8::1»): хоста нет
+        return ""
     host = p.netloc or p.path.split("/", 1)[0]
     if "@" in host:                       # user:pass@host
         host = host.rsplit("@", 1)[1]

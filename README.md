@@ -24,7 +24,7 @@ Sources live in the archive https://archive.decolonial.ist: a citation in the te
 
 ## STIX
 
-On every merge into `main`, CI builds the base into three STIX 2.1 bundles (`scripts/export_stix.py`) and ATT&CK Navigator layers and puts them into the `stix` release at permanent addresses: https://github.com/decolonial-ist/knowledge-base/releases/download/stix/russia-colonialism.json (Russian), `russia-colonialism-en.json`, `russia-colonialism-uk.json`, `colonial_full_layer.json` (`-en`, `-uk`), and `redirects.json` (address moves for the site). Object identifiers are stable: they derive from the identifiers used in the base (T0023, C1193). The decolonial.ist site is built from these same files.
+On every merge into `main`, CI builds the base into three STIX 2.1 bundles (`scripts/export_stix.py`) and ATT&CK Navigator layers and puts them into the `stix` release at permanent addresses: https://github.com/decolonial-ist/knowledge-base/releases/download/stix/russia-colonialism.json (Russian), `russia-colonialism-en.json`, `russia-colonialism-uk.json`, `colonial_full_layer.json` (`-en`, `-uk`), `redirects.json` (address moves for the site), and `hostile_domains.py` (the rules for which addresses in references are clickable). Object identifiers are stable: they derive from the identifiers used in the base (T0023, C1193). The decolonial.ist site is built from these same files.
 
 ## How to propose an edit
 
@@ -62,7 +62,7 @@ License: texts CC BY-SA 4.0, code Apache-2.0 - `LICENSE.md`.
 
 ### STIX
 
-За кожного merge у `main` CI збирає базу у три бандли STIX 2.1 (`scripts/export_stix.py`) і шари ATT&CK Navigator та кладе їх у реліз `stix` з постійними адресами: https://github.com/decolonial-ist/knowledge-base/releases/download/stix/russia-colonialism.json (російська), `russia-colonialism-en.json`, `russia-colonialism-uk.json`, `colonial_full_layer.json` (`-en`, `-uk`) і `redirects.json` (переноси адрес для сайту). Ідентифікатори об'єктів стабільні: вони виводяться з ідентифікаторів бази (T0023, C1193). Сайт decolonial.ist збирається з цих самих файлів.
+За кожного merge у `main` CI збирає базу у три бандли STIX 2.1 (`scripts/export_stix.py`) і шари ATT&CK Navigator та кладе їх у реліз `stix` з постійними адресами: https://github.com/decolonial-ist/knowledge-base/releases/download/stix/russia-colonialism.json (російська), `russia-colonialism-en.json`, `russia-colonialism-uk.json`, `colonial_full_layer.json` (`-en`, `-uk`) `redirects.json` (переноси адрес для сайту) і `hostile_domains.py` (правила, які адреси у виносках клікабельні). Ідентифікатори об'єктів стабільні: вони виводяться з ідентифікаторів бази (T0023, C1193). Сайт decolonial.ist збирається з цих самих файлів.
 
 ### Як запропонувати правку
 
@@ -100,7 +100,7 @@ License: texts CC BY-SA 4.0, code Apache-2.0 - `LICENSE.md`.
 
 ### STIX
 
-При каждом merge в `main` CI собирает базу в три бандла STIX 2.1 (`scripts/export_stix.py`) и слои ATT&CK Navigator и кладёт их в релиз `stix` с постоянными адресами: https://github.com/decolonial-ist/knowledge-base/releases/download/stix/russia-colonialism.json (русский), `russia-colonialism-en.json`, `russia-colonialism-uk.json`, `colonial_full_layer.json` (`-en`, `-uk`) и `redirects.json` (переносы адресов для сайта). Идентификаторы объектов стабильны: они выводятся из идентификаторов базы (T0023, C1193). Сайт decolonial.ist собирается из этих же файлов.
+При каждом merge в `main` CI собирает базу в три бандла STIX 2.1 (`scripts/export_stix.py`) и слои ATT&CK Navigator и кладёт их в релиз `stix` с постоянными адресами: https://github.com/decolonial-ist/knowledge-base/releases/download/stix/russia-colonialism.json (русский), `russia-colonialism-en.json`, `russia-colonialism-uk.json`, `colonial_full_layer.json` (`-en`, `-uk`) `redirects.json` (переносы адресов для сайта) и `hostile_domains.py` (правила, какие адреса в сносках кликабельны). Идентификаторы объектов стабильны: они выводятся из идентификаторов базы (T0023, C1193). Сайт decolonial.ist собирается из этих же файлов.
 
 ### Как предложить правку
 
