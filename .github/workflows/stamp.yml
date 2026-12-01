@@ -2,7 +2,8 @@
 #    обновить названия кампании и техники в файлах процедур (scripts/procedure_names.py) и порядок языков
 #    en, uk, ru (scripts/lang_order.py),
 # 2) собрать три бандла STIX и слои Навигатора и положить их в релиз `stix` (постоянные адреса
-# releases/download/stix/<файл>), откуда их скачивает сборка сайта decolonial.ist.
+# releases/download/stix/<файл>), откуда их скачивает сборка сайта decolonial.ist. Туда же кладётся
+# scripts/hostile_domains.py - правила, какие адреса в сносках кликабельны: сайт и архив берут их из релиза.
 # Коммитит в main от имени github-actions; свой же коммит повторно не штампует (меняются только мета-поля).
 name: stamp-meta
 
@@ -81,10 +82,22 @@ jobs:
               stix2.MemoryStore().load_from_file(f)
               print(f, "объектов:", n)
           EOF
+      - name: check link policy module
+        run: |
+          python - <<'EOF'
+          import sys
+          sys.path.insert(0, "scripts")
+          import hostile_domains as hd
+          assert len(hd.HOSTILE_DOMAINS) > 0
+          assert hd.is_clickable("https://archive.decolonial.ist/") is True
+          assert hd.is_clickable("https://example.ru/") is False
+          assert hd.is_clickable("http://[2001:db8::1") is False
+          print("hostile_domains.py: доменов в списке", len(hd.HOSTILE_DOMAINS))
+          EOF
       - name: publish to release `stix`
         run: |
           git tag -f stix && git push -f origin stix
           gh release view stix >/dev/null 2>&1 || gh release create stix --title "STIX bundles (latest main)" \
-            --notes "Бандлы STIX 2.1 базы знаний DECOLONIAL.IST (en, uk, ru), слои ATT&CK Navigator и реестр переносов адресов redirects.json. Пересобираются при каждом merge в main; адреса файлов постоянные."
-          gh release edit stix --target main --notes "Бандлы STIX 2.1 базы знаний DECOLONIAL.IST (en, uk, ru), слои ATT&CK Navigator и реестр переносов адресов redirects.json. Пересобираются при каждом merge в main; адреса файлов постоянные. Коммит: ${GITHUB_SHA}" >/dev/null
-          gh release upload stix dist/*.json --clobber
+            --notes "Бандлы STIX 2.1 базы знаний DECOLONIAL.IST (en, uk, ru), слои ATT&CK Navigator, реестр переносов адресов redirects.json и правила кликабельности адресов hostile_domains.py. Пересобираются при каждом merge в main; адреса файлов постоянные."
+          gh release edit stix --target main --notes "Бандлы STIX 2.1 базы знаний DECOLONIAL.IST (en, uk, ru), слои ATT&CK Navigator, реестр переносов адресов redirects.json и правила кликабельности адресов hostile_domains.py. Пересобираются при каждом merge в main; адреса файлов постоянные. Коммит: ${GITHUB_SHA}" >/dev/null
+          gh release upload stix dist/*.json scripts/hostile_domains.py --clobber
