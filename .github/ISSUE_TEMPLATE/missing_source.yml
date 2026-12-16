@@ -1,21 +1,21 @@
-name: Missing source / Немає джерела / Нет источника
-description: A claim without a citation, or the citation does not support it / Твердження без зноски або зноска не підтверджує сказане / Утверждение без сноски или сноска не подтверждает сказанное
+name: Missing source / Chybí zdroj / Brak źródła / Немає джерела / Нет источника
+description: No citation, or it does not back it up / Citace chybí či fakt nedokládá / Przypisu brak lub nie potwierdza faktu / Зноски немає або вона не підтверджує факт / Сноски нет или она не подтверждает факт
 labels: [source]
 body:
   - type: input
     id: where
     attributes:
-      label: Where / Де / Где
-      description: File id and sentence / Ідентифікатор файлу і фраза / Идентификатор файла и фраза
+      label: Where / Kde / Gdzie / Де / Где
+      description: File id and sentence / Identifikátor souboru a věta / Identyfikator pliku i zdanie / Ідентифікатор файлу і фраза / Идентификатор файла и фраза
     validations:
       required: true
   - type: textarea
     id: what
     attributes:
-      label: What is unsupported / Що саме не підтверджено / Что именно не подтверждено
+      label: What is unsupported / Co není doloženo / Co nie jest potwierdzone / Що саме не підтверджено / Что именно не подтверждено
     validations:
       required: true
   - type: textarea
     id: source
     attributes:
-      label: A source you know, if any / Відоме вам джерело, якщо є / Известный вам источник, если есть
+      label: A source you know, if any / Zdroj, který znáte, pokud existuje / Źródło, które znasz, jeśli jest / Відоме вам джерело, якщо є / Известный вам источник, если есть
