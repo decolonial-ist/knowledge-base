@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_DIRS = ("tactics", "techniques", "actors", "tools", "campaigns", "unpublished")
 
 _BLOCK_RE = re.compile(r"^( *)([^\s#-][^:]*):[ ]+\|([+-]?)\d?[ ]*$")
-_PLAIN_RE = re.compile(r"^( *)(en|uk|ru):[ ]+(?![|>])(\S.*)$")
+_PLAIN_RE = re.compile(r"^( *)(" + "|".join(kbformat.LANGS) + r"):[ ]+(?![|>])(\S.*)$")
 _KEY_RE = re.compile(r"^( *)([^\s#-][^:]*):(?:[ ]|$)")
 
 

@@ -2,6 +2,10 @@
 """Экспорт базы знаний DECOLONIAL.IST в STIX 2.1 - три бандла (ru, en, uk) в dist/.
 
     python scripts/export_stix.py [--output dist/russia-colonialism.json] [--kb <каталог>] [--random-ids] [--now <ISO>]
+                                  [--langs cs,pl]
+
+Без ключа собираются бандлы языков, перевод на которые закончен. Язык, который ещё переводится
+(kbformat.DRAFT_LANGS: cs, pl), собирается только по ключу --langs, для проверки, в добавку к ним.
 
 Читает файлы базы знаний через kb_loader и реестр архива https://archive.decolonial.ist/registry.json
 (библиография сносок). Те же бандлы собирает CI при каждом merge в main и кладёт в релиз `stix`:
@@ -21,6 +25,7 @@ from stix2.properties import StringProperty, ListProperty, DictionaryProperty, R
 # Политика кликабельности адресов, DEFAULT-DENY: кликабелен только белый список
 # (hostile_domains.py)
 from hostile_domains import is_clickable, visible
+import kbformat
 
 # --- Константы ---
 # Домен сайта: подставляется в external_references всех объектов
@@ -53,13 +58,17 @@ PEOPLES = [
 # колонок «name (en)», «description (uk)» и т.п.; пустая ячейка -> русский текст.
 # ВАЖНО: все STIX ID генерируются от РУССКИХ имён (id_cache общий на прогон),
 # поэтому объекты трёх бандлов идентичны по ID и датам.
-LANGS = ["en", "uk", "ru"]
+# Язык, перевод на который ещё идёт (kbformat.DRAFT_LANGS), в этот список не входит: его бандл собирает ключ --langs.
+LANGS = [l for l in kbformat.LANGS if l not in kbformat.DRAFT_LANGS]
+# Языки витрины архива: у остальных языков бандла карточка источника открывается по-английски.
+ARCHIVE_LANGS = ("en", "uk", "ru")
 
 # Народы (x_mitre_platforms) по языкам; значения должны совпадать со словарём
 # сайта (data.people.* в attack-website/data/translations.json)
 PEOPLE_I18N = {
-    "Украинцы": {"ru": "Украинцы", "en": "Ukrainians", "uk": "Українці"},
-    "Нохчи (Чеченцы)": {"ru": "Нохчи (Чеченцы)", "en": "Nokhchi (Chechens)", "uk": "Нохчі (Чеченці)"},
+    "Украинцы": {"ru": "Украинцы", "cs": "Ukrajinci", "en": "Ukrainians", "pl": "Ukraińcy", "uk": "Українці"},
+    "Нохчи (Чеченцы)": {"ru": "Нохчи (Чеченцы)", "cs": "Nochčiové (Čečenci)", "en": "Nokhchi (Chechens)",
+                        "pl": "Nochczi (Czeczeni)", "uk": "Нохчі (Чеченці)"},
 }
 
 # Названия тактик по языкам (в техниках тактики записаны по-русски в колонке
@@ -117,7 +126,7 @@ def load_tactics_sheet():
         return None
 
 
-# --output <файл.json> меняет путь русского бандла (английский и украинский получают суффиксы -en/-uk).
+# --output <файл.json> меняет путь русского бандла (остальные языки получают суффиксы -en, -uk, -cs, -pl).
 OUTPUT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dist", "russia-colonialism.json")   # имена - как на сайте
 
 
@@ -337,8 +346,10 @@ USED_REFS = set()
 # архива и повторного экспорта такая сноска печатается маркером без ссылки, а не теряется.
 PENDING_NUMBERS = set()
 PENDING_LANG = "ru"
-PENDING_TEXT = {
+PENDING_TEXT = {   # языка нет в словаре - английский текст
+    "cs": "Zdroj č. {}. Karta archivu se připravuje.",
     "en": "Source No. {}. The archive card is being prepared.",
+    "pl": "Źródło nr {}. Karta archiwum jest w przygotowaniu.",
     "uk": "Джерело № {}. Картка архіву готується.",
     "ru": "Источник № {}. Карточка архива готовится.",
 }
@@ -365,7 +376,7 @@ def extract_refs(text, bib_dict, debug_ctx="", verbose=True):
             refs.append(ref_obj)
         elif re.fullmatch(r"\d+", f_clean):
             PENDING_NUMBERS.add(f_clean)
-            refs.append({"source_name": f_clean, "description": PENDING_TEXT[PENDING_LANG].format(f_clean)})
+            refs.append({"source_name": f_clean, "description": (PENDING_TEXT.get(PENDING_LANG) or PENDING_TEXT["en"]).format(f_clean)})
         else:
             print(f"[ОШИБКА МАППИНГА в {debug_ctx}] Цитаты '{f_clean}' НЕТ во вкладке 'Список материалов'!")
     return refs
@@ -381,15 +392,18 @@ def localize_card_url(url, lang):
 
     Трогаем только витрину archive.decolonial.ist; github-адреса и всё прочее
     возвращаем без изменений. Уже локализованный адрес (/uk/137) не задваиваем.
+    Языка нет на витрине архива (cs, pl) - карточка по-английски.
     """
     if not url or lang == "ru":
         return url
+    if lang not in ARCHIVE_LANGS:
+        lang = "en"
     p = urlsplit(url)
     if p.netloc.lower() != ARCHIVE_SITE_HOST:
         return url
     path = p.path or "/"
     first = path.strip("/").split("/", 1)[0]
-    if first in LANGS:
+    if first in ARCHIVE_LANGS:
         return url
     return urlunsplit((p.scheme, p.netloc, f"/{lang}{path if path.startswith('/') else '/' + path}", p.query, p.fragment))
 # «выходные данные» и «архивный шифр» в строку сноски не идут: они на карточке архива
@@ -1197,4 +1211,10 @@ if __name__ == "__main__":
         FIXED_NOW = args[args.index("--now") + 1]
     if "--keep-going" in args:
         KEEP_GOING = True
+    if "--langs" in args:
+        asked = [l.strip() for l in args[args.index("--langs") + 1].split(",") if l.strip()]
+        unknown = [l for l in asked if l not in kbformat.LANGS]
+        if unknown:
+            raise SystemExit(f"--langs: неизвестные языки {unknown}; в базе есть {list(kbformat.LANGS)}")
+        LANGS = [l for l in kbformat.LANGS if l in asked or l in LANGS]
     build_all()

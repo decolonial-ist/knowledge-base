@@ -8,8 +8,15 @@
      имя файла совпадает с полем id;
   2. ссылки существуют: тактики техник, родитель подтехники, кампания/техника/актор/инструмент
      процедуры, родитель кампании; список procedures кампании совпадает с файлами процедур;
-     campaign, technique, actor, tool процедуры - словари «номер: название», название равно name кампании,
-     техники, актора и инструмента;
+     campaign, technique, actor, tool процедуры, parent и tactics техники, associated_campaigns кампании -
+     словари «номер: название». Схема сверяется с копией файла, где ссылки и народ приведены к каноническому
+     виду (kbformat.canonical_refs), поэтому проходят и виды, которые procedure_names.py принимает на входе:
+     номер, список номеров, словарь «номер: названия по языкам». Ошибка - номер, которого нет в базе, и
+     название под номером, которое не совпадает ни с одним названием этой сущности ни на одном языке.
+     people кампании и процедуры - известный народ (регистр не важен), народ процедуры равен народу кампании;
+     Имена: в файле - английское (name: Filtration Camp System), остальные языки - в translations.json в корне
+     базы; у каждой сущности там есть русское имя, лишних ключей нет. Имя прежнего вида, словарь по языкам
+     в самом файле, проходит: после merge его переносит procedure_names.py --names;
   3. сноски: в трёх языках одной прозы - одинаковый набор; сноски дат кампании - номера. Номер, которого
      ещё нет в реестре архива (registry.json с archive.decolonial.ist или локальный файл через KB_REGISTRY),
      не ошибка, а строка в отчёте: карточка источника выходит на витрину после merge. Сноска не по номеру - ссылка, библиография словами или файл
@@ -32,7 +39,7 @@ except ImportError:  # pragma: no cover
 
 KINDS = ("tactics", "techniques", "actors", "tools", "campaigns", "procedures")
 FLAT = ("tactics", "techniques", "actors", "tools")
-LANGS = ("en", "uk", "ru")
+LANGS = kbformat.LANGS
 
 
 def load_registry_ids():
@@ -65,6 +72,42 @@ def _read(path):
         return _dates_to_str(kbformat.load_yaml(path))
     except Exception as e:  # YAML не разобрался - тоже ошибка формы
         return e
+
+
+def read_names(root, errors):
+    """translations.json с проверкой формы: {ключ: {язык: имя}} без английского."""
+    path = os.path.join(root, kbformat.NAMES_FILE)
+    if not os.path.isfile(path):
+        return {}
+    try:
+        names = kbformat.load_names(root)
+    except ValueError as e:
+        errors.append(f"{kbformat.NAMES_FILE}: не читается: {e}")
+        return {}
+    good = {}
+    for key, value in names.items():
+        if not isinstance(value, dict):
+            errors.append(f"{kbformat.NAMES_FILE}: {key}: нужен словарь «язык: имя»")
+            continue
+        for lang, text in value.items():
+            if lang == "en":
+                errors.append(f"{kbformat.NAMES_FILE}: {key}: английское имя пишется в файле сущности, в поле name")
+            elif lang not in kbformat.NAME_LANGS:
+                errors.append(f"{kbformat.NAMES_FILE}: {key}: неизвестный язык «{lang}»")
+            elif not isinstance(text, str) or not text.strip():
+                errors.append(f"{kbformat.NAMES_FILE}: {key}: пустое имя на языке {lang}")
+        good[key] = value
+    return good
+
+
+def is_partial(root):
+    """Часть файлов базы не выложена на диск (git sparse-checkout папки одной кампании)."""
+    import subprocess
+    try:
+        r = subprocess.run(["git", "ls-files", "-z", "*.yml"], capture_output=True, text=True, cwd=root)
+    except OSError:
+        return False
+    return any(p and not os.path.exists(os.path.join(root, p)) for p in r.stdout.split("\0"))
 
 
 def load_all(root, layout_errors):
@@ -109,6 +152,24 @@ def main(root):
     schema_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "schema")
     schemas = {k: json.load(open(os.path.join(schema_dir, f"{k}.json"), encoding="utf-8")) for k in KINDS}
     data, parent_of, campaign_of = load_all(root, errors)
+    names = read_names(root, errors)
+    used_names = set()   # ключи translations.json, на которые есть сущность или контрибьютор
+
+    def with_names(path, doc):
+        """Документ с именами на всех языках; заодно - проверка, что русское имя есть."""
+        full = kbformat.expand_names(doc, names)
+        if doc.get("name"):
+            used_names.add(str(doc.get("id")))
+            if isinstance(doc["name"], str) and re.search("[А-Яа-яЁёІіЇїЄєҐґ]", doc["name"]):
+                err(path, f"name: в файле стоит английское имя, остальные языки - в {kbformat.NAMES_FILE}")
+            if not full["name"].get("ru"):
+                err(path, f"нет русского имени: добавьте {doc.get('id')} в {kbformat.NAMES_FILE}")
+        people = doc.get("contributors") if isinstance(doc.get("contributors"), list) else []
+        for c, f in zip(people, full.get("contributors") or []):
+            used_names.add(str(kbformat.contributor_key(c)))
+            if not f.get("ru"):
+                err(path, f"contributors: нет русского написания имени «{f.get('en')}» в {kbformat.NAMES_FILE}")
+        return full
 
     # 1. форма
     by_id = {k: {} for k in KINDS}
@@ -118,13 +179,14 @@ def main(root):
             if isinstance(doc, Exception):
                 err(path, f"YAML не читается: {doc}")
                 continue
-            for e in sorted(validator.iter_errors(doc), key=lambda e: list(e.path)):
+            for e in sorted(validator.iter_errors(kbformat.canonical_refs(doc)), key=lambda e: list(e.path)):
                 where = "/".join(str(p) for p in e.path) or "<корень>"
                 err(path, f"схема: {where}: {e.message}")
             stem = os.path.splitext(os.path.basename(path))[0]
             if isinstance(doc, dict) and str(doc.get("id")) != stem:
                 err(path, f"имя файла «{stem}» не совпадает с id «{doc.get('id')}»")
             if isinstance(doc, dict):
+                files[path] = doc = with_names(path, doc)
                 by_id[kind][str(doc.get("id"))] = doc
 
     tactics, techniques, actors, tools = by_id["tactics"], by_id["techniques"], by_id["actors"], by_id["tools"]
@@ -156,41 +218,41 @@ def main(root):
         if len({tuple(v) for v in sets.values()}) > 1:
             err(path, f"разный набор сносок по языкам: { {l: len(v) for l, v in sets.items()} }")
 
-    def check_names(path, p, cid, camp, tech):
-        """campaign / technique / actor / tool процедуры - словари «номер: название», название - копия name
-        связанной сущности; чинит procedure_names.py."""
-        def name_of(src):
-            return {l: str(src["name"].get(l) or "") for l in LANGS}
-
-        hint = "python scripts/procedure_names.py"
-        if any(f in p for f in kbformat.LEGACY_NAME_FIELDS):
-            err(path, f"файл в прежнем виде (названия отдельными полями): {hint}")
+    def check_people(path, doc):
+        """people кампании и процедуры: номер известного народа в любом регистре."""
+        if not isinstance(doc, dict) or "people" not in doc:
             return
-        want = {}
-        if camp and isinstance(camp.get("name"), dict):
-            want["campaign"] = {cid: name_of(camp)}
-        if tech and isinstance(tech.get("name"), dict):
-            want["technique"] = {tech["id"]: name_of(tech)}
+        if kbformat.people_id(doc.get("people")) not in kbformat.PEOPLES:
+            allowed = ", ".join(kbformat.people_label(x) for x in kbformat.PEOPLES)
+            err(path, f"people: неизвестный народ «{doc.get('people')}»; допустимо: {allowed}")
+
+    hint = "python scripts/procedure_names.py"
+
+    def check_given(path, field, value, ident, entity):
+        """Название, написанное под номером, должно быть одним из названий этой сущности на любом языке.
+        Принимаются и устаревшие, но узнаваемые виды (русское название, словарь по языкам);
+        канонический вид ставит procedure_names.py."""
+        if not isinstance(entity, dict) or not isinstance(entity.get("name"), dict):
+            return
+        own = kbformat.all_names(entity["name"])
+        for g in kbformat.given_names(value, ident):
+            if g not in own:
+                err(path, f"{field}: под номером {ident} написано «{g}» - это не название {ident}: {hint}")
+
+    def check_names(path, p, cid, camp, tech):
+        """Названия под номерами в campaign / technique / actor / tool процедуры."""
+        check_given(path, "campaign", p.get("campaign"), cid, camp)
+        if tech:
+            check_given(path, "technique", p.get("technique"), str(tech.get("id")), tech)
         for field, known in (("actor", actors), ("tool", tools)):
-            ids = kbformat.as_list(p.get(field))
-            if ids and all(i in known for i in ids):
-                want[field] = {i: name_of(known[i]) for i in ids}
-        for field, value in want.items():
-            got = p.get(field)
-            if not isinstance(got, dict) or got != value or list(got) != list(value):
-                err(path, f"{field}: нужен словарь «номер: название», названия - как в файлах сущностей: {hint}")
+            for i in kbformat.as_list(p.get(field)):
+                check_given(path, field, p.get(field), i, known.get(i))
 
     def check_refs(path, doc, fields):
-        """Ссылки в файлах техник и кампаний (тактики, родитель, связанные кампании) - словари «номер: название»,
-        название - копия name сущности; чинит procedure_names.py."""
+        """Названия под номерами в ссылках техник и кампаний (тактики, родитель, связанные кампании)."""
         for field, known in fields:
-            ids = kbformat.as_list(doc.get(field))
-            if not ids or not all(i in known and isinstance(known[i].get("name"), dict) for i in ids):
-                continue
-            want = {i: {l: str(known[i]["name"].get(l) or "") for l in LANGS} for i in ids}
-            got = doc.get(field)
-            if not isinstance(got, dict) or got != want or list(got) != list(want):
-                err(path, f"{field}: нужен словарь «номер: название», названия - как в файлах сущностей: python scripts/procedure_names.py")
+            for i in kbformat.as_list(doc.get(field)):
+                check_given(path, field, doc.get(field), i, known.get(i))
 
     def check_cit_list(path, lst, field):
         for k in lst or []:
@@ -236,7 +298,8 @@ def main(root):
             err(path, f"id должен быть «{cid}.{tid}» (кампания.техника)")
         if p.get("campaign") is not None and kbformat.ref_id(p.get("campaign")) != cid:
             err(path, f"campaign должен быть {cid} - по папке, где лежит файл")
-        if cid in campaigns and campaigns[cid].get("people") != p.get("people"):
+        check_people(path, p)
+        if cid in campaigns and kbformat.people_id(campaigns[cid].get("people")) != kbformat.people_id(p.get("people")):
             err(path, f"народ процедуры не совпадает с народом кампании {cid}")
         check_names(path, p, cid, campaigns.get(cid), techniques.get(tid))
         check_prose(path, p.get("description"))
@@ -244,17 +307,19 @@ def main(root):
         if not isinstance(c, dict):
             continue
         check_refs(path, c, (("associated_campaigns", campaigns),))
+        check_people(path, c)
         for a in kbformat.as_list(c.get("associated_campaigns")):
             if a not in campaigns:
                 err(path, f"связанная кампания {a} не существует")
-        if parent_of.get(str(c.get("id"))) and campaigns[parent_of[str(c["id"])]].get("people") != c.get("people"):
+        if parent_of.get(str(c.get("id"))) and kbformat.people_id(campaigns[parent_of[str(c["id"])]].get("people")) != kbformat.people_id(c.get("people")):
             err(path, f"народ эпизода не совпадает с народом родителя {parent_of[str(c['id'])]}")
         check_cit_list(path, c.get("first_seen_citation"), "first_seen_citation")
         check_cit_list(path, c.get("last_seen_citation"), "last_seen_citation")
         check_prose(path, c.get("description"))
 
     # 4. unpublished/ - то, чего на сайте нет:
-    # та же раскладка, проверяется только форма (YAML, схема, имя файла = id); ссылки и сноски не требуются
+    # та же раскладка, проверяется только форма (YAML, схема, имя файла = id, народ, названия под номерами);
+    # существование ссылок и сноски не требуются
     unp_root = os.path.join(root, "unpublished")
     unp_counts = {}
     if os.path.isdir(unp_root):
@@ -272,22 +337,38 @@ def main(root):
                 if isinstance(doc, Exception):
                     err(path, f"YAML не читается: {doc}")
                     continue
-                for e in sorted(validator.iter_errors(doc), key=lambda e: list(e.path)):
+                for e in sorted(validator.iter_errors(kbformat.canonical_refs(doc)), key=lambda e: list(e.path)):
                     where = "/".join(str(p) for p in e.path) or "<корень>"
                     err(path, f"схема: {where}: {e.message}")
                 stem = os.path.splitext(os.path.basename(path))[0]
                 if isinstance(doc, dict) and str(doc.get("id")) != stem:
                     err(path, f"имя файла «{stem}» не совпадает с id «{doc.get('id')}»")
+                if isinstance(doc, dict):
+                    files[path] = doc = with_names(path, doc)
+                if kind in ("campaigns", "procedures"):
+                    check_people(path, doc)
                 if kind == "procedures" and isinstance(doc, dict):
                     cid = stem.split(".")[0]
                     unp_camp = next((c for c in unp_data["campaigns"].values() if isinstance(c, dict) and c.get("id") == cid), None)
                     check_names(path, doc, cid, unp_camp or campaigns.get(cid), techniques.get(kbformat.ref_id(doc.get("technique"))))
         unp_counts = {k: len(v) for k, v in unp_data.items() if v}
 
+    # 5. translations.json: ключ, за которым нет ни сущности, ни контрибьютора (в папке одной кампании не проверить)
+    if set(names) - used_names and not is_partial(root):
+        for key in sorted(set(names) - used_names):
+            errors.append(f"{kbformat.NAMES_FILE}: {key}: такой сущности или контрибьютора в базе нет")
+
     counts = {k: len(v) for k, v in data.items()}
     print("файлов:", counts, "| карточек в архиве:", len(materials))
     if unp_counts:
         print("unpublished/ (не на сайте, проверена только форма):", unp_counts)
+    # язык, перевод на который идёт: сколько названий и текстов уже переведено (не ошибка)
+    docs = [d for v in data.values() for d in v.values() if isinstance(d, dict)]
+    for lang in kbformat.DRAFT_LANGS:
+        done = {f: sum(1 for d in docs if isinstance(d.get(f), dict) and d[f].get("ru") and d[f].get(lang))
+                for f in ("name", "description")}
+        need = {f: sum(1 for d in docs if isinstance(d.get(f), dict) and d[f].get("ru")) for f in ("name", "description")}
+        print(f"перевод {lang}: названий {done['name']} из {need['name']}, текстов {done['description']} из {need['description']}")
     if no_card:
         numbers = sorted({k for _, k in no_card}, key=int)
         print(f"\nсносок на номера без карточки в архиве: {len(no_card)}, номеров: {len(numbers)} (не ошибка: карточка выходит после merge)")

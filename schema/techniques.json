@@ -44,142 +44,55 @@
       "pattern": "^\\d+\\.\\d+$"
     },
     "parent": {
-      "description": "Родитель подтехники: словарь «номер: название на трёх языках». Название - копия name из файла, на который указывает номер, ставит scripts/procedure_names.py; руками достаточно написать номер.",
-      "anyOf": [
-        {
-          "type": "object",
-          "minProperties": 1,
-          "additionalProperties": false,
-          "patternProperties": {
-            "^T\\d{4}$": {
-              "anyOf": [
-                {
-                  "type": "null"
-                },
-                {
-                  "type": "object",
-                  "additionalProperties": false,
-                  "required": [
-                    "en",
-                    "uk",
-                    "ru"
-                  ],
-                  "properties": {
-                    "en": {
-                      "type": "string"
-                    },
-                    "uk": {
-                      "type": "string"
-                    },
-                    "ru": {
-                      "type": "string"
-                    }
-                  }
-                }
-              ]
+      "description": "Родитель подтехники: словарь «номер: английское название». Название - поле name из файла, на который указывает номер (пока нет английского имени - русское), его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное. Это канонический вид. scripts/validate.py принимает и номер строкой, список номеров, словарь «номер: названия по языкам» и русское название, пока нет английского; scripts/procedure_names.py переписывает их в канонический вид.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "patternProperties": {
+        "^T\\d{4}$": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
             }
-          },
-          "maxProperties": 1
-        },
-        {
-          "type": "string",
-          "pattern": "^T\\d{4}$"
+          ]
         }
-      ]
+      },
+      "maxProperties": 1
     },
     "tactics": {
-      "description": "Тактики техники: словарь «номер: название на трёх языках». Название - копия name из файла, на который указывает номер, ставит scripts/procedure_names.py; руками достаточно написать номер.",
-      "anyOf": [
-        {
-          "type": "object",
-          "minProperties": 1,
-          "additionalProperties": false,
-          "patternProperties": {
-            "^TA\\d{4}$": {
-              "anyOf": [
-                {
-                  "type": "null"
-                },
-                {
-                  "type": "object",
-                  "additionalProperties": false,
-                  "required": [
-                    "en",
-                    "uk",
-                    "ru"
-                  ],
-                  "properties": {
-                    "en": {
-                      "type": "string"
-                    },
-                    "uk": {
-                      "type": "string"
-                    },
-                    "ru": {
-                      "type": "string"
-                    }
-                  }
-                }
-              ]
-            }
-          }
-        },
-        {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "pattern": "^TA\\d{4}$"
-          }
-        }
-      ]
-    },
-    "name": {
+      "description": "Тактики техники: словарь «номер: английское название». Название - поле name из файла, на который указывает номер (пока нет английского имени - русское), его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное. Это канонический вид. scripts/validate.py принимает и номер строкой, список номеров, словарь «номер: названия по языкам» и русское название, пока нет английского; scripts/procedure_names.py переписывает их в канонический вид.",
       "type": "object",
+      "minProperties": 1,
       "additionalProperties": false,
-      "required": [
-        "en",
-        "uk",
-        "ru"
-      ],
-      "properties": {
-        "en": {
-          "type": "string",
-          "minLength": 0
-        },
-        "uk": {
-          "type": "string",
-          "minLength": 0
-        },
-        "ru": {
-          "type": "string",
-          "minLength": 1
+      "patternProperties": {
+        "^TA\\d{4}$": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            }
+          ]
         }
       }
     },
+    "name": {
+      "description": "Имя по-английски. Остальные языки - в translations.json в корне базы, ключ - номер сущности. scripts/validate.py принимает и словарь по языкам, пока сущность готовится; после merge scripts/procedure_names.py --names приводит его к этому виду.",
+      "type": "string",
+      "minLength": 1
+    },
     "contributors": {
+      "description": "Имена контрибьюторов по-английски. Остальные языки - в translations.json, ключ - английское имя.",
       "type": "array",
       "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "en",
-          "uk",
-          "ru"
-        ],
-        "properties": {
-          "en": {
-            "type": "string",
-            "minLength": 0
-          },
-          "uk": {
-            "type": "string",
-            "minLength": 0
-          },
-          "ru": {
-            "type": "string",
-            "minLength": 1
-          }
-        }
+        "type": "string",
+        "minLength": 1
       }
     },
     "description": {
@@ -191,7 +104,15 @@
         "ru"
       ],
       "properties": {
+        "cs": {
+          "type": "string",
+          "minLength": 0
+        },
         "en": {
+          "type": "string",
+          "minLength": 0
+        },
+        "pl": {
           "type": "string",
           "minLength": 0
         },

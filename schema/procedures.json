@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Процедура",
-  "description": "Файл campaigns/C1193/C1193.T0023.yml: процедура кампании C1193 на технике T0023; имя файла = id = кампания.техника (адрес страницы сайта). Поля campaign, technique, actor, tool - словари «номер: название»: человек видит, о чём текст, не открывая другие файлы; источник правды для названий - файлы кампании, техники, актора и инструмента.",
+  "description": "Файл campaigns/C1193/C1193.T0023.yml: процедура кампании C1193 на технике T0023; имя файла = id = кампания.техника (адрес страницы сайта). Поля campaign, technique, actor, tool - словари «номер: английское название»: человек видит, о чём текст, не открывая другие файлы; источник правды для названий - файлы кампании, техники, актора и инструмента.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -26,48 +26,24 @@
       "pattern": "^C\\d{4}\\.T\\d{4}(\\.\\d{3})?$"
     },
     "campaign": {
-      "description": "Кампания процедуры: словарь «номер: название на трёх языках». Название - копия name из файла, на который указывает номер, его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное.",
-      "anyOf": [
-        {
-          "type": "object",
-          "minProperties": 1,
-          "additionalProperties": false,
-          "patternProperties": {
-            "^C\\d{4}$": {
-              "anyOf": [
-                {
-                  "type": "null"
-                },
-                {
-                  "type": "object",
-                  "additionalProperties": false,
-                  "required": [
-                    "en",
-                    "uk",
-                    "ru"
-                  ],
-                  "properties": {
-                    "en": {
-                      "type": "string"
-                    },
-                    "uk": {
-                      "type": "string"
-                    },
-                    "ru": {
-                      "type": "string"
-                    }
-                  }
-                }
-              ]
+      "description": "Кампания процедуры: словарь «номер: английское название». Название - поле name из файла, на который указывает номер (пока нет английского имени - русское), его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное. Это канонический вид. scripts/validate.py принимает и номер строкой, список номеров, словарь «номер: названия по языкам» и русское название, пока нет английского; scripts/procedure_names.py переписывает их в канонический вид.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "patternProperties": {
+        "^C\\d{4}$": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
             }
-          },
-          "maxProperties": 1
-        },
-        {
-          "type": "string",
-          "pattern": "^C\\d{4}$"
+          ]
         }
-      ]
+      },
+      "maxProperties": 1
     },
     "created": {
       "type": [
@@ -90,58 +66,32 @@
       "pattern": "^\\d+\\.\\d+$"
     },
     "technique": {
-      "description": "Техника процедуры: словарь «номер: название на трёх языках». Название - копия name из файла, на который указывает номер, его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное.",
-      "anyOf": [
-        {
-          "type": "object",
-          "minProperties": 1,
-          "additionalProperties": false,
-          "patternProperties": {
-            "^T\\d{4}(\\.\\d{3})?$": {
-              "anyOf": [
-                {
-                  "type": "null"
-                },
-                {
-                  "type": "object",
-                  "additionalProperties": false,
-                  "required": [
-                    "en",
-                    "uk",
-                    "ru"
-                  ],
-                  "properties": {
-                    "en": {
-                      "type": "string"
-                    },
-                    "uk": {
-                      "type": "string"
-                    },
-                    "ru": {
-                      "type": "string"
-                    }
-                  }
-                }
-              ]
+      "description": "Техника процедуры: словарь «номер: английское название». Название - поле name из файла, на который указывает номер (пока нет английского имени - русское), его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное. Это канонический вид. scripts/validate.py принимает и номер строкой, список номеров, словарь «номер: названия по языкам» и русское название, пока нет английского; scripts/procedure_names.py переписывает их в канонический вид.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "patternProperties": {
+        "^T\\d{4}(\\.\\d{3})?$": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "minLength": 1
             }
-          },
-          "maxProperties": 1
-        },
-        {
-          "type": "string",
-          "pattern": "^T\\d{4}(\\.\\d{3})?$"
+          ]
         }
-      ]
+      },
+      "maxProperties": 1
     },
     "people": {
       "type": "string",
-      "enum": [
-        "nokhchi",
-        "ukrainians"
-      ]
+      "minLength": 1,
+      "description": "Народ: Nokhchi или Ukrainians. Регистр не важен, допустимые имена проверяет scripts/validate.py; scripts/procedure_names.py пишет имя с прописной."
     },
     "actor": {
-      "description": "Акторы процедуры, один или несколько; null - актора нет: словарь «номер: название на трёх языках». Название - копия name из файла, на который указывает номер, его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное.",
+      "description": "Акторы процедуры, один или несколько; null - актора нет: словарь «номер: английское название», по строке на актора. Название - поле name из файла, на который указывает номер (пока нет английского имени - русское), его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное. Это канонический вид. scripts/validate.py принимает и номер строкой, список номеров, словарь «номер: названия по языкам» и русское название, пока нет английского; scripts/procedure_names.py переписывает их в канонический вид.",
       "anyOf": [
         {
           "type": "null"
@@ -157,46 +107,17 @@
                   "type": "null"
                 },
                 {
-                  "type": "object",
-                  "additionalProperties": false,
-                  "required": [
-                    "en",
-                    "uk",
-                    "ru"
-                  ],
-                  "properties": {
-                    "en": {
-                      "type": "string"
-                    },
-                    "uk": {
-                      "type": "string"
-                    },
-                    "ru": {
-                      "type": "string"
-                    }
-                  }
+                  "type": "string",
+                  "minLength": 1
                 }
               ]
             }
-          }
-        },
-        {
-          "type": "string",
-          "pattern": "^G\\d{4}$"
-        },
-        {
-          "type": "array",
-          "minItems": 1,
-          "uniqueItems": true,
-          "items": {
-            "type": "string",
-            "pattern": "^G\\d{4}$"
           }
         }
       ]
     },
     "tool": {
-      "description": "Инструменты процедуры, один или несколько; null - инструмента нет: словарь «номер: название на трёх языках». Название - копия name из файла, на который указывает номер, его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное.",
+      "description": "Инструменты процедуры, один или несколько; null - инструмента нет: словарь «номер: английское название», по строке на инструмент. Название - поле name из файла, на который указывает номер (пока нет английского имени - русское), его ставит scripts/procedure_names.py; руками достаточно написать номер, скрипт допишет остальное. Это канонический вид. scripts/validate.py принимает и номер строкой, список номеров, словарь «номер: названия по языкам» и русское название, пока нет английского; scripts/procedure_names.py переписывает их в канонический вид.",
       "anyOf": [
         {
           "type": "null"
@@ -212,68 +133,21 @@
                   "type": "null"
                 },
                 {
-                  "type": "object",
-                  "additionalProperties": false,
-                  "required": [
-                    "en",
-                    "uk",
-                    "ru"
-                  ],
-                  "properties": {
-                    "en": {
-                      "type": "string"
-                    },
-                    "uk": {
-                      "type": "string"
-                    },
-                    "ru": {
-                      "type": "string"
-                    }
-                  }
+                  "type": "string",
+                  "minLength": 1
                 }
               ]
             }
-          }
-        },
-        {
-          "type": "string",
-          "pattern": "^S\\d{4}$"
-        },
-        {
-          "type": "array",
-          "minItems": 1,
-          "uniqueItems": true,
-          "items": {
-            "type": "string",
-            "pattern": "^S\\d{4}$"
           }
         }
       ]
     },
     "contributors": {
+      "description": "Имена контрибьюторов по-английски. Остальные языки - в translations.json, ключ - английское имя.",
       "type": "array",
       "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "en",
-          "uk",
-          "ru"
-        ],
-        "properties": {
-          "en": {
-            "type": "string",
-            "minLength": 0
-          },
-          "uk": {
-            "type": "string",
-            "minLength": 0
-          },
-          "ru": {
-            "type": "string",
-            "minLength": 1
-          }
-        }
+        "type": "string",
+        "minLength": 1
       }
     },
     "description": {
@@ -285,7 +159,15 @@
         "ru"
       ],
       "properties": {
+        "cs": {
+          "type": "string",
+          "minLength": 0
+        },
         "en": {
+          "type": "string",
+          "minLength": 0
+        },
+        "pl": {
           "type": "string",
           "minLength": 0
         },

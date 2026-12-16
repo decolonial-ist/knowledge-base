@@ -17,7 +17,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kbformat  # noqa: E402
 
-LANGS = ("en", "uk", "ru")
+LANGS = kbformat.LANGS
 PEOPLE_BY_SHEET = {"Кампании Нохчи": "nokhchi", "Процедуры Нохчи": "nokhchi",
                    "Кампании Украина": "ukrainians", "Процедуры Украина": "ukrainians"}
 
@@ -75,11 +75,12 @@ class KnowledgeBase:
     def __init__(self, root, registry=None):
         self.root = root
         self.cache = {}
+        self.names = kbformat.load_names(root)   # имена на языках, кроме английского: translations.json
         self.materials = load_registry(registry)
         self.cit_key = {mid: f"{m['title']} {m.get('year') or ''}".strip() for mid, m in self.materials.items()}
         self.tactics = {t["id"]: t for t in self._load("tactics")}
         self.techniques = {t["id"]: t for t in self._load("techniques")}
-        for t in self.techniques.values():   # в файле - словари «номер: название»
+        for t in self.techniques.values():   # в файле - словари «номер: название», здесь - номера
             t["tactics"] = kbformat.as_list(t.get("tactics"))
             t["parent"] = kbformat.ref_id(t.get("parent"))
         self.actors = {a["id"]: a for a in self._load("actors")}
@@ -87,20 +88,26 @@ class KnowledgeBase:
         self.campaigns, self.procedures = {}, []
         self._walk_campaigns(os.path.join(root, "campaigns"), None)
 
+    def _read(self, path):
+        """Файл сущности; name и contributors - сразу на всех языках."""
+        return kbformat.expand_names(kbformat.load_yaml(path), self.names)
+
     def _walk_campaigns(self, d, parent):
         """campaigns/C1193/C1193.yml - кампания, C1193.T*.yml рядом - её процедуры, C*/ внутри - эпизоды."""
         for name in sorted(os.listdir(d)):
             path = os.path.join(d, name)
             if os.path.isdir(path) and re.fullmatch(r"C\d{4}", name):
-                c = kbformat.load_yaml(os.path.join(path, f"{name}.yml"))
+                c = self._read(os.path.join(path, f"{name}.yml"))
                 c["parent"] = parent
+                c["people"] = kbformat.people_id(c.get("people"))   # в файле - «Nokhchi», в таблицах - номер «nokhchi»
                 c["associated_campaigns"] = kbformat.as_list(c.get("associated_campaigns"))
                 c["file"] = os.path.relpath(os.path.join(path, f"{name}.yml"), self.root)
                 self.campaigns[name] = c
                 for f in sorted(os.listdir(path)):
                     if re.fullmatch(rf"{name}\.T\d{{4}}(\.\d{{3}})?\.yml", f):
-                        p = kbformat.load_yaml(os.path.join(path, f))
+                        p = self._read(os.path.join(path, f))
                         p["campaign"] = name
+                        p["people"] = kbformat.people_id(p.get("people"))
                         p["technique"] = kbformat.ref_id(p.get("technique"))   # в файле - словарь «номер: название»
                         p["file"] = os.path.relpath(os.path.join(path, f), self.root)
                         self.procedures.append(p)
@@ -108,7 +115,7 @@ class KnowledgeBase:
 
     def _load(self, sub):
         if sub not in self.cache:
-            self.cache[sub] = [kbformat.load_yaml(p) for p in sorted(glob.glob(os.path.join(self.root, sub, "*.yml")))]
+            self.cache[sub] = [self._read(p) for p in sorted(glob.glob(os.path.join(self.root, sub, "*.yml")))]
         return self.cache[sub]
 
     # ---- обратные преобразования
@@ -170,7 +177,6 @@ class KnowledgeBase:
                      **{f"contributors ({l})": self.contribs(a.get("contributors"), l) for l in LANGS},
                      "created": self.date(a.get("created")), "last modified": self.date(a.get("modified")),
                      "domain": "russia-colonialism", "version": a.get("version") or "1.0",
-                     "associated groups": ", ".join(a.get("associated_groups") or []),
                      "file": f"actors/{a['id']}.yml"}
                     for a in self.actors.values()]
         if sheet == "Инструменты | Tools":
@@ -244,6 +250,10 @@ class KnowledgeBase:
         kind = "campaigns" if sheet.startswith("Кампании") else "procedures" if sheet.startswith("Процедуры") else sheet
         # «file» - колонка только файловой базы: путь файла сущности для кнопки «Предложить правку»
         header = HEADERS[kind] + (["file"] if kind != "Список материалов" else [])
+        # колонки языков, которых нет в перечне листа (cs, pl): «name (cs)» - сразу за «name (uk)»
+        extra = [l for l in LANGS if l not in ("ru", "en", "uk")]
+        header = [x for h in header
+                  for x in ([h] + ([f"{h[:-5]} ({l})" for l in extra] if h.endswith(" (uk)") else []))]
         if kind == "procedures":
             # номер процедуры «кампания.техника» и версия её файла - экспортёр ставит их на связи
             header = header + ["procedure ID", "version"]
