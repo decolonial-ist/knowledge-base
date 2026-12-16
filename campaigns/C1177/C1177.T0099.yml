@@ -1,31 +1,26 @@
 type: procedure
 id: C1177.T0099
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Aby dostalo imáma Nažmuddina Gocinského, který se ukrýval v horách Čečenska, odvedlo OGPU (politická policie, předchůdkyně dnešní FSB) z vesnic starce a drželo je jako rukojmí pod hrozbou zničení vesnic dělostřelectvem.
+    Jeden z organizátorů operace, tajemník Severokavkazského krajského výboru strany Mikojan, to popsal sám: „aby ho chytili, pozvali si čekisté z vesnic, kde se mohl skrývat, starce, prohlásili je za rukojmí a varovali je, že pokud neřeknou, kde Gocinskij je, zničí vesnice dělostřelectvem a je zatknou a postaví před soud. Celý den a noc starce přemlouvali, ale všechno bylo bezvýsledné. Tehdy do toho okresu poslali letadlo. Letadla se strašně báli. Teprve poté, co na vesnici vypálili několik granátů, aby obyvatelé bez zničení domů pocítili jeho sílu, řekli starci, ve které soutěsce se Gocinskij skrývá“(Citation: 483).
+    Slovo „rukojmí“ je i v dokumentech samotné operace: 4. září 1925 náčelník Čečenského oblastního oddělení OGPU Mironov hlásil: „Hlásím, obyvatelstvo vydává Nažmudina. Právě vedu jednání se zástupci. Věc se vede přes rukojmí, které jsem propustil... Ať se v 15 hodin objeví aeroplány, ale ať neútočí. Pro efekt ať jich přiletí tak 6—7“(Citation: 480).
+    U Šarojského okresu je počet rukojmí znám z dokumentů vojenského archivu: historik A. J. Laškov píše, že „velení vojenského uskupení požadovalo od obyvatelstva Šarojského okresu, aby vydalo známého banditu Gocinského. Přitom bylo 40 lidí z řad vážených starců vzato jako rukojmí. Požadavek na vydání Gocinského však ve stanovené lhůtě splněn nebyl, a proto vojska sáhla k zesíleným represím. Za dva dny na okres svrhli 22 pudů bomb [asi 360 kilogramů - jako 22 min dnešního 120mm minometu]“(Citation: 477).
+    Přeživší společník Gocinského uvádí jiné číslo a dodává to, co v sovětských papírech není: ze zničeného aulu Chakmedy „bylo vzato 105 rukojmí“ a rukojmím hrozilo zastřelení - v jeho vyprávění stojí: „o zastřelení rukojmí v případě odporu psali ve svých proklamacích bolševici“(Citation: 484).
+    V instrukci o odzbrojení ze 4. srpna 1925, kterou schválilo vedení operace, slovo „rukojmí“ není - dovoluje jen zatýkání „vlivných osob aulu“ jako krajní opatření: braní rukojmí šlo nad rámec napsaného a jeho stopy zůstaly v hlášeních vykonavatelů a v pamětech organizátora.
   en: |-
     To get at imam Nazhmuddin Gotsinsky, who was sheltering in the mountains of Chechnya, the OGPU (the political police, a predecessor of today's FSB) took old men from the villages and held them hostage under the threat of destroying the villages with artillery.
     Mikoyan, secretary of the North Caucasus krai committee of the party and one of the operation's organizers, described it himself: "to catch him, the Chekists invited to their quarters old men from the villages where he might be hiding and, declaring them hostages, warned them that if they did not say where Gotsinsky was, they would destroy the villages with artillery, and would arrest them and put them on trial. For a whole day they tried to persuade the old men, but all was without result. Then an aeroplane was sent to that district. They were terribly afraid of the aeroplane. Only after several shells had been fired at the village so that, without destruction of the houses, the inhabitants should feel its power, did the old men say in which gorge Gotsinsky was hiding"(Citation: 483).
@@ -34,6 +29,13 @@ description:
     Lashkov writes that "the command of the military grouping demanded of the population of the Sharoy district the surrender of the well-known bandit Gotsinsky. In doing so, 40 men from among the honored elders were taken hostage. However, the demand to surrender Gotsinsky was not satisfied within the appointed time, and therefore the troops resorted to intensified repressions. In two days 22 puds of bombs [about 360 kilograms - like 22 rounds of a modern 120 mm mortar] were dropped on the district"(Citation: 477).
     The surviving companion of Gotsinsky names a different number and adds what is not in the Soviet papers: from the destroyed aul of Khakmedy "105 hostages were taken", and the hostages were threatened with shooting - his account says: "the Bolsheviks wrote of the shooting of the hostages in the event of resistance in their proclamations"(Citation: 484).
     The word "hostages" is not in the disarmament instruction of 4 August 1925, approved by the operation's commanders, - it allows only arrests of "influential persons of the aul" as an extreme measure: the hostage-taking was done over and above what was written, and its traces remained in the dispatches of the executors and the memoirs of an organizer.
+  pl: |-
+    Żeby dostać w swoje ręce imama Nażmuddina Gocinskiego, który ukrywał się w górach Czeczenii, OGPU (policja polityczna, poprzedniczka dzisiejszej FSB) zabrało ze wsi starców i trzymało ich jako zakładników pod groźbą zniszczenia wsi artylerią.
+    Jeden z organizatorów operacji, sekretarz Północnokaukaskiego Komitetu Krajowego partii Mikojan, opisał to sam: „żeby go złapać, czekiści zaprosili do siebie starców ze wsi, w których mógł się ukrywać, i ogłosiwszy ich zakładnikami, uprzedzili, że jeśli nie powiedzą, gdzie jest Gocinski, to zniszczą wsie artylerią, a ich aresztują i oddadzą pod sąd. Całą dobę namawiano starców, ale wszystko na próżno. Wtedy w ten rejon przysłano samolot. Strasznie bali się samolotu. Dopiero po tym, jak na wieś wystrzelono kilka pocisków, żeby mieszkańcy bez burzenia domów poczuli jego siłę, starcy powiedzieli, w którym wąwozie ukrywa się Gocinski”(Citation: 483).
+    Słowo „zakładnicy” jest też w dokumentach samej operacji: 4 września 1925 roku naczelnik czeczeńskiego obwodowego wydziału OGPU Mironow meldował: „Melduję, ludność wydaje Nażmudina. Teraz prowadzę rozmowy z przedstawicielami. Sprawa jest prowadzona przez wypuszczonych przeze mnie zakładników... Niech o godzinie 15 pojawią się aeroplany, ale niech nie uderzają. Dla efektu niech przyleci ze 6—7 sztuk”(Citation: 480).
+    Dla rejonu szarojskiego liczba zakładników jest znana z dokumentów archiwum wojskowego: historyk A. J. Łaszkow pisze, że „dowództwo zgrupowania wojskowego zażądało od ludności rejonu szarojskiego wydania znanego bandyty Gocinskiego. Przy tym 40 osób spośród czcigodnych starców wzięto jako zakładników. Jednak żądania wydania Gocinskiego nie spełniono w wyznaczonym terminie, dlatego wojska sięgnęły po wzmożone represje. W ciągu dwóch dni na rejon zrzucono 22 pudy bomb [około 360 kilogramów - tyle, co 22 pociski współczesnego moździerza 120 mm]”(Citation: 477).
+    Ocalały towarzysz Gocinskiego podaje inną liczbę i dodaje to, czego nie ma w sowieckich papierach: ze zburzonego aułu Chakmedy „wzięto 105 zakładników”, a zakładnikom groziło rozstrzelanie - w jego relacji napisano: „o rozstrzelaniu zakładników w razie oporu pisali w swoich proklamacjach bolszewicy”(Citation: 484).
+    W instrukcji o rozbrojeniu z 4 sierpnia 1925 roku, zatwierdzonej przez kierujących operacją, słowa „zakładnicy” nie ma - pozwala ona tylko na aresztowania „wpływowych osób aułu” jako środek ostateczny: zakładników brano ponad to, co zapisano, a ślady tego zostały w meldunkach wykonawców i we wspomnieniach organizatora.
   uk: |-
     Щоб отримати імама Нажмуддіна Гоцинського, який переховувався в горах Чечні, ОГПУ (політична поліція, попередниця сучасної ФСБ) забрало із сіл старих і тримало їх заручниками під загрозою знищення сіл артилерією.
     Один з організаторів операції, секретар Північно-Кавказького крайкому партії Мікоян, описав це сам: «щоб зловити його, чекісти запросили до себе із сіл, де він міг переховуватися, старих і, оголосивши їх заручниками, попередили, що якщо вони не скажуть, де перебуває Гоцинський, то зруйнують села артилерією, а їх заарештують і віддадуть під суд. Цілу добу вмовляли старих, але все було безрезультатно. Тоді в цей район прислали літак. Вони страшенно боялися літака. Тільки після того, як по селу випустили кілька снарядів з тим, щоб без руйнування будинків жителі відчули його силу, старі сказали, в якій ущелині переховується Гоцинський»(Citation: 483).

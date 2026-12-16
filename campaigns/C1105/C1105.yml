@@ -3,20 +3,27 @@ id: C1105
 created: 2026-06-14
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1567-01-01
 last_seen: 1567-12-31
 contributors: []
-name:
-  en: Establishment of the First Foothold on the Sunzha River (1567)
-  uk: Закладення першого плацдарму на річці Сунжа (1567)
-  ru: Закладка первого плацдарма на реке Сунжа (1567)
+name: Establishment of the First Foothold on the Sunzha River (1567)
 description:
+  cs: |-
+    Pravidelná armáda Moskevského carství postavila s podporou pravidelných vojsk první vojenskou základnu na území Nochčiů.
+    Jak píše historička J. N. Kuševová, „na žádost Temrjuka, kterou v prosinci 1566 předal v Moskvě jeho syn Matlov nebo Mazlov, aby bylo postaveno město ‚na řece Těreku u ústí řeky Sjujunči‘ ‚na ochranu před jeho nepřáteli‘, byli na jaře 1567 z Moskvy vysláni vojevodové pro stavbu města - kníže A. S. Babičev a P. Protasjev ‚s mnoha lidmi a také s dělostřeleckou výzbrojí, děly a hákovnicemi‘“(Citation: 83).
+    Historici A. S. Kulikov a V. A. Runov doplňují, že vojevodové byli vysláni „s palnými zbraněmi a mnoha lidmi“(Citation: 65).
+    Historička J. N. Kuševová konstatuje, že základna na území Nochčiů byla postavena: „Ruské město... bylo téhož roku postaveno“(Citation: 83).
   en: |-
     The Regular Army of the Tsardom of Muscovy built the first military base on the lands of the Nokhchi with the support of regular troops.
     As historian E. N. Kusheva writes, "at the request of Temriuk, conveyed in Moscow in December 1566 by his son Matlov or Mazlov, to build a town 'on the Terek River at the mouth of the Siuiunchi River' 'for protection from his enemies,' in the spring of 1567 voevodas were sent from Moscow for the town-building work — Prince A. S. Babichev and P. Protasyev 'with many men, as well as ordnance, cannons, and arquebuses'"(Citation: 83).
     Historians A. S. Kulikov and V. A. Runov add that the voevodas were sent "with firearms and many men"(Citation: 65).
     Historian E. N. Kusheva states the fact that the base was built on the lands of the Nokhchi: "The Russian town... was built that same year"(Citation: 83).
+  pl: |-
+    Armia regularna Carstwa Moskiewskiego zbudowała pierwszą bazę wojskową na ziemiach Nochczi przy wsparciu wojsk regularnych.
+    Jak pisze historyczka J. N. Kuszewa, „na prośbę Temriuka, przekazaną w Moskwie w grudniu 1566 r. przez jego syna Matłowa lub Mazłowa, by postawić gród «nad rzeką Terek u ujścia rzeki Sujunczi» «dla ochrony przed jego wrogami», wiosną 1567 r. z Moskwy wysłano wojewodów do budowy grodu - kniazia A. S. Babiczewa i P. Protasjewa «z wieloma ludźmi, a do tego z artylerią, armatami i rusznicami»”(Citation: 83).
+    Historycy A. S. Kulikow i W. A. Runow dodają, że wojewodów wysłano „z bronią palną i wieloma ludźmi”(Citation: 65).
+    Historyczka J. N. Kuszewa stwierdza, że bazę na ziemiach Nochczi zbudowano: „Rosyjski gród... postawiono w tym samym roku”(Citation: 83).
   uk: |-
     Регулярна армія Московського царства звела першу військову базу на землях Нохчі за підтримки регулярних військ.
     Як пише історик Е. Н. Кушева, «на прохання Темрюка, передане в Москві в грудні 1566 р. його сином Матловим або Мазловим, поставити місто «на Терке реке усть Сююнчи реки» «для брежениа от недругов его», навесні 1567 р. з Москви були послані воєводи для городової справи — князь А. С. Бабичев і П. Протасьєв «со многими людьми, да и наряд, пушки и пищали»»(Citation: 83).

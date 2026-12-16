@@ -1,36 +1,34 @@
 type: procedure
 id: C1156.T0077
 campaign:
-  C1156:
-    en: 'Covert reconnaissance of Chechnya by Rosen''s topographers and the devastation of Zandak by Pullo''s detachment: capture of 31 inhabitants and seizure of livestock (1835-1836)'
-    uk: 'Таємна розвідка Чечні топографами Розена та розорення Зандака загоном Пулло: полон 31 жителя і викрадення худоби (1835-1836)'
-    ru: 'Тайная разведка Чечни топографами Розена и разорение Зандака отрядом Пулло: пленение 31 жителя и угон скота (1835-1836)'
+  C1156: 'Covert reconnaissance of Chechnya by Rosen''s topographers and the devastation of Zandak by Pullo''s detachment: capture of 31 inhabitants and seizure of livestock (1835-1836)'
 created: 2026-07-03
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1835-1836 plukovník Pullo, velitel Sunženské opevněné linie, vedl systematické výpravy proti čečenským vesnicím, které podporovaly imáma Tašu-Chadžiho.
+    Imperiální přehled válečných operací přiznává: pokusy Tašu-Chadžiho „byly včas mařeny výpravami velitele Sunženské linie plk. Pulla, které obyvatelům přinášely úplné zpustošení“(Citation: 105).
+    23. srpna 1836 Pullo skrytým nočním pochodem přivedl oddíl k aulu Zandak na řece Jaman-su.
+    Velitel sboru Rozen hlásil ministru války o cíli: „aby otřásl vlivem Tašev-Chadžiho, zkrotil vření mezi Čečenci a nahnal jim strach, rozhodl se podniknout pochod k potrestání obyvatel vesnice Zandak“(Citation: 105).
   en: |-
     In 1835–1836, Colonel Pullo, chief of the Sunzha fortified line, conducted systematic expeditions against Chechen villages that supported Imam Tashu-Hajji.
     The imperial review of military operations acknowledges: Tashu-Hajji’s attempts “were preempted in good time by the expeditions of the chief of the Sunzha line, Col. Pullo, which inflicted utter ruin on the residents”(Citation: 105).
     On August 23, 1836, Pullo led a detachment by a covert night march to the aul of Zandak on the Yaman-su River.
     Corps commander Rosen reported to the Minister of War on the objective: “in order to shake the influence of Tashev-Hajji and to quell the unrest among the Chechens and instill fear in them, I resolved to undertake movements to punish the residents of the village of Zandak”(Citation: 105).
+  pl: |-
+    W latach 1835-1836 pułkownik Pułło, dowódca umocnionej Linii Sunżeńskiej, prowadził systematyczne ekspedycje przeciw czeczeńskim wsiom, które wspierały imama Taszu-Hadżi.
+    Imperialny przegląd działań wojennych przyznaje: próbom Taszu-Hadżi „w porę zapobiegały ekspedycje dowódcy Linii Sunżeńskiej pułkownika Pułły, które niosły mieszkańcom całkowite spustoszenie”(Citation: 105).
+    23 sierpnia 1836 roku Pułło skrytym nocnym marszem doprowadził oddział pod auł Zandak nad rzeką Jaman-su.
+    Dowódca korpusu Rosen donosił ministrowi wojny o celu: „żeby zachwiać wpływem Taszew-Hadżi, poskromić wzburzenie wśród Czeczenów i napędzić im strachu, postanowił podjąć działania, by ukarać mieszkańców wsi Zandak”(Citation: 105).
   uk: |-
     У 1835–1836 роках полковник Пулло, начальник Сунженської укріпленої лінії, вів систематичні експедиції проти чеченських селищ, які підтримували імама Ташу-Хаджі.
     Імперський огляд воєнних дій визнає: спроби Ташу-Хаджі «своєчасно попереджалися експедиціями начальника Сунженської лінії полк. Пулло, що завдавали жителям цілковитого розорення»(Citation: 105).

@@ -1,35 +1,31 @@
 type: procedure
 id: C1021.T0127
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0127:
-    en: Deportation
-    uk: Депортація
-    ru: Депортация
-people: nokhchi
+  T0127: Deportation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria vyháněla obyvatelstvo zničených vesnic z jeho půdy, která přecházela do rukou dobyvatele.
+    Historik D. A. Chožajev zaznamenává, že obyvatelé osmi vesnic u Grozné byli „vyhnáni z půdy“(Citation: 95).
+    Imperiální generál Jermolov psal císaři Alexandru I., že pokud se obyvatelstvo odmítne podřídit, nabídnou mu „odejít a připojit se k ostatním loupežníkům“, a pak „veškerá půda zůstane k naší dispozici“(Citation: 95).
   en: |-
     The Regular Army of the Russian Empire drove the population of the destroyed villages off their lands, which passed into the conqueror’s possession.
     Historian D. A. Khozhayev records that the inhabitants of the eight villages near Groznaya were “driven off the lands”(Citation: 95).
     Imperial general Yermolov wrote to Emperor Alexander I that if the population refused to submit, they would be offered “to withdraw and join the other brigands,” and then “all the lands will remain at our disposal”(Citation: 95).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego wypędzała ludność zniszczonych wsi z jej ziem, które przechodziły w ręce zdobywcy.
+    Historyk D. A. Chożajew odnotowuje, że mieszkańcy ośmiu wsi pod twierdzą Groznaja zostali „wypędzeni z ziem”(Citation: 95).
+    Imperialny generał Jermołow pisał do cesarza Aleksandra I, że jeśli ludność odmówi podporządkowania się, zaproponuje się jej „oddalić się i przyłączyć do pozostałych rozbójników”, a wtedy „wszystkie ziemie pozostaną do naszej dyspozycji”(Citation: 95).
   uk: |-
     Регулярна армія Російської імперії зганяла населення знищених селищ з його земель, які переходили в розпорядження завойовника.
     Історик Д. А. Хожаєв фіксує, що мешканців восьми селищ під Грозною було «зігнано з земель»(Citation: 95).

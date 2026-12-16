@@ -1,36 +1,34 @@
 type: procedure
 id: C1150.T0099
 campaign:
-  C1150:
-    en: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
-    uk: Обман і силове утримання Бейбулата Таймієва Паскевичем, розкол Чечні на партії та примус до присяги (1828-1829)
-    ru: Обман и силовое удержание Бейбулата Таймиева Паскевичем, раскол Чечни на партии и принуждение к присяге (1828-1829)
+  C1150: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
 created: 2026-07-02
 modified: 2026-07-02
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Od jara do konce léta 1829 vrchní velitel Paskevič násilím držel u polní armády čečenské staršiny povolané k jednání a přímo je nazýval rukojmími.
+    V pokynu Emanuelovi z 16. května 1829 napsal: „Už sama nepřítomnost těchto lidí, kteří u nás budou něco jako amanáti, odradí nemírné Čečence od jakýchkoli nepřátelských pokusů“(Citation: 104).
+    Výsledek shrnul 2. srpna 1829: „Čečenští staršinové, které jsem přijal blahosklonně, zůstali u oddílu a byli při mně ve válečných operacích proti Turkům. Tím, že jsem je takto držel po celé léto, zajistil jsem Linii z jejich strany klid“(Citation: 104).
+    Týmž dokumentem bylo držení rukojmí zakotveno jako systém správy Čečenska: „Jako zástavu poslušnosti zmíněných Čečenců ponechat v pevnosti Groznaja amanáty předložené za každé staršinství; a pokud z některého amanát ještě dodán nebyl, je stařešina do doby dodání amanáta povinen... zůstat sám jako zástava v pevnosti Groznaja“(Citation: 104).
   en: |-
     From spring until the end of summer 1829, Commander-in-Chief Paskevich forcibly kept with the field army the Chechen elders who had been summoned for negotiations, directly calling them hostages.
     In his instruction to Emanuel of May 16, 1829, he wrote: "The mere absence of these people, who will be with us in the manner of amanats, will restrain the unpacified Chechens from any hostile attempts"(Citation: 104).
     He summed up the result on August 2, 1829: "The Chechen elders, having been graciously received by me, remained with the detachment and were with me in military operations against the Turks. Having kept them in this way for a whole summer, I secured tranquility for the Line on their part"(Citation: 104).
     By the same document, hostage-taking was entrenched as a system of governing Chechnya: "As a pledge of the submission of the said Chechens, the amanats presented by each eldership are to be kept in the fortress of Grozny; and if from any one an amanat has not yet been delivered, then the elder, until the amanat is delivered, is obliged... to remain himself as a pledge in the fortress of Grozny"(Citation: 104).
+  pl: |-
+    Od wiosny do końca lata 1829 roku głównodowodzący Paskiewicz siłą przetrzymywał przy armii w polu czeczeńską starszyznę wezwaną na rokowania, wprost nazywając ją zakładnikami.
+    W rozkazie do Emanuela z 16 maja 1829 roku pisał: „Sama nieobecność tych ludzi, którzy będą u nas czymś w rodzaju amanatów, powstrzyma niepokojowych Czeczenów od wszelkich wrogich zakusów”(Citation: 104).
+    Wynik podsumował 2 sierpnia 1829 roku: „Czeczeńska starszyzna, przyjęta przeze mnie łaskawie, została w oddziale i była przy mnie w działaniach wojennych przeciw Turkom. Przetrzymawszy ich w ten sposób przez całe lato, zapewniłem Linii spokój z ich strony”(Citation: 104).
+    Tym samym dokumentem utrwalono branie zakładników jako system rządów nad Czeczenią: „Jako zastaw uległości wspomnianych Czeczenów zostawić w twierdzy Groznaja amanatów przedstawionych przez każdą starszyznę; gdyby zaś któraś jeszcze nie dostarczyła amanata, to starszy do czasu dostarczenia amanata zobowiązuje się... sam pozostać zastawem w twierdzy Groznaja”(Citation: 104).
   uk: |-
     З весни до кінця літа 1829 року головнокомандувач Паскевич насильно утримував при діючій армії викликаних на переговори чеченських старшин, прямо називаючи їх заручниками.
     У приписі Емануелю від 16 травня 1829 року він писав: «Сама відсутність цих людей, які будуть у нас на кшталт аманатів, утримає немирних Чеченців від будь-яких ворожих замахів»(Citation: 104).

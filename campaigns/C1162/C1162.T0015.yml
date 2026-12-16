@@ -1,31 +1,26 @@
 type: procedure
 id: C1162.T0015
 campaign:
-  C1162:
-    en: Attempted bribery of Shamil with a promise of power over Dagestan to secure his appearance before Nicholas I in Tiflis, and the summoning of the Chechen imam Tashu-Hadji (1837)
-    uk: Спроба підкупу Шаміля обіцянкою влади над Дагестаном заради явки до Миколи I в Тифліс і виклик чеченського імама Ташу-Хаджі (1837)
-    ru: Попытка подкупа Шамиля обещанием власти над Дагестаном ради явки к Николаю I в Тифлис и вызов чеченского имама Ташу-Хаджи (1837)
+  C1162: Attempted bribery of Shamil with a promise of power over Dagestan to secure his appearance before Nicholas I in Tiflis, and the summoning of the Chechen imam Tashu-Hadji (1837)
 created: 2026-07-22
 modified: 2026-07-22
 version: '1.0'
 technique:
-  T0015:
-    en: Bribery of Elites
-    uk: Підкуп еліт
-    ru: Подкуп элит
-people: nokhchi
+  T0015: Bribery of Elites
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V září 1837, když impérium připravovalo příjezd Mikuláše I. na Kavkaz, pokusilo se naverbovat Šamila (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání) a nabídlo mu moc a pocty výměnou za podřízení se impériu.
+    Císařovu vůli předal generál Adlerberg generálu Rozenovi dopisem z 10. srpna 1837: dát „Šamilovi a jeho hlavním komplicům Tašov-hadžimu, Kibit-Magometovi a karachskému kádímu Abdurrahmanovi na srozuměnou... aby si vyprosili milost předstoupit před tvář samého Monarchy“ v Tiflisu(Citation: 133); jako první je v seznamu jmenován Tašu-Hadži (šejch, v letech 1834-1836 imám Čečenska, duchovní a vojenský vůdce čečenského odporu).
+    Generál Klugenau tento pokyn plnil a dosáhl osobní schůzky se Šamilem 18. září 1837 u pramene poblíž aulu Karanaj; podle zápisu Šamilova kronikáře Muhammada Tahira al-Karachiho generál „promluvil a žádal Šamila, aby přijel na setkání s ruským Mikulášem. Tvrdil, že císař ho, Šamila, povýší, prokáže mu poctu a udělá z něj správce záležitostí všech dagestánských muslimů. Od císaře prý nepřijde žádná zrada“(Citation: 128).
+    Souběžně generál Feze uložil Achmed-chánovi Mechtulinskému „přesvědčit Šamila, aby přijel do Tiflisu do doby, kdy tam dorazí Jeho Veličenstvo“, o čemž generál Rozen hlásil Černyšovovi 25. září 1837(Citation: 105), a plukovník Pullo dopisem požadoval od Šamila, aby vyslal „do pevnosti Groznaja dva vyslance, kteří by byli představeni panovníkovi“(Citation: 133).
+    Úplatek byl adresátovi doručen a odmítnut: 28. září 1837 Šamil odpověděl Klugenauovi dopisem - „rozhodl jsem se do Tiflisu nejet, i kdyby mě rozřezali na kusy, protože jsem od vás mnohokrát zažil zradu“(Citation: 133); do Tiflisu nejel ani Šamil, ani Tašu-Hadži.
+    Nabídka funkce „správce záležitostí všech dagestánských muslimů“ Šamilovi opakovala linii, kterou impérium v týchž letech vytvářelo sobě loajální náboženské instituce (kampaň C1159).
   en: |-
     In September 1837, preparing Nicholas I's visit to the Caucasus, the empire tried to recruit Shamil (Shamil - imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest), offering him power and honors in exchange for subordination to the empire.
     General Adlerberg conveyed the emperor's will to general Rozen in a letter of 10 August 1837: to give "Shamil and his chief accomplices Tashav-Hadji, Kibit-Magomet and the Qarakh qadi Abdurrahman suggestions... to beg the mercy of appearing before the face of the Monarch Himself" in Tiflis(Citation: 133); Tashu-Hadji (sheikh, in 1834-1836 the imam of Chechnya, spiritual and military leader of the Chechen resistance) is named first on the list.
@@ -33,6 +28,13 @@ description:
     In parallel, general Feze instructed Akhmed Khan of Mekhtuli "to persuade Shamil to arrive in Tiflis by the time of His Majesty's arrival there", as general Rozen reported to Chernyshev on 25 September 1837(Citation: 105), and colonel Pullo demanded of Shamil by letter that he send "to the Groznaya fortress two deputies to be presented to the Sovereign"(Citation: 133).
     The bribe was delivered to its addressee and rejected: on 28 September 1837 Shamil replied to Klugenau by letter - "I have resolved not to go to Tiflis even if I am cut to pieces, because I have many times seen treachery from you"(Citation: 133); neither Shamil nor Tashu-Hadji went to Tiflis.
     The offer to Shamil of the post of "administrator of the affairs of all Dagestani Muslims" repeated the same policy line by which the empire, in those same years, was creating loyal religious institutions (campaign C1159).
+  pl: |-
+    We wrześniu 1837 roku, przygotowując przyjazd Mikołaja I na Kaukaz, imperium spróbowało zwerbować Szamila (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi), oferując mu władzę i zaszczyty w zamian za podporządkowanie się imperium.
+    Wolę cesarza generał Adlerberg przekazał generałowi Rozenowi listem z 10 sierpnia 1837: podsunąć „Szamilowi i głównym jego wspólnikom, Taszow-hadżiemu, Kibit-Magometowi i karachskiemu kadiemu Abdurrahmanowi, myśl... by wyprosili łaskę stawienia się przed obliczem Samego Monarchy” w Tyflisie(Citation: 133); jako pierwszy na liście wymieniony jest Taszu-Hadżi (szejk, w latach 1834-1836 imam Czeczenii, duchowy i wojskowy przywódca czeczeńskiego oporu).
+    Wykonując to, generał Klugenau uzyskał osobiste spotkanie z Szamilem 18 września 1837 przy źródle koło aułu Karanaj; według zapisu kronikarza Szamila, Muhammada-Tahira al-Karachiego, generał „zaczął mówić, prosząc Szamila, by przyjechał na spotkanie z rosyjskim Mikołajem. Twierdził, że cesarz wywyższy jego, Szamila, okaże mu cześć, uczyni zarządcą spraw wszystkich dagestańskich muzułmanów. Ze strony cesarza, jak mówił, nie będzie żadnej zdrady”(Citation: 128).
+    Równolegle generał Feze polecił Ahmed-chanowi Mechtulińskiemu „przekonać Szamila, by przybył do Tyflisu na czas przyjazdu tam Jego Cesarskiej Mości”, o czym generał Rozen donosił Czernyszowowi 25 września 1837(Citation: 105), a pułkownik Pułło listem zażądał od Szamila, by wysłał „do twierdzy Groznaja dwóch deputowanych, aby przedstawić ich Monarsze”(Citation: 133).
+    Propozycja przekupstwa dotarła do adresata i została odrzucona: 28 września 1837 Szamil odpowiedział Klugenauowi listem - „postanowiłem nie jechać do Tyflisu, choćby mnie pocięto na kawałki, ponieważ wielokrotnie doznałem od was zdrady”(Citation: 133); do Tyflisu nie pojechał ani Szamil, ani Taszu-Hadżi.
+    Zaproponowanie Szamilowi stanowiska „zarządcy spraw wszystkich dagestańskich muzułmanów” powtarzało linię, zgodnie z którą imperium w tych samych latach tworzyło lojalne wobec siebie instytucje religijne (kampania C1159).
   uk: |-
     У вересні 1837 року, готуючи приїзд Миколи I на Кавказ, імперія спробувала завербувати Шаміля (Шаміль - імам, керівник спротиву горців Дагестану і Чечні російському завоюванню), запропонувавши йому владу і пошану в обмін на підпорядкування імперії.
     Волю імператора генерал Адлерберг передав генералу Розену листом від 10 серпня 1837: зробити «Шамілю та головним його спільникам Ташав-Гаджі, Кібіт-Магомету і карахському кадію Абдуррахману навіювання... випросити милості постати перед лице Самого Монарха» в Тифлісі(Citation: 133); першим у списку названо Ташу-Хаджі (шейх, у 1834-1836 роках імам Чечні, духовний і військовий керівник чеченського спротиву).

@@ -1,34 +1,28 @@
 type: procedure
 id: C0101.T0162.004
 campaign:
-  C0101:
-    en: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
-    uk: 'Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)'
-    ru: 'Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)'
+  C0101: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
 created: 2026-04-27
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.004:
-    en: Torture and Abuse
-    uk: Катування та знущання
-    ru: Пытки и истязания
-people: ukrainians
+  T0162.004: Torture and Abuse
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Systematické mučení civilistů a fyzické násilí na nich za proukrajinský postoj: OSN zaznamenávala, že „ozbrojené skupiny dál páchaly únosy, podrobovaly lidi fyzickému a psychickému mučení, špatnému zacházení a dopouštěly se dalších závažných porušení lidských práv“(Citation: 236).
+    Unesené aktivistky Automajdanu drželi ve sklepě, kde je „údajně několikrát bili se svázanýma rukama“, a za trest jim ostříhali vlasy(Citation: 231).
   en: |-
     The systematic use of torture and physical violence against civilians for a pro-Ukrainian stance: the UN recorded that "armed groups continued to commit abductions, to subject people to physical and psychological torture and ill-treatment, and to commit other grave human rights violations"(Citation: 236).
     Abducted Automaidan activists were held in a basement where they were "allegedly beaten several times, with their hands bound," and their hair was cut off in reprisal(Citation: 231).
+  pl: |-
+    Systematyczne stosowanie tortur i przemocy fizycznej wobec cywilów za proukraińską postawę: ONZ odnotowywała, że „grupy zbrojne nadal dokonywały porwań, poddawały ludzi fizycznym i psychicznym torturom, okrutnemu traktowaniu, a także dopuszczały się innych poważnych naruszeń praw człowieka”(Citation: 236).
+    Porwane aktywistki Automajdanu trzymano w piwnicy, gdzie je „jak się twierdzi, kilkakrotnie bito ze związanymi rękami”, a włosy obcięto im za karę(Citation: 231).
   uk: |-
     Систематичне застосування катувань і фізичного насильства до цивільних за проукраїнську позицію: ООН фіксувала, що «озброєні групи продовжували чинити викрадення, піддавати людей фізичним і психологічним тортурам, жорстокому поводженню, а також чинити інші серйозні порушення прав людини»(Citation: 236).
     Викрадених активісток Автомайдану тримали в підвалі, де їх «імовірно, кілька разів били зі зв'язаними руками», а волосся відрізали на покарання(Citation: 231).

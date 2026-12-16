@@ -1,36 +1,34 @@
 type: procedure
 id: C1166.T0139
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0139:
-    en: Construction of Fortresses
-    uk: Зведення фортець
-    ru: Возведение крепостей
-people: nokhchi
+  T0139: Construction of Fortresses
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V zimě 1847-1848 impérium postavilo pevnosti, které uzavíraly Malé Čečensko (rovinnou a podhorskou západní část Čečenska).
+    Důstojník impéria Poltorackij, účastník zimní výpravy v letech 1847-1848, si zapsal: „Zřízením předsunuté Sunženské linie, od Grozné po Vladikavkaz, jsme Malé Čečensko velmi stísnili, ale stavbou pevností na Martanu, Valeriku a Asse jsme teď s konečnou platností vykonávali rozsudek smrti nad ním“(Citation: 122).
+    Historik N. I. Pokrovskij zaznamenává pokračování v roce 1848: „na začátku srpna bylo založeno opevnění Urus-Martan“(Citation: 129).
+    Stanice usazovaly kozáky na místech vypálených aulů, pevnosti držely na téže zemi vojska.
   en: |-
     In the winter of 1847-1848 the empire built fortresses that locked in Lesser Chechnya (the lowland-piedmont western part of Chechnya).
     Imperial officer Poltoratsky, a participant in the winter expedition of 1847-1848, wrote: "By the building of the forward Sunzha Line, from Groznaya to Vladikavkaz, we greatly constricted Lesser Chechnya, but by now constructing fortresses on the Martan, the Valerik and the Assa we were finally carrying out her death sentence"(Citation: 122).
     Historian N. I. Pokrovsky records the continuation in 1848: "at the beginning of August the fortification of Urus-Martan was founded"(Citation: 129).
     The stanitsas settled Cossacks on the sites of burned auls; the fortresses kept troops on that same land.
+  pl: |-
+    Zimą 1847-1848 roku imperium postawiło twierdze, które zamykały Małą Czeczenię (równinno-podgórską zachodnią część Czeczenii).
+    Imperialny oficer Połtoracki, uczestnik zimowej ekspedycji 1847-1848 roku, zapisał: „Urządzając wysuniętą Linię Sunżeńską, od Groznej do Władykaukazu, bardzo ścieśniliśmy Małą Czeczenię, ale budując teraz twierdze nad Martanem, Walerikiem i Assą, ostatecznie wykonywaliśmy na niej wyrok śmierci”(Citation: 122).
+    Historyk N. I. Pokrowski odnotowuje ciąg dalszy w 1848 roku: „na początku sierpnia założono umocnienie Urus-Martan”(Citation: 129).
+    Stanice osiedlały Kozaków na miejscach spalonych aułów, twierdze trzymały na tej samej ziemi wojska.
   uk: |-
     Узимку 1847-1848 років імперія поставила фортеці, що замикали Малу Чечню (рівнинно-передгірну західну частину Чечні).
     Імперський офіцер Полторацький, учасник зимової експедиції 1847-1848 років, записав: «Улаштуванням передової Сунженської лінії, від Грозної до Владикавказа, ми дуже стиснули Малу Чечню, але побудовою тепер фортець на Мартані, Валерику й Ассі ми остаточно виконували її смертний вирок»(Citation: 122).

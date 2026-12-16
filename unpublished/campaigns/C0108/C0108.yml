@@ -3,14 +3,11 @@ id: C0108
 created: 2026-08-16
 modified: 2026-08-17
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 2024-07-01
 last_seen: 2025-10-08
 contributors: []
-name:
-  en: '“Human Safari”: Hunting Civilians in Kherson Province (from 2024)'
-  uk: '«Людське сафарі»: полювання на цивільних Херсонщини (з 2024)'
-  ru: '«Человеческое сафари»: охота на гражданских Херсонщины (с 2024)'
+name: '“Human Safari”: Hunting Civilians in Kherson Province (from 2024)'
 description:
   en: ''
   uk: ''

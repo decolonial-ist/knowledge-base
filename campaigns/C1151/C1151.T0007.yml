@@ -1,37 +1,35 @@
 type: procedure
 id: C1151.T0007
 campaign:
-  C1151:
-    en: 'Instrumentalization of a Natural Disaster by the Colonizers: Paskevich and Rosen Declare the Earthquake "God''s Punishment of the Nokhchi People for Disobedience to the Empire" (1830)'
-    uk: 'Інструменталізація стихійного лиха колонізаторами: Паскевич і Розен оголошують землетрус «Божою карою народові Нохчі за непокору імперії» (1830)'
-    ru: 'Инструментализация стихийного бедствия колонизаторами: Паскевич и Розен объявляют землетрясение «Божьей карой народу нохчи за неповиновение империи» (1830)'
+  C1151: 'Instrumentalization of a Natural Disaster by the Colonizers: Paskevich and Rosen Declare the Earthquake "God''s Punishment of the Nokhchi People for Disobedience to the Empire" (1830)'
 created: 2026-07-03
 modified: 2026-07-03
 version: '1.0'
 technique:
-  T0007:
-    en: Imposition of Its Own Picture of Reality
-    uk: Нав'язування власної картини реальності
-    ru: Навязывание своей картины реальности
-people: nokhchi
+  T0007: Imposition of Its Own Picture of Reality
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V roce 1830, během pokračujícího zemětřesení, generál Rozen 4., který velel vojskům na levém křídle Kavkazské linie (východním úseku opevněné hranice impéria podél Těreku a Sunži), rozeslal na rozkaz vrchního velitele Paskeviče po aulech proklamace, které národu vnucovaly umělý obraz světa: přírodní pohroma se prohlašovala za Boží trest za odpor proti impériu.
+    Historik J. Z. Achmadov napsal o tom, jak tato lež zněla mezi Nochčii: „stoupenci ruské orientace tvrdili, že zemětřesení vyvolal Alláhův hněv za pokus o ozbrojené povstání“(Citation: 125).
+    Imperiální historik Volkonskij přiznává zdroj tohoto vnucování: vrchní velitel „přikázal generálu Rozenovi 4. šířit mezi lidem zcela opačné zvěsti, totiž že zemětřesení seslal Bůh na horské národy za jejich zlovolné skutky proti ruské vládě“(Citation: 116).
+    Imperiální historik Potto zaznamenal tento čin: Rozen „se uchýlil k proklamacím, v nichž se snažil lid přesvědčit, že zemětřesení na něj bylo sesláno za trest za jeho zradu a zlovolné skutky ruské vlády“(Citation: 78).
   en: |-
     In 1830, during an ongoing earthquake, General Rozen 4th, who commanded the troops on the left flank of the Caucasus Line (the eastern section of the empire's fortified border along the Terek and Sunzha rivers), on the orders of commander-in-chief Paskevich sent proclamations out to the auls, instilling in the people an artificial picture of the world: the natural disaster was declared God's punishment for resisting the empire.
     The historian Ya.
     Z. Akhmadov wrote about how this lie sounded among the Nokhchi: “supporters of the Russian orientation claimed that the earthquake was caused by the wrath of Allah over the attempt at an armed uprising”(Citation: 125).
     The imperial historian Volkonsky acknowledges the source of the suggestion: the commander-in-chief “ordered General Rozen 4th to spread entirely opposite rumors among the people, namely, that the earthquake had been sent down by God upon the Mountain Peoples for their ill-intentioned acts against the Russian government”(Citation: 116).
     The imperial historian Potto recorded the act: Rozen “resorted to proclamations in which he sought to assure the people that the earthquake had been sent down upon them as punishment for their treason and their ill-intentioned acts against the Russian government”(Citation: 78).
+  pl: |-
+    W 1830 roku, podczas trwającego trzęsienia ziemi, generał Rosen IV, dowodzący wojskami na lewym skrzydle Linii Kaukaskiej (wschodnim odcinku umocnionej granicy imperium wzdłuż Tereku i Sunży), z rozkazu głównodowodzącego Paskiewicza rozesłał po aułach proklamacje, które wpajały narodowi sztuczny obraz świata: klęskę żywiołową ogłaszano karą Bożą za opór wobec imperium.
+    Historyk J. Z. Achmadow pisał o tym, jak to kłamstwo brzmiało wśród Nochczi: „zwolennicy orientacji rosyjskiej twierdzili, że trzęsienie ziemi wywołał gniew Allaha za próbę zbrojnego powstania”(Citation: 125).
+    Imperialny historyk Wołkonski przyznaje, jakie było źródło tego wmawiania: głównodowodzący „rozkazał generałowi Rosenowi IV rozpowszechniać wśród ludu zupełnie przeciwne pogłoski, a mianowicie, że trzęsienie ziemi Bóg zesłał na ludy górskie za ich nieżyczliwe postępki wobec rosyjskiego rządu”(Citation: 116).
+    Imperialny historyk Potto odnotował sam czyn: Rosen „sięgnął po proklamacje, w których starał się przekonać lud, że trzęsienie ziemi zostało na niego zesłane jako kara za jego zdradę i nieżyczliwe postępki wobec rosyjskiego rządu”(Citation: 78).
   uk: |-
     У 1830 році, під час тривалого землетрусу, генерал Розен 4-й, який командував військами на лівому фланзі Кавказької лінії (східній ділянці укріпленого кордону імперії по Тереку та Сунжі), за наказом головнокомандувача Паскевича розіслав по аулах прокламації, що навіювали народові штучну картину світу: природне лихо оголошувалося Божою карою за опір імперії.
     Історик Я. З. Ахмадов писав про те, як ця брехня звучала серед Нохчі: «прибічники російської орієнтації стверджували, що землетрус викликаний гнівом Аллаха за спробу збройного повстання»(Citation: 125).

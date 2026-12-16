@@ -4,24 +4,21 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 parent:
-  T0117:
-    en: Demographic Assimilation
-    uk: Демографічна асиміляція
-    ru: Демографическая ассимиляция
+  T0117: Demographic Assimilation
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Encouragement of Mixed Marriages
-  uk: Заохочення змішаних шлюбів
-  ru: Поощрение смешанных браков
+  TA0005: Persistence
+name: Encouragement of Mixed Marriages
 contributors: []
 description:
+  cs: |-
+    V rámci demografické asimilace mohou agresoři využívat administrativní, ekonomické a ideologické pobídky, aby podporovali sňatky mezi příslušníky původního národa a osadníky z metropole.
+    Cílená podpora smíšených manželství urychluje rozmělňování národní identity místního obyvatelstva, protože další generace jsou v takových rodinách zpravidla vychovávány v jazykovém a kulturním paradigmatu dominantního kolonizátorského státu.
   en: |-
     As part of demographic assimilation, aggressors may use administrative, economic, and ideological incentives to encourage marital unions between members of the indigenous people and settlers from the metropole.
     Deliberate promotion of mixed marriages accelerates the erosion of the local population's national identity, since subsequent generations in such families are, as a rule, raised in the linguistic and cultural paradigm of the dominant colonizing state.
+  pl: |-
+    W ramach asymilacji demograficznej agresorzy mogą używać bodźców administracyjnych, ekonomicznych i ideologicznych, by zachęcać do małżeństw między członkami rdzennego narodu a osadnikami z metropolii.
+    Celowe wspieranie małżeństw mieszanych przyspiesza rozmywanie tożsamości narodowej miejscowej ludności, ponieważ następne pokolenia w takich rodzinach z reguły wychowują się w paradygmacie językowym i kulturowym dominującego państwa-kolonizatora.
   uk: |-
     У межах демографічної асиміляції агресори можуть використовувати адміністративні, економічні та ідеологічні стимули для заохочення шлюбних союзів між представниками корінного народу та переселенцями з метрополії.
     Цілеспрямоване стимулювання змішаних шлюбів пришвидшує процес розмивання національної ідентичності місцевого населення, оскільки наступні покоління в таких сім'ях, як правило, виховуються в мовній і культурній парадигмі домінантної держави-колонізатора.

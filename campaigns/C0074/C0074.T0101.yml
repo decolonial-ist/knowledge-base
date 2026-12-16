@@ -1,34 +1,28 @@
 type: procedure
 id: C0074.T0101
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0101:
-    en: Censorship
-    uk: Цензура
-    ru: Цензура
-people: ukrainians
+  T0101: Censorship
+people: Ukrainians
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    18. listopadu 1919 městská správa bílých v Mykolajivu nařídila předběžnou cenzuru tiskovin(Citation: 586).
+    Stejně tomu bylo v Kyjevě: rozkaz náčelníka správy bílých generála Maj-Majevského podřídil všechny tiskoviny vojenské cenzuře - vycházet jen s povolením gubernátora, každé číslo předkládat prokurátorovi(Citation: 588).
   en: |-
     On 18 November 1919 the Whites' city administration in Mykolaiv ordered preliminary censorship of printed publications(Citation: 586).
     So it was in Kyiv as well: an order of general Mai-Maevsky, head of the Whites' administration, subjected all publications to military censorship - publishing only with the governor's permission, with every issue presented to the prosecutor(Citation: 588).
+  pl: |-
+    18 listopada 1919 roku miejska administracja białych w Mikołajowie zarządziła cenzurę prewencyjną wydawnictw drukowanych(Citation: 586).
+    Tak samo było w Kijowie: rozkaz szefa administracji białych generała Maj-Majewskiego podporządkował wszystkie wydawnictwa cenzurze wojskowej - wychodzić tylko za zezwoleniem gubernatora, każdy numer przedstawiać prokuratorowi(Citation: 588).
   uk: |-
     18 листопада 1919 року міська адміністрація білих у Миколаєві розпорядилася про попередню цензуру друкованих видань(Citation: 586).
     Так само було в Києві: наказ начальника адміністрації білих генерала Май-Маєвського підпорядкував усі видання військовій цензурі - виходити лише з дозволу губернатора, кожне число подавати прокуророві(Citation: 588).

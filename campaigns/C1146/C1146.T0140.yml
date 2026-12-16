@@ -1,35 +1,31 @@
 type: procedure
 id: C1146.T0140
 campaign:
-  C1146:
-    en: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
-    uk: 'Придушення повстання Нохчі: розорення сіл і примусове вирубування лісів Грековим (1821-1822)'
-    ru: 'Подавление восстания нохчи: разорение сёл и принудительная рубка лесов Грековым (1821-1822)'
+  C1146: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium kácelo lesy Nochčiů, aby jejich vesnice připravilo o přirozenou ochranu.
+    Historik D. A. Chožajev píše, že za Jermolova probíhaly trestné nájezdy „s ničením obyvatelstva, domů, osetých polí, sadů a lesů“(Citation: 95).
+    Imperiální historik Potto potvrzuje, že 1. března 1821 byl les vykácen „na jednu stranu až k Isti-Su, na druhou — až k Mičiku“, a v únoru 1822 „široké průseky protnuly gechinské, gojtinské, šalinské a germenčucké lesy až k samému Majurtupu“(Citation: 75).
   en: |-
     The Russian Empire cleared the forests of the Nokhchi to deprive their villages of natural protection.
     Historian D. A. Khozhaev writes that under Yermolov, punitive raids proceeded «with the destruction of the population, houses, crops, orchards, and forests»(Citation: 95).
     The imperial historian Potto confirms that on March 1, 1821, the forest was cut down «in one direction as far as Isti-Su, in the other — as far as the Michik», and in February 1822 «wide clearings were cut through the Gekhi, Goity, Shali, and Germenchug forests all the way to Mayurtup»(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie wycinało lasy Nochczi, żeby pozbawić ich wsie naturalnej osłony.
+    Historyk D. A. Chożajew pisze, że za Jermołowa karne najazdy odbywały się „z niszczeniem ludności, domów, zasiewów, sadów i lasów”(Citation: 95).
+    Imperialny historyk Potto potwierdza, że 1 marca 1821 roku las wycięto „w jedną stronę do Isti-Su, w drugą — do Micziku”, a w lutym 1822 roku „szerokie przesieki przecięły lasy Gechińskie, Gojtyńskie, Szalińskie i Germenczuskie aż do samego Majurtupu”(Citation: 75).
   uk: |-
     Російська імперія зводила ліси Нохчі, щоб позбавити їхні села природного захисту.
     Історик Д. А. Хожаєв пише, що за Єрмолова каральні набіги йшли «зі знищенням населення, будинків, посівів, садів і лісів»(Citation: 95).

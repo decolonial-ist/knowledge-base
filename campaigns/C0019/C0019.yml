@@ -3,15 +3,22 @@ id: C0019
 created: 2026-08-14
 modified: 2026-08-14
 version: '1.0'
-people: ukrainians
+people: Ukrainians
 first_seen: 1917-12-27
 last_seen: 1918-01-31
 contributors: []
-name:
-  en: The Battle of Kruty and the Killing of Prisoners (January 1918)
-  uk: Бій під Крутами і розстріл полонених (січень 1918)
-  ru: Бой под Крутами и расстрел пленных (январь 1918)
+name: The Battle of Kruty and the Killing of Prisoners (January 1918)
 description:
+  cs: |-
+    Koncem prosince 1917, když vojska bolševického Ruska postupovala na Kyjev, zaujal oddíl junkerů - kadetů 1. kyjevské mládežnické vojenské školy Bohdana Chmelnického (čtyři setniny po 150 kadetech, 20 důstojníků, 18 kulometů) - pod velením setníka Averkije Hončarenka obranu stanice Bachmač, železničního uzlu na hranici Ukrajinské lidové republiky a RSFSR(Citation: 193).
+    27. ledna 1918 dorazila z Kyjeva posila - první setnina studentského dobrovolnického praporu pod velením setníka Omelčenka, 115-130 dobrovolníků: studenti Ukrajinské národní univerzity a Kyjevské univerzity, žáci vyšších tříd ukrajinských gymnázií - dospívající, z nichž mnohým bylo 17 let(Citation: 193)(Citation: 496).
+    Ukrajinské síly zaujaly obranu u stanice Kruty (dnes vesnice Pamjatne v Černihivské oblasti)(Citation: 193).
+    Ráno 29. ledna zaútočil na jejich pozice šestitisícový oddíl petrohradských a moskevských rudogvardějců v čele s Jegorovem; boj trval do večera, obránci odrazili několik útoků a na rozkaz setníka Averkije Hončarenka ustoupili ke svému ešalonu - vlaku oddílu, který čekal dva kilometry odtud; jejich ztráty - až 300 zabitých, raněných a zajatých(Citation: 193).
+    Četa studentské setniny za soumraku ztratila orientaci a vyšla ke stanici, kterou už obsadili rudogvardějci; 27 zajatců bylo zastřeleno - mezi nimi podle výpovědí ve vyšetřovacím spisu vrchního velitele sovětských vojsk Muravjova „bylo mnoho gymnazistů kolem 17 let“; velitel První revoluční armády Jegorov zastřelení povolil(Citation: 496).
+    Dospívající kadeti dokázali postup zdržet: když Muravjov vysvětloval značné ztráty u Krut a zdržení postupu na Kyjev, tvrdil v hlášení, že ukrajinským silám prý velel „sám S. Petljura“, - upozorňují na to sestavovatelé sborníku Ukrajinského institutu národní paměti(Citation: 497).
+    V únoru Muravjovova vojska přitáhla ke Kyjevu od Darnycje, pět dní město ostřelovala z těžkých děl a 8. února 1918 se ho zmocnila(Citation: 494).
+    Po Brestlitevském míru, který Ukrajinská lidová republika uzavřela s Centrálními mocnostmi, vstoupila do Ukrajiny německá a rakousko-uherská vojska - v předvoji šly ukrajinské jednotky; bolševici Kyjev opustili a začátkem března se tam vrátila Rada lidových ministrů a o několik dní později i Ukrajinská centrální rada(Citation: 493).
+    19. března 1918 těla padlých u Krut z rozhodnutí Ukrajinské centrální rady převezli do Kyjeva a slavnostně pohřbili na Askoldově mohyle(Citation: 193).
   en: |-
     In late December 1917, as the troops of Bolshevik Russia were advancing on Kyiv, a detachment of yunkers - cadets of the 1st Kyiv Youth Military School named after Bohdan Khmelnytsky (four companies of 150 cadets each, 20 officers, 18 machine guns) - under the command of Sotnyk Averkii Honcharenko took up the defense of Bakhmach station, a railway junction on the border of the UNR and the RSFSR(Citation: 193).
     On January 27, 1918, reinforcements arrived from Kyiv - the first company of the student volunteer battalion under the command of Sotnyk Omelchenko, 115-130 volunteers: students of the Ukrainian National University and Kyiv University and senior-grade pupils of Ukrainian gymnasiums - teenagers, many of them 17 years old(Citation: 193)(Citation: 496).
@@ -22,6 +29,16 @@ description:
     In February Muravyov's troops approached Kyiv from the Darnytsia side, shelled the city with heavy artillery for five days, and captured it on February 8, 1918(Citation: 494).
     After the UNR concluded the Peace of Brest-Litovsk with the Central Powers, German and Austro-Hungarian troops entered Ukraine, with Ukrainian units in the vanguard; the Bolsheviks abandoned Kyiv, and in early March the Council of People's Ministers returned there, followed a few days later by the Ukrainian Central Rada(Citation: 493).
     On March 19, 1918, by decision of the Ukrainian Central Rada, the bodies of those killed at Kruty were brought to Kyiv and ceremonially buried at the Askold's Grave cemetery(Citation: 193).
+  pl: |-
+    Pod koniec grudnia 1917 roku, kiedy wojska bolszewickiej Rosji nacierały na Kijów, oddział junkrów - kadetów 1 Kijowskiej Młodzieżowej Szkoły Wojskowej imienia Bohdana Chmielnickiego (cztery sotnie po 150 kadetów, 20 oficerów, 18 karabinów maszynowych) - pod dowództwem sotnika Awerkija Honczarenki zajął pozycje obronne na stacji Bachmacz, węźle kolejowym na granicy Ukraińskiej Republiki Ludowej i RFSRR(Citation: 193).
+    27 stycznia 1918 roku z Kijowa nadeszły posiłki - pierwsza sotnia studenckiego batalionu ochotniczego pod dowództwem sotnika Omelczenki, 115-130 ochotników: studenci Ukraińskiego Uniwersytetu Narodowego i Uniwersytetu Kijowskiego, gimnazjaliści ze starszych klas ukraińskich gimnazjów - nastolatkowie, z których wielu miało po 17 lat(Citation: 193)(Citation: 496).
+    Siły ukraińskie zajęły pozycje obronne koło stacji Kruty (dziś wieś Pamjatne w obwodzie czernihowskim)(Citation: 193).
+    Rankiem 29 stycznia sześciotysięczny oddział piotrogrodzkich i moskiewskich czerwonogwardzistów pod wodzą Jegorowa zaatakował pozycje; walka trwała do wieczora, obrońcy odparli kilka ataków i na rozkaz sotnika Awerkija Honczarenki wycofali się do swojego eszelonu - pociągu oddziału, który czekał dwa kilometry dalej; ich straty - do 300 zabitych, rannych, jeńców(Citation: 193).
+    Pluton sotni studenckiej o zmierzchu stracił orientację i wyszedł na stację, zajętą już przez czerwonogwardzistów; 27 jeńców rozstrzelano - wśród nich, według zeznań w aktach śledczych głównodowodzącego wojskami sowieckimi Murawjowa, „było wielu gimnazjalistów w wieku około 17 lat”; dowódca Pierwszej Armii Rewolucyjnej Jegorow zezwolił na rozstrzelanie(Citation: 496).
+    Nastoletni kadeci zdołali wstrzymać natarcie: tłumacząc znaczne straty pod Krutami i opóźnienie marszu na Kijów, Murawjow twierdził w raporcie, jakoby siłami ukraińskimi dowodził „sam S. Petlura” - odnotowują to redaktorzy zbioru Ukraińskiego Instytutu Pamięci Narodowej(Citation: 497).
+    W lutym wojska Murawjowa podeszły pod Kijów od strony Darnicy, przez pięć dni ostrzeliwały miasto z ciężkich dział i 8 lutego 1918 roku je zagarnęły(Citation: 494).
+    Po pokoju brzeskim Ukraińskiej Republiki Ludowej z państwami centralnymi do Ukrainy weszły wojska niemieckie i austro-węgierskie - w awangardzie szły oddziały ukraińskie; bolszewicy opuścili Kijów, a na początku marca wróciła tam Rada Ministrów Ludowych, a kilka dni później także Ukraińska Centralna Rada(Citation: 493).
+    19 marca 1918 roku decyzją Ukraińskiej Centralnej Rady ciała poległych pod Krutami przewieziono do Kijowa i uroczyście pochowano na Mogile Askolda(Citation: 193).
   uk: |-
     Наприкінці грудня 1917 року, коли війська більшовицької Росії наступали на Київ, загін юнкерів - курсантів 1-ї Київської юнацької військової школи імені Богдана Хмельницького (чотири сотні по 150 курсантів, 20 старшин, 18 кулеметів) - під командуванням сотника Аверкія Гончаренка зайняв оборону станції Бахмач, залізничного вузла на кордоні УНР і РСФРР(Citation: 193).
     27 січня 1918 року з Києва підійшло підкріплення - перша сотня студентського добровольчого батальйону під командуванням сотника Омельченка, 115-130 добровольців: студенти Українського національного університету й Київського університету, гімназисти старших класів українських гімназій - підлітки, багатьом з яких було по 17 років(Citation: 193)(Citation: 496).

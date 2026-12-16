@@ -1,31 +1,26 @@
 type: procedure
 id: C1167.T0105
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Auly Velkého Čečenska (rovinné východní části Čečenska) byly vypalovány po celé to období.
+    6. ledna 1852 byly vypáleny Avtury - imperiální historik Volkonskij, účastník pogromu, zapsal: „Aul Avtury měl v té době až devět set usedlostí a patřil k nejbohatším aulům“, a o ústupu oddílu: „všechny auly a chutory, které ležely na cestě našeho ústupu, vzplály stejně jako jejich metropole“(Citation: 119).
+    27. března 1852 při útoku na aul naíba Talgika (naíb - místodržitel imáma Šamila) „byl samotný aul obrácen v hromadu popela a trosek“(Citation: 119).
+    V prosinci 1852 vrchní velitel na Kavkaze přikázal Barjatinskému, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), zničit Chan-Kalu - Volkonskij podává rozkaz: „vrchní velitel důrazně přikázal knížeti Barjatinskému tento aul dobýt a smést ho z povrchu zemského“, a provedení: „Aul o devadesáti pěti domech byl vydán plamenům a k večeru téhož dne z něj nezůstal jediný celý kámen“(Citation: 119).
+    Výsledek roku 1853 shrnul Voroncov, místodržitel a vrchní velitel na Kavkaze: v dopise císaři z 1.-20. března 1854 hlásil, že Barjatinskij „se zmocnil Mičiku, udělal obrovsky široký průsek přes Kačkalykovský hřbet až k rovinám Velkého Čečenska a vyhladil většinu vesnic, které ještě zůstávaly nepodrobené podél Mičiku a dalších říček směrem k Umachan-jurtu“(Citation: 107).
+    V lednu 1854 byly zpustošeny auly podél řek Džalka a Chabi-Šovdan - kronika imperiálních „významných událostí“ počítá přesídlení „418 rodin Čečenců“(Citation: 108).
   en: |-
     The auls of Greater Chechnya (the lowland eastern part of Chechnya) were burned out throughout the period.
     On 6 January 1852 Avtury was burned - imperial historian Volkonsky, a participant in the pogrom, wrote: "The aul Avtury had at that time up to nine hundred households and belonged to the number of the richest auls," and of the detachment's withdrawal: "all the auls and hamlets that lay on the path of our retreat blazed up like their metropole"(Citation: 119).
@@ -33,6 +28,13 @@ description:
     In December 1852 the commander-in-chief in the Caucasus ordered Baryatinsky, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), to destroy Khan-Kala - Volkonsky conveys the order: "the commander-in-chief insistently ordered Prince Baryatinsky to take this aul and raze it from the face of the earth," and the execution: "The aul, numbering ninety-five houses, was given to the flames, and by the evening of that same day not one sound stone remained of it"(Citation: 119).
     The result of 1853 was summed up by Vorontsov, viceroy and commander-in-chief in the Caucasus: in a letter to the Emperor of 1-20 March 1854 he reported that Baryatinsky "took possession of the Michik, cut a clearing of enormous width through the Qachqalyq ridge down to the plains of Greater Chechnya and annihilated the greater part of the villages that still remained unsubdued along the Michik and other streams in the direction of Umakhan-yurt"(Citation: 107).
     In January 1854 the auls along the rivers Dzhalka and Khabi-Shovdan were devastated - the imperial chronicle of "outstanding events" counts the resettlement of "418 families of Chechens"(Citation: 108).
+  pl: |-
+    Auły Wielkiej Czeczenii (równinnej wschodniej części Czeczenii) wypalano przez cały ten okres.
+    6 stycznia 1852 roku spalono Awtury - imperialny historyk Wołkonski, uczestnik pogromu, zapisał: „Auł Awtury miał w tym czasie do dziewięciuset zagród i należał do najbogatszych aułów”, a o odwrocie oddziału: „wszystkie auły i chutory, które leżały na drodze naszego odwrotu, zapłonęły tak jak ich metropolia”(Citation: 119).
+    27 marca 1852 roku przy szturmie aułu naiba Tałgika (naib - namiestnik imama Szamila) „sam auł obrócono w stos popiołu i ruin”(Citation: 119).
+    W grudniu 1852 roku głównodowodzący na Kaukazie rozkazał zniszczyć Chan-Kałę Bariatinskiemu, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), - Wołkonski przytacza rozkaz: „głównodowodzący stanowczo rozkazał księciu Bariatinskiemu zdobyć ten auł i zetrzeć go z powierzchni ziemi”, a wykonanie: „Auł, liczący dziewięćdziesiąt pięć domów, oddano płomieniom i do wieczora tego samego dnia nie został z niego ani jeden cały kamień”(Citation: 119).
+    Rok 1853 podsumował Woroncow, namiestnik i głównodowodzący na Kaukazie: w liście do cesarza z 1-20 marca 1854 roku doniósł, że Bariatinski „zawładnął Miczikiem, zrobił przesiekę ogromnej szerokości przez Grzbiet Kaczkałykowski aż do równin Wielkiej Czeczenii i unicestwił większą część wsi, które pozostawały jeszcze niepokorne nad Miczikiem i innymi rzeczkami w kierunku Umachan-Jurtu”(Citation: 107).
+    W styczniu 1854 roku spustoszono auły nad rzekami Dżałką i Chabi-Szowdanem - kronika imperialnych „wybitnych wydarzeń” wylicza przesiedlenie „418 rodz. Czeczenów”(Citation: 108).
   uk: |-
     Аули Великої Чечні (рівнинної східної частини Чечні) випалювалися весь період.
     6 січня 1852 року спалено Автури - імперський історик Волконський, учасник погрому, записав: «Аул Автури мав на той час до дев'ятисот дворів і належав до числа найбагатших аулів», а про відступ загону: «всі аули й хутори, що були на шляху нашого відступу, запалали подібно до своєї метрополії»(Citation: 119).

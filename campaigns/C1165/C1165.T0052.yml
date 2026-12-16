@@ -1,31 +1,26 @@
 type: procedure
 id: C1165.T0052
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0052:
-    en: Expropriation of Resources
-    uk: Вилучення ресурсів
-    ru: Изъятие ресурсов
-people: nokhchi
+  T0052: Expropriation of Resources
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Po útěku obyvatel dvanácti vesnic nad Těrekem (čečenských vesnic levého břehu Těreku) k povstalcům v červnu 1840 dalo impérium jejich majetek kozákům.
+    „Zpráva kanceláře pro správu pokojných horalů“, sepsaná nejdříve v červenci 1841, vyjmenovává vesnice - Staryj Naur, Novyj Naur, Emingulovskaja, Murdarova, Bojan-Jurt, Kačerman-Jurt, Nagaj Mirza-Jurt, Miži-Jurt, Kožachi, Kalauzova, Mamakaj-Jurt a Guneški - a zaznamenává režim: „obilí, které jim zůstalo na polích, bylo liniovým kozákům dovoleno... sklidit ve svůj prospěch, domy, které zůstaly na místě, rozebrat a převézt do stanic“ (linioví kozáci - kozácká vojska imperiální pohraniční linie)(Citation: 126).
+    Táž zpráva zaznamenává dělení kořisti: 800 beranů, které podplukovník Bekovič-Čerkasskij (z kabardského vládnoucího rodu, v ruských službách) ukořistil při pronásledování uprchlých obyvatel Miži-Jurtu a Kožachů, „bylo přikázáno rozdat jako odměnu těm obyvatelům uvedených dvou vesnic, kteří nám zůstali oddáni“(Citation: 126).
+    Zemi odebranou vyhnaným impérium předalo kozáckému vojsku.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov zaznamenávají: „kozákům byly v Malém Čečensku dány ‚odvěké‘ země obyvatel Karabulaku a Galašek“ (Malé Čečensko - rovinná a podhorská západní část Čečenska; Galašky - vajnašské společenství v údolí Assy)(Citation: 125).
+    Slovo „odvěké“ pochází přímo z imperiálních listin: nerozdávala se pustina, ale země, na které lidé žili po generace.
   en: |-
     After the inhabitants of twelve Terek-side villages (Chechen settlements of the left bank of the Terek) fled to the insurgents in June 1840, the empire gave their property to the Cossacks.
     The "Report of the chancellery for the administration of peaceable highlanders", drawn up not earlier than July 1841, lists the villages - Stary Naur, Novy Naur, Emingulovskaya, Murdarova, Boyan-Yurt, Kacherman-Yurt, Nagai Mirza-Yurt, Mizhi-Yurt, Kozhakhi, Kalauzova, Mamakai-Yurt and Guneshki - and records the regime: "the grain left standing in their fields the line Cossacks were permitted... to gather for their own benefit, the houses remaining in the localities to be dismantled and carried off to the stanitsas" (line Cossacks - the Cossack troops of the empire's border line)(Citation: 126).
@@ -35,6 +30,13 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov record: "to the Cossacks were given in Lesser Chechnya the 'ancestral' lands of the inhabitants of Karabulak and Galashki" (Lesser Chechnya - the lowland-piedmont western part of Chechnya; Galashki - a Vainakh community in the valley of the Assa)(Citation: 125).
     The word "ancestral" comes from the imperial papers themselves: what was being given away was not wasteland but land on which people had lived for generations.
+  pl: |-
+    Po ucieczce mieszkańców dwunastu nadtereckich wsi (czeczeńskich wsi na lewym brzegu Tereku) do powstańców w czerwcu 1840 roku imperium oddało ich majątek kozakom.
+    „Raport kancelarii do spraw zarządu pokojowymi góralami”, sporządzony nie wcześniej niż w lipcu 1841 roku, wylicza wsie - Stary Naur, Nowy Naur, Emingułowska, Murdarowa, Bojan-Jurt, Kaczerman-Jurt, Nagaj Mirza-Jurt, Miży-Jurt, Kożachi, Kałauzowa, Mamakaj-Jurt i Guneszki - i odnotowuje zasady: „zboże, które zostało u nich na pniu, pozwolono kozakom liniowym... zebrać na własną korzyść, a domy, które zostały na miejscu, rozebrać i przewieźć do stanic” (kozacy liniowi - wojska kozackie imperialnej linii granicznej)(Citation: 126).
+    Ten sam raport odnotowuje podział łupu: 800 baranów, zdobytych przez podpułkownika Bekowicza-Czerkaskiego (z kabardyjskiego rodu panującego, w rosyjskiej służbie) podczas pościgu za zbiegłymi mieszkańcami Miży-Jurtu i Kożachów, „rozkazano rozdać jako wynagrodzenie tym mieszkańcom wspomnianych dwóch wsi, którzy pozostali nam oddani”(Citation: 126).
+    Ziemię odebraną wygnanym imperium przekazało wojsku kozackiemu.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow odnotowują: „kozakom oddano w Małej Czeczenii «rdzenne» ziemie mieszkańców Karabułaku i Gałaszek” (Mała Czeczenia - równinno-podgórska zachodnia część Czeczenii; Gałaszki - wajnachska społeczność w dolinie Assy)(Citation: 125).
+    Słowo „rdzenne” - z samych imperialnych papierów: oddawano nie pustkowie, lecz ziemię, na której ludzie żyli od pokoleń.
   uk: |-
     Після втечі жителів дванадцяти надтеречних сіл (чеченських селищ лівого берега Терека) до повсталих у червні 1840 року імперія віддала їхнє майно козакам.
     «Доповідь канцелярії з управління мирними горцями», складена не раніше липня 1841 року, перелічує села - Старий Наур, Новий Наур, Емінгуловська, Мурдарова, Боян-Юрт, Качерман-Юрт, Нагай Мірза-Юрт, Міжі-Юрт, Кожахи, Калаузова, Мамакай-Юрт і Гунешки - і фіксує режим: «хліб, що залишився у них на корені, дозволено було лінійним козакам... зібрати на свою користь, доми, що залишилися в місцях, розібрати і перевезти в станиці» (лінійні козаки - козацькі війська імперської прикордонної лінії)(Citation: 126).

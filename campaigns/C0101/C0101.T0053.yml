@@ -1,31 +1,21 @@
 type: procedure
 id: C0101.T0053
 campaign:
-  C0101:
-    en: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
-    uk: 'Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)'
-    ru: 'Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)'
+  C0101: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: ukrainians
+  T0053: Abduction of People
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: 'Masové nezákonné zadržování a únosy civilistů na okupovaných územích: „ozbrojené skupiny dál páchaly únosy, podrobovaly lidi fyzickému a psychickému mučení, špatnému zacházení“, přičemž „lidé byli unášeni kvůli výkupnému, na nucené práce a na výměnu za bojovníky zajaté ukrajinskými orgány“(Citation: 236).'
   en: 'Mass unlawful detentions and abductions of civilians in the occupied territories: "armed groups continued to commit abductions, to subject people to physical and psychological torture and ill-treatment," and "people were abducted for ransom, for forced labor, and for exchange for fighters captured by the Ukrainian authorities"(Citation: 236).'
+  pl: 'Masowe bezprawne zatrzymania i porwania cywilów na okupowanych terytoriach: „grupy zbrojne nadal dokonywały porwań, poddawały ludzi fizycznym i psychicznym torturom, okrutnemu traktowaniu”, przy czym „ludzi porywano dla okupu, do pracy przymusowej i na wymianę za bojowników schwytanych przez władze ukraińskie”(Citation: 236).'
   uk: 'Масові незаконні затримання та викрадення мирних громадян на окупованих територіях: «озброєні групи продовжували чинити викрадення, піддавати людей фізичним і психологічним тортурам, жорстокому поводженню», причому «людей викрадали з метою отримання викупу, для примусової праці та для обміну на бійців, захоплених українською владою»(Citation: 236).'
   ru: 'Массовые незаконные задержания и похищения мирных граждан на оккупированных территориях: «вооруженные группы продолжали совершать похищения, подвергать людей физическим и психологическим пыткам, жестокому обращению», причем «людей похищали с целью получения выкупа, для принудительного труда и для обмена на бойцов, захваченных украинскими властями»(Citation: 236).'

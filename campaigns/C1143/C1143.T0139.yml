@@ -1,36 +1,34 @@
 type: procedure
 id: C1143.T0139
 campaign:
-  C1143:
-    en: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
-    uk: Показове знищення аулу Даді-юрт і зведення фортеці Внезапної для витіснення Нохчі з кумицької рівнини (1819)
-    ru: Показательное уничтожение аула Дади-юрт и возведение крепости Внезапной для вытеснения нохчи с кумыкской плоскости (1819)
+  C1143: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
 created: 2026-06-27
 modified: 2026-09-04
 version: '1.0'
 technique:
-  T0139:
-    en: Construction of Fortresses
-    uk: Зведення фортець
-    ru: Возведение крепостей
-people: nokhchi
+  T0139: Construction of Fortresses
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium stavělo kolem Čečenska prstenec pevností, aby je sevřelo a odřízlo od sousedů.
+    Historik D. A. Chožajev píše, že po pevnosti Groznaja vznikla v roce 1819 pevnost Vnězapnaja, postavená proto, aby „svírala nepoddajné Čečensko novými pevnostmi a opevněními“(Citation: 95).
+    Imperiální historik Potto potvrzuje účel i datum: byla založena osmnáctého července 1819, „oddělila Čečence od Kumyků“ a „zahrazovala [Čečencům] cestu k Dagestáncům přes Salatavské hory“, a s pevností Groznaja ji spojili řadou opevnění(Citation: 75).
+    Tuto pevnost plánoval generál Jermolov už v hlášení císaři z listopadu 1817, kde předpokládal: „prodloužením Linie přes aksajevské a andrejevské vesnice až k řece Sulaku bude kryt Kizljar“(Citation: 103).
   en: |-
     The Russian Empire built a ring of fortresses around Chechnya in order to squeeze it and cut it off from its neighbors.
     Historian D. A. Khozhayev writes that following Groznaya, the fortress Vnezapnaya appeared in 1819, built in order to “squeeze unsubdued Chechnya with new fortresses and fortifications”(Citation: 95).
     Imperial historian Potto confirms its purpose and date: founded on the eighteenth of July 1819, it “separated the Chechens from the Kumyks” and “barred [the Chechens’] way to the Dagestanis across the Salatau mountains,” and it was linked to Groznaya by a chain of fortifications(Citation: 75).
     General Yermolov had planned this fortress as early as his most humble report of November 1817, proposing that “by extending the Line through the Aksai and Andreyevo villages to the Sulak River, Kizlyar will be covered”(Citation: 103).
+  pl: |-
+    Imperium Rosyjskie stawiało wokół Czeczenii pierścień twierdz, żeby ją ścisnąć i odciąć od sąsiadów.
+    Historyk D. A. Chożajew pisze, że po twierdzy Groznaja w 1819 roku pojawiła się twierdza Wniezapnaja, postawiona po to, żeby „ściskać niepokorną Czeczenię nowymi twierdzami i umocnieniami”(Citation: 95).
+    Imperialny historyk Potto potwierdza przeznaczenie i datę: założona osiemnastego lipca 1819 roku, „oddzieliła Czeczenów od Kumyków” i „zagradzała [Czeczenom] drogę do Dagestańczyków przez Góry Sałatawskie”, a z twierdzą Groznaja połączono ją szeregiem umocnień(Citation: 75).
+    Tę twierdzę generał Jermołow planował już w raporcie do cesarza z listopada 1817 roku, zakładając: „przedłużając Linię przez wsie aksajewskie i andriejewskie do rzeki Sułak, osłoni się Kizlar”(Citation: 103).
   uk: |-
     Російська імперія ставила навколо Чечні кільце фортець, щоб стиснути її та відрізати від сусідів.
     Історик Д. А. Хожаєв пише, що слідом за Грозною 1819 року з’явилася фортеця Внезапна, поставлена, щоб «стискати непокірну Чечню новими фортецями та укріпленнями»(Citation: 95).

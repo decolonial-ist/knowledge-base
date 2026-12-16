@@ -1,36 +1,34 @@
 type: procedure
 id: C0087.T0158
 campaign:
-  C0087:
-    en: The Ideological Campaign of the "300th Anniversary of Reunification" and the Transfer of Crimea (1954)
-    uk: Ідеологічна кампанія «300-річчя возз'єднання» та передача Криму (1954)
-    ru: Идеологическая кампания «300-летие воссоединения» и передача Крыма (1954)
+  C0087: The Ideological Campaign of the "300th Anniversary of Reunification" and the Transfer of Crimea (1954)
 created: 2026-08-05
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0158:
-    en: Territorial Marking with Imperial Symbols
-    uk: Маркування території імперськими символами
-    ru: Маркировка территории имперскими символами
-people: ukrainians
+  T0158: Territorial Marking with Imperial Symbols
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Jubileum stvrdili hmotným znakem v Perejaslavi na Kyjevsku, přímo na tom náměstí, kde se v roce 1654 konala rada.
+    Znak vyrostl během jubilejní přestavby města, kterou objednaly republikové úřady: „v souvislosti s přípravou oslav 300. výročí znovusjednocení Ukrajiny s Ruskem“ vyčlenila Rada ministrů Ukrajinské SSR 20 milionů rublů na rekonstrukci města Perejaslav-Chmelnyckyj, plán přestavby vypracovali pod vedením architekta Volodymyra Zabolotného a v květnu 1954 byl „na náměstí, kde se konala historická Perejaslavská rada (dnes náměstí Znovusjednocení), postaven obelisk s pamětní deskou“(Citation: 363).
+    Na desce je pod reliéfem Bohdana Chmelnického odlit text: „Na tomto náměstí se 8. (18.) ledna 1654 konala Perejaslavská rada, která jako výraz vůle ukrajinského národa jednomyslně přijala historické rozhodnutí o znovusjednocení Ukrajiny s Ruskem“(Citation: 414).
+    Znak neoznačoval jen místo: prohlašoval rozhodnutí za jednomyslné a vyjadřující vůli národa a tuto verzi stvrzoval v bronzu přímo na náměstí, kde se všechno odehrálo.
   en: |-
     The jubilee was fixed with a material sign in Pereiaslav in the Kyiv region, on the very square where the rada had taken place in 1654.
     The sign went up in the course of the jubilee reconstruction of the town ordered by the republic's authorities: "in connection with the preparation for the celebration of the 300th anniversary of the reunification of Ukraine with Russia," the Council of Ministers of the Ukrainian SSR allocated 20 million rubles for the reconstruction of Pereiaslav-Khmelnytskyi, the reconstruction plan was developed under the direction of the architect Volodymyr Zabolotnyi, and in May 1954, "on the square where the historic Pereiaslav Rada took place (now Reunification Square), an obelisk with a memorial plaque was put up"(Citation: 363).
     On the plaque, beneath a relief of Bohdan Khmelnytsky, a text is cast: "On this square, on 8 (18) January 1654, the Pereiaslav Rada took place, which, expressing the will of the Ukrainian people, unanimously adopted the historic decision on the reunification of Ukraine with Russia"(Citation: 414).
     The sign did not merely mark the spot: it declared the decision unanimous and expressive of the people's will, fixing this version in bronze on the very square where it all happened.
+  pl: |-
+    Jubileusz utrwalono materialnym znakiem w Perejasławiu na Kijowszczyźnie, na tym samym placu, gdzie w 1654 roku odbywała się rada.
+    Znak stanął w trakcie jubileuszowej przebudowy miasta, którą zamówiła władza republikańska: „w związku z przygotowaniami do obchodów 300-lecia ponownego zjednoczenia Ukrainy z Rosją” Rada Ministrów USRR przeznaczyła 20 milionów rubli na rekonstrukcję Perejasławia Chmielnickiego, plan przebudowy opracowano pod kierunkiem architekta Wołodymyra Zabołotnego, a w maju 1954 roku „na placu, gdzie odbywała się historyczna rada perejasławska (obecnie plac Ponownego Zjednoczenia), ustawiono obelisk z tablicą pamiątkową”(Citation: 363).
+    Na tablicy pod reliefem Bohdana Chmielnickiego odlano tekst: „Na tym placu 8 (18) stycznia 1654 roku odbyła się rada perejasławska, która, wyrażając wolę narodu ukraińskiego, jednogłośnie podjęła historyczną decyzję o ponownym zjednoczeniu Ukrainy z Rosją”(Citation: 414).
+    Znak nie tylko oznaczał miejsce: ogłaszał decyzję jednogłośną i wyrażającą wolę narodu, utrwalając tę wersję w brązie na samym placu, gdzie wszystko się działo.
   uk: |-
     Ювілей закріпили матеріальним знаком у Переяславі на Київщині, на тій самій площі, де 1654 року відбувалася рада.
     Знак постав у ході ювілейної перебудови міста, яку замовила республіканська влада: «У зв'язку з підготовкою до святкування 300-річчя возз'єднання України з Росією Рада Міністрів УРСР виділила 20 млн. крб. на реконструкцію Переяслав-Хмельницького», план перебудови розробили під керівництвом архітектора Володимира Заболотного, і в травні 1954 року «на площі, де відбувалася історична Переяславська рада (нині площа Возз'єднання), встановлено обеліск з меморіальною дошкою»(Citation: 363).

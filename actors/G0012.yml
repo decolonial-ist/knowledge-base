@@ -3,21 +3,21 @@ id: G0012
 created: 2026-04-27
 modified: 2026-08-09
 version: '1.1'
-name:
-  en: Russian Republic
-  uk: Російська республіка
-  ru: Российская республика (РС)
+name: Russian Republic
 contributors: []
-associated_groups:
-- Российская империя
-- СССР
-- Российская Федерация
-- Советская Россия (РСФСР)
 description:
+  cs: |-
+    Státní útvar na území bývalého Ruského impéria, vyhlášený po únorové revoluci.
+    Spravovala ho Prozatímní vláda.
+    Existoval od března do listopadu 1917, poté byl svržen bolševickým převratem.
   en: |-
     A state formation on the territory of the former Russian Empire, proclaimed after the February Revolution.
     It was governed by the Provisional Government.
     It existed from March to November 1917, after which it was overthrown as a result of the Bolshevik coup.
+  pl: |-
+    Twór państwowy na terytorium byłego Imperium Rosyjskiego, proklamowany po rewolucji lutowej.
+    Pozostawał pod zarządem Rządu Tymczasowego.
+    Istniał od marca do listopada 1917 roku, po czym został obalony w wyniku przewrotu bolszewickiego.
   uk: |-
     Державне утворення на території колишньої Російської імперії, проголошене після Лютневої революції.
     Перебувало під управлінням Тимчасового уряду.

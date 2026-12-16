@@ -5,14 +5,17 @@ modified: 2026-07-12
 version: '1.0'
 shortname: seizure
 order: 3
-name:
-  en: Seizure of Governance
-  uk: Захоплення управління
-  ru: Захват управления
+name: Seizure of Governance
 description:
+  cs: |-
+    Nastolení kontroly nad politickými institucemi kolonizovaného národa: od vojenské intervence a anexe až po loutkové správy a fiktivní smlouvy.
+    Cílem je nahradit subjektivitu národa řízením zvenčí a v případě potřeby zachovat dekorativní místní formy.
   en: |-
     Establishing control over the political institutions of the colonized people: from military intervention and annexation to puppet administrations and sham treaties.
     The goal is to replace the people's agency with external rule, retaining decorative local forms where convenient.
+  pl: |-
+    Ustanowienie kontroli nad instytucjami politycznymi kolonizowanego narodu: od interwencji zbrojnej i aneksji po marionetkowe administracje i fikcyjne traktaty.
+    Cel - zastąpić podmiotowość narodu rządami z zewnątrz, w razie potrzeby z zachowaniem dekoracyjnych form lokalnych.
   uk: |-
     Встановлення контролю над політичними інституціями колонізованого народу: від воєнної інтервенції та анексії до маріонеткових адміністрацій і фіктивних договорів.
     Мета – замінити суб'єктність народу управлінням ззовні, за потреби зберігши декоративні місцеві форми.

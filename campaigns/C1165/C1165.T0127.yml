@@ -1,31 +1,27 @@
 type: procedure
 id: C1165.T0127
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0127:
-    en: Deportation
-    uk: Депортація
-    ru: Депортация
-people: nokhchi
+  T0127: Deportation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Po zpustošení Auchu (čečenské oblasti na severovýchodě) v létě 1841 impérium přesídlilo auchovské rodiny, které mu byly loajální, z jejich země.
+    Imperiální historik Jurov zapsal: „K 21. červnu se ve vsích Aktaš a Jurt-Auch shromáždilo 180 rodin; jako záruku podrobení vydaly za amanáty nejváženější osoby a svá stáda poslaly na pastvu do Salatau“ (amanát - člověk, kterého impérium bralo z komunity jako rukojmí)(Citation: 134).
+    Při odchodu vojsk v září rodiny odvedli z rodné země: historik N. I. Pokrovskij - „carismu věrní Auchovci byli usazeni v kumyckých aulech, kde se rychle dostali pod těžkou ruku kumyckých knížat“(Citation: 129).
+    Tlak na rodiny byl oboustranný: podle Jurova hrozila Auchovcům, kteří přešli k impériu, odveta imámátu, „zbývalo jim jediné - pevně se držet Rusů“(Citation: 134) - volba mezi dvěma hrozbami skončila ztrátou domova a podřízením cizím vládcům.
+    Sunženská linie vznikala vyháněním lidí, kteří na ní žili.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: po rozhodnutí vytvořit linii kozáckých stanic „začalo plánovité vyhánění Čečenců. Nakonec největší společenství Malého Čečenska - Karabulak - úplně přišlo o své země“ (Karabulaci - vajnašské společenství mezi Čečenskem a Ingušskem)(Citation: 125).
+    „Začistka“ z prosince 1846 vytlačovala obyvatele z roviny fyzicky: imperiální důstojník Poltorackij, účastník výpravy, zapsal - „krajina kolem Aldinských chutorů se stále vylidňovala: auly byly vypalovány a jejich obyvatelé zatlačováni dál do lesů“(Citation: 122).
   en: |-
     After the devastation of Aukh (the Chechen region in the north-east) in summer 1841 the empire resettled the Aukh families loyal to it away from their land.
     The imperial historian Yurov recorded: "By 21 June 180 families had gathered in the villages of Aktash and Yurt-Aukh; as a pledge of submission they delivered their most honoured men as amanats and sent their herds to pasture in Salatau" (amanat - a person whom the empire took from a community as a hostage)(Citation: 134).
@@ -36,6 +32,14 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: after the decision to create the line of Cossack stanitsas "the systematic expulsion of the Chechens began. In the end the largest community of Lesser Chechnya - Karabulak - was deprived of its lands entirely" (the Karabulaks - a Vainakh community between Chechnya and Ingushetia)(Citation: 125).
     The sweep of December 1846 squeezed the inhabitants off the plain physically: the imperial officer Poltoratsky, a participant of the expedition, recorded - "the country around the Aldy hamlets kept emptying: the auls were burned, and their inhabitants were pushed further into the forests"(Citation: 122).
+  pl: |-
+    Po spustoszeniu Auchu (czeczeńskiej krainy na północnym wschodzie) latem 1841 roku imperium przesiedliło lojalne wobec niego auchowskie rodziny z ich ziemi.
+    Imperialny historyk Jurow zapisał: „Do 21 czerwca we wsiach Aktasz i Jurt-Auch zebrało się 180 rodzin; na rękojmię uległości oddały jako amanatów najbardziej szanowane osoby i wysłały swoje stada na wypas do Sałatau” (amanat - człowiek, którego imperium zabierało ze wspólnoty jako zakładnika)(Citation: 134).
+    Gdy wojska odchodziły we wrześniu, rodziny uprowadzono z ojczystej ziemi: historyk N. I. Pokrowski - „wiernych caratowi Auchowców osiedlono w kumyckich aułach, gdzie szybko trafili pod ciężką rękę kumyckich książąt”(Citation: 129).
+    Nacisk na rodziny był dwustronny: według Jurowa Auchowcom, którzy przeszli na stronę imperium, groziło, że rozprawi się z nimi imamat, „pozostawało im jedno - mocno trzymać się Rosjan”(Citation: 134) - wybór między dwiema groźbami skończył się utratą domu i podporządkowaniem obcym władcom.
+    Tworzenie Linii Sunżeńskiej szło przez wypędzanie ludzi, którzy na niej mieszkali.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: po decyzji o utworzeniu linii stanic kozackich „zaczęło się planowe wypędzanie Czeczenów. Ostatecznie największa wspólnota Małej Czeczenii - Karabułak - całkowicie straciła swoje ziemie” (Karabułacy - wajnachska wspólnota między Czeczenią a Inguszetią)(Citation: 125).
+    Czystka z grudnia 1846 roku wypierała mieszkańców z równiny fizycznie: imperialny oficer Połtoracki, uczestnik ekspedycji, zapisał - „okolica wokół chutorów ałdyńskich coraz bardziej pustoszała: auły palono, a ich mieszkańców spychano dalej w lasy”(Citation: 122).
   uk: |-
     Після розорення Ауху (чеченської області на північному сході) влітку 1841 року імперія переселила лояльні їй ауховські сім'ї з їхньої землі.
     Імперський історик Юров записав: «До 21-го червня в сс. Акташ і Юрт-Аух зібралося 180 сімейств; у заставу покірності вони доставили аманатами найпочесніших осіб і відправили свої стада на пасовище в Салатау» (аманат - людина, яку імперія забирала з громади як заручника)(Citation: 134).

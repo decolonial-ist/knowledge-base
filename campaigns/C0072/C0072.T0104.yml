@@ -1,31 +1,28 @@
 type: procedure
 id: C0072.T0104
 campaign:
-  C0072:
-    en: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
-    uk: 'Радянсько-Українська війна: перше вторгнення і маріонетковий уряд (грудень 1917 - квітень 1918)'
-    ru: 'Советско-Украинская война: первое вторжение и марионеточное правительство (декабрь 1917 - апрель 1918)'
+  C0072: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
 created: 2026-04-27
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: ukrainians
+  T0104: Mass Killings of Civilians
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    22. ledna (4. února) 1918, pět dní před zabráním Kyjeva, podepsal Muravjov (velitel sovětských vojsk operujících proti Centrální radě Ukrajiny) na stanici Darnycja u Kyjeva rozkaz č. 9: „Vojskům obou armád nařizuji nemilosrdně zničit v Kyjevě všechny důstojníky a junkery, hajdamáky, monarchisty a všechny nepřátele revoluce. Jednotky, které zachovávaly neutralitu, musí být okamžitě rozpuštěny, jejich majetek předat Vojenskému revolučnímu výboru města Kyjeva“(Citation: 614).
+    Antonov-Ovsejenko (velel celému tažení do Ukrajiny) otiskl tento rozkaz ve svých zápiscích spolu se snímkem Muravjovova rukopisu a napsal, že rozkaz „ihned svým tónem a nařízením o vraždění všech podezřelých osob bez soudu rozrušil naši stranickou organizaci a sovětské úřady“(Citation: 611).
+    28. ledna (10. února) se Kyjevský sovět dělnických a vojenských zástupců (orgán právě té sovětské moci, kterou přivedla vojska) usnesl: „Sovět vyjadřuje rozhodné odsouzení neustávajícího lynčování zajatců, které poskvrňuje slavné vítězství proletariátu. Ti, kdo se zostudili vraždou bezbranných, musí být vyloučeni z řad socialistické armády a předáni revolučnímu soudu. Dost násilí!“(Citation: 617).
+    19. března 1918 přišli členové výboru 1. revoluční armády se stížností na Muravjova za Dzeržinským, šéfem Čeky, tajné policie bolševiků(Citation: 496).
+    5. května Dzeržinskij vypověděl před vyšetřovací komisí: „náš nejhorší nepřítel by nám nemohl způsobit tolik škody, kolik jí způsobil on svými děsivými masakry, popravami, zvůlí, tím, že dal vojákům právo drancovat města a vesnice. To všechno prováděl jménem naší sovětské moci a popouzel proti nám veškeré obyvatelstvo. Drancování a násilí — to byla jeho vědomá vojenská taktika“(Citation: 496).
+    Sám Muravjov z vězení téhož dne, 5. května, vylíčil obvinění takto: „nebylo proti mně vzneseno obvinění, kromě ústního ‚za drancování, opilství a vraždy‘“(Citation: 618).
+    9. června 1918 prezidium Všeruského ústředního výkonného výboru, nejvyššího orgánu sovětské moci, na základě zprávy Krylenka z vyšetřovací komise zastavilo řízení pro neexistenci skutkové podstaty trestného činu(Citation: 496).
+    Mychajlo Hruševskyj, předseda Centrální rady, o veliteli v roce 1921 psal: „hlavní velitel, bývalý četník Muravjov, se už v únoru chlubil střílením Ukrajinců a pustošením jejich majetku“(Citation: 250).
   en: |-
     On 22 January (4 February) 1918, five days before the seizure of Kyiv, Muravyov (commander of the Soviet troops acting against the Central Rada of Ukraine) signed order No. 9 at Darnytsia station near Kyiv: "I order the troops of both armies to mercilessly destroy in Kyiv all officers and cadets, Haidamaks, monarchists and all enemies of the revolution. Units that kept neutrality must be immediately disbanded, their property handed over to the Military Revolutionary Committee of the city of Kyiv"(Citation: 614).
     Antonov-Ovseyenko (who commanded the whole expedition into Ukraine) printed this order in his notes together with a reproduction of Muravyov's handwritten original and wrote that the order "at once, by its tone and by its instruction on summary reprisal against all suspicious persons, alarmed our party organization and the Soviet authorities"(Citation: 611).
@@ -35,6 +32,15 @@ description:
     Muravyov himself, from prison on the same day, 5 May, conveyed the accusation this way: "no charge has been brought against me, apart from a verbal one 'for plunder, drunkenness and murders'"(Citation: 618).
     On 9 June 1918 the presidium of the All-Russian Central Executive Committee, the highest organ of Soviet power, on the report of Krylenko from the investigative commission, closed the case for absence of a crime(Citation: 496).
     Mykhailo Hrushevsky, head of the Central Rada, wrote about the commander in 1921: "the chief commandant, the former gendarme Muravyov, back in February boasted of shooting Ukrainians and of ruining their property"(Citation: 250).
+  pl: |-
+    22 stycznia (4 lutego) 1918 roku, pięć dni przed zagarnięciem Kijowa, Murawjow (dowódca wojsk sowieckich działających przeciw Centralnej Radzie Ukrainy) na stacji Darnica pod Kijowem podpisał rozkaz nr 9: „Wojskom obu armii rozkazuję bezlitośnie zniszczyć w Kijowie wszystkich oficerów i junkrów, hajdamaków, monarchistów i wszystkich wrogów rewolucji. Oddziały, które zachowywały neutralność, mają zostać niezwłocznie rozformowane, ich mienie przekazać Komitetowi Wojskowo-Rewolucyjnemu m. Kijowa”(Citation: 614).
+    Antonow-Owsiejenko (dowodził całą wyprawą na Ukrainę) wydrukował ten rozkaz w swoich zapiskach razem ze zdjęciem rękopisu Murawjowa i napisał, że rozkaz „od razu swoim tonem i poleceniem rozprawienia się bez sądu ze wszystkimi podejrzanymi osobami poruszył naszą organizację partyjną i władze sowieckie”(Citation: 611).
+    28 stycznia (10 lutego) Kijowska Rada Delegatów Robotniczych i Żołnierskich (organ tej samej władzy sowieckiej, którą przyniosły wojska) postanowiła: „Rada wyraża zdecydowane potępienie nieustających samosądów nad jeńcami, które plamią chwalebne zwycięstwo proletariatu. Ci, którzy zhańbili się zabijaniem bezbronnych, powinni zostać usunięci z szeregów armii socjalistycznej i oddani pod sąd rewolucyjny. Dość przemocy!”(Citation: 617).
+    19 marca 1918 roku członkowie komitetu 1 armii rewolucyjnej przyszli ze skargą na Murawjowa do Dzierżyńskiego, szefa Czeki, tajnej policji bolszewików(Citation: 496).
+    5 maja Dzierżyński zeznał przed komisją śledczą: „nasz najgorszy wróg nie mógłby wyrządzić nam tyle szkody, ile on wyrządził swoim koszmarnym rozprawianiem się z ludźmi, rozstrzeliwaniami, samowolą, daniem żołnierzom prawa do grabieży miast i wsi. Wszystko to robił w imieniu naszej władzy sowieckiej, nastawiając przeciw nam całą ludność. Grabieże i przemoc — to była jego świadoma taktyka wojskowa”(Citation: 496).
+    Sam Murawjow z więzienia tego samego dnia, 5 maja, przekazał oskarżenie tak: „nie postawiono mi zarzutu, poza ustnym «za grabieże, pijaństwo i zabójstwa»”(Citation: 618).
+    9 czerwca 1918 roku prezydium WCIK, najwyższego organu władzy sowieckiej, po sprawozdaniu Krylenki z komisji śledczej umorzyło sprawę z braku znamion przestępstwa(Citation: 496).
+    Mychajło Hruszewski, przewodniczący Centralnej Rady, pisał o dowódcy w 1921 roku: „główny komendant, były żandarm Murawjow, jeszcze w lutym chwalił się rozstrzeliwaniem Ukraińców i rujnowaniem ich dobytku”(Citation: 250).
   uk: |-
     22 січня (4 лютого) 1918 року, за п'ять днів до захоплення Києва, Муравйов (командувач радянських військ, що діяли проти Центральної Ради України) на станції Дарниця під Києвом підписав наказ № 9: «Військам обох армій наказую нещадно знищити в Києві всіх офіцерів і юнкерів, гайдамаків, монархістів і всіх ворогів революції. Частини, які тримали нейтралітет, мають бути негайно розформовані, їхнє майно передати до Військово-революційного комітету м. Києва»(Citation: 614).
     Антонов-Овсієнко (командував усім походом в Україну) надрукував цей наказ у своїх записках разом зі знімком рукопису Муравйова й написав, що наказ «одразу своїм тоном і розпорядженням про безсудну розправу над усіма підозрілими особами схвилював нашу партійну організацію та радянську владу»(Citation: 611).

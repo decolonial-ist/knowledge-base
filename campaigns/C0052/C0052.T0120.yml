@@ -1,35 +1,31 @@
 type: procedure
 id: C0052.T0120
 campaign:
-  C0052:
-    en: Stalinist Terror and the End of Ukrainization (1922–1939)
-    uk: Сталінський терор і кінець українізації (1922–1939)
-    ru: Сталинский террор и конец украинизации (1922–1939)
+  C0052: Stalinist Terror and the End of Ukrainization (1922–1939)
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0120:
-    en: Extermination Based on Identity
-    uk: Винищення за ознакою ідентичності
-    ru: Истребление по признаку идентичности
-people: ukrainians
+  T0120: Extermination Based on Identity
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Cílená fyzická likvidace národní kulturní elity.
+    Oficiální obrat stvrdilo usnesení ÚV VKS(b) a Rady lidových komisařů „O obilních dodávkách na Ukrajině, na Severním Kavkaze a v Západní oblasti“ ze 14. prosince 1932 s podpisy Stalina a Molotova: ukrajinizace byla prohlášena za provedenou „mechanicky“, což podle textu usnesení „usnadnilo buržoazně-nacionalistickým živlům, petljurovcům apod. vytvořit si legální krytí, své kontrarevoluční buňky a organizace“(Citation: 461).
+    Termín „rozstřílené obrození“ právě označuje „represivní politik[u] komunistické Moskvy, zaměřen[ou] na fyzickou likvidaci ukrajinské intelektuální elity 20.—30. let 20. století (šířeji — veškeré národně uvědomělé ukrajinské inteligence) a na tabuizaci jejích tvůrčích výsledků“(Citation: 196).
   en: |-
     The targeted physical annihilation of the national cultural elite.
     The official turn was sealed by the resolution of the Central Committee of the VKP(b) and the Council of People's Commissars "On Grain Procurements in Ukraine, the North Caucasus, and the Western Region" of 14 December 1932, signed by Stalin and Molotov: Ukrainization was declared to have been carried out "mechanically," which, in the resolution's own words, "made it easier for bourgeois-nationalist elements, Petliurites and the like to create their legal covers, their counter-revolutionary cells and organizations"(Citation: 461).
     The term "Executed Renaissance" denotes precisely "the repressive policy of communist Moscow aimed at the physical destruction of the Ukrainian intellectual elite of the 1920s–30s (more broadly – of the entire nationally conscious Ukrainian intelligentsia) and the tabooing of its creative achievements"(Citation: 196).
+  pl: |-
+    Celowe fizyczne wyniszczenie narodowej elity kulturalnej.
+    Oficjalny zwrot utrwaliła uchwała KC WKP(b) i Rady Komisarzy Ludowych „O skupie zboża na Ukrainie, Kaukazie Północnym i w Obwodzie Zachodnim” z 14 grudnia 1932 roku z podpisami Stalina i Mołotowa: ogłoszono, że ukrainizację przeprowadzono „mechanicznie”, co, według tekstu uchwały, „ułatwiło elementom burżuazyjno-nacjonalistycznym, petlurowcom i in. tworzenie swoich legalnych przykrywek, swoich kontrrewolucyjnych komórek i organizacji”(Citation: 461).
+    Termin „rozstrzelane odrodzenie” oznacza właśnie „represyjn[ą] polityk[ę] komunistycznej Moskwy, nastawion[ą] na fizyczne wyniszczenie ukraińskiej elity intelektualnej lat 20.—30. XX wieku (szerzej — całej świadomej narodowo ukraińskiej inteligencji) i tabuizację jej osiągnięć twórczych”(Citation: 196).
   uk: |-
     Цілеспрямоване фізичне знищення національної культурної еліти.
     Офіційний розворот закріпила постанова ЦК ВКП(б) і Раднаркому «Про хлібозаготівлі на Україні, Північному Кавказі та в Західній області» від 14 грудня 1932 року за підписами Сталіна й Молотова: українізацію оголошено проведеною «механічно», що, за текстом постанови, «полегшило буржуазно-націоналістичним елементам, петлюрівцям та ін. створення своїх легальних прикриттів, своїх контрреволюційних осередків та організацій»(Citation: 461).

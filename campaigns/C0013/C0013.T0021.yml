@@ -1,35 +1,31 @@
 type: procedure
 id: C0013.T0021
 campaign:
-  C0013:
-    en: The Lebedyn Executions (1708–1709)
-    uk: Лебединські страти (1708–1709)
-    ru: Лебединские казни (1708–1709)
+  C0013: The Lebedyn Executions (1708–1709)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: ukrainians
+  T0021: Neutralization of the Opposition
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Zničení politického vedení, které hetmana podpořilo: za Mazepou šla „celá (!) generální staršina“ a z levobřežních plukovníků zůstali carovi věrni jen čtyři(Citation: 4).
+    Vyšetřování staršiny se řídilo z carského hlavního stanu, kde „za pobytu v Lebedynu a Sumách Petr a Menšikov v lednu 1709“ řídili vraždění(Citation: 4).
+    Církevní trest zařídili na přímé nařízení cara - dopisem z 31. října 1708 (č. 2795) Petr I. uložil metropolitovi Stefanu Javorskému: „račte ho za takový jeho čin veřejně v katedrálním chrámu proklít...“(Citation: 4)(Citation: 394).
   en: |-
     The destruction of the political leadership that supported the hetman: "the entire (!) general starshyna" followed Mazepa, and of the Left-Bank colonels only four remained loyal to the tsar(Citation: 4).
     The investigation of the officers was directed from the tsar's headquarters, where "being at Lebedyn and Sumy, Peter and Menshikov in January 1709" oversaw the reprisals(Citation: 4).
     The ecclesiastical punishment was arranged by the tsar's direct order - by a letter of 31 October 1708 (No. 2795) Peter I instructed metropolitan Stefan Yavorsky: "be pleased to have him, for such a deed of his, publicly cursed in the cathedral church..."(Citation: 4)(Citation: 394).
+  pl: |-
+    Zniszczenie kierownictwa politycznego, które poparło hetmana: za Mazepą poszła „cała (!) starszyzna generalna”, a z pułkowników lewobrzeżnych wierni carowi pozostali tylko czterej(Citation: 4).
+    Śledztwo przeciw starszyźnie prowadzono z carskiej kwatery, gdzie „przebywając w Łebedynie i Sumach, Piotr i Mienszykow w styczniu 1709 roku” kierowali rozprawianiem się z nią(Citation: 4).
+    Karę cerkiewną przeprowadzono na bezpośrednie polecenie cara - listem z 31 października 1708 roku (nr 2795) Piotr I nakazał metropolicie Stefanowi Jaworskiemu: „raczcie go za taki jego czyn publicznie w cerkwi soborowej obłożyć klątwą...”(Citation: 4)(Citation: 394).
   uk: |-
     Знищення політичного керівництва, що підтримало гетьмана: за Мазепою пішла «вся (!) генеральна старшина», а з лівобережних полковників залишилися вірними цареві лише четверо(Citation: 4).
     Слідство над старшиною велося з царської ставки, де «перебуваючи в Лебедині й Сумах, Петро і Меншиков у січні 1709 року» керували розправою(Citation: 4).

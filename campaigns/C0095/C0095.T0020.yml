@@ -1,34 +1,28 @@
 type: procedure
 id: C0095.T0020
 campaign:
-  C0095:
-    en: Attempted Coup d'État by the GKChP (August 1991)
-    uk: Спроба державного перевороту ГКЧП (серпень 1991)
-    ru: Попытка государственного переворота ГКЧП (август 1991)
+  C0095: Attempted Coup d'État by the GKChP (August 1991)
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0020:
-    en: Staging a Coup
-    uk: Організація перевороту
-    ru: Организация переворота
-people: ukrainians
+  T0020: Staging a Coup
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Ozbrojené uchvácení moci: prohlášení GKČP z 18. srpna 1991 oznámilo přechod pravomocí prezidenta SSSR: „V souvislosti s tím, že Michail Sergejevič Gorbačov nemůže ze zdravotních důvodů vykonávat povinnosti prezidenta SSSR, a s přechodem… pravomocí prezidenta Svazu SSR na viceprezidenta SSSR Gennadije Ivanoviče Janajeva… vytvořit Státní výbor pro výjimečný stav v SSSR (GKČP SSSR)“(Citation: 176).
+    Puč byl načasován tak, aby zmařil nové smluvní ustavení Svazu: „Vzniku GKČP předcházel takzvaný novoogarjovský proces - jednání prezidenta SSSR Gorbačova s vedoucími představiteli svazových republik o podpisu nové Svazové smlouvy, zahájená 23. dubna 1991 v jeho venkovské rezidenci Novo-Ogarjovo“(Citation: 213) - převrat tento proces přerušil.
   en: |-
     An armed seizure of power: the GKChP statement of 18 August 1991 announced the transfer of the USSR president's powers: "In connection with the impossibility, for reasons of health, of Mikhail Sergeevich Gorbachev performing the duties of President of the USSR and the transfer… of the powers of the President of the USSR to Vice-President Gennady Ivanovich Yanayev… to form the State Committee for the State of Emergency in the USSR"(Citation: 176).
     The putsch was timed to derail the treaty-based reconstitution of the Union: "The formation of the GKChP was preceded by the so-called Novo-Ogaryovo process - negotiations begun on April 23, 1991 by USSR President Gorbachev at his suburban residence of Novo-Ogaryovo with the leaders of the union republics on the signing of a new Union Treaty"(Citation: 213) - the coup cut this process short.
+  pl: |-
+    Zbrojne zagarnięcie władzy: oświadczenie GKCzP z 18 sierpnia 1991 roku ogłosiło przejście uprawnień prezydenta ZSRR: „W związku z niemożnością pełnienia ze względu na stan zdrowia przez Gorbaczowa Michaiła Siergiejewicza obowiązków Prezydenta ZSRR i przejściem… uprawnień Prezydenta Związku SRR na wiceprezydenta ZSRR Janajewa Giennadija Iwanowicza… utworzyć Państwowy Komitet Stanu Wyjątkowego w ZSRR (GKCzP ZSRR)”(Citation: 176).
+    Pucz zaplanowano tak, by zerwać ponowne ustanowienie Związku w drodze traktatu: „Utworzenie GKCzP poprzedził tak zwany proces nowoogariowski - rozpoczęte 23 kwietnia 1991 roku rozmowy prezydenta ZSRR Gorbaczowa w jego podmiejskiej rezydencji Nowo-Ogariowo z przywódcami republik związkowych o podpisaniu nowego Traktatu związkowego”(Citation: 213) - zamach przerwał ten proces.
   uk: |-
     Збройне захоплення влади: заява ГКЧП від 18 серпня 1991 року оголосила про перехід повноважень президента СРСР: «У зв'язку з неможливістю за станом здоров'я виконання Горбачовим Михайлом Сергійовичем обов'язків Президента СРСР і переходом… повноважень Президента Союзу РСР до віцепрезидента СРСР Янаєва Геннадія Івановича… утворити Державний комітет з надзвичайного стану в СРСР (ГКЧП СРСР)»(Citation: 176).
     Путч було приурочено до зриву договірного перезаснування Союзу: «Утворенню ГКЧП передував так званий новоогарьовський процес - започатковані 23 квітня 1991 переговори президента СРСР М.Горбачова в його заміській резиденції Ново-Огарьово з керівниками союзних республік про підписання нового Союзного договору»(Citation: 213) - переворот обірвав цей процес.

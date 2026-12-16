@@ -1,31 +1,68 @@
 type: procedure
 id: C1193.T0167.001
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0167.001:
-    en: False Guarantees of Safety
-    uk: Фальшиві гарантії безпеки
-    ru: Ложные гарантии безопасности
-people: nokhchi
+  T0167.001: False Guarantees of Safety
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti slibovali vesnicím Ičkerie, že se Čečenců nedotknou, pokud vesnice odevzdá zbraně, vyvede Ozbrojené síly Ičkerie nebo k sobě pustí ruská vojska, a potom vesnice, které jim uvěřily, plenili, bombardovali a útočili na ně.
+
+    Ruští generálové a důstojníci dávali sliby starostům vesnic a stařešinům na svých stanovištích, ústně nebo formou písemné smlouvy(Citation: 662).
+
+    V polovině ledna 1995 stařešinové stanice Assinovskaja na západě Ičkerie vpustili ruská vojska, která přes tlampače a v letácích slibovala, že se nikoho nedotknou.
+    Okupanti plenili domy, týrali Čečence a do 16. února ze stanice odešly všechny čečenské rodiny (více: „Plenění“)(Citation: 654).
+
+    21. února 1995 se starosta Samašek, vesnice na západě Ičkerie, a stařešinové zeptali na ruském stanovišti u vesnice generála okupačních vojsk Kosolapova, co udělat, aby ve vesnici nebyla válka.
+    Ve zprávě Pozorovatelské mise ruských ochránců lidských práv je uvedena generálova odpověď: „Je třeba odevzdat těžké zbraně, vytvořit oddíl domobrany o 40-45 lidech k ochraně vesnice, sepsat protokol o shodě s razítky imáma a předsedy [vesnické správy], vysvětlit to lidem — to je všechno, co se od vás žádá“.
+    6.-7. března byli bojovníci armády Ičkerie z jiných vesnic na žádost Čečenců ze Samašek nuceni odejít.
+    8. března starosta vesnice, imám a pět stařešinů podepsali smlouvu s ruskými vojsky.
+    Vesnice se zavázala odevzdat těžké zbraně a vyvést armádu Ičkerie a stařešinové na oplátku žádali ruská vojska, aby do Samašek nevstupovala a nepoužívala sílu proti čečenským civilistům.
+    Generál Kosolapov smlouvu podepsal a jedno vyhotovení dal starostovi vesnice(Citation: 662).
+
+    Po 18 dnech od smlouvy, 26. března 1995, ruští letci ze šesti vrtulníků ostřelovali Samašky raketami a těžce zranili čtyři Čečence.
+    28. března plukovník, který velel ruskému stanovišti u vesnice, požadoval odevzdání ručních zbraní, ačkoli to ve smlouvě nebylo.
+    Starosta Samašek sebral ve vesnici šest samopalů a předal je okupantům.
+    6. dubna zástupce velitele okupačních vojsk Romanov požadoval, aby vesnice vpustila vnitřní vojska ministerstva vnitra Ruska (předchůdce dnešní Rosgvardie) a do sedmi hodin ráno 7. dubna odevzdala 264 samopalů (více: „Kolektivní tresty“).
+    Stařešinové odpověděli, že tolik zbraní ve vesnici není, a starosta Samašek požádal o tři dny, aby sebral asi padesát samopalů.
+    Romanov odmítl.
+    7. dubna okupanti ostřelovali Samašky z minometů a zaútočili na vesnici.
+    7. a 8. dubna ruští vojáci zabili ve vesnici 103 čečenských civilistů, které ochránci lidských práv sepsali jmenovitě (více: „Masové vraždění civilistů“)(Citation: 662).
+    11. dubna pět stařešinů ze Samašek předalo ochráncům lidských práv na ruském stanovišti písemné prohlášení: „Uvěřili jsme ministerstvu vnitra Ruska… donutili jsme všechny domobrance odejít z naší vesnice Samašky. Uvěřili jsme vojákům, že se v takovém případě civilního obyvatelstva nedotknou. A znovu lež. 7. dubna začal specnaz ministerstva vnitra Ruska vstupovat do vesnice“(Citation: 662)(Citation: 1136).
+
+    Kolem 20. dubna 1995 stařešinové Išchoj-Jurtu, vesnice na východě Ičkerie, k sobě pustili ruské vojáky, kteří slibovali, že vesnicí jen projdou(Citation: 27).
+    Okupanti stříleli ze samopalů na domy a zabili ženu, která nesla dítě, a dítě přežilo(Citation: 655).
+
+    Na jaře 1996 ruská vojska obkličovala vesnice Ičkerie a ostřelovala je (více: „Kolektivní tresty“)(Citation: 988).
+    Potom okupanti a loutková vláda v Grozném podepisovali s vesnicí „Protokol o míru a shodě“.
+    Vesnice se zavazovala, že k sobě nepustí bojovníky armády Ičkerie, a Rusko na oplátku slibovalo, že ji ušetří bojů(Citation: 681).
+    14. března velitel okupačních vojsk na jihozápadě Ičkerie Artěmov dal ruským poslancům čestné slovo, že na Samašky nezaútočí, protože vesnice odevzdává zbraně(Citation: 988).
+    15. března okupanti na vesnici zaútočili a zabili nejméně 35 čečenských civilistů (více: „Nerozlišující útoky“)(Citation: 27).
+
+    31. března 1996 ruský prezident Jelcin dekretem č. 435 označil „podepsání protokolů o míru a shodě“ za jeden z hlavních směrů svého programu pro Čečenskou republiku(Citation: 1326).
+    Podle údajů francouzské agentury AFP ještě před dekretem, do 28. března, podepsalo protokoly s okupačními vojsky víc než 120 vesnic Ičkerie(Citation: 1385).
+    2. dubna Rusko a loutková vláda podepsaly „Protokol o míru a shodě“ s Šalaži, vesnicí jihozápadně od Grozného(Citation: 27).
+    V noci na 3. dubna a 4. dubna ruští letci vesnici bombardovali, zničili desítky domů, zabili tři Čečence a víc než tři sta jich zranili (více: „Nerozlišující útoky“)(Citation: 27)(Citation: 988).
+    Do 20. dubna podle slov hlavy loutkové vlády Zavgajeva protokol nepodepsalo jen 15 vesnic a měst Ičkerie(Citation: 27).
+    25. dubna ruští letci bombardovali Čiški, vesnici jižně od Grozného, která krátce předtím podepsala „Protokol o míru a shodě“.
+    Letci zabili jednu Čečenku a zranili další dva Čečence(Citation: 27).
+
+    Ochránci lidských práv z Memorialu píší: „Před nerozlišujícími útoky, údery ze vzduchu a dělostřeleckým ostřelováním někdy neochránilo ani příměří, ani to, že obec podepsala ‚protokol o míru a shodě‘, ani dokonce obsazení vesnice nebo města federálními [ruskými] vojsky“(Citation: 27).
+    Tim Guldimann, vedoucí mise Organizace pro bezpečnost a spolupráci v Evropě v Grozném od ledna 1996, v roce 1998 psal, že velitel okupačních vojsk a hlava loutkové vlády Zavgajev tyto protokoly vesnicím zčásti vnucovali(Citation: 681).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers promised the villages of Ichkeria not to touch the Chechens if a village handed over its weapons, sent away the Armed Forces of Ichkeria or let Russian troops in, and then looted, bombed and stormed the villages that had believed them.
@@ -75,6 +112,55 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci obiecywali wsiom Iczkerii, że nie tkną Czeczenów, jeśli wieś odda broń, wyprowadzi Siły Zbrojne Iczkerii albo wpuści do siebie wojska rosyjskie, a potem grabili, bombardowali i szturmowali wsie, które im uwierzyły.
+
+    Rosyjscy generałowie i oficerowie składali obietnice naczelnikom wsi i starszyźnie na swoich posterunkach, ustnie albo w formie pisemnej umowy(Citation: 662).
+
+    W połowie stycznia 1995 roku starszyzna stanicy Assinowskaja na zachodzie Iczkerii wpuściła wojska rosyjskie, które przez głośniki i w ulotkach obiecywały, że nikogo nie tkną.
+    Okupanci grabili domy, znęcali się nad Czeczenami i do 16 lutego ze stanicy odeszły wszystkie czeczeńskie rodziny (więcej: „Grabież”)(Citation: 654).
+
+    21 lutego 1995 roku naczelnik Samaszek, wsi na zachodzie Iczkerii, i starszyzna zapytali na rosyjskim posterunku pod wsią generała wojsk okupacyjnych Kosołapowa, co zrobić, żeby we wsi nie było wojny.
+    W raporcie Misji Obserwacyjnej rosyjskich obrońców praw człowieka przytoczono odpowiedź generała: „Trzeba oddać ciężką broń, utworzyć do ochrony wsi oddział pospolitego ruszenia liczący 40-45 ludzi, sporządzić protokół zgody z pieczęciami imama i przewodniczącego [administracji wsi], wyjaśnić to ludziom — i to wszystko, czego się od was wymaga”.
+    6-7 marca bojownicy armii Iczkerii z innych wsi na żądanie Czeczenów z Samaszek byli zmuszeni odejść.
+    8 marca naczelnik wsi, imam i pięciu członków starszyzny podpisali umowę z wojskami rosyjskimi.
+    Wieś zobowiązała się oddać ciężką broń i wyprowadzić armię Iczkerii, a starszyzna w zamian prosiła wojska rosyjskie, by nie wchodziły do Samaszek i nie używały siły wobec czeczeńskich cywilów.
+    Generał Kosołapow podpisał umowę i oddał jeden egzemplarz naczelnikowi wsi(Citation: 662).
+
+    Po 18 dniach od umowy, 26 marca 1995 roku, rosyjscy lotnicy z sześciu śmigłowców ostrzelali Samaszki rakietami i ciężko ranili czterech Czeczenów.
+    28 marca pułkownik, który dowodził rosyjskim posterunkiem pod wsią, zażądał oddania broni strzeleckiej, choć w umowie tego nie było.
+    Naczelnik Samaszek zebrał we wsi sześć automatów i przekazał je okupantom.
+    6 kwietnia zastępca dowódcy wojsk okupacyjnych Romanow zażądał, by wieś wpuściła wojska wewnętrzne MSW Rosji (poprzedników dzisiejszej Rosgwardii) i do siódmej rano 7 kwietnia oddała 264 automaty (więcej: „Kary zbiorowe”).
+    Starszyzna odpowiedziała, że tyle broni we wsi nie ma, a naczelnik Samaszek poprosił o trzy dni, żeby zebrać około pięćdziesięciu automatów.
+    Romanow odmówił.
+    7 kwietnia okupanci ostrzelali Samaszki z moździerzy i szturmowali wieś.
+    7 i 8 kwietnia rosyjscy wojskowi zabili we wsi 103 czeczeńskich cywilów, których obrońcy praw człowieka spisali imiennie (więcej: „Masowe zabójstwa cywilów”)(Citation: 662).
+    11 kwietnia pięciu członków starszyzny Samaszek przekazało obrońcom praw człowieka na rosyjskim posterunku pisemne oświadczenie: „Uwierzyliśmy MSW Rosji… zmusiliśmy wszystkich członków pospolitego ruszenia, żeby odeszli z naszej wsi Samaszki. Uwierzyliśmy wojskowym, że w takim wypadku nie tkną ludności cywilnej. I znów kłamstwo. 7 kwietnia specnaz MSW Rosji zaczął wchodzić do wsi”(Citation: 662)(Citation: 1136).
+
+    Około 20 kwietnia 1995 roku starszyzna Iszchoj-Jurtu, wsi na wschodzie Iczkerii, wpuściła do siebie rosyjskich wojskowych, którzy obiecywali, że tylko przejdą przez wieś(Citation: 27).
+    Okupanci strzelali z automatów do domów i zabili kobietę, która niosła dziecko, a dziecko przeżyło(Citation: 655).
+
+    Wiosną 1996 roku wojska rosyjskie otaczały wsie Iczkerii i je ostrzeliwały (więcej: „Kary zbiorowe”)(Citation: 988).
+    Następnie okupanci i marionetkowy rząd w Groznym podpisywali ze wsią „Protokół o pokoju i zgodzie”.
+    Wieś zobowiązywała się nie wpuszczać do siebie bojowników armii Iczkerii, a Rosja w zamian obiecywała, że oszczędzi jej walk(Citation: 681).
+    14 marca dowódca wojsk okupacyjnych na południowym zachodzie Iczkerii Artiemow dał rosyjskim deputowanym słowo honoru, że nie będzie szturmował Samaszek, bo wieś oddaje broń(Citation: 988).
+    15 marca okupanci szturmowali wieś i zabili co najmniej 35 czeczeńskich cywilów (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+
+    31 marca 1996 roku prezydent Rosji Jelcyn dekretem nr 435 nazwał „podpisanie protokołów o pokoju i zgodzie” jednym z głównych kierunków swojego programu dla Republiki Czeczeńskiej(Citation: 1326).
+    Według francuskiej agencji AFP jeszcze przed dekretem, do 28 marca, ponad 120 wsi Iczkerii podpisało protokoły z wojskami okupacyjnymi(Citation: 1385).
+    2 kwietnia Rosja i marionetkowy rząd podpisały „Protokół o pokoju i zgodzie” z Szałaży, wsią na południowy zachód od Groznego(Citation: 27).
+    W nocy z 2 na 3 kwietnia i 4 kwietnia rosyjscy lotnicy bombardowali wieś, zburzyli dziesiątki domów, zabili trzech Czeczenów i ranili ponad trzystu (więcej: „Ataki bez rozróżnienia”)(Citation: 27)(Citation: 988).
+    Do 20 kwietnia, według szefa marionetkowego rządu Zawgajewa, protokołu nie podpisało tylko 15 wsi i miast Iczkerii(Citation: 27).
+    25 kwietnia rosyjscy lotnicy bombardowali Cziszki, wieś na południe od Groznego, która niedługo wcześniej podpisała „Protokół o pokoju i zgodzie”.
+    Lotnicy zabili jedną Czeczenkę i ranili jeszcze dwóch Czeczenów(Citation: 27).
+
+    Obrońcy praw człowieka z „Memoriału” piszą: „Przed atakami bez rozróżnienia, uderzeniami z powietrza i ostrzałem artyleryjskim nie chroniły niekiedy ani rozejm, ani podpisanie przez miejscowość «protokołu o pokoju i zgodzie», ani nawet zajęcie wsi lub miasta przez wojska federalne [rosyjskie]”(Citation: 27).
+    Tim Guldimann, od stycznia 1996 roku szef misji Organizacji Bezpieczeństwa i Współpracy w Europie w Groznym, pisał w 1998 roku, że dowódca wojsk okupacyjnych i szef marionetkowego rządu Zawgajew po części narzucali te protokoły wsiom(Citation: 681).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти обіцяли селам Ічкерії не чіпати чеченців, якщо село здасть зброю, виведе Збройні сили Ічкерії або пустить до себе російські війська, а потім грабували, бомбили і штурмували села, які їм повірили.

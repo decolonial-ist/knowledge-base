@@ -4,24 +4,21 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 parent:
-  T0114:
-    en: Educational Assimilation
-    uk: Освітня асиміляція
-    ru: Образовательная ассимиляция
+  T0114: Educational Assimilation
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Conversion of Schools to the Metropole's Language
-  uk: Переведення шкіл на мову метрополії
-  ru: Перевод школ на язык метрополии
+  TA0005: Persistence
+name: Conversion of Schools to the Metropole's Language
 contributors: []
 description:
+  cs: |-
+    V rámci vzdělávací asimilace mohou agresoři úplně a nuceně převádět výuku ve všech vzdělávacích zařízeních do jazyka kolonizátora.
+    Zbavení původního národa práva vzdělávat děti v mateřském jazyce vede k prudkému přetržení kulturní kontinuity a k úplnému začlenění místního obyvatelstva do informačního prostoru agresora.
   en: |-
     As part of educational assimilation, aggressors may carry out a total, forced conversion of the teaching process in all educational institutions to the colonizer's language.
     Depriving the Indigenous people of the right to educate their children in their native language leads to a rapid rupture of cultural continuity and the complete integration of the local population into the aggressor's information space.
+  pl: |-
+    W ramach asymilacji edukacyjnej agresorzy mogą całkowicie i przymusowo przestawiać nauczanie we wszystkich placówkach edukacyjnych na język kolonizatora.
+    Pozbawienie rdzennego narodu prawa do uczenia dzieci w języku ojczystym prowadzi do gwałtownego zerwania ciągłości kulturowej i pełnego włączenia miejscowej ludności do przestrzeni informacyjnej agresora.
   uk: |-
     У межах освітньої асиміляції агресори можуть здійснювати тотальне, примусове переведення навчального процесу в усіх освітніх закладах на мову колонізатора.
     Позбавлення корінного народу права навчати дітей рідною мовою призводить до стрімкого розриву культурної спадкоємності та повної інтеграції місцевого населення в інформаційний простір агресора.

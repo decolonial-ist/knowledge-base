@@ -1,29 +1,17 @@
 type: procedure
 id: C1113.T0019
 campaign:
-  C1113:
-    en: '[UNCONFIRMED — awaiting primary source] Military intervention and the rout of Buturlin''s forces (1604–1605) [UNCONFIRMED — awaiting primary source]'
-    uk: '[НЕ ПІДТВЕРДЖЕНО — очікує першоджерела] Воєнна інтервенція та розгром військ Бутурліна (1604–1605) [НЕ ПІДТВЕРДЖЕНО — очікує першоджерела]'
-    ru: '[НЕ ПОДТВЕРЖДЕНО — ждёт первоисточника] Военная интервенция и разгром войск Бутурлина (1604–1605) [НЕ ПОДТВЕРЖДЕНО — ждёт первоисточника]'
+  C1113: '[UNCONFIRMED — awaiting primary source] Military intervention and the rout of Buturlin''s forces (1604–1605) [UNCONFIRMED — awaiting primary source]'
 created: 2026-06-13
 modified: 2026-06-13
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: 'The occupation administration of the Tsardom of Muscovy brought in a large grouping of regular troops: historian M. M. Ibragimov points out that «in 1604 he dispatched 10 000 streltsy to the Caucasus»(Citation: 86), while historian E. N. Kusheva notes that «the campaign of 1604-1605 was undertaken with quite considerable forces»(Citation: 83).'

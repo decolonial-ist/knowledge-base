@@ -1,31 +1,21 @@
 type: procedure
 id: C0006.T0004
 campaign:
-  C0006:
-    en: Publication of the "Synopsis" (1674)
-    uk: Видання «Синопсиса» (1674)
-    ru: Издание «Синопсиса» (1674)
+  C0006: Publication of the "Synopsis" (1674)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0004:
-    en: Rewriting of History
-    uk: Переписування історії
-    ru: Переписывание истории
-people: ukrainians
+  T0004: Rewriting of History
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0011:
-    en: Moscow Patriarchate
-    uk: Московський патріархат
-    ru: Московский патриархат
+  S0011: Moscow Patriarchate
 contributors: []
 description:
+  cs: 'K ideologickému zdůvodnění zabrání dostali moskevští vládci hotový historický kánon: „‚SYNOPSIS‘, ‚Synopsis aneb Krátký výbor z různých letopisců o počátku slovanoruského národa‘ — historické dílo, poprvé vydané tiskárnou Kyjevskopečerské lávry (1674)“(Citation: 196) – kniha konstruovala společnou „slovanoruskou“ minulost a zpětně tak legitimizovala vládu Moskvy nad Kyjevem.'
   en: 'For the ideological justification of the seizure, the Muscovite authorities received a ready-made historical canon: "the ''SYNOPSIS,'' ''Synopsis, or a Brief Collection from Various Chroniclers on the Origin of the Slaveno-Rossian People'' – a historical work first published by the printing house of the Kyiv-Pechersk Lavra (1674)"(Citation: 196) – the book constructed a shared "Slaveno-Rossian" past, legitimizing Moscow''s rule over Kyiv retroactively.'
+  pl: 'Do ideologicznego uzasadnienia zagarnięcia władze moskiewskie dostały gotowy kanon historyczny: „«SYNOPSIS», «Synopsis albo krótki zbiór z różnych latopisarzy o początku narodu słowianorosyjskiego» — dzieło historyczne, po raz pierwszy wydane przez drukarnię Ławry Kijowsko-Peczerskiej (1674)”(Citation: 196) – książka konstruowała wspólną „słowianorosyjską” przeszłość, legitymizując wstecz władzę Moskwy nad Kijowem.'
   uk: 'Для ідеологічного обґрунтування захоплення московська влада отримала готовий історичний канон: «„СИНОПСИС“, «Синопсис, або коротке зібрання від різних літописців про початок славеноросійського народу» — істор. твір, вперше виданий друкарнею Києво-Печерської лаври (1674)»(Citation: 196) – книга конструювала спільне «славеноросійське» минуле, легітимізуючи владу Москви над Києвом заднім числом.'
   ru: 'Для идеологического обоснования захвата московские власти получили готовый исторический канон: «„СИНОПСИС“, «Синопсис или краткое собрание от различных летописцев о начале славенороссийского народа» — исторический труд, впервые изданный типографией Киево-Печерской лавры (1674)»(Citation: 196) – книга конструировала общее «славенороссийское» прошлое, легитимизируя власть Москвы над Киевом задним числом.'

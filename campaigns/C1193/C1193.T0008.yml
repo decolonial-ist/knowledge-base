@@ -1,31 +1,73 @@
 type: procedure
 id: C1193.T0008
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: nokhchi
+  T0008: Deprivation of Agency
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko neuznávalo Ičkerii jako nezávislý stát a jejího zvoleného prezidenta a vládu - jako stranu války a jednání.
+
+    9. prosince 1994, dva dny před otevřenou invazí, předseda ruské vlády Černomyrdin usnesením č. 1360 nařídil ministerstvu vnitra a ministerstvu obrany odzbrojit „nezákonné ozbrojené formace“ (tak Rusko nazývalo Ozbrojené síly Ičkerie)(Citation: 651).
+    17. prosince ruský prezident Jelcin dekretem č. 2200 vytvořil pro Ičkerii ruskou správu.
+    20. prosince ruská vláda usnesením č. 1411 zavázala všechny podniky, organizace a instituce republiky plnit rozhodnutí této správy (více: „Zavedení nového systému správy“)(Citation: 27).
+
+    Prezident, ministři a generálové Ruska po celou válku odmítali jednat s vedením Ičkerie nebo požadovali, aby nejdřív odevzdalo zbraně a rozpustilo její armádu(Citation: 27).
+
+    1. února 1995 úřadující generální prokurátor Ruska Iljušenko obvinil Džochara Dudajeva, zvoleného prezidenta Ičkerie, z vlastizrady, výzev k terorismu, porušení národnostní a rasové rovnosti a zákona o referendech(Citation: 1369).
+    Generální prokuratura Ruska vydala příkaz k zatčení čečenského prezidenta a vyhlásila po něm celoruské pátrání(Citation: 27).
+
+    30. července 1995 Rusko podepsalo s Ičkerií dohodu o zastavení bojových akcí.
+    Ruská delegace připsala k jejímu prvnímu řádku, že Ičkerie není uznána zákonodárstvím Ruska(Citation: 1580)(Citation: 1131).
+
+    12. prosince 1994, den po otevřené invazi, ruská delegace na jednání ve Vladikavkazu, hlavním městě Severní Osetie, požadovala od zástupců Ičkerie, aby uznali republiku za součást Ruska(Citation: 27).
+
+    17. prosince 1994 prezident Ičkerie Džochar Dudajev oznámil Jelcinovi telegramem, že nařídil zastavit palbu na ruská vojska, a navrhl zahájit bez předběžných podmínek jednání, která povede sám(Citation: 1342).
+    18. prosince Jelcin telegramem přikázal prezidentovi Ičkerie, aby se ještě týž den dostavil do Mozdoku, města v Ruskem ovládané Severní Osetii, ke štábu okupačních vojsk a podepsal dokument o odevzdání zbraní a zastavení palby(Citation: 1342)(Citation: 27).
+    Tisková služba ruského prezidenta sdělila ruské agentuře ITAR-TASS, že na další telegramy čečenského prezidenta nikdo odpovídat nebude(Citation: 1343).
+    23. prosince Džochar Dudajev vzkázal přes ruského zmocněnce pro lidská práva Sergeje Kovaljova ruskému ministru zahraničí Kozyrevovi, že je připraven okamžitě zastavit palbu a jednat o všem, včetně odzbrojení armády Ičkerie, ale odpověď z Moskvy nedostal(Citation: 27).
+    27. prosince Jelcin v televizním projevu k občanům Ruska prohlásil: „režim v Grozném [tak ruský prezident nazýval vládu Ičkerie] je nezákonný“, a o jednání řekl: „Předmět jednání - zastavení palby a odevzdání zbraní“(Citation: 747)(Citation: 27).
+    31. prosince ruská armáda zahájila útok na Groznyj, hlavní město Ičkerie (více: „Vojenská intervence“)(Citation: 27).
+
+    18. ledna 1995 ruský prezident Jelcin řekl v ruské televizi, že s Džocharem Dudajevem mluvit nebude(Citation: 27).
+    Od února do června 1995 ruský ministr obrany Gračov a velitel okupačních vojsk Kulikov odpovídali na návrhy příměří od Aslana Maschadova, náčelníka Hlavního štábu Ozbrojených sil Ičkerie, že budou mluvit jen o odevzdání zbraní a rozpuštění armády Ičkerie(Citation: 654)(Citation: 27)(Citation: 1411).
+    19. května 1995 Jelcin odmítl zákon, kterým 12. dubna ruští poslanci uložili vládě Ruska okamžitě zahájit přímá jednání s vedením Ičkerie bez předběžných podmínek(Citation: 27)(Citation: 1373).
+    5. července 1995, dva týdny po zahájení jednání s Ičkerií v Grozném, předseda ruské vlády Černomyrdin a ruští vyjednavači oznámili, že o jejím statusu jednat nebudou(Citation: 27).
+
+    10. ledna 1996 předseda ruské vlády Černomyrdin řekl: „Čečensko — to je Rusko“(Citation: 1122).
+    11. ledna ruská vláda v dopise generálnímu tajemníkovi OSN označila za příčinu války státní moc Ičkerie, kterou prohlásila za nezákonnou, a samotnou Ičkerii - za součást Ruska(Citation: 658).
+    7. dubna ruský ministr pro národnostní záležitosti Michajlov řekl, že stranami jednání se mají stát velitelé Ozbrojených sil Ičkerie.
+    17. dubna ruský ministr spravedlnosti Kovaljov prohlásil, že s Džocharem Dudajevem, „subjektem trestního řízení“, přímá jednání nejsou možná, a navrhl mu, aby přišel k ruskému soudu.
+    21. dubna ruští vojáci zabili prezidenta Ičkerie (více: „Neutralizace opozice“).
+    25. dubna ministr spravedlnosti Kovaljov oznámil, že jednání s veliteli Ozbrojených sil Ičkerie povede loutková vláda v Grozném(Citation: 27).
+
+    27. května 1996 ruský prezident Jelcin přijal v Kremlu k jednání o zastavení palby delegaci Ičkerie v čele se Zelimchanem Jandarbijevem, úřadujícím prezidentem Ičkerie.
+    Ruští organizátoři setkání vyhradili zástupcům Ičkerie místa po straně stolu a Jelcin si sedl do jeho čela.
+    Zelimchan Jandarbijev požadoval, aby seděl naproti ruskému prezidentovi, jako při jednání dvou států, a na Jelcinovo „Posaďte se“ mu u jednacího stolu odpověděl: „Na takový tón si nesednu“.
+    Ruský prezident si přesedl doprostřed stolu(Citation: 1134).
+    Ruská delegace nevepsala do ujednání o zastavení palby názvy stran a předseda ruské vlády Černomyrdin a Zelimchan Jandarbijev se pod ně podepsali příjmeními bez funkcí.
+    Ruský ministr pro národnostní záležitosti Michajlov to novinářům vysvětlil na tiskové konferenci v ruské agentuře Interfax: „Kdyby se napsalo ‚Ičkerie‘, znamenalo by to prakticky uznávat existenci republiky, která neexistuje...“(Citation: 1134).
+    28. května ruští organizátoři setkání nedovolili delegaci Ičkerie setkat se s moskevskými novináři a večer delegace odletěla do Ruskem ovládaného Ingušska(Citation: 27).
+
+    25. července 1996 generál Pulikovskij, zastupující velitel okupačních vojsk, řekl novinářům, že s veliteli Ozbrojených sil Ičkerie bude jednat jen o místě a čase odevzdání zbraní(Citation: 1421).
+    28. července Pulikovskij odpověděl ve vysílání ruské televizní stanice RTR na návrh Aslana Maschadova jednat o ukončení války, že neví, kde má vedení Ičkerie hledat(Citation: 1161)(Citation: 27).
+
+    Ochránci lidských práv z Memorialu píší, že prezident a vláda Ruska nazývali válku svou vnitřní záležitostí(Citation: 27).
+
+    31. srpna 1996 generál Lebeď, tajemník Bezpečnostní rady Ruska, a Aslan Maschadov, náčelník Hlavního štábu Ozbrojených sil Ičkerie, podepsali v Chasavjurtu, městě v Ruskem ovládaném Dagestánu, dohody o stažení okupačních vojsk (více: „Fiktivní smlouvy“).
+    Rusko a Ičkerie odložily rozhodnutí o nezávislosti Ičkerie o pět let, do 31. prosince 2001(Citation: 661)(Citation: 27).
+    Slovo „Ičkerie“ v dohodách není: republika je v nich nazvána Čečenskou republikou(Citation: 661).
+    V září 1999 ruská armáda vtrhla do Ičkerie podruhé od roku 1994(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia did not recognize Ichkeria as an independent state, nor its elected president and government as a party to the war and to negotiations.
@@ -80,6 +122,60 @@ description:
     Russia and Ichkeria postponed the decision on the independence of Ichkeria for five years, until 31 December 2001(Citation: 661)(Citation: 27).
     The word "Ichkeria" does not appear in the agreements: the republic is called the Chechen Republic(Citation: 661).
     In September 1999, the Russian army invaded Ichkeria for the second time since 1994(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja nie uznawała Iczkerii za niepodległe państwo, a jej wybranych prezydenta i rządu - za stronę wojny i rokowań.
+
+    9 grudnia 1994 roku, dwa dni przed otwartą inwazją, premier Rosji Czernomyrdin rozporządzeniem nr 1360 rozkazał MSW i ministerstwu obrony rozbroić „nielegalne formacje zbrojne” (tak Rosja nazywała Siły Zbrojne Iczkerii)(Citation: 651).
+    17 grudnia prezydent Rosji Jelcyn dekretem nr 2200 utworzył dla Iczkerii rosyjską administrację.
+    20 grudnia rząd Rosji rozporządzeniem nr 1411 zobowiązał wszystkie przedsiębiorstwa, organizacje i instytucje republiki do wykonywania decyzji tej administracji (więcej: „Wprowadzanie nowego systemu rządów”)(Citation: 27).
+
+    Prezydent, ministrowie i generałowie Rosji przez całą wojnę odmawiali rokowań z kierownictwem Iczkerii albo żądali, by najpierw złożyć broń i rozwiązać jej armię(Citation: 27).
+
+    1 lutego 1995 roku pełniący obowiązki prokuratora generalnego Rosji Iljuszenko oskarżył Dżochara Dudajewa, wybranego prezydenta Iczkerii, o zdradę stanu, nawoływanie do terroryzmu, naruszenie równości narodowej i rasowej oraz ustawy o referendach(Citation: 1369).
+    Prokuratura Generalna Rosji wydała nakaz aresztowania czeczeńskiego prezydenta i rozesłała za nim ogólnorosyjski list gończy(Citation: 27).
+
+    30 lipca 1995 roku Rosja podpisała z Iczkerią porozumienie o zaprzestaniu działań wojennych.
+    Rosyjska delegacja dopisała do jego pierwszej linijki, że ustawodawstwo Rosji nie uznaje Iczkerii(Citation: 1580)(Citation: 1131).
+
+    12 grudnia 1994 roku, nazajutrz po otwartej inwazji, rosyjska delegacja na rokowaniach we Władykaukazie, stolicy Osetii Północnej, zażądała od przedstawicieli Iczkerii, by uznali republikę za część Rosji(Citation: 27).
+
+    17 grudnia 1994 roku prezydent Iczkerii Dżochar Dudajew powiadomił Jelcyna telegramem, że rozkazał przerwać ogień do wojsk rosyjskich, i zaproponował, by bez warunków wstępnych rozpocząć rokowania, które sam poprowadzi(Citation: 1342).
+    18 grudnia Jelcyn telegramem kazał prezydentowi Iczkerii jeszcze tego samego dnia stawić się w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej, w sztabie wojsk okupacyjnych i podpisać dokument o złożeniu broni i przerwaniu ognia(Citation: 1342)(Citation: 27).
+    Służba prasowa prezydenta Rosji przekazała rosyjskiej agencji ITAR-TASS, że na kolejne telegramy czeczeńskiego prezydenta odpowiedzi nie będzie(Citation: 1343).
+    23 grudnia Dżochar Dudajew przekazał przez rosyjskiego rzecznika praw człowieka Siergieja Kowalowa ministrowi spraw zagranicznych Rosji Kozyriewowi, że jest gotów natychmiast przerwać ogień i prowadzić rokowania o wszystkim, w tym o rozbrojeniu armii Iczkerii, ale odpowiedzi z Moskwy nie dostał(Citation: 27).
+    27 grudnia Jelcyn w telewizyjnym orędziu do obywateli Rosji ogłosił: „reżim w Groznym [tak prezydent Rosji nazywał rząd Iczkerii] jest nielegalny”, a o rokowaniach powiedział: „Przedmiot rokowań - przerwanie ognia i złożenie broni”(Citation: 747)(Citation: 27).
+    31 grudnia armia rosyjska rozpoczęła szturm Groznego, stolicy Iczkerii (więcej: „Interwencja zbrojna”)(Citation: 27).
+
+    18 stycznia 1995 roku prezydent Rosji Jelcyn powiedział w rosyjskiej telewizji, że z Dżocharem Dudajewem rozmawiać nie będzie(Citation: 27).
+    Od lutego do czerwca 1995 roku minister obrony Rosji Graczow i dowódca wojsk okupacyjnych Kulikow odpowiadali na propozycje rozejmu, które składał Asłan Maschadow, szef Sztabu Głównego Sił Zbrojnych Iczkerii, że będą rozmawiać tylko o złożeniu broni i rozwiązaniu armii Iczkerii(Citation: 654)(Citation: 27)(Citation: 1411).
+    19 maja 1995 roku Jelcyn odrzucił ustawę, którą 12 kwietnia rosyjscy deputowani polecili rządowi Rosji natychmiast rozpocząć bezpośrednie rokowania z kierownictwem Iczkerii bez warunków wstępnych(Citation: 27)(Citation: 1373).
+    5 lipca 1995 roku, dwa tygodnie po rozpoczęciu rokowań z Iczkerią w Groznym, premier Rosji Czernomyrdin i rosyjscy negocjatorzy ogłosili, że nie będą rozmawiać o jej statusie(Citation: 27).
+
+    10 stycznia 1996 roku premier Rosji Czernomyrdin powiedział: „Czeczenia — to Rosja”(Citation: 1122).
+    11 stycznia rząd Rosji w liście do sekretarza generalnego ONZ nazwał przyczyną wojny władze Iczkerii, ogłaszając je nielegalnymi, a samą Iczkerię - częścią Rosji(Citation: 658).
+    7 kwietnia rosyjski minister do spraw narodowości Michajłow powiedział, że stronami rokowań powinni zostać dowódcy Sił Zbrojnych Iczkerii.
+    17 kwietnia minister sprawiedliwości Rosji Kowalow oświadczył, że z Dżocharem Dudajewem, „podmiotem postępowania karnego”, bezpośrednie rokowania są niemożliwe, i zaproponował mu, by przyszedł do rosyjskiego sądu.
+    21 kwietnia rosyjscy wojskowi zabili prezydenta Iczkerii (więcej: „Neutralizacja opozycji”).
+    25 kwietnia minister sprawiedliwości Kowalow ogłosił, że rokowania z dowódcami Sił Zbrojnych Iczkerii poprowadzi marionetkowy rząd w Groznym(Citation: 27).
+
+    27 maja 1996 roku prezydent Rosji Jelcyn przyjmował na Kremlu na rokowaniach o przerwaniu ognia delegację Iczkerii na czele z Zelimchanem Jandarbijewem, pełniącym obowiązki prezydenta Iczkerii.
+    Rosyjscy organizatorzy spotkania wyznaczyli przedstawicielom Iczkerii miejsca z boku stołu, a Jelcyn usiadł u jego szczytu.
+    Zelimchan Jandarbijew zażądał miejsca naprzeciw prezydenta Rosji, jak na rokowaniach dwóch państw, a na „Niech pan siada” Jelcyna odpowiedział mu przy stole rokowań: „Przy takim tonie nie usiądę”.
+    Prezydent Rosji przesiadł się na miejsce pośrodku stołu(Citation: 1134).
+    Rosyjska delegacja nie wpisała do porozumienia o przerwaniu ognia nazw stron i premier Rosji Czernomyrdin z Zelimchanem Jandarbijewem podpisali się pod nim nazwiskami bez stanowisk.
+    Rosyjski minister do spraw narodowości Michajłow wyjaśnił to dziennikarzom na konferencji prasowej w rosyjskiej agencji „Interfax”: „Gdyby napisać «Iczkeria», to praktycznie uznać istnienie republiki, która nie istnieje...”(Citation: 1134).
+    28 maja rosyjscy organizatorzy spotkania nie pozwolili delegacji Iczkerii spotkać się z moskiewskimi dziennikarzami i wieczorem delegacja odleciała do kontrolowanej przez Rosję Inguszetii(Citation: 27).
+
+    25 lipca 1996 roku generał Pulikowski, pełniący obowiązki dowódcy wojsk okupacyjnych, powiedział dziennikarzom, że z dowódcami Sił Zbrojnych Iczkerii omówi tylko miejsce i czas złożenia broni(Citation: 1421).
+    28 lipca Pulikowski odpowiedział na antenie rosyjskiego kanału telewizyjnego RTR na propozycję Asłana Maschadowa, by omówić zakończenie wojny, że nie wie, gdzie szukać kierownictwa Iczkerii(Citation: 1161)(Citation: 27).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że prezydent i rząd Rosji nazywali wojnę swoją sprawą wewnętrzną(Citation: 27).
+
+    31 sierpnia 1996 roku generał Lebiedź, sekretarz Rady Bezpieczeństwa Rosji, i Asłan Maschadow, szef Sztabu Głównego Sił Zbrojnych Iczkerii, podpisali w Chasawjurcie, mieście w kontrolowanym przez Rosję Dagestanie, porozumienia o wycofaniu wojsk okupacyjnych (więcej: „Fikcyjne traktaty”).
+    Rosja i Iczkeria odłożyły decyzję o niepodległości Iczkerii na pięć lat, do 31 grudnia 2001 roku(Citation: 661)(Citation: 27).
+    Słowa „Iczkeria” w porozumieniach nie ma: republikę nazwano Republiką Czeczeńską(Citation: 661).
+    We wrześniu 1999 roku armia rosyjska wtargnęła do Iczkerii po raz drugi od 1994 roku(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія не визнавала Ічкерію незалежною державою, а її обраних президента та уряд - стороною війни і переговорів.

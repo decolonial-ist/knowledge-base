@@ -1,31 +1,34 @@
 type: procedure
 id: C1178.T0032
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: nokhchi
+  T0032: Legal Segregation of the Population
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    „Kulakem“ nazývali kolonizátoři rolníka, kterého označili za „zámožného“.
+    V Čečensku úředníci zapisovali člověka mezi „kulaky“ bez soudu a kolonizátor mu vzápětí bral práva.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „K omezení politického vlivu kulaků se používalo takové opatření, jako je odnětí (dočasné nebo trvalé) volebního práva. V roce 1926 tak bylo z účasti ve volbách vyřazeno 1,3% voličů a v roce 1927 — už 4,5%“(Citation: 125).
+    Ve zprávě o prověrce stranické organizace Čečenské autonomní oblasti, odeslané 7.-9. března 1931 Všeruskému ústřednímu výkonnému výboru - nejvyššímu orgánu okupační moci RSFSR, se píše: „Lišenců [lidí zbavených volebního práva] bylo ve volební kampani 1928/29 11 279 osob, v průměru 6,8 % v oblasti, v některých vesnicích okruhů dosahovalo procento 30 a v Galančožském okruhu až 40 %“(Citation: 533).
+    Vedení krajského výboru strany („Severokavkazský krajkom VKS(b)“) v lednu 1930 připravovalo usnesení o vysídlení rolnických rodin a do návrhu zapsalo: „vysídlení podléhají výhradně osoby zbavené volebního práva a také kulaci, kteří náhodou volebního práva zbaveni nebyli“(Citation: 543).
+    Úředníci sestavovali seznamy „kulaků“ nazdařbůh a stranický dozor to přiznával.
+    Předseda Severokavkazské krajské kontrolní komise Larin v únoru 1930 hlásil: v Avturech a Šali „z 18 hospodářství vedených na seznamu individuálního zdanění [zvýšené daně] se 4 hospodářství ukázala jako naprosto nekulacká: jedno chudé rolnické a tři střední rolnická“; v Kurčaloji zapsali na „kulacký seznam“ 12 chudých rolnických a 7 středních rolnických hospodářství, zatímco 89 hospodářství, která kolonizátor sám vedl ve svých daňových seznamech jako zámožná, se na „kulacký seznam“ nedostalo(Citation: 537).
+    Larin pojmenoval i cíl „obilních úkolů“ - norem obilí, které kolonizátor aulům přikazoval mu odevzdat: „Cíl byl bohulibý: vnést těmito úkoly do horských aulů rozvrstvení, a vyšel pravý opak“(Citation: 537).
+    Rolníky zapsané mezi „kulaky“ a střední rolníky kolonizátor soudil za neodevzdání obilí a neplacení daní - a ani soudy impéria v těchto případech vinu nenacházely: podle Larinova výpočtu jich 40% skončilo v podstatě osvobozením.
+    Do listopadu 1929 „bylo projednáno 265 případů proti kulakům a 132 proti středním rolníkům“; z 265 případů proti „kulakům“ „bylo 30 osvobozeno a 26 odsouzeno podmíněně“, dalších 58 lidí dostalo nucené práce a i takové rozsudky Larin přičetl k osvobozením: „osvobozeno bylo 40%“(Citation: 537).
+    Impérium prověřovalo i své vesnické sověty - orgány, které v aulech dosadilo místo čečenské samosprávy, - a vylučovalo z nich Čečence s „nesprávnou“ minulostí.
+    Larin hlásil: „V 5 horských okruzích bylo ve složení vesnických sovětů zjištěno 215 lidí zjevně cizího živlu. Jsou tam kulaci i obchodníci, bývalí staršinové i bývalí policisté, bývalí bandité i duchovenstvo“; rezoluci oblastní konference strany, která vyhlásila „úplnou očistu složení vesnických sovětů od cizích a kulackých živlů“, opravoval: „Mírně řečeno, bylo to řečeno neopatrně“(Citation: 537).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Jestliže v roce 1928 bylo v celém Čečensku postiženo represemi 62 kulaků, o rok později dosáhl počet postižených 356 lidí... V důsledku těchto represí se do konce roku 1931 počet kulackých hospodářství v Čečensku oproti roku 1929 snížil třikrát“(Citation: 125).
+    Velitel okupačních vojsk Severokavkazského vojenského okruhu Bělov, který bojoval proti povstalým Čečencům, ve zprávě krajskému výboru strany uváděl mezi příčinami povstání „nesprávné odnímání volebního práva středním rolníkům a v řadě případů i chudým rolníkům“, které se v Itum-Kalinském okruhu stalo masovým(Citation: 533).
   en: |-
     A "kulak" was what the colonizers called a peasant they deemed "well-off".
     In Chechnya officials entered a person into the "kulaks" without any trial, and the colonizer then stripped him of his rights.
@@ -45,6 +48,21 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "If in 1928 62 kulaks were repressed across the whole of Chechnya, a year later the number of the repressed reached 356 people... As a result of these repressions, by the end of 1931 the number of kulak households in Chechnya had shrunk threefold compared to 1929"(Citation: 125).
     Belov, commander of the occupation troops of the North Caucasus Military District, who fought against the insurgent Chechens, in his report to the krai committee of the party named among the causes of the uprising "the incorrect disenfranchisement of middle peasants, and in a number of cases of poor peasants as well", which in the Itum-Kali okrug had become mass practice(Citation: 533).
+  pl: |-
+    „Kułakiem” kolonizatorzy nazywali chłopa, którego uznali za „zamożnego”.
+    W Czeczenii urzędnicy zapisywali człowieka do „kułaków” bez sądu, a zaraz potem kolonizator odbierał mu prawa.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Żeby ograniczyć wpływ polityczny kułactwa, stosowano taki środek jak pozbawienie (czasowe lub stałe) praw wyborczych. W 1926 r. od udziału w wyborach odsunięto w ten sposób 1,3% wyborców, a w 1927 r. — już 4,5%”(Citation: 125).
+    W raporcie z inspekcji organizacji partyjnej Czeczeńskiego Obwodu Autonomicznego, wysłanym 7-9 marca 1931 roku do Wszechrosyjskiego Centralnego Komitetu Wykonawczego - najwyższego organu władzy okupacyjnej RFSRR, napisano: „Liszeńców [pozbawionych prawa wyborczego] w kampanii ponownych wyborów 1928/29 r. było 11 279 os., średnio 6,8 % w obwodzie, w niektórych miejscowościach okręgów odsetek dochodził do 30, a w okręgu gałanczoskim do 40 %”(Citation: 533).
+    Kierownictwo komitetu krajowego partii („Północnokaukaski krajkom WKP(b)”) w styczniu 1930 roku przygotowywało uchwałę o wysiedleniu rodzin chłopskich i zapisało w projekcie: „wysiedleniu podlegają wyłącznie pozbawieni praw wyborczych, a także kułacy, którzy przypadkiem nie zostali pozbawieni praw wyborczych”(Citation: 543).
+    Urzędnicy sporządzali listy „kułaków” na chybił trafił, a partyjny nadzór to przyznawał.
+    Przewodniczący Północnokaukaskiej Krajowej Komisji Kontroli Łarin raportował w lutym 1930 roku: w Awturach i Szali „z 18 gospodarstw figurujących na liście opodatkowania indywidualnego [podwyższonego podatku] 4 gospodarstwa okazały się zupełnie niekułackie: jedno biedniackie i trzy średniackie”; w Kurczałoju na „listę kułacką” wpisano 12 gospodarstw biedniackich i 7 średniackich, a 89 gospodarstw, które kolonizator sam uznawał za zamożne w swoich spisach podatkowych, na „listę kułacką” nie trafiło(Citation: 537).
+    Łarin podał też cel „zadań zbożowych” - norm zboża, które kolonizator kazał aułom mu oddać: „Cel był szczytny: wnieść tymi zadaniami rozwarstwienie do górskich aułów, a wyszło akurat odwrotnie”(Citation: 537).
+    Chłopów zapisanych do „kułaków” i średniaków kolonizator sądził za nieoddanie zboża i niepłacenie podatków - i nawet imperialne sądy nie znajdowały w tych sprawach winy: według obliczeń Łarina 40% zakończyło się w istocie uniewinnieniem.
+    Do listopada 1929 roku „rozpatrzono spraw przeciw kułakom 265, a przeciw średniakom 132”; z 265 spraw przeciw „kułakom” „uniewinniono 30 i skazano warunkowo 26”, jeszcze 58 osób dostało roboty przymusowe, a takie wyroki Łarin też zaliczył do uniewinnień: „uniewinniono 40%”(Citation: 537).
+    Imperium sprawdzało nawet swoje rady wiejskie - organy, które narzuciło aułom zamiast czeczeńskiego samorządu - i wykluczało z nich Czeczenów z „niewłaściwą” przeszłością.
+    Łarin raportował: „W 5 okręgach górskich stwierdzono w składzie rad wiejskich 215 osób z wyraźnie obcego elementu. Są tam i kułacy, i handlarze, i była starszyzna, i byli policjanci, i byli bandyci, i duchowieństwo”; rezolucję obwodowej konferencji partii, która ogłosiła „pełne oczyszczenie składu rad wiejskich z elementów obcych i kułackich”, poprawiał: „Delikatnie mówiąc, powiedziano to nieostrożnie”(Citation: 537).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Jeśli w 1928 r. w całej Czeczenii represjonowano 62 kułaków, to rok później liczba represjonowanych sięgnęła 356 osób... W wyniku tych represji na koniec 1931 r. liczba gospodarstw kułackich w Czeczenii zmniejszyła się w porównaniu z 1929 r. trzykrotnie”(Citation: 125).
+    Dowódca wojsk okupacyjnych Północnokaukaskiego Okręgu Wojskowego Biełow, który walczył przeciw czeczeńskim powstańcom, w raporcie dla komitetu krajowego partii wymieniał wśród przyczyn powstania „nieprawidłowe pozbawianie praw wyborczych średniaków, a w szeregu przypadków także biedniaków”, które w okręgu itum-kalińskim stało się masowe(Citation: 533).
   uk: |-
     «Куркулем» колонізатори називали селянина, якого вважали «заможним».
     У Чечні чиновники записували людину в «куркулі» без суду, а слідом колонізатор відбирав у неї права.

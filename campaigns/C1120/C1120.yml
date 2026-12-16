@@ -3,15 +3,20 @@ id: C1120
 created: 2026-06-14
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1617-01-01
 last_seen: 1618-12-31
 contributors: []
-name:
-  en: Punitive campaign and the devastation of the Nokhchi mountain communities (1617–1618)
-  uk: Каральний похід і розорення гірських спільнот Нохчі (1617–1618)
-  ru: Карательный поход и разорение горных обществ нохчи (1617–1618)
+name: Punitive campaign and the devastation of the Nokhchi mountain communities (1617–1618)
 description:
+  cs: |-
+    Okupační správa Těrského města podnikla ozbrojenou invazi do horských území Nochčiů.
+    Historička J. N. Kuševová konstatuje, že vojenské tažení těrských oddílů do hor v roce 1618 se uskutečnilo „na žádost ‚uvarského knížete Nucala a jeho bratra murzy Sulemana a murzy Turlova, syna knížete Černého‘“(Citation: 83).
+    Kuševová dodává, že „V roce 1621 se sloužící kabardský kníže Sunčalej Janglyčevič Čerkasskij a jeho syn kníže Šoloch v prosebných listech odvolávali na svou účast na tažení těrských vojáků do hor, které se uskutečnilo v roce 1618“(Citation: 83).
+    Příprava operace zahrnovala nucenou mobilizaci: v prosebném listu caru Michailu Fjodorovičovi kabardský kníže Šoloch hlásil, že „mě... vojevoda Mikita Dmitrejevič Veljaminov posílal s mým otcem do tvé panovnické služby... na ty, kdo tě, panovníku, neposlouchají, na mičkizské lidi, na jejich osady“(Citation: 82).
+    Oddíly přešly „přes hory a horskými roklemi, neschůdnými místy“(Citation: 82) a vrhly se na osady.
+    V obdobném dokumentu kabardský kníže Sunčalej Janglyčevič Čerkasskij hlásil, že „mnoho šibutských a kalkanských a jerochanských a mičkizských osad vypálili a úplně zpustošili a pobrali mnoho zajatců a mnoho dalších li[dí] pobili“(Citation: 82).
+    Kuševová konstatuje, že poté, co oddíly „poplenily ‚šibutské, kalkanské, jerochanské a mičkizské osady‘“, bylo původní obyvatelstvo donuceno k podřízení: „‚šibutští, kalkanští, jerochanští a mičkizští lidé... přiznali svou vinu‘“(Citation: 83), načež horalé „požádali o milost a dali Těrskému městu šerť a amanáty“(Citation: 82).
   en: |-
     The occupation administration of the town of Terki undertook an armed invasion of the mountain lands of the Nokhchi.
     Historian E. N. Kusheva states that the 1618 military campaign of the Terek detachments into the mountains took place «at the request of «the Uvar Nutsal prince and his brother Suleman-murza and the Cherny prince's son Turlov-murza»»(Citation: 83).
@@ -20,6 +25,14 @@ description:
     Having made the crossing «through the mountains and along mountain crevices, through impassable places»(Citation: 82), the detachments descended upon the settlements.
     In a similar document, the Kabardian prince Sunchaley Yanglychevich Cherkassky reported that they «burned down and utterly devastated many Shibut, and Kalkan, and Erokhan, and Michkiz kabaks, and took many captives, and killed many other peo[ple]»(Citation: 82).
     Kusheva states that after the detachments «had made war upon «the Shibut, and Kalkan, and Erokhan, and Michkiz kabaks»», the Indigenous population was forced into submission: ««the Shibut, and Kalkan, and Erokhan, and Michkiz people... acknowledged their guilt»»(Citation: 83), as a result of which the mountaineers «petitioned in submission and gave the shert (oath) and amanats to the town of Terki»(Citation: 82).
+  pl: |-
+    Administracja okupacyjna Grodu Terskiego dokonała zbrojnej inwazji na górskie ziemie Nochczi.
+    Historyczka J. N. Kuszewa stwierdza, że wyprawa wojenna oddziałów terskich w góry w 1618 roku odbyła się „na prośbę «awarskiego księcia Nucała, jego brata Sulemana-murzy i syna Czarnego księcia, Turłowa-murzy»”(Citation: 83).
+    Kuszewa dodaje, że „W 1621 r. służebny kabardyjski książę Sunczalej Jangłyczewicz Czerkasski i jego syn, książę Szołoch, powoływali się w petycjach na swój udział w wyprawie terskich żołnierzy w góry, która odbyła się w 1618 r.”(Citation: 83).
+    Przygotowania do operacji obejmowały przymusową mobilizację: w petycji do cara Michała Fiodorowicza kabardyjski książę Szołoch informował, że „posyłał mnie... wojewoda Mikita Dmitrijewicz Wieljaminow z moim ojcem na twoją, władco, służbę... na nieposłusznych tobie, władco, ludzi miczkiskich, na ich osady”(Citation: 82).
+    Po przejściu „przez góry i górskimi rozpadlinami, miejscami nie do przebycia”(Citation: 82) oddziały uderzyły na osady.
+    W podobnym dokumencie kabardyjski książę Sunczalej Jangłyczewicz Czerkasski donosił, że „wiele szybuckich, kałkańskich, jerochańskich i miczkiskich osad wypalili i całkiem spustoszyli, pojmali wielu ludzi w niewolę, a wielu innych zabili”(Citation: 82).
+    Kuszewa stwierdza, że po tym jak oddziały „najechały «szybuckie, kałkańskie, jerochańskie i miczkiskie osady»”, ludność rdzenną zmuszono do podporządkowania się: „«ludzie szybuccy, kałkańscy, jerochańscy i miczkiscy... uznali swoją winę»”(Citation: 83), a w rezultacie górale „uderzyli czołem, złożyli szert [przysięgę] i dali amanatów do Grodu Terskiego”(Citation: 82).
   uk: |-
     Окупаційна адміністрація Терського міста здійснила збройне вторгнення на гірські землі Нохчі.
     Історик Е. Н. Кушева констатує, що воєнний похід терських загонів 1618 року в гори відбувся «на прохання «уварського Нуцала князя і брата його Сулемана-мурзи та сина Чорного князя Турлова-мурзи»»(Citation: 83).

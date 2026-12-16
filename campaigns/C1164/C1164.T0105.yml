@@ -1,31 +1,27 @@
 type: procedure
 id: C1164.T0105
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1839-1840 imperiální vojska vypálila desítky čečenských sídel.
+    Při květnové invazi do Ičkerie (horského jihovýchodního Čečenska) roku 1839 si imperiální důstojník Miljutin, účastník tažení, den po dni zapisoval: „Nedaleký aul Balansu byl nalezen opuštěný obyvateli a vydán ohni“, „Všechny auly ležící po stranách cesty (Nake-Jurt, Cezyn-Irzau, Doba-Jurt) byly nalezeny opuštěné obyvateli a vydány ohni“, a o zničení Sajasanu, sídla šejcha Tašu-Hadžiho (v letech 1834-1836 imáma Čečenska, vůdce čečenského odporu), dne 12. května: „Opevnění bylo zpustošeno a vesnice vydána ohni“(Citation: 137).
+    Při lednovém tažení roku 1840 vojska generála Pulla, který velel levému křídlu Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), vymazala dva auly: imperiální historik Jurov - „auly Kazbek-Jurt a Bataš-Jurt, obydlené většinou příbuznými a členy rodu Šuaib-Mully, které oddíl uvítaly se zbraní v ruce. Po nevýznamné přestřelce byly obě vesnice srovnány se zemí“(Citation: 134); historik D. A. Chožajev doplňuje: „Rusové vypálili benojský chutor Güržijn-mochk, sousední auly Zandak-Ara a Gendergen a ustoupili“(Citation: 95).
+    V létě 1840 oddíl generála Galafejeva, který převzal vojska levého křídla, vypaloval auly Malého Čečenska (rovinné a podhorské západní části Čečenska): historik D. A. Chožajev vyjmenovává zničené Bolšoj Čečen, Dudu-jurt, Achšpatoj-Gojta, Čunguroj-jurt, Urus-Martan, Gurak-Rošni, Chaži-Rošni, Taib a Ačchoj - vojska táhla dál a „nechávala za sebou zbořené a vypálené vesnice“(Citation: 95); deník vojenských operací oddílu trasu potvrzuje a přidává Pešchoj-Rošni(Citation: 135).
+    Na podzim tentýž oddíl vypaloval Velké Čečensko (rovinnou východní část Čečenska): imperiální přehled z 27. října 1840 zaznamenává - „3. a 4. října vojska... vypálila obě vesnice“ (Šali a Germenčuk), „7. října oddíl vypálil 5 chutorů příslušejících k aulu Šali“, a k 10. říjnu o Said-Jurtu, chutoru Ersenej a vesnici Avtury: „vydal je plamenům a zničil domy i veškerý majetek obyvatel“(Citation: 126).
+    Muhammad-Tahir al-Karachi, Šamilův kronikář (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání), zapsal, že obyvatelé Šali a Germenčuku opustili a vypálili své vesnice sami, na Šamilův rozkaz, dlouho před příchodem vojsk: „Šamil jim přikázal spálit ty starobylé, zabydlené a krásné vesnice. Dolním Čečencům bylo těžko, ale přesto to udělali“ - část imperiálního vypalování zasáhla už prázdné vesnice; o Said-Jurtu podává zrcadlovou verzi boje: muridové (žáci a bojovníci imáma) se „s nimi utkali a pobili jich velké množství. Muridové obrátili Rusy na útěk“(Citation: 128).
+    Při listopadových výpadech generála Grabbeho, velitele vojsk Kavkazské linie, byly zpustošeny Gechi a auly na Sunže - historik N. I. Pokrovskij: „27. října Grabbe vytáhl do Malého Čečenska, zpustošil Gechi, 4. listopadu poplenil auly ležící na Sunže“(Citation: 129); imperiální historik Jurov zapsal: „Během boje zadního voje stačil generál Galafejev bojem obsadit a do základů vyhladit vesnici Mirti-Irzau“, potom byl 13. listopadu zničen Germenčuk s chutory, 15. listopadu - Lači-Jurt a Indi-Jurt, 17. listopadu vojska zabrala a vypálila Bataš-Jurt, bydliště Šuaib-Mully (naib - místodržící imáma Šamila ve Velkém Čečensku)(Citation: 134).
   en: |-
     In 1839-1840 the imperial troops burned dozens of Chechen settlements.
     In the May 1839 invasion of Ichkeria (mountainous south-eastern Chechnya) the imperial officer Milyutin, a participant of the march, recorded day by day: "The nearby aul of Balansu was found abandoned by its inhabitants and given to the flames", "All the auls lying on either side of the road (Nake-Yurt, Tsezyn-Irzau, Doba-Yurt) were found abandoned by their inhabitants and given to the flames", and of the rout on 12 May of Sayasan, the residence of sheikh Tashu-Hadji (in 1834-1836 the imam of Chechnya, leader of the Chechen resistance): "The fortification was devastated, and the village given to the flames"(Citation: 137).
@@ -34,6 +30,14 @@ description:
     In autumn the same detachment burned Greater Chechnya (the lowland eastern part of Chechnya): the imperial survey of 27 October 1840 records - "on 3 and 4 October the troops... burned both villages" (Shali and Germenchuk), "on 7 October the detachment burned 5 hamlets attached to the aul of Shali", and of Said-Yurt, the hamlet of Ersenei and the village of Avtury on 10 October: "gave them to the flames and annihilated the houses and all the property of the inhabitants"(Citation: 126).
     Muhammad Tahir al-Qarakhi, Shamil's chronicler (Shamil - the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest), recorded that the inhabitants of Shali and Germenchuk abandoned and burned their own villages on Shamil's order long before the troops came: "Shamil ordered them to burn those ancient, well-settled and beautiful villages. It was hard for the lower Chechens, but they did it nonetheless" - part of the imperial burnings went through villages already empty; of Said-Yurt he gives the mirror version of the fight: the murids (the imam's disciples and warriors) "fought them and slew a great number of them. The murids put the Russians to flight"(Citation: 128).
     In the November marches of general Grabbe, commander of the troops of the Caucasus Line, Gekhi and the auls along the Sunzha were devastated - historian N. I. Pokrovsky: "On 27 October Grabbe marched into Lesser Chechnya, devastated Gekhi, on 4 November laid waste the auls situated along the Sunzha"(Citation: 129); the imperial historian Yurov recorded: "During the rearguard action general Galafeyev managed to take by fighting and annihilate to its foundations the village of Mirti-Irzau", then on 13 November Germenchuk with its hamlets was destroyed, on 15 November - Lachi-Yurt and Indi-Yurt, on 17 November the troops seized and burned Batash-Yurt, the home of Shuaib-Mulla (naib - the deputy of imam Shamil in Greater Chechnya)(Citation: 134).
+  pl: |-
+    W latach 1839-1840 wojska imperialne spaliły dziesiątki czeczeńskich osad.
+    Podczas majowej inwazji 1839 roku na Iczkerię (górską południowo-wschodnią Czeczenię) imperialny oficer Milutin, uczestnik wyprawy, zapisywał dzień po dniu: „Znajdujący się w pobliżu auł Bałansu zastano opuszczony przez mieszkańców i oddano na pastwę ognia”, „Wszystkie auły leżące po obu stronach drogi (Nake-Jurt, Cezyn-Irzau, Doba-Jurt) zastano opuszczone przez mieszkańców i oddano na pastwę ognia”, a o zniszczeniu 12 maja Sajasanu, siedziby szejka Taszu-Hadżiego (w latach 1834-1836 imama Czeczenii, przywódcy czeczeńskiego oporu): „Umocnienie spustoszono, a wieś oddano na pastwę ognia”(Citation: 137).
+    Podczas styczniowej wyprawy 1840 roku wojska generała Pułły, który dowodził lewym skrzydłem Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), starły z powierzchni ziemi dwa auły: imperialny historyk Jurow - „auły Kazbek-Jurt i Batasz-Jurt, zamieszkane w większości przez krewnych i współrodowców Szuaib-Mułły, które powitały oddział z bronią w ręku. Po nieznacznej strzelaninie obie wsie zrównano z ziemią”(Citation: 134); historyk D. A. Chożajew uzupełnia: „Rosjanie spalili benojski chutor Gurżijn-mochk, sąsiednie auły Zandak-Ara, Gendergen i wycofali się”(Citation: 95).
+    Latem 1840 roku oddział generała Gałafiejewa, który przejął wojska lewego skrzydła, palił auły Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii): historyk D. A. Chożajew wylicza zniszczone Bolszoj Czeczen, Dudu-jurt, Achszpatoj-Gojta, Czunguroj-jurt, Urus-Martan, Gurak-Roszni, Chaży-Roszni, Taib i Aczchoj - wojska szły, „zostawiając za sobą zburzone i spalone wsie”(Citation: 95); dziennik działań wojennych oddziału potwierdza trasę i dodaje Peszchoj-Roszni(Citation: 135).
+    Jesienią ten sam oddział palił Wielką Czeczenię (równinną wschodnią część Czeczenii): imperialny przegląd z 27 października 1840 roku zapisuje - „3 i 4 października wojska... spaliły obie wsie” (Szali i Germenczuk), „7 października oddział spalił 5 chutorów przypisanych do aułu Szali”, a 10 października o Said-Jurcie, chutorze Ersenej i wsi Awtury: „oddał je płomieniom i zniszczył domy i cały dobytek mieszkańców”(Citation: 126).
+    Muhammed-Tahir al-Karachi, kronikarz Szamila (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi), zapisał, że mieszkańcy Szali i Germenczuka sami opuścili i spalili swoje wsie, na rozkaz Szamila, na długo przed nadejściem wojsk: „Szamil rozkazał im spalić te dawne, zagospodarowane i piękne wsie. Ciężko było dolnym Czeczenom, ale mimo to zrobili to” - część imperialnych podpaleń objęła wsie już puste; o Said-Jurcie podaje lustrzaną wersję walki: muridzi (uczniowie i wojownicy imama) „starli się z nimi i wybili wielu z nich. Muridzi zmusili Rosjan do ucieczki”(Citation: 128).
+    Podczas listopadowych wypadów generała Grabbego, dowódcy wojsk Linii Kaukaskiej, spustoszono Gechi i auły nad Sunżą - historyk N. I. Pokrowski: „27 października Grabbe wyruszył do Małej Czeczenii, spustoszył Gechi, 4 listopada obrócił w pustkowie auły położone nad Sunżą”(Citation: 129); imperialny historyk Jurow zapisał: „W czasie starcia straży tylnej generał Gałafiejew zdążył zająć w walce i zniszczyć do fundamentów wieś Mirti-Irzau”, następnie 13 listopada zniszczono Germenczuk z chutorami, 15 listopada - Łaczi-Jurt i Indi-Jurt, 17 listopada wojska zagarnęły i spaliły Batasz-Jurt, miejsce zamieszkania Szuaib-mułły (naib - namiestnik imama Szamila w Wielkiej Czeczenii)(Citation: 134).
   uk: |-
     У 1839-1840 роках імперські війська спалили десятки чеченських поселень.
     У травневому вторгненні 1839 року в Ічкерію (гірську південно-східну Чечню) імперський офіцер Мілютін, учасник походу, записав поденно: «Аул Балансу, що знаходився поблизу, знайдено покинутим жителями і віддано вогню», «Усі аули, що лежали по боках дороги (Наке-Юрт, Цезин-Ірзау, Доба-Юрт), знайдено покинутими жителями і віддано вогню», а про розгром 12 травня Саясана, резиденції шейха Ташу-Хаджі (у 1834-1836 роках імама Чечні, керівника чеченського опору): «Укріплення було розорено, а селище віддано вогню»(Citation: 137).

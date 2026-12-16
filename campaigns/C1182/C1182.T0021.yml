@@ -1,31 +1,28 @@
 type: procedure
 id: C1182.T0021
 campaign:
-  C1182:
-    en: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
-    uk: '«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)'
-    ru: '«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)'
+  C1182: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
 created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    V letech 1972-1981 Čečenci a Inguši dvakrát psali do Moskvy o diskriminaci a protestovali na náměstí; kolonizátor pokaždé vylučoval z jediné povolené strany a soudil protestující, a ne okupační vedení regionu.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že v březnu 1972 26 čečenských a ingušských komunistů „napsalo kolektivní dopis adresovaný ÚV KSSS [ústřední moci v Moskvě], v němž stranické vedení Čečensko-Ingušska přímo obvinilo nejen ze šovinismu, ale i z korupce. Výsledek podání však nebyl takový, s jakým autoři kolektivního dopisu počítali: potrestáni nebyli vedoucí představitelé republiky, ale oni sami“; ze strany vyloučili S. Bokajeva, S. Plijeva, N. Umarchadžajeva, B. Kostojeva, B. Ljanova(Citation: 125).
+    16. ledna 1973 se Inguši shromáždili na ústředním náměstí Grozného, před budovou okupační správy regionu, a připojili se k nim Čečenci; účastník mítinku Salman Mamatijev vzpomíná: „druhý den bylo na náměstí Čečenců skoro stejně jako Ingušů“(Citation: 638).
+    Očitá svědkyně událostí Aza Bazorkinová vzpomíná: „Z podomácku vyrobené tribuny na Leninově náměstí se 16., 17. a 18. ledna dnem i nocí line křivda vyděděných, oklamaných lidí“, a v noci na 19. ledna milice a vnitřní vojska (předchůdci dnešní Rosgvardie) rozehnaly náměstí: „Pochybující mládež, která se nechtěla rozejít bez věrohodných zpráv, za bití gumovými obušky a polévání ledovou vodou z hadic nahnali do autobusů a vyvezli za město, kde ji mokrou vypustili do dvacetistupňového mrazu v širém poli“(Citation: 553).
+    13. března 1973 Moskva přijala usnesení „O protispolečenských nacionalistických projevech ve městě Grozném“; 27. března se okupační správa regionu usnesla přijmout ho „k důslednému řízení se jím a k plnění“ a zapsala: „Za nacionalistické jednání a aktivní účast na protispolečenských projevech byli ze strany vyloučeni Plijev S. Ch., Gazdijev A. M. a také Kuštov A. S. – lékař 2. městské nemocnice, Abadijev B. – ředitel loutkového divadla, Užachovová – učitelka internátní školy č. 15, Egijev – bývalý předseda stavebního výboru SMU-7 [odborového výboru stavební správy], Daurbekov – bývalý vedoucí oddělení nazraňských okresních novin“(Citation: 638).
+    Historička A. B. Kuzněcovová uvádí výsledek: „Z KSSS bylo vyloučeno 23 lidí, z VLKSM [Komsomolu, mládežnické organizace sovětské moci] – 18, z vedoucích funkcí bylo odvoláno 9 lidí a trestně stíháno bylo – 14 lidí“(Citation: 265).
+    27. prosince 1973 předseda KGB (předchůdce dnešní FSB) Andropov hlásil do Moskvy: „Po známých událostech, k nimž došlo ve městě Grozném v lednu 1973 a jichž se aktivně účastnilo asi 400 Ingušů z Prigorodného okresu Severoosetinské ASSR, byly v důsledku opatření přijatých orgány státní bezpečnosti nové pokusy o společensky nebezpečné jednání, zejména v únoru 1973 při výročí vysídlení Ingušů a také v předvečer svátků 1. a 9. května, zmařeny“(Citation: 639).
+    V červnu 1981 napsalo 23 komunistů Brežněvovi o korupci šéfa okupační správy regionu Vlasova; historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „ÚV KSSS i tentokrát podpořil republikové vedení a obvinil autory dopisu z nacionalismu (ačkoli mezi signatáři byli lidé různých národností, včetně Rusů a Ukrajinců). Dva lidé byli vyloučeni ze strany“(Citation: 125).
   en: |-
     In 1972-1981 the Chechens and the Ingush twice wrote to Moscow about discrimination and protested on the square; each time the coloniser expelled from the only permitted party and put on trial the protesters, not the region's occupation leadership.
     Historians Ya.
@@ -39,6 +36,15 @@ description:
     In June 1981 23 communists wrote to Brezhnev about the corruption of Vlasov, head of the region's occupation administration; historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "The CC of the CPSU this time too backed the republican leadership, accusing the authors of the letter of nationalism (although among its signatories were people of various nationalities, including Russians and Ukrainians). Two people were expelled from the party"(Citation: 125).
+  pl: |-
+    W latach 1972-1981 Czeczeni i Ingusze dwukrotnie pisali do Moskwy o dyskryminacji i protestowali na placu; za każdym razem kolonizator wykluczał z jedynej dozwolonej partii i sądził protestujących, a nie okupacyjne kierownictwo regionu.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że w marcu 1972 roku 26 czeczeńskich i inguskich komunistów „napisało list zbiorowy do KC KPZR [władzy centralnej w Moskwie], w którym wprost oskarżyli partyjne kierownictwo Czeczeno-Inguszetii nie tylko o szowinizm, ale i o korupcję. Rezultat tego wystąpienia był jednak inny, niż liczyli autorzy listu zbiorowego: kary ponieśli nie przywódcy republiki, lecz oni sami”; z partii wykluczono S. Bokajewa, S. Plijewa, N. Umarchadżajewa, B. Kostojewa, B. Ljanowa(Citation: 125).
+    16 stycznia 1973 roku Ingusze zebrali się na centralnym placu Groznego, przed gmachem okupacyjnej administracji regionu, i dołączyli do nich Czeczeni; uczestnik wiecu Sałman Mamatijew wspomina: „drugiego dnia Czeczenów było na placu prawie tyle samo, co Inguszów”(Citation: 638).
+    Naoczna świadkini wydarzeń Aza Bazorkina wspomina: „Z prowizorycznej trybuny na placu Lenina 16, 17 i 18 stycznia dzień i noc płynie żal pokrzywdzonych, oszukanych ludzi”, a w nocy na 19 stycznia milicja i wojska wewnętrzne (poprzednicy dzisiejszej Rosgwardii) rozpędziły wiec na placu: „Wątpiącą młodzież, która nie chciała się rozejść bez wiarygodnych wiadomości, bijąc gumowymi pałkami i polewając z hydrantów lodowatą wodą, zapędzono do autobusów, wywieziono za miasto, gdzie wypuszczono, mokrych, na dwudziestostopniowy mróz w szczerym polu”(Citation: 553).
+    13 marca 1973 roku Moskwa przyjęła uchwałę „O antyspołecznych wystąpieniach nacjonalistycznych w mieście Groznym”; 27 marca okupacyjna administracja regionu postanowiła przyjąć ją „do ścisłego stosowania i wykonania” i zapisała: „Za działania nacjonalistyczne i aktywny udział w antyspołecznych wystąpieniach wykluczeni z partii zostali Plijew S. Ch., Gazdijew A. M., a także Kusztow A. S. – lekarz szpitala miejskiego nr 2, Abadijew B. – dyrektor teatru lalek, Użachowa – nauczycielka szkoły z internatem nr 15, Egijew – były przewodniczący postrojkomu SMU-7 [komitetu związkowego zarządu budowlanego], Daurbekow – były kierownik działu nazrańskiej gazety rejonowej”(Citation: 638).
+    Historyczka A. B. Kuzniecowa podaje bilans: „Z KPZR wykluczono 23 osoby, z WLKSM [Komsomołu, młodzieżowej organizacji władzy sowieckiej] – 18, ze stanowisk kierowniczych zwolniono 9 osób, a do odpowiedzialności karnej pociągnięto – 14 osób”(Citation: 265).
+    27 grudnia 1973 roku przewodniczący KGB (poprzednika dzisiejszej FSB) Andropow meldował do Moskwy: „Po znanych wydarzeniach, do których doszło w mieście Groznym w styczniu 1973 roku i w których aktywnie uczestniczyło około 400 Inguszów z rejonu prigorodnego Północnoosetyjskiej ASRR, dzięki środkom podjętym przez organy bezpieczeństwa państwowego udaremniono nowe próby dokonania czynów społecznie niebezpiecznych, zwłaszcza w lutym 1973 roku w rocznicę wysiedlenia Inguszów, a także w przeddzień świąt 1 i 9 maja”(Citation: 639).
+    W czerwcu 1981 roku 23 komunistów napisało do Breżniewa o korupcji szefa okupacyjnej administracji regionu Własowa; historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „KC KPZR i tym razem poparł kierownictwo republiki, oskarżając autorów listu o nacjonalizm (choć wśród sygnatariuszy byli ludzie różnych narodowości, w tym Rosjanie i Ukraińcy). Dwie osoby wykluczono z partii”(Citation: 125).
   uk: |-
     У 1972-1981 роках чеченці та інгуші двічі писали до Москви про дискримінацію і протестували на площі; щоразу колонізатор виключав з єдиної дозволеної партії та судив протестувальників, а не окупаційне керівництво регіону.
     Історики Я. З. Ахмадов та Е. Х. Хасмагомадов пишуть, що в березні 1972 року 26 чеченських та інгуських комуністів «написали колективного листа на адресу ЦК КПРС [центральної влади в Москві], в якому прямо звинуватили партійне керівництво Чечено-Інгушетії не лише в шовінізмі, а й у корупції. Результат звернення, однак, був не той, на який розраховували автори колективного листа: покарання зазнали не керівники республіки, а вони самі»; з партії виключили С. Бокаєва, С. Плієва, Н. Умархаджаєва, Б. Костоєва, Б. Льянова(Citation: 125).

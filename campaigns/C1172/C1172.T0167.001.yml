@@ -1,35 +1,31 @@
 type: procedure
 id: C1172.T0167.001
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0167.001:
-    en: False Guarantees of Safety
-    uk: Фальшиві гарантії безпеки
-    ru: Ложные гарантии безопасности
-people: nokhchi
+  T0167.001: False Guarantees of Safety
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historik D. A. Chožajev píše o tom, jak se v listopadu 1877 vzdal Alibek-Hadži a jeho naíbové (naíb - správce okruhu dosazený mocí): „Náčelník Těrské oblasti generál kníže Loris-Melikov je oklamal, když dal čestné slovo, že omilostní všechny, kdo se přijdou sami vzdát“(Citation: 95).
+    Tajemník Alibeka-Hadži Gojtukin Rasu, očitý svědek, zaznamenal mechanismus podvodu: Alibekovi vzkázali, „že přijde-li k úřadům v míru, ponechají mu svobodu. Uvěřil jejich slovům... a dostavil se k veliteli Vedenské pevnosti. Velitel ho okamžitě přikázal chytit, dal mu nohy i ruce zakovat do okovů a poslal ho do městského vězení“(Citation: 95).
+    Ty, kdo se vzdali, postavili před vojenský polní soud a popravili.
   en: |-
     Historian D. A. Khozhaev writes about the surrender of Alibek-Haji and his naibs (naib - a district governor appointed by the authorities) in November 1877: "The head of the Terek oblast, General Prince Loris-Melikov, deceived them, giving his word of honor that all who turned themselves in would be pardoned"(Citation: 95).
     Alibek-Haji's secretary Goytukin Rasu, an eyewitness, recorded the mechanism of the deception: Alibek was told "that if he came to the authorities in peace, he would keep his freedom. Trusting their words... he presented himself to the commandant of the Vedeno fortress. The commandant at once ordered him seized and, having shackled his legs and arms in irons, sent him to the town jail"(Citation: 95).
     Those who surrendered were tried by a field court-martial and executed.
+  pl: |-
+    Historyk D. A. Chożajew pisze o poddaniu się Alibeka-Hadżiego i jego naibów (naib - zarządca okręgu postawiony przez władzę) w listopadzie 1877 roku: „Naczelnik obwodu terskiego generał książę Loris-Mielikow oszukał ich, dając słowo honoru, że ułaskawi wszystkich, którzy stawią się i przyznają do winy”(Citation: 95).
+    Sekretarz Alibeka-Hadżiego Gojtukin Rasu, naoczny świadek, zapisał, jak przebiegało oszustwo: Alibekowi przekazano, „że jeśli przyjdzie do władz z pokojem, to zostawią mu wolność. Uwierzywszy ich słowom... stawił się u naczelnika twierdzy Wiedieno. Naczelnik natychmiast kazał go pojmać i, zakuwszy mu nogi i ręce w kajdany, odesłał do miejskiego więzienia”(Citation: 95).
+    Tych, którzy się poddali, sądzono przed wojskowym sądem polowym i stracono.
   uk: |-
     Історик Д. А. Хожаєв пише про здачу Алібека-Хаджі та його наїбів (наїб - поставлений владою управитель округу) в листопаді 1877 року: «Начальник Терської області генерал князь Лоріс-Меліков обманув їх, давши чесне слово про помилування всіх, хто з'явився з повинною»(Citation: 95).
     Секретар Алібека-Хаджі Гойтукін Расу, очевидець, записав механізм обману: Алібекові переказали, «що якщо він прийде до влади з миром, то йому залишать свободу. Повіривши їхнім словам... він з'явився до начальника Веденської фортеці. Начальник негайно наказав схопити його і, закувавши ноги й руки в кайдани, відправив до міської в'язниці»(Citation: 95).

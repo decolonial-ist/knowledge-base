@@ -1,37 +1,37 @@
 type: procedure
 id: C1149.T0121
 campaign:
-  C1149:
-    en: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
-    uk: Знищення аулу біженців Узені-Юрт, вимагання заручників із Гельдигена та захоплення мешканців Самашок під час жнив (1826-1827)
-    ru: Уничтожение аула беженцев Узени-Юрт, вымогание заложников с Гельдигена и захват жителей Самашек на жатве (1826-1827)
+  C1149: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
 created: 2026-07-02
 modified: 2026-07-02
 version: '1.0'
 technique:
-  T0121:
-    en: Artificial Famine
-    uk: Штучний голод
-    ru: Искусственный голод
-people: nokhchi
+  T0121: Artificial Famine
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    10. ledna 1827 při boření vesnice Uzeni-Jurt vojska generála Laptěva, velitele levého křídla Kavkazské linie, vybila dobytek obyvatel - základ obživy rolnického hospodářství.
+    Imperiální historik Potto zaznamenal: vesnice „se vším majetkem a dokonce i s dobytkem byla zničena do základů“(Citation: 78).
+    V létě 1827 kozáci generála Engelgardta, velitele levého křídla Kavkazské linie, poté co zajali obyvatele Samašek, zničili nesklizenou úrodu Galgajevců, kteří žili u aulu na mlýnech a chutorech.
+    Potto napsal: „předem si nechali ukázat pole, která patřila těm Galgajevcům, kteří žili na mlýnech, a vypálili jejich obilí ještě na poli“(Citation: 78).
+    Zničení dobytka v zimě a zralého obilí v době žní připravovalo lidi o obživu na rok dopředu.
   en: |-
     On January 10, 1827, during the razing of the village of Uzeni-Yurt, the troops of General Laptev, commander of the left flank of the Caucasian Line, destroyed the inhabitants' livestock — the basis of a peasant household's sustenance.
     The imperial historian Potto recorded: the village, "with all its property and even its livestock, was destroyed to the ground"(Citation: 78).
     In the summer of 1827, the Cossacks of General Engelhardt, commander of the left flank of the Caucasian Line, after seizing the population of Samashki, destroyed the standing crops of the Galgai who lived near the aul at mills and farmsteads.
     Potto wrote: "beforehand they ordered that they be shown the fields belonging to those Galgai who lived at the mills, and burned their grain where it stood"(Citation: 78).
     The destruction of livestock in winter and of ripened grain at harvest time deprived people of sustenance for a year ahead.
+  pl: |-
+    10 stycznia 1827 roku, burząc wieś Uzeni-Jurt, wojska generała Łaptiewa, dowódcy lewego skrzydła Linii Kaukaskiej, wybiły bydło domowe mieszkańców - podstawę wyżywienia chłopskiej zagrody.
+    Imperialny historyk Potto odnotował: wieś „z całym dobytkiem, a nawet bydłem domowym, została zniszczona doszczętnie”(Citation: 78).
+    Latem 1827 roku Kozacy generała Engelhardta, dowódcy lewego skrzydła Linii Kaukaskiej, po pojmaniu ludności Samaszek zniszczyli na pniu plony Gałgajów, którzy mieszkali przy aule w młynach i chutorach.
+    Potto pisał: „przedtem kazali pokazać sobie pola należące do tych Gałgajów, którzy mieszkali przy młynach, i wypalili ich zboże na pniu”(Citation: 78).
+    Zniszczenie bydła zimą i dojrzałego zboża w porze żniw pozbawiało ludzi wyżywienia na rok naprzód.
   uk: |-
     10 січня 1827 року під час знищення селища Узені-Юрт війська генерала Лаптєва, начальника лівого флангу Кавказької лінії, винищили свійську худобу мешканців — основу прожитку селянського двору.
     Імперський історик Потто фіксував: село «з усім майном і навіть свійською худобою було знищене дощенту»(Citation: 78).

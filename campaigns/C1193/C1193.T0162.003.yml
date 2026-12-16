@@ -1,31 +1,78 @@
 type: procedure
 id: C1193.T0162.003
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0162.003:
-    en: Killing of Prisoners and Detainees
-    uk: Вбивство полонених і затриманих
-    ru: Убийство пленных и задержанных
-people: nokhchi
+  T0162.003: Killing of Prisoners and Detainees
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti bez soudu zabíjeli zadržené Čečence.
+
+    Počátkem roku 1995 při „začistkách“ (tak Rusové nazývali domovní prohlídky a zadržování Čečenců) v Grozném ruští vojáci stříleli čečenské civilisty hned po zadržení(Citation: 27).
+    Ruská eskorta je zabíjela cestou, na korbách nákladních aut a v pěších kolonách(Citation: 27)(Citation: 662).
+
+    Na základnách a v postaveních svých útvarů ruští vojáci zadržené Čečence ubíjeli k smrti nebo stříleli.
+    Okupanti těla zabitých tajně zakopávali u svých postavení a nevydávali je rodinám (více: „Hanobení mrtvých“)(Citation: 27)(Citation: 986)(Citation: 988).
+
+    Počátkem ledna 1995 ruští vojáci zadrželi u konzervárny v Grozném přes 60 mužů.
+    3. ledna je eskorta vezla do filtračního tábora v Mozdoku, městě v Severní Osetii ovládané Ruskem.
+    Když se jeden ze dvou nákladních vozů porouchal, stráž naskládala všechny na korbu druhého, v šesti vrstvách i více.
+    Ti, kdo leželi ve spodních vrstvách, se dusili a po těch, kdo se pokusili pohnout, eskorta střílela(Citation: 27).
+    Zakrail Vajrajev jel v tomto nákladním voze.
+    28. února 1995 v Nazrani, městě v Ingušsku ovládaném Ruskem, vyprávěl o cestě ochránci lidských práv z americké organizace Freedom House.
+    V záznamu jeho svědectví se uvádí: „Ve voze převáželi 63 lidí. Cestou se dva udusili a šest zastřelili přímo tam, ve voze. Tak mrtví jeli spolu s ostatními až do Mozdoku. Bili po celou cestu“(Citation: 922).
+    Mezi zastřelenými na korbě byl mladík z Grozného Ruslan Kasajev(Citation: 27).
+
+    28. ledna 1995 ruští vojáci vedli pod eskortou bratry Chamidovovy areálem útvaru vnitřních vojsk ruského ministerstva vnitra (předchůdců dnešní Rosgvardie) v Majakovského ulici v Grozném.
+    Sousedka uslyšela, jak jeden z bratrů vykřikl, že je vedou zastřelit, a řekla o tom jejich otci Chusejnu Chamidovovi, který od ledna 1995 hledal lidi, kteří v Ičkerii zůstali nezvěstní, a otevíral masové hroby.
+    Podle slov sousedky otec našel hrob v místě, odkud odešel ruský vojenský útvar(Citation: 27).
+    24. dubna 1996 Chusejn Chamidov vypověděl v Moskvě před občanským tribunálem ruské nadace „Glasnosť“: „2. dubna [roku 1995] jsem odkryl hrob s pěti mrtvými těly na dvoře soukromého domu v Majakovského ulici 16 a mezi nimi byli moji synové. … Nohy měli svázané provazem, všechny zuby vyražené, na těle měli stopy těžkého bití“.
+    O dalších hrobech otec bratrů tribunálu řekl: „Na základě exhumací, které provádíme, mohu tvrdit, že v místech, kde dříve sídlily [ruské] vojenské útvary, byli stříleni lidé. Odváděli je v galoších, v domácím oblečení, na hlavách měli natažené potahy z polštářů (povlaky). Mnoho vykopaných těl mělo ruce a nohy svázané ostnatým drátem a bylo na nich množství bodných ran“(Citation: 988).
+    17. května 1995 prokurátor okupační správy v Zavodském obvodu Grozného zahájil trestní řízení kvůli vraždě bratrů.
+    Ruští vojenští prokurátoři případ převzali a přerušili ho, protože nenašli viníky(Citation: 27).
+
+    V dubnu 1995 ruští vojáci zadrželi u filtračního tábora na severovýchodním okraji Grozného tři Čečence, kteří přijeli pro propuštěného příbuzného.
+    Příbuzný našel jejich těla v kanalizační rouře půldruhého kilometru odtud: zabití měli vypíchnuté oči a uřezané uši, každý měl 15 střelných ran(Citation: 986).
+    7.-8. dubna 1995 příslušníci vnitřních vojsk ruského ministerstva vnitra a ruští milicionáři při prohlídkách v Samaškách, vesnici na západě Ičkerie, stříleli na dvorech zadržené čečenské muže a Pozorovatelská mise ruských lidskoprávních organizací uvedla jména 27 z nich (více: „Masové vraždění civilistů“)(Citation: 662).
+    Ruská eskorta, která vedla zadržené Čečence ze Samašek do vojenského útvaru v kopcích severně od vesnice, cestou zastřelila tři z nich: raněného z nich zabil voják na rozkaz velitele eskorty(Citation: 662)(Citation: 27).
+    9. května 1995 vojáci 503. pluku ruské armády zadrželi na kontrolním stanovišti tři Čečence ze Šali, města jihovýchodně od Grozného.
+    Poté, co pluk 3. června odešel, našli příbuzní těla dvou z nich tajně zakopaná na poli u Šali a 6. června tělo třetího - na hřbitově, na všech tělech byly stopy mučení(Citation: 986)(Citation: 27).
+
+    23. února 1996, když 58. ruská armáda útočila na Bamut, vesnici jihozápadně od Grozného, vojáci této armády posadili na obrněný transportér Šaripa Batajeva, Čečence z Aršty, vesnice v Ingušsku ovládaném Ruskem.
+    20. března vyšetřovatelé z Ingušska našli jeho tělo v mělkém hrobě u postavení průzkumníků 693. pluku 58. armády: okupanti mu přerazili zápěstí a zastřelili ho ranou do týla(Citation: 27)(Citation: 988).
+    Od 3. do 9. března 1996 ruská vojska útočila na Sernovodsk, vesnici na západě Ičkerie, a vojáci zadrželi na ulici mladou Čečenku a odvedli ji do sousedního domu, kde bylo později nalezeno její tělo(Citation: 1403)(Citation: 659).
+    20. března se sedm ruských vojáků vysadilo z vrtulníku u mléčné farmy poblíž Nagorného, vesnice u Grozného, seřadilo do řady čečenské civilisty, kteří se schovávali v kůlně, a zastřelilo nejmladší muže.
+    Zdroje se rozcházejí: Human Rights Watch píše o dvou zabitých bratrech, Čečenský výbor žen jmenoval pět zastřelených u farmy a Umara Tužujeva, kterého vojáci shodili živého z vrtulníku(Citation: 657)(Citation: 1152)(Citation: 988).
+
+    28. března 1996 okupanti vydali za pět svých vojáků tři Čečence a těla dalších dvou zadržených a na jednom z těl velitel Ozbrojených sil Ičkerie Sultan Kačejev uviděl ránu po bodáku (více: „Braní rukojmí“)(Citation: 657)(Citation: 1152).
+    30. dubna příslušníci vnitřních vojsk ruského ministerstva vnitra zadrželi na kontrolním stanovišti v Grozném Čečence, obyvatele města, a hodili je do jámy v Chankale, hlavní základně okupačních vojsk na východním okraji Grozného.
+    Stráž dva z nich ubila k smrti, ostatní 3. května odvezla z Chankaly ruská kriminální policie a prokurátor loutkové vlády potvrdil, že oba zemřeli na následky bití a s armádou Ičkerie neměli žádné spojení(Citation: 27).
+    12. května se ruská vojska zmocnila Charsenoje, horské vesnice na jihu Ičkerie, a vojáci zastřelili na silnici šest mladých Čečenců, kteří z vesnice odešli, a jejich těla příbuzným nevydali.
+    Ve vesnici vojáci zastřelili ještě jednoho mladého Čečence, který je prosil, aby nevstupovali do mešity(Citation: 988).
+    17. srpna 1996 ruští vojáci v maskách prohledávali domy u republikové nemocnice v Grozném.
+    Když okupanti ze čtvrti odešli, příbuzní našli na sousedním dvoře těla dvou Čečenců, bratranců, s rukama svázanýma drátem a se stopami mučení(Citation: 921).
+
+    26. března 1996 generální tajemník OSN předal Komisi OSN pro lidská práva zprávy, že ruská vojska bez soudu popravovala zajaté čečenské muže: civilisty i bojovníky armády Ičkerie(Citation: 658).
+    Ochránci lidských práv z Memorialu píší, že příslušníci ruského ministerstva vnitra a ruští vojáci popravovali lidi v Ičkerii bez soudu.
+    Podle jejich závěru se eskorta a stráž cítily beztrestné v prvních hodinách a dnech po zadržení, protože ruské ministerstvo vnitra počítalo dobu zadržení od hodiny, kdy zadrženého přivezli do filtračního tábora(Citation: 27)(Citation: 662).
+    Není známo, kolik zadržených Čečenců okupanti zabili od prosince 1994 do srpna 1996.
+    Počátkem roku 1997 ochránci lidských práv z Memorialu psali o zadržených a nezvěstných Čečencích: „Mnozí z nich zahynuli a nyní je třeba najít místa, kde jsou pohřbeni, těla exhumovat a identifikovat“(Citation: 987).
+
+    Ruští vojenští prokurátoři postavili před soud bývalého velitele 503. pluku Sokolova za vraždu tří Čečenců ze Šali, ale vojenský soud vrátil případ prokurátorům a ti ho do jara 1998 nedokončili (více: „Beztrestnost pachatelů“)(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers killed detained Chechens without trial.
@@ -85,6 +132,65 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci bez sądu zabijali zatrzymanych Czeczenów.
+
+    Na początku 1995 roku podczas „zaczystek” (tak Rosjanie nazywali przeszukania domów i zatrzymania Czeczenów) w Groznym rosyjscy wojskowi rozstrzeliwali czeczeńskich cywilów zaraz po zatrzymaniu(Citation: 27).
+    Rosyjscy konwojenci zabijali ich w drodze, na skrzyniach ciężarówek i w pieszych kolumnach(Citation: 27)(Citation: 662).
+
+    W bazach i na pozycjach swoich jednostek rosyjscy wojskowi katowali na śmierć albo rozstrzeliwali zatrzymanych Czeczenów.
+    Okupanci potajemnie zakopywali ciała zabitych przy swoich pozycjach i nie oddawali ich rodzinom (więcej: „Bezczeszczenie zwłok”)(Citation: 27)(Citation: 986)(Citation: 988).
+
+    Na początku stycznia 1995 roku rosyjscy żołnierze zatrzymali koło fabryki konserw w Groznym ponad 60 mężczyzn.
+    3 stycznia konwojenci powieźli ich do obozu filtracyjnego w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej.
+    Gdy jedna z dwóch ciężarówek się zepsuła, strażnicy ułożyli wszystkich na skrzyni drugiej, w sześciu warstwach i więcej.
+    Ci, którzy leżeli w dolnych warstwach, dusili się, a do tych, którzy próbowali się poruszyć, konwojenci strzelali(Citation: 27).
+    Zakraił Wajrajew jechał tą ciężarówką.
+    28 lutego 1995 roku w Nazraniu, mieście w kontrolowanej przez Rosję Inguszetii, opowiedział o tej drodze obrońcy praw człowieka z amerykańskiej organizacji Freedom House.
+    W zapisie jego zeznań napisano: „W samochodzie przewozili 63 osoby. Po drodze dwóch się udusiło, a sześciu rozstrzelali od razu, w samochodzie. Tak też martwi jechali razem z pozostałymi aż do Mozdoku. Bili przez całą drogę”(Citation: 922).
+    Wśród zastrzelonych na skrzyni ciężarówki był młody chłopak z Groznego Rusłan Kasajew(Citation: 27).
+
+    28 stycznia 1995 roku rosyjscy żołnierze prowadzili pod konwojem braci Chamidowów przez teren jednostki wojsk wewnętrznych MSW Rosji (poprzedników dzisiejszej Rosgwardii) przy ulicy Majakowskiego w Groznym.
+    Sąsiadka usłyszała, jak jeden z braci krzyknął, że prowadzą ich na rozstrzelanie, i opowiedziała o tym ich ojcu Chusejnowi Chamidowowi, który od stycznia 1995 roku szukał ludzi zaginionych w Iczkerii i otwierał masowe groby.
+    Kierując się słowami sąsiadki, ojciec znalazł grób tam, skąd odeszła rosyjska jednostka wojskowa(Citation: 27).
+    24 kwietnia 1996 roku Chusejn Chamidow opowiedział w Moskwie trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „2 kwietnia [1995 roku] rozkopałem grób z pięcioma ciałami na podwórzu prywatnego domu przy ulicy Majakowskiego 16 i byli wśród nich moi synowie. … Nogi mieli związane sznurem, wszystkie zęby mieli wybite, na ciele były ślady ciężkiego pobicia”.
+    O innych grobach ojciec braci powiedział trybunałowi: „Na podstawie przeprowadzanych przez nas ekshumacji mogę stwierdzić, że w dawnych miejscach stacjonowania [rosyjskich] jednostek wojskowych rozstrzeliwano ludzi. Zabierano ich w kaloszach, w domowych ubraniach, na głowy mieli naciągnięte pokrowce z poduszek (poszewki). U wielu wykopanych ciał ręce i nogi były związane drutem kolczastym, było mnóstwo ran od noża”(Citation: 988).
+    17 maja 1995 roku prokurator administracji okupacyjnej w rejonie zawodskim Groznego wszczął śledztwo w sprawie zabójstwa braci.
+    Rosyjscy prokuratorzy wojskowi dostali tę sprawę i zawiesili ją, bo nie znaleźli winnych(Citation: 27).
+
+    W kwietniu 1995 roku rosyjscy wojskowi zatrzymali koło obozu filtracyjnego na północno-wschodnim skraju Groznego trzech Czeczenów, którzy przyjechali po zwolnionego krewnego.
+    Krewny znalazł ich ciała w rurze kanalizacyjnej półtora kilometra stamtąd: zabici mieli wykłute oczy i obcięte uszy, u każdego - po 15 ran postrzałowych(Citation: 986).
+    7-8 kwietnia 1995 roku żołnierze wojsk wewnętrznych MSW Rosji i rosyjscy milicjanci podczas przeszukań w Samaszkach, wsi na zachodzie Iczkerii, rozstrzeliwali na podwórzach zatrzymanych czeczeńskich mężczyzn, a Misja Obserwacyjna rosyjskich organizacji praw człowieka wymieniła z imienia i nazwiska 27 z nich (więcej: „Masowe zabójstwa cywilów”)(Citation: 662).
+    Rosyjscy konwojenci, którzy prowadzili zatrzymanych Czeczenów z Samaszek do jednostki wojskowej na wzgórzach na północ od wsi, zastrzelili po drodze trzech: rannego spośród nich żołnierz zabił na rozkaz dowódcy konwoju(Citation: 662)(Citation: 27).
+    9 maja 1995 roku żołnierze 503 pułku armii rosyjskiej zatrzymali na posterunku kontrolnym trzech Czeczenów z Szali, miasta na południowy wschód od Groznego.
+    Po tym, jak 3 czerwca pułk odszedł, bliscy znaleźli ciała dwóch potajemnie zakopane na polu koło Szali, a 6 czerwca ciało trzeciego - na cmentarzu, na wszystkich ciałach były ślady tortur(Citation: 986)(Citation: 27).
+
+    23 lutego 1996 roku, gdy rosyjska 58 Armia nacierała na Bamut, wieś na południowy zachód od Groznego, żołnierze tej armii wsadzili na transporter opancerzony Szaripa Batajewa, Czeczena z Arszty, wsi w kontrolowanej przez Rosję Inguszetii.
+    20 marca śledczy z Inguszetii znaleźli jego ciało w płytkim grobie przy pozycji zwiadowców 693 pułku 58 Armii: okupanci połamali mu nadgarstki i zastrzelili go strzałem w tył głowy(Citation: 27)(Citation: 988).
+    Od 3 do 9 marca 1996 roku wojska rosyjskie szturmowały Sernowodsk, wieś na zachodzie Iczkerii, a żołnierze zatrzymali na ulicy młodą Czeczenkę i zaprowadzili ją do sąsiedniego domu, gdzie później znaleziono jej ciało(Citation: 1403)(Citation: 659).
+    20 marca siedmiu rosyjskich wojskowych wysiadło ze śmigłowca przy fermie mlecznej koło Nagornego, wsi w pobliżu Groznego, ustawiło w szeregu czeczeńskich cywilów, którzy chowali się w szopie, i rozstrzelało najmłodszych mężczyzn.
+    Źródła się różnią: Human Rights Watch pisze o dwóch zabitych braciach, Czeczeński Komitet Kobiet wymienił pięciu rozstrzelanych przy fermie oraz Umara Tużujewa, którego wojskowi żywcem zrzucili ze śmigłowca(Citation: 657)(Citation: 1152)(Citation: 988).
+
+    28 marca 1996 roku okupanci oddali za pięciu swoich żołnierzy trzech Czeczenów i ciała jeszcze dwóch zatrzymanych, a na jednym z ciał jeden z dowódców Sił Zbrojnych Iczkerii Sułtan Kaczejew zobaczył ranę od bagnetu (więcej: „Branie zakładników”)(Citation: 657)(Citation: 1152).
+    30 kwietnia żołnierze wojsk wewnętrznych MSW Rosji zatrzymali na posterunku kontrolnym w Groznym Czeczenów, mieszkańców miasta, i wrzucili ich do dołu w Chankale, głównej bazie wojsk okupacyjnych na wschodnim skraju Groznego.
+    Strażnicy zakatowali na śmierć dwóch, pozostałych 3 maja rosyjska milicja kryminalna wywiozła z Chankały, a prokurator marionetkowego rządu potwierdził, że obaj zmarli od pobicia i nie mieli związków z armią Iczkerii(Citation: 27).
+    12 maja wojska rosyjskie zagarnęły Charsenoj, górską wieś na południu Iczkerii, i żołnierze rozstrzelali na drodze sześciu młodych Czeczenów, którzy wyszli ze wsi, a ich ciał nie oddali bliskim.
+    We wsi żołnierze rozstrzelali jeszcze jednego młodego Czeczena, który prosił ich, żeby nie wchodzili do meczetu(Citation: 988).
+    17 sierpnia 1996 roku rosyjscy wojskowi w maskach przeszukiwali domy koło szpitala republikańskiego w Groznym.
+    Gdy okupanci odeszli z kwartału, bliscy znaleźli na sąsiednim podwórzu ciała dwóch Czeczenów, kuzynów, z rękami związanymi drutem i śladami tortur(Citation: 921).
+
+    26 marca 1996 roku Sekretarz Generalny ONZ przekazał Komisji Praw Człowieka ONZ doniesienia, że wojska rosyjskie bez sądu dokonywały egzekucji schwytanych czeczeńskich mężczyzn: cywilów i bojowników armii Iczkerii(Citation: 658).
+    Obrońcy praw człowieka z „Memoriału” piszą, że funkcjonariusze MSW Rosji i rosyjscy wojskowi dokonywali w Iczkerii egzekucji ludzi bez sądu.
+    Według ich wniosków konwojenci i strażnicy czuli się bezkarni w pierwszych godzinach i dniach po zatrzymaniu, bo MSW Rosji liczyło czas przetrzymywania zatrzymanego od godziny, w której przywożono go do obozu filtracyjnego(Citation: 27)(Citation: 662).
+    Nie wiadomo, ilu zatrzymanych Czeczenów okupanci zabili od grudnia 1994 roku do sierpnia 1996 roku.
+    Na początku 1997 roku obrońcy praw człowieka z „Memoriału” pisali o zatrzymanych i zaginionych bez wieści Czeczenach: „Wielu z nich zginęło i obecnie trzeba odnaleźć miejsca ich pochówku, ekshumować i zidentyfikować zwłoki”(Citation: 987).
+
+    Rosyjscy prokuratorzy wojskowi postawili przed sądem byłego dowódcę 503 pułku Sokołowa za zabójstwo trzech Czeczenów z Szali, ale sąd wojskowy zwrócił sprawę prokuratorom i do wiosny 1998 roku jej nie zakończyli (więcej: „Bezkarność sprawców”)(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти без суду вбивали затриманих чеченців.

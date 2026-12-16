@@ -1,36 +1,34 @@
 type: procedure
 id: C1170.T0142
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0142:
-    en: Restriction of Settlement Geography
-    uk: Обмеження географії розселення
-    ru: Ограничение географии расселения
-people: nokhchi
+  T0142: Restriction of Settlement Geography
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Už v roce 1880 byli ukazem místodržitele ze slobody Šatoj vyhoštěni všichni horalé - „v důsledku úbytku Rusů ve slobodě“ - se zákazem napříště se tam usazovat(Citation: 252).
+    14. května 1893 začalo vysídlování horalů z měst a slobod oblasti; zákazy se rušily postupně celá desetiletí: pro Groznyj - 18. března 1901, pro slobodu Vozdviženskaja - 27. února 1906, pro Vedeno a Šatoj - až 10. května 1916(Citation: 252).
+    Zrušení náčelník oblasti nezdůvodňoval právy vysídlených - žádal o zrušení zákona ze 14. května 1893 jako zákona, „který slouží jako brzda poruštění kmenů“(Citation: 252).
+    Rozkazem z 26. srpna 1898 velitel posádky opevnění Šatoj zakázal vstup do opevnění bez propustky - obyvatelstvo tří úseků zůstalo bez přístupu k poštovnímu a telegrafnímu úřadu, spořitelně a lékárně(Citation: 252).
   en: |-
     As early as 1880, by decree of the viceroy, all highlanders were expelled from the Shatoy sloboda - "owing to the decrease of Russians in the sloboda" - with a ban on settling there henceforth(Citation: 252).
     On 14 May 1893 the eviction of highlanders from the towns and slobodas of the oblast began; the bans were lifted piecemeal over decades: for Grozny - on 18 March 1901, for the Vozdvizhenskaya sloboda - on 27 February 1906, for Vedeno and Shatoy - only on 10 May 1916(Citation: 252).
     The head of the oblast justified the repeal not by the rights of the evicted - he petitioned for the repeal of the law of 14 May 1893 as one "serving as a brake on the Russification of the tribes"(Citation: 252).
     By order of 26 August 1898 the head of the garrison of the Shatoy fortification banned entry into the fortification without a bilet - the population of three uchastoks was left without access to the post and telegraph office, the savings bank and the pharmacy(Citation: 252).
+  pl: |-
+    Już w 1880 roku dekretem namiestnika ze słobody Szatoj wydalono wszystkich górali - „wskutek zmniejszenia się liczby Rosjan w słobodzie” - z zakazem osiedlania się tam w przyszłości(Citation: 252).
+    14 maja 1893 roku zaczęło się wysiedlanie górali z miast i słobódek obwodu; zakazy znoszono etapami przez dziesięciolecia: dla Groznego - 18 marca 1901 roku, dla słobody Wozdwiżenskiej - 27 lutego 1906 roku, dla Wiedieno i Szatoju - dopiero 10 maja 1916 roku(Citation: 252).
+    Zniesienie zakazów naczelnik obwodu uzasadniał nie prawami wysiedlonych - wnosił o uchylenie ustawy z 14 maja 1893 roku jako „służącej za hamulec rusyfikacji plemion”(Citation: 252).
+    Rozkazem z 26 sierpnia 1898 roku dowódca garnizonu fortu Szatoj zakazał wstępu do fortu bez przepustki - ludność trzech rejonów została bez dostępu do urzędu pocztowo-telegraficznego, kasy oszczędności i apteki(Citation: 252).
   uk: |-
     Ще 1880 року указом намісника зі слободи Шатой вислано всіх горців - «внаслідок зменшення росіян у слободі» - із забороною надалі селитися(Citation: 252).
     14 травня 1893 року почалося виселення горців з міст і слобідок області; заборони знімалися поетапно десятиліттями: для Грозного - 18 березня 1901 року, для слободи Воздвиженської - 27 лютого 1906 року, для Ведена і Шатоя - лише 10 травня 1916 року(Citation: 252).

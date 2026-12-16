@@ -1,34 +1,28 @@
 type: procedure
 id: C0026.T0039
 campaign:
-  C0026:
-    en: Liquidation of the Cossacks in Right-Bank Ukraine (1699)
-    uk: Ліквідація козацтва на Правобережній Україні (1699)
-    ru: Ликвидация казачества на Правобережной Украине (1699)
+  C0026: Liquidation of the Cossacks in Right-Bank Ukraine (1699)
 created: 2026-04-24
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0039:
-    en: Collusion with a Third Party Behind the People's Back
-    uk: Змова з третьою стороною за спиною народу
-    ru: Сговор с третьей стороной за спиной народа
-people: ukrainians
+  T0039: Collusion with a Third Party Behind the People's Back
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Zákulisní rozdělení Ukrajiny podél Dněpru: „Věčným mírem“ z roku 1686 Moskva oficiálně postoupila Pravobřeží Varšavě, bez účasti a souhlasu samotných Ukrajinců.
+    O osudu pravobřežního kozáctva rozhodovala cizí hlavní města: zákaz z roku 1699 toto rozdělení uskutečnil a Palijovi kozáci proti němu „Navzdory podmínkám ‚Věčného míru‘ 1686“ dál bojovali za sjednocení obou břehů(Citation: 195).
   en: |-
     The backroom partition of Ukraine along the Dnipro: by the "Eternal Peace" of 1686 Moscow officially ceded the Right Bank to Warsaw, without the participation or consent of Ukrainians themselves.
     The fate of the Right-Bank Cossacks was decided by foreign capitals: the ban of 1699 implemented this partition, against which Palii's Cossacks, "contrary to the terms of the 'Eternal Peace' of 1686," continued the struggle to unite both banks(Citation: 195).
+  pl: |-
+    Zakulisowy podział Ukrainy wzdłuż Dniepru: „Pokojem wieczystym” 1686 roku Moskwa oficjalnie odstąpiła Prawobrzeże Warszawie, bez udziału i zgody samych Ukraińców.
+    O losie prawobrzeżnej kozaczyzny decydowały obce stolice: zakaz z 1699 roku był wykonaniem tego podziału, przeciw któremu Kozacy Palija „Wbrew warunkom «Pokoju wieczystego» 1686” dalej walczyli o zjednoczenie obu brzegów(Citation: 195).
   uk: |-
     Кулуарний поділ України по Дніпру: «Вічним миром» 1686 року Москва офіційно поступилася Правобережжям Варшаві, без участі та згоди самих українців.
     Долю правобережного козацтва вирішували чужі столиці: заборона 1699 року стала реалізацією цього поділу, проти якого козаки Палія «Усупереч умовам „Вічного миру“ 1686» продовжували боротьбу за об'єднання обох берегів(Citation: 195).

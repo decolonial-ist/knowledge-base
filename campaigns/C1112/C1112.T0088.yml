@@ -1,31 +1,21 @@
 type: procedure
 id: C1112.T0088
 campaign:
-  C1112:
-    en: Beginning of the political subjugation of the Nokhchi (1588–1591)
-    uk: Початок політичного підпорядкування Нохчі (1588–1591)
-    ru: Начало политического подчинения нохчи (1588–1591)
+  C1112: Beginning of the political subjugation of the Nokhchi (1588–1591)
 created: 2026-06-12
 modified: 2026-06-12
 version: '1.0'
 technique:
-  T0088:
-    en: Sham Treaties
-    uk: Фіктивні договори
-    ru: Фиктивные договоры
-people: nokhchi
+  T0088: Sham Treaties
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: 'Okupační správa vnutila vazalství pod rouškou rovnoprávného spojenectví: historik Murat Yasar poznamenává, že vládci „považovali šerť spíše za vojenské spojenectví“(Citation: 72), avšak historik Michael Khodarkovsky uvádí, že „v očích Moskvy šerť nyní znamenala přísahu věrnosti nových a oddaných carových poddaných“(Citation: 70).'
   en: 'The occupation administration imposed vassalage under the guise of an equal alliance: historian Murat Yasar notes that the rulers «regarded the shert rather as a military alliance»(Citation: 72), whereas historian Michael Khodarkovsky points out that «in Moscow''s eyes, the shert now signified an oath of allegiance by the tsar''s new and loyal subjects»(Citation: 70).'
+  pl: 'Administracja okupacyjna narzuciła zależność wasalną pod pozorem równoprawnego sojuszu: historyk Murat Yasar zauważa, że władcy „traktowali szert [przysięgę składaną carowi] raczej jako sojusz wojskowy”(Citation: 72), jednak historyk Michael Khodarkovsky wskazuje, że „w oczach Moskwy szert oznaczał teraz przysięgę wierności nowych i oddanych poddanych cara”(Citation: 70).'
   uk: 'Окупаційна адміністрація нав''язала васалітет під виглядом рівноправного союзу: історик Мурат Яшар (Murat Yasar) зазначає, що правителі «розглядали шерть радше як військовий союз»(Citation: 72), однак історик Майкл Ходарковський (Michael Khodarkovsky) вказує, що «в очах Москви шерть тепер означала клятву вірності нових і відданих підданих царя»(Citation: 70).'
   ru: 'Оккупационная администрация навязала вассалитет под видом равноправного союза: историк Мурат Яшар (Murat Yasar) отмечает, что правители «рассматривали шерть скорее как военный союз»(Citation: 72), однако историк Майкл Ходарковский (Michael Khodarkovsky) указывает, что «в глазах Москвы шерть теперь означала клятву верности новых и преданных подданных царя»(Citation: 70).'

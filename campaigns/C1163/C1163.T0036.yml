@@ -1,31 +1,26 @@
 type: procedure
 id: C1163.T0036
 campaign:
-  C1163:
-    en: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
-    uk: Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)
-    ru: Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)
+  C1163: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
 created: 2026-07-23
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0036:
-    en: Installation of a New System of Governance
-    uk: Встановлення нової системи управління
-    ru: Установка новой системы управления
-people: nokhchi
+  T0036: Installation of a New System of Governance
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium postavilo nad zabrané auly Čečenska jmenované dozorce - pristavy.
+    Ministr války impéria Černyšov úředním služebním dopisem (přípisem) z 15. ledna 1839 předal generálu Golovinovi, veliteli Samostatného kavkazského sboru - hlavě imperiálních vojsk a správy na Kavkaze, vůli císaře Mikuláše I.: ve společenstvích, která se podrobila dobrovolně, „svěřovat velení nad nimi nám oddaným domorodcům, členům týchž společenství“, a společenství, „která budou pokořována silou zbraní“, - „svěřovat dočasně pod velení ruským vojenským úředníkům“(Citation: 106).
+    Zaváděním pristavů v Čečensku se zabýval Pullo, velitel levého křídla Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů): imperiální historik Jurov píše, že Pullovi „bylo nařízeno - aby byli naši pristavové dosazeni a aby byla zpočátku podpořena jejich prestiž... podniknout v zimě z roku 1839 na rok 1840 postup do Čečenska, na Mičik a ke Kačkalykovcům“, a samotní pristavové „byli vybráni převážně, ne-li výlučně, z milicionářů“ - z horalské milice, ozbrojených oddílů horalů ve službách impéria(Citation: 134).
+    Historik D. A. Chožajev píše: „Jmenován 30. listopadu velitelem Samostatného kavkazského sboru... začíná Golovin na carův pokyn zavádět na okupovaném území ruskou správu“(Citation: 95).
+    Režim dozoru popsal generál Grabbe, velitel vojsk Kavkazské linie a Pullův nadřízený, v hlášení ministru války Černyšovovi z 23. března 1840: „Když se naši pristavové ujali správy kmenů, které jim byly svěřeny, jejich přísný dozor přerušil stálé styky pokojných aulů s nepokornými“(Citation: 106).
+    Dosazování loutkových náboženských autorit probíhalo podle téže směrnice (kampaň C1159).
   en: |-
     The empire placed appointed overseers - pristavs - over the seized auls of Chechnya.
     The empire's Minister of War Chernyshev, by an official communication of 15 January 1839, conveyed to general Golovin, commander of the Separate Caucasus Corps - the head of the empire's troops and administration in the Caucasus, the will of emperor Nicholas I: in the communities that submitted voluntarily, "the authority over them is to be entrusted to natives devoted to us, members of those same communities", while communities "that will be subjugated by force of arms" were "to be entrusted temporarily to the authority of Russian military officials"(Citation: 106).
@@ -33,6 +28,13 @@ description:
     The historian D. A. Khozhaev writes: "Appointed on 30 November commander of the Separate Caucasus Corps... Golovin, on the tsar's instruction, begins to introduce Russian administration on the occupied territory"(Citation: 95).
     The regime of surveillance was described by general Grabbe, commander of the troops of the Caucasus Line and Pullo's superior, in a report to Minister of War Chernyshev of 23 March 1840: "When our pristavs entered upon the administration of the tribes entrusted to them, their strict surveillance cut off the constant relations of the peaceful auls with the unsubdued"(Citation: 106).
     The implanting of puppet religious authorities proceeded under the same directive (campaign C1159).
+  pl: |-
+    Imperium postawiło nad zagarniętymi aułami Czeczenii wyznaczonych nadzorców - prystawów.
+    Minister wojny imperium Czernyszow oficjalnym pismem służbowym (odezwą) z 15 stycznia 1839 roku przekazał generałowi Gołowinowi, dowódcy Samodzielnego Korpusu Kaukaskiego - zwierzchnikowi wojsk i administracji imperium na Kaukazie, wolę cesarza Mikołaja I: w społecznościach, które podporządkowały się dobrowolnie, „zwierzchnictwo nad nimi powierzać oddanym nam tubylcom, członkom tych samych społeczności”, a społeczności, „które będą ujarzmiane siłą oręża”, - „oddawać tymczasowo pod zwierzchnictwo rosyjskich urzędników wojskowych”(Citation: 106).
+    Wprowadzaniem prystawów w Czeczenii zajmował się Pułło, dowódca lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi): imperialny historyk Jurow pisze, że Pułło „dostał nakaz - dla osadzenia naszych prystawów, podtrzymania na początku ich prestiżu... odbyć zimą z 1839 na 1840 rok pochód do Czeczenii, nad Miczik i do Kaczkałykowców”, a sami prystawowie „zostali wybrani przeważnie, jeśli nie wyłącznie, spośród milicjantów” - z górskiej milicji, zbrojnych oddziałów górali w służbie imperium(Citation: 134).
+    Historyk D. A. Chożajew pisze: „Mianowany 30 listopada dowódcą Samodzielnego Korpusu Kaukaskiego... Gołowin na polecenie cara zaczyna wprowadzać na okupowanym terytorium rosyjskie rządy”(Citation: 95).
+    Reżim nadzoru opisał generał Grabbe, dowódca wojsk Linii Kaukaskiej i przełożony Pułły, w raporcie dla ministra wojny Czernyszowa z 23 marca 1840 roku: „Kiedy nasi prystawowie objęli zarząd nad powierzonymi im plemionami, ich surowy nadzór przerwał stałe stosunki pokojowych aułów z niepokornymi”(Citation: 106).
+    Narzucanie marionetkowych autorytetów religijnych szło na mocy tej samej dyrektywy (kampania C1159).
   uk: |-
     Імперія поставила над захопленими аулами Чечні призначених наглядачів - приставів.
     Військовий міністр імперії Чернишов офіційним службовим листом (відношенням) від 15 січня 1839 року передав генералу Головіну, командиру Окремого Кавказького корпусу - голові імперських військ і адміністрації на Кавказі, волю імператора Миколи I: у товариствах, що підпорядкувалися добровільно, «начальство над ними доручати відданим нам тубільцям, членам тих самих товариств», а товариства, «які будуть підкорювані силою зброї», - «доручати тимчасово в начальство Російським військовим чиновникам»(Citation: 106).

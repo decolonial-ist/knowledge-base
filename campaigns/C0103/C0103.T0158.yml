@@ -1,31 +1,27 @@
 type: procedure
 id: C0103.T0158
 campaign:
-  C0103:
-    en: Full-Scale Invasion (from February 24, 2022)
-    uk: Повномасштабне вторгнення (з 24 лютого 2022)
-    ru: Полномасштабное вторжение (с 24 февраля 2022)
+  C0103: Full-Scale Invasion (from February 24, 2022)
 created: 2026-08-04
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0158:
-    en: Territorial Marking with Imperial Symbols
-    uk: Маркування території імперськими символами
-    ru: Маркировка территории имперскими символами
-people: ukrainians
+  T0158: Territorial Marking with Imperial Symbols
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Ruské okupační správy od dubna 2022 značkovaly zabraná území imperiálními symboly - v kameni i na papíře.
+    V Chersonské oblasti bylo před invazí odstraněno přes 110 Leninových pomníků a nezůstal prakticky žádný; po okupaci postavili uchvatitelé deset nových: první v Heničesku v dubnu 2022 - první Leninův pomník na území Ukrajiny po roce 2014 - a koncem téhož měsíce vrátili monument na podstavec u městské rady v Nové Kachovce(Citation: 435).
+    V Mariupolu 5. května 2022 odhalili pomník ženě s rudou vlajkou a obřad zveřejnil na svém telegramovém kanálu tajemník generální rady „Jednotného Ruska“ Andrej Turčak; náměstí Vojáků-osvoboditelů, pojmenovanému na počest těch, kdo město osvobozovali od nacistů, vrátili okupanti sovětský název „náměstí Leninského komsomolu“(Citation: 456).
+    Souběžně okupační správa polepovala území bannery: v Chersonu a Nové Kachovce visely ruskojazyčné billboardy „Rusko je tu navždy!“, „Cherson - navěky s Ruskem“, „Cherson - ruské město“ a pro ně koupili za dvacet centů ve fotobance snímek ukrajinské fotografky Anny Pasičnykové - její syn Jaroslav s kamarádkou ve vyšyvankách na řepkovém poli na Kyjevsku - a za zády dětí dokreslili ruskou vlajku(Citation: 410).
+    V Balakliji na Charkovsku okupanti přelepili městský banner: nejprve přes něj pověsili „Ukrajina a Rusko jsou ‚jedno‘“, potom plakát s trikolorou a nápisem „Jsme s Ruskem jeden národ!“.
+    10. září 2022 ukrajinští vojáci trikoloru strhli - a pod ní se objevily Ševčenkovy verše, které tam pod okupací stály celou tu dobu: „Bojujte - zvítězíte! Bůh vám pomáhá! S vámi je pravda, s vámi sláva i svatá svoboda!“(Citation: 455).
+    Symboly vydržely do deokupace: 11. listopadu 2022 plakát „Rusko je tu navždy“ v osvobozené Bilozerce v Chersonské oblasti strhli místní obyvatelé - video zveřejnil telegramový kanál „Nikolajevskij Vaňok“(Citation: 470).
   en: |-
     From April 2022 the Russian occupation administrations marked the seized territories with imperial signs - in stone and on paper.
     In Kherson oblast more than 110 Lenin monuments had been dismantled before the invasion, with practically none left; after the occupation the invaders put up ten new ones: the first in Henichesk in April 2022 - the first Lenin monument on Ukrainian territory since 2014 - and at the end of that same month a monument was returned to its pedestal by the city council in Nova Kakhovka(Citation: 435).
@@ -34,6 +30,14 @@ description:
     In Balakliia in Kharkiv oblast the occupiers pasted over a city banner: first they hung "Ukraine and Russia are 'one'" on top of it, then a poster with a tricolor reading "We are one people with Russia!".
     On 10 September 2022 Ukrainian soldiers tore the tricolor down - and beneath it emerged the lines of Shevchenko that had stood there through the entire occupation: "Fight - and you shall prevail! God is helping you! Truth is with you, glory is with you, and holy freedom!"(Citation: 455).
     The signs held only until de-occupation: on 11 November 2022, a "Russia is here forever" poster in liberated Bilozerka in the Kherson region was torn down by local residents - the video was published by the Telegram channel "Nikolaevsky Vanek"(Citation: 470).
+  pl: |-
+    Rosyjskie administracje okupacyjne od kwietnia 2022 roku znaczyły zagarnięte terytoria imperialnymi znakami - w kamieniu i na papierze.
+    W obwodzie chersońskim przed inwazją zdemontowano ponad 110 pomników Lenina i praktycznie żaden nie pozostał; po okupacji najeźdźcy postawili dziesięć nowych: pierwszy w Geniczesku w kwietniu 2022 roku - pierwszy pomnik Lenina na terytorium Ukrainy po 2014 roku, - a pod koniec tego samego miesiąca monument przywrócono na cokół przy radzie miejskiej w Nowej Kachowce(Citation: 435).
+    W Mariupolu 5 maja 2022 roku odsłonięto pomnik kobiety z czerwoną flagą, a ceremonię opublikował na swoim kanale w Telegramie sekretarz rady generalnej „Jednej Rosji” Andriej Turczak; placowi Żołnierzy-Wyzwolicieli, nazwanemu na cześć tych, którzy wyzwalali miasto od nazistów, okupanci przywrócili sowiecką nazwę „plac Leninowskiego Komsomołu”(Citation: 456).
+    Równolegle administracja okupacyjna oklejała terytorium banerami: w Chersoniu i Nowej Kachowce wisiały rosyjskojęzyczne billboardy „Rosja jest tu na zawsze!”, „Chersoń - na wieki z Rosją”, „Chersoń - rosyjskie miasto”, i kupiono do nich za dwadzieścia centów w banku zdjęć fotografię ukraińskiej fotografki Anny Pasicznyk - jej syn Jarosław z koleżanką w wyszywankach na polu rzepaku na Kijowszczyźnie, - dorysowując za plecami dzieci rosyjską flagę(Citation: 410).
+    W Bałaklii na Charkowszczyźnie okupanci zakleili miejski baner: najpierw powiesili na nim „Ukraina i Rosja są «jednością»”, potem plakat z trikolorem i napisem „Jesteśmy z Rosją jednym narodem!”.
+    10 września 2022 roku ukraińscy żołnierze zerwali trikolor - a pod nim odsłoniły się wersy Szewczenki, które przetrwały pod okupacją cały ten czas: „Walczcie - zwyciężycie! Bóg wam pomaga! Z wami prawda, z wami sława, i wolność święta!”(Citation: 455).
+    Znaki przetrwały do deokupacji: 11 listopada 2022 roku plakat „Rosja jest tu na zawsze” w wyzwolonej Biłozerce w obwodzie chersońskim zerwali miejscowi mieszkańcy - nagranie opublikował kanał w Telegramie „Nikołajewskij Waniok”(Citation: 470).
   uk: |-
     Російські окупаційні адміністрації з квітня 2022 року мітили захоплені території імперськими знаками - в камені та в папері.
     У Херсонській області до вторгнення було демонтовано понад 110 пам'ятників Леніну і практично жодного не лишилося; після окупації загарбники поставили десять нових: перший у Генічеську в квітні 2022 року - перший пам'ятник Леніну на території України після 2014 року, - а наприкінці того ж місяця монумент повернули на постамент біля міськради в Новій Каховці(Citation: 435).

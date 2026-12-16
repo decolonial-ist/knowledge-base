@@ -1,31 +1,24 @@
 type: procedure
 id: C1180.T0043
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0043:
-    en: Erasure and Renaming of Place Names
-    uk: Стирання та перейменування топонімів
-    ru: Стирание и переименование топонимов
-people: nokhchi
+  T0043: Erasure and Renaming of Place Names
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Kolonizátor mazal čečenská a ingušská jména z mapy.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Spěšně se přejmenovávaly ulice, osady, auly a okresy“(Citation: 125).
+    Historik P. M. Poljan píše o ingušských územích předaných Severní Osetii: „represe postihly i všechna ingušská místní jména, nahradili je osetskými nebo ruskými“ - dekretem Prezidia Nejvyššího sovětu RSFSR z 29. dubna 1944 se Psedachský okres stal Alanským, Nazraňský - Kosta-Chetagurovským, Ačalukský - Nartovským a dekretem z 30. srpna 1944 kolonizátor přejmenoval „všechny okresy a jejich střediska“ Grozněnské oblasti(Citation: 533).
+    Čečenská území, která připadla Gruzii, kolonizátor nazval Achalchevským okresem(Citation: 125).
   en: |-
     The colonizer erased Chechen and Ingush names from the map.
     Historians Ya.
@@ -33,6 +26,11 @@ description:
     Khasmagomadov write: "Streets, settlements, auls and districts were hastily renamed"(Citation: 125).
     Historian P. M. Polian writes of the Ingush lands handed to North Ossetia: "all the Ingush place names were repressed as well; they were replaced with Ossetian or Russian ones" - by the decree of the Presidium of the Supreme Soviet of the RSFSR of 29 April 1944 the Psedakh district became Alansky, Nazran district - Kosta-Khetagurovsky, Achaluki district - Nartovsky, and by the decree of 30 August 1944 the colonizer renamed "all the districts and their centers" of Grozny Oblast(Citation: 533).
     The Chechen lands that had gone to Georgia the colonizer named the Akhalkhevi district(Citation: 125).
+  pl: |-
+    Kolonizator wymazywał czeczeńskie i inguskie nazwy z mapy.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Pospiesznie zmieniano nazwy ulic, osiedli, aułów i rejonów”(Citation: 125).
+    Historyk P. M. Polan pisze o ziemiach inguskich przekazanych Osetii Północnej: „represjonowano też wszystkie inguskie nazwy miejscowe, zastąpiono je osetyjskimi lub rosyjskimi” - dekretem Prezydium Rady Najwyższej RFSRR z 29 kwietnia 1944 roku rejon psedachski stał się ałańskim, nazranowski - kosta-chetagurowskim, aczałukski - nartowskim, a dekretem z 30 sierpnia 1944 roku kolonizator zmienił nazwy „wszystkich rejonów i ich ośrodków” obwodu groznieńskiego(Citation: 533).
+    Czeczeńskie ziemie, które przypadły Gruzji, kolonizator nazwał rejonem achalchewskim(Citation: 125).
   uk: |-
     Колонізатор стирав чеченські та інгушські імена з мапи.
     Історики Я. З. Ахмадов та Е. Х. Хасмагомадов пишуть: «Поспіхом перейменовувалися вулиці, селища, аули й райони»(Citation: 125).

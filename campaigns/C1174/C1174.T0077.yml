@@ -1,31 +1,25 @@
 type: procedure
 id: C1174.T0077
 campaign:
-  C1174:
-    en: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
-    uk: 'Денікінський терор у Чечні: зруйновані аули і 15 тисяч загиблих (1919)'
-    ru: 'Деникинский террор в Чечне: разрушенные аулы и 15 тысяч погибших (1919)'
+  C1174: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Koncem února 1919 čtyři pluky Dobrovolnické armády - divize generála Šatilova - s dělostřelectvem zaútočily na vesnici Gojty za to, že odmítla vydat ukryté rudoarmějce; vesnici přišly na pomoc oddíly okolních vesnic a děnikinci ustoupili ke Groznému(Citation: 125).
+    23. března armáda udeřila z Grozného na Gudermes(Citation: 125).
+    Od 27. do 30. března se bojovalo o Alchan-Jurt: „Vesnici ostřelovalo 24 děl a obrněný vlak, který zaujal postavení u kozácké stanice Jermolovskaja... vesnice byla zabrána“; obránců padlo přes 400(Citation: 125).
+    Za nesplnění požadavku vrátit zajaté kozáky armáda zaútočila na Cacan-Jurt - historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „9. dubna 1919 bílá vojska zaútočila a do noci se zmocnila vesnice Cacan-Jurt. V kruté bitvě padlo na čečenské straně přes 500 lidí, z toho více než 400 samotných obyvatel Cacan-Jurtu“(Citation: 125).
+    V říjnu velení vrhlo proti Čečensku uskupení 15 tisíc vojáků a důstojníků, stažené z ofenzivy na Moskvu: „5. října začaly urputné třídenní boje o Čečen-Aul, načež byly znovu zpustošeny vesnice ležící u železnice“(Citation: 125).
   en: |-
     At the end of February 1919 four regiments of the Volunteer Army - the division of General Shatilov - attacked the village of Goity with artillery, for its refusal to hand over the Red Army men sheltering there; detachments from the surrounding villages came to its aid, and the Denikinites retreated toward Grozny(Citation: 125).
     On 23 March the army struck from Grozny at Gudermes(Citation: 125).
@@ -34,6 +28,12 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "On 9 April 1919 the White troops attacked and by nightfall captured the village of Tsatsan-Yurt. In the course of the fierce battle more than 500 people died on the Chechen side, including over 400 Tsatsan-Yurt villagers proper"(Citation: 125).
     In October the command threw against Chechnya a force of 15 thousand soldiers and officers taken off the advance on Moscow: "On 5 October stubborn three-day battles began for Chechen-Aul, after which the villages situated near the railway were subjected to a new devastation"(Citation: 125).
+  pl: |-
+    Pod koniec lutego 1919 roku cztery pułki Armii Ochotniczej - dywizja generała Szatiłowa - z artylerią zaatakowały wieś Gojty za odmowę wydania czerwonoarmistów, którzy się tam schronili; na pomoc wsi wyszły oddziały z okolicznych wsi i denikinowcy wycofali się do Groznego(Citation: 125).
+    23 marca armia uderzyła z Groznego na Gudermes(Citation: 125).
+    Od 27 do 30 marca trwały walki o Ałchan-Jurt: „Wieś ostrzeliwały 24 działa i pociąg pancerny, który zajął pozycję koło stanicy Jermołowskiej... wieś została zagarnięta”; zginęło ponad 400 obrońców(Citation: 125).
+    Za niespełnienie żądania, by zwrócić pojmanych Kozaków, armia szturmowała Cacan-Jurt - historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „9 kwietnia 1919 r. białe wojska zaatakowały i do nocy zagarnęły wieś Cacan-Jurt. W zaciętej bitwie po stronie czeczeńskiej zginęło ponad 500 osób, w tym ponad 400 samych mieszkańców Cacan-Jurtu”(Citation: 125).
+    W październiku dowództwo rzuciło przeciw Czeczenii zgrupowanie 15 tysięcy żołnierzy i oficerów, zdjęte z natarcia na Moskwę: „5 października zaczęły się zacięte trzydniowe walki o Czeczen-Auł, po czym ponownie rozgromiono wsie położone przy linii kolejowej”(Citation: 125).
   uk: |-
     Наприкінці лютого 1919 року чотири полки Добровольчої армії - дивізія генерала Шатилова - з артилерією атакували село Гойти за відмову видати червоноармійців, які там переховувалися; на допомогу селу вийшли загони навколишніх селищ, і денікінці відступили до Грозного(Citation: 125).
     23 березня армія вдарила з Грозного на Гудермес(Citation: 125).

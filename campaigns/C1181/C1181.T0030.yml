@@ -1,31 +1,29 @@
 type: procedure
 id: C1181.T0030
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0030:
-    en: Administrative-Territorial Division
-    uk: Адміністративно-територіальний поділ
-    ru: Административно-территориальное деление
-people: nokhchi
+  T0030: Administrative-Territorial Division
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    V červnu 1956 náčelník sovětské milice Barsukov hlásil: „umístit Čečence a Inguše v okresech, kde žili před vysídlením, není možné“, protože „tyto okresy jsou osídleny osadníky z centrálních oblastí RSFSR“, a na území, které připadlo Severní Osetii a kde před vysídlením „žilo 77 578 Čečenců a Ingušů“, „považují místní [a] stranické orgány návrat Čečenců a Ingušů za neúčelný“(Citation: 533).
+    Ministr vnitra SSSR Dudorov v červnu 1956 navrhoval národ vůbec nevracet: „Dřívější území je osídleno“ - a nastoloval otázku „vytvoření oblastní autonomie pro Čečence a Inguše na území Kazašské a Kirgizské SSR“(Citation: 620).
+    Od plánu SSSR upustil kvůli „ostře zápornému postoji Čečenců a Ingušů“ a jejich snaze vrátit se domů(Citation: 265).
+    Dekret z 9. ledna 1957 uložil stanovit hranice ruskému parlamentu (Prezidiu Nejvyššího sovětu RSFSR)(Citation: 620) - a Prigorodnyj okres zůstal Severní Osetii.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Jednotné protesty čečensko-ingušské delegace v otázce Prigorodného okresu ÚV KSSS ignoroval“; kolonizátor odřízl „1600 čtverečních kilometrů výhradně černozemní půdy“ a republiku zvětšil „o písčité země Burunné stepi (v podstatě polopouště) za Těrekem“(Citation: 125).
+    Historici píší, že v Dagestánu se kolonizátoři „zároveň snažili nepřipustit obnovení Auchovského (čečenského) okresu. Proto vracejícím se Čečencům nedovolovali usazovat se v jejich starých domech v rodných aulech a rozmísťovali je v malých skupinách“ po pěti okresech(Citation: 125).
+    Ruský parlament při stanovování hranic republiky jí nevrátil ani bývalý Auchovský okres - ve výčtu předaných území není(Citation: 533).
+    10. dubna 1964 noví osadníci vsi Duči v bývalém Auchovském okrese zbili a vyhnali Čečence Salicha Sajtamulova, který se vrátil na pozemek svých rodičů, a 12. dubna přišlo do Duči asi 500 Čečenců s požadavky, jak zaznamenalo vyšetřování, „aby bylo Sajtamulovovi a dalším Čečencům povoleno bydlet ve vsi Duči a dalších bývalých čečenských vesnicích a aby jim byly vráceny jejich bývalé domy s hospodářstvím a pozemky“; KGB (předchůdce dnešní FSB) při vládě Dagestánu odpověděla trestním stíháním pro hromadné nepokoje(Citation: 267).
+    Případ se rozpadl: historik V. A. Kozlov píše, že Čečenci „drželi při sobě a výpovědím se vyhýbali“, a stíhání zastavili „pro neexistenci... skutkové podstaty trestného činu“(Citation: 267).
   en: |-
     In June 1956 the head of the Soviet militia Barsukov reported: "to place the Chechens and Ingush in the districts where they lived before the deportation is not possible," because "these districts are settled by migrants from the central oblasts of the RSFSR," while on the lands that had passed to North Ossetia, where before the deportation "77,578 Chechens and Ingush lived," "the local [and] party organs consider the return of the Chechens and Ingush inexpedient"(Citation: 533).
     The minister of internal affairs of the USSR Dudorov in June 1956 proposed not returning the people at all: "The former territory is settled" - and raised the question "of creating for the Chechens and Ingush an oblast autonomy on the territory of the Kazakh and Kirghiz SSR"(Citation: 620).
@@ -38,6 +36,16 @@ description:
     The Russian parliament, in setting the republic's borders, did not return to it the former Aukh district either - it is absent from the list of transferred lands(Citation: 533).
     On 10 April 1964 the new settlers of the village of Duchi in the former Aukh district beat and expelled the Chechen Salikh Saitamulov, who had returned to his parents' plot, and on 12 April about 500 Chechens came to Duchi with demands, as the investigation recorded, "to permit Saitamulov and other Chechens to reside in the village of Duchi and other former Chechen villages, to return to them their former households and plots of land"; the KGB (predecessor of today's FSB) under the government of Dagestan answered with a criminal case for mass disorders(Citation: 267).
     The case fell apart: historian V. A. Kozlov writes that the Chechens "held together and evaded giving testimony," and the case was closed "for absence... of the elements of a crime"(Citation: 267).
+  pl: |-
+    W czerwcu 1956 roku naczelnik sowieckiej milicji Barsukow meldował: „rozmieścić Czeczenów i Inguszów w rejonach, w których mieszkali przed wysiedleniem, nie jest możliwe”, ponieważ „rejony te są zasiedlone przez osadników z centralnych obwodów RFSRR”, a na ziemiach, które przypadły Osetii Północnej, gdzie przed wysiedleniem „mieszkało 77 578 Czeczenów i Inguszów”, „powrót Czeczenów i Inguszów miejscowe [i] partyjne organy uważają za niecelowy”(Citation: 533).
+    Minister spraw wewnętrznych ZSRR Dudorow w czerwcu 1956 roku proponował w ogóle nie sprowadzać narodu z powrotem: „Dawne terytorium jest zasiedlone” - i podnosił kwestię „utworzenia dla Czeczenów i Inguszów autonomii obwodowej na terytorium Kazachskiej i Kirgiskiej SRR”(Citation: 620).
+    Z planu ZSRR zrezygnował z powodu „ostro negatywnego stosunku Czeczenów i Inguszów” i ich dążenia do powrotu do domu(Citation: 265).
+    Dekret z 9 stycznia 1957 roku powierzył ustalenie granic rosyjskiemu parlamentowi (Prezydium Rady Najwyższej RFSRR)(Citation: 620) - i rejon Prigorodny pozostał przy Osetii Północnej.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Zgodne protesty delegacji czeczeńsko-inguskiej w sprawie rejonu Prigorodnego zostały zignorowane przez KC KPZR”; kolonizator odciął „1600 kilometrów kwadratowych wyłącznie czarnoziemnych gruntów”, a republikę powiększył „kosztem piaszczystych ziem Stepu Burunnego (w istocie półpustyń) za Terekiem”(Citation: 125).
+    Historycy piszą, że w Dagestanie kolonizatorzy „starali się jednocześnie nie dopuścić do odtworzenia rejonu auchowskiego (czeczeńskiego). W tym celu wracającym Czeczenom nie pozwalano osiedlać się w ich starych domach w rodzinnych aułach, lecz rozmieszczano ich małymi grupami” w pięciu rejonach(Citation: 125).
+    Rosyjski parlament, ustalając granice republiki, nie zwrócił jej też dawnego rejonu auchowskiego - w wykazie przekazanych ziem go nie ma(Citation: 533).
+    10 kwietnia 1964 roku nowi osadnicy we wsi Duczi w dawnym rejonie auchowskim pobili i wypędzili Czeczena Salicha Sajtamułowa, który wrócił na działkę rodziców, a 12 kwietnia około 500 Czeczenów przyszło do Duczi z żądaniami, jak zapisało śledztwo, „zezwolenia Sajtamułowowi i innym Czeczenom na zamieszkanie we wsi Duczi i w innych dawnych czeczeńskich miejscowościach, zwrotu ich dawnych domostw i działek ziemi”; KGB (poprzednik dzisiejszej FSB) przy rządzie Dagestanu odpowiedziało sprawą karną o masowe zamieszki(Citation: 267).
+    Sprawa się rozsypała: historyk W. A. Kozłow pisze, że Czeczeni „trzymali się razem i uchylali się od składania zeznań”, i sprawę umorzono „z braku... znamion przestępstwa”(Citation: 267).
   uk: |-
     У червні 1956 року начальник радянської міліції Барсуков доповідав: «розмістити чеченців та інгушів у районах, де вони проживали до виселення, не видається можливим», бо «ці райони заселені переселенцями з центральних областей РРФСР», а на землях, що відійшли до Північної Осетії, де до виселення «проживало 77 578 чеченців та інгушів», «повернення чеченців та інгушів місцеві [та] партійні органи вважають недоцільним»(Citation: 533).
     Міністр внутрішніх справ СРСР Дудоров у червні 1956 року пропонував узагалі не повертати народ: «Колишня територія заселена» - і ставив питання «про створення для чеченців та інгушів обласної автономії на території Казахської та Киргизької РСР»(Citation: 620).

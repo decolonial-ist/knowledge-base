@@ -1,31 +1,29 @@
 type: procedure
 id: C0104.T0022
 campaign:
-  C0104:
-    en: 'Soviet-Ukrainian War: Third Invasion and the Final Soviet Occupation (December 1919 - November 1921)'
-    uk: 'Радянсько-Українська війна: третє вторгнення і остаточна радянська окупація (грудень 1919 - листопад 1921)'
-    ru: 'Советско-Украинская война: третье вторжение и окончательная советская оккупация (декабрь 1919 - ноябрь 1921)'
+  C0104: 'Soviet-Ukrainian War: Third Invasion and the Final Soviet Occupation (December 1919 - November 1921)'
 created: 2026-08-16
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: ukrainians
+  T0022: Terror
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V listopadu 1921 ruská okupační vojska pod velením Kotovského obklíčila u vesnice Mali Myňky na severu Žytomyrské oblasti oddíl vojáků armády Ukrajinské lidové republiky (ULR), kteří se vrátili zpoza Zbruče, aby vyvolali povstání proti sovětské moci, - tomuto tažení se říká Druhý zimní pochod(Citation: 186).
+    Zajaté Ukrajince odvezli do sousední vesnice Bazar a ruská výjezdní komise („mimořádná pětka“) odsoudila 359 lidí k zastřelení(Citation: 500).
+
+    Kolonizátoři uspořádali veřejnou popravu pro zastrašení.
+    Den před popravou přinutili rolníky z vesnice Bazar vykopat v rokli dlouhý příkop a na místo popravy svezli obyvatele okolních vesnic(Citation: 500).
+    Účel je zapsán ve svědectvích, která shromáždila spojka ukrajinského podzemí, jež byla na místě hned po popravě: lidi sehnali „pro odstrašení obyvatelstva od pokusů o odpor proti sovětské moci“(Citation: 500).
+    Oddíl armády uchvatitele obklíčil 359 zajatých Ukrajinců těsným kruhem a zastřelil je před očima sehnaných krajanů(Citation: 500).
+
+    Záměr zastrašit je zapsán i v samotném rozsudku: komise rozhodla zajatce zastřelit s cílem „ukázat celému kapitalistickému světu a jeho žoldnéřům, že moc sovětů nemilosrdně trestá každého, kdo se pokusí narušit její mírovou práci“(Citation: 500).
   en: |-
     In November 1921 Russian occupation troops under the command of Kotovsky encircled, near the village of Mali Mynky in the north of Zhytomyr Oblast, a detachment of soldiers of the army of the Ukrainian People's Republic (UNR) who had returned from across the Zbruch to raise an uprising against Soviet rule - this raid is known as the Second Winter Campaign(Citation: 186).
     The captured Ukrainians were taken to the neighbouring village of Bazar, and a visiting Russian commission (the «Extraordinary Five») sentenced 359 men to death(Citation: 500).
@@ -36,6 +34,16 @@ description:
     A detachment of the invader's army surrounded the 359 captured Ukrainians in a tight ring and shot them before the eyes of their assembled compatriots(Citation: 500).
 
     The calculation of intimidation is recorded in the sentence itself: the commission resolved to shoot the prisoners in order «to show the entire capitalist world and its hirelings that the power of the Soviets mercilessly punishes anyone who attempts to disrupt its peaceful work»(Citation: 500).
+  pl: |-
+    W listopadzie 1921 roku rosyjskie wojska okupacyjne pod dowództwem Kotowskiego okrążyły koło wsi Małe Mińki na północy obwodu żytomierskiego oddział żołnierzy armii Ukraińskiej Republiki Ludowej, którzy wrócili zza Zbrucza, by wzniecić powstanie przeciw władzy sowieckiej, - ten rajd nazywa się Drugim Pochodem Zimowym(Citation: 186).
+    Wziętych do niewoli Ukraińców przewieziono do sąsiedniej wsi Bazar, a rosyjska komisja wyjazdowa („nadzwyczajna piątka”) skazała 359 osób na rozstrzelanie(Citation: 500).
+
+    Kolonizatorzy urządzili publiczną egzekucję dla zastraszenia.
+    W przeddzień rozstrzelania zmusili chłopów ze wsi Bazar do wykopania długiego rowu w jarze, a na miejsce egzekucji zwieźli mieszkańców okolicznych wsi(Citation: 500).
+    Cel zapisano w świadectwach, które zebrała łączniczka ukraińskiego podziemia, obecna na miejscu zaraz po egzekucji: ludzi spędzono „dla odstraszenia ludności od prób oporu wobec władzy sowieckiej”(Citation: 500).
+    Oddział armii najeźdźcy otoczył 359 wziętych do niewoli Ukraińców ciasnym pierścieniem i rozstrzelał ich na oczach spędzonych rodaków(Citation: 500).
+
+    Rachubę na zastraszenie zapisano też w samym wyroku: komisja postanowiła rozstrzelać jeńców, żeby „pokazać całemu światu kapitalistycznemu i jego najmitom, że władza Rad bezlitośnie karze każdego, kto usiłuje zakłócić jej pokojową pracę”(Citation: 500).
   uk: |-
     У листопаді 1921 року російські окупаційні війська під командуванням Котовського оточили біля села Малі Миньки на півночі Житомирської області загін воїнів армії Української Народної Республіки (УНР), які повернулися з-за Збруча піднімати повстання проти радянської влади, - цей рейд називають Другим зимовим походом(Citation: 186).
     Полонених Українців відвезли до сусіднього села Базар, і російська виїзна комісія («надзвичайна п'ятірка») засудила 359 осіб до розстрілу(Citation: 500).

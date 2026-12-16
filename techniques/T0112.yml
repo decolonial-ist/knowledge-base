@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-name:
-  en: Theft of Cultural Property
-  uk: Крадіжка культурних цінностей
-  ru: Кража культурных ценностей
+  TA0006: Extraction of Benefits
+name: Theft of Cultural Property
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou systematicky loupit, nezákonně zabavovat a odvážet ze zabraných území historické artefakty, umělecká díla, archivy a relikvie.
+    Tato technika se používá k přímému získávání prospěchu obohacováním sbírek metropole a zároveň zbavuje kolonizovanou společnost její hmotné historické základny.
   en: |-
     Aggressors may carry out the systematic looting, unlawful confiscation, and removal of historical artifacts, works of art, archives, and relics from seized territories.
     This technique is used for the direct extraction of benefits by enriching the metropole's collections while simultaneously depriving the colonized society of its material historical foundation.
+  pl: |-
+    Agresorzy mogą systematycznie grabić, bezprawnie zabierać i wywozić historyczne artefakty, dzieła sztuki, archiwa i relikwie z zagarniętych terytoriów.
+    Ta technika służy bezpośredniemu czerpaniu korzyści przez wzbogacanie zbiorów metropolii, jednocześnie pozbawiając kolonizowane społeczeństwo jego materialnej podstawy historycznej.
   uk: |-
     Агресори можуть здійснювати систематичне розграбування, незаконне вилучення та вивезення історичних артефактів, творів мистецтва, архівів і реліквій із захоплених територій.
     Ця техніка застосовується для прямого отримання вигоди шляхом збагачення фондів метрополії, водночас позбавляючи колонізоване суспільство його матеріальної історичної бази.

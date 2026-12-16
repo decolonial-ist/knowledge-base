@@ -3,15 +3,22 @@ id: C1179
 created: 2026-08-29
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1937-07-02
 last_seen: 1940-12-31
 contributors: []
-name:
-  en: The Great Terror in Chechen-Ingushetia (1937-1940)
-  uk: Великий терор у Чечено-Інгушетії (1937-1940)
-  ru: Большой террор в Чечено-Ингушетии (1937-1940)
+name: The Great Terror in Chechen-Ingushetia (1937-1940)
 description:
+  cs: |-
+    Do roku 1937 prošlo Čečensko odzbrojením (kampaň C1177) a násilným slučováním rolnických hospodářství do kolchozů („kolektivizací“) s trestnými výpravami proti povstalým aulům (kampaň C1178).
+    V roce 1934 kolonizátor sloučil oblast s Ingušskem do společné Čečensko-ingušské autonomní oblasti a v roce 1936 ji přejmenoval na Čečensko-ingušskou autonomní sovětskou socialistickou republiku (ČIASSR); dnes okupant tato území nazývá Čečenskou republikou a Republikou Ingušsko v rámci Ruska.
+    Touto republikou, stejně jako jinými částmi SSSR, prošel Velký teror: tak historici nazývají hromadné zatýkání a popravy zastřelením v letech 1937-1938, pro které Moskva určila každé republice a oblasti její číslo.
+    Represe začaly usnesením nejvyššího orgánu okupační moci („Politbyro ÚV VKS(b)“) „O protisovětských živlech“ z 2. července 1937 se Stalinovým podpisem(Citation: 258).
+    11. července 1937 politbyro zvláštním rozhodnutím schválilo počet lidí, které je v republice nutné zastřelit, - zvlášť pro rolníky, které kolonizátor označil za „zámožné“ („kulaci“), zvlášť pro „kriminálníky“; historik G. I. Kakagasanov to uvádí takto: „kulaků - 862 osob, kriminálníků - 555 osob“(Citation: 258).
+    30. července vydal lidový komisař (ministr) vnitra SSSR Ježov operační rozkaz č. 00447 „O operaci k represování bývalých kulaků, kriminálníků a dalších protisovětských živlů“; pro ČIASSR je v něm zapsáno: 500 lidí - zastřelit („první kategorie“ rozkazu), 1500 - uvěznit v táborech („druhá kategorie“)(Citation: 545).
+    Už v polovině srpna 1937 bylo zatčených víc, než kolik je zapsáno v rozkazu, a 1. března 1938 určila Moskva republice nové číslo - 10 108 lidí, které bylo nařízeno zatknout a odsoudit(Citation: 544).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou: „podle různých odhadů se ve 30. letech - na počátku 40. let stalo oběťmi stalinského teroru nejméně 30-40 tisíc Čečenců a Ingušů“(Citation: 125).
+    Případ „buržoazně-nacionalistického centra“ - 137 bývalých vedoucích funkcionářů republiky - vytvářeli čekističtí vyšetřovatelé, jak píše čečenský historik A. G. Avtorchanov, tři roky; vojenský tribunál soudil zatčené v roce 1940(Citation: 369).
   en: |-
     By 1937 Chechnya had been through disarmament (campaign C1177) and the forced merging of peasant households into kolkhozes ("collectivization") with punitive expeditions against insurgent auls (campaign C1178).
     In 1934 the colonizer merged the oblast with Ingushetia into the united Chechen-Ingush Autonomous Oblast, and in 1936 renamed it the Chechen-Ingush Autonomous Soviet Socialist Republic (ChIASSR); today the occupier calls these lands the Chechen Republic and the Republic of Ingushetia within Russia.
@@ -24,6 +31,16 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "by various estimates, in the '30s - early '40s no fewer than 30-40 thousand Chechens and Ingush became victims of the Stalinist terror"(Citation: 125).
     The case of the "bourgeois-nationalist center" - 137 former senior officials of the republic - the Chekist investigators, as the Chechen historian A. G. Avtorkhanov writes, spent three years fabricating; the military tribunal tried the arrested in 1940(Citation: 369).
+  pl: |-
+    Do 1937 roku Czeczenia przeszła rozbrojenie (kampania C1177) i przymusowe łączenie chłopskich gospodarstw w kołchozy („kolektywizację”) z ekspedycjami karnymi przeciw powstańczym aułom (kampania C1178).
+    W 1934 roku kolonizator połączył obwód z Inguszetią w jeden Czeczeńsko-Inguski Obwód Autonomiczny, a w 1936 przemianował go na Czeczeńsko-Inguską Autonomiczną Socjalistyczną Republikę Radziecką (CzIASRR); dziś okupant nazywa te ziemie Republiką Czeczeńską i Republiką Inguszetii w składzie Rosji.
+    Przez tę republikę, tak jak przez inne części ZSRR, przeszedł Wielki Terror: tak historycy nazywają masowe aresztowania i rozstrzeliwania z lat 1937-1938, dla których Moskwa wyznaczyła każdej republice i każdemu obwodowi własną liczbę.
+    Represje zaczęły się od uchwały najwyższego organu władzy okupacyjnej („Politbiuro KC WKP(b)”) „O elementach antysowieckich” z 2 lipca 1937 roku z podpisem Stalina(Citation: 258).
+    11 lipca 1937 roku Politbiuro osobną decyzją zatwierdziło liczbę ludzi, których w republice trzeba rozstrzelać, - osobno dla chłopów, których kolonizator uznał za „zamożnych” („kułacy”), osobno dla „kryminalistów”; historyk G. I. Kakagasanow podaje to tak: „kułaków - 862 os., kryminalistów - 555 os.”(Citation: 258).
+    30 lipca ludowy komisarz (minister) spraw wewnętrznych ZSRR Jeżow wydał rozkaz operacyjny nr 00447 „O operacji represjonowania byłych kułaków, kryminalistów i innych elementów antysowieckich”; zapisano w nim dla CzIASRR: 500 ludzi - rozstrzelać („pierwsza kategoria” rozkazu), 1500 - zamknąć w obozach („druga kategoria”)(Citation: 545).
+    Już w połowie sierpnia 1937 roku aresztowanych było więcej, niż zapisano w rozkazie, a 1 marca 1938 roku Moskwa wyznaczyła republice nową liczbę - 10 108 ludzi, których kazano aresztować i skazać(Citation: 544).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „według różnych szacunków w latach 30. - na początku lat 40. ofiarami stalinowskiego terroru padło nie mniej niż 30-40 tysięcy Czeczenów i Inguszy”(Citation: 125).
+    Sprawę „centrum burżuazyjno-nacjonalistycznego” - 137 byłych wysokich urzędników republiki - czekistowscy śledczy, jak pisze czeczeński historyk A. G. Awtorchanow, tworzyli przez trzy lata; trybunał wojskowy sądził aresztowanych w 1940 roku(Citation: 369).
   uk: |-
     До 1937 року Чечня пройшла роззброєння (кампанія C1177) і примусове зведення селянських господарств у колгоспи («колективізацію») з каральними експедиціями проти повсталих аулів (кампанія C1178).
     У 1934 році колонізатор злив область з Інгушетією в об'єднану Чечено-Інгуську автономну область, а в 1936-му перейменував її на Чечено-Інгуську Автономну Радянську Соціалістичну Республіку (ЧІАСРР); сьогодні окупант називає ці землі Чеченською Республікою та Республікою Інгушетія у складі Росії.

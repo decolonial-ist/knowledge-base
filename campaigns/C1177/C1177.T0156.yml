@@ -1,37 +1,35 @@
 type: procedure
 id: C1177.T0156
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0156:
-    en: Forced Surrender of Fugitives and Rebels
-    uk: Примусова видача втікачів і повстанців
-    ru: Принудительная выдача беглых и повстанцев
-people: nokhchi
+  T0156: Forced Surrender of Fugitives and Rebels
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    8. září 1925 sovětské letectvo svrhlo na Nožaj-Jurt osm pudových - po 16 kilogramech, jako mina dnešního 120mm minometu - bomb, aby vesnici donutilo vydat bývalého náčelníka okruhové milice Gibertijeva(Citation: 482).
+    Stejně nutili i Urus-Martan: historik A. J. Laškov píše, že po dělostřelecké palbě a bombových úderech „vedení Urus-Martanu ustoupilo a 9. září bandity vydalo“(Citation: 477).
+    O představitelích místní moci instrukce o masových prohlídkách, kterou k operaci vydal štáb OGPU (politické policie, předchůdkyně dnešní FSB), říká: k odebírání se přibírají jako ti, kdo jsou „povinni ukázat obydlí osob určených k odebrání a také těch osob (příbuzných apod.), u nichž se osoba určená k odebrání může ukrývat“(Citation: 479) - vykonavatelem odebírání dělali samotnou obec.
+    Cenu tohoto požadavku pojmenovává historička J. F. Župikovová: „Kvůli horalskému obyčeji pohostinnosti nemohlo obyvatelstvo Čečenska vůdce povstalců a náčelníky banditů vydat úřadům, i když k nim bylo nepřátelské. Porušení obyčeje by horala zostudilo na mnoho pokolení a jeho rodu by hrozilo krevní mstou ze strany člověka, kterého vydal“(Citation: 257).
   en: |-
     On 8 September 1925 Soviet aviation dropped eight one-pud bombs - 16 kilograms each, like a round of a modern 120 mm mortar - on Nozhay-Yurt, to force the village to hand over Gibertiev, the former head of the district militia(Citation: 482).
     Urus-Martan was coerced in the same way: historian A. Yu.
     Lashkov writes that after artillery fire and bomb strikes "the leadership of Urus-Martan yielded and handed over the bandits on 9 September"(Citation: 477).
     Of the representatives of the local authorities the instruction on mass searches, issued for the operation by the staff of the OGPU (the political police, a predecessor of today's FSB), says: they are brought into the removal as those "obliged to point out the dwellings of persons subject to removal, as well as those persons (relatives and others) with whom the person subject to removal may be hiding"(Citation: 479) - the community itself was made the executor of the removal.
     The price of this demand is named by historian E. F. Zhupikova: "By force of the highland custom of hospitality, the population of Chechnya, even if it was hostile to the leaders of the insurgents and the chiefs of the bandits, could not hand them over to the authorities. Breaking the custom would have disgraced the highlander for many generations and would have threatened his clan with blood vengeance from the man he had handed over"(Citation: 257).
+  pl: |-
+    8 września 1925 roku sowieckie lotnictwo zrzuciło na Nożaj-Jurt osiem bomb pudowych - po 16 kilogramów, tyle, co pocisk współczesnego moździerza 120 mm - żeby zmusić wieś do wydania byłego naczelnika milicji okręgowej Gibertijewa(Citation: 482).
+    Tak samo zmuszano Urus-Martan: historyk A. J. Łaszkow pisze, że po ogniu artylerii i uderzeniach bombowych „kierownictwo Urus-Martanu poszło na ustępstwa i 9 września wydało bandytów”(Citation: 477).
+    O przedstawicielach miejscowej władzy instrukcja o masowych rewizjach, wydana na potrzeby operacji przez sztab OGPU (policji politycznej, poprzedniczki dzisiejszej FSB), mówi: włącza się ich do zabierania jako „zobowiązanych wskazać mieszkania osób podlegających zabraniu, a także tych osób (krewnych itd.), u których osoba podlegająca zabraniu może się ukrywać”(Citation: 479) - wykonawcą zabierania czyniono samą wspólnotę.
+    Cenę tego żądania podaje historyczka J. F. Żupikowa: „Z racji góralskiego obyczaju gościnności ludność Czeczenii, nawet jeśli była wrogo nastawiona do przywódców powstańców i hersztów bandytów, nie mogła wydać ich władzom. Złamanie obyczaju okryłoby górala hańbą na wiele pokoleń i groziłoby jego rodowi krwawą zemstą ze strony wydanego przez niego człowieka”(Citation: 257).
   uk: |-
     8 вересня 1925 року радянська авіація скинула на Ножай-Юрт вісім пудових - по 16 кілограмів, як міна сучасного 120-мм міномета - бомб, щоб примусити село видати колишнього начальника окружної міліції Гібертієва(Citation: 482).
     Так само примушували Урус-Мартан: історик А. Ю. Лашков пише, що після артилерійського вогню і бомбових ударів «керівництво Урус-Мартана пішло на поступки і видало бандитів 9 вересня»(Citation: 477).

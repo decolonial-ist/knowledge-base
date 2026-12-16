@@ -3,22 +3,27 @@ id: G0010
 created: 2026-04-02
 modified: 2026-08-09
 version: '1.1'
-name:
-  en: USSR
-  uk: СРСР
-  ru: СССР
+name: USSR
 contributors: []
-associated_groups:
-- Московское царство
-- Российская империя
-- Российская Федерация
 description:
+  cs: |-
+    Totalitní imperiální stát, oficiálně vyhlášený 30. prosince 1922; de facto - geografické rozšíření režimu, který v říjnu 1917 nastolila v Petrohradě bolševická strana.
+    Až do rozpadu v roce 1991 byl hlavním aktérem koloniálního pohlcování, držení a vykořisťování.
+    Formálně SSSR deklaroval spojení rovnoprávných nezávislých republik s právem svobodně vystoupit, v praxi však provedl tvrdou unifikaci a centralizaci řízení v Moskvě (absolutní moc soustředil v politbyru ústředního výboru).
+    To vedlo k faktické likvidaci politické, hospodářské a kulturní suverenity kolonizovaných národů.
+    V rámci frameworku se tento aktér vyznačuje bezprecedentním rozsahem sociálního inženýrství: úplnou kontrolou nad společností, šířením informací, hospodářstvím a vzděláváním; uplatňováním institucionálního teroru; fyzickou likvidací rolnictva pomocí uměle vyvolaného hladomoru; masovými etnickými čistkami prostřednictvím deportací národů do jiných regionů impéria, a také politikou plánovité rusifikace a likvidace/inkorporace/rusifikace národních elit.
   en: |-
     A totalitarian imperial state, officially proclaimed on December 30, 1922; de facto, a geographic expansion of the regime established by the Bolshevik party in Petrograd in October 1917.
     It acted as the principal actor of colonial absorption, retention, and exploitation until its collapse in 1991.
     While formally declaring a union of equal independent republics with the right of free secession, in practice the USSR implemented rigid unification and centralization of governance in Moscow (concentrating absolute power in the Politburo of the Central Committee).
     This led to the de facto elimination of the political, economic, and cultural sovereignty of the colonized nations.
     Within the framework, this actor is characterized by an unprecedented scale of social engineering: total control over society, the dissemination of information, the economy, and education; the use of institutional terror; the physical annihilation of the peasantry through artificial famine; mass ethnic cleansing by deporting peoples to other regions of the empire; as well as a policy of systematic Russification and the destruction/incorporation/Russification of national elites.
+  pl: |-
+    Totalitarne państwo imperialne, oficjalnie proklamowane 30 grudnia 1922 roku; de facto - geograficzne rozszerzenie reżimu, który partia bolszewików ustanowiła w Piotrogrodzie w październiku 1917 roku.
+    Było głównym aktorem kolonialnego wchłaniania, utrzymywania i eksploatacji aż do rozpadu w 1991 roku.
+    Formalnie deklarując zjednoczenie równoprawnych niepodległych republik z prawem swobodnego wystąpienia, w praktyce ZSRR przeprowadził twardą unifikację i centralizację zarządzania w Moskwie (skupiając absolutną władzę w Biurze Politycznym KC).
+    Doprowadziło to do faktycznej likwidacji politycznej, gospodarczej i kulturowej suwerenności kolonizowanych narodów.
+    W ramach frameworku tego aktora cechuje bezprecedensowa skala inżynierii społecznej: pełna kontrola nad społeczeństwem, obiegiem informacji, gospodarką i oświatą; stosowanie instytucjonalnego terroru; fizyczne niszczenie chłopstwa przez sztuczny głód; masowe czystki etniczne przez zsyłanie narodów do innych regionów imperium, a także polityka planowej rusyfikacji oraz niszczenia, wchłaniania i rusyfikowania elit narodowych.
   uk: |-
     Тоталітарна імперська держава, офіційно проголошена 30 грудня 1922 року; де-факто — географічне розширення режиму, встановленого партією більшовиків у Петрограді в жовтні 1917 року.
     Виступав головним актором колоніального поглинання, утримання та експлуатації аж до розпаду в 1991 році.

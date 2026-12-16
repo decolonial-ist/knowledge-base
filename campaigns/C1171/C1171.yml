@@ -3,17 +3,22 @@ id: C1171
 created: 2026-08-04
 modified: 2026-09-18
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1860-01-01
 first_seen_citation:
 - '251'
 last_seen: 1917-03-01
 contributors: []
-name:
-  en: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
-  uk: 'Земельне пограбування: колоніальний переділ землі, малоземелля та козача колонізація Терської області (1860-1917)'
-  ru: 'Земельное ограбление: колониальный передел земли, малоземелье и казачья колонизация Терской области (1860-1917)'
+name: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
 description:
+  cs: |-
+    V letech 1860-1917 impérium přerozdělilo půdu Čečenska ve prospěch státní pokladny, kozáckého vojska a loajální honorace.
+    Dobývání doprovázel písemný slib.
+    V lednu 1859, při postupu na Veděno, velení mezi Čečenci rozšířilo v arabštině a ruštině „Proklamaci k čečenskému národu“: „oznamuji vám jménem Jeho Veličenstva císaře, 1) že ruská vláda vám ponechává, abyste zcela svobodně a navždy vyznávali víru svých otců; 2) že vás nikdy nebudou odvádět na vojnu a neudělají z vás kozáky... 5) že práva každého z vás na majetek, který vám patří, budou nedotknutelná. Vaše pozemky, které vlastníte nebo které vám přidělili ruští představení, vám budou listinami a plány potvrzeny do nezcizitelného vlastnictví...“; dokument podepsal Barjatinskij, vrchní velitel Kavkazské armády a místodržící(Citation: 95).
+    Část slibu o půdě zněla v podání historiků J. Z. Achmadova a E. Ch. Chasmagomadova takto: „Všechny pozemky a lesy na rovině, kde čečenský národ žil před vzpourou roku 1839, vám budou dány do věčného užívání, kromě těch, které zabírají opevnění... ale ani na nich se nepočítá s usazováním kozáckých stanic ani čečenských aulů“(Citation: 125).
+    Historička Z. Ch. Ibragimovová píše: „Tuto proklamaci Čečenci střežili a opatrovali jako oko v hlavě a vždy se na ni odvolávali“(Citation: 251).
+    Dopadlo to naopak: historici J. Z. Achmadov a E. Ch. Chasmagomadov dělají bilanci pro rovinné a podhorské Čečensko - „100 % lesů (259 tisíc děsjatin) a 300 tisíc děsjatin z 643 tisíc děsjatin zemědělské zóny země bylo odebráno ve prospěch státní pokladny, armády a kozáckého vojska. To vše nelze nepovažovat za typické koloniální oloupení“ (děsjatina - o něco víc než hektar)(Citation: 125).
+    Co to znamenalo pro lidi, řekl z tribuny Dumy poslanec Maslov: „Neumíte si představit, jak nepatrná je pozemková držba mezi Čečenci, zvláště v horách – jedna desetina, jedna pětina, čtvrtina, třetina děsjatiny…“(Citation: 251).
   en: |-
     In 1860-1917 the empire recut the land of Chechnya in favor of the treasury, the Cossack host and loyal notables.
     The conquest came with a written promise.
@@ -27,6 +32,14 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov draw the balance for lowland and piedmont Chechnya - "100% of the forests (259 thousand desiatinas) and 300 thousand desiatinas out of the 643 thousand desiatinas of the country's agricultural zone were taken away in favor of the treasury, the army and the Cossack host. All this cannot but be considered typical colonial plunder" (a desiatina is a little over a hectare)(Citation: 125).
     The outcome for the people was named from the Duma tribune by deputy Maslov: "You cannot imagine how negligible the landholdings of the Chechens are, especially in the mountains – one tenth, one fifth, a quarter, a third of a desiatina…"(Citation: 251).
+  pl: |-
+    W latach 1860-1917 imperium na nowo podzieliło ziemię Czeczenii na korzyść skarbu państwa, wojska kozackiego i lojalnych możnych.
+    Podbojowi towarzyszyła pisemna obietnica.
+    W styczniu 1859 roku, nacierając na Wiedieno, dowództwo rozpowszechniło wśród Czeczenów po arabsku i po rosyjsku „Proklamację do narodu czeczeńskiego”: „ogłaszam wam w imieniu Jego Cesarskiej Mości, 1) że rząd rosyjski pozwala wam całkowicie swobodnie i na zawsze wyznawać wiarę waszych ojców; 2) że nigdy nie będzie się was brać do wojska i nie zrobi się z was Kozaków... 5) że prawa każdego z was do należącego do was mienia będą nienaruszalne. Wasze ziemie, które posiadacie albo które nadała wam rosyjska zwierzchność, zostaną wam potwierdzone aktami i planami w wasze niezbywalne władanie...”; dokument podpisał Bariatinski, głównodowodzący Armii Kaukaskiej i namiestnik(Citation: 95).
+    Część obietnicy dotycząca ziemi w ujęciu historyków J. Z. Achmadowa i E. Ch. Chasmagomadowa brzmiała tak: „Wszystkie ziemie i lasy na równinie, gdzie naród czeczeński żył przed buntem 1839 r., zostaną wam oddane w wieczyste użytkowanie, z wyjątkiem tych, które zajęto pod umocnienia... ale nie przewiduje się osiedlania na nich ani kozackich stanic, ani czeczeńskich aułów”(Citation: 125).
+    Historyczka Z. Ch. Ibragimowa pisze: „Tej proklamacji Czeczeni strzegli i przechowywali ją jak źrenicę oka, i zawsze się na nią powoływali”(Citation: 251).
+    Wyszło odwrotnie: historycy J. Z. Achmadow i E. Ch. Chasmagomadow podają bilans dla równinnej i podgórskiej Czeczenii - „100% lasów (259 tysięcy dziesięcin) i 300 tysięcy dziesięcin z 643 tysięcy dziesięcin strefy rolniczej kraju odebrano na korzyść skarbu państwa, armii i wojska kozackiego. Wszystkiego tego nie sposób nie uznać za typową kolonialną grabież” (dziesięcina - nieco ponad hektar)(Citation: 125).
+    Wynik dla ludzi nazwał z trybuny Dumy deputowany Masłow: „Nie możecie sobie wyobrazić, jak znikome są posiadłości ziemskie wśród Czeczenów, zwłaszcza w górach – jedna dziesiąta, jedna piąta, ćwierć, jedna trzecia dziesięciny…”(Citation: 251).
   uk: |-
     У 1860-1917 роках імперія перекроїла землю Чечні на користь скарбниці, козачого війська і лояльної знаті.
     Завоювання супроводжувалося письмовою обіцянкою.

@@ -1,31 +1,32 @@
 type: procedure
 id: C1183.T0037
 campaign:
-  C1183:
-    en: 'Non-Recognition and the Attempted Military Invasion: Moscow''s Response to the Independence of the Chechen Republic (September-November 1991)'
-    uk: 'Невизнання і спроба воєнного вторгнення: відповідь Москви на незалежність Чеченської Республіки (вересень-листопад 1991)'
-    ru: 'Непризнание и попытка военного вторжения: ответ Москвы на независимость Чеченской Республики (сентябрь-ноябрь 1991)'
+  C1183: 'Non-Recognition and the Attempted Military Invasion: Moscow''s Response to the Independence of the Chechen Republic (September-November 1991)'
 created: 2026-09-07
 modified: 2026-09-07
 version: '1.0'
 technique:
-  T0037:
-    en: Puppet Government
-    uk: Маріонетковий уряд
-    ru: Марионеточное правительство
-people: nokhchi
+  T0037: Puppet Government
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    15. září 1991 poslanci Nejvyššího sovětu Čečensko-Ingušska na posledním zasedání, které osobně řídil Chasbulatov, Čečenec z moskevského vedení, tehdy úřadující šéf parlamentu, sami sebe rozpustili a zvolili ze svých řad Prozatímní nejvyšší radu o 32 lidech v čele s Chusejnem Achmadovem, aby uspořádala nové volby(Citation: 710).
+    Filatov, v roce 1991 tajemník vedení parlamentu v Moskvě, vzpomínal: „za energické účasti Chasbulatova byl rozehnán Nejvyšší sovět republiky — zůstala takzvaná Malá rada, jakýsi umělý útvar, který má pracovat do konání nových voleb“(Citation: 709).
+    Chusejn Achmadov se postavil na stranu kongresu Džochara Dudajeva a 4. října podepsal usnesení o KGB (předchůdci dnešní FSB): „ukončit činnost KGB ČIR [Čečensko-ingušské republiky] a všech jeho struktur na území Čečenské republiky“(Citation: 708).
+    Tehdy Moskva začala z této rady budovat svou moc.
+    25. září pět jejích členů v čele s místopředsedou rady Čorným, Chasbulatovovým člověkem, vystoupilo proti kongresu Džochara Dudajeva; 26. září sám Chasbulatov telegramem pohrozil, že volby neuzná; 5. října se třináct z dvaatřiceti členů rady s podporou místní KGB pokusilo sesadit Chusejna Achmadova(Citation: 710).
+    8. října moskevské vedení s podpisem Chasbulatova poté, co vyslechlo viceprezidenta Ruckého, který se vrátil z Grozného, prohlásilo za zákonnou v republice jen radu „pod předsednictvím s. Bachmadova B.D.“ - prokurátora, kterého samo dosadilo, - a uložilo jí „přijmout všechna nezbytná opatření ke stabilizaci situace“(Citation: 624).
+    Generál Sokolov, velitel okupačního vojenského výcvikového střediska v Grozném, hlásil velení: „předseda Bachmadov V.D. byl do funkce jmenován Předsedou Nejvyššího sovětu RSFSR Chasbulatovem R.I.“, a sama rada „nemá praktickou moc“(Citation: 707).
+    9. října vedení Celonárodního kongresu čečenského národa, kongresu Džochara Dudajeva, označilo Bachmadovovu radu za „nezákonnou, loutkovou“ a požadovalo po ní, aby se „distancovala od pokusu oživit lidem rozpuštěný“ Nejvyšší sovět(Citation: 706).
+    Po volbách 27. října se Bachmadovova rada obrátila na obyvatele republiky: volby „jsou protiústavní a nemají zákonnou platnost, žádný dekret tzv. prezidenta D. Dudajeva, žádné usnesení parlamentu tzv. Čečenské republiky nemají právní platnost a nejsou vykonatelné“(Citation: 629).
+    7. listopadu prezident RSFSR Jelcin dekretem č. 178 rozhodl: „Zavést... na území Čečensko-ingušské republiky jako zvláštní formu řízení Prozatímní správu Čečensko-ingušské republiky“; jejím šéfem jmenoval svého představitele v republice Arsanova, jeho zástupcem - ministra vnitra republiky Ibragimova a uložil jim „vytvořit ve 3denní lhůtě Prozatímní správu Čečensko-ingušské republiky“(Citation: 274).
+    8. listopadu parlament Čečenské republiky, kterému předsedal Chusejn Achmadov, odpověděl: „Vedení Ruska, které se nechává vést svrženými totalitními silami a vychází z imperiálních zájmů, vyhlásilo takový [výjimečný stav] na území republiky, jejíž suverenita byla vyhlášena už v listopadu 1990“ - a uznal dekret za „nezákonný a právně neplatný“(Citation: 627).
+    Ani Bachmadovova rada, ani Arsanovova Prozatímní správa v Čečensku nikdy nezačaly fungovat: 11. listopadu poslanci v Moskvě odmítli schválit Jelcinův dekret(Citation: 275).
   en: |-
     On 15 September 1991 the deputies of the Supreme Soviet of Chechen-Ingushetia, at their last session, chaired in person by Khasbulatov, a Chechen from the Moscow leadership, then acting head of parliament, dissolved themselves and chose from their own ranks a Provisional Supreme Council of 32 members headed by Khusein Akhmadov to hold new elections(Citation: 710).
     Filatov, in 1991 secretary of the parliament's leadership in Moscow, recalled: "with the energetic participation of Khasbulatov the Supreme Soviet of the republic was dispersed — what remained was the so-called Small Council, some artificial formation that was to work until new elections were held"(Citation: 709).
@@ -39,6 +40,19 @@ description:
     On 7 November the RSFSR president Yeltsin, by decree No. 178, resolved: "To introduce... on the territory of the Chechen-Ingush Republic, as a special form of administration, a Provisional Administration of the Chechen-Ingush Republic"; as its head he appointed his own representative in the republic, Arsanov, as deputy the republic's minister of internal affairs Ibragimov, and instructed them "to form the Provisional Administration of the Chechen-Ingush Republic within 3 days"(Citation: 274).
     On 8 November the parliament of the Chechen Republic, chaired by Khusein Akhmadov, replied: "The leadership of Russia, following the lead of the overthrown totalitarian forces and proceeding from imperial interests, has introduced it [the state of emergency] on the territory of a republic whose sovereignty was proclaimed as far back as November 1990" - and declared the decree "unlawful and having no legal force"(Citation: 627).
     Neither Bakhmadov's council nor Arsanov's Provisional Administration ever got to work in Chechnya: on 11 November the deputies in Moscow refused to approve Yeltsin's decree(Citation: 275).
+  pl: |-
+    15 września 1991 roku deputowani Rady Najwyższej Czeczeno-Inguszetii na ostatniej sesji, którą osobiście prowadził Chasbułatow, Czeczen z moskiewskiego kierownictwa, pełniący wtedy obowiązki szefa parlamentu, sami się rozwiązali i wybrali ze swojego grona Tymczasową Radę Najwyższą złożoną z 32 osób, na czele z Chusejnem Achmadowem, żeby ta przeprowadziła nowe wybory(Citation: 710).
+    Fiłatow, w 1991 roku sekretarz kierownictwa parlamentu w Moskwie, wspominał: „przy energicznym udziale Chasbułatowa rozpędzono Radę Najwyższą republiki — została tak zwana Mała Rada, jakiś sztuczny twór, który ma pracować do czasu przeprowadzenia nowych wyborów”(Citation: 709).
+    Chusejn Achmadow stanął po stronie kongresu Dżochara Dudajewa i 4 października podpisał uchwałę o KGB (poprzedniku dzisiejszej FSB): „zakończyć działalność KGB CzIR [Republiki Czeczeńsko-Inguskiej] i wszystkich jego struktur na terytorium Republiki Czeczeńskiej”(Citation: 708).
+    Wtedy Moskwa zaczęła budować z tej rady własną władzę.
+    25 września pięciu jej członków na czele z zastępcą przewodniczącego rady Czornym, człowiekiem Chasbułatowa, wystąpiło przeciw kongresowi Dżochara Dudajewa; 26 września sam Chasbułatow w telegramie zagroził, że nie uzna wyborów; 5 października trzynastu z trzydziestu dwóch członków rady przy wsparciu miejscowego KGB spróbowało usunąć Chusejna Achmadowa(Citation: 710).
+    8 października moskiewskie kierownictwo z podpisem Chasbułatowa, po wysłuchaniu wiceprezydenta Ruckoja, który wrócił z Groznego, ogłosiło legalną w republice tylko radę „pod przewodnictwem tow. Bachmadowa B.D.” - prokuratora, którego samo postawiło - i poleciło jej „podjąć wszelkie niezbędne kroki w celu ustabilizowania sytuacji”(Citation: 624).
+    Generał Sokołow, komendant okupacyjnego wojskowego ośrodka szkoleniowego w Groznym, meldował dowództwu: „przewodniczący Bachmadow W.D. został mianowany przez Przewodniczącego Rady Najwyższej RFSRR Chasbułatowa R.I.”, a sama rada „praktycznej władzy nie ma”(Citation: 707).
+    9 października kierownictwo Ogólnonarodowego Kongresu Narodu Czeczeńskiego, kongresu Dżochara Dudajewa, nazwało radę Bachmadowa „nielegalną, marionetkową” i zażądało od niej, by „odcięła się od próby reanimowania rozwiązanej przez naród” Rady Najwyższej(Citation: 706).
+    Po wyborach 27 października rada Bachmadowa zwróciła się do mieszkańców republiki: wybory „są antykonstytucyjne i nie mają mocy obowiązującej, żaden dekret tzw. prezydenta D.Dudajewa, żadna uchwała parlamentu tzw. Republiki Czeczeńskiej nie mają mocy prawnej i nie podlegają wykonaniu”(Citation: 629).
+    7 listopada prezydent RFSRR Jelcyn dekretem nr 178 postanowił: „Wprowadzić... na terytorium Republiki Czeczeńsko-Inguskiej jako szczególną formę zarządzania Tymczasową Administrację Republiki Czeczeńsko-Inguskiej”; jej szefem mianował swojego przedstawiciela w republice Arsanowa, zastępcą - ministra spraw wewnętrznych republiki Ibragimowa i polecił im „utworzyć w terminie 3 dni Tymczasową Administrację Republiki Czeczeńsko-Inguskiej”(Citation: 274).
+    8 listopada parlament Republiki Czeczeńskiej pod przewodnictwem Chusejna Achmadowa odpowiedział: „Kierownictwo Rosji, idąc na pasku obalonych sił totalitarnych, kierując się interesami imperialnymi, wprowadziło takowy [stan wyjątkowy] na terytorium republiki, której suwerenność ogłoszono jeszcze w listopadzie 1990 r.” - i uznał dekret za „nielegalny i niemający mocy prawnej”(Citation: 627).
+    Ani rada Bachmadowa, ani Tymczasowa Administracja Arsanowa w Czeczenii nigdy nie zaczęły działać: 11 listopada deputowani w Moskwie odmówili zatwierdzenia dekretu Jelcyna(Citation: 275).
   uk: |-
     15 вересня 1991 року депутати Верховної Ради Чечено-Інгушетії на останній сесії, яку особисто вів Хасбулатов, чеченець з московського керівництва, який тоді виконував обов'язки глави парламенту, розпустили себе і обрали зі свого складу Тимчасову Вищу Раду з 32 осіб на чолі з Хусейном Ахмадовим, щоб та провела нові вибори(Citation: 710).
     Філатов, у 1991 році секретар керівництва парламенту в Москві, згадував: «за енергійної участі Хасбулатова розігнано Верховну Раду республіки — лишилася так звана Мала Рада, якесь штучне утворення, яке мало працювати до проведення нових виборів»(Citation: 709).

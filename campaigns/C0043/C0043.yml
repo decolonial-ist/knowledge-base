@@ -3,18 +3,21 @@ id: C0043
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1720-01-01
 last_seen: 1720-12-31
 contributors: []
-name:
-  en: Ban on Ukrainian Book Printing (1720)
-  uk: Заборона українського книгодрукування (1720)
-  ru: Запрет украинского книгопечатания (1720)
+name: Ban on Ukrainian Book Printing (1720)
 description:
+  cs: |-
+    Kampaň za zavedení cenzury a institucionální jazykové asimilace.
+    Ukaz Petra I. z 5. října 1720 zakázal v klíčových tiskárnách tisknout knihy v jazyce původního národa: „V Kyjevskopečerské a Černihivské tiskárně se nemají tisknout žádné nové knihy kromě dřívějších církevních vydání, a i tyto staré církevní knihy je třeba před tiskem opravovat, aby se zcela shodovaly s týmiž velkoruskými církevními knihami a nebyl v nich žádný rozdíl ani zvláštní nářečí“(Citation: 143).
   en: |-
     A campaign to introduce censorship and institutional linguistic assimilation.
     Peter I's decree of October 5, 1720 banned the printing of books in the indigenous people's language at the key printing houses: "In the Kyiv-Pechersk and Chernihiv printing houses no new books whatsoever are to be printed except previous church editions, and even those old church books are to be corrected before printing for complete conformity with the Great Russian church books, so that there be no discord or distinct dialect in them"(Citation: 143).
+  pl: |-
+    Kampania wprowadzania cenzury i instytucjonalnej asymilacji językowej.
+    Ukaz Piotra I z 5 października 1720 roku zakazał druku książek w języku rdzennego narodu w kluczowych drukarniach: „W drukarniach kijowsko-peczerskiej i czernihowskiej nie drukować żadnych nowych książek poza dawnymi wydaniami cerkiewnymi, a i te stare księgi cerkiewne przed drukiem poprawiać, żeby były w pełni zgodne z takimi samymi wielkorosyjskimi księgami cerkiewnymi i żeby nie było w nich żadnej różnicy ani osobnego narzecza”(Citation: 143).
   uk: |-
     Кампанія із запровадження цензури та інституційної мовної асиміляції.
     Указ Петра I від 5 жовтня 1720 року заборонив друк книжок мовою корінного народу в ключових друкарнях: «У Києво-Печерській і Чернігівській друкарнях знову жодних книг, крім церковних попередніх видань, не друкувати, та й ті церковні старі книги для цілковитої згоди з великоросійськими такими ж церковними книгами виправляти перед друком, аби ніякої різниці й осібного наріччя в них не було»(Citation: 143).

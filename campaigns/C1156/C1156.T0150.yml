@@ -1,35 +1,31 @@
 type: procedure
 id: C1156.T0150
 campaign:
-  C1156:
-    en: 'Covert reconnaissance of Chechnya by Rosen''s topographers and the devastation of Zandak by Pullo''s detachment: capture of 31 inhabitants and seizure of livestock (1835-1836)'
-    uk: 'Таємна розвідка Чечні топографами Розена та розорення Зандака загоном Пулло: полон 31 жителя і викрадення худоби (1835-1836)'
-    ru: 'Тайная разведка Чечни топографами Розена и разорение Зандака отрядом Пулло: пленение 31 жителя и угон скота (1835-1836)'
+  C1156: 'Covert reconnaissance of Chechnya by Rosen''s topographers and the devastation of Zandak by Pullo''s detachment: capture of 31 inhabitants and seizure of livestock (1835-1836)'
 created: 2026-07-03
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0150:
-    en: Comprehensive Reconnaissance of Territories
-    uk: Комплексна розвідка територій
-    ru: Комплексная разведка территорий
-people: nokhchi
+  T0150: Comprehensive Reconnaissance of Territories
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V roce 1836 velitel sboru Rozen vyslal přes Čečensko tajné topografy, aby skrytě prozkoumali zemi, která se nepodřídila.
+    Ve zprávě císaři Rozen přiznává: „v roce 1836 byl k obhlídce přímé cesty vedoucí z Kachetie do Čečenska vyslán topograf, který přešel zasněžený hřeben, vyšel na Kavkazskou linii v pevnosti Groznaja a odtud se přes Čečensko a země Kistinců a Didojců vrátil do Kachetie“; tehdy také „byl mnou z Vladikavkazu vyslán praporčík lejbgardového Granátnického pluku kníže Ucmijev s topografem přes Čečensko do Andie“(Citation: 105).
+    Rozen metodu přímo pojmenoval: „skryté obhlídky zemí nám nepřátelských horalů“(Citation: 105).
   en: |-
     In 1836, corps commander Rosen sent covert topographers through Chechnya for the clandestine surveying of the land that had not submitted.
     In a report to the emperor, Rosen acknowledges: “in 1836, to survey the direct route leading from Kakheti to Chechnya, a topographer was sent who, having crossed the snow ridge, came out onto the Caucasian Line at the fortress of Groznaya, and from there, through Chechnya and the lands of the Kistins and the Didois, returned to Kakheti”; at the same time “I sent from Vladikavkaz Ensign Prince Utsmiev of the Life Guards Grenadier Regiment with a topographer, through Chechnya, to Andia”(Citation: 105).
     Rosen named the method outright: “covert surveys of the lands of the mountaineers hostile to us”(Citation: 105).
+  pl: |-
+    W 1836 roku dowódca korpusu Rosen wysłał przez Czeczenię tajnych topografów, żeby skrycie zbadali ziemię, która się nie podporządkowała.
+    W sprawozdaniu dla cesarza Rosen przyznaje: „w 1836 roku, w celu rozpoznania prostej drogi wiodącej z Kachetii do Czeczenii, wysłano topografa, który, przeszedłszy przez śnieżny grzbiet, wyszedł na Linię Kaukaską do twierdzy Groznaja, a stamtąd przez Czeczenię, ziemie Kistów i Didojów, wrócił do Kachetii”; wtedy też „wysłałem z Władykaukazu chorążego księcia Ucmijewa z Lejb-Gwardyjskiego Pułku Grenadierów z topografem, przez Czeczenię, do Andii”(Citation: 105).
+    Rosen wprost nazywał tę metodę: „skryte rozpoznania ziem nieprzyjaznych nam górali”(Citation: 105).
   uk: |-
     У 1836 році корпусний командир Розен направив через Чечню таємних топографів для прихованого вивчення землі, що не підкорилася.
     У звіті імператорові Розен визнає: «у 1836 році, для огляду прямого шляху, що йде з Кахетії в Чечню, було послано топографа, який, пройшовши через сніговий хребет, вийшов на Кавказьку Лінію у фортеці Грозній, а звідти через Чечню, землі Кістинців і Дідойців, повернувся до Кахетії»; тоді ж «послано було мною з Владикавказа л.-гв. Гренадерського полку прап. кн. Уцмієва з топографом, через Чечню, в Андію»(Citation: 105).

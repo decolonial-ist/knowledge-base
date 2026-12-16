@@ -1,31 +1,21 @@
 type: procedure
 id: C0007.T0015
 campaign:
-  C0007:
-    en: Kolomak Articles (1687)
-    uk: Коломацькі статті (1687)
-    ru: Коломакские статьи (1687)
+  C0007: Kolomak Articles (1687)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0015:
-    en: Bribery of Elites
-    uk: Підкуп еліт
-    ru: Подкуп элит
-people: ukrainians
+  T0015: Bribery of Elites
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: 'Aby carství zaručilo přijetí zotročujících podmínek smlouvy, podplatilo místní staršinu zárukami, že si udrží své úřady, a osobní ambice elity tak postavilo nad národní: „hetmanovi pak nikoho z generální staršiny bez vůle a ukazu jejich carského nejjasnějšího veličenstva... z úřadu neodvolávat“(Citation: 4).'
   en: 'To guarantee acceptance of the treaty''s enslaving terms, the tsardom bribed the local starshyna with guarantees that they would keep their offices, placing the elite''s personal ambitions above national ones: "the hetman shall not remove anyone of the general starshyna from office without the will and decree of their most serene tsarist majesty..."(Citation: 4).'
+  pl: 'Żeby zagwarantować przyjęcie zniewalających warunków traktatu, carstwo przekupiło miejscową starszyznę gwarancjami, że zachowa urzędy, stawiając osobiste ambicje elity ponad narodowymi: „hetmanowi nikogo ze starszyzny generalnej bez woli i ukazu ich carskiej najjaśniejszej mości... z urzędu również nie usuwać”(Citation: 4).'
   uk: 'Щоб гарантувати прийняття кабальних умов договору, царство підкупило місцеву старшину гарантіями збереження їхніх посад, поставивши особисті амбіції еліти вище за національні: «гетьману старшини генеральної без волі та указу їх царської пресвітлої величності... з уряду нікого не переміняти»(Citation: 4).'
   ru: 'Чтобы гарантировать принятие кабальных условий договора, царство подкупило местную старшину гарантиями сохранения их должностей, поставив личные амбиции элиты выше национальных: «гетману старшины генеральной без воли и указу их царского пресветлого величества... с уряду никого не переменять же»(Citation: 4).'

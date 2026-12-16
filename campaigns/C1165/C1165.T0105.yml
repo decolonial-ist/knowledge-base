@@ -1,31 +1,27 @@
 type: procedure
 id: C1165.T0105
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1841-1846 výpravy vymazávaly čečenské vesnice z povrchu země po desítkách.
+    Auchovskou vesnici Kišeň ničila vojska generála Grabbeho, velitele vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), tři dny: imperiální historik Jurov zapsal - „k večeru vesnice ani její sady neexistovaly; z hromady ohořelých trosek se tyčily jen dvě mešity a dvě sakle... ušetřené na prosbu Dukaj-kádího“ (sakle - dům horala; kádí - muslimský soudce)(Citation: 134).
+    Při tažení k řece Asse na konci září 1841 oddíl podle Jurova „dobyl bojem a zbořil 8 aulů“ - mezi nimi Gapurgoj-Jurt, Adilgeri-Jurt, Ša-Jurt, - a „zásoby kukuřice a sena byly spáleny“(Citation: 134).
+    Při říjnové výpravě 15.-30. října 1841 byly vypáleny Pchan-Kiču, Šalaži, Magoma-Irzau, Magoma-Jurt, Terga-Jurt, Šuaib-chutor a auly u Gojty; 16. října byl zničen Nurikoj-Jurt - Jurov ho nazývá „nejlidnatější a nejbohatší čečenský aul“(Citation: 134).
+    V prosinci 1846 vojska vypálila Aldinské chutory a auly Malého Čečenska (rovinné a podhorské západní části Čečenska).
+    Imperiální důstojník Poltorackij, účastník výpravy, zapsal 15. prosince 1846: „na rozkaz velitele kolony vzplály všechny sakle kolem nás“ (sakle - dům horala)(Citation: 122).
+    Výsledek „začistky“ shrnul on sám takto: „Cíle výpravy v Malém Čečensku bylo plně dosaženo... rovina Malého Čečenska v trojúhelníku mezi pevnostmi Groznaja, Vozdviženskaja a Zakan-Jurt je zcela vyčištěna od obydlí a lesů“(Citation: 122).
   en: |-
     In 1841-1846 expeditions wiped out Chechen settlements by the dozen.
     The Aukh village of Kishen the troops of general Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), destroyed over three days: the imperial historian Yurov recorded - "by evening the village and its orchards existed no more; out of the heap of charred ruins rose only two mosques and two saklias... spared at the request of Dukai-qadi" (saklia - a highlander's house; qadi - a Muslim judge)(Citation: 134).
@@ -34,6 +30,14 @@ description:
     In December 1846 the troops burned out the Aldy hamlets and the auls of Lesser Chechnya (the lowland-piedmont western part of Chechnya).
     The imperial officer Poltoratsky, a participant of the expedition, recorded on 15 December 1846: "at the order of the column's commander all the saklias around us burst into flame" (saklia - a highlander's house)(Citation: 122).
     The result of the sweep he summed up thus: "The goal of the expedition in Lesser Chechnya was achieved in full... the plain of Lesser Chechnya in the triangle between the fortresses of Groznaya, Vozdvizhenskaya and Zakan-Yurt has been cleared completely of dwellings and forests"(Citation: 122).
+  pl: |-
+    W latach 1841-1846 ekspedycje ścierały z powierzchni ziemi czeczeńskie wsie dziesiątkami.
+    Auchowską wieś Kiszeń wojska generała Grabbego, dowódcy wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), niszczyły przez trzy dni: imperialny historyk Jurow zapisał - „do wieczora wieś i jej sady przestały istnieć; ze sterty zwęglonych ruin wznosiły się tylko dwa meczety i dwie sakle... oszczędzone na prośbę Dukaj-kadiego” (sakla - dom górala; kadi - muzułmański sędzia)(Citation: 134).
+    W wyprawie nad rzekę Assę pod koniec września 1841 roku oddział, według Jurowa, „wziął w boju i zburzył 8 aułów” - wśród nich Gapurgoj-Jurt, Adilgieri-Jurt, Sza-Jurt - a „zapasy kukurydzy i siana spalono”(Citation: 134).
+    W październikowej ekspedycji 15-30 października 1841 roku spalono Pchan-Kiczu, Szałaży, Magoma-Irzau, Magoma-Jurt, Tierga-Jurt, Szuaib-chutor i auły koło Gojty; 16 października zniszczono Nurikoj-Jurt - Jurow nazywa go „najludniejszym i najbogatszym czeczeńskim aułem”(Citation: 134).
+    W grudniu 1846 roku wojska wypaliły chutory ałdyńskie i auły Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii).
+    Imperialny oficer Połtoracki, uczestnik ekspedycji, zapisał 15 grudnia 1846 roku: „na rozkaz dowódcy kolumny stanęły w ogniu wszystkie otaczające nas sakle” (sakla - dom górala)(Citation: 122).
+    Wynik czystki podsumował on tak: „Cel ekspedycji w Małej Czeczenii został osiągnięty w pełni... równina Małej Czeczenii w trójkącie między twierdzami Groznaja, Wozdwiżenskaja i Zakan-Jurt została zupełnie oczyszczona z domostw i lasów”(Citation: 122).
   uk: |-
     У 1841-1846 роках експедиції стирали чеченські селища десятками.
     Ауховське селище Кишень війська генерала Граббе, командувача військ Кавказької лінії (ланцюга імперських укріплень на землі нохчі), знищували три дні: імперський історик Юров записав - «до вечора селище та його сади не існували; з купи обгорілих руїн височіли тільки дві мечеті та дві саклі... пощаджені на прохання Дукай-кадія» (сакля - дім горця; кадій - мусульманський суддя)(Citation: 134).

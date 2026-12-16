@@ -1,35 +1,31 @@
 type: procedure
 id: C1155.T0077
 campaign:
-  C1155:
-    en: Extermination of 61 settlements of lowland Chechnya and mountainous Ichkeria by Rosen's troops, burning alive of the defenders of Germenchuk, and extortion of hostages from 80 villages (1832)
-    uk: Винищення 61 селища рівнинної Чечні та гірської Ічкерії військами Розена, спалення живцем захисників Герменчука та вимагання заручників від 80 сіл (1832)
-    ru: Истребление 61 селения равнинной Чечни и горной Ичкерии войсками Розена, сожжение заживо защитников Герменчука и вымогание заложников от 80 сёл (1832)
+  C1155: Extermination of 61 settlements of lowland Chechnya and mountainous Ichkeria by Rosen's troops, burning alive of the defenders of Germenchuk, and extortion of hostages from 80 villages (1832)
 created: 2026-07-03
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Od 22. srpna do konce září 1832 velitel sboru Rozen podnikl výpravu po Čečensku a Ičkerii (hornaté jihovýchodní části čečenské země) z pomsty národu za povstání a uplatňoval jednotné schéma: vesnice, která nesplnila podmínky, byla vyhlazena.
+    Rozen schéma přiznal v hlášení ministru války Černyšovovi: vesnice, „které se nedokázaly mezi sebou dohodnout na propuštění našich zajatců, byly potrestány zničením obydlí a polí“(Citation: 105).
+    Historik D. A. Chožajev napsal: „V létě a na podzim 1832 prošla vojska generála Rozena Čečenskem a nechávala za sebou smrt a zkázu“(Citation: 95).
   en: |-
     From August 22 to the end of September 1832, corps commander Rosen conducted a campaign through Chechnya and Ichkeria (the mountainous southeastern part of the Chechen land) in retribution against the people for the uprising, applying a uniform scheme: a village that failed to meet the conditions was exterminated.
     Rosen acknowledged the scheme in a report to Minister of War Chernyshev: the villages, “being unable to agree among themselves on the release of our prisoners, have been punished by the destruction of dwellings and plowed fields”(Citation: 105).
     Historian D. A. Khozhaev wrote: “In the summer and autumn of 1832, the troops of General Rosen swept through Chechnya, leaving death and destruction in their wake”(Citation: 95).
+  pl: |-
+    Od 22 sierpnia do końca września 1832 roku dowódca korpusu Rosen przeprowadził wyprawę przez Czeczenię i Iczkerię (górską południowo-wschodnią część czeczeńskiej ziemi) w odwecie na narodzie za powstanie, stosując jeden schemat: wieś, która nie spełniła warunków, unicestwiano.
+    Rosen przyznał się do tego schematu w raporcie do ministra wojny Czernyszowa: wsie, „nie mogąc zgodzić się między sobą co do uwolnienia naszych jeńców, zostały ukarane zniszczeniem domostw i pól uprawnych”(Citation: 105).
+    Historyk D. A. Chożajew pisał: „Latem i jesienią 1832 roku wojska generała Rosena przeszły przez Czeczenię, zostawiając za sobą śmierć i zniszczenie”(Citation: 95).
   uk: |-
     З 22 серпня до кінця вересня 1832 року корпусний командир Розен провів похід Чечнею та Ічкерією (гірською південно-східною частиною чеченської землі) як помсту народові за повстання, застосовуючи єдину схему: селище, що не виконало умов, знищували.
     Розен визнав цю схему в рапорті військовому міністрові Чернишову: селища, «не змігши погодитися між собою щодо звільнення наших полонених, покарані знищенням осель і ріллі»(Citation: 105).

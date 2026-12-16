@@ -1,37 +1,33 @@
 type: procedure
 id: C1166.T0142
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0142:
-    en: Restriction of Settlement Geography
-    uk: Обмеження географії розселення
-    ru: Ограничение географии расселения
-people: nokhchi
+  T0142: Restriction of Settlement Geography
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Kolonizace Sunženské linie (řetězu kozáckých stanic podél řeky Sunži) nechala čečenskému národu malou část jeho vlastní země.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov shrnují: „po vytvoření Sunženské kozácké linie a mnoha dalších vojenských opevnění se větší část obyvatel země ocitla sehnaná na prostoru o délce zhruba 70 verst od západu k východu a 40 verst od jihu k severu“ (versta - o něco víc než kilometr); na osobu připadaly méně než 2 děsjatiny půdy (děsjatina - o něco víc než hektar), přičemž norma pro přežití byla 5(Citation: 125).
+    Ještě dřív se impérium pustilo do samotného uspořádání osídlení: „už ve 40. letech 19. století se ruské úřady snažily zlikvidovat četné chutory na území rovinného Čečenska a nutily jejich obyvatele stěhovat se do velkých vesnic, aby usnadnily výběr daní a dávek a zajistily náležitou policejní kontrolu nad obyvatelstvem“(Citation: 125).
   en: |-
     The colonization of the Sunzha Line (the chain of Cossack stanitsas along the Sunzha river) left the Chechen people a small part of its own land.
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov sum up: "after the creation of the Sunzha Cossack line and other numerous military fortifications, the greater part of the country's population found itself herded onto a space roughly 70 versts from west to east and 40 versts from south to north" (a verst is slightly more than a kilometer); per person there was less than 2 desiatinas of land (a desiatina is slightly more than a hectare) against a survival norm of 5(Citation: 125).
     Still earlier the empire took on the very order of settlement: "as early as the 1840s the Russian authorities strove to liquidate the numerous hamlets on the territory of lowland Chechnya, forcing their inhabitants to resettle into large villages with the aim of easing the collection of taxes and tributes and ensuring proper police control over the population"(Citation: 125).
+  pl: |-
+    Kolonizacja Linii Sunżeńskiej (łańcucha stanic kozackich wzdłuż rzeki Sunży) zostawiła narodowi czeczeńskiemu małą część jego własnej ziemi.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow podsumowują: „po utworzeniu Sunżeńskiej linii kozackiej i innych licznych umocnień wojskowych większa część ludności kraju została spędzona na obszar rozciągający się na około 70 wiorst z zachodu na wschód i 40 wiorst z południa na północ” (wiorsta - nieco ponad kilometr); na osobę przypadało mniej niż 2 dziesięciny ziemi (dziesięcina - nieco ponad hektar) przy normie przetrwania wynoszącej 5(Citation: 125).
+    Jeszcze wcześniej imperium zabrało się do samego porządku osiedlania się: „już w latach 40. XIX w. rosyjskie władze dążyły do likwidacji licznych chutorów na terenie równinnej Czeczenii, zmuszając ich mieszkańców do przesiedlania się do dużych wsi, żeby ułatwić ściąganie podatków i danin i zapewnić należytą kontrolę policyjną nad ludnością”(Citation: 125).
   uk: |-
     Колонізація Сунженської лінії (ланцюга козачих станиць по річці Сунжі) залишила чеченському народові малу частину його власної землі.
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов підбивають підсумок: «після створення Сунженської козачої лінії та інших численних військових укріплень більша частина населення країни виявилася зігнаною на просторі протяжністю приблизно 70 верст із заходу на схід і 40 верст із півдня на північ» (верста - трохи більше кілометра); на душу припадало менше 2 десятин землі (десятина - трохи більше гектара) за норми виживання в 5(Citation: 125).

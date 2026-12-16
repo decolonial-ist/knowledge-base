@@ -3,15 +3,18 @@ id: C1133
 created: 2026-06-21
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1735-01-01
 last_seen: 1735-12-31
 contributors: []
-name:
-  en: Bribery of the Nobility and Institutionalization of the Hostage System (1735)
-  uk: Підкуп знаті та інституціоналізація системи заручників (1735)
-  ru: Подкуп знати и институционализация системы заложников (1735)
+name: Bribery of the Nobility and Institutionalization of the Hostage System (1735)
 description:
+  cs: |-
+    V roce 1735, po rozsáhlé invazi vojsk Krymského chanátu, využil diplomatický a správní aparát Ruského impéria nové rozložení sil k upevnění svého vlivu mezi elitami Nochčiů.
+    Historik J. Z. Achmadov konstatuje, že v tomto období „sílí proruská politická orientace rovinné části Čečenska“(Citation: 94).
+    Aby si místní aristokracii připoutala, použila okupační správa institucionální uplácení: badatel uvádí, že hlavní kníže Ajdemir „byl přijat do ruského poddanství a byl mu přiznán stálý carský plat“(Citation: 94) a celkově „Knížata a jejich uzdeni začali dokonce dostávat peněžní zaopatření od ruské vlády“(Citation: 94).
+    Souběžně impérium upevnilo systém držení příbuzných šlechty: Achmadov uvádí, že kníže Ajdemir „dal jako záruku věrnosti svým závazkům za amanáta syna Bardychana a další vlivný čečenský kníže Alisultan Kazbulatov odevzdal jako amanáta svého bratra Bamata“(Citation: 94).
+    Tentýž autor přidává suché statistické potvrzení: „V roce 1735 byli v Kizljaru drženi už dva amanáti z Čečenského panství“(Citation: 94).
   en: |-
     In 1735, following the large-scale invasion by the forces of the Crimean Khanate, the diplomatic and administrative apparatus of the Russian Empire used the new balance of power to consolidate its influence among the Nokhchi elites.
     Historian Ya.
@@ -19,6 +22,12 @@ description:
     To bind the local aristocracy, the occupation administration employed institutional bribery: the researcher records that the senior prince Aidemir «was accepted into Russian subjecthood and was assigned a permanent tsarist salary»(Citation: 94), and, on the whole, «The princes and their uzdens even began to receive monetary allowances from the Russian government»(Citation: 94).
     In parallel, the empire entrenched the system of holding relatives of the nobility: Akhmadov indicates that Prince Aidemir «as a pledge of fidelity to his obligations gave his son Bardykhan as an amanat, while another influential Chechen prince, Alisultan Kazbulatov, gave his brother Bamat as an amanat»(Citation: 94).
     He also adds dry statistical confirmation: «In 1735, two amanats from the Chechen domain were already being held in Kizlyar»(Citation: 94).
+  pl: |-
+    W 1735 roku, po wielkiej inwazji wojsk Chanatu Krymskiego, aparat dyplomatyczny i administracyjny Imperium Rosyjskiego wykorzystał nowy układ sił, by umocnić swoje wpływy wśród elit Nochczi.
+    Historyk J. Z. Achmadow stwierdza, że w tym okresie „nasila się prorosyjska orientacja polityczna równinnej części Czeczenii”(Citation: 94).
+    Aby przywiązać do siebie miejscową arystokrację, administracja okupacyjna zastosowała instytucjonalne przekupstwo: badacz odnotowuje, że starszy książę Ajdemir „został przyjęty w rosyjskie poddaństwo i wyznaczono mu stałe carskie uposażenie”(Citation: 94), a ogólnie „Książęta i ich uzdenie zaczęli nawet otrzymywać wypłaty pieniężne od rządu rosyjskiego”(Citation: 94).
+    Równolegle imperium utrwaliło system przetrzymywania krewnych możnych: Achmadow wskazuje, że książę Ajdemir „jako zastaw wierności swoim zobowiązaniom dał jako amanata syna Bardychana, a inny wpływowy czeczeński książę, Alisułtan Kazbułatow, oddał jako amanata swojego brata Bamata”(Citation: 94).
+    Dodaje on też suche potwierdzenie statystyczne: „W 1735 r. w Kizlarze przetrzymywano już dwóch amanatów z władztwa czeczeńskiego”(Citation: 94).
   uk: |-
     У 1735 році, після масштабного вторгнення військ Кримського ханства, дипломатичний та адміністративний апарат Російської імперії використав нову розстановку сил для закріплення свого впливу серед еліт Нохчі.
     Історик Я. З. Ахмадов констатує, що в цей період «посилюється проросійська політична орієнтація рівнинної частини Чечні»(Citation: 94).

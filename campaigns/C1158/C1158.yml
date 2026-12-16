@@ -3,15 +3,20 @@ id: C1158
 created: 2026-07-16
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1836-12-27
 last_seen: 1836-12-31
 contributors: []
-name:
-  en: 'Extermination of the Inhabitants of Kishkeroy-Yurt by Pullo''s Detachment: 76 Killed, 40 Captured, Village Burned with Its Stores (December 1836)'
-  uk: 'Винищення жителів Кишкерой-Юрта загоном Пулло: 76 убитих, 40 полонених, спалення села із запасами (грудень 1836)'
-  ru: 'Истребление жителей Кишкерой-Юрта отрядом Пулло: 76 убитых, 40 пленных, сожжение села с запасами (декабрь 1836)'
+name: 'Extermination of the Inhabitants of Kishkeroy-Yurt by Pullo''s Detachment: 76 Killed, 40 Captured, Village Burned with Its Stores (December 1836)'
 description:
+  cs: |-
+    Koncem prosince 1836 plukovník Pullo skrytým zimním výpadem vyhladil čečenskou vesnici Kiškeroj-Jurt (Keškeroj) za řekou Gudermes.
+    Svolení bylo vydáno předem: 10. prosince 1836 Rozen sdělil ministru války Černyšovovi, že „povolil plukovníku Pullovi ihned zakročit proti nepodrobeným čečenským vesnicím“(Citation: 105).
+    Za záminku trestu byla prohlášena pohostinnost: obyvatelé vesnice „přijímali u sebe buřiče Tašov-Hadžiho“(Citation: 126).
+    Vesnice obklíčená za úsvitu byla vyhlazována i s lidmi: prchající „byli chyceni nebo vyvražděni“ a „obyvatelé, kteří se s rodinami zavřeli v domech, byli z nich vyháněni bodáky“(Citation: 126); pokus Tašu-Hadžiho přijít vesnici na pomoc byl odražen dělostřelectvem.
+    Výsledek shrnul sám Rozen: „Při obsazení vesnice Kiškeroj-Jurt v ní bylo nalezeno 76 těl zabitých a 40 duší obojího pohlaví bylo vzato do zajetí, veškerý majetek obyvatel a zbraně zabitých připadly našim vojskům“(Citation: 126)(Citation: 132).
+    Vesnice o 63 usedlostech „se značnou zásobou obilí a sena“ byla uprostřed zimy vydána plamenům(Citation: 126).
+    Datování: hlášení je ve sborníku nadepsáno „9. ledna 1836“, ale sestavitelé ho zařadili mezi dokumenty z konce roku 1836 - začátku roku 1837; výpad se téměř jistě uskutečnil 27.-31. prosince 1836, historik Š. A. Gapurov ho datuje do prosince 1835(Citation: 132).
   en: |-
     In late December 1836, Colonel Pullo, in a covert winter raid, exterminated the Chechen village of Kishkeroy-Yurt (Keshkeroy) beyond the Gudermes river.
     Sanction had been given in advance: on 10 December 1836 Rozen reported to the Minister of War Chernyshev that he "had authorized Col. Pullo to act at once against the unsubmissive Chechen villages"(Citation: 105).
@@ -21,6 +26,15 @@ description:
     The village of 63 households, "with a considerable stock of grain and hay," was put to the torch in the middle of winter(Citation: 126).
     Dating: the dispatch is dated in the collection "9 January 1836," but the compilers placed it among documents from late 1836 to early 1837; the raid almost certainly took place on 27-31 December 1836, while the historian Sh.
     A. Gapurov dates it to December 1835(Citation: 132).
+  pl: |-
+    Pod koniec grudnia 1836 roku pułkownik Pułło w skrytym zimowym rajdzie unicestwił czeczeńską wieś Kiszkeroj-Jurt (Keszkeroj) za rzeką Gudermes.
+    Zgodę wydano z góry: 10 grudnia 1836 roku Rosen powiadomił ministra wojny Czernyszowa, że „pozwolił pułkownikowi Pulle już teraz działać przeciwko niepokornym czeczeńskim wsiom”(Citation: 105).
+    Za pretekst do kary ogłoszono gościnność: mieszkańcy wsi „przyjmowali u siebie buntownika Taszow-Hadżiego”(Citation: 126).
+    Otoczoną o świcie wieś unicestwiano razem z ludźmi: uciekający „zostali schwytani albo wytępieni”, a „mieszkańców, którzy zamknęli się w domach z rodzinami, wypierano bagnetami”(Citation: 126); próbę Taszu-Hadżiego, który chciał przyjść wsi na odsiecz, odparła artyleria.
+    Rosen sam to podsumował: „Przy zajęciu wsi Kiszkeroj-Jurt znaleziono w niej 76 ciał zabitych, a 40 dusz obojga płci wzięto do niewoli, całe mienie mieszkańców i broń zabitych dostały się naszym wojskom”(Citation: 126)(Citation: 132).
+    Wieś licząca 63 zagrody „ze znacznym zapasem zboża i siana” została wydana na pastwę ognia w środku zimy(Citation: 126).
+    Datowanie: meldunek ma w zbiorze nagłówek „9 stycznia 1836 r.”, ale wydawcy zbioru umieścili go wśród dokumentów z końca 1836 - początku 1837 roku; rajd prawie na pewno odbył się 27-31 grudnia 1836 roku, historyk Sz.
+    A. Gapurow datuje go na grudzień 1835 roku(Citation: 132).
   uk: |-
     Наприкінці грудня 1836 полковник Пулло прихованим зимовим рейдом винищив чеченське село Кишкерой-Юрт (Кешкерой) за рікою Гудермес.
     Санкцію було видано заздалегідь: 10 грудня 1836 Розен повідомив військового міністра Чернишева, що «дозволив полк. Пулло нині ж діяти проти непокірних чеченських сіл»(Citation: 105).

@@ -1,31 +1,24 @@
 type: procedure
 id: C1165.T0117.001
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0117.001:
-    en: Migratory Replacement
-    uk: Міграційне заміщення
-    ru: Миграционное замещение
-people: nokhchi
+  T0117.001: Migratory Replacement
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na místo vyhnaných Čečenců a Karabulaků (vajnašského společenství mezi Čečenskem a Ingušskem) impérium usazovalo kozáky - ve stanicích na místě aulů.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov vypočítávají: „v roce 1845 byla na místě čečenského (karabulackého) aulu Obarg-Jurt zřízena stanice Trojickaja, v témže roce se na místě čečenského aulu Dibir-Jurt objevuje stanice Sunženskaja (Slepcovskaja)“; „Na místě aulu Enachiška (společenství Karabulak)... byla založena stanice Michajlovskaja (dnešní Sernovodskaja)“(Citation: 125).
+    Titíž historici zaznamenávají: „V letech 1845-46 byla vytvořena Sunženská vojenská linie a ve stanicích postavených na zemích Karabulaků byli usazeni kozáci 1. sunženského pluku“(Citation: 125).
+    Mechaniku nahrazování zpětně formuloval plukovník De-Saže (1854), kterého citují titíž historici: „Každý útočný krok odřezával horalům nenávratně kus jejich rodné země. Tak byly podrobeny Malé Čečensko a Galašky. Na všech těchto místech jsou usazeni kozáci, zřízena opevnění se štáby pluků...“(Citation: 125).
   en: |-
     In the place of the expelled Chechens and Karabulaks (a Vainakh community between Chechnya and Ingushetia) the empire settled Cossacks - stanitsas on the sites of auls.
     Historians Ya.
@@ -33,6 +26,11 @@ description:
     Khasmagomadov list them one by one: "in 1845, on the site of the Chechen (Karabulak) aul of Obarg-Yurt, the stanitsa of Troitskaya was established; in the same year, on the site of the Chechen aul of Dibir-Yurt, appears the stanitsa of Sunzhenskaya (Sleptsovskaya)"; "On the site of the aul of Enakhishka (Karabulak community)... the stanitsa of Mikhailovskaya (present-day Sernovodskaya) was founded"(Citation: 125).
     They also record: "In 1845-46 the Sunzha military line was formed, and in the stanitsas built on Karabulak lands the Cossacks of the 1st Sunzha regiment were settled"(Citation: 125).
     The mechanics of the replacement were formulated in retrospect by colonel De-Sazhe (1854), quoted by the same historians: "Every step of the advance cut off from the highlanders irrevocably a piece of their native land. Thus were Lesser Chechnya and Galashki subjugated. On all these places Cossacks have been settled, fortifications built with the regiments' headquarters..."(Citation: 125).
+  pl: |-
+    Na miejscu wypędzonych Czeczenów i Karabułaków (wajnachskiej wspólnoty między Czeczenią a Inguszetią) imperium osiedlało Kozaków - stanicami na miejscu aułów.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow wyliczają: „w 1845 r. na miejscu czeczeńskiego (karabułackiego) aułu Obarg-Jurt założono stanicę Troickaja, w tym samym roku na miejscu czeczeńskiego aułu Dibir-Jurt pojawia się stanica Sunżenskaja (Slepcowskaja)”; „Na miejscu aułu Enachiszka (wspólnota Karabułak)... założono stanicę Michajłowskaja (dzisiejsza Siernowodskaja)”(Citation: 125).
+    Oni też odnotowują: „W latach 1845-46 utworzono Sunżeńską linię wojskową, a w stanicach zbudowanych na ziemiach Karabułaków osiedlono Kozaków 1 Pułku Sunżeńskiego”(Citation: 125).
+    Mechanikę zastępowania po latach sformułował pułkownik De-Saże (1854), którego cytują ci sami historycy: „Każdy krok natarcia bezpowrotnie odcinał góralom kawałek ich ojczystej ziemi. Tak ujarzmiono Małą Czeczenię i Gałaszki. We wszystkich tych miejscach osiedlono Kozaków, urządzono umocnienia z kwaterami sztabów pułków...”(Citation: 125).
   uk: |-
     На місце вигнаних чеченців і карабулаків (вайнахської громади між Чечнею та Інгушетією) імперія селила козаків - станицями на місці аулів.
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов перелічують: «у 1845 р. на місці чеченського (карабулацького) аулу Обарг-Юрт було засновано станицю Троїцьку, того ж року на місці чеченського аулу Дібір-Юрт з'являється станиця Сунженська (Слєпцовська)»; «На місці аулу Енахішка (громада Карабулак)... заснована станиця Михайлівська (сучасна Серноводська)»(Citation: 125).

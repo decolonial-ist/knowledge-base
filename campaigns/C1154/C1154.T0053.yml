@@ -1,34 +1,28 @@
 type: procedure
 id: C1154.T0053
 campaign:
-  C1154:
-    en: 'Velyaminov''s winter raids on Chechen hamlets and villages along the Sunzha: capture of women and devastation of homesteads (1831-1832)'
-    uk: 'Зимові набіги Вельямінова на чеченські хутори й села вздовж Сунжі: полонення жінок і розорення дворів (1831-1832)'
-    ru: 'Зимние набеги Вельяминова на чеченские хутора и сёла по Сунже: пленение женщин и разорение дворов (1831-1832)'
+  C1154: 'Velyaminov''s winter raids on Chechen hamlets and villages along the Sunzha: capture of women and devastation of homesteads (1831-1832)'
 created: 2026-07-03
 modified: 2026-07-03
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: nokhchi
+  T0053: Abduction of People
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    23. prosince 1831 při pustošení chutorů u vesnice Čertugaj kozáci z oddílu podplukovníka Zasse, velitele Mozdockého kozáckého pluku, zajali tři ženy.
+    Imperiální historik Volkonskij napsal: Zass „dopravil do tábora tři zajaté ženy“(Citation: 116).
   en: |-
     On December 23, 1831, during the devastation of the hamlets near the village of Chertugai, Cossacks of the detachment of Lieutenant Colonel Zass, commander of the Mozdok Cossack Regiment, took three women captive.
     The imperial historian Volkonsky wrote: Zass “delivered three captive women to the camp”(Citation: 116).
+  pl: |-
+    23 grudnia 1831 roku podczas pustoszenia chutorów koło wsi Czertugaj Kozacy z oddziału podpułkownika Zassa, dowódcy Mozdockiego Pułku Kozackiego, wzięli do niewoli trzy kobiety.
+    Imperialny historyk Wołkonski pisał: Zass „dostarczył do obozu trzy pojmane kobiety”(Citation: 116).
   uk: |-
     23 грудня 1831 під час розорення хуторів біля села Чертугай козаки загону підполковника Засса, командира Моздокського козачого полку, захопили в полон трьох жінок.
     Імперський історик Волконський писав: Засс «доставив у табір трьох полонених жінок»(Citation: 116).

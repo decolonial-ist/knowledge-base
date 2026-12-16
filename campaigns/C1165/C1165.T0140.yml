@@ -1,31 +1,24 @@
 type: procedure
 id: C1165.T0140
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V zimě 1845-1846 impérium přešlo od kácení jednotlivých průseků k ničení čečenských lesů - životního prostředí a ochrany čečenských společenství.
+    Historik N. I. Pokrovskij uvádí imperiální přehled kapitána Nikolai: „Od konce roku 1845 začala naše zimní tažení v Malém Čečensku“, - a popisuje činy: „od 4. do 24. prosince 1845 kácel expediční oddíl generála R. K. Frejtaga velký průsek Gojtinským lesem, jedním z nejhustších v Malém Čečensku. Průsek spojil řeku Gojtu s Urus-Martanem“; „V lednu 1846, od 18. do 29., kácely už spojené oddíly R. K. Frejtaga a P. P. Něstěrova. Tentokrát byl předmětem vyhlazení Gechinský les a průsek vytvořil spojení mezi řekami Gechinkou a Valerikem“(Citation: 129).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov zaznamenávají eskalaci: „od začátku roku 1846 vojska přešla od kácení jednotlivých průseků k doslovnému vyhlazení hlubokých čečenských lesů“(Citation: 125).
+    Cíl formuloval Voroncov, místodržitel na Kavkaze: zničit vliv Šamila (imáma, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání) a „odtrhnout od něj Čečence“, bez nichž nebude nic znamenat(Citation: 129).
   en: |-
     In the winter of 1845-1846 the empire moved from cutting individual clearings to the destruction of the Chechen forests - the living environment and protection of the Chechen communities.
     Historian N. I. Pokrovsky cites the imperial survey by captain Nikolai: "From the end of 1845 our winter marches in Lesser Chechnya began", - and describes the acts: "from 4 to 24 December 1845 the expeditionary detachment of general R. K. Freitag cut a great clearing through the Goyta forest, one of the densest in Lesser Chechnya. The clearing connected the river Goyta with Urus-Martan"; "In January 1846, from the 18th to the 29th, the joined detachments of R. K. Freitag and P. P. Nesterov were already cutting. This time the object of annihilation was the Gekhi forest, and the clearing established communication between the rivers Gekhinka and Valerik"(Citation: 129).
@@ -33,6 +26,11 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov record the escalation: "from the beginning of 1846 the troops passed from the cutting of individual clearings to the literal annihilation of the dense Chechen forests"(Citation: 125).
     The goal was formulated by Vorontsov, viceroy in the Caucasus: to destroy the influence of Shamil (the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest) and to "tear the Chechens away from him", without whom he would mean nothing(Citation: 129).
+  pl: |-
+    Zimą 1845-1846 roku imperium przeszło od wyrąbywania pojedynczych przesiek do niszczenia czeczeńskich lasów - środowiska życia i osłony czeczeńskich wspólnot.
+    Historyk N. I. Pokrowski przytacza imperialny przegląd kapitana Nikołai: „Od końca 1845 roku zaczęły się nasze zimowe wyprawy w Małej Czeczenii” - i opisuje działania: „od 4 do 24 grudnia 1845 r. oddział ekspedycyjny generała R. K. Frejtaga rąbał wielką przesiekę przez las gojtyński, jeden z najgęstszych w Małej Czeczenii. Przesieka połączyła rzekę Gojtę z Urus-Martanem”; „W styczniu 1846 r., od 18 do 29, rąbały już połączone oddziały R. K. Frejtaga i P. P. Niestierowa. Tym razem obiektem zagłady był las giechiński, a przesieka połączyła rzeki Giechinkę i Walerik”(Citation: 129).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow odnotowują eskalację: „od początku 1846 r. wojska przeszły od wyrąbywania pojedynczych przesiek do dosłownej zagłady nieprzebytych czeczeńskich lasów”(Citation: 125).
+    Cel sformułował Woroncow, namiestnik na Kaukazie: zniszczyć wpływy Szamila (imama, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi) i „oderwać od niego Czeczenów”, bez których nie będzie on nic znaczył(Citation: 129).
   uk: |-
     Узимку 1845-1846 років імперія перейшла від прокладання окремих просік до знищення чеченських лісів - середовища життя і захисту чеченських громад.
     Історик Н. І. Покровський наводить імперський огляд капітана Ніколаї: «З кінця 1845 року почалися зимові наші походи в Малій Чечні», - і описує акти: «з 4 по 24 грудня 1845 р. експедиційний загін генерала Р. К. Фрейтага рубав велику просіку через Гойтинський ліс, один з найгустіших у Малій Чечні. Просіка з'єднала річку Гойту з Урус-Мартаном»; «У січні 1846 р., з 18 по 29, рубали вже з'єднані загони Р. К. Фрейтага і П. П. Нестерова. Цього разу об'єктом винищення був Гехінський ліс, а просіка встановила сполучення між річками Гехінкою і Валериком»(Citation: 129).

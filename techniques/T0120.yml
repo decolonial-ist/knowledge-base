@@ -4,23 +4,20 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Extermination Based on Identity
-  uk: Винищення за ознакою ідентичності
-  ru: Истребление по признаку идентичности
+  TA0005: Persistence
+  TA0004: Defense Impairment
+name: Extermination Based on Identity
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou cíleně fyzicky likvidovat lidi výlučně na základě jejich národní, kulturní nebo politické příslušnosti.
+    Masové represe, mimosoudní popravy inteligence a systematický teror sledují dvojí cíl: okamžitě potlačit aktivní odpor a preventivně zlikvidovat společenskou základnu, která je schopna uchovávat a předávat národní kód do budoucna.
   en: |-
     Aggressors may carry out the targeted physical extermination of people solely on the basis of their national, cultural, or political affiliation.
     Mass repressions, extrajudicial executions of the intelligentsia, and systematic terror pursue a dual goal: to immediately suppress active resistance and to preemptively eliminate the social base capable of preserving and transmitting the national code into the future.
+  pl: |-
+    Agresorzy mogą celowo fizycznie unicestwiać ludzi wyłącznie z powodu ich przynależności narodowej, kulturowej lub politycznej.
+    Masowe represje, pozasądowe egzekucje inteligencji i systemowy terror mają podwójny cel: natychmiast stłumić czynny opór i zawczasu zlikwidować bazę społeczną zdolną zachowywać i przekazywać kod narodowy w przyszłości.
   uk: |-
     Агресори можуть здійснювати цілеспрямоване фізичне знищення людей виключно на підставі їхньої національної, культурної чи політичної належності.
     Масові репресії, позасудові страти інтелігенції та системний терор мають подвійну мету: негайно придушити активний опір і превентивно ліквідувати соціальну базу, здатну зберігати та передавати національний код у майбутньому.

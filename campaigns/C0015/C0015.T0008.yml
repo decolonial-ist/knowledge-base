@@ -1,34 +1,28 @@
 type: procedure
 id: C0015.T0008
 campaign:
-  C0015:
-    en: The Battle of Poltava and the Final Defeat of the Hetmanate (1709)
-    uk: Полтавська битва та остаточний розгром Гетьманщини (1709)
-    ru: Полтавская битва и окончательный разгром Гетманщины (1709)
+  C0015: The Battle of Poltava and the Final Defeat of the Hetmanate (1709)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: ukrainians
+  T0008: Deprivation of Agency
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Likvidace státnosti a mezinárodní subjektivity autonomie v důsledku porážky švédsko-ukrajinských sil.
+    Rozdrcení u Poltavy spustilo nezvratný proces demontáže: „Za sto let po památné Perejaslavské radě urazila Ukrajina cestu od ‚Článků Bohdana Chmelnického‘… k faktické likvidaci autonomie a hetmanství, k proměně země v obyčejnou gubernii Ruského impéria“(Citation: 4).
   en: |-
     The liquidation of the autonomy's statehood and international agency as a result of the defeat of the Swedish-Ukrainian forces.
     The rout at Poltava set off an irreversible process of dismantlement: "In the hundred years after the famous Pereiaslav Council, Ukraine traveled the path from the 'Articles of Bohdan Khmelnytsky'… to the de facto liquidation of the autonomy and the hetmanate, to the country's transformation into an ordinary province of the Russian Empire"(Citation: 4).
+  pl: |-
+    Likwidacja państwowości i międzynarodowej podmiotowości autonomii w wyniku klęski sił szwedzko-ukraińskich.
+    Pogrom pod Połtawą uruchomił nieodwracalny proces demontażu: „W ciągu stu lat po znamiennej Radzie perejasławskiej Ukraina przeszła drogę od «Artykułów Bohdana Chmielnickiego»… do faktycznej likwidacji autonomii i hetmaństwa, do zamiany kraju w zwyczajną gubernię Imperium Rosyjskiego”(Citation: 4).
   uk: |-
     Ліквідація державності та міжнародної суб'єктності автономії внаслідок поразки шведсько-українських сил.
     Розгром під Полтавою запустив незворотний процес демонтажу: «За сто років після знаменної Переяславської ради Україна пройшла шлях від „Статей Богдана Хмельницького“… до фактичної ліквідації автономії і гетьманства, до перетворення країни на звичайну губернію Російської імперії»(Citation: 4).

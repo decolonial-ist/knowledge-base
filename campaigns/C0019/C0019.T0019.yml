@@ -1,31 +1,30 @@
 type: procedure
 id: C0019.T0019
 campaign:
-  C0019:
-    en: The Battle of Kruty and the Killing of Prisoners (January 1918)
-    uk: Бій під Крутами і розстріл полонених (січень 1918)
-    ru: Бой под Крутами и расстрел пленных (январь 1918)
+  C0019: The Battle of Kruty and the Killing of Prisoners (January 1918)
 created: 2026-08-14
 modified: 2026-08-14
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: ukrainians
+  T0019: Military Intervention
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V lednu 1918 vojska bolševického Ruska postupovala na Kyjev.
+    U stanice Kruty jim ukrajinská obrana zatarasila cestu.
+    Od konce prosince 1917 junkeři - kadeti 1. kyjevské mládežnické vojenské školy Bohdana Chmelnického, čtyři setniny po 150 kadetech s 20 důstojníky a 18 kulomety - pod velením setníka Averkije Hončarenka drželi Bachmač, železniční uzel na hranici Ukrajinské lidové republiky a RSFSR(Citation: 193).
+    27. ledna k nim z Kyjeva dorazila první setnina studentského dobrovolnického praporu pod velením setníka Omelčenka - 115-130 dobrovolníků: studenti a gymnazisté vyšších ročníků, dospívající, z nichž mnohým bylo 17 let(Citation: 193)(Citation: 496).
+    Ukrajinské velení vyslalo spolu se setninou i demoliční oddíl; dobrovolníci se zakopali po obou stranách železniční trati mezi stanicemi Kruty a Plysky(Citation: 497).
+    Boj začal ráno 29. ledna 1918.
+    Historici Ústavu dějin Ukrajiny Národní akademie věd píší: probíhal „během ofenzivy vojsk bolševického Ruska na město Kyjev“, útočil „6tisícový bolševický oddíl petrohradských a moskevských rudogvardějců“ v čele s Jegorovem(Citation: 193).
+    Bitva trvala do večera, bránící se odrazili několik útoků; historici odhadují ztráty obránců: „až 300 zabitých, raněných, zajatých“(Citation: 193).
+    K večeru setník Averkij Hončarenko nařídil ustoupit ke svému ešalonu - vlaku oddílu, který čekal dva kilometry odtud; při ústupu se část studentské setniny dostala do obklíčení a jedna četa za soumraku ztratila orientaci a vyšla ke stanici, kterou už obsadili rudogvardějci, - 27 zajatých dospívajících a studentů bylo zastřeleno(Citation: 193).
+    Obránci zdrželi postup rudogvardějců na Kyjev: když Muravjov ve zprávě vysvětloval značné ztráty a zdržení, tvrdil, že prý ukrajinským silám velel „sám S. Petljura“, - to uvádějí sestavovatelé sborníku Ukrajinského institutu národní paměti(Citation: 497).
   en: |-
     In January 1918 the troops of Bolshevik Russia were advancing on Kyiv.
     At Kruty station the Ukrainian defense barred their way.
@@ -37,6 +36,17 @@ description:
     The fighting lasted until evening, the defenders repelled several attacks; historians put the defenders' losses at "up to 300 killed, wounded, captured"(Citation: 193).
     Toward evening Sotnyk Averkii Honcharenko ordered a withdrawal to their echelon - the detachment's train waiting two kilometers away; during the retreat part of the student company was encircled, and one platoon lost its bearings at dusk and came out at the station already held by the Red Guards - 27 captured teenagers and students were shot(Citation: 193).
     The defenders delayed the Red Guards' advance on Kyiv: explaining the heavy losses and the delay, Muravyov claimed in his report that the Ukrainian forces had been commanded by "S. Petliura himself" - as the compilers of the collection of the Ukrainian Institute of National Memory note(Citation: 497).
+  pl: |-
+    W styczniu 1918 roku wojska bolszewickiej Rosji nacierały na Kijów.
+    Przy stacji Kruty ukraińska obrona zagrodziła im drogę.
+    Od końca grudnia 1917 roku junkrzy - słuchacze 1 Kijowskiej Młodzieżowej Szkoły Wojskowej imienia Bohdana Chmielnickiego, cztery sotnie po 150 słuchaczy z 20 oficerami i 18 karabinami maszynowymi - pod dowództwem sotnika Awerkija Honczarenki utrzymywali Bachmacz, węzeł kolejowy na granicy Ukraińskiej Republiki Ludowej i RFSRR(Citation: 193).
+    27 stycznia przybyła do nich z Kijowa pierwsza sotnia studenckiego batalionu ochotniczego pod dowództwem sotnika Omelczenki - 115-130 ochotników: studenci i gimnazjaliści starszych klas, nastolatkowie, z których wielu miało po 17 lat(Citation: 193)(Citation: 496).
+    Ukraińskie dowództwo wysłało razem z sotnią także drużynę minerską; ochotnicy okopali się po obu stronach toru kolejowego między stacjami Kruty i Płysky(Citation: 497).
+    Bój zaczął się rankiem 29 stycznia 1918 roku.
+    Historycy Instytutu Historii Ukrainy Narodowej Akademii Nauk piszą: toczył się on „podczas natarcia wojsk bolszewickiej Rosji na miasto Kijów”, nacierał „6-tysięczny bolszewicki oddział piotrogrodzkich i moskiewskich czerwonogwardzistów” z Jegorowem na czele(Citation: 193).
+    Bitwa trwała do wieczora, broniący się odparli kilka ataków; historycy oceniają straty obrońców: „do 300 zabitych, rannych, jeńców”(Citation: 193).
+    Pod wieczór sotnik Awerkij Honczarenko rozkazał wycofać się do swojego eszelonu - pociągu oddziału, który czekał dwa kilometry dalej; w odwrocie część sotni studenckiej wpadła w okrążenie, a jeden pluton o zmierzchu stracił orientację i wyszedł na stację, już zajętą przez czerwonogwardzistów, - 27 wziętych do niewoli nastolatków i studentów rozstrzelano(Citation: 193).
+    Obrońcy opóźnili pochód czerwonogwardzistów na Kijów: tłumacząc znaczne straty i opóźnienie, Murawjow twierdził w raporcie, jakoby siłami ukraińskimi dowodził „sam S. Petlura”, - odnotowują to redaktorzy zbioru Ukraińskiego Instytutu Pamięci Narodowej(Citation: 497).
   uk: |-
     У січні 1918 року війська більшовицької Росії наступали на Київ.
     Біля станції Крути українська оборона заступила їм шлях.

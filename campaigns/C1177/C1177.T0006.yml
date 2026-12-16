@@ -1,35 +1,31 @@
 type: procedure
 id: C1177.T0006
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0006:
-    en: Dehumanization
-    uk: Дегуманізація
-    ru: Дегуманизация
-people: nokhchi
+  T0006: Dehumanization
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    31. července 1925 Revoluční vojenská rada SSSR vysvětlila chystanou operaci vlastnostmi celého národa - v rozkazu stojí: „Čečenská oblast je ohniskem kriminálního banditismu, který se šíří do okresů sousedících s Čečenskem... Čečenci mají ve své mase sklon k banditismu jako k hlavnímu zdroji snadného zisku, čemuž napomáhá velké množství zbraní. Náhorní Čečensko je útočištěm nejzatvrzelejších nepřátel sovětské moci“(Citation: 259).
+    Nálepka z rozkazu přešla do pracovního názvosloví operace: instrukce ze 4. srpna 1925, kterou schválili velitel Severokavkazského vojenského okruhu Uborevič, člen Revoluční vojenské rady okruhu Volodin a zplnomocněný představitel OGPU (politické policie, předchůdkyně dnešní FSB) pro kraj Jevdokimov, staví lidi do jedné řady s puškami a „odebírá“ je jedním slovesem - bod 8 instrukce zní: „Jsou-li podmínky odevzdání zbraní splněny, plošná prohlídka se neprovádí a odebírá se pouze banditský a zkažený živel“(Citation: 479).
+    Tak byla zločinnost prohlášena za vlastnost národa a jeho lidé - za „živel“ určený k odebrání.
   en: |-
     On 31 July 1925 the Revolutionary Military Council of the USSR explained the operation being prepared by the properties of an entire people - the order says: "The Chechen oblast is a hotbed of criminal banditry spreading to the districts neighboring Chechnya... In their mass the Chechens are inclined to banditry as the main source of easy gain, which is furthered by the presence of a large quantity of weapons. Mountain Chechnya is a refuge for the most hardened enemies of Soviet power"(Citation: 259).
     The label from the order passed into the operation's working nomenclature: the instruction of 4 August 1925, approved by Uborevich, commander of the North Caucasus Military District, Volodin, member of the district's Revolutionary Military Council, and Yevdokimov, plenipotentiary representative of the OGPU (the political police, a predecessor of today's FSB) for the krai, puts people in one row with rifles and "removes" them with a single verb - point 8 of the instruction reads: "If the conditions of the surrender of weapons are fulfilled, no house-to-house search is conducted, and only the bandit and vicious element is removed"(Citation: 479).
     Thus criminality was declared a property of the people, and its men - an "element" subject to removal.
+  pl: |-
+    31 lipca 1925 roku Rewolucyjna Rada Wojenna ZSRR wyjaśniła przygotowywaną operację cechami całego narodu - w rozkazie napisano: „Obwód Czeczeński jest ogniskiem kryminalnego bandytyzmu, który rozprzestrzenia się na sąsiadujące z Czeczenią rejony... W swojej masie Czeczeni są skłonni do bandytyzmu jako do głównego źródła łatwego zysku, czemu sprzyja obecność dużej ilości broni. Górska Czeczenia jest schronieniem dla najbardziej zatwardziałych wrogów władzy sowieckiej”(Citation: 259).
+    Etykieta z rozkazu przeszła do roboczego nazewnictwa operacji: instrukcja z 4 sierpnia 1925 roku, zatwierdzona przez dowódcę Północnokaukaskiego Okręgu Wojskowego Uborewicza, członka Rewolucyjnej Rady Wojennej okręgu Wołodina i pełnomocnego przedstawiciela OGPU (policji politycznej, poprzedniczki dzisiejszej FSB) w Kraju Północnokaukaskim Jewdokimowa, stawia ludzi w jednym rzędzie z karabinami i „zabiera” ich tym samym czasownikiem - punkt 8 instrukcji brzmi: „W razie spełnienia warunków zdania broni powszechnej rewizji się nie przeprowadza, a zabiera się tylko element bandycki i występny”(Citation: 479).
+    Tak przestępczość ogłoszono cechą narodu, a jego ludzi - „elementem”, który podlega zabraniu.
   uk: |-
     31 липня 1925 року Реввійськрада СРСР пояснила підготовлювану операцію властивостями цілого народу - в наказі сказано: «Чеченська область є осередком кримінального бандитизму, що поширюється на сусідні з Чечнею райони... У масі своїй чеченці схильні до бандитизму як до головного джерела легкої наживи, чому сприяє наявність великої кількості зброї. Нагірна Чечня є притулком для найзапекліших ворогів Радянської влади»(Citation: 259).
     Ярлик з наказу перейшов у робочу номенклатуру операції: інструкція від 4 серпня 1925 року, затверджена командувачем Північно-Кавказького військового округу Уборевичем, членом Реввійськради округу Володіним і повноважним представником ОГПУ (політичної поліції, попередниці сучасної ФСБ) по краю Євдокимовим, ставить людей в один ряд з гвинтівками і «вилучає» їх одним дієсловом - пункт 8 інструкції гласить: «У разі виконання умов здачі зброї поголовний обшук не проводиться, а лише вилучається бандитський і порочний елемент»(Citation: 479).

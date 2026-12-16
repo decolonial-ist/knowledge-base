@@ -1,31 +1,25 @@
 type: procedure
 id: C1167.T0036
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0036:
-    en: Installation of a New System of Governance
-    uk: Встановлення нової системи управління
-    ru: Установка новой системы управления
-people: nokhchi
+  T0036: Installation of a New System of Governance
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Nad zabranou částí Čečenska vybudovalo impérium vlastní správní instituce.
+    Historik N. I. Pokrovskij píše o projektu Barjatinského, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů): „Barjatinským vypracovaný statut o správě Čečenců, který zčásti obnovoval soud podle adatů: carismus se bál šaríatského soudu... Tento ‚Statut‘ byl schválen Mikulášem I. a uveden v platnost“ (adaty - zvykové právo horalů; šaría - islámské právo, na němž stál soud imamátu)(Citation: 129).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov popisují provedení: „Již v roce 1852 byl v pevnosti Groznaja zřízen takzvaný ‚Čečenský lidový soud‘ v čele s ruským štábním důstojníkem... jako protiváhu šaríe, prosazované v Čečensku imámem Šamilem, se ruské úřady snažily posílit vliv zvykového práva - adatů“; prvním předsedou „čečenského“ soudu byl ruský plukovník Bartolomej, tlumočníky - Bata Šamurzajev a Kasim Kurumov, a na výkon rozsudků dohlížela „Správa čečenského národa“ s právem donucení(Citation: 125).
+    Soud vypracoval i psaný kodex podřízenosti - „Pravidla pro správu podrobených Čečenců“: články „stanovující trest za neposlušnost vůči úřadům, ukrývání abreků, styk s ‚nepokojnými‘ krajany, podmínky ‚odchodu s podrobením‘ z území imamátu“ („nepokojní“ - v imperiálním slovníku ti, kdo se impériu nepodřídili; abrek - imperiální nálepka pro horala postaveného mimo zákon); v roce 1854 byla „Pravidla“ doplněna(Citation: 125).
+    Výsledek zevnitř zaznamenal generál Muravjov, vrchní velitel na Kavkaze, - v únoru 1855 psal z pevnosti Groznaja generálu Jermolovovi, který na Kavkaze velel v minulosti: „Již je zde zřízeno pět naíbství, je tu pristav a soud, ustavený po vzoru vašeho kabardského soudu“ (naíbství - imperiální správní jednotka okopírovaná z instituce místodržitelů imáma Šamila, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání; pristav - dozorce jmenovaný impériem)(Citation: 108).
   en: |-
     Over the captured part of Chechnya the empire built its own governing institutions.
     Historian N. I. Pokrovsky writes of the project of Baryatinsky, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi): "the statute on the governance of the Chechens worked out by Baryatinsky, partially reviving justice by the adats: tsarism feared the sharia court... This 'Statute' was confirmed by Nicholas I and put into effect" (adats are the customary law of the highlanders; sharia is the Islamic law on which the court of the Imamate was built)(Citation: 129).
@@ -34,6 +28,12 @@ description:
     Khasmagomadov describe the implementation: "As early as 1852 in the Groznaya fortress the so-called 'Chechen People's Court' was instituted, headed by a Russian staff officer... as a counterweight to sharia, implanted in Chechnya by Imam Shamil, the Russian authorities strove to strengthen the influence of customary law - the adats"; the first chairman of the "Chechen" court was the Russian colonel Bartolomey, the interpreters - Bata Shamurzayev and Kasim Kurumov, and the execution of sentences was controlled by the "Administration of the Chechen People" with the right of coercion(Citation: 125).
     The court also worked out a written code of subordination - the "Rules for the Governance of Submissive Chechens": articles "providing punishment for disobedience to the authorities, for harboring abreks, for contact with 'unpacified' compatriots, the conditions of 'coming out with submission' from the territory of the Imamate" ("unpacified" in the imperial lexicon means those who had not submitted to the empire; abrek is the imperial label for a highlander outside the law); in 1854 the "Rules" were supplemented(Citation: 125).
     The result was recorded from inside by General Muravyov, commander-in-chief in the Caucasus - in February 1855 he wrote from the Groznaya fortress to General Yermolov, who had commanded in the Caucasus in the past: "Here five naibstvos have already been instituted, there is a pristav and a court established in imitation of your Kabardin court" (a naibstvo is an imperial administrative unit copied from the institution of the deputies of Imam Shamil, leader of the highlanders' resistance of Dagestan and Chechnya to the Russian conquest; a pristav is an imperial superintendent)(Citation: 108).
+  pl: |-
+    Nad zagarniętą częścią Czeczenii imperium zbudowało własne instytucje rządów.
+    Historyk N. I. Pokrowski pisze o projekcie Bariatinskiego, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi): „opracowany przez Bariatinskiego regulamin zarządzania Czeczenami, który częściowo wskrzeszał sąd według adatów: carat bał się sądu szariackiego... «Regulamin» ten zatwierdził Mikołaj I i wprowadzono go w życie” (adaty - prawo zwyczajowe górali; szariat - prawo islamskie, na którym opierał się sąd imamatu)(Citation: 129).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow opisują wykonanie: „Już w 1852 r. w twierdzy Groznaja utworzono tak zwany «Czeczeński sąd ludowy» z rosyjskim oficerem sztabowym na czele... jako przeciwwagę dla szariatu, zaszczepianego w Czeczenii przez imama Szamila, władze rosyjskie starały się wzmocnić wpływ prawa zwyczajowego - adatów”; pierwszym przewodniczącym „czeczeńskiego” sądu był rosyjski pułkownik Bartołomiej, tłumaczami - Bata Szamurzajew i Kasim Kurumow, a wykonanie wyroków kontrolował „Zarząd narodu czeczeńskiego” z prawem stosowania przymusu(Citation: 125).
+    Sąd opracował też spisany kodeks podporządkowania - „Zasady zarządzania pokornymi Czeczenami”: artykuły „przewidujące karę za nieposłuszeństwo wobec władz, ukrywanie abreków, kontakty z «niepokojowymi» rodakami, warunki «wyjścia z pokorą» z terytorium imamatu” („niepokojowi” - w imperialnym słowniku ci, którzy nie podporządkowali się imperium; abrek - imperialna etykieta górala wyjętego spod prawa); w 1854 roku „Zasady” uzupełniono(Citation: 125).
+    Wynik odnotował od środka generał Murawjow, głównodowodzący na Kaukazie, - w lutym 1855 roku pisał z twierdzy Groznaja do generała Jermołowa, który dowodził na Kaukazie w przeszłości: „Utworzono tu już pięć naibstw, jest prystaw i sąd, ustanowiony na wzór Pańskiego sądu kabardyńskiego” (naibstwo - imperialna jednostka administracyjna, skopiowana z instytucji namiestników imama Szamila, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi; prystaw - wyznaczony przez imperium nadzorca)(Citation: 108).
   uk: |-
     Над захопленою частиною Чечні імперія вибудувала власні управлінські інститути.
     Історик М. І. Покровський пише про проєкт Барятинського, що командував на лівому фланзі Кавказької лінії (ланцюга імперських укріплень на землі нохчі): «розроблене Барятинським положення про управління чеченцями, що частково відроджувало суд за адатами: царизм боявся шаріатського суду... Це "Положення" було затверджено Миколою I і введено в дію» (адати - звичаєве право горців; шаріат - ісламське право, на якому будувався суд імамату)(Citation: 129).

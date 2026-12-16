@@ -1,31 +1,52 @@
 type: procedure
 id: C1193.T0166
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0166:
-    en: Manufacturing Criminals
-    uk: Фабрикація злочинців
-    ru: Фабрикация преступников
-people: nokhchi
+  T0166: Manufacturing Criminals
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti zadržovali Čečence jako tuláky a nutili je podepisovat doznání, že bojovali v Ozbrojených silách Ičkerie nebo jim pomáhali.
+
+    V roce 1995 se ministerstvo vnitra Ruska v usneseních o zadržení Čečenců nejčastěji odvolávalo na dekret prezidenta Ruska Jelcina z 2. listopadu 1993 č. 1815 „O opatřeních k předcházení tuláctví a žebrotě“(Citation: 1256).
+    Většina zadržených Čečenců měla u sebe doklady a část z nich ministerstvo odvedlo z jejich vlastních domů(Citation: 27).
+    Okupanti jim ze všeho nejdřív před očima trhali průkazy(Citation: 919).
+
+    Ruští vyšetřovatelé požadovali od zadržených, aby se přiznali k pomoci armádě Ičkerie, a přikazovali jim se zavázanýma očima podepisovat papíry, které zadržení neviděli(Citation: 919).
+    Okupanti vynucovali doznání mučením, mimo jiné elektrickým proudem, v jámách a vězeňských vozech u kontrolních stanovišť a vojenských útvarů (více: „Mučení a týrání“)(Citation: 27).
+
+    Ministerstvo vnitra Ruska většinu zadržených Čečenců propouštělo bez obvinění.
+    Podle přehledu zástupce náčelníka ruské vězeňské správy Zlyděnka prošlo od 11. prosince 1994 do 22. července 1995 filtračními tábory pro zadržené v Mozdoku, městě v Severní Osetii ovládané Ruskem, a v Grozném 1325 lidí.
+    Sto z nich ministerstvo předalo vyšetřovatelům (více: „Systém filtračních táborů“)(Citation: 27).
+
+    Podle údajů ministerstva vnitra ministerstvo od 28. ledna 1995 do července 1996 obvinilo 51 lidí z těch, kteří prošli táborem v Grozném, 1024 propustilo a 109 vyměnilo za zajaté ruské vojáky(Citation: 27).
+
+    1. února 1995 zastupující generální prokurátor Ruska Iljušenko obvinil Džochara Dudajeva, zvoleného prezidenta Ičkerie, z vlastizrady a z výzev k terorismu na základě telefonického rozhovoru, který prokurátoři podle svých slov zachytili(Citation: 1369).
+    Generální prokuratura vyhlásila po prezidentovi Ičkerie pátrání a 21. dubna 1996 ho ruští vojáci zabili u Gechi-Ču, vesnice jihozápadně od Grozného (více: „Neutralizace opozice“)(Citation: 27)(Citation: 712).
+    6. dubna 1995 ministerstvo vnitra Ruska vyvezlo z filtračních táborů 16 Čečenců a každého donutilo podepsat papír, kde ho označovali za bojovníka armády Ičkerie, ačkoli podle jejich slov nikdo z nich nebojoval.
+    Ve vesnici Malyje Atagi jižně od Grozného je ministerstvo vydalo armádě Ičkerie výměnou za zajatého ruského majora (více: „Braní rukojmí“)(Citation: 1136).
+
+    15. března 1996 ruští vojáci na kontrolním stanovišti u Samašek, vesnice na západě Ičkerie, zadrželi 91 Čečenců, kteří před útokem odcházeli z vesnice.
+    Ruští vyšetřovatelé vyslýchali zadržené ve věznicích v Pjatigorsku a Stavropolu, městech na jihu Ruska.
+    Jeden z nich, Murat Ganijev, 14. října 1996 řekl organizaci Human Rights Watch: „Řekl jsem jim, že nejsem bojovník. … Řekli, že když řeknu, že jsem bojovník, propustí ostatních šestačtyřicet. Jediné, co nám dali podepsat, byly naše propouštěcí papíry“(Citation: 657).
+    Pět týdnů po zadržení, 19. dubna 1996, ministerstvo vnitra Ruska propustilo všechny Čečence ze Samašek bez obvinění(Citation: 27).
+
+    Ve zprávě z ledna 1997 Human Rights Watch napsala, že vláda Ruska nesdělila, kolik Čečenců z filtračních táborů drží ve věznicích na základě obvinění z účasti v bojích a podle kterých článků je soudili(Citation: 657).
+
+    Do ledna 1997, kdy z Ičkerie odešla poslední ruská vojska, připravili poslanci ruského parlamentu návrh amnestie jen pro ruské vojáky.
+    Tento návrh neumožňoval propustit Čečence, které drželi ve vazbě za účast nebo domnělou účast v bojích(Citation: 657).
+    12. března 1997 poslanci v Moskvě usnesením č. 1199-II vyhlásili amnestii za trestné činy spojené s válkou, ale nevztáhli ji na obviněné a odsouzené podle 17 článků trestního zákoníku, mimo jiné za banditismus a vraždu.
+    Řízení podle těchto článků poslanci dovolili zastavovat jen proti těm, které Rusko vydávalo výměnou za své vojáky a občany zadržované v Ičkerii(Citation: 1315).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers detained Chechens as vagrants and forced them to sign confessions that they had fought in the Armed Forces of Ichkeria or helped them.
@@ -59,6 +80,39 @@ description:
     This draft did not allow the release of Chechens who were held in custody for taking part, or allegedly taking part, in the fighting(Citation: 657).
     On 12 March 1997, the deputies in Moscow, by resolution No. 1199-II, declared an amnesty for crimes connected with the war, but did not extend it to those charged and convicted under 17 articles of the Criminal Code, including for banditry and murder.
     The deputies allowed cases under these articles to be closed only against those whom Russia handed over in exchange for its own servicemen and citizens held in Ichkeria(Citation: 1315).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci zatrzymywali Czeczenów jako włóczęgów i zmuszali ich do podpisywania zeznań, w których przyznawali się, że walczyli w Siłach Zbrojnych Iczkerii albo im pomagali.
+
+    W 1995 roku MSW Rosji w postanowieniach o zatrzymaniu Czeczenów najczęściej powoływało się na dekret prezydenta Rosji Jelcyna z 2 listopada 1993 roku nr 1815 „O środkach zapobiegania włóczęgostwu i żebractwu”(Citation: 1256).
+    Większość zatrzymanych Czeczenów miała przy sobie dokumenty, a część z nich ministerstwo zabrało z ich własnych domów(Citation: 27).
+    Okupanci zaczynali od tego, że darli na ich oczach dokumenty tożsamości(Citation: 919).
+
+    Rosyjscy śledczy żądali od zatrzymanych, by przyznali się do pomagania armii Iczkerii, i kazali im z zawiązanymi oczami podpisywać papiery, których ci nie widzieli(Citation: 919).
+    Okupanci wymuszali zeznania torturami, w tym prądem, w dołach i więźniarkach przy posterunkach i jednostkach wojskowych (więcej: „Tortury i znęcanie się”)(Citation: 27).
+
+    MSW Rosji wypuszczało większość zatrzymanych Czeczenów bez zarzutów.
+    Według zestawienia zastępcy szefa rosyjskiego więziennictwa Złydienki od 11 grudnia 1994 roku do 22 lipca 1995 roku przez obozy filtracyjne dla zatrzymanych w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej, i w Groznym przeszło 1325 osób.
+    Ministerstwo przekazało śledczym sto z nich (więcej: „System obozów filtracyjnych”)(Citation: 27).
+
+    Według danych MSW od 28 stycznia 1995 roku do lipca 1996 roku ministerstwo postawiło zarzuty 51 osobom spośród tych, które przeszły przez obóz w Groznym, 1024 wypuściło, a 109 wymieniło na wziętych do niewoli rosyjskich wojskowych(Citation: 27).
+
+    1 lutego 1995 roku pełniący obowiązki prokuratora generalnego Rosji Iljuszenko oskarżył Dżochara Dudajewa, wybranego prezydenta Iczkerii, o zdradę stanu i o nawoływanie do terroryzmu na podstawie rozmowy telefonicznej, którą prokuratorzy, jak twierdzili, przechwycili(Citation: 1369).
+    Prokuratura Generalna rozesłała za prezydentem Iczkerii list gończy, a 21 kwietnia 1996 roku rosyjscy wojskowi zabili go pod Giechi-Czu, wsią na południowy zachód od Groznego (więcej: „Neutralizacja opozycji”)(Citation: 27)(Citation: 712).
+    6 kwietnia 1995 roku MSW Rosji wywiozło z obozów filtracyjnych 16 Czeczenów i zmusiło każdego do podpisania papieru, w którym nazywano go bojownikiem armii Iczkerii, choć, jak mówili, żaden z nich nie walczył.
+    W Małych Atagach, wsi na południe od Groznego, ministerstwo oddało ich armii Iczkerii w zamian za wziętego do niewoli rosyjskiego majora (więcej: „Branie zakładników”)(Citation: 1136).
+
+    15 marca 1996 roku rosyjscy żołnierze na posterunku pod Samaszkami, wsią na zachodzie Iczkerii, zatrzymali 91 Czeczenów, którzy przed szturmem wychodzili ze wsi.
+    Rosyjscy śledczy przesłuchiwali zatrzymanych w więzieniach Piatigorska i Stawropola, miast na południu Rosji.
+    Jeden z nich, Murat Ganijew, 14 października 1996 roku opowiedział Human Rights Watch: „Powiedziałem im, że nie jestem bojownikiem. … Powiedzieli, że jeśli powiem, że jestem bojownikiem, wypuszczą pozostałych czterdziestu sześciu. Do podpisania dali nam tylko papiery o zwolnieniu”(Citation: 657).
+    Pięć tygodni po zatrzymaniu, 19 kwietnia 1996 roku, MSW Rosji wypuściło wszystkich Czeczenów z Samaszek bez zarzutów(Citation: 27).
+
+    W raporcie ze stycznia 1997 roku Human Rights Watch napisała, że rząd Rosji nie podał, ilu Czeczenów z obozów filtracyjnych trzyma w więzieniach pod zarzutem udziału w walkach i z jakich artykułów ich sądzono(Citation: 657).
+
+    Do stycznia 1997 roku, gdy ostatnie wojska rosyjskie opuściły Iczkerię, deputowani rosyjskiego parlamentu przygotowali projekt amnestii tylko dla rosyjskich wojskowych.
+    Projekt ten nie pozwalał uwolnić Czeczenów, których trzymano pod strażą za udział lub domniemany udział w walkach(Citation: 657).
+    12 marca 1997 roku deputowani w Moskwie uchwałą nr 1199-II ogłosili amnestię za przestępstwa związane z wojną, ale nie objęli nią oskarżonych i skazanych z 17 artykułów Kodeksu karnego, w tym za bandytyzm i zabójstwo.
+    Sprawy z tych artykułów deputowani pozwolili umarzać tylko wobec tych, których Rosja oddawała w zamian za swoich wojskowych i obywateli przetrzymywanych w Iczkerii(Citation: 1315).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти затримували чеченців як бродяг і змушували їх підписувати зізнання, що вони воювали у Збройних силах Ічкерії або допомагали їм.

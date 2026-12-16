@@ -3,18 +3,21 @@ id: C0058
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1813-01-01
 last_seen: 1835-12-31
 contributors: []
-name:
-  en: Suppression of the Haidamak Uprising of Ustym Karmaliuk (until 1835)
-  uk: Придушення гайдамацького повстання Устима Кармалюка (до 1835)
-  ru: Подавление гайдамацкого восстания Устима Кармалюка (до 1835)
+name: Suppression of the Haidamak Uprising of Ustym Karmaliuk (until 1835)
 description:
+  cs: |-
+    Mnohaleté trestné tažení Ruského impéria proti povstání bezprávných ukrajinských rolníků vedenému Karmaljukem.
+    On sám „byl nejednou dopaden, čtyřikrát odsouzen k nuceným pracím na Sibiři, odkud utíkal a urazil pěšky tisíce verst“, a byl „Zabit výstřelem ze zálohy“(Citation: 192).
   en: |-
     A years-long punitive campaign of the Russian Empire against the uprising of rightless Ukrainian peasants led by Karmaliuk.
     He himself "was captured more than once, four times sentenced to Siberian hard labor, from which he escaped, covering thousands of versts on foot," and was "killed by a shot from ambush"(Citation: 192).
+  pl: |-
+    Wieloletnia kampania karna Imperium Rosyjskiego przeciw powstaniu pozbawionych praw ukraińskich chłopów pod wodzą Karmeluka.
+    On sam „nieraz był schwytany, cztery razy skazany na syberyjską katorgę, skąd uciekał, pokonując pieszo tysiące wiorst”, i został „Zabity strzałem z zasadzki”(Citation: 192).
   uk: |-
     Багаторічна каральна кампанія Російської імперії проти повстання безправних українських селян під проводом Кармалюка.
     Сам він «не раз був схоплений, чотири рази засуджений до сибірської каторги, звідки тікав, долаючи тисячі верст пішки», і був «Вбитий пострілом із засідки»(Citation: 192).

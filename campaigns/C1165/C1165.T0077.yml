@@ -1,31 +1,28 @@
 type: procedure
 id: C1165.T0077
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1841-1846 se trestné výpady imperiálních vojsk proti Čečensku konaly každý rok.
+    V červnu 1841 generál Grabbe, velitel vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), vstoupil do Auchu (čečenské oblasti na severovýchodě): historik N. I. Pokrovskij píše - „6. června obsadil Jaryksu, 7. - Kišeň, který byl tři dny pustošen“(Citation: 129).
+    Na konci září 1841 oddíly Grabbeho a podplukovníka Nestěrova prošly horním tokem řeky Assy - tažení bylo podle Pokrovského „provázeno vyhlazováním aulů“(Citation: 129); od 15. do 30. října prošla Grabbeho výprava Velkým a Malým Čečenskem (rovinnou východní a západní částí Čečenska).
+    Cíl těchto tažení formuluje Pokrovskij takto: „výpravami zastrašit Čečence“(Citation: 129).
+    Na jaře 1844 nařídil nájezdy generál Nejdgardt, hlava imperiálních vojsk na Kavkaze: shromáždit vojska v pevnosti Groznaja „k provádění krátkých a náhlých nájezdů na nejbližší auly Velkého Čečenska“ a postupovat „nejen k pohrůžce, ale i k potrestání nepodrobených aulů“ (pokyn veliteli Nazraňského oddílu z 5. dubna 1844)(Citation: 126).
+    „Začistku“ Malého Čečenska (rovinné a podhorské západní části Čečenska) v prosinci 1846 prováděla zvlášť určená kolona.
+    Imperiální důstojník Poltorackij, účastník výpravy, zapsal rozkaz ze 14. prosince 1846: „na zítřejší den... byla kolona o třech praporech [Mysliveckého pluku knížete Voroncova], osmi dělech a jezdeckém pluku pod velením plukovníka Meller-Zakomelského určena jít vypalovat nepřátelské auly“(Citation: 122).
+    Úkol „jít vypalovat“ auly je rozkazem zadán jako rutinní určení na zítřek.
   en: |-
     In 1841-1846 punitive marches of imperial troops against Chechnya went on yearly.
     In June 1841 general Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), entered Aukh (the Chechen region in the north-east): historian N. I. Pokrovsky writes - "on 6 June he occupied Yaryksu, on the 7th - Kishen, which was being devastated for three days"(Citation: 129).
@@ -35,6 +32,15 @@ description:
     The sweeping of Lesser Chechnya (the lowland-piedmont western part of Chechnya) in December 1846 was carried out by a specially assigned column.
     The imperial officer Poltoratsky, a participant of the expedition, recorded the order of 14 December 1846: "for tomorrow... a column of three battalions [of the Jaeger Prince Vorontsov regiment], eight guns and a cavalry regiment under the command of colonel Meller-Zakomelsky was assigned to go and burn the enemy auls"(Citation: 122).
     The task "to go and burn" auls was set by order as a routine assignment for the next day.
+  pl: |-
+    W latach 1841-1846 wypady karne wojsk imperialnych przeciw Czeczenii odbywały się co roku.
+    W czerwcu 1841 roku generał Grabbe, dowódca wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), wkroczył do Auchu (czeczeńskiego regionu na północnym wschodzie): historyk N. I. Pokrowski pisze - „6 czerwca zajął Jaryksu, 7 - Kiszeń, który pustoszono przez trzy dni”(Citation: 129).
+    Pod koniec września 1841 roku oddziały Grabbego i podpułkownika Niestierowa przeszły górny bieg rzeki Assy - wyprawie, według Pokrowskiego, „towarzyszyła zagłada aułów”(Citation: 129); od 15 do 30 października ekspedycja Grabbego przeszła przez Wielką i Małą Czeczenię (równinne wschodnią i zachodnią części Czeczenii).
+    Cel tych wypraw Pokrowski formułuje tak: „zastraszyć Czeczenów ekspedycjami”(Citation: 129).
+    Wiosną 1844 roku najazdy nakazał generał Neidhardt, zwierzchnik wojsk imperialnych na Kaukazie: zebrać wojska w twierdzy Groznaja „do dokonywania krótkotrwałych i nagłych najazdów na najbliższe auły Wielkiej Czeczenii” i działać „nie tylko dla postrachu, lecz także dla ukarania nieuległych aułów” (polecenie dla dowódcy oddziału nazranowskiego z 5 kwietnia 1844 roku)(Citation: 126).
+    Obławę w Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii) w grudniu 1846 roku prowadziła specjalnie wyznaczona kolumna.
+    Imperialny oficer Połtoracki, uczestnik ekspedycji, zapisał rozkaz z 14 grudnia 1846 roku: „na jutrzejszy dzień... kolumna w składzie trzech batalionów [pułku jegrów księcia Woroncowa], ośmiu dział i pułku kawalerii pod dowództwem pułkownika Mellera-Zakomelskiego została wyznaczona, by iść palić nieprzyjacielskie auły”(Citation: 122).
+    Zadanie „iść palić” auły wyznaczono rozkazem jak rutynowy przydział na jutro.
   uk: |-
     У 1841-1846 роках каральні виходи імперських військ проти Чечні йшли щороку.
     У червні 1841 року генерал Граббе, командувач військ Кавказької лінії (ланцюга імперських укріплень на землі нохчі), увійшов в Аух (чеченську область на північному сході): історик Н. І. Покровський пише - «6 червня він зайняв Ярикса, 7 - Кишень, який розорявся три дні»(Citation: 129).

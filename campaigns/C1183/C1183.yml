@@ -3,15 +3,30 @@ id: C1183
 created: 2026-09-07
 modified: 2026-09-07
 version: '1.0'
-people: nokhchi
+people: Nokhchi
 first_seen: 1991-09-10
 last_seen: 1991-11-11
 contributors: []
-name:
-  en: 'Non-Recognition and the Attempted Military Invasion: Moscow''s Response to the Independence of the Chechen Republic (September-November 1991)'
-  uk: 'Невизнання і спроба воєнного вторгнення: відповідь Москви на незалежність Чеченської Республіки (вересень-листопад 1991)'
-  ru: 'Непризнание и попытка военного вторжения: ответ Москвы на независимость Чеченской Республики (сентябрь-ноябрь 1991)'
+name: 'Non-Recognition and the Attempted Military Invasion: Moscow''s Response to the Independence of the Chechen Republic (September-November 1991)'
 description:
+  cs: |-
+    Po návratu z vyhnanství vládli Čečencům tři desetiletí Rusové poslaní z Moskvy; teprve 1. července 1989 shromáždění okupační správy regionu poprvé odmítlo kandidáta Moskvy a zvolilo hlavou regionu Čečence Zavgajeva(Citation: 125).
+    Na podzim 1991 se SSSR už rozpadal: svazové republiky jedna po druhé vyhlašovaly nezávislost.
+    18. srpna se viceprezident SSSR Janajev s šéfy KGB (předchůdce dnešní FSB), armády a policie pokusili silou udržet svaz v rukou Moskvy: oznámili, že formální hlava SSSR Gorbačov nemůže vládnout „ze zdravotních důvodů“, vyhlásili výjimečný stav a přivedli do Moskvy tanky, ale za tři dny se vzdali(Citation: 176).
+    Hlava Čečenska Zavgajev, dosazený za SSSR, podpořil ty, kdo chtěli SSSR zachovat, a prohrál: Čečenci vyšli na nepřetržité demonstrace a 6. září donutili jeho Nejvyšší sovět, aby se rozpustil(Citation: 707).
+    Téhož podzimu si Čečenci zvolili svého prezidenta Džochara Dudajeva a vyhlásili nezávislost na Rusku, kdežto kolonizátor v podobě RSFSR za dva měsíce prošel cestu od vyslání delegace, která měla „vysvětlit politiku“, k pokusu zavést silami vnitřních vojsk výjimečný stav na celém území Čečensko-Ingušska, ale byl donucen ustoupit.
+    10. září 1991 prezident RSFSR Jelcin vyslal do Grozného delegaci v čele se státním tajemníkem Burbulisem a uložil jí „vysvětlit politiku Ruské federace a prezidenta RSFSR“(Citation: 704).
+    14. září přiletěl do Grozného Chasbulatov, Čečenec z moskevského vedení, který tehdy vykonával funkci předsedy parlamentu; 15. září osobně řídil poslední zasedání Nejvyššího sovětu Čečensko-Ingušska a poslanci pod tlakem Chasbulatova a stoupenců Džochara Dudajeva odvolali Zavgajeva, rozpustili se a zvolili ze svých řad Prozatímní nejvyšší radu o 32 členech v čele s Chusejnem Achmadovem, aby uspořádala nové volby(Citation: 710).
+    Moskva se pokusila tuto radu získat pro sebe: 25. září pět jejích členů v čele s místopředsedou rady Čorným, Chasbulatovovým člověkem, vystoupilo proti kongresu Džochara Dudajeva; 26. září sám Chasbulatov telegramem pohrozil, že volby neuzná, a 5. října se třináct z dvaatřiceti členů rady s podporou místní KGB pokusilo sesadit Chusejna Achmadova.
+    Stoupenci Džochara Dudajeva v odpověď uzavřeli hlavní náměstí Grozného, zatkli prokurátora republiky a obsadili budovy KGB a vlády; lidem Moskvy v radě, jak hlásil velení generál Sokolov, nezůstala žádná „praktická moc“(Citation: 710)(Citation: 707).
+    6. října přiletěl do Grozného viceprezident RSFSR Ruckoj s ministrem vnitra a předsedou KGB RSFSR, ale ničeho nedosáhl(Citation: 710), a 8. října moskevské vedení s podpisem Chasbulatova uznalo v Čečensku za zákonnou jen skupinu prokurátora Bachmadova - toho, kdo byl podle Sokolovova hlášení „jmenován předsedou Nejvyššího sovětu RSFSR Chasbulatovem“(Citation: 707), - a požadovalo, aby „nezákonné ozbrojené formace [tak kolonizátor nazval bojovníky za nezávislost na Rusku] do 24 hodin 10. října 1991 odevzdaly zbraně“(Citation: 624).
+    24. října Moskva ještě před hlasováním oznámila, že volby vypsané na 27. října „nemají právní základ a jejich výsledky nemohou být uznány za zákonné“(Citation: 625).
+    27. října Čečenci zvolili prezidentem Džochara Dudajeva a 1. listopadu podepsal dekret: „vyhlásit státní suverenitu Čečenské republiky od 1. listopadu 1991“(Citation: 630).
+    2. listopadu Moskva uznala volby za „nezákonné a akty jimi přijaté za nevykonatelné“(Citation: 622).
+    7. listopadu Jelcin dekretem č. 178 zavedl na celém území Čečensko-Ingušska výjimečný stav: zákaz vycházení, zákaz demonstrací a stávek, zabavení zbraní, zrušení voleb, Prozatímní správu jmenovanou z Moskvy a „vykázání narušitelů veřejného pořádku, kteří nejsou obyvateli dané lokality... za hranice území Čečensko-ingušské republiky na jejich náklady“(Citation: 274).
+    8. listopadu parlament Čečenské republiky prohlásil dekret za nezákonný a žádal stáhnout vojska do 24 hodin(Citation: 627).
+    Národní garda Čečenska a neozbrojení obyvatelé města zablokovali přesunutá vnitřní vojska (předchůdci dnešní Rosgvardie) na letišti Chankala u Grozného a v budově ministerstva vnitra.
+    Formální hlava SSSR Gorbačov odmítl dát RSFSR svazová vojska, 10. listopadu ráno vnitřní vojska odešla z Grozného(Citation: 276) a 11. listopadu poslanci v Moskvě odmítli Jelcinův dekret schválit a uznali, že je třeba jednat „nikoli použitím mimořádných opatření, ale politickými prostředky“(Citation: 275).
   en: |-
     After their return from exile the Chechens were ruled for three decades by Russians sent from Moscow; only on 1 July 1989 did an assembly of the region's occupation administration for the first time reject Moscow's candidate and choose a Chechen, Zavgaev, as head of the region(Citation: 125).
     By the autumn of 1991 the USSR was falling apart: the union republics were declaring independence one after another.
@@ -30,6 +45,24 @@ description:
     On 8 November the parliament of the Chechen Republic declared the decree unlawful and demanded the withdrawal of the troops within 24 hours(Citation: 627).
     The National Guard of Chechnya and unarmed townspeople blockaded the airlifted internal troops (predecessors of today's Rosgvardiya) at the Khankala airfield near Grozny and in the building of the ministry of internal affairs.
     The nominal head of the USSR, Gorbachev, refused the RSFSR the use of union troops; on the morning of 10 November the internal troops left Grozny(Citation: 276), and on 11 November the deputies in Moscow refused to approve Yeltsin's decree, finding it necessary to act "not by applying emergency measures but by political means"(Citation: 275).
+  pl: |-
+    Po powrocie z zesłania Czeczenami przez trzy dziesięciolecia rządzili przysłani z Moskwy Rosjanie; dopiero 1 lipca 1989 roku zebranie okupacyjnej administracji regionu po raz pierwszy odrzuciło kandydata Moskwy i wybrało na szefa regionu Czeczena Zawgajewa(Citation: 125).
+    Jesienią 1991 roku ZSRR się rozpadał: republiki związkowe jedna po drugiej ogłaszały niepodległość.
+    18 sierpnia wiceprezydent ZSRR Janajew z szefami KGB (poprzednika dzisiejszej FSB), armii i policji spróbowali siłą utrzymać związek w rękach Moskwy: ogłosili, że formalny szef ZSRR Gorbaczow nie może rządzić „ze względu na stan zdrowia”, wprowadzili stan wyjątkowy i czołgi do Moskwy, ale po trzech dniach się poddali(Citation: 176).
+    Postawiony za czasów ZSRR szef Czeczenii Zawgajew poparł tych, którzy chcieli zachować ZSRR, i przegrał: Czeczeni wyszli na nieustające wiece i 6 września zmusili jego Radę Najwyższą, żeby sama się rozwiązała(Citation: 707).
+    Tej samej jesieni Czeczeni wybrali własnego prezydenta, Dżochara Dudajewa, i ogłosili niepodległość od Rosji, a kolonizator w osobie RFSRR w dwa miesiące przeszedł drogę od wysłania delegacji, która miała „wyjaśnić politykę”, do próby wprowadzenia stanu wyjątkowego na całym terytorium Czeczeno-Inguszetii siłami wojsk wewnętrznych, ale musiał się wycofać.
+    10 września 1991 roku prezydent RFSRR Jelcyn wysłał do Groznego delegację z sekretarzem stanu Burbulisem na czele i polecił jej „wyjaśnić politykę Federacji Rosyjskiej i Prezydenta RFSRR”(Citation: 704).
+    14 września do Groznego przyleciał Chasbułatow, Czeczen z moskiewskiego kierownictwa, wtedy pełniący obowiązki szefa parlamentu; 15 września osobiście prowadził ostatnią sesję Rady Najwyższej Czeczeno-Inguszetii, a deputowani pod naciskiem Chasbułatowa i zwolenników Dżochara Dudajewa odwołali Zawgajewa ze stanowiska, rozwiązali się i wybrali ze swojego składu Tymczasową Radę Najwyższą z 32 osób z Chusejnem Achmadowem na czele, żeby przeprowadziła nowe wybory(Citation: 710).
+    Moskwa spróbowała przejąć tę radę: 25 września pięciu jej członków z zastępcą przewodniczącego rady Czornym, człowiekiem Chasbułatowa, na czele wystąpiło przeciw kongresowi Dżochara Dudajewa; 26 września sam Chasbułatow telegramem zagroził, że nie uzna wyborów, a 5 października trzynastu z trzydziestu dwóch członków rady przy wsparciu miejscowego KGB spróbowało usunąć Chusejna Achmadowa.
+    Zwolennicy Dżochara Dudajewa w odpowiedzi zablokowali centralny plac Groznego, aresztowali prokuratora republiki i zajęli budynki KGB i rządu; ludziom Moskwy w radzie, jak meldował dowództwu generał Sokołow, „praktycznej władzy” nie zostało(Citation: 710)(Citation: 707).
+    6 października do Groznego przyleciał wiceprezydent RFSRR Ruckoj z ministrem spraw wewnętrznych i przewodniczącym KGB RFSRR, ale niczego nie osiągnął(Citation: 710), a 8 października moskiewskie kierownictwo z podpisem Chasbułatowa uznało za legalną w Czeczenii tylko grupę prokuratora Bachmadowa - tego, który według meldunku Sokołowa został „mianowany przez Przewodniczącego Rady Najwyższej RFSRR Chasbułatowa”(Citation: 707) - i zażądało: „nielegalne formacje zbrojne [tak kolonizator nazwał bojowników o niepodległość od Rosji] mają do godziny 24 dnia 10 października 1991 roku zdać broń”(Citation: 624).
+    24 października Moskwa ogłosiła jeszcze przed głosowaniem, że wybory wyznaczone na 27 października „nie mają podstawy prawnej i ich wyniki nie mogą zostać uznane za legalne”(Citation: 625).
+    27 października Czeczeni wybrali na prezydenta Dżochara Dudajewa, a 1 listopada podpisał on dekret: „ogłosić suwerenność państwową Republiki Czeczeńskiej od 1 listopada 1991 roku”(Citation: 630).
+    2 listopada Moskwa uznała wybory za „nielegalne, a przyjęte przez nie akty za niepodlegające wykonaniu”(Citation: 622).
+    7 listopada Jelcyn dekretem nr 178 wprowadził na całym terytorium Czeczeno-Inguszetii stan wyjątkowy: godzinę policyjną, zakaz wieców i strajków, odbieranie broni, odwołanie wyborów, wyznaczoną z Moskwy Administrację Tymczasową i „wydalenie osób naruszających porządek publiczny, które nie są mieszkańcami danej miejscowości... poza terytorium Republiki Czeczeńsko-Inguskiej na ich koszt”(Citation: 274).
+    8 listopada parlament Republiki Czeczeńskiej ogłosił dekret nielegalnym i zażądał wycofania wojsk w ciągu 24 godzin(Citation: 627).
+    Gwardia Narodowa Czeczenii i mieszkańcy miasta bez broni zablokowali przerzucone wojska wewnętrzne (poprzedników dzisiejszej Rosgwardii) na lotnisku Chankała pod Groznym i w budynku ministerstwa spraw wewnętrznych.
+    Formalny szef ZSRR Gorbaczow odmówił RFSRR wojsk związkowych, 10 listopada rano wojska wewnętrzne odeszły z Groznego(Citation: 276), a 11 listopada deputowani w Moskwie odmówili zatwierdzenia dekretu Jelcyna i uznali, że trzeba działać „nie przez stosowanie środków nadzwyczajnych, lecz środkami politycznymi”(Citation: 275).
   uk: |-
     Після повернення із заслання чеченцями три десятиліття правили надіслані з Москви росіяни; лише 1 липня 1989 року збори окупаційної адміністрації регіону вперше відкинули кандидата Москви і обрали головою регіону чеченця Завгаєва(Citation: 125).
     До осені 1991 року СРСР розвалювався: союзні республіки одна за одною оголошували незалежність.

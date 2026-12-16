@@ -1,29 +1,17 @@
 type: procedure
 id: C1113.T0099
 campaign:
-  C1113:
-    en: '[UNCONFIRMED — awaiting primary source] Military intervention and the rout of Buturlin''s forces (1604–1605) [UNCONFIRMED — awaiting primary source]'
-    uk: '[НЕ ПІДТВЕРДЖЕНО — очікує першоджерела] Воєнна інтервенція та розгром військ Бутурліна (1604–1605) [НЕ ПІДТВЕРДЖЕНО — очікує першоджерела]'
-    ru: '[НЕ ПОДТВЕРЖДЕНО — ждёт первоисточника] Военная интервенция и разгром войск Бутурлина (1604–1605) [НЕ ПОДТВЕРЖДЕНО — ждёт первоисточника]'
+  C1113: '[UNCONFIRMED — awaiting primary source] Military intervention and the rout of Buturlin''s forces (1604–1605) [UNCONFIRMED — awaiting primary source]'
 created: 2026-06-13
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: |-

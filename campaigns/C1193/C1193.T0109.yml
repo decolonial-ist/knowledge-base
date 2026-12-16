@@ -1,31 +1,78 @@
 type: procedure
 id: C1193.T0109
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0109:
-    en: Sham Expression of Popular Will
-    uk: Імітація народного волевиявлення
-    ru: Имитация народного волеизъявления
-people: nokhchi
+  T0109: Sham Expression of Popular Will
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko dvakrát uspořádalo na zabrané zemi Ičkerie „volby“, aby loutkovou vládu vydávalo za vládu zvolenou lidem(Citation: 27).
+
+    Do podzimu 1995 se ruská armáda zmocnila Grozného, hlavního města Ičkerie, a roviny na severu republiky.
+    24. října 1995 Rusko postavilo Zavgajeva do čela loutkové vlády v Grozném (více: „Loutková vláda“)(Citation: 27).
+
+    1. listopadu 1995 loutkový parlament, poskládaný z poslanců sovětské éry, zavedl funkci hlavy republiky.
+    5. listopadu poslanci vypsali volby do této funkce na 16. prosince, den voleb do ruského parlamentu.
+    12. května 1996 loutkoví poslanci vypsali volby nového parlamentu na 16. června, den voleb prezidenta Ruska(Citation: 27).
+
+    Od 16. listopadu 1995 až do dne hlasování pouštěli ruští vojáci na kontrolních stanovištích do stanice Assinovskaja a vesnice Sernovodsk na západě Ičkerie jen lidi, kteří tam byli hlášeni k pobytu, a kandidáty ani agitátory nepouštěli (více: „Dopravní blokáda“).
+    Od 11. do 20. prosince velitel okupačních vojsk Škirko zakázal vjíždět do Grozného bez zvláštní propustky.
+    Okupanti na kontrolních stanovištích nepouštěli do města novináře s akreditací(Citation: 27).
+
+    12. prosince 1995 loutkový parlament dovolil hlasovat v kterékoli volební místnosti s jakýmkoli dokladem(Citation: 27).
+    Rusku podřízené volební komise republiky a Grozného uvedly počty voličů města, které se lišily dvojnásobně: 120 a 250 tisíc(Citation: 27)(Citation: 1352).
+    Obě komise odmítly ukázat seznamy voličů(Citation: 27).
+
+    Pracovníci Asistenční skupiny, mise Organizace pro bezpečnost a spolupráci v Evropě (OBSE), na dny hlasování v prosinci 1995 z Ičkerie odjeli.
+    Mezinárodní pozorovatelé u voleb nebyli.
+    9. června 1996, týden před novými volbami, loutková vláda prohlásila Asistenční skupinu za nežádoucí (více: „Vyhošťování a nevpouštění mezinárodních misí“)(Citation: 27).
+
+    6. prosince 1995 ruští vojáci na kontrolních stanovištích nepustili do Grozného delegáty z jihu Ičkerie a sjezd stoupenců Chasbulatova, bývalého předsedy parlamentu v Moskvě, se nekonal.
+    9. prosince se Chasbulatov, hlavní Zavgajevův soupeř, účasti ve volbách vzdal(Citation: 27).
+
+    Od 14. do 17. prosince 1995 pořádali okupanti hlasování o hlavě republiky.
+    Ruská vojska nekontrolovala Šalinský okres na jihovýchod od Grozného ani horské okresy na jihu a hlasování tam nebylo.
+    Statisíce občanů Ičkerie uprchly před válkou z republiky a hlasovat nemohly(Citation: 27).
+    18. prosince Rusku podřízená volební komise v Grozném oznámila, že hlasovalo přes 60 % obyvatel a asi 90 % z nich zvolilo Zavgajeva(Citation: 27).
+    Ruslan Achtachanov, poradce prezidenta Ičkerie Džochara Dudajeva, 21. dubna 1996 vyprávěl veřejnému tribunálu ruské nadace Glasnosť v Moskvě o hlasování v Samaškách, vesnici na západě Ičkerie: „Obyvatelé Samašek říkali, že u nich ve vesnici žádné volby nebyly. <...> týden po vypsaných volbách pan Zavgajev seděl v televizním studiu a děkoval obyvatelstvu republiky, které ho tak bouřlivě podpořilo. A řekl, že nejvíc ho podpořila — 70-80 procent obyvatel — právě vesnice Samašky.“
+    Podle Ruslana Achtachanova členové Rusku podřízené obecní správy před volbami obešli vesnici a opsali do seznamů pasy a podpisy Čečenců.
+    99 procent těch, kdo 17. prosince hlasovali, bylo podle něj z těchto seznamů(Citation: 988).
+
+    14. prosince 1995 Rusku podřízená správa Gudermesu, druhého největšího města republiky, odvysílala rozhlasem, že volby se budou konat tak jako tak a do lidí nikdo střílet nebude, a Ozbrojené síly Ičkerie toho dne město od okupantů osvobodily.
+    17. prosince v devět večer, jakmile se zavřely volební místnosti, začali ruští letci Gudermes bombardovat (více: „Nerozlišující útoky“)(Citation: 656).
+
+    10. června 1996 v Nazrani, městě v Ingušsku ovládaném Ruskem, delegace Ruska a Ičkerie zapsaly do protokolu o zastavení palby, že volby proběhnou po odchodu ruských vojsk a odzbrojení armády Ičkerie(Citation: 1124).
+    Po podpisu protokolu řekl zástupce prezidenta Ruska v Ičkerii Lobov v grozněnské televizi: „Nevidím vážné důvody pro jejich [voleb] zrušení nebo odklad, jak to požadují separatisté“ (tak Rusové nazývali vládu a Ozbrojené síly Ičkerie)(Citation: 27).
+    14.-16. června uspořádal kolonizátor volby nového parlamentu republiky a prezidenta Ruska, přestože jeho armáda zůstávala v Ičkerii.
+    Irina Děmenťjeva, zpravodajka moskevského deníku Izvěstija, 20. června napsala: „Ještě ráno šestnáctého… hlava republiky [Zavgajev] uvedla procento těch, kdo hlasovali — 50. O půldruhé hodiny později předseda republikového izbirkomu [volební komise]… sdělil týmž novinářům: do 12 hodin hlasovalo 23 procent voličů.“
+    Rusku podřízená volební komise v Grozném oznámila, že hlasovalo přes 60 % voličů a že prezident Ruska Jelcin získal v Čečenské republice víc než polovinu hlasů(Citation: 27).
+    17. a 18. června OBSE prohlásila, že volby nebyly svobodné a spravedlivé a že rozhodnutí je uspořádat porušilo protokoly z 10. června o odchodu vojsk(Citation: 27)(Citation: 1330)(Citation: 1331).
+
+    16. června 1996 nehlasoval Gudermes ani vesnice Bači-Jurt, Alleroj a Centoroj na východě Ičkerie.
+    Nehlasovala stanice Šelkovskaja na severu republiky, město Šali ani vesnice Kurčaloj a Vedeno na jihovýchod od Grozného(Citation: 1127).
+    Po 16. červnu úřední osoby a veřejní činitelé republiky písemně potvrdili, že volby nebyly v Gudermesu a také v 64 vesnicích, stanicích a osadách šesti okresů Ičkerie, včetně míst, kde podle oficiálních údajů stála ruská vojska.
+    Rusku podřízení vedoucí správ část těchto listin podepsali a opatřili je razítky se státním znakem Ruska a jednu listinu podepsali předseda a tajemník volební komise Gudermeského okresu(Citation: 27).
+    3. července, ve druhém kole voleb, se nehlasovalo v Šali a ve vesnicích Novyje Atagi, Gechi a Gechi-Ču na jih od Grozného.
+    Volební komise zavřela volební místnost v Urus-Martanu, městě na jihozápad od Grozného, ve čtyři hodiny odpoledne a oznámila, že tam už hlasovalo 98 % voličů.
+    Podle protokolů komisí hlasovalo ve druhém kole v Čečenské republice 74 % voličů a 73 % z nich zvolilo Jelcina a Ústřední volební komise Ruska sdělila, že žádné informace o porušeních nedostala(Citation: 27).
+
+    Ochránci lidských práv z Memorialu píšou, že volby v obou případech nebyly skutečné a voliči nemohli svobodně projevit svou vůli(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska.
+    27. ledna 1997 si občané Ičkerie zvolili prezidenta a parlament republiky.
+    Prezidentem se stal Aslan Maschadov(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia twice held "elections" on the seized land of Ichkeria to pass off the puppet government as chosen by the people(Citation: 27).
@@ -85,6 +132,65 @@ description:
     On 31 December 1996, the last Russian troops left the republic.
     On 27 January 1997, the citizens of Ichkeria elected the president and parliament of the republic.
     Aslan Maskhadov became president(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja dwukrotnie przeprowadziła na zagarniętej ziemi Iczkerii „wybory”, żeby przedstawić rząd marionetkowy jako wybrany przez naród(Citation: 27).
+
+    Do jesieni 1995 roku armia rosyjska zagarnęła Grozny, stolicę Iczkerii, i równinę na północy republiki.
+    24 października 1995 roku Rosja postawiła Zawgajewa na czele rządu marionetkowego w Groznym (więcej: „Rząd marionetkowy”)(Citation: 27).
+
+    1 listopada 1995 roku marionetkowy parlament, zebrany z deputowanych z czasów sowieckich, wprowadził stanowisko szefa republiki.
+    5 listopada deputowani wyznaczyli wybory na to stanowisko na 16 grudnia, dzień wyborów do rosyjskiego parlamentu.
+    12 maja 1996 roku marionetkowi deputowani wyznaczyli wybory nowego parlamentu na 16 czerwca, dzień wyborów prezydenta Rosji(Citation: 27).
+
+    Od 16 listopada 1995 roku do dnia głosowania rosyjscy wojskowi na posterunkach kontrolnych wpuszczali do stanicy Assinowskiej i wsi Sernowodsk na zachodzie Iczkerii tylko zameldowanych tam ludzi, a kandydatów i agitatorów nie wpuszczali (więcej: „Blokada transportowa”).
+    Od 11 do 20 grudnia dowódca wojsk okupacyjnych Szkirko zakazał wjeżdżać do Groznego bez specjalnej przepustki.
+    Okupanci na posterunkach kontrolnych nie wpuszczali do miasta dziennikarzy z akredytacją(Citation: 27).
+
+    12 grudnia 1995 roku marionetkowy parlament pozwolił głosować w dowolnym lokalu wyborczym na podstawie dowolnego dokumentu(Citation: 27).
+    Kontrolowane przez Rosję komisje wyborcze republiki i Groznego podały liczby wyborców w mieście, które różniły się dwukrotnie: 120 i 250 tysięcy(Citation: 27)(Citation: 1352).
+    Obie komisje odmówiły pokazania spisów wyborców(Citation: 27).
+
+    Pracownicy Grupy Wsparcia, misji Organizacji Bezpieczeństwa i Współpracy w Europie (OBWE), na dni głosowania w grudniu 1995 roku wyjechali z Iczkerii.
+    Międzynarodowych obserwatorów na wyborach nie było.
+    9 czerwca 1996 roku, tydzień przed nowymi wyborami, rząd marionetkowy ogłosił Grupę Wsparcia niepożądaną (więcej: „Wydalanie i niedopuszczanie misji międzynarodowych”)(Citation: 27).
+
+    6 grudnia 1995 roku rosyjscy żołnierze na posterunkach kontrolnych nie przepuścili do Groznego delegatów z południa Iczkerii i zjazd zwolenników Chasbułatowa, byłego szefa parlamentu w Moskwie, się nie odbył.
+    9 grudnia Chasbułatow, główny rywal Zawgajewa, zrezygnował z udziału w wyborach(Citation: 27).
+
+    Od 14 do 17 grudnia 1995 roku okupanci prowadzili głosowanie na szefa republiki.
+    Wojska rosyjskie nie kontrolowały rejonu szalińskiego na południowy wschód od Groznego ani górskich rejonów na południu i głosowania tam nie było.
+    Setki tysięcy obywateli Iczkerii uciekły przed wojną z republiki i nie mogły głosować(Citation: 27).
+    18 grudnia kontrolowana przez Rosję komisja wyborcza w Groznym ogłosiła, że zagłosowało ponad 60% ludności i około 90% z nich wybrało Zawgajewa(Citation: 27).
+    Rusłan Achtachanow, doradca prezydenta Iczkerii Dżochara Dudajewa, 21 kwietnia 1996 roku opowiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Moskwie o głosowaniu w Samaszkach, wsi na zachodzie Iczkerii: „Mieszkańcy Samaszek mówili, że u nich we wsi wyborów nie było. <...> tydzień po wyznaczonych wyborach pan Zawgajew, siedząc w studiu telewizyjnym, dziękował ludności republiki, która tak gorąco go poparła. I powiedział, że najbardziej go poparła — 70-80 procent ludności — wieś Samaszki”.
+    Według Rusłana Achtachanowa przed wyborami członkowie podporządkowanej Rosji administracji wsi obeszli wieś i wpisali na listy paszporty i podpisy Czeczenów.
+    99 procent głosujących 17 grudnia, według niego, pochodziło z tych list(Citation: 988).
+
+    14 grudnia 1995 roku podporządkowana Rosji administracja Gudermesu, drugiego co do wielkości miasta republiki, podała przez radio, że wybory i tak się odbędą i nikt nie będzie strzelał do ludzi, a Siły Zbrojne Iczkerii tego dnia wyzwoliły miasto od okupantów.
+    17 grudnia o dziewiątej wieczorem, gdy tylko zamknięto lokale wyborcze, rosyjscy lotnicy zaczęli bombardować Gudermes (więcej: „Ataki bez rozróżnienia”)(Citation: 656).
+
+    10 czerwca 1996 roku w Nazraniu, mieście w kontrolowanej przez Rosję Inguszetii, delegacje Rosji i Iczkerii zapisały w protokole o zawieszeniu broni, że wybory odbędą się po wycofaniu wojsk rosyjskich i rozbrojeniu armii Iczkerii(Citation: 1124).
+    Po podpisaniu protokołu przedstawiciel prezydenta Rosji w Iczkerii Łobow powiedział w groznieńskiej telewizji: „Nie widzę poważnych powodów do ich [wyborów] odwołania lub przełożenia, jak tego żądają separatyści” (tak Rosjanie nazywali rząd i Siły Zbrojne Iczkerii)(Citation: 27).
+    14-16 czerwca kolonizator przeprowadził wybory nowego parlamentu republiki i prezydenta Rosji, choć jego armia pozostawała w Iczkerii.
+    Irina Diemientjewa, korespondentka moskiewskiej gazety „Izwiestija”, napisała 20 czerwca: „Jeszcze rano szesnastego… szef republiki [Zawgajew] podał procent głosujących — 50. Półtorej godziny później przewodniczący republikańskiego izbirkomu [komisji wyborczej]… przekazał tym samym dziennikarzom: do godziny 12 w południe zagłosowało 23 procent wyborców”.
+    Kontrolowana przez Rosję komisja wyborcza w Groznym ogłosiła, że zagłosowało ponad 60% wyborców i że prezydent Rosji Jelcyn zdobył w Republice Czeczeńskiej ponad połowę głosów(Citation: 27).
+    17 i 18 czerwca OBWE oświadczyła, że wybory nie były wolne i uczciwe, a decyzja o ich przeprowadzeniu naruszyła protokoły z 10 czerwca o wycofaniu wojsk(Citation: 27)(Citation: 1330)(Citation: 1331).
+
+    16 czerwca 1996 roku nie głosowały Gudermes i wsie Baczi-Jurt, Alleroj i Centoroj na wschodzie Iczkerii.
+    Nie głosowały stanica Szełkowska na północy republiki, miasto Szali oraz wsie Kurczałoj i Wedeno na południowy wschód od Groznego(Citation: 1127).
+    Po 16 czerwca urzędnicy i działacze społeczni republiki potwierdzili na piśmie, że wyborów nie było w Gudermesie, a także w 64 wsiach, stanicach i osiedlach sześciu rejonów Iczkerii, w tym tam, gdzie według oficjalnych danych stały wojska rosyjskie.
+    Podlegli Rosji szefowie administracji podpisali część tych pism i potwierdzili je pieczęciami z godłem Rosji, a jedno pismo - przewodniczący i sekretarz komisji wyborczej rejonu gudermeskiego(Citation: 27).
+    3 lipca, w drugiej turze wyborów, głosowania nie było w Szali, Nowych Atagach, Gechi i Gechi-Czu na południe od Groznego.
+    Komisja wyborcza zamknęła lokal wyborczy w Urus-Martanie, mieście na południowy zachód od Groznego, o czwartej po południu, ogłaszając, że zagłosowało tam już 98% wyborców.
+    Według protokołów komisji w drugiej turze w Republice Czeczeńskiej zagłosowało 74% wyborców i 73% z nich wybrało Jelcyna, a Centralna Komisja Wyborcza Rosji poinformowała, że nie dostała żadnych informacji o naruszeniach(Citation: 27).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że w obu przypadkach wybory nie były prawdziwe, a wyborcy nie mogli swobodnie wyrazić swojej woli(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę.
+    27 stycznia 1997 roku obywatele Iczkerii wybrali prezydenta i parlament republiki.
+    Prezydentem został Asłan Maschadow(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія двічі провела на захопленій землі Ічкерії «вибори», щоб видати маріонетковий уряд за обраний народом(Citation: 27).

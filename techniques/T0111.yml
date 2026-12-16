@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-11-01
 version: '1.2'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Use of People as “Human Shields”
-  uk: Використання людей як «живого щита»
-  ru: Использование людей как «живого щита»
+  TA0004: Defense Impairment
+name: Use of People as “Human Shields”
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou civilisty, včetně žen, dětí a zdravotnického personálu, používat k fyzickému krytí své vojenské techniky a svých vojáků.
+    Rozmístění neozbrojených příslušníků místního obyvatelstva před postupujícími nebo ustupujícími vojsky bere bránící se straně možnost opětovat palbu, protože hrozí hromadná smrt jejích vlastních spoluobčanů, a tím ochromuje odpor kolonizované společnosti.
   en: |-
     Aggressors may use civilians, including women, children, and medical personnel, as physical cover for their military equipment and personnel.
     Placing unarmed members of the local population in front of advancing or retreating troops deprives the defending side of the ability to return fire due to the threat of mass death of its own fellow citizens, thereby paralyzing the resistance of the colonized society.
+  pl: |-
+    Agresorzy mogą używać cywilów, w tym kobiet, dzieci i personelu medycznego, do fizycznego osłaniania swojego sprzętu wojskowego i żołnierzy.
+    Ustawianie nieuzbrojonych przedstawicieli miejscowej ludności przed nacierającymi lub wycofującymi się wojskami odbiera broniącej się stronie możliwość odpowiadania ogniem z powodu groźby masowej śmierci własnych współobywateli, tym samym paraliżując opór kolonizowanego społeczeństwa.
   uk: |-
     Агресори можуть використовувати мирних жителів, зокрема жінок, дітей і медичний персонал, для фізичного прикриття своєї військової техніки та особового складу.
     Розміщення беззбройних представників місцевого населення перед військами, що наступають або відступають, позбавляє сторону, яка обороняється, можливості вести вогонь у відповідь через загрозу масової загибелі власних співгромадян, тим самим паралізуючи спротив колонізованого суспільства.

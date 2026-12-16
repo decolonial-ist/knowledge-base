@@ -1,33 +1,23 @@
 type: procedure
 id: C1134.T0099
 campaign:
-  C1134:
-    en: Construction of Fortified Stanitsas, Settlement of Cossacks on the Borders, and Holding of Hostages (1736–1740)
-    uk: Зведення укріплених станиць, підселення Козаків на кордонах та утримання заручників (1736–1740)
-    ru: Возведение укрепленных станиц, подселение казаков на границах и удержание заложников (1736–1740)
+  C1134: Construction of Fortified Stanitsas, Settlement of Cossacks on the Borders, and Holding of Hostages (1736–1740)
 created: 2026-06-22
 modified: 2026-06-22
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: 'Okupační správa Ruského impéria dál fyzicky držela příbuzné elity Nochčiů: historik J. Z. Achmadov zaznamenává existenci dokumentu z roku 1738, označeného jako „Dopis čečenského pána A. Bartychanova podplukovníku Buninovi o své věrné službě Rusku a s prosbou, aby propustil jeho sestru z Kizljaru“(Citation: 94).'
   en: |-
     The occupation administration of the Russian Empire continued to physically hold relatives of the Nokhchi elite: historian Ya.
     Z. Akhmadov records the existence of a document from 1738 identified as a «Letter from the Chechen lord A. Bartykhanov to Lieutenant Colonel Bunin regarding his loyal service to Russia and requesting the release of his sister from Kizlyar»(Citation: 94).
+  pl: 'Administracja okupacyjna Imperium Rosyjskiego nadal fizycznie przetrzymywała krewnych elity Nochczi: historyk J. Z. Achmadow odnotowuje istnienie dokumentu z 1738 roku, opisanego jako „List czeczeńskiego władcy A. Bartychanowa do ppłk. Bunina o swojej wiernej służbie Rosji i z prośbą o wypuszczenie jego siostry z Kizlaru”(Citation: 94).'
   uk: 'Окупаційна адміністрація Російської імперії продовжувала фізично утримувати родичів еліти Нохчі: історик Я. З. Ахмадов фіксує наявність документа за 1738 рік, визначеного як «Лист чеченського володаря А. Бартиханова підполковнику Буніну про свою вірну службу Росії та з проханням відпустити його сестру з Кізляра»(Citation: 94).'
   ru: 'Оккупационная администрация Российской империи продолжала физически удерживать родственников элиты нохчи: историк Я. З. Ахмадов фиксирует наличие документа за 1738 год, определенного как «Письмо чеченского владельца А. Бартыханова подполк. Бунину о своей верной службе России и с просьбой отпустить его сестру из Кизляра»(Citation: 94).'

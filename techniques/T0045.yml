@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Destruction of Historical Memory
-  uk: Знищення історичної пам'яті
-  ru: Уничтожение исторической памяти
+  TA0005: Persistence
+name: Destruction of Historical Memory
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou cíleně ničit fyzické i intelektuální objekty, které utvářejí národní identitu: muzea, architektonické památky, kulturní instituce, archivy a písemné dědictví, svatyně a nekropole.
+    Vymazávání hmotných svědectví minulosti a nucené odstraňování národních symbolů z veřejného prostoru umožňují kolonizátorovi vytvořit kulturní vakuum, které později bez jakékoli alternativy zaplní umělé narativy metropole.
   en: |-
     Aggressors may deliberately destroy the physical and intellectual objects that shape national identity: museums, architectural monuments, cultural institutions, archives and written heritage, shrines and necropolises.
     Erasing material evidence of the past and forcibly removing national symbols from public space allows the colonizer to create a cultural vacuum, which is subsequently filled, with no alternative, by the artificial narratives of the metropole.
+  pl: |-
+    Agresorzy mogą celowo niszczyć fizyczne i intelektualne obiekty, które kształtują tożsamość narodową: muzea, zabytki architektury, instytucje kultury, archiwa i dziedzictwo piśmiennicze, miejsca święte i nekropolie.
+    Wymazywanie materialnych świadectw przeszłości i przymusowe usuwanie symboli narodowych z przestrzeni publicznej pozwalają kolonizatorowi stworzyć próżnię kulturową, którą później bez żadnej alternatywy wypełniają sztuczne narracje metropolii.
   uk: |-
     Агресори можуть цілеспрямовано руйнувати фізичні та інтелектуальні об'єкти, що формують національну ідентичність: музеї, пам'ятки архітектури, культурні інституції, архіви та писемну спадщину, святині й некрополі.
     Стирання матеріальних свідчень минулого і примусове вилучення національних символів із публічного простору дає колонізаторові змогу створити культурний вакуум, який згодом безальтернативно заповнюється штучними наративами метрополії.

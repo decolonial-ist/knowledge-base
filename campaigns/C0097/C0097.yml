@@ -3,19 +3,24 @@ id: C0097
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 2006-01-01
 last_seen: 2009-01-18
 contributors: []
-name:
-  en: Gas Wars and Energy Blackmail (2006–2009)
-  uk: Газові війни та енергетичний шантаж (2006–2009)
-  ru: Газовые войны и энергетический шантаж (2006–2009)
+name: Gas Wars and Energy Blackmail (2006–2009)
 description:
+  cs: |-
+    Využití státního monopolu „Gazprom“ jako politické zbraně proti nezávislému kurzu Kyjeva.
+    Zastavení dodávek plynu uprostřed zimy: „v 10:00 moskevského času 1. ledna 2006 Gazprom zastavil dodávky plynu do Ukrajiny“(Citation: 228) a o tři roky později „ruský vývoz do Ukrajiny byl zastaven 1. ledna. Vývoz do 16 členských států EU a do Moldavska byl 6. ledna drasticky omezen a od 7. ledna zcela zastaven“(Citation: 229).
+    Dodávky šly přes neprůhledné prostředníky (RosUkrEnergo), jejichž využívání „bylo dlouho kritizováno v evropských vládních kruzích i orgány pro správu a řízení společností“(Citation: 229), a spoluvlastník RUE Dmytro Firtaš v rozhovoru s velvyslancem USA přiznal, že „potřeboval Mogilevičův souhlas, aby se do byznysu vůbec dostal“(Citation: 215).
   en: |-
     The use of the state monopoly Gazprom as a political weapon against Kyiv's independent course.
     Gas supplies were cut off at the height of winter: "at 10.00am Moscow time on January 1, 2006, Gazprom cut off gas supplies to Ukraine"(Citation: 228), and three years later "Russian exports to Ukraine were cut off on 1 January. Exports to 16 EU member states and Moldova were drastically reduced on 6 January and cut completely from 7 January"(Citation: 229).
     Supplies ran through opaque intermediaries (RosUkrEnergo), whose use "was long criticized in European government circles and by corporate governance bodies"(Citation: 229), while RUE's co-owner Dmytro Firtash admitted to the US ambassador that "he needed Mogilevich's approval to get into business in the first place"(Citation: 215).
+  pl: |-
+    Użycie państwowego monopolu Gazprom jako broni politycznej przeciwko niezależnemu kursowi Kijowa.
+    Odcięcie dostaw gazu w środku zimy: „o godzinie 10:00 czasu moskiewskiego 1 stycznia 2006 roku Gazprom odciął dostawy gazu do Ukrainy”(Citation: 228), a trzy lata później „rosyjski eksport do Ukrainy został odcięty 1 stycznia. Eksport do 16 państw członkowskich UE i do Mołdawii został drastycznie ograniczony 6 stycznia i całkowicie odcięty od 7 stycznia”(Citation: 229).
+    Dostawy szły przez nieprzejrzystych pośredników (RosUkrEnergo), których wykorzystywanie „było od dawna krytykowane w europejskich kręgach rządowych i przez organy ładu korporacyjnego”(Citation: 229), a współwłaściciel RUE Dmytro Firtasz w rozmowie z ambasadorem USA przyznał, że „potrzebował zgody Mogilewicza, żeby w ogóle wejść do biznesu”(Citation: 215).
   uk: |-
     Використання державної монополії «Газпром» як політичної зброї проти незалежного курсу Києва.
     Відключення постачання газу в розпал зими: «о 10:00 за московським часом 1 січня 2006 року „Газпром“ припинив постачання газу в Україну»(Citation: 228), а через три роки «російський експорт в Україну було припинено 1 січня. Експорт до 16 країн-членів ЄС і Молдови було різко скорочено 6 січня та повністю припинено з 7 січня»(Citation: 229).

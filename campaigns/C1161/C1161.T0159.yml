@@ -1,31 +1,21 @@
 type: procedure
 id: C1161.T0159
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-08-07
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0159:
-    en: Collective Punishment
-    uk: Колективні покарання
-    ru: Коллективные наказания
-people: nokhchi
+  T0159: Collective Punishment
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Dubnovým nájezdem roku 1837 na gertlinskou vesnici uložila vojska generála Fezeho celé vsi kolektivní majetkový postih: podle Rozenova hlášení ministru války Černyšovovi z 30. května byla kromě dobytka zabraného při nájezdu „vesnici uložena pokuta 132 kusů dobytka“(Citation: 105) - platila vesnice jako celek, bez ohledu na osobní podíl jednotlivých obyvatel.'
   en: 'By the April 1837 raid on the Gertli settlement the troops of General Feze imposed a collective property levy on the whole village: according to Rozen''s report to Minister of War Chernyshev of 30 May, on top of the livestock taken during the raid "a fine of 132 head of livestock was imposed on the settlement"(Citation: 105) - the settlement paid as a whole, with no regard to the personal involvement of its residents.'
+  pl: 'Kwietniowym rajdem 1837 roku na wieś gertlińską wojska generała Fezego nałożyły na całą wieś zbiorową karę majątkową: według raportu Rozena dla ministra wojny Czernyszowa z 30 maja, oprócz bydła zabranego podczas rajdu „nałożono na wieś grzywnę w wysokości 132 sztuk bydła”(Citation: 105) - płaciła cała wieś, bez względu na osobisty udział mieszkańców.'
   uk: 'Квітневим рейдом 1837 року на Гертлінське селище війська генерала Фезе наклали на все село колективне майнове стягнення: за рапортом Розена військовому міністру Чернишову від 30 травня, понад забрану під час рейду худобу «покладено на селище штраф у 132 штуки худоби»(Citation: 105) - платило селище цілком, без розбору особистої причетності жителів.'
   ru: 'Апрельским рейдом 1837 года на Гертлинское селение войска генерала Фезе наложили на всё село коллективное имущественное взыскание: по рапорту Розена военному министру Чернышеву от 30 мая, сверх забранного при рейде скота «положен на селение штраф в 132 штуки скота»(Citation: 105) - платило селение целиком, без разбора личной причастности жителей.'

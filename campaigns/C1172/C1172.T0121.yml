@@ -1,31 +1,25 @@
 type: procedure
 id: C1172.T0121
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0121:
-    en: Artificial Famine
-    uk: Штучний голод
-    ru: Искусственный голод
-people: nokhchi
+  T0121: Artificial Famine
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Svistunov, náčelník Těrské oblasti, psal Smekalovovi 18. srpna 1877: „Benoj a Zandak je pak třeba do jednoho vysídlit na Sibiř, nebo, pokud si to ti lumpové nebudou přát, všechny v zimě vyhubit jako šváby a zničit hladem“(Citation: 253); tutéž Svistunovovu směrnici uvádí historik D. A. Chožajev(Citation: 95).
+    V imperiální publikaci korespondence (dopis Smekalovovi z 18. srpna 1877, č. 226) zní formulace: „všechny v zimě vymrazit jako šváby a zničit hladem“(Citation: 261).
+    Zdroje obživy ničili od prvních dnů: 13. dubna 1877 jen za to, že vesnicí nechali projít oddíl Alibeka-Hadži, vůdce povstání, „byly louky na seno a kukuřičná pole obyvatel [Benoje] úplně spáleny carskými vojsky“(Citation: 251).
+    Plukovník Baťjanov podle historičky Z. Ch. Ibragimovy „široce používal ničení zásob obilí a sena“, protože měl za to, že to mnohé přiměje „vzpamatovat se“(Citation: 251).
+    V Čeberloji vojska stála asi 20 dní - „Celou tu dobu ničila pole čeberlojevských vesnic. Jejich obyvatelé byli tehdy v takovém stavu, jako by je postihla největší povodeň“(Citation: 125).
   en: |-
     Svistunov, head of the Terek oblast, wrote to Smekalov on 18 August 1877: "As for Benoy and Zandak, they must be deported to Siberia to a man, or, if these scoundrels refuse, all of them must be killed off in winter like cockroaches and destroyed by famine"(Citation: 253); the same directive of Svistunov is quoted by historian D. A. Khozhaev(Citation: 95).
     In the imperial publication of the correspondence (letter to Smekalov of 18 August 1877, No. 226) the formula reads: "to freeze them all out in winter, like cockroaches, and destroy them by famine"(Citation: 261).
@@ -33,6 +27,12 @@ description:
     Colonel Batyanov, according to historian Z. Kh.
     Ibragimova, "widely applied the destruction of stores of grain and hay," believing that this made many "come to their senses"(Citation: 251).
     In Cheberloy the troops stood for about 20 days - "All this time they were ruining the fields of the Cheberloy villages. Their inhabitants meanwhile were in such a state as if the greatest of floods had struck them"(Citation: 125).
+  pl: |-
+    Swistunow, naczelnik obwodu terskiego, pisał do Smiekałowa 18 sierpnia 1877 roku: „Benoj zaś i Zandak trzeba co do jednego wysiedlić na Syberię albo, jeśli ci łajdacy nie zechcą, wytępić wszystkich zimą jak karaluchy i zniszczyć głodem”(Citation: 253); tę samą dyrektywę Swistunowa przytacza historyk D. A. Chożajew(Citation: 95).
+    W imperialnej publikacji korespondencji (list do Smiekałowa z 18 sierpnia 1877 roku, nr 226) sformułowanie brzmi: „wymrozić wszystkich zimą, jak karaluchy, i zniszczyć głodem”(Citation: 261).
+    Źródła żywności niszczono od pierwszych dni: 13 kwietnia 1877 roku za samo tylko przepuszczenie przez wieś oddziału Alibeka-Hadżiego, przywódcy powstania, „łąki kośne i pola kukurydzy mieszkańców [Benoja] zostały całkowicie spalone przez wojska carskie”(Citation: 251).
+    Pułkownik Batjanow, według historyczki Z. Ch. Ibragimowej, „szeroko stosował niszczenie zapasów zboża i siana”, uważając, że to zmusza wielu, by się „opamiętali”(Citation: 251).
+    W Czeberłoju wojska stały około 20 dni - „Przez cały ten czas niszczyły pola czeberłojewskich wsi. Ich mieszkańcy zaś byli wtedy w takim stanie, jakby dotknęła ich największa powódź”(Citation: 125).
   uk: |-
     Свистунов, начальник Терської області, писав Смєкалову 18 серпня 1877 року: «Беной же і Зандак треба поголовно виселити до Сибіру, або, якщо ці негідники не забажають, виморити всіх узимку як тарганів і знищити голодом»(Citation: 253); цю саму директиву Свистунова наводить історик Д. А. Хожаєв(Citation: 95).
     В імперській публікації листування (лист Смєкалову від 18 серпня 1877 року, №226) формула читається: «виморозити всіх узимку, як тарганів, і знищити голодом»(Citation: 261).

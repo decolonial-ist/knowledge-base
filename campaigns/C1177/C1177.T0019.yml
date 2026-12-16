@@ -1,31 +1,27 @@
 type: procedure
 id: C1177.T0019
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    25. srpna 1925 SSSR poslal vojska do Čečenské autonomní oblasti, aby obyvatelům zabavil zbraně; operaci vedly armáda a OGPU (politická policie, předchůdkyně dnešní FSB) pod celkovým vedením velitele Severokavkazského vojenského okruhu Uboreviče a zplnomocněného představitele OGPU pro kraj Jevdokimova(Citation: 259).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou o silách shromážděných proti čečenským vesnicím: „Celkem do ní bylo nasazeno kolem sedmi tisíc rudoarmějců s 240 kulomety a 24 [dělostřeleckými] děly. Kromě toho měl velitel operace k dispozici dva letecké oddíly a obrněný vlak. Takticky byla vojska i operativní skupiny GPU rozdělena do sedmi uskupení“(Citation: 125).
+    Historička T. U. Elbuzdukajevová uvádí podle vojenských dokumentů jiný počet: 6183 rudoarmějců se 137 těžkými a 102 lehkými kulomety, 14 horskými a 10 lehkými [dělostřeleckými] děly a k tomu 341 příslušníků OGPU svolaných z celého Severního Kavkazu(Citation: 259).
+    Jeden z organizátorů operace, tajemník Severokavkazského krajského výboru strany Mikojan, vzpomínal, že „Dohodli jsme se, že do Čečenska pošleme ‚na cvičení‘ dvě divize. Během cvičení se počítalo se stykem s obyvatelstvem, večery amatérských vystoupení, koncerty a sblížením s místní mládeží, což mělo ještě víc upevnit důvěru v sovětskou moc“(Citation: 483); tutéž legendu rozhazovali ze vzduchu - ve vyprávění přeživšího společníka imáma Nažmuddina Gocinského, otištěném roku 1936 ve varšavském časopise „Severnyj Kavkaz“, stojí: „Pro uklidnění obyvatelstva se z aeroplánů rozhazovaly proklamace, ve kterých se psalo, že probíhají obyčejné manévry a obyvatelé se žádají, aby se neznepokojovali a zůstali doma“(Citation: 484).
+    Vedoucího představitele samotného Čečenska - předsedu Čečenského ústředního výkonného výboru (nejvyššího orgánu moci autonomní oblasti) Eldarchanova - o přípravách neinformovali: „Centrum a orgány OGPU nepovažovaly za nutné informovat o chystané akci ani předsedu Čečenského ústředního výkonného výboru T. Eldarchanova. Soustředění vojsk v Grozném bylo vysvětleno nadcházejícími manévry“(Citation: 259).
+    Instrukce o odzbrojení ze 4. srpna 1925 přitom Čečenský ústřední výkonný výbor vepsala do každého kroku provedení: jeho zástupci spolu s velením vstupují do obklíčeného aulu a svolávají vesnické shromáždění, zasedají v komisích pro příjem zbraní, musí podávat charakteristiky okresů a po „všech vyjmenovaných prostředcích působení“ dostávají pravomoc rozpouštět vesnické výkonné výbory a dosazovat revkomy(Citation: 479).
+    Ještě před vysláním vojsk OGPU popsalo každou vesnici: historička J. F. Župikovová uvádí - „Orgány OGPU shromáždily údaje o nejvlivnějších mullech a šejších, o vážených starcích, o průvodcích, bez nichž nebylo možné proniknout do hor“(Citation: 257); pro každé sídlo založili dotazník s počtem obyvatel a usedlostí, složením obyvatelstva podle tajpů (rodů) a množstvím zbraní, které plánovali odebrat(Citation: 479).
   en: |-
     On 25 August 1925 the USSR sent troops into the Chechen Autonomous Oblast to take away the weapons of its inhabitants; the operation was conducted by the army and the OGPU (the political police, a predecessor of today's FSB) under the overall command of Uborevich, commander of the North Caucasus Military District, and Yevdokimov, plenipotentiary representative of the OGPU for the krai(Citation: 259).
     Historians Ya.
@@ -36,6 +32,14 @@ description:
     The head of Chechnya itself - Eldarkhanov, chairman of the Chechen TsIK (the highest organ of power of the autonomous oblast) - was not informed of the preparations: "The center and the organs of the OGPU did not consider it necessary to inform even the chairman of the Chechen TsIK, T. Eldarkhanov, of the action being prepared. The concentration of troops in Grozny was explained by forthcoming maneuvers"(Citation: 259).
     At the same time the disarmament instruction of 4 August 1925 wrote the Chechen TsIK into every step of the execution: its representatives enter the surrounded aul together with the command and convene the assembly, sit on the weapons-reception commissions, are obliged to provide profiles of the districts, and after "all the enumerated measures of influence" receive the authority to dissolve village executive committees and install revkoms(Citation: 479).
     Even before the troops went in, the OGPU had described every village: historian E. F. Zhupikova relates - "The organs of the OGPU gathered information about the most influential mullahs and sheikhs, about the honored elders, about the guides without whom it was impossible to penetrate into the mountains"(Citation: 257); for every settlement a questionnaire was drawn up with the number of inhabitants and households, the composition of the population by taips (clans) and the quantity of weapons planned for removal(Citation: 479).
+  pl: |-
+    25 sierpnia 1925 roku ZSRR wprowadził wojska do Czeczeńskiego Obwodu Autonomicznego, żeby odebrać broń mieszkańcom; operację prowadziły armia i OGPU (policja polityczna, poprzedniczka dzisiejszej FSB) pod ogólnym kierownictwem dowódcy Północnokaukaskiego Okręgu Wojskowego Uborewicza i pełnomocnego przedstawiciela OGPU w Kraju Północnokaukaskim Jewdokimowa(Citation: 259).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą o siłach zebranych przeciw czeczeńskim wsiom: „Ogółem do udziału w niej ściągnięto około siedmiu tysięcy czerwonoarmistów z 240 karabinami maszynowymi i 24 [artyleryjskimi] działami. Poza tym dowodzący operacją miał do dyspozycji dwa oddziały lotnicze i pociąg pancerny. Pod względem taktycznym wojska, a także grupy operacyjne GPU, podzielono na siedem zgrupowań”(Citation: 125).
+    Historyczka T. U. Elbuzdukajewa podaje według dokumentów wojskowych inne liczby: 6183 czerwonoarmistów ze 137 ciężkimi i 102 lekkimi karabinami maszynowymi, 14 górskimi i 10 lekkimi [artyleryjskimi] działami, a ponadto 341 funkcjonariuszy OGPU ściągniętych z całego Kaukazu Północnego(Citation: 259).
+    Jeden z organizatorów operacji, sekretarz Północnokaukaskiego Komitetu Krajowego partii Mikojan, wspominał, że „Uzgodniono, że do Czeczenii skieruje się «na ćwiczenia» dwie dywizje. W trakcie ćwiczeń przewidywano kontakty z ludnością, wieczory występów amatorskich, koncerty, zbliżenie z miejscową młodzieżą, co miało jeszcze bardziej umocnić zaufanie do władzy sowieckiej”(Citation: 483); tę samą legendę rozrzucano z powietrza - w relacji ocalałego towarzysza imama Nażmuddina Gocinskiego, wydrukowanej w 1936 roku w warszawskim czasopiśmie „Siewiernyj Kawkaz”, napisano: „Dla uspokojenia ludności z aeroplanów rozrzucano proklamacje, w których pisano, że odbywają się zwykłe manewry, a mieszkańców prosi się, by się nie niepokoili i siedzieli w domach”(Citation: 484).
+    Szefa samej Czeczenii - przewodniczącego Czeczeńskiego CIK (najwyższego organu władzy obwodu autonomicznego) Eldarchanowa - o przygotowaniach nie powiadomiono: „Centrum i organy OGPU nie uznały za potrzebne poinformować o przygotowywanej akcji nawet przewodniczącego Czeczeńskiego CIK T. Eldarchanowa. Skupienie wojsk w Groznym wyjaśniono zbliżającymi się manewrami”(Citation: 259).
+    Jednocześnie instrukcja o rozbrojeniu z 4 sierpnia 1925 roku wpisała Czeczeński CIK w każdy krok wykonania: jego przedstawiciele razem z dowództwem wchodzą do otoczonego aułu i zwołują zebranie mieszkańców, zasiadają w komisjach przyjmujących broń, mają obowiązek sporządzać charakterystyki rejonów, a po „wszystkich wymienionych środkach oddziaływania” dostają uprawnienia, by rozwiązywać wiejskie komitety wykonawcze i ustanawiać rewkomy(Citation: 479).
+    Jeszcze przed wprowadzeniem wojsk OGPU opisało każdą wieś: historyczka J. F. Żupikowa podaje - „Organy OGPU zebrały informacje o najbardziej wpływowych mułłach i szejkach, o szanowanych starcach, o przewodnikach, bez których nie dało się przedostać w góry”(Citation: 257); dla każdej miejscowości założono ankietę z liczbą mieszkańców i zagród, składem ludności według tejpów (rodów) i ilością broni, którą planowano zabrać(Citation: 479).
   uk: |-
     25 серпня 1925 року СРСР увів війська в Чеченську автономну область, щоб відібрати зброю в жителів; операцію вели армія та ОГПУ (політична поліція, попередниця сучасної ФСБ) під загальним керівництвом командувача Північно-Кавказького військового округу Уборевича і повноважного представника ОГПУ по краю Євдокимова(Citation: 259).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть про сили, зібрані проти чеченських сіл: «Усього до участі в ній було залучено близько семи тисяч червоноармійців при 240 кулеметах і 24 гарматах. Крім того, у розпорядженні командувача операцією перебувало два авіаційні загони і бронепоїзд. У тактичному відношенні війська, а також оперативні групи ГПУ, були розбиті на сім угруповань»(Citation: 125).

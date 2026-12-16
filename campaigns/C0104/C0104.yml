@@ -3,15 +3,19 @@ id: C0104
 created: 2026-08-16
 modified: 2026-08-29
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1919-12-06
 last_seen: 1921-11-30
 contributors: []
-name:
-  en: 'Soviet-Ukrainian War: Third Invasion and the Final Soviet Occupation (December 1919 - November 1921)'
-  uk: 'Радянсько-Українська війна: третє вторгнення і остаточна радянська окупація (грудень 1919 - листопад 1921)'
-  ru: 'Советско-Украинская война: третье вторжение и окончательная советская оккупация (декабрь 1919 - ноябрь 1921)'
+name: 'Soviet-Ukrainian War: Third Invasion and the Final Soviet Occupation (December 1919 - November 1921)'
 description:
+  cs: |-
+    V prosinci 1919 vojska sovětského Ruska (RSFSR) rozbila bílou armádu generála Děnikina a vtrhla do Ukrajiny potřetí za dva roky sovětsko-ukrajinské války: 16. prosince se zmocnila Kyjeva - předtím ho sovětská vojska obsadila v únoru 1918 (kampaň C0072) a v únoru 1919 (kampaň C0074)(Citation: 22)(Citation: 504).
+    Armáda Ukrajinské lidové republiky (UNR) už nedokázala držet souvislou frontu a vydala se na nájezd do týlu sovětských a bílých vojsk - První zimní pochod (6. prosince 1919 - 6. května 1920)(Citation: 195), a vláda UNR uzavřela spojenectví s Polskem.
+    V květnu 1920 polská vojska a Armáda UNR osvobodily Kyjev, ale 12. června se ho sovětská vojska zmocnila znovu a do podzimu - většiny zemí na západ od Dněpru(Citation: 499).
+    V listopadu 1920 byly Armáda a vláda UNR zatlačeny za řeku Zbruč a ustoupily na území pod kontrolou Polska(Citation: 498).
+    Posledním pokusem Ukrajinců vyvolat povstání proti ruským uchvatitelům byl Druhý zimní pochod Armády UNR: v listopadu 1921 se její oddíly vrátily do Ukrajiny, byly obklíčeny a 359 zajatců bylo zastřeleno u vesnice Bazar(Citation: 186)(Citation: 500).
+    Tak se sovětské Rusko, a od roku 1922 SSSR, usadilo na zabraných zemích Ukrajiny až do roku 1991(Citation: 22)(Citation: 25).
   en: |-
     In December 1919, having defeated the White army of General Denikin, the troops of Soviet Russia (RSFSR) invaded Ukraine for the third time in two years of the Soviet-Ukrainian War: on 16 December they captured Kyiv - Soviet troops had previously taken it in February 1918 (campaign C0072) and in February 1919 (campaign C0074)(Citation: 22)(Citation: 504).
     The Army of the Ukrainian People's Republic (UNR), no longer able to hold a continuous front, went on a raid behind the lines of the Soviet and White forces - the First Winter Campaign (6 December 1919 - 6 May 1920)(Citation: 195), while the UNR government concluded an alliance with Poland.
@@ -19,6 +23,13 @@ description:
     In November 1920 the UNR Army and government were pushed beyond the Zbruch River and retreated to territory under Polish control(Citation: 498).
     The last attempt by Ukrainians to raise an uprising against the Russian invaders was the Second Winter Campaign of the UNR Army: in November 1921 its detachments returned to Ukraine, were encircled, and 359 prisoners were executed near the village of Bazar(Citation: 186)(Citation: 500).
     Thus Soviet Russia, and from 1922 the USSR, entrenched itself on the captured lands of Ukraine until 1991(Citation: 22)(Citation: 25).
+  pl: |-
+    W grudniu 1919 roku, po rozbiciu białej armii generała Denikina, wojska sowieckiej Rosji (RFSRR) wtargnęły do Ukrainy po raz trzeci w ciągu dwóch lat wojny sowiecko-ukraińskiej: 16 grudnia zagarnęły Kijów - wcześniej wojska sowieckie zajmowały go w lutym 1918 roku (kampania C0072) i w lutym 1919 roku (kampania C0074)(Citation: 22)(Citation: 504).
+    Armia Ukraińskiej Republiki Ludowej, która nie była już w stanie utrzymać ciągłego frontu, ruszyła w rajd po tyłach wojsk sowieckich i białych - Pierwszy Pochód Zimowy (6 grudnia 1919 - 6 maja 1920)(Citation: 195), a rząd Ukraińskiej Republiki Ludowej zawarł sojusz z Polską.
+    W maju 1920 roku wojska polskie i Armia Ukraińskiej Republiki Ludowej wyzwoliły Kijów, ale 12 czerwca wojska sowieckie zagarnęły go znowu, a do jesieni - większość ziem na zachód od Dniepru(Citation: 499).
+    W listopadzie 1920 roku Armia i rząd Ukraińskiej Republiki Ludowej zostały wyparte za rzekę Zbrucz i wycofały się na terytorium kontrolowane przez Polskę(Citation: 498).
+    Ostatnią próbą Ukraińców, by wzniecić powstanie przeciwko rosyjskim najeźdźcom, był Drugi Pochód Zimowy Armii Ukraińskiej Republiki Ludowej: w listopadzie 1921 roku jej oddziały wróciły do Ukrainy, zostały okrążone, a 359 jeńców rozstrzelano pod wsią Bazar(Citation: 186)(Citation: 500).
+    Tak sowiecka Rosja, a od 1922 roku ZSRR, usadowiła się na zagarniętych ziemiach Ukrainy aż do 1991 roku(Citation: 22)(Citation: 25).
   uk: |-
     У грудні 1919 року, розбивши білу армію генерала Денікіна, війська радянської Росії (РСФРР) вторглися в Україну втретє за два роки Радянсько-Української війни: 16 грудня вони захопили Київ - до того радянські війська займали його в лютому 1918 року (кампанія C0072) і в лютому 1919 року (кампанія C0074)(Citation: 22)(Citation: 504).
     Армія Української Народної Республіки (УНР), не маючи більше сил тримати суцільний фронт, пішла в рейд тилами радянських і білих військ - Перший зимовий похід (6 грудня 1919 - 6 травня 1920)(Citation: 195), а уряд УНР уклав союз із Польщею.

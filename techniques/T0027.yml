@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-11-01
 version: '1.2'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Expulsion and Barring of Foreign Missions
-  uk: Видворення та недопуск зовнішніх місій
-  ru: Выдворение и недопуск внешних миссий
+  TA0004: Defense Impairment
+name: Expulsion and Barring of Foreign Missions
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou ze zabrané země vyhošťovat nezávislé mezinárodní pozorovatele, obránce lidských práv, diplomaty cizích států a novináře nebo je tam a k lidem ve své moci nepouštět: zavírat mise, odpírat vstup, neodpovídat na žádosti.
+    Tak kolonizátor vytváří informační blokádu, skrývá rozsah zločinů a zbavuje původní národ mezinárodní ochrany.
   en: |-
     Aggressors may expel independent international observers, human rights defenders, foreign diplomats and journalists from the seized land, or deny them access to it and to the people in their power: close missions, refuse entry, leave requests unanswered.
     This is how the colonizer creates an information blockade, conceals the scale of its crimes and deprives the Indigenous people of international protection.
+  pl: |-
+    Agresorzy mogą wydalać z zagarniętej ziemi niezależnych obserwatorów międzynarodowych, obrońców praw człowieka, dyplomatów obcych państw i dziennikarzy albo nie dopuszczać ich tam i do ludzi, których mają w swojej władzy: zamykać misje, odmawiać wjazdu, nie odpowiadać na zapytania.
+    W ten sposób kolonizator tworzy blokadę informacyjną, ukrywa skalę zbrodni i pozbawia rdzenny naród międzynarodowej ochrony.
   uk: |-
     Агресори можуть видворяти із захопленої землі незалежних міжнародних спостерігачів, правозахисників, дипломатів іноземних держав і журналістів або не допускати їх туди та до людей у своїй владі: закривати місії, відмовляти у в'їзді, не відповідати на запити.
     Так колонізатор створює інформаційну блокаду, приховує масштаби злочинів і позбавляє корінний народ міжнародного захисту.

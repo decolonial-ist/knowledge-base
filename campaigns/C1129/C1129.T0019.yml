@@ -1,33 +1,25 @@
 type: procedure
 id: C1129.T0019
 campaign:
-  C1129:
-    en: Suppression of the Uprising, Military Intervention, and Forced Formalization of Subjecthood (1722)
-    uk: Придушення повстання, воєнна інтервенція та примусове оформлення підданства (1722)
-    ru: Подавление восстания, военная интервенция и принудительное оформление подданства (1722)
+  C1129: Suppression of the Uprising, Military Intervention, and Forced Formalization of Subjecthood (1722)
 created: 2026-06-18
 modified: 2026-06-18
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Pravidelná armáda Ruského impéria nasadila ozbrojené kontingenty, aby potlačila odpor v regionu: historik Š. B. Achmadov zaznamenává, že „23. července 1722 se carský oddíl v čele s generálem Veteranim... přiblížil k vesnici Enderi“(Citation: 66).'
   en: |-
     The Regular Army of the Russian Empire deployed armed contingents to suppress resistance in the region: historian Sh.
     B. Akhmadov records that "on July 23, 1722, a tsarist detachment headed by General Veterani... approached the village of Enderi"(Citation: 66).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego wprowadziła zbrojne kontyngenty, by stłumić opór w regionie: historyk Sz.
+    B. Achmadow odnotowuje, że „23 lipca 1722 r. carski oddział pod dowództwem generała Veteraniego... zbliżył się do wsi Enderi”(Citation: 66).
   uk: 'Регулярна армія Російської імперії ввела збройні контингенти для придушення опору в регіоні: історик Ш. Б. Ахмадов фіксує, що «23 липня 1722 р. царський загін на чолі з генералом Ветерані... наблизився до с. Ендері»(Citation: 66).'
   ru: 'Регулярная армия Российской империи ввела вооруженные контингенты для подавления сопротивления в регионе: историк Ш. Б. Ахмадов фиксирует, что «23 июля 1722 г. царский отряд во главе с генералом Ветерани... приблизился к с. Эндери»(Citation: 66).'

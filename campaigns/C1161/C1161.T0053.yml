@@ -1,36 +1,34 @@
 type: procedure
 id: C1161.T0053
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-07-21
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: nokhchi
+  T0053: Abduction of People
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Během Fezeho jarního tažení Čečenskem (únor-duben 1837) odvedla vojska do zajetí desítky obyvatel, většinou neozbrojených.
+    Souhrn v Rozenově hlášení ministru války Černyšovovi ze 4. března 1837: ve dnech 12.-22. února „bylo našimi vojsky zajato 52 duší obyvatel, kteří se dobrovolně nepodrobili, z toho 8 ozbrojených mužů“(Citation: 105) - tedy 44 z 52 zajatých nemělo zbraň.
+    Hlášení z 23. února o spálení Seid-jurtu a Avturu: zajati byli „jeden Čečenec a tři ženy, kteří nestačili utéct do lesa“(Citation: 105).
+    V noci na 22. března u Gurdali podle hlášení z 12. dubna podplukovník Pantělejev „zajal 9 nepokorných Čečenců“; při dubnovém nájezdu na gertlinskou vesnici „bylo zajato dalších 18 duší patřících k rodinám lupičů“(Citation: 105).
   en: |-
     Over Feze's spring tour across Chechnya (February-April 1837), the troops led away dozens of inhabitants into captivity, most of them unarmed.
     The summary in Rozen's report to Minister of War Chernyshev of 4 March 1837: for 12-22 February "52 souls of inhabitants who did not submit voluntarily were taken captive by our troops, including 8 armed men"(Citation: 105) - that is, 44 of the 52 captives bore no arms.
     The report of 23 February on the burning of Seid-yurt and Avtur: "one Chechen and three women who had not managed to get away into the forest" were taken(Citation: 105).
     On the night of 22 March at Gurdali, according to the report of 12 April, Lieutenant Colonel Panteleyev "took captive 9 unsubmissive Chechens"; in the April raid on the Gertli settlement "18 more souls belonging to the families of the brigands were seized"(Citation: 105).
+  pl: |-
+    Podczas wiosennego objazdu Fezego po Czeczenii (luty-kwiecień 1837) wojska uprowadziły do niewoli dziesiątki mieszkańców, w większości - nieuzbrojonych.
+    Zestawienie z raportu Rozena dla ministra wojny Czernyszowa z 4 marca 1837: w dniach 12-22 lutego „wojska nasze zagarnęły w niewolę 52 dusze spośród mieszkańców, którzy nie poddali się dobrowolnie, w tym 8 ludzi uzbrojonych”(Citation: 105) - czyli 44 z 52 jeńców nie miało broni.
+    Raport z 23 lutego o spaleniu Seid-jurtu i Awturu: wzięto „jednego Czeczena i trzy kobiety, którzy nie zdążyli ujść do lasu”(Citation: 105).
+    W nocy z 21 na 22 marca pod Gurdali, według raportu z 12 kwietnia, podpułkownik Pantielejew „zagarnął w niewolę 9 niepokornych Czeczenów”; w kwietniowym rajdzie na wieś gertlińską „zagarnięto jeszcze 18 dusz należących do rodzin rabusiów”(Citation: 105).
   uk: |-
     За весняний тур Фезе по Чечні (лютий-квітень 1837) війська увели в полон десятки жителів, більшість - беззбройних.
     Зведення рапорту Розена військовому міністру Чернишову від 4 березня 1837: за 12-22 лютого «захоплено військами нашими в полон 52 душі жителів, що не підкорилися добровільно, у тому числі 8 чол. озброєних»(Citation: 105) - тобто 44 з 52 полонених зброї не мали.

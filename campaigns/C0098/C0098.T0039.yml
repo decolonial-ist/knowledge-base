@@ -1,34 +1,28 @@
 type: procedure
 id: C0098.T0039
 campaign:
-  C0098:
-    en: Diplomatic Attack Against NATO Enlargement (2008)
-    uk: Дипломатична атака проти розширення НАТО (2008)
-    ru: Дипломатическая атака против расширения НАТО (2008)
+  C0098: Diplomatic Attack Against NATO Enlargement (2008)
 created: 2026-04-27
 modified: 2026-09-18
 version: '1.0'
 technique:
-  T0039:
-    en: Collusion with a Third Party Behind the People's Back
-    uk: Змова з третьою стороною за спиною народу
-    ru: Сговор с третьей стороной за спиной народа
-people: ukrainians
+  T0039: Collusion with a Third Party Behind the People's Back
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Pokus dohodnout se s lídrem USA za zády Kyjeva a pod hrozbou rozčlenění Ukrajiny zablokovat její euroatlantickou integraci: vstup Ukrajiny do NATO vytvoří „pole konfliktu pro vás i pro nás, dlouhodobou konfrontaci“, a Moskva, opírající se o protinatovské síly, „bude pracovat na tom, aby NATO připravila o možnost rozšiřování. Rusko tam bude neustále vytvářet problémy“(Citation: 220).
+    Podle převyprávění zdroje „Kommersantu“ přímo ze summitu: „Ty přece chápeš, Georgi, že Ukrajina — to není ani stát! Co je to Ukrajina? Část jejích území — to je východní Evropa, a část, a to značná, je darem od nás!“ - s průhlednou narážkou, „že Rusko může začít s odtržením Krymu a východní Ukrajiny“(Citation: 318).
   en: |-
     An attempt to strike a deal with the US leader over Kyiv's head in order to block Ukraine's Euro-Atlantic integration under the threat of its dismemberment: Ukraine's accession to NATO would create "a field of conflict for you and us, long-term confrontation," while Moscow, relying on anti-NATO forces, "would be working on stripping NATO of the possibility of enlarging. Russia would be creating problems there all the time"(Citation: 220).
     As retold by Kommersant's source from the summit itself: "You understand, George, that Ukraine is not even a state! What is Ukraine? Part of its territory is Eastern Europe, and part - a considerable part - was gifted by us!" - with a transparent hint "that Russia could begin the severance of Crimea and Eastern Ukraine"(Citation: 318).
+  pl: |-
+    Próba dogadania się z przywódcą USA ponad głową Kijowa, żeby zablokować euroatlantycką integrację Ukrainy pod groźbą jej rozczłonkowania: wstąpienie Ukrainy do NATO stworzy „pole konfliktu dla was i dla nas, długotrwałą konfrontację”, a Moskwa, opierając się na siłach antynatowskich, „będzie pracować nad tym, by pozbawić NATO możliwości rozszerzania się. Rosja będzie tam stale stwarzać problemy”(Citation: 220).
+    Według relacji źródła „Kommiersanta” z samego szczytu: „Rozumiesz przecież, George, że Ukraina — to nawet nie państwo! Czym jest Ukraina? Część jej terytoriów — to Europa Wschodnia, a część, i to znaczna, została podarowana przez nas!” - z przejrzystą aluzją, „że Rosja może zacząć odrywanie Krymu i Wschodniej Ukrainy”(Citation: 318).
   uk: |-
     Спроба домовитися з лідером США в обхід Києва, щоб заблокувати євроатлантичну інтеграцію України під загрозою її розчленування: вступ України до НАТО створить «поле конфлікту для вас і нас, довгострокову конфронтацію», а Москва, спираючись на антинатовські сили, «працюватиме над тим, щоб позбавити НАТО можливості розширюватися. Росія постійно створюватиме там проблеми»(Citation: 220).
     За переказом джерела «Коммерсанта» із самого саміту: «Ти ж розумієш, Джордже, що Україна - це навіть не держава! Що таке Україна? Частина її територій - це Східна Європа, а частина, і значна, подарована нами!» - із прозорим натяком, «що Росія може почати відторгнення Криму і Східної України»(Citation: 318).

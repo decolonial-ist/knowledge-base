@@ -1,36 +1,34 @@
 type: procedure
 id: C1022.T0006
 campaign:
-  C1022:
-    en: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
-    uk: 'Мухаджирство: виселення чеченців до Османської імперії, заборона повернення та заміщення населення (1858-1872)'
-    ru: 'Мухаджирство: выселение чеченцев в Османскую империю, запрет возвращения и замещение населения (1858-1872)'
+  C1022: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0006:
-    en: Dehumanization
-    uk: Дегуманізація
-    ru: Дегуманизация
-people: nokhchi
+  T0006: Dehumanization
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Místodržitel na Kavkaze a vrchní velitel Kavkazské armády Barjatinskij - o Čečencích, kteří chtěli odejít: „...není to vlastně nic špatného, že odejde všechna ta sebranka, která je nám jen na obtíž. Nezastavujte je, ať jdou do Mekky nebo kam chtějí. A já už se postarám, abych tu věc panovníkovi předložil v pravém světle...“ - císaři věc předložili jako „dobrovolný pohyb samotných Čečenců“(Citation: 125).
+    Náčelník Kubáňské oblasti generál Jevdokimov, který prováděl vysídlení horalů Západního Kavkazu, zformuloval zásadu: „První filantropie – vlastním; horalům se pak cítím oprávněn poskytnout jen to, co na ně zbude po uspokojení posledního z ruských zájmů“(Citation: 125).
+    Optiku, v níž se taková rozhodnutí přijímala, formulovala i imperiální věda: Berže, který 22 let vedl Kavkazskou archeografickou komisi a sestavil prvních deset svazků „Akt“(Citation: 108), zdůvodňoval nedůvěru k horalům jejich přirozeností: „Osmisettisícové horské obyvatelstvo Těrské a Dagestánské oblasti tu tvoří téměř souvislou masu... Prodchnuta muslimským fanatismem, rozpáleným dlouhou válkou, nás dál nenávidí jako ještě nedávné zapřisáhlé nepřátele, jako nevěřící, a bude si ten cit uchovávat tak dlouho, dokud v jejích očích zůstaneme ďaury“(Citation: 255).
+    Není to rozkaz, ale hlas doby - jazyk, v němž vysídlení vypadalo přirozeně.
   en: |-
     The Viceroy of the Caucasus and commander-in-chief of the Caucasus Army Baryatinsky - on the Chechens who wished to leave: "...it is perhaps no bad thing that all this rabble, which is only a burden to us, will leave. Do not stop them, let them go to Mecca or wherever they wish. And I will take care to present this matter to the Sovereign in the proper light..." - to the emperor the matter was presented as "a voluntary movement of the Chechens themselves"(Citation: 125).
     The head of the Kuban oblast, General Yevdokimov, who carried out the expulsion of the highlanders of the Western Caucasus, formulated the principle: "Philanthropy first of all to our own; as for the highlanders, I consider myself entitled to grant them only what remains for their share after the last of Russian interests has been satisfied"(Citation: 125).
     The optic in which such decisions were taken was also articulated by imperial scholarship: Berzhe, who headed the Caucasus Archaeographic Commission for 22 years and compiled the first ten volumes of the "Acts"(Citation: 108), grounded distrust of the highlanders in their nature: "The eight-hundred-thousand-strong highland population of the Terek and Dagestan oblasts forms here an almost solid mass... Permeated by Muslim fanaticism, inflamed by the long war, it continues to hate us as still-recent sworn enemies, as infidels, and will preserve this feeling as long as we remain giaours in its eyes"(Citation: 255).
     This is not an order but the voice of the epoch - the language in which the expulsion looked natural.
+  pl: |-
+    Namiestnik Kaukazu i głównodowodzący Armią Kaukaską Bariatinski - o Czeczenach, którzy chcieli odejść: „...to chyba nawet nieźle, że odejdzie cała ta hołota, która jest nam tylko ciężarem. Nie zatrzymujcie, niech idą do Mekki albo dokąd chcą. A ja już się postaram przedstawić Monarsze tę sprawę we właściwym świetle...” - cesarzowi sprawę przedstawiono jako „dobrowolny ruch samych Czeczenów”(Citation: 125).
+    Naczelnik obwodu kubańskiego generał Jewdokimow, który prowadził wysiedlanie górali z Kaukazu Zachodniego, sformułował zasadę: „Filantropia najpierw – dla swoich; góralom zaś uważam się za uprawnionego dać tylko to, co im przypadnie po zaspokojeniu ostatniego z rosyjskich interesów”(Citation: 125).
+    Optykę, w której zapadały takie decyzje, formułowała też imperialna nauka: Bierże, który przez 22 lata kierował Kaukaską Komisją Archeograficzną i opracował pierwsze dziesięć tomów „Aktów”(Citation: 108), uzasadniał nieufność wobec górali ich naturą: „Osiemsettysięczna ludność góralska obwodów terskiego i dagestańskiego tworzy tu niemal zwartą masę... Przeniknięta muzułmańskim fanatyzmem, który rozpaliła długa wojna, wciąż nienawidzi nas jako niedawnych jeszcze zaprzysięgłych wrogów, jako niewiernych, i zachowa to uczucie dopóty, dopóki pozostaniemy w jej oczach giaurami”(Citation: 255).
+    To nie rozkaz, lecz głos epoki - język, w którym wysiedlenie wyglądało naturalnie.
   uk: |-
     Намісник на Кавказі й головнокомандувач Кавказької армії Барятинський - про чеченців, що бажали піти: «...це, мабуть, і непогано, що піде вся ця сволота, яка нам лише тягарем. Не зупиняйте, нехай ідуть до Мекки чи куди хочуть. А вже я постараюся подати Государеві цю справу в належному вигляді...» - імператорові справу подали як «добровільний рух самих чеченців»(Citation: 125).
     Начальник Кубанської області генерал Євдокимов, що проводив виселення горців Західного Кавказу, сформулював принцип: «Перша філантропія – своїм; горцям же я вважаю себе вправі надати лише те, що залишиться на їхню долю після задоволення останнього з російських інтересів»(Citation: 125).

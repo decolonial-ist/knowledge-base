@@ -3,15 +3,24 @@ id: C0103
 created: 2026-04-27
 modified: 2026-08-17
 version: '1.3'
-people: ukrainians
+people: Ukrainians
 first_seen: 2022-02-24
 last_seen: 2026-05-13
 contributors: []
-name:
-  en: Full-Scale Invasion (from February 24, 2022)
-  uk: Повномасштабне вторгнення (з 24 лютого 2022)
-  ru: Полномасштабное вторжение (с 24 февраля 2022)
+name: Full-Scale Invasion (from February 24, 2022)
 description:
+  cs: |-
+    24. února 2022 zahájila Ruská federace invazi do Ukrajiny v plném rozsahu, silami pravidelné armády z několika směrů najednou - ze severu přes Bělorusko na Kyjev, z východu a z jihu z Krymu - a rozpoutala největší válku v Evropě od druhé světové.
+
+    Komise OSN zaznamenala začátek takto: „téhož dne ruská vojska překročila hranici do Ukrajiny na různých místech, mimo jiné přes Bělorusko, a zahájila útoky ze země, ze vzduchu a z moře“(Citation: 221).
+    Komise kvalifikuje zjištěné takto: porušení „představují válečné zločiny a zahrnují úmyslné zabíjení, útoky na civilisty, nezákonné věznění, mučení, znásilnění a nucené přesuny a deportace dětí“(Citation: 221).
+    O povaze úderů komise píše: byly vedeny „se zjevnou lhostejností k újmě a utrpení civilistů“(Citation: 221).
+    Mise OBSE formuluje závěr takto: ve vedení bojů ruskými silami jsou vidět „jasné vzorce porušování mezinárodního humanitárního práva“; a mise dodává: kdyby dodržovaly „své závazky podle mezinárodního humanitárního práva, pokud jde o rozlišování, přiměřenost a preventivní opatření při útoku“, počet civilních obětí by byl „mnohem nižší“(Citation: 327).
+    Kampaň provází ničení celých měst (urbicida), ekocida a systematická politika asimilace na okupovaných územích(Citation: 2).
+    Ke květnu 2026 zůstává pod okupací asi 20 % území Ukrajiny(Citation: 473).
+
+    Toto je hlavní kampaň války.
+    Jednotlivá obléhání, okupační režimy, případy masového vraždění a průřezové politiky jsou vyčleněny do samostatných kampaní - od blokády Mariupolu a masakru v Buči po deportace dětí, systém filtrace a válku proti energetické soustavě.
   en: |-
     On 24 February 2022, the Russian Federation launched a full-scale invasion of Ukraine with its regular army from several directions at once - from the north through Belarus towards Kyiv, from the east, and from the south out of Crimea - unleashing the largest war in Europe since the Second World War.
     The aim of the campaign is the complete destruction of Ukrainian statehood and the erasure of Ukrainian identity.
@@ -25,6 +34,18 @@ description:
 
     This is the head campaign of the war.
     Individual sieges, occupation regimes, episodes of mass killing, and cross-cutting policies are carried in campaigns of their own - from the siege of Mariupol and the Bucha massacre to the deportation of children, the filtration system, and the war on the power grid.
+  pl: |-
+    24 lutego 2022 roku Federacja Rosyjska rozpoczęła pełnoskalową inwazję na Ukrainę siłami armii regularnej z kilku kierunków naraz - z północy przez Białoruś na Kijów, ze wschodu i z południa z Krymu - i rozpętała największą wojnę w Europie od czasów II wojny światowej.
+
+    Komisja ONZ opisała początek tak: „tego samego dnia rosyjskie wojska przekroczyły granicę Ukrainy w różnych punktach, w tym przez Białoruś, i rozpoczęły ataki z lądu, powietrza i morza”(Citation: 221).
+    To, co ustaliła, komisja kwalifikuje tak: naruszenia „stanowią zbrodnie wojenne i obejmują umyślne zabójstwa, ataki na osoby cywilne, bezprawne pozbawienie wolności, tortury, gwałty oraz przymusowe przemieszczanie i deportację dzieci”(Citation: 221).
+    O charakterze uderzeń komisja pisze: przeprowadzano je „z wyraźnym lekceważeniem szkód i cierpień ludności cywilnej”(Citation: 221).
+    Misja OBWE formułuje wniosek tak: w prowadzeniu działań bojowych przez siły rosyjskie widać „wyraźne wzorce naruszeń międzynarodowego prawa humanitarnego”; i misja dodaje: gdyby przestrzegały one „swoich zobowiązań wynikających z międzynarodowego prawa humanitarnego w zakresie rozróżniania, proporcjonalności i środków ostrożności podczas ataku”, liczba ofiar wśród cywilów byłaby „znacznie niższa”(Citation: 327).
+    Kampanii towarzyszą niszczenie całych miast (urbicyd), ekocyd i systemowa polityka asymilacji na okupowanych terytoriach(Citation: 2).
+    Według stanu na maj 2026 roku pod okupacją pozostaje około 20% terytorium Ukrainy(Citation: 473).
+
+    To główna kampania tej wojny.
+    Poszczególne oblężenia, reżimy okupacyjne, epizody masowych zabójstw i polityki obejmujące całą wojnę wydzielono w osobne kampanie - od blokady Mariupola i rzezi w Buczy po deportację dzieci, system filtracji i wojnę przeciwko systemowi energetycznemu.
   uk: |-
     24 лютого 2022 року Російська Федерація розпочала повномасштабне вторгнення в Україну силами регулярної армії одразу з кількох напрямків - з півночі через Білорусь на Київ, зі сходу та з півдня з Криму, - розв'язавши найбільшу війну в Європі з часів Другої світової.
     Мета кампанії - повне знищення української державності та стирання української ідентичності.

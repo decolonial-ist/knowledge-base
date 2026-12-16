@@ -3,19 +3,24 @@ id: C0071
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
-people: ukrainians
+people: Ukrainians
 first_seen: 1917-11-01
 last_seen: 1917-12-31
 contributors: []
-name:
-  en: Failure of the Political Seizure of the UNR in Kyiv (November – December 1917)
-  uk: Провал політичного захоплення УНР у Києві (листопад – грудень 1917)
-  ru: Провал политического захвата УНР в Киеве (ноябрь – декабрь 1917)
+name: Failure of the Political Seizure of the UNR in Kyiv (November – December 1917)
 description:
+  cs: |-
+    První pokus sovětského Ruska (Ruské sovětské republiky) zlikvidovat nezávislost Ukrajiny uchvácením moci na Všeukrajinském sjezdu sovětů.
+    Bolševická vláda (Rada lidových komisařů) plánovala nasadit na sjezd své delegáty, uměle vytvořit většinu a legálně odhlasovat předání moci sovětům pod její kontrolou.
+    Ukrajinské vedení hrozbu rozpoznalo a zmobilizovalo své stoupence: delegáty agresora nechalo v naprosté menšině a uchvácení moci zmařilo(Citation: 22)(Citation: 25).
   en: |-
     The first attempt by Soviet Russia (the Russian Soviet Republic) to liquidate Ukraine's independence by hijacking power at the All-Ukrainian Congress of Soviets.
     The Bolshevik government (the Sovnarkom) planned to plant its delegates, artificially create a majority, and legally vote to transfer power to the Soviets under its control.
     The Ukrainian leadership recognized the threat and mobilized its supporters, leaving the aggressor's delegates in an absolute minority and thwarting the takeover(Citation: 22)(Citation: 25).
+  pl: |-
+    Pierwsza próba Rosji Sowieckiej (Rosyjskiej Republiki Sowieckiej), by zlikwidować niepodległość Ukrainy przez przechwycenie władzy na Wszechukraińskim Zjeździe Rad.
+    Rząd bolszewicki (Rada Komisarzy Ludowych) planował wprowadzić swoich delegatów, sztucznie stworzyć większość i legalnie przegłosować przekazanie władzy w ręce podporządkowanych sobie rad.
+    Ukraińskie kierownictwo rozpoznało zagrożenie i zmobilizowało swoich zwolenników, zostawiło delegatów agresora w absolutnej mniejszości i udaremniło zagarnięcie władzy(Citation: 22)(Citation: 25).
   uk: |-
     Перша спроба Радянської Росії (Російської Радянської Республіки) ліквідувати незалежність України шляхом перехоплення влади на Всеукраїнському з'їзді рад.
     Більшовицький уряд (РНК) планував впровадити своїх делегатів, штучно створити більшість і легально проголосувати за передання влади підконтрольним радам.

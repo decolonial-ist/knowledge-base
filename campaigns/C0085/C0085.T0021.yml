@@ -1,31 +1,21 @@
 type: procedure
 id: C0085.T0021
 campaign:
-  C0085:
-    en: Postwar Ideological Terror ("Zhdanovshchina") (1946–1953)
-    uk: Повоєнний ідеологічний терор («Жданівщина») (1946–1953)
-    ru: Послевоенный идеологический террор («Ждановщина») (1946–1953)
+  C0085: Postwar Ideological Terror ("Zhdanovshchina") (1946–1953)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: ukrainians
+  T0021: Neutralization of the Opposition
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: 'Vykonstruované represe proti osobnostem ukrajinské a židovské inteligence: v případu Židovského antifašistického výboru „18. července 1952 vyneslo Vojenské kolegium Nejvyššího soudu SSSR rozsudek smrti nad 13 osobami, mezi nimi nad 5 rodáky z Ukrajiny, známými židovskými spisovateli a básníky D. Bergelsonem, D. Hofštejnem, L. Kvitkem, P. Markišem, I. Feferem. 12. srpna 1952 byli všichni popraveni“(Citation: 189).'
   en: 'Fabricated repressions against figures of the Ukrainian and Jewish intelligentsia: in the case of the Jewish Anti-Fascist Committee, "on July 18, 1952 the Military Collegium of the USSR Supreme Court passed death sentences on 13 people, including 5 natives of Ukraine, the well-known Jewish writers and poets D. Bergelson, D. Hofshtein, L. Kvitko, P. Markish, I. Fefer. On August 12, 1952 they were all executed"(Citation: 189).'
+  pl: 'Represje na podstawie sfabrykowanych spraw wobec działaczy ukraińskiej i żydowskiej inteligencji: w sprawie Żydowskiego Komitetu Antyfaszystowskiego „18 lipca 1952 Kolegium Wojskowe Sądu Najwyższego ZSRR wydało wyrok śmierci na 13 osób, w tym na 5 osób pochodzących z Ukrainy, znanych żydowskich pisarzy i poetów D. Bergelsona, D. Hofsztejna, L. Kwitkę, P. Markisza, I. Fefera. 12 sierpnia 1952 wszyscy oni zostali straceni”(Citation: 189).'
   uk: 'Сфабриковані репресії проти діячів української та єврейської інтелігенції: у справі Єврейського антифашистського комітету «18 лип. 1952 Військ. колегія Верховного Суду СРСР винесла смертний вирок 13 особам, у т. ч. 5 вихідцям з України, відомим єврейс. письменникам і поетам Д.Бергельсону, Д.Гофштейну, Л.Квітко, П.Маркішу, І.Феферу. 12 серп. 1952 всі вони були страчені»(Citation: 189).'
   ru: 'Сфабрикованные репрессии против деятелей украинской и еврейской интеллигенции: по делу Еврейского антифашистского комитета «18 июля 1952 Военная коллегия Верховного Суда СССР вынесла смертный приговор 13 лицам, в т. ч. 5 выходцам из Украины, известным еврейским писателям и поэтам Д.Бергельсону, Д.Гофштейну, Л.Квитко, П.Маркишу, И.Феферу. 12 августа 1952 все они были казнены»(Citation: 189).'

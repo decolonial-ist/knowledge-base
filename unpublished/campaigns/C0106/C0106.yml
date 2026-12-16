@@ -3,14 +3,11 @@ id: C0106
 created: 2026-08-16
 modified: 2026-09-18
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 2022-03-05
 last_seen: 2022-03-28
 contributors: []
-name:
-  en: 'Irpin: Shooting the Evacuation (2022)'
-  uk: 'Ірпінь: розстріл евакуації (2022)'
-  ru: 'Ирпень: расстрел эвакуации (2022)'
+name: 'Irpin: Shooting the Evacuation (2022)'
 description:
   en: ''
   uk: ''

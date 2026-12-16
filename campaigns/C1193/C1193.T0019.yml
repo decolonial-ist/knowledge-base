@@ -1,31 +1,102 @@
 type: procedure
 id: C1193.T0019
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-31
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti zabírali města a vesnice Ičkerie.
+
+    26. listopadu 1994 obránci Grozného, hlavního města Ičkerie, porazili ruské tankisty, kteří útočili na město pod vývěsním štítem loutkové opozice (více: „Organizování převratu“)(Citation: 1156).
+    Do 29. listopadu ruská armáda shromáždila k napadení Ičkerie asi 140 bojových letadel.
+    29. listopadu ruští letci na šesti letounech Su-27 a čtyřech vrtulnících zaútočili na prezidentský palác v Grozném(Citation: 1060).
+    1. prosince posádky ruských bitevních letounů Su-25 zničily na letištích Ičkerie celé její letectvo(Citation: 718).
+    9. prosince ruský prezident Jelcin dekretem č. 2166 nařídil vládě použít proti Ozbrojeným silám Ičkerie všechny prostředky ruského státu, včetně armády(Citation: 650).
+
+    Den před jednáním Ruska a Ičkerie, stanoveným na 12. prosince, zahájily ruská armáda a vnitřní vojska ministerstva vnitra (předchůdci dnešní Rosgvardie) ofenzivu ve třech kolonách ze sousedních republik ovládaných Ruskem (více: „Vyjednávání jako zástěrka útoku“)(Citation: 27).
+    Zdroje se rozcházejí: jedny uvádějí v těchto kolonách 14 972 lidí, jiné - téměř 24 tisíc(Citation: 2380)(Citation: 2381).
+    Ruské ministerstvo obrany odhadovalo Ozbrojené síly Ičkerie na 11-12 tisíc bojovníků, ruské ministerstvo vnitra - až na 15 tisíc, a oba úřady napočítaly ještě 30-40 tisíc čečenských dobrovolníků(Citation: 2382).
+    Severní kolona postupovala z Mozdoku a západní - z Vladikavkazu přes Ingušsko.
+    Východní kolona vyrazila od Kizljaru, města v Dagestánu(Citation: 27)(Citation: 651).
+    11. prosince neozbrojení Čečenci z Chasavjurtského okresu Dagestánu obklíčili obrněné transportéry východní kolony a okupační vojska nepustili dál(Citation: 921)(Citation: 27).
+    12. prosince se u vesnice Novyj Šaroj na západě Ičkerie tisíce Čečenců postavily na silnici před západní kolonu a na týden ji zdržely u hranice s Ingušskem(Citation: 27)(Citation: 26).
+    Téhož dne armáda Ičkerie zastavila severní kolonu u osady Dolinskij, asi deset kilometrů severozápadně od Grozného(Citation: 27).
+
+    Před útokem ruská vojska obkličovala města a vesnice a ostřelovala je dělostřelectvem a ruské letectvo je bombardovalo (více: „Nerozlišující útoky“)(Citation: 27).
+    Okupanti požadovali od Čečenců v obklíčených vesnicích, aby vyhnali obránce a odevzdali zbraně (více: „Kolektivní tresty“)(Citation: 27).
+    V zabraných městech ruská vojska rozmisťovala komandatury a posádky.
+    V Grozném Rusko dosadilo sobě podřízenou „Vládu národního obrození“ (více: „Loutková vláda“)(Citation: 27)(Citation: 1127).
+
+    Od 18. prosince 1994 ruské letectvo bombardovalo obytné čtvrti Grozného.
+    19. prosince jednotky ruské výsadkové divize z Pskova pod velením generála Babičeva došly k západním okrajům města(Citation: 27).
+    31. prosince ruská armáda zaútočila na Groznyj ze čtyř stran.
+    Obránci města rozdrtili kolony okupantů a zajali více než sto ruských vojáků.
+    Ochránci lidských práv z Memorialu píší o vojscích generála Pulikovského, která postupovala od severozápadu: „131. (majkopská) samostatná motostřelecká brigáda a 81. (samarský) motostřelecký pluk byly prakticky úplně rozdrceny“(Citation: 27).
+
+    7.-9. ledna 1995 okupanti znovu zaútočili na Groznyj, ze severu a ze západu.
+    Zelimchan Jandarbijev, viceprezident Ičkerie, který spolu s Aslanem Maschadovem řídil obranu prezidentského paláce, psal ve vzpomínkách o večeru 18. ledna: „Řešili jsme jedinou otázku: zůstat a zemřít, což se rovnalo zániku Hlavního štábu, nebo opustit Prezidentský palác a na druhém břehu Sunži [řeky v centru Grozného] rozvinout nový štáb“(Citation: 713).
+    V noci na 19. ledna ruští letci shodili na palác bomby, které prorážejí beton, a obránci byli nuceni odejít.
+    19. ledna se ruští vojáci zmocnili trosek paláce.
+    Okupanti útočili na ostatní čtvrti Grozného ještě půldruhého měsíce.
+    Do začátku února 1995 Rusko zvýšilo počet svých vojsk v Ičkerii na 70 tisíc lidí(Citation: 2382).
+    Nejdéle obránci bojovali v Černorečje na jihu města a 6. března 1995 vnitřní vojska ruského ministerstva vnitra tuto čtvrť zabrala(Citation: 27).
+
+    23. března 1995 se okupanti zmocnili Argunu, města východně od Grozného(Citation: 27).
+    24. března ruská vojska vpadla do Ačchoj-Martanu, okresního střediska na západě Ičkerie, ale bojovníci armády Ičkerie vesnici protiútokem osvobodili(Citation: 1127).
+    28. a 29. března ruská armáda obklíčila Gudermes, druhé největší město Ičkerie, a Šali, město jihovýchodně od Grozného.
+    Ruští velitelé požadovali od obyvatel měst, aby přemluvili obránce k odchodu, a 30.-31. března, když byli bojovníci armády Ičkerie nuceni obě města opustit, se jich okupanti zmocnili bez boje(Citation: 27).
+    12. května ruská armáda zahájila ofenzivu do hor na jihu Ičkerie.
+    3. června se okupanti zmocnili Vedena, okresního střediska jihovýchodně od Grozného, a 12. června - Šatoje jižně od hlavního města a Nožaj-Jurtu na jihovýchodě(Citation: 1127)(Citation: 27).
+    18. června 1995 se předseda ruské vlády Černomyrdin dohodl na zastavení bojů se Šamilem Basajevem, velitelem bojovníků Ozbrojených sil Ičkerie, kteří vzali rukojmí v Buďonnovsku, Ruskem ovládaném městě severozápadně od republiky.
+    Toho večera okupační vojska zastavila ofenzivu (více: „Fiktivní smlouvy“)(Citation: 27).
+    Na konci července byly pod okupací ruské armády Groznyj, Argun, Gudermes, Šali a horská okresní střediska a ve většině vesnic ruská vojska nebyla(Citation: 27)(Citation: 1127).
+    14. prosince 1995 Ozbrojené síly Ičkerie osvobodily Gudermes, aby zmařily „hlasování“ o hlavě loutkové vlády.
+    19.-20. prosince, po šesti dnech ostřelování a bombardování obytných čtvrtí, se okupanti města znovu zmocnili(Citation: 27)(Citation: 656).
+
+    17.-20. února 1996 ruská armáda ostřelovala a útokem zabrala Novogrozněnskij, osadu východně od Gudermesu(Citation: 27).
+    3. března ruská vojska vpadla do Sernovodsku, vesnice na západě Ičkerie, v den, na který jejich velitelé stanovili podpis míru s představiteli vesnice, a obránci útočníky vyhnali.
+    Do 9. března, po šesti dnech ostřelování, byli obránci Sernovodsku nuceni odejít a okupanti se vesnice zmocnili(Citation: 27).
+    6. března Ozbrojené síly Ičkerie pod velením Ruslana Gelajeva zaútočily na okupanty v Grozném a osvobodily většinu města.
+    Armáda Ičkerie se nepokoušela město udržet a 8. března z něj odešla(Citation: 27)(Citation: 1127).
+    V noci na 14. března ruská vojska obklíčila Samašky, vesnici na západě Ičkerie, a 15. března zahájila útok s tanky, dělostřelectvem, vrtulníky a letadly.
+    19. března bojovníci armády Ičkerie pod velením Chizira Chačukajeva spotřebovali munici a byli nuceni odejít(Citation: 27).
+    4. dubna, po šesti dnech bombardování, ruští vojáci vpadli do Gojskoje, vesnice jihozápadně od Grozného, ale obránci pod velením Achmeda Zakajeva útok odrazili.
+    7. května se okupanti pod velením generála Šamanova zmocnili Gojskoje(Citation: 27).
+    24. května, po třech měsících útoků, ostřelování a bombardování, se ruská armáda zmocnila Bamutu, vesnice na západě Ičkerie u hranice s Ruskem ovládaným Ingušskem, a obránci pod velením Ruslana Chajchorojeva vyšli z obklíčení(Citation: 27).
+
+    9. července 1996, šest dní po volbách ruského prezidenta, okupanti porušili ujednání o zastavení palby podepsané s Ičkerií 27. května a zahájili novou ofenzivu (více: „Falešné příměří“)(Citation: 27).
+    Téhož dne ruské jednotky pod velením generála Tichomirova, velitele okupačních vojsk, obklíčily a ostřelovaly Gechi, vesnici jihozápadně od Grozného, kde byl rozmístěn oddíl Ozbrojených sil Ičkerie.
+    Do 12. července okupanti zabili velitele oddílu Doku Machajeva a zničili více než třetinu vesnice(Citation: 1364).
+    15. července se okupanti zmocnili Machket, horské vesnice Vedenského okresu na jihovýchodě Ičkerie, kterou obklíčili o pět dní dříve(Citation: 27)(Citation: 1127).
+
+    Ruští ochránci lidských práv z Memorialu píší, že proti Ičkerii bojovala ruská armáda s letectvem, těžkým dělostřelectvem a tanky, ačkoli prezident a vláda Ruska vydávali válku za policejní odzbrojení(Citation: 27).
+    19. ledna 1995 Evropský parlament v rezoluci odsoudil nasazení armády Ruskem proti Ičkerii(Citation: 735).
+    Parlamentní shromáždění Organizace pro bezpečnost a spolupráci v Evropě v deklaraci z 8. července 1995 odsoudilo válku Ruska v Ičkerii jako hrubé porušení mezinárodního práva(Citation: 1149).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů.
+    Za tři dny bojů armáda Ičkerie dobyla zpět centrum a asi 80 procent města(Citation: 1127).
+    Obránci donutili Rusko zasednout k jednacímu stolu.
+    22. srpna 1996 ve vesnici Novyje Atagi na jihu republiky Rusko a Ičkerie podepsaly dohodu o stažení ruských vojsk z Grozného a o společné kontrole nad některými čtvrtěmi města(Citation: 27)(Citation: 1272).
+    31. srpna 1996 generál Lebeď, tajemník Bezpečnostní rady Ruska, a Aslan Maschadov, náčelník Hlavního štábu Ozbrojených sil Ičkerie, podepsali v Chasavjurtu, městě v Ruskem ovládaném Dagestánu, společné prohlášení.
+    Rusko v něm uznalo, že je nepřípustné řešit sporné otázky silou nebo hrozbou síly (více: „Fiktivní smlouvy“)(Citation: 661).
+
+    Do 31. srpna 1996 okupační vojska odešla z Grozného na své hlavní základny v Chankale na východním okraji města a na letišti „Severnyj“ severně od něj.
+    Ve městě zůstali ruští milicionáři a vojáci vnitřních vojsk ministerstva vnitra.
+    Rusko stáhlo vojska z Vedena, Šatoje, Nožaj-Jurtu a Kurčaloje, vesnic na jihu a východě Ičkerie.
+    Ruské jednotky ještě stály v Šali, u Bamutu a v Naurském a Šelkovském okrese na severu Ičkerie(Citation: 1127).
+    V těchto dvou okresech za řekou Těrek se za celou válku nebojovalo.
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers captured the towns and villages of Ichkeria.
@@ -109,6 +180,89 @@ description:
     Russian units still stood in Shali, near Bamut and in the Naur and Shelkovskaya districts in the north of Ichkeria(Citation: 1127).
     In these two districts beyond the Terek river there was no fighting during the whole war.
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci zagarniali miasta i wsie Iczkerii.
+
+    26 listopada 1994 roku obrońcy Groznego, stolicy Iczkerii, rozbili rosyjskich czołgistów, którzy szturmowali miasto pod szyldem marionetkowej opozycji (więcej: „Organizowanie zamachu stanu”)(Citation: 1156).
+    Do 29 listopada armia rosyjska zgromadziła do napaści na Iczkerię około 140 samolotów bojowych.
+    29 listopada rosyjscy piloci na sześciu samolotach Su-27 i czterech śmigłowcach zaatakowali pałac prezydencki w Groznym(Citation: 1060).
+    1 grudnia załogi rosyjskich samolotów szturmowych Su-25 zniszczyły na lotniskach Iczkerii całe jej lotnictwo(Citation: 718).
+    9 grudnia prezydent Rosji Jelcyn dekretem nr 2166 rozkazał rządowi użyć przeciw Siłom Zbrojnym Iczkerii wszelkich środków państwa rosyjskiego, w tym armii(Citation: 650).
+
+    Dzień przed rokowaniami Rosji i Iczkerii, wyznaczonymi na 12 grudnia, armia rosyjska i wojska wewnętrzne MSW (poprzednicy dzisiejszej Rosgwardii) rozpoczęły ofensywę trzema kolumnami z kontrolowanych przez Rosję sąsiednich republik (więcej: „Negocjacje jako przykrywka ataku”)(Citation: 27).
+    Źródła się różnią: jedne podają, że w tych kolumnach było 14 972 ludzi, inne - że prawie 24 tysiące(Citation: 2380)(Citation: 2381).
+    Ministerstwo obrony Rosji szacowało Siły Zbrojne Iczkerii na 11-12 tysięcy bojowników, MSW Rosji - na co najwyżej 15 tysięcy, a oba resorty doliczały jeszcze 30-40 tysięcy czeczeńskich ochotników(Citation: 2382).
+    Kolumna północna nacierała z Mozdoku, a zachodnia - z Władykaukazu przez Inguszetię.
+    Kolumna wschodnia wyruszyła spod Kizlaru, miasta w Dagestanie(Citation: 27)(Citation: 651).
+    11 grudnia nieuzbrojeni Czeczeni z rejonu chasawjurckiego w Dagestanie otoczyli transportery opancerzone kolumny wschodniej i nie przepuścili wojsk okupacyjnych(Citation: 921)(Citation: 27).
+    12 grudnia koło wsi Nowy Szaroj na zachodzie Iczkerii tysiące Czeczenów stanęły na drodze przed kolumną zachodnią i na tydzień zatrzymały ją przy granicy z Inguszetią(Citation: 27)(Citation: 26).
+    Tego dnia armia Iczkerii zatrzymała kolumnę północną koło osady Dolinski, mniej więcej dziesięć kilometrów na północny zachód od Groznego(Citation: 27).
+
+    Przed szturmem wojska rosyjskie otaczały miasta i wsie, ostrzeliwały je z artylerii, a rosyjskie lotnictwo je bombardowało (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+    Okupanci żądali od Czeczenów w otoczonych wsiach, by wypędzili obrońców i oddali broń (więcej: „Kary zbiorowe”)(Citation: 27).
+    W zagarniętych miastach wojska rosyjskie rozmieszczały komendantury i garnizony.
+    W Groznym Rosja osadziła podporządkowany sobie „Rząd Odrodzenia Narodowego” (więcej: „Rząd marionetkowy”)(Citation: 27)(Citation: 1127).
+
+    Od 18 grudnia 1994 roku rosyjskie lotnictwo bombardowało dzielnice mieszkalne Groznego.
+    19 grudnia oddziały rosyjskiej dywizji powietrznodesantowej z Pskowa pod dowództwem generała Babiczewa dotarły do zachodnich obrzeży miasta(Citation: 27).
+    31 grudnia armia rosyjska szturmowała Grozny z czterech stron.
+    Obrońcy miasta rozgromili kolumny okupantów i wzięli do niewoli ponad stu rosyjskich wojskowych.
+    Obrońcy praw człowieka z „Memoriału” piszą o wojskach generała Pulikowskiego, które nacierały z północnego zachodu: „131 (Majkopska) samodzielna brygada zmechanizowana i 81 (Samarski) pułk zmechanizowany zostały praktycznie całkowicie rozgromione”(Citation: 27).
+
+    7-9 stycznia 1995 roku okupanci znów szturmowali Grozny, z północy i zachodu.
+    Zelimchan Jandarbijew, wiceprezydent Iczkerii, który razem z Asłanem Maschadowem kierował obroną pałacu prezydenckiego, pisał we wspomnieniach o wieczorze 18 stycznia: „Rozstrzygaliśmy jedną kwestię: zostać i umrzeć, co było równoznaczne z zagładą Sztabu Głównego, czy opuścić Pałac Prezydencki i po tamtej stronie Sunży [rzeki w centrum Groznego] rozwinąć nowy sztab”(Citation: 713).
+    W nocy z 18 na 19 stycznia rosyjscy piloci zrzucili na pałac bomby, które przebijają beton, i obrońcy byli zmuszeni odejść.
+    19 stycznia rosyjscy żołnierze zagarnęli ruiny pałacu.
+    Okupanci szturmowali pozostałe dzielnice Groznego jeszcze półtora miesiąca.
+    Do początku lutego 1995 roku Rosja zwiększyła liczebność swoich wojsk w Iczkerii do 70 tysięcy ludzi(Citation: 2382).
+    Najdłużej obrońcy walczyli w Czernorieczu na południu miasta, a 6 marca 1995 roku wojska wewnętrzne MSW Rosji zagarnęły tę dzielnicę(Citation: 27).
+
+    23 marca 1995 roku okupanci zagarnęli Argun, miasto na wschód od Groznego(Citation: 27).
+    24 marca wojska rosyjskie wdarły się do Aczchoj-Martanu, stolicy rejonu na zachodzie Iczkerii, ale bojownicy armii Iczkerii kontratakiem wyzwolili wieś(Citation: 1127).
+    28 i 29 marca armia rosyjska otoczyła Gudermes, drugie co do wielkości miasto Iczkerii, i Szali, miasto na południowy wschód od Groznego.
+    Rosyjscy dowódcy żądali od mieszkańców miast, by namówili obrońców do odejścia, i 30-31 marca, gdy bojownicy armii Iczkerii byli zmuszeni opuścić oba miasta, okupanci zagarnęli je bez walki(Citation: 27).
+    12 maja armia rosyjska rozpoczęła ofensywę w kierunku gór na południu Iczkerii.
+    3 czerwca okupanci zagarnęli Wiedieno, stolicę rejonu na południowy wschód od Groznego, a 12 czerwca - Szatoj na południe od stolicy i Nożaj-Jurt na południowym wschodzie(Citation: 1127)(Citation: 27).
+    18 czerwca 1995 roku premier Rosji Czernomyrdin uzgodnił z Szamilem Basajewem, dowódcą bojowników Sił Zbrojnych Iczkerii, którzy wzięli zakładników w Budionnowsku, kontrolowanym przez Rosję mieście na północny zachód od republiki, że walki zostaną przerwane.
+    Tego wieczoru wojska okupacyjne wstrzymały ofensywę (więcej: „Fikcyjne traktaty”)(Citation: 27).
+    Pod koniec lipca pod okupacją armii rosyjskiej były Grozny, Argun, Gudermes, Szali i górskie stolice rejonów, a w większości wsi wojsk rosyjskich nie było(Citation: 27)(Citation: 1127).
+    14 grudnia 1995 roku Siły Zbrojne Iczkerii wyzwoliły Gudermes, żeby zerwać „głosowanie” na szefa marionetkowego rządu.
+    19-20 grudnia, po sześciu dniach ostrzałów i bombardowań dzielnic mieszkalnych, okupanci znów zagarnęli miasto(Citation: 27)(Citation: 656).
+
+    17-20 lutego 1996 roku armia rosyjska ostrzeliwała i szturmem zagarnęła Nowogroznienski, osadę na wschód od Gudermesu(Citation: 27).
+    3 marca wojska rosyjskie wdarły się do Siernowodska, wsi na zachodzie Iczkerii, w dniu, na który ich dowódcy wyznaczyli podpisanie pokoju z przywódcami wsi, a obrońcy wyparli napastników.
+    Do 9 marca, po sześciu dniach ostrzałów, obrońcy Siernowodska byli zmuszeni odejść i okupanci zagarnęli wieś(Citation: 27).
+    6 marca Siły Zbrojne Iczkerii pod dowództwem Rusłana Giełajewa zaatakowały okupantów w Groznym i wyzwoliły większą część miasta.
+    Armia Iczkerii nie próbowała utrzymać miasta i 8 marca z niego odeszła(Citation: 27)(Citation: 1127).
+    W nocy z 13 na 14 marca wojska rosyjskie otoczyły Samaszki, wieś na zachodzie Iczkerii, i 15 marca rozpoczęły szturm z czołgami, artylerią, śmigłowcami i samolotami.
+    19 marca bojownicy armii Iczkerii pod dowództwem Chizira Chaczukajewa zużyli amunicję i byli zmuszeni odejść(Citation: 27).
+    4 kwietnia, po sześciu dniach bombardowania, rosyjscy żołnierze wdarli się do Gojskoje, wsi na południowy zachód od Groznego, ale obrońcy pod dowództwem Achmieda Zakajewa odparli szturm.
+    7 maja okupanci pod dowództwem generała Szamanowa zagarnęli Gojskoje(Citation: 27).
+    24 maja, po trzech miesiącach szturmów, ostrzałów i bombardowań, armia rosyjska zagarnęła Bamut, wieś na zachodzie Iczkerii przy granicy z kontrolowaną przez Rosję Inguszetią, a obrońcy pod dowództwem Rusłana Chajchorojewa wyszli z okrążenia(Citation: 27).
+
+    9 lipca 1996 roku, sześć dni po wyborach prezydenta Rosji, okupanci złamali porozumienie o przerwaniu ognia, podpisane z Iczkerią 27 maja, i rozpoczęli nową ofensywę (więcej: „Fałszywy rozejm”)(Citation: 27).
+    Tego dnia rosyjskie oddziały pod dowództwem generała Tichomirowa, dowódcy wojsk okupacyjnych, otoczyły i ostrzelały Giechi, wieś na południowy zachód od Groznego, gdzie stał pododdział Sił Zbrojnych Iczkerii.
+    Do 12 lipca okupanci zabili dowódcę pododdziału Doku Machajewa i zburzyli ponad jedną trzecią wsi(Citation: 1364).
+    15 lipca okupanci zagarnęli Machkiety, górską wieś rejonu wiedieńskiego na południowym wschodzie Iczkerii, którą otoczyli pięć dni wcześniej(Citation: 27)(Citation: 1127).
+
+    Rosyjscy obrońcy praw człowieka z „Memoriału” piszą, że przeciw Iczkerii walczyła armia rosyjska z lotnictwem, ciężką artylerią i czołgami, choć prezydent i rząd Rosji przedstawiali wojnę jako policyjne rozbrojenie(Citation: 27).
+    19 stycznia 1995 roku Parlament Europejski w rezolucji potępił użycie przez Rosję armii przeciw Iczkerii(Citation: 735).
+    Zgromadzenie Parlamentarne Organizacji Bezpieczeństwa i Współpracy w Europie w deklaracji z 8 lipca 1995 roku potępiło wojnę Rosji w Iczkerii jako rażące naruszenie prawa międzynarodowego(Citation: 1149).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów.
+    W trzy dni walk armia Iczkerii odbiła centrum i około 80 procent miasta(Citation: 1127).
+    Obrońcy zmusili Rosję, by zasiadła do stołu rokowań.
+    22 sierpnia 1996 roku we wsi Nowe Atagi na południu republiki Rosja i Iczkeria podpisały porozumienie o wycofaniu wojsk rosyjskich z Groznego i wspólnej kontroli nad niektórymi dzielnicami miasta(Citation: 27)(Citation: 1272).
+    31 sierpnia 1996 roku generał Lebiedź, sekretarz Rady Bezpieczeństwa Rosji, i Asłan Maschadow, szef Sztabu Głównego Sił Zbrojnych Iczkerii, podpisali w Chasawjurcie, mieście w kontrolowanym przez Rosję Dagestanie, wspólne oświadczenie.
+    Rosja uznała w nim za niedopuszczalne rozstrzyganie spornych kwestii siłą lub groźbą siły (więcej: „Fikcyjne traktaty”)(Citation: 661).
+
+    Do 31 sierpnia 1996 roku wojska okupacyjne odeszły z Groznego do swoich głównych baz w Chankale na wschodnim skraju miasta i na lotnisku „Siewiernyj” na północ od niego.
+    W mieście zostali rosyjscy milicjanci i żołnierze wojsk wewnętrznych MSW.
+    Rosja wycofała wojska z Wiedieno, Szatoja, Nożaj-Jurtu i Kurczałoja, wsi na południu i wschodzie Iczkerii.
+    Rosyjskie oddziały stały jeszcze w Szali, pod Bamutem oraz w rejonach naurskim i szełkowskim na północy Iczkerii(Citation: 1127).
+    W tych dwóch rejonach za rzeką Terek przez całą wojnę nie było walk.
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти захоплювали міста й села Ічкерії.

@@ -1,34 +1,24 @@
 type: procedure
 id: C1170.T0164
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-07
 modified: 2026-08-10
 version: '1.0'
 technique:
-  T0164:
-    en: Pillage
-    uk: Мародерство
-    ru: Мародерство
-people: nokhchi
+  T0164: Pillage
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Vojenské oddíly a kozácké jednotky, nasazené na začátku 20. století k plošným prohlídkám v horalských aulech, olupovaly obyvatele s podporou úřadů: historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že prohlídky „byly zpravidla provázeny loupežemi a dalším nezákonným jednáním vojáků a kozáků, což všemožně podporovalo těrské vedení“(Citation: 125).'
   en: |-
     The military teams and Cossack units brought in at the beginning of the 20th century for sweeping searches of the mountain auls robbed the residents with the authorities' encouragement: historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that the searches "were as a rule accompanied by robberies and other unlawful actions of soldiers and Cossacks, which was encouraged in every way by the Terek command"(Citation: 125).
+  pl: 'Oddziały wojskowe i pododdziały kozackie, ściągnięte na początku XX wieku do powszechnych rewizji w górskich aułach, grabiły mieszkańców przy zachęcie władz: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że rewizjom „z reguły towarzyszyły grabieże i inne bezprawne działania żołnierzy i Kozaków, do czego na wszelkie sposoby zachęcała terska zwierzchność”(Citation: 125).'
   uk: 'Військові команди та козацькі підрозділи, залучені на початку XX століття до повальних обшуків у гірських аулах, грабували жителів при заохоченні влади: історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть, що обшуки «як правило, супроводжувалися грабежами та іншими незаконними діями солдатів і козаків, що всіляко заохочувалося терським начальством»(Citation: 125).'
   ru: 'Воинские команды и казачьи подразделения, привлечённые в начале XX века к повальным обыскам в горских аулах, грабили жителей при поощрении властей: историки Я. З. Ахмадов и Э. Х. Хасмагомадов пишут, что обыски «как правило, сопровождались грабежами и другими незаконными действиями солдат и казаков, что всячески поощрялось терским начальством»(Citation: 125).'

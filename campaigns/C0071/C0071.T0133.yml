@@ -1,35 +1,31 @@
 type: procedure
 id: C0071.T0133
 campaign:
-  C0071:
-    en: Failure of the Political Seizure of the UNR in Kyiv (November – December 1917)
-    uk: Провал політичного захоплення УНР у Києві (листопад – грудень 1917)
-    ru: Провал политического захвата УНР в Киеве (ноябрь – декабрь 1917)
+  C0071: Failure of the Political Seizure of the UNR in Kyiv (November – December 1917)
 created: 2026-04-27
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0133:
-    en: Seizure of Power Through Election Manipulation
-    uk: Захоплення влади через маніпуляцію виборами
-    ru: Захват власти через манипуляцию выборами
-people: ukrainians
+  T0133: Seizure of Power Through Election Manipulation
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0020:
-    en: Controlled Opposition
-    uk: Підконтрольна опозиція
-    ru: Подконтрольная оппозиция
+  S0020: Controlled Opposition
 contributors: []
 description:
+  cs: |-
+    Pokus proměnit volební menšinu v procedurální většinu na sjezdu.
+    Skutečná podpora byla mizivá: ve volbách do Ústavodárného shromáždění „v celé zemi získali bolševici méně než 24 % hlasů a v ukrajinských guberniích — jen 10 %“(Citation: 22).
+    Odtud sázka na ovládnutí zastupitelských orgánů: ústřední výbor SDDSR(b) přímo deklaroval, že „přechod vlády z rukou jedné sovětské strany do rukou jiné strany je zajištěn bez jakékoli revoluce, prostým rozhodnutím sovětů, prostým znovuzvolením zástupců do sovětů“, a dekret Všeruského ústředního výkonného výboru ze 4. prosince 1917 „O právu odvolávat delegáty“ dával pro takovou výměnu mechanismus(Citation: 22)(Citation: 400).
   en: |-
     An attempt to convert an electoral minority into a procedural majority at the congress.
     Actual support was negligible: in the Constituent Assembly elections "across the country as a whole the Bolsheviks gathered less than 24% of the votes, and in the Ukrainian gubernias only 10%"(Citation: 22).
     Hence the wager on capturing representative bodies: the Central Committee of the RSDLP(b) declared outright that "the transfer of government from the hands of one soviet party into the hands of another party is secured without any revolution, by a simple decision of the Soviets, by a simple re-election of deputies to the Soviets," while the All-Russian Central Executive Committee's decree of 4 December 1917 "On the right of recall of delegates" provided the mechanism for such a replacement(Citation: 22)(Citation: 400).
+  pl: |-
+    Próba przekształcenia mniejszości wyborczej w większość proceduralną na zjeździe.
+    Rzeczywiste poparcie było znikome: w wyborach do Zgromadzenia Ustawodawczego „w całym kraju bolszewicy zebrali mniej niż 24% głosów, a w ukraińskich guberniach — tylko 10%”(Citation: 22).
+    Stąd postawienie na przejmowanie organów przedstawicielskich: KC SDPRR(b) wprost deklarował, że „przejście rządu z rąk jednej partii sowieckiej w ręce innej partii jest zapewnione bez żadnej rewolucji, prostą decyzją Rad, prostym ponownym wyborem delegatów do Rad”, a dekret WCIK z 4 grudnia 1917 roku „O prawie odwoływania delegatów” dawał mechanizm takiej wymiany(Citation: 22)(Citation: 400).
   uk: |-
     Спроба перетворити електоральну меншість на процедурну більшість на з'їзді.
     Реальна підтримка була мізерною: на виборах до Установчих зборів «в цілому по країні більшовики зібрали менше 24% голосів, а в українських губерніях — тільки 10%»(Citation: 22).

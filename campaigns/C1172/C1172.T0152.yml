@@ -1,36 +1,34 @@
 type: procedure
 id: C1172.T0152
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0152:
-    en: Pitting Neighboring Peoples Against Each Other
-    uk: Нацьковування сусідніх народів
-    ru: Стравливание соседних народов
-people: nokhchi
+  T0152: Pitting Neighboring Peoples Against Each Other
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Místodržitel na Kavkaze Michail Romanov vyslovil přání zapojit do válečných akcí v Čečensku dagestánskou milici (milice - ozbrojené oddíly horalů ve službách impéria) a ze strany Dagestánu, poblíž vesnice Botlich, byl soustředěn oddíl složený z pravidelné pěchoty a 12 setnin jízdní a pěší dagestánské milice(Citation: 125).
+    Začátkem května byl v sousedním Dagestánu sestaven oddíl plukovníka Nakašidzeho - dva prapory Apšeronského a Samurského pluku, 6 družin a 3 setniny milice s děly(Citation: 125).
+    Rozdrcení povstání bylo dovršeno stejným způsobem: vesnici Sogratl v Dagestánu, kde se ukryli vůdci povstání, obklíčila ruská vojska a dagestánská milice(Citation: 95).
+    Část potlačování impérium přenášelo na samotné kolonizované, přičemž si ponechávalo roli arbitra a upevňovalo nepřátelství mezi sousedy.
   en: |-
     The viceroy in the Caucasus, Mikhail Romanov, expressed the wish to bring the Dagestani militia (militia - armed detachments of highlanders in the empire's service) into the military operations in Chechnya, and on the Dagestan side, near the village of Botlikh, a detachment of regular infantry and 12 sotnias of mounted and foot Dagestani militia was concentrated(Citation: 125).
     At the beginning of May a detachment under Colonel Nakashidze was assembled in neighboring Dagestan - two battalions of the Apsheronsky and Samursky regiments, 6 druzhinas and 3 sotnias of militia with guns(Citation: 125).
     The rout was completed in the same manner: the village of Sogratl in Dagestan, where the leaders of the uprising had taken refuge, was surrounded by Russian troops and the Dagestani militia(Citation: 95).
     Part of the suppression the empire shifted onto the colonized themselves, keeping for itself the role of arbiter and entrenching enmity between neighbors.
+  pl: |-
+    Namiestnik na Kaukazie Michaił Romanow wyraził życzenie, by do działań wojennych w Czeczenii wciągnąć dagestańską milicję (milicja - zbrojne oddziały górali w służbie imperium), a od strony Dagestanu, koło wsi Botlich, skoncentrowano oddział złożony z regularnej piechoty i 12 sotni konnej i pieszej dagestańskiej milicji(Citation: 125).
+    Na początku maja w sąsiednim Dagestanie zebrano oddział pułkownika Nakaszydzego - dwa bataliony pułków apszerońskiego i samurskiego, 6 drużyn i 3 sotnie milicji z działami(Citation: 125).
+    Rozgromienie powstania zakończyło się w ten sam sposób: wieś Sogratl w Dagestanie, gdzie schronili się przywódcy powstania, otoczyły wojska rosyjskie i dagestańska milicja(Citation: 95).
+    Część tłumienia powstania imperium przerzucało na samych skolonizowanych, zostawiając sobie rolę arbitra i utrwalając wrogość między sąsiadami.
   uk: |-
     Намісник на Кавказі Михайло Романов висловив побажання залучити до воєнних дій у Чечні дагестанську міліцію (міліція - озброєні загони горців на службі імперії), а з боку Дагестану, поблизу селища Ботліх, було зосереджено загін із регулярної піхоти і 12 сотень кінної та пішої дагестанської міліції(Citation: 125).
     На початку травня в сусідньому Дагестані було зібрано загін полковника Накашідзе - два батальйони Апшеронського і Самурського полків, 6 дружин і 3 сотні міліції при гарматах(Citation: 125).

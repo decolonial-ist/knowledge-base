@@ -1,34 +1,28 @@
 type: procedure
 id: C1142.T0105
 campaign:
-  C1142:
-    en: Punitive devastation of the Nokhchi villages along the Sunzha and pitting neighboring peoples against them under Rtishchev (1813-1816)
-    uk: Каральне розорення присунженських селищ Нохчі та нацьковування проти них сусідніх народів за Ртіщева (1813-1816)
-    ru: Карательное разорение присунженских селений нохчи и стравливание против них соседних народов при Ртищеве (1813-1816)
+  C1142: Punitive devastation of the Nokhchi villages along the Sunzha and pitting neighboring peoples against them under Rtishchev (1813-1816)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium bořilo a pálilo vesnice Nochčiů.
+    Imperiální historik Potto píše, že plukovník Eristov přešel za Těrek a po urputném boji vypálil a zbořil „několik vesnic na Sunže“(Citation: 74).
   en: |-
     The Russian Empire razed and burned Nokhchi villages.
     The imperial historian Potto writes that Colonel Eristov, having crossed the Terek, after a stubborn battle burned and razed «several villages along the Sunzha»(Citation: 74).
+  pl: |-
+    Imperium Rosyjskie burzyło i paliło wsie Nochczi.
+    Imperialny historyk Potto pisze, że pułkownik Eristow, przeszedłszy za Terek, po zaciętym boju spalił i zburzył „kilka wsi nad Sunżą”(Citation: 74).
   uk: |-
     Російська імперія зносила й палила селища Нохчі.
     Імперський історик Потто пише, що полковник Ерістов, перейшовши за Терек, після впертого бою спалив і зніс «кілька селищ по Сунжі»(Citation: 74).

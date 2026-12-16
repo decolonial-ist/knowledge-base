@@ -1,31 +1,21 @@
 type: procedure
 id: C0023.T0036
 campaign:
-  C0023:
-    en: Creation of the Little Russian Prikaz (1663)
-    uk: Створення Малоросійського приказу (1663)
-    ru: Создание Малороссийского приказа (1663)
+  C0023: Creation of the Little Russian Prikaz (1663)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0036:
-    en: Installation of a New System of Governance
-    uk: Встановлення нової системи управління
-    ru: Установка новой системы управления
-people: ukrainians
+  T0036: Installation of a New System of Governance
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Vytvoření specializovaného úřadu pro řízení autonomie: prostřednictvím Maloruského prikazu carská vláda „vykonávala kontrolu nad politicko-správní činností hetmanské správy a carských vojvodů v Ukrajině“(Citation: 194) – řízení Hetmanátu bylo zabudováno do moskevské vertikály prikazů.'
   en: 'The creation of a specialized agency to govern the autonomy: through the Little Russian Prikaz the tsarist government "exercised control over the political-administrative activity of the hetman''s administration and the tsarist voivodes in Ukraine"(Citation: 194) – the governance of the Hetmanate was embedded into Moscow''s prikaz vertical.'
+  pl: 'Utworzenie wyspecjalizowanego urzędu do rządzenia autonomią: przez Prikaz Małorosyjski rząd carski „sprawował kontrolę nad działalnością polityczno-administracyjną administracji hetmańskiej i carskich wojewodów w Ukrainie”(Citation: 194) - rządy nad Hetmańszczyzną wbudowano w moskiewski pion prikazów.'
   uk: 'Створення спеціалізованого відомства для управління автономією: через Малоросійський приказ царський уряд «здійснював контроль за політико-адм. діяльністю гетьман. адміністрації та царських воєвод в Україні»(Citation: 194) – управління Гетьманщиною було вбудовано в московську приказну вертикаль.'
   ru: 'Создание специализированного ведомства для управления автономией: через Малороссийский приказ царское правительство «осуществлял контроль за политико-административной деятельностью гетманской администрации и царских воевод в Украине»(Citation: 194) – управление Гетманщиной было встроено в московскую приказную вертикаль.'

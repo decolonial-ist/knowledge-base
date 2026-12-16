@@ -1,29 +1,17 @@
 type: procedure
 id: C1031.T0111
 campaign:
-  C1031:
-    en: Use of "human shields" and hostages (1995–1996)
-    uk: Використання «живого щита» і заручників (1995–1996)
-    ru: Использование «живого щита» и заложников (1995–1996)
+  C1031: Use of "human shields" and hostages (1995–1996)
 created: 2026-04-20
 modified: 2026-04-20
 version: '1.0'
 technique:
-  T0111:
-    en: Use of People as “Human Shields”
-    uk: Використання людей як «живого щита»
-    ru: Использование людей как «живого щита»
-people: nokhchi
+  T0111: Use of People as “Human Shields”
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: 'Forced placement of civilians in front of armored vehicles in Samashki (March 1996) and the use of patients and medical staff to cover the withdrawal of federal troops from Hospital No. 9 in Grozny (August 1996)(Citation: 27).'

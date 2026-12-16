@@ -3,15 +3,18 @@ id: C1165
 created: 2026-07-24
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1840-06-01
 last_seen: 1846-12-31
 contributors: []
-name:
-  en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-  uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-  ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+name: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 description:
+  cs: |-
+    V letech 1840-1846 impérium svíralo Čečensko ze všech stran najednou: obchodní blokádou a braním rukojmí, tajnou válkou - vraždami na objednávku, sítí agentů a podplácením, - trestnými výpravami a stavbou Sunženské linie pevností s vysídlováním obyvatel.
+    Program pojmenoval generál Golovin, velitel Samostatného kavkazského sboru (hlava imperiálních vojsk a správy na Kavkaze), v hlášení ministru války Černyševovi z 24. února 1841: „takové sevření Čečenska ze všech stran postaví vůdce tohoto lidnatého kmene do postavení pro ně nejnevýhodnějšího... Je velmi pravděpodobné, že Čečenci, zůstanou-li delší dobu v nečinnosti, zkrotnou“(Citation: 126).
+    S čím tato politika počítala, formuluje historik N. I. Pokrovskij podle dokumentů: „Hladové Čečensko se podle kalkulací carismu mělo vzdát, aby obnovilo obchodní styky a získalo obilí“(Citation: 129).
+    Vojenskou sílu impérium doplnilo silou tajnou: Černyšev v tajném dopise Golovinovi z 19. července 1842 uvedl vzor - „Angličané dokázali upevnit své panství v Indii politickými prostředky. Touto cestou ušetřili vojska a získali čas při podmaňování země. Neměli bychom tento systém vyzkoušet i my?“(Citation: 126).
+    Výsledek šesti let shrnul imperiální důstojník Poltorackij, účastník prosincové výpravy roku 1846: „rovina Malého Čečenska v trojúhelníku mezi pevnostmi Groznaja, Vozdviženskaja a Zakan-Jurt je zcela vyčištěna od obydlí a lesů“(Citation: 122).
   en: |-
     In 1840-1846 the empire constricted Chechnya from all sides at once: by trade blockade and hostage-taking, by secret war - contract killings, agents and bribery, - by punitive expeditions and by building the Sunzha Line of fortresses with the eviction of the inhabitants.
     The programme was named by general Golovin, commander of the Separate Caucasus Corps (head of the empire's troops and administration in the Caucasus), in a report to Minister of War Chernyshev of 24 February 1841: ""the constriction of Chechnya in this way from all sides will place the chiefs of this populous tribe in the most disadvantageous position for them...
@@ -21,6 +24,12 @@ description:
     By this path they spared their troops and gained time in the subjugation of the country.
     Should not we too try this system?""(Citation: 126).
     The result of the six years was summed up by the imperial officer Poltoratsky, a participant in the December 1846 expedition: ""the plain of Lesser Chechnya in the triangle between the fortresses of Groznaya, Vozdvizhenskaya and Zakan-Yurt has been cleared completely of dwellings and forests""(Citation: 122).
+  pl: |-
+    W latach 1840-1846 imperium ściskało Czeczenię ze wszystkich stron naraz: blokadą handlową i braniem zakładników, tajną wojną - zabójstwami na zlecenie, agenturą i przekupstwem, - ekspedycjami karnymi i budową twierdz Linii Sunżeńskiej z wysiedlaniem mieszkańców.
+    Program nazwał generał Gołowin, dowódca Samodzielnego Korpusu Kaukaskiego (szef imperialnych wojsk i administracji na Kaukazie), w raporcie do ministra wojny Czernyszowa z 24 lutego 1841 roku: „takie ścieśnienie Czeczenii ze wszystkich stron postawi wodzów tego ludnego plemienia w najbardziej niekorzystnym dla nich położeniu... Bardzo prawdopodobne, że Czeczeni, pozostając przez dłuższy czas w bezczynności, zrobią się potulniejsi”(Citation: 126).
+    Na co liczyła ta polityka, historyk N. I. Pokrowski ujmuje na podstawie dokumentów: „Głodna Czeczenia, według rachub caratu, miała się poddać, żeby przywrócić stosunki handlowe i zdobyć zboże”(Citation: 129).
+    Siłę wojskową imperium uzupełniło tajną: Czernyszow w tajnym liście do Gołowina z 19 lipca 1842 roku wskazał wzór - „Anglicy umieli utwierdzić swoje panowanie w Indiach środkami politycznymi. Tą drogą oszczędzili wojska i zyskali na czasie przy ujarzmianiu kraju. Czy i my nie powinniśmy wypróbować tego systemu?”(Citation: 126).
+    Sześć lat podsumował imperialny oficer Połtoracki, uczestnik grudniowej ekspedycji 1846 roku: „równina Małej Czeczenii w trójkącie między twierdzami Groznaja, Wozdwiżenskaja i Zakan-Jurtem została całkowicie oczyszczona z domostw i lasów”(Citation: 122).
   uk: |-
     У 1840-1846 роках імперія стискала Чечню з усіх боків разом: торговельною блокадою і заручництвом, таємною війною - замовними вбивствами, агентурою і підкупом, - каральними експедиціями і будівництвом Сунженської лінії фортець із виселенням жителів.
     Програму назвав генерал Головін, командир Окремого Кавказького корпусу (глава імперських військ і адміністрації на Кавказі), рапортом військовому міністру Чернишову від 24 лютого 1841 року: «стиснення таким чином з усіх боків Чечні поставить вождів цього багатолюдного племені в найневигідніше для них становище... Вельми правдоподібно, що чеченці, залишившись тривалий час у бездіяльності, стануть смирнішими»(Citation: 126).

@@ -1,34 +1,28 @@
 type: procedure
 id: C0012.T0118
 campaign:
-  C0012:
-    en: Mazepa's Defection to Sweden and the Baturyn Massacre (1708)
-    uk: Перехід Мазепи на бік Швеції та Батуринська різанина (1708)
-    ru: Переход Мазепы на сторону Швеции и Батуринская резня (1708)
+  C0012: Mazepa's Defection to Sweden and the Baturyn Massacre (1708)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0118:
-    en: Extermination on a Territorial Basis
-    uk: Винищення за територіальною ознакою
-    ru: Истребление по территориальному признаку
-people: ukrainians
+  T0118: Extermination on a Territorial Basis
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Totální masakr civilního obyvatelstva: „Funck pobil přes tisíc lidí v malém městečku Terej (Terejská sloboda) a toto městečko vypálil, vypálil také Dryhalov (Nedryhajliv)… a přikázal pobít každého, koho potkají, aby nahnal hrůzu ostatním“(Citation: 170).
+    „Celkem při baturynské tragédii zahynulo kolem 15 tisíc Ukrajinců, včetně všech žen a dětí“(Citation: 3)(Citation: 4).
   en: |-
     Total massacre of the civilian population: "Funck slaughtered more than a thousand people in the small town of Terey (Tereyska sloboda) and burned the town down, and also burned Dryhalov (Nedryhailiv)… and ordered everyone encountered to be killed, so as to instill horror in others"(Citation: 170).
     "In total, about 15 thousand Ukrainians died in the Baturyn tragedy, including all the women and children"(Citation: 3)(Citation: 4).
+  pl: |-
+    Totalna rzeź ludności cywilnej: „Funck wybił ponad tysiąc ludzi w małym miasteczku Terej (Słobodzie Terejskiej) i spalił to miasteczko, spalił też Drygałów (Niedrygajłów)… i kazał wybić wszystkich, których napotkano, żeby wzbudzić grozę w innych”(Citation: 170).
+    „Łącznie w tragedii baturyńskiej zginęło około 15 tysięcy Ukraińców, w tym wszystkie kobiety i dzieci”(Citation: 3)(Citation: 4).
   uk: |-
     Тотальна різанина мирного населення: «Функ перебив понад тисячу людей у маленькому містечку Тереї (Терейській слободі) і спалив це містечко, спалив також Дригалів (Недригайлове)… і звелів перебити всіх, хто трапився, щоб вселити жах іншим»(Citation: 170).
     «Загалом у батуринській трагедії загинуло близько 15 тисяч українців, у тому числі всі жінки й діти»(Citation: 3)(Citation: 4).

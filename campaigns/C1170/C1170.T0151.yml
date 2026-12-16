@@ -1,31 +1,26 @@
 type: procedure
 id: C1170.T0151
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0151:
-    en: Imposition of Alien Governance
-    uk: Встановлення чужорідного управління
-    ru: Установление чужеродного управления
-people: nokhchi
+  T0151: Imposition of Alien Governance
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „v roce 1867 byl náčelníkem Středního vojenského oddělení jmenován generálmajor kníže Tumanov a z osmi náčelníků horalských okruhů bylo šest plukovníky a dva - majory“(Citation: 125).
+    Náčelník Těrské oblasti spojoval v jedněch rukou civilní, vojenskou a kozáckou moc a vůči horalům mohl podle týchž historiků „podle své vůle použít... zbraně a postavit proti nim vojska a kozáky, kteří mu byli podřízeni, předávat horaly vojenskému soudu a administrativní cestou vyhošťovat z oblasti ‚nežádoucí živly‘“(Citation: 125).
+    Od září 1866 dostal místodržitel právo nahrazovat horaly na místech pristavů (dozorců dosazených impériem) důstojníky odjinud - historička Z. Ch. Ibragimovová zaznamenává výsledek: horalé se v systému správy Těrské oblasti dlouho nemohli dostat výš než na funkci vesnických staršinů(Citation: 252).
+    Samotné staršiny moc vybírala a brala od nich přísahu na „bezvýhradné plnění... všech pokynů a požadavků správy“; obyvatelstvu volbu nenechávali - „Místní vedení nepovažovalo za možné poskytnout ani právo volit aulové staršiny, protože ‚nenacházelo dostatečné záruky, že to nepřinese vážné nesnáze při správě horalů‘“(Citation: 252).
+    V čele soudního systému stáli titíž důstojníci: v roce 1862 byl vytvořen oblastní Hlavní lidový soud, jehož všechny členy jmenoval náčelník oblasti, a v roce 1870 - okruhové „Horalské ústní soudy“, jimž předsedali důstojníci správy; historici J. Z. Achmadov a E. Ch. Chasmagomadov uzavírají: „Soudní systém vytvořený pro horaly Těrské oblasti tak nejenže nebyl vyňat z kontroly vojenských úřadů, ale naopak jim byl přímo podřízen“(Citation: 125).
+    Řádem z roku 1895 o vesnických obcích bylo právo obecního shromáždění předáno omezenému počtu „volených zástupců“, přičemž náčelník okruhu mohl „voleného zástupce“ zbavit funkce a rozpustit celé vesnické shromáždění(Citation: 125).
   en: |-
     Historians Ya.
     Z. Akhmadov and E. Kh.
@@ -38,6 +33,13 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov conclude: "Thus the court system created for the highlanders of the Terek oblast was not merely not removed from the control of the military authorities but, on the contrary, directly subordinated to them"(Citation: 125).
     The 1895 regulation on village communities handed the right of assembly to a limited number of "elected representatives", and the okrug head could strip an "elected representative" of his office and dissolve the entire village assembly(Citation: 125).
+  pl: |-
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „w 1867 r. naczelnikiem Środkowego otdiełu wojskowego mianowano generała-majora księcia Tumanowa, a z ośmiu naczelników okręgów górskich sześciu było pułkownikami, a dwóch - majorami”(Citation: 125).
+    Naczelnik obwodu terskiego łączył w jednych rękach władzę cywilną, wojskową i kozacką i wobec górali mógł, według tych samych historyków, „według własnej woli użyć... broni i podnieść przeciw nim podległe mu wojska i Kozaków, oddawać górali pod sąd wojenny i w trybie administracyjnym wydalać z obwodu «niepożądane elementy»”(Citation: 125).
+    Od września 1866 roku namiestnik dostał prawo zastępować górali na stanowiskach prystawów (nadzorców mianowanych przez imperium) oficerami z zewnątrz - historyczka Z. Ch. Ibragimowa odnotowuje skutek: górale w systemie zarządu obwodu terskiego długo nie mogli wznieść się wyżej niż stanowisko starszyny wiejskiego(Citation: 252).
+    Samych starszynów władza dobierała i zaprzysięgała na „bezwzględne wykonywanie... wszystkich poleceń i żądań administracji”; ludności nie zostawiano wyboru - „Miejscowa zwierzchność nie uważała za możliwe przyznać nawet prawa wyboru starszynów aułów, ponieważ «nie znajdowała dostatecznych rękojmi, że nie pociągnie to za sobą poważnych niedogodności w zarządzaniu góralami»”(Citation: 252).
+    Na szczycie systemu sądowego stali ci sami oficerowie: w 1862 roku utworzono obwodowy Główny Sąd Ludowy, którego wszystkich członków mianował naczelnik obwodu, a w 1870 roku - okręgowe „Górskie sądy słowne” pod przewodnictwem oficerów administracji; historycy J. Z. Achmadow i E. Ch. Chasmagomadow podsumowują: „Tak więc system sądowy stworzony dla górali obwodu terskiego nie tylko nie został wyjęty spod kontroli władz wojskowych, lecz przeciwnie, bezpośrednio im podlegał”(Citation: 125).
+    Przepisami z 1895 roku o wspólnotach wiejskich prawo zebrania wiejskiego przekazano ograniczonej liczbie „delegatów”, przy czym naczelnik okręgu mógł pozbawić „delegata” stanowiska i rozwiązać całe zgromadzenie wiejskie(Citation: 125).
   uk: |-
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «у 1867 р. начальником Середнього військового відділу було призначено генерал-майора князя Туманова, а з восьми начальників горських округів шестеро були полковниками і двоє - майорами»(Citation: 125).
     Начальник Терської області з'єднував в одних руках цивільну, військову та козачу владу і щодо горців міг, за тими ж істориками, «за своєю волею застосувати... зброю і підняти проти них підпорядковані йому війська та козаків, віддавати горців військовому суду і в адміністративному порядку висилати з області «небажані елементи»»(Citation: 125).

@@ -1,34 +1,28 @@
 type: procedure
 id: C1160.T0105
 campaign:
-  C1160:
-    en: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
-    uk: 'Винищення Малої Чечні експедицією Фезе: 92 полонених, понад тисяча спалених сакель (січень 1837)'
-    ru: 'Истребление Малой Чечни экспедицией Фезе: 92 пленных, более тысячи сожжённых саклей (январь 1837)'
+  C1160: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
 created: 2026-07-18
 modified: 2026-07-18
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Fezeho výprava Malým Čečenskem ve dnech 23.-29. ledna 1837 ničila obydlí a hospodářství do základů.
+    Deník výpravy, který Rozen předložil ministru války Černyšovovi 11. února 1837, zaznamenává: „Po spálení Šalaž-jurtu“ vojska „zničila zimoviště... a obydlí Čečenců na obou březích Šalaži“ a „na zpáteční cestě bylo spáleno přes tisíc saklí v Martanské a několik set v Tenginské soutěsce“ (saklja - dům horala)(Citation: 105).
   en: |-
     Feze's expedition through Lesser Chechnya on 23-29 January 1837 destroyed housing and livelihood outright.
     The expedition journal, presented by Rozen to Minister of War Chernyshev on 11 February 1837, records: "Having burned Shalazh-yurt", the troops "destroyed the winter quarters... and the dwellings of the Chechens on both banks of the Shalazha", and "on the way back more than a thousand saklias were burned along the Martan and Tengin gorges" (saklia - a highlander's house)(Citation: 105).
+  pl: |-
+    Ekspedycja Fezego po Małej Czeczenii 23-29 stycznia 1837 roku niszczyła do cna domy i gospodarstwa.
+    Dziennik ekspedycji, przedstawiony przez Rozena ministrowi wojny Czernyszowowi 11 lutego 1837, odnotowuje: „Spaliwszy Szałaż-jurt”, wojska „unicestwiły zimowiska... i domostwa Czeczenów po obu brzegach Szałaży”, a „w drodze powrotnej spalono ponad tysiąc sakli w wąwozie martańskim i kilkaset w tengińskim” (sakla - dom górala)(Citation: 105).
   uk: |-
     Експедиція Фезе по Малій Чечні 23-29 січня 1837 року знищувала житло і господарство дощенту.
     Журнал експедиції, представлений Розеном військовому міністру Чернишову 11 лютого 1837, фіксує: «Спаливши Шалаж-юрт», війська «винищили зимівники... і житла чеченців по обох берегах Шалажі», а «на зворотному шляху спалено понад тисячу сакель по Мартанському і кілька сот по Тенгінському ущелинах» (сакля - дім горця)(Citation: 105).

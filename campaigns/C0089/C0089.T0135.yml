@@ -1,31 +1,21 @@
 type: procedure
 id: C0089.T0135
 campaign:
-  C0089:
-    en: The "General Pogrom" of Human Rights Defenders and Punitive Psychiatry (1972–1985)
-    uk: «Генеральний погром» правозахисників і каральна психіатрія (1972–1985)
-    ru: «Генеральный погром» правозащитников и карательная психиатрия (1972–1985)
+  C0089: The "General Pogrom" of Human Rights Defenders and Punitive Psychiatry (1972–1985)
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
 technique:
-  T0135:
-    en: Punitive Psychiatry
-    uk: Каральна психіатрія
-    ru: Карательная психиатрия
-people: ukrainians
+  T0135: Punitive Psychiatry
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0022:
-    en: Punitive Medicine and Psychiatry
-    uk: Каральна медицина та психіатрія
-    ru: Карательная медицина и психиатрия
+  S0022: Punitive Medicine and Psychiatry
 contributors: []
 description:
+  cs: 'Využívání institucí státního zdravotnictví k politicky motivovanému diagnostikování jinak smýšlejících lidí (diagnóza „plíživá schizofrenie“) a k jejich časově neomezené izolaci v psychiatrických léčebnách(Citation: 31).'
   en: 'Use of state healthcare institutions for the politically motivated diagnosing of dissenters (the diagnosis of "sluggish schizophrenia") and their indefinite confinement in psychiatric hospitals(Citation: 31).'
+  pl: 'Wykorzystywanie instytucji państwowej służby zdrowia do politycznie motywowanego diagnozowania inaczej myślących (diagnoza „schizofrenia bezobjawowa”) i ich bezterminowej izolacji w szpitalach psychiatrycznych(Citation: 31).'
   uk: 'Використання інститутів державної охорони здоров''я для політично вмотивованого діагностування інакодумців (діагноз «млявоплинна шизофренія») та їхньої безстрокової ізоляції в психіатричних лікарнях(Citation: 31).'
   ru: 'Использование институтов государственного здравоохранения для политически мотивированного диагностирования инакомыслящих (диагноз «вялотекущая шизофрения») и их бессрочной изоляции в психиатрических больницах(Citation: 31).'

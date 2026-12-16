@@ -4,24 +4,23 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Liquidation of National Civic Organizations
-  uk: Ліквідація національних громадських організацій
-  ru: Ликвидация национальных общественных организаций
+  TA0005: Persistence
+  TA0004: Defense Impairment
+name: Liquidation of National Civic Organizations
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou nuceně rozpouštět a zakazovat nezávislé osvětové, kulturní, vědecké a dobročinné spolky původního národa a kriminalizovat jejich činnost.
+    V akutní fázi se tato technika používá k neutralizaci obrany, protože zbavuje společnost legálních struktur pro horizontální samoorganizaci.
+    V dlouhodobém horizontu slouží k upevnění kontroly, protože likvidace národních občanských institucí znemožňuje legální rozvoj národní kultury a utváření nezávislých elit.
   en: |-
     Aggressors may carry out the forced dissolution, prohibition, and criminalization of the activities of independent educational, cultural, scientific, and charitable societies of the indigenous people.
     In the acute phase, this technique is used to neutralize defenses, depriving society of legal structures for horizontal self-organization.
     In the long term, it serves to consolidate control, since the liquidation of national civic institutions makes the legal development of national culture and the formation of independent elites impossible.
+  pl: |-
+    Agresorzy mogą przymusowo rozwiązywać niezależne towarzystwa oświatowe, kulturalne, naukowe i dobroczynne rdzennego narodu, zakazywać ich działalności i ją kryminalizować.
+    W ostrej fazie ta technika służy neutralizacji obrony, bo pozbawia społeczeństwo legalnych struktur poziomej samoorganizacji.
+    W długiej perspektywie służy ona utrwaleniu kontroli, ponieważ likwidacja narodowych instytucji obywatelskich uniemożliwia legalny rozwój kultury narodowej i kształtowanie się niezależnych elit.
   uk: |-
     Агресори можуть здійснювати примусовий розпуск, заборону та криміналізацію діяльності незалежних просвітницьких, культурних, наукових і благодійних товариств корінного народу.
     У гострій фазі ця техніка застосовується для нейтралізації захисту, позбавляючи суспільство легальних структур для горизонтальної самоорганізації.

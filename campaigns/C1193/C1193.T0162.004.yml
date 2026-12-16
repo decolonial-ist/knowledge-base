@@ -1,31 +1,85 @@
 type: procedure
 id: C1193.T0162.004
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0162.004:
-    en: Torture and Abuse
-    uk: Катування та знущання
-    ru: Пытки и истязания
-people: nokhchi
+  T0162.004: Torture and Abuse
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti zadržené Čečence bili a mučili.
+
+    Ruští vojáci s milicionáři je bili na kontrolních stanovištích a při „začistkách“ (tak Rusové nazývali domovní prohlídky a zadržování Čečenců)(Citation: 662).
+    Eskorta okupantů je bila v nákladních autech a vrtulnících.
+    Při vykládce je vojáci nutili běžet mezi dvěma řadami strážných, kteří běžící bili obušky a pažbami(Citation: 27)(Citation: 662).
+
+    Při výsleších ruští vojáci a milicionáři po Čečencích požadovali, aby přiznali, že bojovali, a aby jmenovali bojovníky Ozbrojených sil Ičkerie a místa, kde jsou ukryté zbraně(Citation: 27).
+    V jámách, vězeňských vozech a cisternách je ruská stráž držela několik dní se svázanýma rukama, se zavázanýma očima, bez vody a jídla(Citation: 27)(Citation: 657).
+    Okupanti zbité vězně propouštěli bez obvinění nebo je vydávali výměnou za zajaté ruské vojáky (více: „Braní rukojmí“)(Citation: 27).
+
+    Ruští vojáci a milicionáři, od řadových vojáků na kontrolních stanovištích po vojenské vyšetřovatele na základnách, mučili Čečence od prosince 1994 do září 1996.
+    25. prosince 1994 u osady Dolinskij severozápadně od Grozného ruští vojáci zadrželi a zbili Aliho Israilova ze Sernovodsku, vesnice na západě Ičkerie.
+    Strážní tábora v Mozdoku, městě v Severní Osetii ovládané Ruskem, ho bili ještě tři dny a pak ho propustili.
+    Po bití se Ali Israilov půldruhého měsíce léčil(Citation: 922).
+
+    Do konce ledna 1995 OMON z Rjazaně, jednotka ruské milice, střežil filtrační tábor ruského ministerstva vnitra v Mozdoku a mučil zadržené Čečence při výsleších ve vězeňských vagonech (více: „Systém filtračních táborů“).
+    Strážní, které ministerstvo vnitra poslalo na vystřídání 24.-26. ledna, při výsleších nemučili, ale vězně bili(Citation: 27).
+
+    1. ledna 1995 ruští vojáci zadrželi u konzervárny v Grozném Zakraila Vajrajeva a strážní v Mozdoku a v Pjatigorsku, městě na jihu Ruska, ho zbili tak, že mu praskl hrudník a propukla u něj tuberkulóza.
+    Stráž tábora v Mozdoku ho nemocného nechávala osm dní ve vězeňském vagonu a potom ho poslala do nemocnice v Nazrani, městě v Ingušsku ovládaném Ruskem(Citation: 922).
+    Od 3. ledna do 15. února 1995 stráž tábora u konzervárny v Grozném, eskorta a strážní věznic v Pjatigorsku a ve Stavropolu, dalším městě na jihu Ruska, bili Magomeda Mejrijeva z Grozného a v Pjatigorsku na něj poštvali psa.
+    15. února ho okupanti v Mozdoku propustili s jizvami po pažbách a kousnutích(Citation: 922).
+    23. ledna 1995 na kontrolním stanovišti č. 13 mezi Sernovodskem a sousední vesnicí Samašky příslušníci ruského ministerstva vnitra zbili Achmeda Idrisova z Grozného, vyhrožovali mu zabitím a 31. ledna ho propustili jako nevinného, se zlomenými žebry(Citation: 922).
+    Na jaře 1995 dávala stráž tábora u konzervárny v Grozném vězňům místo vody moč(Citation: 988).
+    25. března 1995 ruští vojáci zadrželi Čečence Isaniho Chanojeva v jeho domě v Assinovské, stanici na západě Ičkerie.
+    Strážní vojenského útvaru u stanice ho po nocích bili a mučili elektrickým proudem a 6. dubna ho ministerstvo vnitra propustilo z Mozdoku jako nevinného(Citation: 27).
+
+    Od konce ledna 1995 drželi ruští vojáci zadržené Čečence v jámách a vězeňských vozech u vojenských útvarů, kam nepouštěli ochránce lidských práv ani prokurátory.
+    Takové jámy byly v Chankale, hlavní základně okupačních vojsk na východním okraji Grozného, a u Assinovské(Citation: 27).
+
+    7. dubna 1995 vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) zaútočila na Samašky.
+    Ten den příslušníci ministerstva vnitra zadrželi na kontrolním stanovišti Machmudemina Izijeva ze Samašek, který odcházel s rodinou do Sernovodsku, a vrtulníkem ho poslali na polní velitelské stanoviště ruských vojsk u Assinovské(Citation: 27).
+    8. dubna příslušníci vnitřních vojsk při prohlídkách v Samaškách bili pažbami čečenské muže a dospívající a ve vojenském útvaru severně od vesnice a u Assinovské na ně vojáci štvali psy(Citation: 662)(Citation: 1136)(Citation: 738).
+    U Assinovské držela stráž Machmudemina Izijeva tři dny bez vody a jídla ve vězeňském voze na dně jámy.
+    Při výsleších ho vojáci bili do ledvin a do hrudi, připojovali mu ke krku dráty a mučili ho elektrickým proudem, po kterém mu zůstaly popáleniny(Citation: 662)(Citation: 27).
+    10. dubna ho okupanti poslali vrtulníkem do filtračního tábora v Mozdoku a šest nezletilých Čečenců ze Samašek odtud ten den propustili s modřinami a se stopami po kousnutích(Citation: 662)(Citation: 1136)(Citation: 738).
+    Před příjezdem zástupců Mezinárodního výboru Červeného kříže 11.-13. dubna stráž tábora zadrženým Čečencům pohrozila: „Oni odejdou, ale vy tady zůstanete“(Citation: 662).
+    18. dubna ruské ministerstvo vnitra propustilo Machmudemina Izijeva jako nevinného.
+    20. dubna v Sernovodsku vyprávěl pozorovatelům Memorialu o Mozdoku: „Při výsleších mě znovu bili, vyhrožovali zastřelením. Vyšetřovatel sám nebil, bili lidé v maskách, když odcházel z kupé“(Citation: 27).
+
+    V létě 1995 stráž u Assinovské věšela Ramzana Isajeva z Alchan-Jurtu, vesnice jihozápadně od Grozného, za pouta, pálila mu chodidla hořákem, svírala mu hlavu kovovou obručí a mučila ho elektrickým proudem a potom ho okupanti vydali výměnou za zajatce z ruské armády(Citation: 27).
+    V červenci 1995 ruští vojáci zavřeli Mikaela Ivgijeva, novináře čečenského časopisu „Orga“, na dva týdny do cisterny zakopané v zemi v Chankale, kde ho vojáci mučili elektrickým proudem a věšeli za ruce svázané za zády; Mikael Ivgijev přežil(Citation: 27).
+    23. prosince 1995 ruští vojáci zadrželi Ruslana Soslambekova na kontrolním stanovišti u vjezdu do Grozného a 28 dní ho drželi v táboře ministerstva vnitra v garážích na okraji města, kde strážní před jeho očima štvali na vězně psy a bitím jim ničili vnitřnosti, a potom ho propustili(Citation: 986).
+
+    Na začátku roku 1996 strážní tábora v Grozném zavěsili jednoho Čečence vodorovně a zbili ho a lékaři městské nemocnice č. 9 mu léčili přeražená žebra(Citation: 657)(Citation: 1152).
+    V únoru 1996 okupanti přivezli na výměnu do Šatoje, okresního střediska v horách na jihu Ičkerie, zajatého Čečence zbitého tak, že ho z obrněného transportéru vynesli na rukou, a armáda Ičkerie za něj vydala ruské vojáky(Citation: 27).
+    V březnu 1996 příslušníci ruského ministerstva vnitra drželi třináct dní v železniční cisterně v Chankale tři Čečence z kontrolního stanoviště mezi vesnicemi Gojty a Staryje Atagi jižně od Grozného, předstírali jejich zastřelení a řezali je nožem a v dubnu vojenští vyšetřovatelé v Chankale zaráželi jehly pod nehty Saidaši Šamachurovovi z vesnice Gikalovo.
+    Okupanti všechny čtyři vydali na výměnu (více: „Braní rukojmí“)(Citation: 657).
+
+    V květnu 1995 Sergej Kovaljov, vedoucí Pozorovatelské mise ruských ochránců lidských práv, napsal, že jeho skupina vyslechla více než sto Čečenců, bývalých vězňů ruských okupantů.
+    Podle jeho slov okupanti téměř každého z nich bili a ponižovali a mnohé mučili(Citation: 919).
+    V září 1995 zvláštní zpravodaj OSN pro mučení napsal vládě Ruska, že stráže táborů systematicky bily mnoho vězňů, aby z nich vynutily přiznání, že podporují Džochara Dudajeva(Citation: 738).
+    Ochránci lidských práv z Memorialu píšou, že si na kruté zacházení stěžovala většina lidí, kteří prošli filtračními tábory, a že prohlídky soudních lékařů jejich vyprávění potvrzují.
+    Podle zprávy Memorialu okupanti v jámách u vojenských útvarů mučili stále častěji a u Assinovské - i v roce 1996(Citation: 27).
+    V lednu 1997 ochránci lidských práv z Human Rights Watch napsali, že v roce 1996 ruští vojáci v Chankale dál mučili Čečence(Citation: 657).
+    Není známo, kolik takových zločinů okupační vojska spáchala od prosince 1994 do září 1996.
+    Ochránci lidských práv z Memorialu zveřejnili vyprávění zadržených Čečenců o bití a mučení v táborech v zimě a na jaře 1995(Citation: 922).
+
+    Ruské soudy neodsoudily za mučení a týrání Čečenců ani jednoho okupanta (více: „Beztrestnost pachatelů“)(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    Ruští vojáci drželi Čečence na svých základnách v Grozném a v Chankale přinejmenším do konce září(Citation: 27).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers beat and tortured detained Chechens.
@@ -92,6 +146,72 @@ description:
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     Russian servicemen held Chechens at their bases in Grozny and in Khankala at least until the end of September(Citation: 27).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci bili i torturowali zatrzymanych Czeczenów.
+
+    Rosyjscy żołnierze razem z milicjantami bili ich na punktach kontrolnych i podczas „zaczystek” (tak Rosjanie nazywali przeszukania domów i zatrzymania Czeczenów)(Citation: 662).
+    Konwojenci okupantów bili ich w ciężarówkach i śmigłowcach.
+    Przy wyładunku żołnierze zmuszali ich do biegu między dwoma szeregami strażników, którzy bili biegnących pałkami i kolbami(Citation: 27)(Citation: 662).
+
+    Na przesłuchaniach rosyjscy wojskowi i milicjanci żądali od Czeczenów, by przyznali, że walczyli, wskazali bojowników Sił Zbrojnych Iczkerii i miejsca, gdzie ukryto broń(Citation: 27).
+    W dołach, samochodach więziennych i cysternach rosyjscy strażnicy po kilka dób trzymali ich ze związanymi rękami, z zawiązanymi oczami, bez wody i jedzenia(Citation: 27)(Citation: 657).
+    Okupanci wypuszczali pobitych więźniów bez zarzutów albo oddawali na wymianę za wziętych do niewoli rosyjskich wojskowych (więcej: „Branie zakładników”)(Citation: 27).
+
+    Rosyjscy wojskowi i milicjanci, od żołnierzy na punktach kontrolnych po śledczych wojskowych w bazach, torturowali Czeczenów od grudnia 1994 roku do września 1996 roku.
+    25 grudnia 1994 roku koło osiedla Dolinskij na północny zachód od Groznego rosyjscy żołnierze zatrzymali i pobili Alego Israiłowa z Sernowodska, wsi na zachodzie Iczkerii.
+    Strażnicy obozu w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej, bili go jeszcze przez trzy dni i wypuścili.
+    Po pobiciu Ali Israiłow leczył się półtora miesiąca(Citation: 922).
+
+    Do końca stycznia 1995 roku OMON z Riazania, oddział rosyjskiej milicji, pilnował obozu filtracyjnego MSW Rosji w Mozdoku i torturował zatrzymanych Czeczenów na przesłuchaniach w wagonach więziennych (więcej: „System obozów filtracyjnych”).
+    Strażnicy, których MSW przysłało na zmianę 24-26 stycznia, nie torturowali na przesłuchaniach, ale bili więźniów(Citation: 27).
+
+    1 stycznia 1995 roku rosyjscy żołnierze zatrzymali koło fabryki konserw w Groznym Zakraiła Wajrajewa, a strażnicy w Mozdoku i w Piatigorsku, mieście na południu Rosji, pobili go tak, że pękła mu klatka piersiowa i uaktywniła się gruźlica.
+    Strażnicy obozu w Mozdoku przez osiem dób trzymali go, chorego, w wagonie więziennym, a potem wysłali do szpitala w Nazraniu, mieście w kontrolowanej przez Rosję Inguszetii(Citation: 922).
+    Od 3 stycznia do 15 lutego 1995 roku strażnicy obozu koło fabryki konserw w Groznym, konwojenci i strażnicy więzień w Piatigorsku i w Stawropolu, jeszcze jednym mieście na południu Rosji, bili Magomeda Mejrijewa z Groznego, a w Piatigorsku poszczuli go psem.
+    15 lutego okupanci wypuścili go w Mozdoku z bliznami po kolbach i pogryzieniach(Citation: 922).
+    23 stycznia 1995 roku na punkcie kontrolnym nr 13 między Sernowodskiem a sąsiednią wsią Samaszki funkcjonariusze MSW Rosji pobili Achmeda Idrisowa z Groznego, grożąc, że go zabiją, a 31 stycznia wypuścili go jako niewinnego, ze złamanymi żebrami(Citation: 922).
+    Wiosną 1995 roku strażnicy obozu koło fabryki konserw w Groznym dawali więźniom mocz zamiast wody(Citation: 988).
+    25 marca 1995 roku rosyjscy żołnierze zatrzymali Czeczena Isaniego Chanojewa w jego domu w Assinowskiej, stanicy na zachodzie Iczkerii.
+    Strażnicy jednostki wojskowej koło stanicy nocami bili go i torturowali prądem, a 6 kwietnia MSW wypuściło go z Mozdoku jako niewinnego(Citation: 27).
+
+    Od końca stycznia 1995 roku rosyjscy wojskowi trzymali zatrzymanych Czeczenów w dołach i samochodach więziennych przy jednostkach wojskowych, dokąd nie wpuszczali obrońców praw człowieka i prokuratorów.
+    Takie doły były w Chankale, głównej bazie wojsk okupacyjnych na wschodnich obrzeżach Groznego, i koło Assinowskiej(Citation: 27).
+
+    7 kwietnia 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) szturmowały Samaszki.
+    Tego dnia funkcjonariusze MSW zatrzymali na punkcie kontrolnym Machmudemina Izijewa z Samaszek, który szedł z rodziną do Sernowodska, i śmigłowcem wysłali go na polowe stanowisko dowodzenia wojsk rosyjskich koło Assinowskiej(Citation: 27).
+    8 kwietnia żołnierze wojsk wewnętrznych podczas przeszukań w Samaszkach bili kolbami czeczeńskich mężczyzn i nastolatków, a w jednostce wojskowej na północ od wsi i koło Assinowskiej żołnierze szczuli ich psami(Citation: 662)(Citation: 1136)(Citation: 738).
+    Koło Assinowskiej strażnicy przez trzy dni trzymali Machmudemina Izijewa bez wody i jedzenia w samochodzie więziennym na dnie dołu.
+    Na przesłuchaniach wojskowi bili go po nerkach i w pierś, podłączali mu do szyi przewody i torturowali prądem, po którym zostały oparzenia(Citation: 662)(Citation: 27).
+    10 kwietnia okupanci wysłali go śmigłowcem do obozu filtracyjnego w Mozdoku, a sześciu niepełnoletnich Czeczenów z Samaszek tego dnia wypuścili stamtąd posiniaczonych i ze śladami pogryzień(Citation: 662)(Citation: 1136)(Citation: 738).
+    Przed przyjazdem przedstawicieli Międzynarodowego Komitetu Czerwonego Krzyża 11-13 kwietnia strażnicy obozu zagrozili zatrzymanym Czeczenom: „Oni odejdą, a wy tu zostaniecie”(Citation: 662).
+    18 kwietnia MSW Rosji wypuściło Machmudemina Izijewa jako niewinnego.
+    20 kwietnia w Sernowodsku opowiedział on obserwatorom „Memoriału” o Mozdoku: „Na przesłuchaniach znowu bili, grozili rozstrzelaniem. Śledczy sam nie bił, bili ludzie w maskach, kiedy wychodził z przedziału”(Citation: 27).
+
+    Latem 1995 roku strażnicy koło Assinowskiej wieszali Ramzana Isajewa z Ałchan-Jurtu, wsi na południowy zachód od Groznego, za kajdanki, przypalali mu stopy palnikiem, ściskali głowę metalową obręczą i torturowali prądem, a potem okupanci oddali go za jeńca z armii rosyjskiej(Citation: 27).
+    W lipcu 1995 roku rosyjscy żołnierze na dwa tygodnie wsadzili Mikaeła Iwgijewa, dziennikarza czeczeńskiego czasopisma „Orga”, do zakopanej w ziemi cysterny w Chankale, gdzie wojskowi torturowali go prądem i wieszali za związane na plecach ręce; Mikaeł Iwgijew przeżył(Citation: 27).
+    23 grudnia 1995 roku rosyjscy wojskowi zatrzymali Rusłana Sosłambekowa na punkcie kontrolnym przy wjeździe do Groznego i przez 28 dni trzymali w obozie MSW w garażach na obrzeżach miasta, gdzie strażnicy przy nim szczuli więźniów psami i odbijali im wnętrzności, a potem go wypuścili(Citation: 986).
+
+    Na początku 1996 roku strażnicy obozu w Groznym powiesili Czeczena poziomo i pobili, a lekarze szpitala miejskiego nr 9 leczyli mu połamane żebra(Citation: 657)(Citation: 1152).
+    W lutym 1996 roku okupanci przywieźli na wymianę do Szatoju, centrum rejonu w górach na południu Iczkerii, czeczeńskiego jeńca, pobitego tak, że z transportera opancerzonego wyniesiono go na rękach, i armia Iczkerii oddała za niego rosyjskich żołnierzy(Citation: 27).
+    W marcu 1996 roku żołnierze MSW Rosji przez trzynaście dób trzymali w cysternie kolejowej w Chankale trzech Czeczenów z punktu kontrolnego między Gojtami a Starymi Atagami, wsiami na południe od Groznego, pozorowali ich rozstrzelanie i cięli ich nożem, a w kwietniu śledczy wojskowi w Chankale wbijali igły pod paznokcie Saidaszowi Szamachurowowi ze wsi Gikałowo.
+    Okupanci oddali wszystkich czterech na wymianę (więcej: „Branie zakładników”)(Citation: 657).
+
+    W maju 1995 roku Siergiej Kowalow, szef Misji Obserwacyjnej rosyjskich obrońców praw człowieka, napisał, że jego grupa rozmawiała z ponad stu Czeczenami, byłymi więźniami rosyjskich okupantów.
+    Według niego prawie każdego z nich okupanci bili i poniżali, a wielu torturowali(Citation: 919).
+    We wrześniu 1995 roku specjalny sprawozdawca ONZ do spraw tortur napisał do rządu Rosji, że strażnicy obozów systematycznie bili wielu więźniów, żeby wymusić przyznanie się do popierania Dżochara Dudajewa(Citation: 738).
+    Obrońcy praw człowieka z „Memoriału” piszą, że na okrutne traktowanie skarżyła się większość ludzi, którzy przeszli przez obozy filtracyjne, a badania lekarzy sądowych potwierdzają ich relacje.
+    Według raportu „Memoriału” w dołach przy jednostkach wojskowych okupanci torturowali coraz częściej, a koło Assinowskiej - także w 1996 roku(Citation: 27).
+    W styczniu 1997 roku obrońcy praw człowieka z Human Rights Watch napisali, że w 1996 roku rosyjscy wojskowi nadal torturowali Czeczenów w Chankale(Citation: 657).
+    Nie wiadomo, ile takich zbrodni popełniły wojska okupacyjne od grudnia 1994 roku do września 1996 roku.
+    Obrońcy praw człowieka z „Memoriału” opublikowali relacje zatrzymanych Czeczenów o biciu i torturach w obozach zimą i wiosną 1995 roku(Citation: 922).
+
+    Rosyjskie sądy nie skazały ani jednego okupanta za tortury i katowanie Czeczenów (więcej: „Bezkarność sprawców”)(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    Rosyjscy wojskowi co najmniej do końca września przetrzymywali Czeczenów w swoich bazach w Groznym i w Chankale(Citation: 27).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти били й катували затриманих чеченців.

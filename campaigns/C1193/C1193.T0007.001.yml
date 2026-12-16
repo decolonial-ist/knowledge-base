@@ -1,31 +1,96 @@
 type: procedure
 id: C1193.T0007.001
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0007.001:
-    en: Lies about Its Own Actions
-    uk: Брехня про власні дії
-    ru: Ложь о собственных действиях
-people: nokhchi
+  T0007.001: Lies about Its Own Actions
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Ruský prezident Jelcin, ruští ministři a generálové po celou válku popírali zločiny okupačních vojsk, připisovali je armádě Ičkerie a čečenské civilisty, které zabili ruští vojáci, vydávali za její bojovníky.
+
+    1. prosince 1994, deset dní před otevřenou invazí, předseda ruské vlády Černomyrdin nařízením č. 1886-r zřídil Dočasné informační centrum (více: „Cenzura“)(Citation: 1341).
+    Ochránci lidských práv z Memorialu píší, že centrum začalo téměř okamžitě šířit dezinformace a bránit v práci ruským a zahraničním novinářům v Ičkerii(Citation: 27).
+
+    Na dotazy zpravodajů OSN a poslanců ruského parlamentu ruská vláda, velení okupačních vojsk a vojenská prokuratura odpovídaly, že na vojáky útočila armáda Ičkerie a že žádná oznámení o zločinech nepřišla(Citation: 739)(Citation: 27).
+
+    Ruští ministři, generálové a tiskové služby popírali, že armáda na podzim 1994 bojovala v Ičkerii(Citation: 729)(Citation: 713)(Citation: 1085)(Citation: 1414)(Citation: 27) a že letci v prosinci 1994 bombardovali Groznyj(Citation: 27)(Citation: 986)(Citation: 718).
+    Ruský ministr spravedlnosti Kovaljov 4. února 1995 řekl, že s kolegy navštívil Ičkerii a nenašel jediný případ rabování ruskými vojáky(Citation: 27).
+
+    Operační štáb ruské vlády a ruští vojenští činitelé připisovali armádě Ičkerie zničení obytných čtvrtí Grozného v prosinci 1994(Citation: 1426)(Citation: 27) a vraždění civilistů ve městech Šali v lednu 1995(Citation: 1431)(Citation: 27) a Gudermes v dubnu 1995(Citation: 27).
+
+    Ruský prezident Jelcin sliboval zastavit bombardování nebo oznamoval, že boje skončily, 27. prosince 1994(Citation: 27), 19. ledna 1995(Citation: 1323)(Citation: 1257), 10. května 1995(Citation: 1276) a 5. dubna 1996(Citation: 988), předseda vlády Černomyrdin - 17. července 1996(Citation: 27).
+    Po každém prohlášení ruská vojska dál bombardovala vesnice a města Ičkerie a útočila na ně(Citation: 27)(Citation: 988).
+
+    7. dubna 1995 vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) zaútočila na Samašky, vesnici na západě Ičkerie.
+    Během 7. a 8. dubna okupanti zabili ve vesnici 103 čečenských civilistů (více: „Masové vraždění civilistů“)(Citation: 662).
+    Večer 7. dubna první kanál ruské televize a televizní stanice NTV s odvoláním na agenturu Interfax a ruské vojenské činitele oznámily, že bojovníci armády Ičkerie zastřelili stařešiny vesnice.
+    Téhož dne ruští vojáci ostřelovali auta, ve kterých se stařešinové a mulla vraceli z jednání.
+    Všech osm lidí v autech zůstalo naživu.
+    11. dubna pět stařešinů ze Samašek předalo ochráncům lidských práv z Memorialu prohlášení: „Prohlášení vojenského vedení ministerstva vnitra Ruska — výmysl od začátku do konce“(Citation: 1136).
+    29. května komise ruského parlamentu pro vyšetření příčin války v Ičkerii uznala zprávy o zastřelení stařešinů za lež(Citation: 662).
+
+    8. dubna 1995 agentura ITAR-TASS oznámila, že ruská vojska v Samaškách zabila v boji více než 130 bojovníků armády Ičkerie.
+    11. dubna zástupce ruského ministerstva vnitra uvedl zpravodaji NTV 120 bojovníků zabitých ruskými vojáky a řekl, že čečenští civilisté před útokem odešli.
+    Téhož dne místopředseda ruské vlády Soskovec na otázku zpravodaje NTV o zabíjení žen a mužů ve vesnici odpověděl: „Ne, nic takového není“(Citation: 662).
+    Ruští vyšetřovatelé ve filtračním táboře v Mozdoku, městě v Ruskem ovládané Severní Osetii, nabízeli Machmudeminu Izijevovi ze Samašek, aby podepsal výpověď, že jako první stříleli čečenští bojovníci.
+    18. dubna ho ruští vojáci propustili bez obvinění(Citation: 27)(Citation: 662).
+    Předseda komise ruského parlamentu pro vyšetření příčin války Govoruchin po cestě do Samašek 14. dubna řekl poslancům, že tam napočítal „asi padesát zničených nebo poškozených domů“(Citation: 662).
+    1. května 1995 ochránce lidských práv Sergej Kovaljov řekl na slyšení v Kongresu USA, že jeho skupina ochránců lidských práv sestavila seznam 374 zničených domů ve vesnici(Citation: 1038).
+    V červenci část členů komise ruského parlamentu napsala závěr jménem celé komise: „ze seznamu [zabitých Čečenců z vesnice] je třeba vyřadit muže. Lidé, kteří drželi v rukou samopal nebo granátomet, nemohou být považováni za civilní obyvatele“.
+    Ve zprávě Pozorovatelské mise ruských ochránců lidských práv se uvádí, že tak poslanci zapsali mezi bojovníky armády Ičkerie všechny muže ze Samašek.
+    Mise jmenovitě uvedla všech 103 Čečenců, které okupanti zabili, - 90 mužů a 13 žen.
+    Čtyři z nich drželi v rukou zbraň(Citation: 662).
+    15. srpna 1995 ruská vláda odpověděla zvláštnímu zpravodaji OSN pro mučení, že domy v Samaškách zničili bojovníci armády Ičkerie a že vojenská prokuratura žádná oznámení o popravách Čečenců bez soudu nedostala(Citation: 738).
+
+    Velitel okupačních vojsk Škirko popíral bombardování vesnice Rošni-Ču v říjnu 1995(Citation: 1436).
+    Ruští generálové popírali ostřelování osady Novogrozněnskij v únoru 1996(Citation: 27).
+    Velitel okupačních vojsk Tichomirov v březnu 1996 prohlásil, že vojenská prokuratura nedostala žádná oznámení o rabování(Citation: 27), a v dubnu 1996 popíral, že jeho podřízení zabili prezidenta Ičkerie Džochara Dudajeva(Citation: 27).
+
+    Velitel okupačních vojsk Škirko uvedl 267 obětí mezi obyvateli Gudermesu, na který ruská vojska útočila v prosinci 1995.
+    Ochránci lidských práv z Memorialu píší, že toto číslo je značně podhodnocené(Citation: 27).
+    Ruský ministr obrany Gračov zapsal mezi bojovníky armády Ičkerie čečenské civilisty, které jeho vojska zabila v osadě Novogrozněnskij v únoru 1996(Citation: 27).
+    Zástupce ruských vojsk připsal čečenským bojovníkům převlečeným do ruských uniforem rabování, kterého se ruští vojáci dopustili ve vesnici Sernovodsk v březnu 1996 (více: „Plenění“)(Citation: 27).
+
+    28. března 1996 ruský letec shodil bombu na Katyr-Jurt, vesnici jihozápadně od Grozného, a zabil devět lidí z rodiny Chažgirijevových (více: „Nerozlišující útoky“).
+    Den nato velitel okupačních vojsk Tichomirov podle zprávy agentury Interfax přiznal, že posádka bombardovala bez rozkazu, a rodině se omluvil(Citation: 27)(Citation: 1437).
+    31. března ruský prezident Jelcin v projevu k občanům Ruska slíbil zastavit ofenzivu.
+    V noci na 3. dubna a 4. dubna ruští letci bombardovali Šalaži, vesnici jihozápadně od Grozného, a zabili tři Čečence(Citation: 27)(Citation: 988).
+    Velitel ruského vojenského letectva Dějněkin a Tichomirov označili bombardování za provokaci(Citation: 27).
+    10. dubna Dějněkin řekl na tiskové konferenci, kterou odvysílal pořad „Vesti“ televizní stanice RTR: „ani Katyr-Jurt, ani dvakrát Šalaži, ani žádné jiné obce federální VVS [ruské vojenské letectvo] a letectvo pozemních vojsk nebombardovaly a bombardovat neplánovaly“.
+    Generál dodal, že bomby ve vesnicích odpalují bojovníci armády Ičkerie(Citation: 27).
+    Kurejš Chažgirijev, Čečenec z Katyr-Jurtu, jehož příbuzné zabil ruský letec, 22. dubna řekl veřejnému tribunálu ruské nadace Glasnosť v Moskvě: „Nemohu poslouchat, jak generál Dějněkin rouhavě prohlašuje, že nebombardovali. Nenacházím slov! Hanba generálovi“(Citation: 988).
+    Ruští prokurátoři přerušili řízení o bombardování Katyr-Jurtu a Šalaži (více: „Beztrestnost pachatelů“).
+    V listopadu 1997 vojenská prokuratura Ruska v dopise Memorialu přiznala, že Katyr-Jurt bombardovalo letadlo ruských vojsk, a o Šalaži napsala, že ruské letectvo tam útočilo na armádu Ičkerie(Citation: 27).
+
+    Generálové okupačních vojsk popírali ostřelování města Urus-Martan v květnu 1996(Citation: 1278)(Citation: 27).
+    Zástupce ruského letectva popíral bombardování Nožaj-Jurtovského okresu na jihovýchodě Ičkerie 3. června 1996, třetí den zastavení palby, na kterém se dohodly Rusko a Ičkerie(Citation: 27)(Citation: 1362).
+    V červenci 1996 ruští vojáci drželi zadržené Čečence v jámách v Chankale, hlavní základně okupačních vojsk na východním okraji Grozného.
+    Téhož měsíce vojenský prokurátor ruských vojsk na severním Kavkaze Solovjov odpověděl poslanci ruského parlamentu Juliji Rybakovovi, že žádné neoficiální filtrační tábory nenašel.
+    Do 5. srpna okupanti zadržené propustili(Citation: 27).
+
+    Velitel Tichomirov zapsal mezi bojovníky čečenské civilisty, které ruští letci zabili ve městě Šali v dubnu 1996(Citation: 27).
+    Štáb okupačních vojsk připsal armádě Ičkerie ostřelování města Urus-Martan v květnu 1996, při kterém posádky ruských vrtulníků zabíjely obyvatele města(Citation: 27)(Citation: 988).
+    Ruští vojenští činitelé nejednou prohlašovali, že se armáda Ičkerie brání v mešitách a kulturních památkách.
+    Ředitel Národního muzea Čečenské republiky Isa Adajev v květnu 1996 řekl veřejnému tribunálu nadace Glasnosť v Praze, že to není pravda(Citation: 988).
+    Generál Šamanov, který velel útoku na vesnici Machkety, zapsal mezi bojovníky armády Ičkerie čečenské civilisty, které tam ruská vojska zabila v červenci 1996(Citation: 27)(Citation: 1127).
+
+    V srpnu 1996, když Ozbrojené síly Ičkerie obklíčily okupanty v Grozném, velení okupačních vojsk a ruský ministr obrany Rodionov prohlašovali, že kontrolují centrum města(Citation: 27)(Citation: 1366).
+
+    Ochránci lidských práv z Memorialu píší, že mnohé zprávy ruských novin, rozhlasu a televize o krutostech armády Ičkerie s odvoláním na oficiální ruské zdroje se při ověření ukázaly jako lež(Citation: 27).
+
+    21. listopadu 1997, téměř rok poté, co z Ičkerie odešla poslední ruská vojska, náměstek hlavního vojenského prokurátora Ruska Smirnov napsal Memorialu, že Rošni-Ču bombardovalo osm bitevních letounů, jejichž příslušnost prokuratura nezjistila.
+    Prokurátor popíral, že v srpnu 1996 vojáci 101. brigády vnitřních vojsk ministerstva vnitra brali čečenské muže jako rukojmí u „15. městečka“, své základny v Grozném.
+    Brigáda muže propouštěla, když příbuzní splnili její požadavky (více: „Braní rukojmí“)(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Throughout the war, Russian President Yeltsin, Russian ministers and generals denied the crimes of the occupation troops, attributed them to the army of Ichkeria, and passed off peaceful Chechens killed by the Russian military as its fighters.
@@ -103,6 +168,83 @@ description:
     On 21 November 1997, almost a year after the last Russian troops had left Ichkeria, Smirnov, deputy chief military prosecutor of Russia, wrote to Memorial that Roshni-Chu had been bombed by eight attack aircraft whose affiliation the prosecutor's office had not established.
     The prosecutor denied that in August 1996 soldiers of the 101st Brigade of the Internal Troops of the Ministry of Internal Affairs had taken Chechen men hostage at the "15th Gorodok", their base in Grozny.
     The brigade released the men when their relatives met its demands (see: "Hostage-Taking")(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Prezydent Rosji Jelcyn, rosyjscy ministrowie i generałowie przez całą wojnę zaprzeczali zbrodniom wojsk okupacyjnych, przypisywali je armii Iczkerii, a czeczeńskich cywilów, których zabili rosyjscy wojskowi, przedstawiali jako jej bojowników.
+
+    1 grudnia 1994 roku, dziesięć dni przed otwartą inwazją, przewodniczący rządu Rosji Czernomyrdin zarządzeniem nr 1886-r utworzył Tymczasowe Centrum Informacyjne (więcej: „Cenzura”)(Citation: 1341).
+    Obrońcy praw człowieka z „Memoriału” piszą, że centrum niemal od razu zaczęło szerzyć dezinformację i przeszkadzać w pracy rosyjskim i zagranicznym dziennikarzom w Iczkerii(Citation: 27).
+
+    Na zapytania sprawozdawców ONZ i deputowanych rosyjskiego parlamentu rząd Rosji, dowództwo wojsk okupacyjnych i prokuratura wojskowa odpowiadały, że na żołnierzy napadała armia Iczkerii, a zgłoszeń o zbrodniach nie było(Citation: 739)(Citation: 27).
+
+    Rosyjscy ministrowie, generałowie i biura prasowe zaprzeczali, że armia walczyła w Iczkerii jesienią 1994 roku(Citation: 729)(Citation: 713)(Citation: 1085)(Citation: 1414)(Citation: 27) i że lotnicy bombardowali Grozny w grudniu 1994 roku(Citation: 27)(Citation: 986)(Citation: 718).
+    Minister sprawiedliwości Rosji Kowalow 4 lutego 1995 roku powiedział, że razem z kolegami był w Iczkerii i nie znalazł ani jednego przypadku grabieży dokonanej przez rosyjskich żołnierzy(Citation: 27).
+
+    Sztab operacyjny rządu Rosji i rosyjscy wojskowi przypisywali armii Iczkerii zburzenie dzielnic mieszkalnych Groznego w grudniu 1994 roku(Citation: 1426)(Citation: 27) oraz zabójstwa cywilów w miastach Szali w styczniu 1995 roku(Citation: 1431)(Citation: 27) i Gudermes w kwietniu 1995 roku(Citation: 27).
+
+    Prezydent Rosji Jelcyn obiecywał przerwać bombardowania albo ogłaszał, że walki się skończyły, 27 grudnia 1994 roku(Citation: 27), 19 stycznia 1995 roku(Citation: 1323)(Citation: 1257), 10 maja 1995 roku(Citation: 1276) i 5 kwietnia 1996 roku(Citation: 988), a przewodniczący rządu Czernomyrdin - 17 lipca 1996 roku(Citation: 27).
+    Po każdym oświadczeniu wojska rosyjskie dalej bombardowały i szturmowały wsie i miasta Iczkerii(Citation: 27)(Citation: 988).
+
+    7 kwietnia 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) szturmowały Samaszki, wieś na zachodzie Iczkerii.
+    7 i 8 kwietnia okupanci zabili we wsi 103 czeczeńskich cywilów (więcej: „Masowe zabójstwa cywilów”)(Citation: 662).
+    Wieczorem 7 kwietnia pierwszy kanał rosyjskiej telewizji i kanał telewizyjny NTW, powołując się na agencję „Interfax” i rosyjskich wojskowych, podały, że bojownicy armii Iczkerii rozstrzelali starszyznę wsi.
+    Tego dnia rosyjscy żołnierze ostrzelali samochody, którymi starszyzna i mułła wracali z rokowań.
+    Wszystkie osiem osób w samochodach przeżyło.
+    11 kwietnia pięciu członków starszyzny Samaszek przekazało obrońcom praw człowieka z „Memoriału” oświadczenie: „Oświadczenie wojskowego kierownictwa MSW Rosji — wymysł od początku do końca”(Citation: 1136).
+    29 maja komisja rosyjskiego parlamentu badająca przyczyny wojny w Iczkerii uznała doniesienia o rozstrzelaniu starszyzny za kłamstwo(Citation: 662).
+
+    8 kwietnia 1995 roku agencja ITAR-TASS podała, że wojska rosyjskie zabiły w Samaszkach w walce ponad 130 bojowników armii Iczkerii.
+    11 kwietnia przedstawiciel MSW Rosji podał korespondentowi NTW liczbę 120 bojowników zabitych przez rosyjskich wojskowych i powiedział, że czeczeńscy cywile odeszli przed szturmem.
+    Tego dnia zastępca przewodniczącego rządu Rosji Soskowiec na pytanie korespondenta NTW o zabójstwa kobiet i mężczyzn we wsi odpowiedział: „Nie, nic takiego nie ma”(Citation: 662).
+    Rosyjscy śledczy w obozie filtracyjnym w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej, proponowali Machmudeminowi Izijewowi z Samaszek, żeby podpisał zeznania, że pierwsi strzelali czeczeńscy bojownicy.
+    18 kwietnia rosyjscy wojskowi wypuścili go bez zarzutów(Citation: 27)(Citation: 662).
+    Przewodniczący komisji rosyjskiego parlamentu badającej przyczyny wojny Goworuchin po wizycie w Samaszkach 14 kwietnia powiedział deputowanym, że naliczył tam „około pięćdziesięciu zburzonych lub uszkodzonych domów”(Citation: 662).
+    1 maja 1995 roku obrońca praw człowieka Siergiej Kowalow powiedział na przesłuchaniu w Kongresie USA, że jego grupa obrońców praw człowieka sporządziła listę 374 zburzonych domów we wsi(Citation: 1038).
+    W lipcu część członków komisji rosyjskiego parlamentu napisała wnioski w imieniu całej komisji: „z listy [zabitych Czeczenów ze wsi] trzeba wyłączyć mężczyzn. Ludzie, którzy trzymali w rękach automat albo granatnik, nie mogą być uważani za cywilów”.
+    W raporcie Misji Obserwacyjnej rosyjskich obrońców praw człowieka napisano, że w ten sposób deputowani zaliczyli do bojowników armii Iczkerii wszystkich mężczyzn z Samaszek.
+    Misja wymieniła imiennie wszystkich 103 Czeczenów, których zabili okupanci, - 90 mężczyzn i 13 kobiet.
+    Cztery z tych osób trzymały w rękach broń(Citation: 662).
+    15 sierpnia 1995 roku rząd Rosji odpowiedział Specjalnemu Sprawozdawcy ONZ do spraw tortur, że domy w Samaszkach zburzyli bojownicy armii Iczkerii, a prokuratura wojskowa nie dostała zgłoszeń o egzekucjach Czeczenów bez sądu(Citation: 738).
+
+    Dowódca wojsk okupacyjnych Szkirko zaprzeczał bombardowaniu wsi Roszni-Czu w październiku 1995 roku(Citation: 1436).
+    Rosyjscy generałowie zaprzeczali ostrzałom osiedla Nowogroznienskij w lutym 1996 roku(Citation: 27).
+    Dowódca wojsk okupacyjnych Tichomirow w marcu 1996 roku oświadczył, że do prokuratury wojskowej nie wpłynęły zgłoszenia o grabieżach(Citation: 27), a w kwietniu 1996 roku zaprzeczał, że jego podwładni zabili prezydenta Iczkerii Dżochara Dudajewa(Citation: 27).
+
+    Dowódca wojsk okupacyjnych Szkirko podał liczbę 267 ofiar wśród mieszkańców Gudermesu, który wojska rosyjskie szturmowały w grudniu 1995 roku.
+    Obrońcy praw człowieka z „Memoriału” piszą, że ta liczba jest znacznie zaniżona(Citation: 27).
+    Minister obrony Rosji Graczow zaliczył do bojowników armii Iczkerii czeczeńskich cywilów, których jego wojska zabiły w osiedlu Nowogroznienskij w lutym 1996 roku(Citation: 27).
+    Przedstawiciel rosyjskich wojskowych przypisał czeczeńskim bojownikom przebranym w rosyjskie mundury grabieże, których rosyjscy żołnierze dopuścili się we wsi Siernowodsk w marcu 1996 roku (więcej: „Grabież”)(Citation: 27).
+
+    28 marca 1996 roku rosyjski lotnik zrzucił bombę na Katyr-Jurt, wieś na południowy zachód od Groznego, i zabił dziewięć osób z rodziny Chażgirijewów (więcej: „Ataki bez rozróżnienia”).
+    Następnego dnia dowódca wojsk okupacyjnych Tichomirow, jak podała agencja „Interfax”, przyznał, że załoga bombardowała bez rozkazu, i przeprosił rodzinę(Citation: 27)(Citation: 1437).
+    31 marca prezydent Rosji Jelcyn obiecał w orędziu do obywateli Rosji przerwać ofensywę.
+    W nocy z 2 na 3 kwietnia oraz 4 kwietnia rosyjscy lotnicy bombardowali Szałaży, wieś na południowy zachód od Groznego, i zabili trzech Czeczenów(Citation: 27)(Citation: 988).
+    Dowódca rosyjskiego lotnictwa wojskowego Diejniekin i Tichomirow nazwali bombardowanie prowokacją(Citation: 27).
+    10 kwietnia Diejniekin powiedział na konferencji prasowej, którą pokazały „Wiesti” kanału telewizyjnego RTR: „ani Katyr-Jurtu, ani dwukrotnie Szałaży, ani żadnych innych miejscowości federalne WWS [rosyjskie siły powietrzne] i lotnictwo wojsk lądowych nie bombardowały i nie planowały bombardować”.
+    Generał dodał, że bomby we wsiach detonują bojownicy armii Iczkerii(Citation: 27).
+    Kurejsz Chażgirijew, Czeczen z Katyr-Jurtu, którego bliskich zabił rosyjski lotnik, 22 kwietnia powiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Moskwie: „Nie mogę słuchać, jak generał Diejniekin bluźnierczo oświadcza, że oni nie bombardowali. Brak mi słów! Hańba generałowi”(Citation: 988).
+    Rosyjscy prokuratorzy zawiesili sprawy o bombardowania Katyr-Jurtu i Szałaży (więcej: „Bezkarność sprawców”).
+    W listopadzie 1997 roku prokuratura wojskowa Rosji przyznała w liście do „Memoriału”, że Katyr-Jurt zbombardował samolot wojsk rosyjskich, a o Szałaży napisała, że rosyjskie lotnictwo uderzało tam w armię Iczkerii(Citation: 27).
+
+    Generałowie wojsk okupacyjnych zaprzeczali ostrzałom miasta Urus-Martan w maju 1996 roku(Citation: 1278)(Citation: 27).
+    Przedstawiciel rosyjskiego lotnictwa zaprzeczał bombardowaniu rejonu nożaj-jurtowskiego na południowym wschodzie Iczkerii 3 czerwca 1996 roku, w trzecim dniu zawieszenia broni, na które umówiły się Rosja i Iczkeria(Citation: 27)(Citation: 1362).
+    W lipcu 1996 roku rosyjscy żołnierze trzymali zatrzymanych Czeczenów w dołach w Chankale, głównej bazie wojsk okupacyjnych na wschodnim skraju Groznego.
+    W tym miesiącu prokurator wojskowy wojsk rosyjskich na Kaukazie Północnym Sołowjow odpowiedział deputowanemu rosyjskiego parlamentu Julijowi Rybakowowi, że nieoficjalnych obozów filtracyjnych nie znalazł.
+    Do 5 sierpnia okupanci wypuścili zatrzymanych(Citation: 27).
+
+    Dowódca Tichomirow zaliczył do bojowników czeczeńskich cywilów, których rosyjscy lotnicy zabili w mieście Szali w kwietniu 1996 roku(Citation: 27).
+    Sztab wojsk okupacyjnych przypisał armii Iczkerii ostrzały miasta Urus-Martan w maju 1996 roku, podczas których załogi rosyjskich śmigłowców zabijały mieszkańców miasta(Citation: 27)(Citation: 988).
+    Rosyjscy wojskowi nieraz oświadczali, że armia Iczkerii broni się w meczetach i zabytkach kultury.
+    Dyrektor Muzeum Narodowego Republiki Czeczeńskiej Isa Adajew w maju 1996 roku powiedział trybunałowi społecznemu fundacji „Głasnost” w Pradze, że to nieprawda(Citation: 988).
+    Generał Szamanow, który dowodził szturmem na wieś Machkiety, zaliczył do bojowników armii Iczkerii czeczeńskich cywilów, których wojska rosyjskie zabiły tam w lipcu 1996 roku(Citation: 27)(Citation: 1127).
+
+    W sierpniu 1996 roku, gdy Siły Zbrojne Iczkerii okrążyły okupantów w Groznym, dowództwo wojsk okupacyjnych i minister obrony Rosji Rodionow ogłaszali, że kontrolują centrum miasta(Citation: 27)(Citation: 1366).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że wiele doniesień rosyjskich gazet, radia i telewizji o okrucieństwach armii Iczkerii, powołujących się na oficjalne rosyjskie źródła, po sprawdzeniu okazało się kłamstwem(Citation: 27).
+
+    21 listopada 1997 roku, prawie rok po tym, jak ostatnie wojska rosyjskie opuściły Iczkerię, zastępca głównego prokuratora wojskowego Rosji Smirnow napisał do „Memoriału”, że Roszni-Czu bombardowało osiem samolotów szturmowych, których przynależności prokuratura nie ustaliła.
+    Prokurator zaprzeczał, że w sierpniu 1996 roku żołnierze 101. brygady wojsk wewnętrznych MSW brali czeczeńskich mężczyzn jako zakładników przy „15. miasteczku”, swojej bazie w Groznym.
+    Brygada wypuszczała mężczyzn, gdy bliscy spełniali jej żądania (więcej: „Branie zakładników”)(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Президент Росії Єльцин, російські міністри та генерали всю війну заперечували злочини окупаційних військ, приписували їх армії Ічкерії, а мирних чеченців, яких убили російські військові, видавали за її бійців.

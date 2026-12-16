@@ -4,25 +4,26 @@ created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Forced Surrender of Fugitives and Rebels
-  uk: Примусова видача втікачів і повстанців
-  ru: Принудительная выдача беглых и повстанцев
+  TA0004: Defense Impairment
+  TA0005: Persistence
+name: Forced Surrender of Fugitives and Rebels
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou společenstvím, která se podrobila, ukládat povinnost odpírat útočiště účastníkům odporu a vydávat všechny, kdo unikli z moci agresora - povstalce, uprchlé vojáky a nevolníky, zajatce.
+    Povinnost se stvrzuje předpisem nebo smlouvou a stojí na kolektivní odpovědnosti: za ukrývání nebo neudání ručí celá osada - pokutami, konfiskacemi, zpustošením.
+    Tak agresor ničí samotnou funkci neovládaného prostoru - hor, lesů, svobodných okrajů - jako útočiště, kam lze před jeho mocí odejít: politolog a antropolog James Scott ukázal, že takové zóny útočiště (výslovně mezi nimi jmenuje Kavkaz) tvoří lidé, kteří záměrně utíkají před povinnostmi vůči státu, a politický teoretik Neil Roberts popsal sám útěk z nesvobody jako praxi svobody - a právě na ni vynucené vydávání uprchlých míří.
+    Rukama samotných podrobených mění agresor každou osadu, která se vzdala, v hráz proti těm, kdo ještě vzdorují.
   en: |-
     Aggressors may impose on subjugated communities the obligation to refuse shelter to members of the resistance and to hand over everyone who has escaped the aggressor's power - rebels, runaway soldiers and bondsmen, prisoners.
     The obligation is formalized in a decree or a treaty and rests on collective liability: the whole settlement answers for harboring or for failure to inform - with fines, confiscations, devastation.
     In this way the aggressor destroys the very function of uncontrolled space - mountains, forests, free borderlands - as a refuge beyond its power: political scientist and anthropologist James C. Scott showed that such zones of refuge (he explicitly names the Caucasus among them) are formed by people deliberately fleeing state exactions, and political theorist Neil Roberts described flight from bondage itself as a practice of freedom - the forced surrender of fugitives strikes precisely at it.
     With the hands of the subjugated themselves, the aggressor turns every settlement that has yielded into a barrier against those still resisting.
+  pl: |-
+    Agresorzy mogą nakładać na społeczności, które się podporządkowały, obowiązek odmawiania schronienia uczestnikom oporu i wydawania wszystkich, którzy uszli spod władzy agresora - powstańców, zbiegłych żołnierzy i ludzi niewolnych, jeńców.
+    Obowiązek ten ujmuje się w przepis lub umowę, a opiera się on na odpowiedzialności zbiorowej: za ukrywanie lub niedoniesienie odpowiada cała osada - grzywnami, konfiskatami, spustoszeniem.
+    W ten sposób agresor niszczy samą funkcję przestrzeni, której nie kontroluje - gór, lasów, wolnych pograniczy - jako schronienia, dokąd można ujść przed jego władzą: politolog i antropolog James Scott pokazał, że takie strefy schronienia (wśród nich wprost wymienia Kaukaz) tworzą ludzie, którzy celowo uciekają przed powinnościami wobec państwa, a teoretyk polityki Neil Roberts opisał samą ucieczkę z niewoli jako praktykę wolności - przymusowe wydawanie zbiegów uderza właśnie w nią.
+    Rękami samych podporządkowanych agresor zamienia każdą osadę, która się poddała, w zaporę przeciw tym, którzy jeszcze stawiają opór.
   uk: |-
     Агресори можуть покладати на підкорені спільноти обов'язок відмовляти у притулку учасникам опору і видавати всіх, хто пішов з-під влади агресора, - повстанців, збіглих солдатів і підневільних, полонених.
     Обов'язок оформлюється нормативом або договором і тримається на колективній відповідальності: за переховування чи недонесення відповідає все поселення - штрафами, конфіскаціями, розоренням.

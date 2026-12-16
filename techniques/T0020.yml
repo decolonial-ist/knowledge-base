@@ -4,20 +4,22 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-name:
-  en: Staging a Coup
-  uk: Організація перевороту
-  ru: Организация переворота
+  TA0003: Seizure of Governance
+name: Staging a Coup
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou iniciovat, sponzorovat a tajně koordinovat násilnou změnu vlády v kolonizované společnosti.
+    Svržením legitimní vlády silami vnitřní opozice, radikálních skupin nebo naverbovaných vojáků kolonizátor uměle vyvolává politickou krizi.
+    To mu umožňuje rychle nastolit loutkový režim, aniž by musel zahájit otevřenou vojenskou intervenci v plném rozsahu.
   en: |-
     Aggressors may initiate, sponsor, and covertly coordinate a violent change of power in the colonized society.
     By overthrowing the legitimate government using the forces of internal opposition, radical groups, or recruited military officers, the colonizer artificially creates a political crisis.
     This allows it to swiftly install a puppet regime without having to launch an open, full-scale military intervention.
+  pl: |-
+    Agresorzy mogą inicjować, sponsorować i potajemnie koordynować siłową zmianę władzy w kolonizowanym społeczeństwie.
+    Obalając prawowity rząd siłami wewnętrznej opozycji, grup radykalnych albo zwerbowanych wojskowych, kolonizator sztucznie wywołuje kryzys polityczny.
+    Pozwala mu to szybko ustanowić reżim marionetkowy bez konieczności rozpoczynania otwartej pełnoskalowej interwencji zbrojnej.
   uk: |-
     Агресори можуть ініціювати, спонсорувати та таємно координувати насильницьку зміну влади в колонізованому суспільстві.
     Шляхом повалення легітимного уряду силами внутрішньої опозиції, радикальних груп або завербованих військових колонізатор штучно створює політичну кризу.

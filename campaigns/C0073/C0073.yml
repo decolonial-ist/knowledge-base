@@ -3,18 +3,21 @@ id: C0073
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
-people: ukrainians
+people: Ukrainians
 first_seen: 1918-01-01
 last_seen: 1918-03-31
 contributors: []
-name:
-  en: Artificial Separatism and the Dismemberment of Territories (January – March 1918)
-  uk: Штучний сепаратизм і розчленування територій (січень – березень 1918)
-  ru: Искусственный сепаратизм и расчленение территорий (январь – март 1918)
+name: Artificial Separatism and the Dismemberment of Territories (January – March 1918)
 description:
+  cs: |-
+    Poté co byla vláda sovětského Ruska Brestlitevskou mírovou smlouvou donucena uznat nezávislost Ukrajiny, pokusila se udržet si kontrolu nad východními průmyslovými regiony.
+    Za tím účelem byl na území Donbasu a Kryvorižska uměle zkonstruován samostatný separatistický útvar (Doněcko-kryvorižská sovětská republika), který měl tyto země podřídit přímo ústředním ruským orgánům moci a obejít přitom Ukrajinskou lidovou republiku(Citation: 25)(Citation: 22).
   en: |-
     Having been forced to recognize Ukraine's independence under the Treaty of Brest-Litovsk, the government of Soviet Russia attempted to retain control over the eastern industrial regions.
     To this end, a separate separatist entity (the Donetsk–Kryvyi Rih Soviet Republic) was artificially constructed on the territory of the Donbas and the Kryvyi Rih region, with the aim of directly subordinating these lands to the central Russian authorities, bypassing the UNR(Citation: 25)(Citation: 22).
+  pl: |-
+    Zmuszony uznać niepodległość Ukrainy na mocy brzeskiego traktatu pokojowego, rząd Rosji Sowieckiej próbował utrzymać kontrolę nad wschodnimi regionami przemysłowymi.
+    W tym celu na terytorium Donbasu i Krzyworoża sztucznie skonstruowano odrębny separatystyczny twór (Doniecko-Krzyworoską Republikę Sowiecką), aby podporządkować te ziemie bezpośrednio centralnym rosyjskim organom władzy z pominięciem Ukraińskiej Republiki Ludowej(Citation: 25)(Citation: 22).
   uk: |-
     Вимушено визнавши незалежність України за Брестським мирним договором, уряд Радянської Росії спробував утримати контроль над східними промисловими регіонами.
     Для цього на території Донбасу та Криворіжжя було штучно сконструйовано окреме сепаратистське утворення (Донецько-Криворізьку радянську республіку) з метою прямого підпорядкування цих земель центральним російським органам влади в обхід УНР(Citation: 25)(Citation: 22).

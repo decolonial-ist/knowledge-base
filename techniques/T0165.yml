@@ -4,22 +4,26 @@ created: 2026-08-06
 modified: 2026-09-24
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Indiscriminate Attacks
-  uk: Невибіркові напади
-  ru: Неизбирательные нападения
+  TA0004: Defense Impairment
+name: Indiscriminate Attacks
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou vést nerozlišující útoky na místa, kde žijí lidé: útočit na město nebo vesnici jako na jediný cíl, zasypávat obytné čtvrti údery, které nemíří na konkrétní vojenský objekt, používat zbraně, které nelze zamířit nebo jejichž účinky nelze omezit - od plošného bombardování po kazetovou a termobarickou munici.
+    Tato technika popisuje samotný úder - jeho cíl, zbraň a počet lidí, které zabil; masakry lidí jako takových a celkový výsledek vyhlazování obyvatelstva popisuje technika „Masové vraždění civilistů“.
+    Dodatkový protokol I zakazuje útoky, „které nejsou zaměřeny na konkrétní vojenský objekt“, způsoby nebo prostředky, „které nemohou být zaměřeny na konkrétní vojenský objekt“ nebo „jejichž účinky nemohou být omezeny“ (článek 51; pravidla č. 11-13 studie Mezinárodního výboru Červeného kříže o obyčejovém právu); už Haagský řád zakazoval „jakýmkoli způsobem napadat nebo bombardovat nehájená města, vesnice, obydlí“ (článek 25) a Římský statut kriminalizuje útoky na nehájená sídla a vědomě nepřiměřený úder (články 8(2)(b)(v) a 8(2)(b)(iv)).
+    Evropský soud pro lidská práva shledal, že použití těžkých neřízených bomb v obydlené oblasti je neslučitelné s náležitou opatrností a porušuje právo na život (Isayeva proti Rusku, 2005, § 191).
   en: |-
     Aggressors may carry out indiscriminate attacks on places where people live: strike a town or village as a single target, bring down on residential areas blows directed at no specific military objective, use weapons that cannot be aimed or whose effects cannot be limited - from area bombardment to cluster and thermobaric munitions.
     This technique describes the strike itself - its target, its weapon and the number of people it killed; massacres of people as such and the overall toll of the extermination of a population are described by the technique "Mass Killings of Civilians".
     Additional Protocol I prohibits attacks "which are not directed at a specific military objective" and methods or means "which cannot be directed at a specific military objective" or "the effects of which cannot be limited" (Article 51; customary Rules 11-13 of the ICRC study); the Hague Regulations already forbade "the attack or bombardment, by whatever means, of towns, villages, dwellings, or buildings which are undefended" (Article 25), and the Rome Statute criminalizes attacks on undefended settlements and knowingly disproportionate strikes (Articles 8(2)(b)(v) and 8(2)(b)(iv)).
     The European Court of Human Rights has held that the use of heavy unguided bombs in a populated area is impossible to reconcile with the required degree of caution and violates the right to life (Isayeva v.
     Russia, 2005, § 191).
+  pl: |-
+    Agresorzy mogą prowadzić ataki bez rozróżnienia na miejsca, w których mieszkają ludzie: uderzać w miasto lub wieś jak w jeden cel, razić dzielnice mieszkalne uderzeniami, które nie są skierowane przeciwko określonemu celowi wojskowemu, używać broni, której nie da się wycelować albo której skutków nie da się ograniczyć - od bombardowań obszarowych po amunicję kasetową i termobaryczną.
+    Ta technika opisuje samo uderzenie - jego cel, broń i liczbę ludzi, których zabiło; rozprawianie się z ludźmi jako takimi i ogólny bilans eksterminacji ludności opisuje technika „Masowe zabójstwa cywilów”.
+    Protokół dodatkowy I zabrania ataków, „które nie są skierowane przeciwko określonemu celowi wojskowemu”, metod lub środków, „jakie nie mogą być ograniczone do określonego celu wojskowego” albo „których skutki nie mogą być ograniczone” (artykuł 51; zasady zwyczajowe 11-13 studium MKCK); już Regulamin haski zabraniał „atakowania lub bombardowania w jaki bądź sposób bezbronnych wsi, domów mieszkalnych” (artykuł 25), a Statut rzymski uznaje za zbrodnię ataki na bezbronne miejscowości i świadomie nieproporcjonalne uderzenie (artykuły 8(2)(b)(v) i 8(2)(b)(iv)).
+    Europejski Trybunał Praw Człowieka uznał użycie ciężkich bomb niekierowanych w zamieszkanej miejscowości za niemożliwe do pogodzenia z należytą ostrożnością i za naruszenie prawa do życia (Isayeva przeciwko Rosji, 2005, § 191).
   uk: |-
     Агресори можуть вести невибіркові напади на місця, де живуть люди: бити по місту чи селу як по єдиній цілі, обрушувати на житлові квартали удари, не спрямовані на конкретний воєнний об'єкт, застосовувати зброю, яку неможливо навести або обмежити в наслідках, - від площадних бомбардувань до касетних і об'ємно-детонуючих боєприпасів.
     Ця техніка описує сам удар - його ціль, зброю і число вбитих ним; розправи над людьми як такими та загальний підсумок винищення населення описує техніка «Масові вбивства цивільних».

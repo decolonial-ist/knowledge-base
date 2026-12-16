@@ -1,36 +1,34 @@
 type: procedure
 id: C1166.T0140
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium prosekávalo a rozšiřovalo průseky v lesích Malého Čečenska (rovinné a podhorské západní části Čečenska).
+    Historik N. I. Pokrovskij píše o roce 1848: „V lednu - únoru R. K. Frejtag čistil a rozšiřoval Gojtinský a Gechinský průsek“(Citation: 129).
+    Voroncov, místodržitel a vrchní velitel na Kavkaze, vyložil účel průseků ministru války Černyševovi ve služebním dopise (přípisu) z 25. října 1847: „Tyto průseky spolu s těmi, které byly proseknuty v zimě z roku 1845 na rok 1846, umožňují pronikat do Čečenska z několika stran a trestat nepřátelské auly; stísnění v prostředcích k životu a při pohledu na své neustálé nezdary Čečenci váhají a ve velkém počtu rodin se už stěhují na naše území“(Citation: 126).
+    Císař Mikuláš I. připsal na zprávu rezoluci „Souhlasím“ (6. listopadu 1847; s jednou organizační výhradou - že není možné zformovat nové liniové prapory)(Citation: 126).
   en: |-
     The empire cut and widened forest clearings (prosekas) in the woods of Lesser Chechnya (the lowland-piedmont western part of Chechnya).
     Historian N. I. Pokrovsky writes of 1848: "In January - February R. K. Freytag was clearing and widening the Goyta and Gekhi clearings"(Citation: 129).
     Vorontsov, viceroy and commander-in-chief in the Caucasus, reported the purpose of the clearings to Minister of War Chernyshev in an official letter (otnosheniye) of 25 October 1847: "These clearings, together with those cut in the winter of 1845-1846, make it possible to penetrate Chechnya from several directions and punish hostile auls; constrained in their means of life, seeing their constant failures, the Chechens waver, and a large number of families are already resettling into our bounds"(Citation: 126).
     Emperor Nicholas I placed the resolution "Agreed" on the dispatch (6 November 1847; with one organizational reservation - on the impossibility of forming new line battalions)(Citation: 126).
+  pl: |-
+    Imperium wyrąbywało i poszerzało przesieki w lasach Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii).
+    Historyk N. I. Pokrowski pisze o roku 1848: „W styczniu - lutym R. K. Frejtag oczyszczał i poszerzał przesieki gojtyńską i giechińską”(Citation: 129).
+    Woroncow, namiestnik i głównodowodzący na Kaukazie, przedstawił przeznaczenie przesiek ministrowi wojny Czernyszowowi w piśmie służbowym (otnoszenije) z 25 października 1847 roku: „Te przesieki, razem z wyrąbanymi zimą z 1845 na 1846 rok, pozwalają z kilku stron przenikać do Czeczenii i karać wrogie auły; ograniczeni w środkach do życia, widząc swoje ciągłe niepowodzenia, Czeczeni wahają się i w dużej liczbie rodzin już przesiedlają się w nasze granice”(Citation: 126).
+    Cesarz Mikołaj I napisał na doniesieniu rezolucję „Zgadzam się” (6 listopada 1847 roku; z jednym zastrzeżeniem organizacyjnym - o niemożności sformowania nowych batalionów liniowych)(Citation: 126).
   uk: |-
     Імперія прорубувала й розширювала просіки в лісах Малої Чечні (рівнинно-передгірної західної частини Чечні).
     Історик М. І. Покровський пише про 1848 рік: «У січні - лютому Р. К. Фрейтаг очищав і розширював Гойтинську та Гехінську просіки»(Citation: 129).

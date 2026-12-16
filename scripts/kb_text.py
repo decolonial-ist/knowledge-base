@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Текст ячейки из файла базы знаний - для чекеров, LanguageTool и скиллов.
 
-    python scripts/kb_text.py campaigns/C1193/C1193.T0023.yml [ru|en|uk]   # по умолчанию ru
+    python scripts/kb_text.py campaigns/C1193/C1193.T0023.yml [ru|en|uk|cs|pl]   # по умолчанию ru
 
 Печатает прозу так, как её увидит сайт: фразы абзаца склеены пробелами, абзацы разделены
 переносом строки, сноски (Citation: N) на месте. Чекеры оптики, переводов и редких слов

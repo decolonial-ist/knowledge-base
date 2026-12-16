@@ -3,20 +3,27 @@ id: C0017
 created: 2026-04-24
 modified: 2026-08-03
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1704-01-01
 last_seen: 1725-12-31
 contributors: []
-name:
-  en: 'Forced Labor on Imperial Construction: The Ladoga Canal (1704–1725)'
-  uk: 'Примусова праця на імперських будовах: Ладозький канал (1704–1725)'
-  ru: 'Принудительный труд на имперских стройках: Ладожский канал (1704–1725)'
+name: 'Forced Labor on Imperial Construction: The Ladoga Canal (1704–1725)'
 description:
+  cs: |-
+    Fyzické a hospodářské vyčerpání regionu přeměnou kozáckého vojska v bezplatnou pracovní sílu pro imperiální stavby.
+    Hlavní z nich byl Ladožský kanál: řízení prací Petr I. předal Münnichovi a samotné kopání „se provádělo hlavně rukama ukrajinských kozáků“, přičemž „na stavebních pracích umíraly z nadlidské dřiny, hladu a drsného podnebí desítky tisíc lidí“(Citation: 194).
+    Roku 1721 zastupující hetman P. Polubotok „stál v čele 10tisícového kozáckého sboru, vyslaného na rozkaz cara Petra I. na stavbu Ladožského kanálu“(Citation: 195).
+    Ty, kdo se vzpírali, čekaly i stavby na Něvě - jako nucené práce: zajatí Záporožci byli „navěky posláni na nucené práce do Petrohradu“(Citation: 4).
   en: |-
     The physical and economic exhaustion of the region through the transformation of the Cossack host into unpaid labor for imperial construction projects.
     The chief of these was the Ladoga Canal: Peter I handed the direction of the works to Münnich, while the digging itself "was carried out chiefly by the hands of Ukrainian Cossacks," and "on the construction works, tens of thousands of people perished from back-breaking labor, hunger and the harsh climate"(Citation: 194).
     In 1721 the acting hetman P. Polubotok "headed a 10,000-strong Cossack corps dispatched by order of Tsar Peter I to the construction of the Ladoga Canal"(Citation: 195).
     For the defiant there were also the Neva construction sites - as hard labor: captured Zaporozhians were "exiled to Sankt-Piterburkh to hard labor forever"(Citation: 4).
+  pl: |-
+    Fizyczne i gospodarcze wyczerpanie regionu przez zamianę wojska kozackiego w darmową siłę roboczą dla imperialnych budów.
+    Główną z nich był Kanał Ładoski: kierowanie robotami Piotr I przekazał Münnichowi, a samo kopanie „wykonywano głównie rękami ukraińskich Kozaków”, przy czym „na budowach od pracy ponad siły, głodu i ciężkiego klimatu ginęły dziesiątki tysięcy ludzi”(Citation: 194).
+    W 1721 roku hetman nakaźny P. Połubotok „stał na czele 10-tysięcznego korpusu kozackiego, wysłanego z rozkazu cara Piotra I na budowę Kanału Ładoskiego”(Citation: 195).
+    Na tych, którzy stawiali opór, czekały też budowy nad Newą - jako katorga: pojmani Zaporożcy zostali „zesłani do Sankt Petersburga na wieczną katorgę”(Citation: 4).
   uk: |-
     Фізичне та економічне виснаження регіону через перетворення козацького війська на безоплатну робочу силу для імперських будов.
     Головною з них був Ладозький канал: керівництво роботами Петро I передав Мініху, а саме копання «здійснювалося, гол. чин., руками укр. козаків», причому «на буд. роботах від непосильної праці, голоду й важкого клімату гинули десятки тисяч осіб»(Citation: 194).

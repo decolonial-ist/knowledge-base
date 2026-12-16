@@ -1,29 +1,17 @@
 type: procedure
 id: C1027.T0107
 campaign:
-  C1027:
-    en: Economic and transport blockade of Ichkeria (1992–1994)
-    uk: Економічна та транспортна блокада Ічкерії (1992–1994)
-    ru: Экономическая и транспортная блокада Ичкерии (1992–1994)
+  C1027: Economic and transport blockade of Ichkeria (1992–1994)
 created: 2026-04-20
 modified: 2026-04-20
 version: '1.0'
 technique:
-  T0107:
-    en: Transport Blockade
-    uk: Транспортна блокада
-    ru: Транспортная блокада
-people: nokhchi
+  T0107: Transport Blockade
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
   en: 'Complete suspension of rail, road, and air connections with the republic, and cancellation of flights to physically isolate the region(Citation: 26).'

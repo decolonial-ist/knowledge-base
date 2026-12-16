@@ -3,20 +3,27 @@ id: C1141
 created: 2026-06-26
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1809-01-01
 last_seen: 1811-12-31
 contributors: []
-name:
-  en: 'Consolidation in Chechnya: Bribery of Elders, Economic Control, and Setting Neighbors against One Another (1809-1811)'
-  uk: 'Закріплення в Чечні: підкуп старшин, економічний контроль і нацьковування сусідів (1809-1811)'
-  ru: 'Закрепление в Чечне: подкуп старшин, экономический контроль и стравливание соседей (1809-1811)'
+name: 'Consolidation in Chechnya: Bribery of Elders, Economic Control, and Setting Neighbors against One Another (1809-1811)'
 description:
+  cs: |-
+    V letech 1809-1811 Ruské impérium upevňovalo moc nad zeměmi Nochčiů podplácením staršinů, kontrolou nad prodejem obilí a soli a štvaním sousedních národů proti Čečencům.
+    Aby Čečence přiměl k podřízení, nařizoval vrchní velitel na Kavkaze generál Tormasov vyplatit čečenským staršinům a duchovenstvu „po 250 a jiným po 150 rublech ve stříbře jednorázově, na což potřebnou částku, celkem 1 400 rublů“(Citation: 100).
+    Prodej obilí a soli Čečencům impérium svedlo do směnných dvorů pod svou kontrolou a pod karanténou, zřízených „pro pokojné Čečence v Nauru… pro horské Čečence v Laščurinu“(Citation: 100)(Citation: 66).
+    V provolání k obyvatelům čečenské země generál Tormasov svalil vinu za zpustošení roku 1807 na samotné obyvatele - „sami jste byli příčinou neštěstí, které vás předloni postihlo“ - a pohrozil novou invazí, která má „vnést k viníkům meč a plamen“(Citation: 100).
   en: |-
     In 1809-1811, the Russian Empire consolidated its power over the lands of the Nokhchi through the bribery of elders, control over the sale of grain and salt, and the setting of neighboring peoples against the Chechens.
     To incline the Chechens to submission, the commander-in-chief in the Caucasus, General Tormasov, ordered that Chechen elders and clergy be paid «250, and others 150 silver rubles each, as a one-time payment, for which the required sum, 1,400 r. in total»(Citation: 100).
     The empire funneled the sale of grain and salt to the Chechens through controlled barter yards under quarantine, established «for the peaceful Chechens in Naur… for the mountain Chechens in Lashchurin»(Citation: 100)(Citation: 66).
     In a proclamation to the inhabitants of the Chechen land, General Tormasov laid the blame for the devastation of 1807 on the inhabitants themselves — «you yourselves were the cause of the misfortune that befell you the year before last» — and threatened a new invasion, «to bring sword and flame upon the guilty»(Citation: 100).
+  pl: |-
+    W latach 1809-1811 Imperium Rosyjskie umacniało władzę nad ziemiami Nochczi przekupywaniem starszyzny, kontrolą nad sprzedażą zboża i soli oraz szczuciem sąsiednich narodów na Czeczenów.
+    Aby skłonić Czeczenów do podporządkowania się, głównodowodzący na Kaukazie generał Tormasow polecał wypłacić czeczeńskiej starszyźnie i duchowieństwu „po 250, a innym po 150 rubli srebrem jednorazowo, na co potrzebną sumę, łącznie 1,400 rubli”(Citation: 100).
+    Sprzedaż zboża i soli Czeczenom imperium zamknęło w kontrolowanych przez siebie punktach wymiany towarów pod kwarantanną, założonych „dla pokojowych Czeczenów w Naurze… dla górskich Czeczenów w Łaszczurinie”(Citation: 100)(Citation: 66).
+    W proklamacji do mieszkańców ziemi czeczeńskiej generał Tormasow zrzucił winę za spustoszenie z 1807 roku na samych mieszkańców - „sami byliście przyczyną nieszczęścia, które spotkało was przed dwoma laty” - i zagroził nową inwazją, „by wnieść do winnych miecz i płomień”(Citation: 100).
   uk: |-
     У 1809-1811 роках Російська імперія закріплювала владу над землями Нохчі підкупом старшин, контролем над продажем хліба та солі і нацьковуванням сусідніх народів на Чеченців.
     Щоб схилити Чеченців до підпорядкування, головнокомандувач на Кавказі генерал Тормасов приписував видати чеченським старшинам і духовенству «по 250, а іншим по 150 р. с. одноразово, на що потрібну суму, всього 1,400 р.»(Citation: 100).

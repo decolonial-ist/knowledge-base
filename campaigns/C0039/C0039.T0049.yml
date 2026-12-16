@@ -1,31 +1,21 @@
 type: procedure
 id: C0039.T0049
 campaign:
-  C0039:
-    en: Russo-Turkish War and the Annexation of Bessarabia (1806–1812)
-    uk: Російсько-турецька війна та анексія Бессарабії (1806–1812)
-    ru: Русско-турецкая война и аннексия Бессарабии (1806–1812)
+  C0039: Russo-Turkish War and the Annexation of Bessarabia (1806–1812)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: ukrainians
+  T0049: Forced Mobilization
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Využití ukrajinských kozáckých útvarů v imperiální válce: „Ruská vojska, jejichž součástí bylo Ústidunajské budžacké kozácké vojsko, se zmocnila Chotynu, Bender… Akkermanu“(Citation: 196).'
   en: 'The use of Ukrainian Cossack formations in the imperial war: "The Russian troops, which included the Ust-Danube Budjak Cossack Host, captured Khotyn, Bendery… Akkerman"(Citation: 196).'
+  pl: 'Wykorzystanie ukraińskich formacji kozackich w imperialnej wojnie: „Wojska rosyjskie, w których skład wchodziło Ust-Dunajskie Budziackie Wojsko Kozackie, zagarnęły Chocim, Bendery… Akerman”(Citation: 196).'
   uk: 'Використання українських козацьких формувань в імперській війні: «Рос. війська, до складу яких входило Усть-Дунайське Буджацьке козацьке військо, захопили Хотин, Бендери… Акерман»(Citation: 196).'
   ru: 'Использование украинских казацких формирований в имперской войне: «Российские войска, в состав которых входило Усть-Дунайское Буджацкое казацкое войско, захватили Хотин, Бендеры… Аккерман»(Citation: 196).'

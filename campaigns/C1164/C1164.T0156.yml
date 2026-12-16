@@ -1,35 +1,31 @@
 type: procedure
 id: C1164.T0156
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0156:
-    en: Forced Surrender of Fugitives and Rebels
-    uk: Примусова видача втікачів і повстанців
-    ru: Принудительная выдача беглых и повстанцев
-people: nokhchi
+  T0156: Forced Surrender of Fugitives and Rebels
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    „Podmínky předepisované podrobujícím se horalům“, které 15. června 1840 vydal generál Grabbe, velitel vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), uložily čečenským aulům odpírat útočiště účastníkům odporu a vydávat lidi, kteří unikli z moci impéria.
+    Bod 8 nařídil: „Neposkytovat ve svých aulech útočiště abrekům, muridům a nepodrobeným horalům“ (abrek - imperiální nálepka pro horala postaveného mimo zákon; muridové - žáci a bojovníci imáma); bod 11: „Vydat všechny ruské zajatce a uprchlé, kteří jsou v horách“ - uprchlými impérium nazývalo své vojáky a nevolníky, kteří odešli k horalům(Citation: 126).
+    K vydávání docházelo už před touto normou, pod tlakem zimních výprav: imperiální historik Jurov zapsal o výsledku tažení, které v prosinci 1839 vedl generál Pullo, který velel levému křídlu Kavkazské linie, Malým Čečenskem (rovinnou a podhorskou západní částí Čečenska): „vydáno 97 abreků, 7 zajatců a dva uprchlí“, a o lednovém tažení roku 1840 podél řeky Mičik - auly „vydaly 30 abreků“(Citation: 134).
   en: |-
     The "Conditions prescribed to submitting highlanders", issued by general Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), on 15 June 1840, obliged the Chechen auls to refuse shelter to members of the resistance and to hand over people who had escaped the empire's power.
     Point 8 prescribed: "Not to give refuge in their auls to abreks, murids and unsubdued highlanders" (abrek - the imperial label for a highlander declared an outlaw; murids - the imam's disciples and warriors); point 11: "To hand over all Russian prisoners and runaways staying in the mountains" - by runaways the empire meant its own soldiers and serfs who had gone over to the highlanders(Citation: 126).
     Handovers went on even before the decree, under the pressure of the winter expeditions: the imperial historian Yurov recorded of the outcome of the December 1839 march of general Pullo, commander of the left flank of the Caucasus Line, through Lesser Chechnya (the lowland-piedmont western part of Chechnya): "97 abreks, 7 prisoners and two runaways were handed over", and of the January 1840 march along the Michik river - the auls "handed over 30 abreks"(Citation: 134).
+  pl: |-
+    „Warunki nakazane poddającym się góralom”, wydane przez generała Grabbego, dowódcę wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), 15 czerwca 1840 roku, zobowiązały czeczeńskie auły odmawiać schronienia uczestnikom oporu i wydawać ludzi, którzy uszli spod władzy imperium.
+    Punkt 8 nakazywał: „Nie dawać w swoich aułach schronienia abrekom, muridom i nieuległym góralom” (abrek - imperialna etykieta górala wyjętego spod prawa; muridzi - uczniowie i wojownicy imama); punkt 11: „Wydać wszystkich rosyjskich jeńców i zbiegów, którzy przebywają w górach” - zbiegami imperium nazywało swoich żołnierzy i chłopów pańszczyźnianych, którzy uszli do górali(Citation: 126).
+    Ludzi wydawano także przed tym przepisem, pod naciskiem zimowych ekspedycji: imperialny historyk Jurow zapisał o wyniku grudniowej wyprawy 1839 roku generała Pułły, który dowodził lewym skrzydłem Linii Kaukaskiej, przez Małą Czeczenię (równinno-podgórską zachodnią część Czeczenii): „wydano 97 abreków, 7 jeńców i dwóch zbiegów”, a o styczniowej wyprawie 1840 roku nad rzeką Miczik - auły „wydały 30 abreków”(Citation: 134).
   uk: |-
     «Умови, приписувані горцям, що підкоряються», видані генералом Граббе, командувачем військ Кавказької лінії (ланцюга імперських укріплень на землі нохчі), 15 червня 1840 року, зобов'язали чеченські аули відмовляти у притулку учасникам опору і видавати людей, які пішли з-під влади імперії.
     Пункт 8 приписав: «Не давати притулку у своїх аулах абрекам, мюридам і непокірним горцям» (абрек - імперський ярлик горця, оголошеного поза законом; мюриди - учні і воїни імама); пункт 11: «Видати всіх російських полонених і збіглих, що перебувають у горах» - збіглими імперія називала своїх солдатів і кріпаків, які пішли до горців(Citation: 126).

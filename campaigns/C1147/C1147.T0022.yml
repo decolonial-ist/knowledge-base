@@ -1,34 +1,28 @@
 type: procedure
 id: C1147.T0022
 campaign:
-  C1147:
-    en: Mass Killing of Elders Summoned to a Demonstrative Execution at Gerzel-Aul (1825)
-    uk: Масове вбивство старшин, скликаних на показову екзекуцію в Герзель-аулі (1825)
-    ru: Массовое убийство старшин, созванных на показательную экзекуцию в Герзель-ауле (1825)
+  C1147: Mass Killing of Elders Summoned to a Demonstrative Execution at Gerzel-Aul (1825)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium vyvražďovalo lidi na odiv, aby zastrašilo horaly.
+    Historik D. A. Chožajev píše, že v opevnění Gerzel-aul „se carští generálové rozhodli uspořádat exemplární exekuci k zastrašení horalů“, a proto předvolali „318 lidí z řad vážených osob aksajských (kumyckých a čečenských) osad“, kterým generál Lisanevič, „když jednoho po druhém vyvolával shromážděné… vyhrožoval, vystavoval je urážkám“(Citation: 95).
   en: |-
     The Russian Empire exterminated people for show in order to terrorize the highlanders.
     Historian D. A. Khozhaev writes that at the Gerzel-aul fortification «the tsarist generals decided to stage a demonstrative execution to intimidate the highlanders», for which they summoned «318 respected men from the Aksai (Kumyk and Chechen) villages», whom General Lisanevich, «calling out those assembled one by one… threatened and subjected to insults»(Citation: 95).
+  pl: |-
+    Imperium Rosyjskie wybijało ludzi na pokaz, żeby zastraszyć górali.
+    Historyk D. A. Chożajew pisze, że w umocnieniu w Gerzel-aule „carscy generałowie postanowili urządzić pokazową egzekucję dla zastraszenia górali”, i w tym celu wezwali „318 osób spośród szanowanych ludzi aksajewskich (kumyckich i czeczeńskich) wsi”, a generał Lisaniewicz, „wywołując po kolei zebranych… groził im, obrzucał ich obelgami”(Citation: 95).
   uk: |-
     Російська імперія винищувала людей напоказ, щоб залякати горців.
     Історик Д. А. Хожаєв пише, що в Герзель-аульському укріпленні «царські генерали вирішили влаштувати показову екзекуцію для залякування горців», для чого викликали «318 осіб із шанованих людей аксаївських (кумицьких і чеченських) селищ», яким генерал Лисаневич, «викликаючи по черзі зібраних… погрожував, піддавав образам»(Citation: 95).

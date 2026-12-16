@@ -3,20 +3,27 @@ id: C0109
 created: 2026-08-06
 modified: 2026-08-31
 version: '1.0'
-people: ukrainians
+people: Ukrainians
 first_seen: 1909-05-01
 last_seen: 1911-12-31
 contributors: []
-name:
-  en: The "Historical Path" (1909–1911)
-  uk: «Історичний шлях» (1909–1911)
-  ru: «Исторический путь» (1909–1911)
+name: The "Historical Path" (1909–1911)
 description:
+  cs: |-
+    Kyjevská pobočka Císařské ruské vojensko-historické společnosti zastavovala centrum Kyjeva monumenty „osobností ruských dějin“ a z vyhrazeného místa vytlačila pomník Ševčenkovi, který se město už rozhodlo postavit.
+    Řadu osmi imperiálních monumentů - od kněžny Olgy po letopisce Nestora - předložil v memorandu ze 7. dubna 1910 tajemník pobočky plukovník Stěleckij(Citation: 429).
+    Program „historické cesty“ vyrostl z dopisu kurátora školského obvodu Zilova generálnímu gubernátorovi Trepovovi: naproti „ruskému vládnímu ústavu“ se Ševčenko stavět nemá, „bylo by nutné postavit pomník některé z osobností ruských dějin“(Citation: 429).
+    Jediným postaveným monumentem z této řady se stala kněžna Olga (4. září 1911) - na prostranství, které město v roce 1909 vyhradilo pro pomník Ševčenkovi a které duma v roce 1911 dala společnosti, když zrušila vlastní rozhodnutí(Citation: 429).
   en: |-
     The Kyiv section of the Imperial Russian Military-Historical Society was filling central Kyiv with monuments to "figures of Russian history" and pushed the Shevchenko monument, which the city had already decided to put up, off its allotted site.
     The queue of eight imperial monuments - from princess Olha to Nestor the chronicler - was submitted in a memorandum of 7 April 1910 by colonel Steletsky, the section's secretary(Citation: 429).
     The "historical path" program grew out of a letter from Zilov, the trustee of the educational district, to governor-general Trepov: Shevchenko should not be placed opposite a "Russian governmental institution," and "it would be necessary to put up a monument to one of the figures of Russian history"(Citation: 429).
     The only monument of the queue actually put up was princess Olha (4 September 1911) - on the site the city had allotted in 1909 for the Shevchenko monument and which the duma gave to the society in 1911, overturning its own decision(Citation: 429).
+  pl: |-
+    Kijowski oddział Cesarskiego Rosyjskiego Towarzystwa Wojskowo-Historycznego zabudowywał centrum Kijowa pomnikami „postaci rosyjskiej historii” i wyparł z wyznaczonego miejsca pomnik Szewczenki, który miasto już postanowiło postawić.
+    Listę ośmiu imperialnych pomników - od księżnej Olgi do kronikarza Nestora - przedstawił w notatce z 7 kwietnia 1910 roku sekretarz oddziału pułkownik Stielecki(Citation: 429).
+    Program „drogi historycznej” wyrósł z listu kuratora okręgu szkolnego Ziłowa do generał-gubernatora Triepowa: naprzeciw „rosyjskiego zakładu rządowego” nie należy stawiać Szewczenki, „należałoby wznieść pomnik jednej z postaci rosyjskiej historii”(Citation: 429).
+    Jedynym postawionym pomnikiem z tej listy była księżna Olga (4 września 1911 roku) - na placu, który miasto w 1909 roku przeznaczyło pod pomnik Szewczenki i który duma w 1911 roku oddała towarzystwu, uchylając własną decyzję(Citation: 429).
   uk: |-
     Київський відділ Імператорського російського воєнно-історичного товариства забудовував центр Києва монументами «діячів російської історії» і витіснив з відведеного місця пам'ятник Шевченкові, який місто вже вирішило поставити.
     Чергу з восьми імперських монументів - від княгині Ольги до літописця Нестора - подав запискою від 7 квітня 1910 року секретар відділу полковник Стелецький(Citation: 429).

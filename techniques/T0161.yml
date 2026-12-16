@@ -4,24 +4,23 @@ created: 2026-08-06
 modified: 2026-08-06
 version: '1.0'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Sexualized Violence
-  uk: Сексуалізоване насильство
-  ru: Сексуализированное насилие
+  TA0004: Defense Impairment
+  TA0005: Persistence
+name: Sexualized Violence
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou používat sexualizované násilí jako zbraň: znásilňování při trestných operacích a „začistkách“, sexuální mučení zadržených, proměňování zajatkyň v kořist.
+    Takové násilí nemíří jen na oběť - terorizuje a ponižuje celou komunitu.
+    Znásilnění, sexuální otroctví a jakékoli jiné formy sexuálního násilí jsou válečným zločinem a zločinem proti lidskosti (články 7(1)(g) a 8(2)(b)(xxii) Římského statutu; článek 27 čtvrté Ženevské úmluvy).
   en: |-
     Aggressors may use sexualized violence as a weapon: rape during punitive operations and sweep operations, sexual torture of detainees, the treatment of captive women as spoils.
     Such violence targets more than the victim - it terrorizes and humiliates the entire community.
     Rape, sexual slavery and any other form of sexual violence is a war crime and a crime against humanity (Articles 7(1)(g) and 8(2)(b)(xxii) of the Rome Statute; Article 27 of the Fourth Geneva Convention).
+  pl: |-
+    Agresorzy mogą stosować przemoc seksualizowaną jako broń: gwałty podczas operacji karnych i obław („zaczystek”), tortury seksualne wobec zatrzymanych, zamienianie kobiet wziętych do niewoli w łup.
+    Taka przemoc jest wymierzona nie tylko w ofiarę - terroryzuje i upokarza całą wspólnotę.
+    Zgwałcenie, niewolnictwo seksualne i wszelkie inne formy przemocy seksualnej to zbrodnia wojenna i zbrodnia przeciwko ludzkości (artykuły 7(1)(g) i 8(2)(b)(xxii) Statutu rzymskiego; artykuł 27 IV konwencji genewskiej).
   uk: |-
     Агресори можуть застосовувати сексуалізоване насильство як зброю: зґвалтування під час каральних операцій і зачисток, сексуальні тортури затриманих, перетворення полонянок на здобич.
     Таке насильство спрямоване не тільки на жертву - воно тероризує і принижує всю громаду.

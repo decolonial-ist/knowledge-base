@@ -1,31 +1,30 @@
 type: procedure
 id: C1178.T0052
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0052:
-    en: Expropriation of Resources
-    uk: Вилучення ресурсів
-    ru: Изъятие ресурсов
-people: nokhchi
+  T0052: Expropriation of Resources
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    SSSR odebíral čečenským rolníkům dobytek a půdu.
+    Za jediný rok nuceného slučování hospodářství do kolchozů („kolektivizace“) ztratilo Čečensko 184 tisíc kusů dobytka.
+    Ve zprávě o prověrce stranické organizace Čečenské autonomní oblasti, odeslané 7.-9. března 1931 Všeruskému ústřednímu výkonnému výboru (VCIK) - nejvyššímu orgánu okupační moci RSFSR, je uvedena tabulka oblastní statistiky: dobytka v oblasti celkem v roce 1929 - 993 200 kusů, v roce 1930 - 809 063.
+    Ve zprávě se přiznává: „Přírůstek stavů dobytka všech druhů, který se rýsoval v roce 1929, se v roce 1930 neuplatnil, naopak došlo k výraznému poklesu stavů, který se nedotkl jen koní“(Citation: 533) - a tamtéž je uvedena příčina: k poklesu došlo „hlavně na jaře roku 1930, kdy kulactvo, které kladlo zuřivý odpor růstu kolchozní výstavby, kořistnicky ničilo dobytek“(Citation: 533).
+    Tak kolonizátoři popsali, co dělali rolníci: lidé poráželi vlastní dobytek, jen aby ho nemuseli odevzdat do kolchozů.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov odhadují ztrátu ještě výš: „Rolníci, nucení vstupovat do kolchozu, se snažili před zespolečenštěním ukrýt aspoň část svého hospodářství, a když se to nedařilo, prostě se ho zbavovali. Kolektivizaci tak provázel prudký pokles stavů dobytka — jen za rok 1930 se v Čečensku snížily téměř o 300 tisíc kusů“(Citation: 125).
+    Ústřední výbor strany („ÚV VKS(b)“) také přiznal, že dobytek brali silou: v usnesení „O nuceném zespolečenšťování dobytka“ z 26. března 1932 zapsal, že „v řadě okresů se vyskytuje praxe zespolečenšťování krav a drobného dobytka jednotlivých kolchozníků fakticky nucenými způsoby“, a žádal takové pokusy „zarazit“(Citation: 539).
+    Kolonizátor bral Nochčiům i půdu.
+    Při přerozdělování, kterému Rusové říkali „pozemková úprava“, píší J. Z. Achmadov a E. Ch. Chasmagomadov, „bylo ve Vedenském, Itum-Kalinském a Šatojském okruhu kulakům a mešitám odebráno přibližně 1,5 tisíce hektarů půdy“(Citation: 125).
+    Pokyn „utiskovat“ při odebírání půdy čečenských rolníků prohlášených za zámožné stojí v téže zprávě pro VCIK(Citation: 533).
   en: |-
     The USSR took livestock and land from the Chechen peasants.
     In one year of the forced merging of households into kolkhozes ("collectivization") Chechnya lost 184 thousand head of livestock.
@@ -41,6 +40,17 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov, "in the Vedeno, Itum-Kali and Shatoy okrugs about 1.5 thousand hectares of land were seized from the kulaks and the mosques"(Citation: 125).
     The directive to "curtail" the Chechen peasants declared well-off when seizing land stands in the same VTsIK report(Citation: 533).
+  pl: |-
+    ZSRR odbierał czeczeńskim chłopom zwierzęta gospodarskie i ziemię.
+    W ciągu jednego roku przymusowego łączenia gospodarstw w kołchozy („kolektywizacji”) Czeczenia straciła 184 tysiące sztuk zwierząt gospodarskich.
+    W raporcie z kontroli organizacji partyjnej Czeczeńskiego Obwodu Autonomicznego, wysłanym 7-9 marca 1931 roku do Wszechrosyjskiego Centralnego Komitetu Wykonawczego (WCIK) - najwyższego organu władzy okupacyjnej RFSRR, zamieszczono tabelę statystyki obwodowej: wszystkich zwierząt gospodarskich w obwodzie w 1929 roku - 993 200 sztuk, w 1930 roku - 809 063.
+    W raporcie przyznano: „Przyrost pogłowia zwierząt wszystkich gatunków, który zarysował się w 1929 r., w 1930 r. nie utrzymał się, a przeciwnie, nastąpił znaczny spadek pogłowia, który ominął tylko konie”(Citation: 533) - i tamże podano przyczynę: spadek nastąpił „głównie wiosną 1930 r., kiedy kułactwo, stawiając wściekły opór rozwojowi budownictwa kołchozowego, po rabunkowemu niszczyło zwierzęta”(Citation: 533).
+    Tak kolonizatorzy opisali działania chłopów: ludzie zarzynali własne zwierzęta, byle nie oddawać ich do kołchozów.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow oceniają stratę jeszcze wyżej: „Zmuszeni wstępować do kołchozu, chłopi starali się ukryć przed uspołecznieniem choćby część swojego gospodarstwa, a jeśli się to nie udawało, po prostu się go pozbywali. I tak kolektywizacji towarzyszył gwałtowny spadek pogłowia zwierząt — w samym tylko 1930 r. zmalało ono w Czeczenii o prawie 300 tysięcy sztuk”(Citation: 125).
+    Komitet Centralny partii („KC WKP(b)”) też przyznał, że zwierzęta zabierano siłą: w uchwale „O przymusowym uspołecznianiu zwierząt gospodarskich” z 26 marca 1932 roku zapisał, że „w szeregu rejonów obserwuje się praktykę uspołeczniania krów i drobnego inwentarza u poszczególnych kołchoźników sposobami faktycznie przymusowymi”, i zażądał, by takie próby „ukrócić”(Citation: 539).
+    Kolonizator zabierał Nochczi także ziemię.
+    Przy nowym podziale ziemi, który Rosjanie nazywali „urządzaniem gruntów”, piszą J. Z. Achmadow i E. Ch. Chasmagomadow, „w okręgach wedeńskim, itum-kalińskim i szatojskim kułakom i meczetom odebrano około 1,5 tysiąca hektarów ziemi”(Citation: 125).
+    Wytyczna „przyciskać” przy odbieraniu ziemi czeczeńskim chłopom uznanym za zamożnych stoi w tym samym raporcie WCIK(Citation: 533).
   uk: |-
     СРСР відбирав у чеченських селян худобу і землю.
     За один рік примусового зведення господарств у колгоспи («колективізації») Чечня втратила 184 тисячі голів худоби.

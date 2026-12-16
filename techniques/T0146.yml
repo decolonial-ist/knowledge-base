@@ -4,25 +4,26 @@ created: 2026-06-09
 modified: 2026-06-09
 version: '1.0'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Administrative Corruption and Extortion
-  uk: Адміністративна корупція та здирництво
-  ru: Административная коррупция и вымогательство
+  TA0006: Extraction of Benefits
+  TA0005: Persistence
+name: Administrative Corruption and Extortion
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou využívat svůj vojensko-správní aparát a monopolní postavení na zabraných nebo kolonizovaných územích k vytvoření systému stínových poplatků a soustavného vydírání.
+    Zástupci okupační správy uměle staví byrokratické, logistické a právní překážky a nutí původní obyvatelstvo platit ničím neupravené úplatky za uplatnění základních práv - za možnost obchodovat, svobodně se pohybovat nebo si ponechat majetek.
+    Tato praxe slouží k přímému zisku: aparát metropole se nezákonně obohacuje na úkor zdrojů místního obyvatelstva.
+    Zároveň slouží jako nástroj institucionálního upevnění kontroly, protože dělá ze svévole normu a ukazuje kolonizované společnosti, že je vůči úředníkům agresora naprosto bezprávná.
   en: |-
     Aggressors may use their military-administrative apparatus and monopoly position in seized or colonized territories to create a system of shadow levies and systematic extortion.
     Representatives of the occupation administration artificially erect bureaucratic, logistical, and legal barriers, forcing the Indigenous population to pay unregulated bribes to exercise basic rights — to conduct trade, to move freely, or to keep their property.
     This practice is used for the direct extraction of benefits through the illegal enrichment of the metropole's apparatus at the expense of the local population's resources.
     At the same time, it serves as an instrument of institutional consolidation of control, as it turns arbitrariness into the norm and demonstrates to the colonized society its absolute lack of rights before the aggressor's officials.
+  pl: |-
+    Agresorzy mogą wykorzystywać swój aparat wojskowo-administracyjny i pozycję monopolisty na zagarniętych lub kolonizowanych terytoriach, by tworzyć system nieoficjalnych haraczy i systematycznych wymuszeń.
+    Przedstawiciele administracji okupacyjnej sztucznie wznoszą bariery biurokratyczne, logistyczne i prawne, zmuszając ludność rdzenną do płacenia nieuregulowanych żadnymi przepisami łapówek za korzystanie z podstawowych praw - prowadzenie handlu, swobodę poruszania się czy zachowanie majątku.
+    Praktyka ta służy bezpośredniemu czerpaniu korzyści przez nielegalne bogacenie się aparatu metropolii kosztem zasobów miejscowej ludności.
+    Jednocześnie jest narzędziem instytucjonalnego utrwalania kontroli, bo zamienia samowolę w normę i pokazuje kolonizowanemu społeczeństwu, że wobec urzędników agresora nie ma ono żadnych praw.
   uk: |-
     Агресори можуть використовувати свій військово-адміністративний апарат і монопольне становище на захоплених або колонізованих територіях для створення системи тіньових поборів і систематичного вимагання.
     Представники окупаційної адміністрації штучно зводять бюрократичні, логістичні та правові бар'єри, змушуючи корінне населення платити нерегламентовані хабарі за реалізацію базових прав — ведення торгівлі, свободу пересування чи збереження майна.

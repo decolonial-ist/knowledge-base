@@ -1,35 +1,31 @@
 type: procedure
 id: C1146.T0077
 campaign:
-  C1146:
-    en: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
-    uk: 'Придушення повстання Нохчі: розорення сіл і примусове вирубування лісів Грековим (1821-1822)'
-    ru: 'Подавление восстания нохчи: разорение сёл и принудительная рубка лесов Грековым (1821-1822)'
+  C1146: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium posílalo vojska na trestné výpravy, aby trestala Nochčie za odpor a vyháněla je z roviny.
+    Historik D. A. Chožajev cituje hlášení velitele levého křídla Kavkazské linie Grekova, který cíl výprav vyložil přímo: zahnat Čečence do lesů, kde „chyběl už jen sníh a chladné počasí, aby čečenský národ… pocítil nutnost podrobit se“, a poznamenává, že Grekovova výprava „zničila… dva auly — Šali a Malaja Ataga, jejichž obyvatelé se nepokojů účastnili aktivněji“(Citation: 95).
+    Imperiální historik Potto potvrzuje: 1. března 1821 vojska „obklíčila osadu Ojsungur… a aby potrestala obyvatele, kteří před jejich příchodem uprchli, úplně ji zbořila“, a v únoru 1822 Grekov „vypálil osady Šali a Malyje Atagi“(Citation: 75).
   en: |-
     The Russian Empire sent troops on punitive campaigns to punish the Nokhchi for resistance and drive them off the plain.
     Historian D. A. Khozhaev cites the report of Grekov, commander of the left flank of the Caucasian Line, who stated the campaigns’ purpose plainly: to drive the Chechens into the forests, where “only snow and cold weather were lacking for the Chechen people… to feel the necessity of submitting,” and notes that Grekov’s expedition “destroyed… two auls — Shali and Malaya Ataga, whose inhabitants had taken a more active part in the unrest”(Citation: 95).
     The imperial historian Potto confirms: on March 1, 1821, the troops “surrounded the village of Oisungur… and, to punish the inhabitants who had fled before their arrival, destroyed it completely,” and in February 1822 Grekov “burned the villages of Shali and Malye Atagi”(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie posyłało wojska na wyprawy karne, żeby karały Nochczi za opór i wypędzały ich z równiny.
+    Historyk D. A. Chożajew przytacza raport dowódcy lewego skrzydła Linii Kaukaskiej Griekowa, który wprost wykładał cel wypraw: zapędzić Czeczenów do lasów, gdzie „brakowało tylko śniegu i zimna, żeby naród czeczeński… poczuł konieczność ukorzenia się”, i zauważa, że ekspedycja Griekowa „zniszczyła… dwa auły — Szali i Mała Ataga, których mieszkańcy brali bardziej aktywny udział w rozruchach”(Citation: 95).
+    Imperialny historyk Potto potwierdza: 1 marca 1821 roku wojska „otoczyły wieś Ojsungur… i żeby ukarać mieszkańców, którzy uciekli przed ich przyjściem, zupełnie ją zburzyły”, a w lutym 1822 roku Griekow „spalił wsie Szali i Małe Atagi”(Citation: 75).
   uk: |-
     Російська імперія посилала війська каральними походами карати Нохчі за опір і зганяти їх із рівнини.
     Історик Д. А. Хожаєв наводить рапорт начальника лівого флангу Кавказької лінії Грекова, який прямо викладав мету походів: загнати Чеченців у ліси, де «бракувало лише снігу та холодної погоди, щоб народ чеченський… відчув необхідність покоритися», і зазначає, що експедиція Грекова «знищила… два аули — Шалі та Малу Атагу, жителі яких брали активнішу участь у заворушеннях»(Citation: 95).

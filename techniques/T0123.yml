@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Deprivation of Drinking Water
-  uk: Позбавлення питної води
-  ru: Лишение питьевой воды
+  TA0004: Defense Impairment
+name: Deprivation of Drinking Water
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou úmyslně ničit vodárenskou infrastrukturu (vodárny, čerpací stanice, přehrady) nebo fyzicky blokovat přístup k přírodním zdrojům vody.
+    Vyřazení tohoto životně důležitého systému z provozu se používá k vytvoření katastrofálních hygienických a epidemiologických podmínek a ke zlomení obranyschopnosti obyvatelstva.
   en: |-
     Aggressors may deliberately destroy water supply infrastructure (water utilities, pumping stations, dams) or physically block access to natural sources.
     Disabling this critical life-support system is used to create catastrophic sanitary and epidemiological conditions and to break the population's capacity for defense.
+  pl: |-
+    Agresorzy mogą umyślnie niszczyć infrastrukturę zaopatrzenia w wodę (zakłady wodociągowe, stacje pomp, zapory) albo fizycznie blokować dostęp do naturalnych źródeł.
+    Unieruchomienie krytycznego systemu niezbędnego do życia stosuje się po to, by stworzyć katastrofalne warunki sanitarno-epidemiologiczne i złamać zdolność ludności do obrony.
   uk: |-
     Агресори можуть навмисно знищувати інфраструктуру водопостачання (водоканали, насосні станції, греблі) або фізично блокувати доступ до природних джерел.
     Виведення з ладу критичної системи життєзабезпечення застосовується для створення катастрофічних санітарно-епідеміологічних умов і зламу обороноздатності населення.

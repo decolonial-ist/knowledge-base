@@ -3,17 +3,19 @@ id: C1131
 created: 2026-06-21
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1726-01-01
 first_seen_citation:
 - '94'
 last_seen: 1728-12-31
 contributors: []
-name:
-  en: Economic Discrimination and Reconnaissance of Territories (1726–1728)
-  uk: Економічна дискримінація та розвідка територій (1726–1728)
-  ru: Экономическая дискриминация и разведка территорий (1726–1728)
+name: Economic Discrimination and Reconnaissance of Territories (1726–1728)
 description:
+  cs: |-
+    V období od roku 1726 do roku 1731 vyvíjelo Ruské impérium na společenství Nochčiů rutinní administrativní a ekonomický tlak a vyhýbalo se rozsáhlým vojenským intervencím.
+    Okupační správa tvrdě zdaňovala obchodní cesty původního obyvatelstva: historik J. Z. Achmadov cituje celní dokumenty a konstatuje, že v roce 1726 „z průjezdního listu těrského obyvatele, Okočana Kurmana Bogomatova... bylo podle ukazu vybráno clo 24 altynů v penězích“(Citation: 94) a také že „s datem 15. února 1726 se uvádí, že od těrských Okočanů Surkaje Usmanova... bylo vybráno clo“(Citation: 94).
+    Ekonomické škrcení vyvolávalo ozbrojený odpor: Achmadov uvádí, že horalé „útočili na carská opevnění, drželi pevnost Svatého Kříže ‚ve velké tísni‘“(Citation: 94).
+    Kromě toho impérium shromažďovalo vojensko-strategické informace: historik Š. B. Achmadov poznamenává, že v roce 1728 důstojník I. G. Gerber „z pověření vlády... sestavil popis krajů a obyvatelstva... a také mapu této oblasti“(Citation: 66).
   en: |-
     In the period from 1726 to 1731, the Russian Empire exerted routine administrative and economic pressure on the Nokhchi societies while avoiding large-scale military interventions.
     The occupation administration imposed harsh taxes on commercial travel by the indigenous population: historian Ya.
@@ -21,6 +23,12 @@ description:
     The economic strangulation provoked armed resistance: Akhmadov indicates that the highlanders «carried out attacks on the tsarist fortifications, kept the fortress of the Holy Cross «in great oppression»»(Citation: 94).
     In addition, the empire conducted the gathering of military-strategic intelligence: historian Sh.
     B. Akhmadov notes that in 1728 the officer I. G. Gerber «on the government's assignment... compiled a description of the localities and population... as well as a map of this district»(Citation: 66).
+  pl: |-
+    W okresie od 1726 do 1731 roku Imperium Rosyjskie wywierało rutynowy nacisk administracyjny i gospodarczy na społeczności Nochczi i unikało dużych interwencji zbrojnych.
+    Administracja okupacyjna surowo opodatkowywała handlowe podróże ludności rdzennej: historyk J. Z. Achmadow cytuje dokumenty celne i stwierdza, że w 1726 roku „od listu przejazdowego terskiego mieszkańca, Okoczanina Kurmana Bogomatowa... pobrano według ukazu 24 ałtyny cła w pieniądzach”(Citation: 94), a także „pod datą 15 lutego 1726 r. podano, że od terskich Okoczan Surkaja Usmanowa... pobrano cło”(Citation: 94).
+    Gospodarcze dławienie wywoływało zbrojny opór: Achmadow wskazuje, że górale „atakowali carskie umocnienia, trzymali twierdzę Świętego Krzyża «w wielkim ucisku»”(Citation: 94).
+    Ponadto imperium zbierało informacje wojskowo-strategiczne: historyk Sz.
+    B. Achmadow zaznacza, że w 1728 roku oficer I. G. Gerber „na zlecenie rządu... sporządził opis miejscowości i ludności... a także mapę tego rejonu”(Citation: 66).
   uk: |-
     У період з 1726 по 1731 рік Російська імперія здійснювала рутинний адміністративний та економічний тиск на суспільства Нохчі, уникаючи масштабних воєнних інтервенцій.
     Окупаційна адміністрація жорстко обкладала податками комерційні поїздки корінного населення: історик Я. З. Ахмадов цитує митні документи, констатуючи, що 1726 року «з проїжджого листа з терського жителя окоченина Курмана Богоматова... мит за указом 24 алтини грошима взято»(Citation: 94), а також «від 15 лютого 1726 р. повідомляється про те, що з терських окочан Суркая Усманова... було стягнуто мита»(Citation: 94).

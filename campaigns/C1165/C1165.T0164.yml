@@ -1,35 +1,31 @@
 type: procedure
 id: C1165.T0164
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-08-10
 version: '1.0'
 technique:
-  T0164:
-    en: Pillage
-    uk: Мародерство
-    ru: Мародерство
-people: nokhchi
+  T0164: Pillage
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Z vykácených průseků a nových opevnění imperiální oddíly přepadaly čečenské auly, plenily je a vypalovaly.
+    Historik N. I. Pokrovskij popisuje praxi roku 1846: „ruská vojska systematicky kácejí lesy, aby vedla široké strategické cesty... a carské oddíly čas od času přepadají auly, plení je a pálí“(Citation: 129).
+    Plenění tu není exces, ale pravidelný režim působení vojsk z linie.
   en: |-
     From the cut clearings and the new fortifications imperial detachments swooped on the Chechen auls, plundering and burning them.
     Historian N. I. Pokrovsky describes the practice of 1846: "Russian troops systematically fell the forests to run wide strategic roads... and the tsarist detachments from time to time swoop on the auls, plunder and burn them"(Citation: 129).
     The plunder here is not an excess but the regular mode of operations of the troops from the line.
+  pl: |-
+    Z wyrąbanych przesiek i nowych umocnień imperialne oddziały napadały na czeczeńskie auły, grabiąc je i paląc.
+    Historyk N. I. Pokrowski opisuje praktykę 1846 roku: „rosyjskie wojska systematycznie wyrąbują lasy, żeby przeprowadzić szerokie drogi strategiczne... a carskie oddziały od czasu do czasu napadają na auły, grabią je i palą”(Citation: 129).
+    Grabież to tutaj nie eksces, lecz stały sposób działania wojsk z linii.
   uk: |-
     З прорубаних просік і нових укріплень імперські загони налітали на чеченські аули, грабуючи та палячи їх.
     Історик Н. І. Покровський описує практику 1846 року: «російські війська систематично вирубують ліси для проведення широких стратегічних доріг... і царські загони час від часу налітають на аули, грабують і палять їх»(Citation: 129).

@@ -3,19 +3,24 @@ id: C0077
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1928-01-01
 last_seen: 1932-12-31
 contributors: []
-name:
-  en: Forced Collectivization and Dekulakization (1928–1932)
-  uk: Насильницька колективізація та розкуркулення (1928–1932)
-  ru: Насильственная коллективизация и раскулачивание (1928–1932)
+name: Forced Collectivization and Dekulakization (1928–1932)
 description:
+  cs: |-
+    Útok na tradiční způsob života ukrajinské vesnice, která zůstávala hlavním nositelem národní identity a hospodářské samostatnosti.
+    Pod hesly socialistické modernizace vyhlásila Moskva kurz „likvidace kulactva jako třídy“: tajné usnesení politbyra z 30. ledna 1930 nařizovalo „zkonfiskovat kulakům těchto rajonů výrobní prostředky, dobytek, hospodářské a obytné budovy, zpracovatelské podniky, zásoby krmiva a osiva“ a poslat „do koncentračních táborů 60 000 a vysídlit do odlehlých oblastí — 150 000 kulaků“, z toho z Ukrajiny - 15 tisíc do koncentračních táborů a 30–35 tisíc k vysídlení(Citation: 240).
+    Rolníci, kteří kladli odpor, byli masově rozkulačováni a deportováni na Sibiř a na Sever(Citation: 22).
   en: |-
     An assault on the traditional way of life of the Ukrainian village, which remained the principal bearer of national identity and economic independence.
     Under the slogans of socialist modernization, Moscow proclaimed the course of "the liquidation of the kulaks as a class": the secret Politburo resolution of January 30, 1930 ordered "to confiscate from the kulaks of these districts the means of production, livestock, farm and residential buildings, processing enterprises, fodder and seed stocks" and to send "60,000 to concentration camps and subject 150,000 kulaks to deportation to remote districts," of which for Ukraine - 15 thousand to concentration camps and 30–35 thousand to deportation(Citation: 240).
     Peasants who put up resistance were dispossessed en masse and deported to Siberia and the North(Citation: 22).
+  pl: |-
+    Atak na tradycyjny ład ukraińskiej wsi, która pozostawała głównym nośnikiem tożsamości narodowej i samodzielności gospodarczej.
+    Pod hasłami socjalistycznej modernizacji Moskwa ogłosiła kurs „likwidacji kułactwa jako klasy”: tajna uchwała Biura Politycznego z 30 stycznia 1930 roku nakazywała „skonfiskować kułakom z tych rejonów środki produkcji, inwentarz żywy, budynki gospodarcze i mieszkalne, zakłady przetwórcze, zapasy paszy i ziarna siewnego” oraz skierować „do obozów koncentracyjnych 60000 i wysiedlić do odległych rejonów — 150000 kułaków”, z tego w Ukrainie - 15 tysięcy do obozów koncentracyjnych i 30–35 tysięcy na wysiedlenie(Citation: 240).
+    Chłopów, którzy stawiali opór, masowo rozkułaczano i deportowano na Syberię i na Północ(Citation: 22).
   uk: |-
     Наступ на традиційний уклад українського села, що залишалося головним носієм національної ідентичності та економічної самостійності.
     Під гаслами соціалістичної модернізації Москва проголосила курс «ліквідації куркульства як класу»: секретна постанова Політбюро від 30 січня 1930 року наказувала «конфіскувати в куркулів цих районів засоби виробництва, худобу, господарські та житлові будівлі, підприємства з переробки, кормові й насіннєві запаси» і направити «у концтабори 60000 і піддати виселенню у віддалені райони — 150000 куркулів», з них по Україні - 15 тисяч до концтаборів і 30–35 тисяч на висилку(Citation: 240).

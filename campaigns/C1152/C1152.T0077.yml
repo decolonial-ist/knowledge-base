@@ -1,35 +1,31 @@
 type: procedure
 id: C1152.T0077
 campaign:
-  C1152:
-    en: 'Burning of Lowland Chechnya by Velyaminov''s Expedition: Demolition of Villages from the Sunzha to Mairtup, Seizure of Astemir''s Family, Collective Penalties Imposed on Chechen Villages, the Cutting Down of Fleeing Inhabitants of Dzulgai-Yurt, and Destruction of Winter Stores (1830-1831)'
-    uk: 'Випалювання рівнинної Чечні експедицією Вельямінова: знесення сіл від Сунжі до Маїртупа, захоплення сім''ї Астемира, колективні стягнення з чеченських сіл, рубання жителів Дзулгай-Юрта, які тікали, та винищення зимових запасів (1830-1831)'
-    ru: 'Выжигание плоскостной Чечни экспедицией Вельяминова: снос сёл от Сунжи до Маиртупа, захват семьи Астемира, коллективные взыскания с чеченских сёл, рубка бегущих жителей Дзулгай-Юрта и истребление зимних запасов (1830-1831)'
+  C1152: 'Burning of Lowland Chechnya by Velyaminov''s Expedition: Demolition of Villages from the Sunzha to Mairtup, Seizure of Astemir''s Family, Collective Penalties Imposed on Chechen Villages, the Cutting Down of Fleeing Inhabitants of Dzulgai-Yurt, and Destruction of Winter Stores (1830-1831)'
 created: 2026-07-03
 modified: 2026-07-03
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Od 18. prosince 1830 do 26. ledna 1831 generál Veljaminov podnikl výpravu napříč rovinným Čečenskem za trest národu za podporu odporu a postupně pustošil vesnice od řeky Sunži po Kačkalykovský hřbet.
+    Imperiální historik Potto napsal o metodě: Veljaminov „si obvykle určil bod, ke kterému neúchylně šel s celým oddílem, a když ho dosáhl, ihned se utábořil a postavil opevněný wagenburg (tábor ohrazený vozy), odkud se vojska střídavě vysílala v malých kolonách k vyhlazování sousedních aulů“(Citation: 78).
+    Výsledek výpravy Potto přiznává: „celé rovinné Čečensko, prošlé skrz naskrz až ke Kočalykovskému hřbetu, bylo Veljaminovem vydáno ohni a meči“(Citation: 78).
   en: |-
     From December 18, 1830 to January 26, 1831, General Velyaminov conducted a sweeping march through lowland Chechnya as punishment of the people for supporting the resistance, systematically devastating villages from the Sunzha River to the Kachkalyk Ridge.
     The imperial historian Potto wrote of the method: Velyaminov “would usually mark out a point toward which he advanced unswervingly with his entire detachment, and then, upon reaching it, immediately set up camp and established a fortified wagenburg (a camp enclosed by wagons), from which the troops were dispatched in turn in small columns to exterminate the neighboring auls”(Citation: 78).
     Potto acknowledges the outcome of the campaign: “the whole of lowland Chechnya, traversed through and through as far as the Kochalyk Ridge, was put to fire and sword by Velyaminov”(Citation: 78).
+  pl: |-
+    Od 18 grudnia 1830 do 26 stycznia 1831 roku generał Wieljaminow przeprowadził wyprawę na wskroś przez równinną Czeczenię, żeby ukarać naród za wspieranie oporu, po kolei pustosząc wsie od rzeki Sunży po Grzbiet Kaczkałykowski.
+    Imperialny historyk Potto pisał o metodzie: Wieljaminow „zwykle wyznaczał sobie punkt, do którego nieustępliwie szedł z całym oddziałem, a potem, dotarłszy do niego, natychmiast rozkładał się obozem i stawiał umocniony wagenburg (obóz otoczony wozami), skąd wojska wysyłano po kolei niewielkimi kolumnami, by unicestwiały sąsiednie auły”(Citation: 78).
+    Wynik wyprawy Potto przyznaje: „całą równinną Czeczenię, przebytą na wskroś aż po Grzbiet Koczałykowski, Wieljaminow spustoszył ogniem i mieczem”(Citation: 78).
   uk: |-
     З 18 грудня 1830 до 26 січня 1831 генерал Вельямінов провів наскрізний похід рівнинною Чечнею на покарання народу за підтримку опору, послідовно розоряючи села від річки Сунжі до Качкаликівського хребта.
     Імперський історик Потто писав про метод: Вельямінов «зазвичай намічав собі пункт, до якого неухильно йшов з цілим загоном, а потім, досягнувши його, одразу розташовувався табором і ставив укріплений вагенбург (табір, обгороджений возами), звідки війська по черзі висилалися невеликими колонами для винищення сусідніх аулів»(Citation: 78).

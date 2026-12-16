@@ -1,31 +1,30 @@
 type: procedure
 id: C1178.T0166
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0166:
-    en: Manufacturing Criminals
-    uk: Фабрикація злочинців
-    ru: Фабрикация преступников
-people: nokhchi
+  T0166: Manufacturing Criminals
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    OGPU (politická policie, předchůdkyně dnešní FSB) vykonstruovala „Čečenské nacionalistické centrum“ - podzemní organizaci, která neexistovala, - a odsoudila v tomto případu tisíce Čečenců.
+    Tak impérium „vysvětlilo“ povstání proti nucenému slučování hospodářství do kolchozů („kolektivizaci“): lidi nezvedl hlad a zpustošení, ale tajné spiknutí.
+    Čečenský historik A. G. Avtorchanov, který v těch letech pracoval v Čečensku a psal o tom v emigraci, popsal mechaniku vykonstruování: „Logika čekistů napovídala, že viníky a organizátory všech protisovětských povstání je třeba hledat v nějakém jednotném ‚nacionalistickém centru‘, do něhož nepochybně musí, podle téže logiky, patřit představitelé vnitřní i zahraniční čečenské emigrace“(Citation: 369).
+    Do věci se podle jeho slov pustily krajský orgán OGPU pod vedením Kurského a Fedotova a Čečenské oblastní oddělení OGPU pod vedením Krafta: „Vytvořili toto ‚kontrarevoluční nacionalistické centrum‘ tak obratně a věrohodně, že v jeho existenci uvěřili dokonce i mnozí z Čečenců“(Citation: 369).
+    „Důkazy“ se staly dopisy psané jménem čečenského emigranta, ropného průmyslníka Tapy Čermojeva - s výzvami připravovat povstání; čečenským činitelům do Grozného přicházely z Istanbulu, Paříže a Londýna přes nastrčené osoby, kterým OGPU uložila odevzdávat dopisy jí.
+    Avtorchanov uzavírá: „verze o Čermojevových dopisech byla lež a samy dopisy – padělky OGPU. Ale právě tyto dopisy sloužily jako ‚věcné důkazy‘ proti ‚nacionalistickému centru‘“(Citation: 369).
+    Na podzim 1932 OGPU zatkla celou „skupinu“ adresátů, následovalo masové zatýkání v Gudermeském a Nožaj-Jurtovském okrese - tom, který v březnu 1932 povstal proti kolchozům; Avtorchanov píše: „Celkem bylo v případu ‚Čečenského nacionalistického centra‘ zatčeno až 3 tisíce lidí. Zatčení byli obviněni z vytvoření ‚kontrarevolučního nacionalistického centra Čečenska pro přípravu a provedení ozbrojeného povstání‘“(Citation: 369).
+    Soud se nekonal - Avtorchanov píše: „Téměř všichni zatčení byli odsouzeni kolegiem GPU. Ze členů ‚centra‘ byli zastřeleni Abdulkadirov, Šamilev, Kurbanov, Moca-Chadži Sotajev a Bejmurzajev. Ostatní dostali po 10 letech. Kolik bylo zastřeleno řadových, nelze zjistit“(Citation: 369).
+    Vykonstruovaným případem se impérium ospravedlňovalo i veřejně: tajemník krajského výboru strany Jevdokimov na krajské konferenci strany v roce 1934 citoval „dopisy milionáře Čermojeva“ jako důkaz, že se povstání připravovalo za peníze a se zbraněmi západních mocností(Citation: 369).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov rozsah potvrzují: represe „v souvislosti s případem takzvaného ‚Čečenského nacionalistického centra‘“ postihly „podle některých údajů až 3 tisíce lidí“(Citation: 125).
   en: |-
     The OGPU (the political police, a predecessor of today's FSB) fabricated the "Chechen nationalist center" - an underground organization that did not exist - and convicted thousands of Chechens in the case.
     Thus the empire "explained" the uprisings against the forced merging of households into kolkhozes ("collectivization"): it was not hunger and devastation that raised the people, but a secret conspiracy.
@@ -39,6 +38,17 @@ description:
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov confirm the scale: repression "in connection with the case of the so-called 'Chechen nationalist center'" befell, "by some data, up to 3 thousand people"(Citation: 125).
+  pl: |-
+    OGPU (policja polityczna, poprzedniczka dzisiejszej FSB) sfabrykowało „Czeczeńskie Centrum Nacjonalistyczne” - podziemną organizację, która nie istniała - i skazało w tej sprawie tysiące Czeczenów.
+    Tak imperium „wyjaśniło” powstania przeciw przymusowemu łączeniu gospodarstw w kołchozy („kolektywizacji”): to nie głód i ruina poderwały ludzi, lecz tajny spisek.
+    Czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii, a pisał o tym na emigracji, opisał mechanizm fabrykowania: „Logika czekistów podpowiadała, że winnych i organizatorów wszystkich antysowieckich powstań trzeba szukać w jakimś jednym «centrum nacjonalistycznym», do którego niewątpliwie muszą należeć, według tej samej logiki, przedstawiciele wewnętrznej i zagranicznej emigracji czeczeńskiej”(Citation: 369).
+    Do dzieła, według jego słów, wzięły się krajowy organ OGPU pod kierownictwem Kurskiego i Fiedotowa oraz Czeczeński Obwodowy Oddział OGPU pod kierownictwem Krafta: „Stworzyli to «kontrrewolucyjne centrum nacjonalistyczne» tak zręcznie i wiarygodnie, że w jego istnienie uwierzyło nawet wielu Czeczenów”(Citation: 369).
+    „Dowodami” stały się listy w imieniu czeczeńskiego emigranta, przemysłowca naftowego Tapy Czermojewa - z wezwaniami, by szykować powstanie; przychodziły do czeczeńskich działaczy w Groznym ze Stambułu, Paryża i Londynu przez podstawione osoby, które OGPU zobowiązało, by oddawały listy jemu.
+    Awtorchanow wnioskuje: „wersja o listach Czermojewa była kłamstwem, a same listy – fałszywkami OGPU. Ale właśnie te listy służyły za «dowody rzeczowe» przeciw «centrum nacjonalistycznemu»”(Citation: 369).
+    Jesienią 1932 roku OGPU aresztowało całą „grupę” adresatów, zaraz potem przeszły masowe aresztowania w rejonach gudermeskim i nożaj-jurtowskim - tym samym, który w marcu 1932 roku powstał przeciw kołchozom; Awtorchanow pisze: „W sumie w sprawie «Czeczeńskiego Centrum Nacjonalistycznego» aresztowano do 3 tysięcy osób. Aresztowanym postawiono zarzut utworzenia «kontrrewolucyjnego centrum nacjonalistycznego Czeczenii w celu przygotowania i przeprowadzenia zbrojnego powstania»”(Citation: 369).
+    Sądu nie było - Awtorchanow pisze: „Prawie wszyscy aresztowani zostali skazani przez kolegium GPU. Z członków «centrum» Abdułkadirow, Szamilew, Kurbanow, Moca-Hadżi Sotajew, Bejmurzajew zostali rozstrzelani. Inni dostali po 10 lat. Ilu rozstrzelano szeregowych, ustalić się nie da”(Citation: 369).
+    Sfabrykowaną sprawą imperium usprawiedliwiało się też publicznie: sekretarz komitetu krajowego partii Jewdokimow na krajowej konferencji partii w 1934 roku cytował „listy milionera Czermojewa” jako dowód, że powstanie szykowano za pieniądze i z bronią mocarstw zachodnich(Citation: 369).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow potwierdzają skalę: represje „w związku ze sprawą tak zwanego «Czeczeńskiego Centrum Nacjonalistycznego»” dotknęły, „według niektórych danych, do 3 tysięcy osób”(Citation: 125).
   uk: |-
     ОГПУ (політична поліція, попередниця сучасної ФСБ) сфабрикувало «Чеченський націоналістичний центр» - підпільну організацію, якої не існувало, - і засудило в цій справі тисячі чеченців.
     Так імперія «пояснила» повстання проти примусового зведення господарств у колгоспи («колективізації»): не голод і руйнування підняли людей, а таємна змова.

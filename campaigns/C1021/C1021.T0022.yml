@@ -1,34 +1,28 @@
 type: procedure
 id: C1021.T0022
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria vynucovala podřízenost strachem z exemplárního ničení rodin.
+    Imperiální generál Jermolov v „Provolání“ k Čečencům oznámil: „Sebemenší neposlušnost… a Vaše auly budou zničeny, rodiny rozprodány do hor, amanáti pověšeni, vesnice se vyhlazují ohněm, ženy a děti pobíjejí“(Citation: 95)(Citation: 75).
   en: |-
     The Regular Army of the Russian Empire instilled submission through fear of the demonstrative destruction of families.
     Imperial general Yermolov, in his “Address” to the Chechens, declared: “The slightest disobedience… and your auls will be destroyed, your families sold off into the mountains, the amanats hanged, villages exterminated by fire, women and children slaughtered”(Citation: 95)(Citation: 75).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego wymuszała posłuszeństwo strachem przed pokazowym niszczeniem rodzin.
+    Imperialny generał Jermołow w „Odezwie” do Czeczenów ogłosił: „Najmniejsze nieposłuszeństwo… a Wasze auły zostaną zburzone, rodziny wyprzedane w góry, amanaci powieszeni, wsie niszczy się ogniem, żony i dzieci się wyrzyna”(Citation: 95)(Citation: 75).
   uk: |-
     Регулярна армія Російської імперії насаджувала підпорядкування страхом показового знищення сімей.
     Імперський генерал Єрмолов у «Зверненні» до Чеченців оголосив: «Найменший непослух… і ваші аули будуть зруйновані, сім’ї розпродані в гори, аманати повішені, села винищуються вогнем, жінок і дітей вирізають»(Citation: 95)(Citation: 75).

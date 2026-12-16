@@ -1,31 +1,28 @@
 type: procedure
 id: C0074.T0155
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0155:
-    en: Forced Disarmament
-    uk: Примусове роззброєння
-    ru: Принудительное разоружение
-people: ukrainians
+  T0155: Forced Disarmament
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    26. května 1919, na vrcholu povstání ukrajinských rolníků pod vedením Hryhorjeva proti sovětské moci, předseda vlády RSFSR Lenin telegrafoval do Kyjeva šéfovi koloniální správy Ukrajiny (USRR) Rakovskému a do Charkova jejímu náměstkovi ministra války Mežlaukovi: „Nařiďte dekretem a uveďte v život úplné odzbrojení obyvatelstva, střílejte na místě nemilosrdně za každou ukrytou pušku. Jádro věci v této chvíli: rychlé vítězství na Donbasu, sebrání všech pušek z vesnic, vytvoření pevné armády“; telegram nařídil přečíst „všem významným bolševikům“(Citation: 591).
+    O den dříve velitel Ukrajinského frontu RSFSR Antonov-Ovsejenko nařídil armádám „odzbrojovat místní obyvatelstvo“ v místech, kde působily(Citation: 580).
+
+    V tajném rozkazu č. 579 z 11. prosince 1919 ministr války RSFSR Trockij pojmenoval cíl jedním bodem - za „základní podmínku úspěchu“ se prohlašovalo „bezpodmínečné a plošné odzbrojení vesnického obyvatelstva“ Ukrajiny(Citation: 579).
+
+    26. července 1919 zmocněnec Rady obrany téže správy Skrypnyk telegrafoval o průběhu odzbrojování z Trypilského rajónu: „Odzbrojování obyvatelstva se provádí prohlídkami, všichni, kdo se provinili zatajením zbraní a vojenského materiálu, jsou předáváni polnímu revtribunálu [vojenskému soudu bolševiků]“(Citation: 593).
+
+    Ve vesnici Ťuťkovyči v Rovenském újezdu se 6. července 1919 shromáždění zástupců vesnic za přítomnosti sovětského vojenského komisaře Seničkina usneslo odevzdat „pušky, kulomety, náboje“ a žádalo „ponechat obyvatelstvu po 15 puškách a nábojích na obranu obyvatelstva před bandity“; v témž protokolu si shromáždění stěžovalo, že sovětští vojáci berou majetek svévolně, bez příkazu(Citation: 583).
   en: |-
     On 26 May 1919, at the height of the uprising of Ukrainian peasants under Hryhoriv against the Soviet authority, Lenin, head of the RSFSR government, telegraphed to Kyiv to Rakovsky, head of the colonial administration of Ukraine (the UkrSSR), and to Kharkiv to Mezhlauk, its deputy war minister: "Decree and carry into effect the complete disarming of the population, shoot on the spot mercilessly for any concealed rifle. The whole crux of the moment: a quick victory in the Donbas, the collection of all rifles from the villages, the creation of a solid army"; he ordered the telegram read "to all prominent Bolsheviks"(Citation: 591).
     A day earlier Antonov-Ovseenko, commander of the RSFSR's Ukrainian Front, had ordered the armies "to disarm the local population" in their areas of operation(Citation: 580).
@@ -35,6 +32,15 @@ description:
     On 26 July 1919 Skrypnyk, plenipotentiary of the same administration's Defence Council, telegraphed on the course of the disarmament from the Trypillia district: "The disarming of the population is carried out by searches; all those guilty of concealing weapons and war materiel are handed over to the field revtribunal [the Bolsheviks' military court]"(Citation: 593).
 
     In the village of Tiutkovychi in Rivne district on 6 July 1919 an assembly of village representatives, in the presence of Soviet military commissar Senichkin, resolved to surrender "rifles, machine guns, cartridges" and asked "to leave the population 15 rifles and cartridges for the defence of the population against bandits"; in the same protocol the assembly complained that Soviet soldiers were taking property arbitrarily, without a warrant(Citation: 583).
+  pl: |-
+    26 maja 1919 roku, w szczytowym momencie powstania ukraińskich chłopów pod wodzą Hryhorjewa przeciw władzy sowieckiej, szef rządu RFSRR Lenin telegrafował do Kijowa do szefa administracji kolonialnej Ukrainy (USRR) Rakowskiego i do Charkowa do jej zastępcy ministra wojny Mieżłauka: „Zadekretujcie i wprowadźcie w życie całkowite rozbrojenie ludności, rozstrzeliwujcie na miejscu bezlitośnie za każdy ukryty karabin. Całe sedno chwili: szybkie zwycięstwo w Donbasie, zebranie wszystkich karabinów ze wsi, stworzenie mocnej armii”; telegram kazał przeczytać „wszystkim czołowym bolszewikom”(Citation: 591).
+    Dzień wcześniej dowódca Frontu Ukraińskiego RFSRR Antonow-Owsiejenko rozkazał armiom „rozbrajać miejscową ludność” w miejscach działań(Citation: 580).
+
+    W tajnym rozkazie nr 579 z 11 grudnia 1919 roku minister wojny RFSRR Trocki wskazał cel w jednym punkcie - za „podstawowy warunek sukcesu” ogłaszano „bezwarunkowe i powszechne rozbrojenie ludności wiejskiej” Ukrainy(Citation: 579).
+
+    26 lipca 1919 roku pełnomocnik Rady Obrony tej samej administracji Skrypnyk telegrafował o przebiegu rozbrajania z rejonu trypolskiego: „Rozbrojenie ludności przeprowadza się rewizjami, wszyscy winni zatajenia broni i materiałów wojskowych oddawani są polowemu rewtrybunałowi [sądowi wojskowemu bolszewików]”(Citation: 593).
+
+    We wsi Tiutkowicze w powiecie rówieńskim 6 lipca 1919 roku zebranie przedstawicieli wsi w obecności sowieckiego komisarza wojskowego Sieniczkina postanowiło oddać „karabiny, karabiny maszynowe, naboje” i prosiło, by „zostawić ludności po 15 karabinów i nabojów do obrony ludności przed bandytami”; w tym samym protokole zebranie skarżyło się, że sowieccy żołnierze zabierają mienie samowolnie, bez nakazu(Citation: 583).
   uk: |-
     26 травня 1919 року, в розпал повстання українських селян під проводом Григор'єва проти радянської влади, голова уряду РСФРР Ленін телеграфував до Києва голові колоніальної адміністрації України (УСРР) Раковському і до Харкова її заступникові військового міністра Межлауку: «Декретуйте і проведіть у життя повне обеззброєння населення, розстрілюйте на місці нещадно за всяку приховану гвинтівку. Увесь цвях моменту: швидка перемога в Донбасі, збір усіх гвинтівок із сіл, створення міцної армії»; телеграму він звелів прочитати «всім видним більшовикам»(Citation: 591).
     Днем раніше командувач Українського фронту РСФРР Антонов-Овсєєнко наказав арміям «роззброювати місцеве населення» в місцях дій(Citation: 580).

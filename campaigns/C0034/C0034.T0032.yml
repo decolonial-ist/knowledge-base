@@ -1,31 +1,21 @@
 type: procedure
 id: C0034.T0032
 campaign:
-  C0034:
-    en: Administrative Dismantling and Enserfment of the Left Bank (1781–1786)
-    uk: Адміністративний демонтаж і закріпачення Лівобережжя (1781–1786)
-    ru: Административный демонтаж и закрепощение Левобережья (1781–1786)
+  C0034: Administrative Dismantling and Enserfment of the Left Bank (1781–1786)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: ukrainians
+  T0032: Legal Segregation of the Population
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0024:
-    en: Police Apparatus
-    uk: Поліцейський апарат
-    ru: Полицейский аппарат
+  S0024: Police Apparatus
 contributors: []
 description:
+  cs: 'Právní znevolnění ukrajinských rolníků ukazem Kateřiny II. z 3. května 1783, který je zbavil práva na volný pohyb: „Pro jisté a spolehlivé vybírání státních příjmů v místodržitelstvích Kyjevském, Černihivském a Novhorod-Siverském a pro zamezení jakýmkoli útěkům… má každý z vesničanů zůstat na svém místě a ve svém stavu, kde je podle nynější poslední revize zapsán“(Citation: 149).'
   en: 'The legal enserfment of Ukrainian peasants by Catherine II''s decree of May 3, 1783, depriving them of the right of free movement: "For the certain and reliable collection of treasury revenues in the viceroyalties of Kyiv, Chernihiv, and Novhorod-Siverskyi and for the prevention of any flights… each of the villagers is to remain in the place and station where he is registered by the current last revision"(Citation: 149).'
+  pl: 'Prawne wprowadzenie poddaństwa ukraińskich chłopów ukazem Katarzyny II z 3 maja 1783 roku, które odebrało im prawo swobodnego przemieszczania się: „Dla pewnego i niezawodnego uzyskiwania dochodów skarbowych w namiestnictwach kijowskim, czernihowskim i nowogrodzko-siewierskim oraz dla zapobieżenia wszelkim ucieczkom… każdy z wieśniaków ma pozostać w swoim miejscu i stanie, gdzie jest zapisany według obecnej, ostatniej rewizji”(Citation: 149).'
   uk: 'Юридичне закріпачення українських селян указом Катерини II від 3 травня 1783 року, що позбавило їх права на вільне пересування: «Для відомого і певного отримання казенних доходів у намісництвах Київському, Чернігівському і Новгород-Сіверському та відвернення всяких утеч… кожному з поселян залишитися на своєму місці й у званні, де він за нинішньою останньою ревізією записаний»(Citation: 149).'
   ru: 'Юридическое закрепощение украинских крестьян указом Екатерины II от 3 мая 1783 года, лишившее их права на свободное перемещение: «Для известного и верного получения казённых доходов в наместничествах Киевском, Черниговском и Новгород-Северском и отвращения всяких побегов… каждому из поселян остаться в своем месте и звании, где он по нынешней последней ревизии написан»(Citation: 149).'

@@ -1,31 +1,26 @@
 type: procedure
 id: C1177.T0165
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0165:
-    en: Indiscriminate Attacks
-    uk: Невибіркові напади
-    ru: Неизбирательные нападения
-people: nokhchi
+  T0165: Indiscriminate Attacks
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Cílem dělostřelectva a letectva často nebyly vojenské objekty, ale celá obydlená sídla: instrukce ze 4. srpna 1925, kterou schválili velitel Severokavkazského vojenského okruhu Uborevič, člen Revoluční vojenské rady okruhu Volodin a zplnomocněný představitel OGPU (politické policie, předchůdkyně dnešní FSB) pro kraj Jevdokimov, předepisovala - „Jestliže obyvatelstvo aulu ve stanovené lhůtě nesplní požadavek odevzdat zbraně úplně nebo ho splní částečně, zahájí velení oddílu jako hrozbu dělostřeleckou palbu (a není-li dělostřelectvo, kulometnou) po dobu 10 minut na vysoké rozprasky a polozásahy“, a dodávala: „podle situace může být výstražná palba jako prostředek působení zahájena i několikrát“(Citation: 479); vojenský objekt ani cíl uvnitř vesnice dokument nejmenuje vůbec.
+    Z 242 odzbrojených obcí se 101 dostalo pod palbu z pušek, kulometů a děl, 16 - pod údery ze vzduchu(Citation: 125); podle výpočtu historičky J. F. Župikovové „Na 16 aulů, kde se skrývali vůdci povstalců, bylo svrženo 104 pudových bomb [asi 1,7 tuny]“(Citation: 257).
+    Pudová letecká bomba - to je asi 16 kilogramů, váha miny dnešního 120mm minometu; na jeden aul připadlo v průměru šest až sedm takových bomb.
+    Letectvu velel náčelník vojenského letectva okruhu Petrožickij a historička T. U. Elbuzdukajevová vyjmenovává cíle jmenovitě: „Během operace letouny 3. a od 6. září — i 5. leteckého oddílu prováděly letecké údery na auly Zumsoj, Daj, Tagir Choj, Akki Bougi, Ošni, Chimoj, Niželoj, Ragechoj, Urus-Martan a Nožaj-Jurt“(Citation: 259).
+    Jak vypadala „výstražná palba“ v jednom aulu, je vidět z hlášení o Ačchoj-Martanu z 25. srpna 1925: „na aul bylo vypáleno 15 šrapnelů nejprve čtyři na vysoký rozprask potom na zásah. Poté, co byly zraněny dvě Čečenky, začali obyvatelé odevzdávat zbraně“(Citation: 481).
+    Historik A. J. Laškov píše o úderu na aul Daj: „Zpočátku byla kvůli husté mlze leteckému úderu omylem vystavena sousední obec Čubachkimeroj“(Citation: 477).
   en: |-
     The targets of the artillery and aviation were often not military objectives but inhabited settlements as such: the instruction of 4 August 1925, approved by Uborevich, commander of the North Caucasus Military District, Volodin, member of the district's Revolutionary Military Council, and Yevdokimov, plenipotentiary representative of the OGPU (the political police, a predecessor of today's FSB) for the krai, prescribed - "If the population of the aul does not fulfil the demand to surrender weapons in the established time in full, or fulfils it partially, the detachment command, by way of threat, opens artillery fire (or, in the absence of artillery, machine-gun fire) for 10 minutes with high bursts and half-strikes", and added: "depending on the situation the warning fire, as a measure of influence, may be opened several times as well"(Citation: 479); the document names no military objective and no target inside the village at all.
     Of the 242 disarmed settlements 101 came under rifle, machine-gun and artillery fire, 16 under strikes from the air(Citation: 125); by the count of historian E. F. Zhupikova, "104 one-pud bombs [about 1.7 tonnes] were dropped on the 16 auls where the leaders of the insurgents were hiding"(Citation: 257).
@@ -34,6 +29,13 @@ description:
     What the "warning fire" looked like in a single aul can be seen from the dispatch on Achkhoy-Martan of 25 August 1925: "15 shrapnel rounds were fired at the aul, first four with a high burst, then to strike. After two Chechen women had been wounded, the inhabitants began to hand over their weapons"(Citation: 481).
     Historian A. Yu.
     Lashkov writes of the strike on the aul of Dai: "Initially, because of heavy fog, the neighboring settlement of Chubakhkimeroy was mistakenly subjected to the air strike"(Citation: 477).
+  pl: |-
+    Celem artylerii i lotnictwa często stawały się nie obiekty wojskowe, lecz całe zamieszkane miejscowości: instrukcja z 4 sierpnia 1925 roku, zatwierdzona przez dowódcę Północnokaukaskiego Okręgu Wojskowego Uborewicza, członka Rewolucyjnej Rady Wojennej okręgu Wołodina i pełnomocnego przedstawiciela OGPU (policji politycznej, poprzedniczki dzisiejszej FSB) w Kraju Północnokaukaskim Jewdokimowa, nakazywała - „Jeśli ludność aułu w ustalonym terminie nie spełni w całości żądania zdania broni albo spełni je częściowo, to dowództwo oddziału, jako groźbę, otwiera ogień artyleryjski (a w razie braku artylerii - z karabinów maszynowych) przez 10 minut na wysokie rozpryski i półrażenie”, i dodawała: „zależnie od sytuacji ogień ostrzegawczy, jako środek oddziaływania, może być otwierany także kilka razy”(Citation: 479); ani obiektu wojskowego, ani celu wewnątrz wsi dokument w ogóle nie wymienia.
+    Z 242 rozbrojonych miejscowości 101 znalazło się pod ostrzałem z karabinów, karabinów maszynowych i artylerii, 16 - pod uderzeniami z powietrza(Citation: 125); według obliczeń historyczki J. F. Żupikowej „Na 16 aułów, w których ukrywali się przywódcy powstańców, zrzucono 104 bomby pudowe [około 1,7 tony]”(Citation: 257).
+    Pudowa bomba lotnicza - to około 16 kilogramów, tyle, ile waży pocisk współczesnego moździerza 120 mm; średnio na auł przypadło po sześć-siedem takich bomb.
+    Lotnictwem dysponował szef sił powietrznych okręgu Pietrożycki, a historyczka T. U. Elbuzdukajewa wylicza cele po nazwach: „W trakcie operacji samoloty 3., a od 6 września — także 5. oddziału lotniczego uderzały z powietrza na auły Zumsoj, Daj, Tagir Choj, Akki Bougi, Oszni, Chimoj, Niżełoj, Ragiechoj, Urus-Martan i Nożaj-Jurt”(Citation: 259).
+    Jak wyglądał „ogień ostrzegawczy” w jednym aule, widać z meldunku z Aczchoj-Martanu z 25 sierpnia 1925 roku: „na auł wystrzelono 15 szrapneli najpierw na wysoki rozprysk cztery potem na rażenie. Po tym, jak raniono dwie Czeczenki, mieszkańcy zaczęli oddawać broń”(Citation: 481).
+    Historyk A. J. Łaszkow pisze o uderzeniu na auł Daj: „Początkowo z powodu gęstej mgły uderzenie z powietrza omyłkowo spadło na sąsiednią miejscowość Czubachkimeroj”(Citation: 477).
   uk: |-
     Ціллю артилерії та авіації часто ставали не військові об'єкти, а житлові населені пункти цілком: інструкція від 4 серпня 1925 року, затверджена командувачем Північно-Кавказького військового округу Уборевичем, членом Реввійськради округу Володіним і повноважним представником ОГПУ (політичної поліції, попередниці сучасної ФСБ) по краю Євдокимовим, приписувала - «Якщо населення аулу у встановлений строк цілком не виконає вимоги про здачу зброї або виконає частково, то командування загоном, як загрозу, відкриває артилерійський вогонь (а за відсутності артилерії - кулеметний) протягом 10 хвилин на високі розриви і напів-ураження», і додавала: «залежно від обстановки попереджувальний вогонь, як захід впливу, може відкриватися і кілька разів»(Citation: 479); ні військового об'єкта, ні цілі всередині села документ не називає зовсім.
     З 242 роззброєних селищ 101 потрапило під рушнично-кулеметний і артилерійський обстріл, 16 - під удари з повітря(Citation: 125); за підрахунком історика Є. Ф. Жупікової, «На 16 аулів, де переховувалися керівники повстанців, було скинуто 104 пудові бомби [близько 1,7 тонни]»(Citation: 257).

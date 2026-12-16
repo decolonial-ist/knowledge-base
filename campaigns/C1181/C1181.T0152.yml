@@ -1,31 +1,31 @@
 type: procedure
 id: C1181.T0152
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0152:
-    en: Pitting Neighboring Peoples Against Each Other
-    uk: Нацьковування сусідніх народів
-    ru: Стравливание соседних народов
-people: nokhchi
+  T0152: Pitting Neighboring Peoples Against Each Other
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Čečenci prožili vyhnanství pod neustálými útoky a provokacemi.
+    Impérium z nich samo udělalo terč - cejchem „zrádců“, tichým souhlasem vedení a tajnou policií, která po každém pogromu označila za viníky samotné Čečence.
+    16. června 1950 ve městě Leninogorsk v Kazachstánu napadli Čečence dělníci naverbovaní do olověných dolů a jejich vůdci byli kriminálníci propuštění z kazachstánských táborů.
+    Pogrom připravovali tajně a čečenskou komunitu zaskočili: nejvíc lidí zabili první den, kdy se čečenští muži jednotlivě a v malých skupinách rozjeli blahopřát příbuzným ke konci ramadánu (pro muslimy je to velký náboženský svátek).
+    Místní vedení, policie okupanta a zvláštní komandatura útočníky nezastavily; Čečenci si obranu zorganizovali sami a po dvou dnech pouličních bojů, do 18. června, vytlačili pogromisty na okraj města, a sovětská vojska vstoupila až 19. června.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Celkem bylo bestiálně zavražděno 36 Čečenců včetně žen a dětí“(Citation: 125).
+    Správa zvláštních osídlení MGB (předchůdkyně dnešní FSB) Kazašské SSR téhož léta přiznávala „hromadné rvačky mezi vysídlenci-Čečenci a místními obyvateli (na stanici Kušmurun v Kustanajské oblasti, v Usť-Kamenogorsku a Leninogorsku ve Východokazašské oblasti), které provázely vraždy a těžká zranění“ - a vinu za ně svalovala na samotné Čečence(Citation: 533); o Usť-Kamenogorsku 9. správa MGB SSSR v roce 1952 hlásila: „vypukla hromadná rvačka, které se účastnilo až 150 Čečenců a asi 300 dělníků. Tento hromadný nepokoj byl zlikvidován až po zásahu jednotky MGB“(Citation: 533).
+    Oddělení zvláštních osídlení policejního resortu ve zprávě sepsané v červenci 1950 datovalo pogrom v Leninogorsku 17. červnem a zabité počítalo po svém: „Ve rvačce bylo zabito 34 zvláštních přesídlenců-Čečenců“, a útok v Usť-Kamenogorsku kladlo na 27. června(Citation: 620).
+    V prosinci 1954 ve vsi Jelizavetinka v Akmolinské oblasti nazývali žáci školy mechanizace Čečence „zrádci a vlastizrádci“ - s těmito obviněními šli Rusové do hromadného střetu s Čečenci(Citation: 533).
+    15. května 1955 v Ekibastuzu dělníci mobilizovaní přes vojenský komisariát do dolů zbili na ulici dva Čečence; policisté zbité ukryli na služebně, ale dělníci tam přišli a žádali jejich vydání.
+    Ministr vnitra SSSR Kruglov hlásil vedení bolševické strany a vládě: „Když byli odmítnuti, bývalí vojáci odtlačili příslušníky oddělení milice, násilím vyvlekli Čečence na ulici a zbili je. Potom dělníci zbili řadu dalších Čečenců žijících ve městě. V důsledku rvačky byli 3 Čečenci zabiti a 4 zraněni“(Citation: 533).
   en: |-
     The Chechens lived through the exile under constant attacks and provocations.
     The empire itself made them the target - by the brand of "traitors," by the connivance of local officials and by a secret police that named the Chechens themselves guilty after every pogrom.
@@ -40,6 +40,18 @@ description:
     In December 1954 in the village of Yelizavetinka, Akmolinsk oblast, students of the mechanization school called the Chechens "traitors and betrayers of the motherland" - and with these accusations Russians went into a mass clash with the Chechens(Citation: 533).
     On 15 May 1955 in Ekibastuz workers mobilized to the mines through the military enlistment office beat two Chechens in the street; the police sheltered the beaten men in the station house, but the workers came there and demanded they be handed over.
     Kruglov, Minister of Internal Affairs of the USSR, reported to the leadership of the Bolshevik party and to the government: "Having been refused, the former soldiers pushed aside the officers of the militia station, dragged the Chechens out into the street by force and beat them. After that a number of other Chechens living in the town were beaten by the workers. As a result of the brawl 3 Chechens were killed and 4 injured"(Citation: 533).
+  pl: |-
+    Czeczeni przeżyli zesłanie pod ciągłymi napaściami i prowokacjami.
+    Imperium samo zrobiło z nich cel - piętnem „zdrajców”, przyzwoleniem zwierzchników i tajną policją, która po każdym pogromie wyznaczała na winnych samych Czeczenów.
+    16 czerwca 1950 roku w mieście Leninogorsk w Kazachstanie na Czeczenów napadli robotnicy zwerbowani do kopalń ołowiu, a prowodyrami byli wśród nich kryminaliści wypuszczeni z kazachstańskich łagrów.
+    Pogrom przygotowywano w tajemnicy i czeczeńską wspólnotę zaskoczono: najwięcej ludzi zabito pierwszego dnia, kiedy czeczeńscy mężczyźni pojedynczo i małymi grupami rozjechali się składać krewnym życzenia z okazji końca ramadanu (dla muzułmanów to wielkie święto religijne).
+    Miejscowi zwierzchnicy, policja okupanta i komendantura specjalna nie zatrzymali napastników; Czeczeni sami zorganizowali obronę i po dwóch dniach walk ulicznych, do 18 czerwca, wyparli pogromszczyków na obrzeża miasta, a wojska sowieckie weszły dopiero 19 czerwca.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „W sumie bestialsko zabito 36 Czeczenów, w tym kobiety i dzieci”(Citation: 125).
+    Zarząd specjalnych osiedleń MGB (poprzednika dzisiejszej FSB) Kazachskiej SRR przyznawał tego samego lata, że doszło do „masowych bójek między wysiedleńcami-Czeczenami a miejscowymi mieszkańcami (na st. Kuszmurun w obwodzie kustanajskim, w Ust-Kamienogorsku i Leninogorsku w obwodzie wschodniokazachstańskim), którym towarzyszyły zabójstwa i ciężkie zranienia” - i winę za nie składał na samych Czeczenów(Citation: 533); o Ust-Kamienogorsku 9. zarząd MGB ZSRR meldował w 1952 roku: „wybuchła masowa bójka, w której uczestniczyło do 150 Czeczenów i około 300 robotników. Te masowe zamieszki zlikwidowano dopiero po ingerencji jednostki MGB”(Citation: 533).
+    Wydział specjalnych osiedleń resortu policyjnego w notatce sporządzonej w lipcu 1950 roku datował pogrom w Leninogorsku na 17 czerwca i liczył zabitych po swojemu: „W bójce zabito 34 specjalnych przesiedleńców-Czeczenów”, a napaść w Ust-Kamienogorsku umieszczał pod datą 27 czerwca(Citation: 620).
+    W grudniu 1954 roku we wsi Jelizawietinka w obwodzie akmolińskim uczniowie szkoły mechanizacji nazywali Czeczenów „zaprzańcami i zdrajcami ojczyzny” - z tymi oskarżeniami Rosjanie poszli na masowe starcie z Czeczenami(Citation: 533).
+    15 maja 1955 roku w Ekibastuzie robotnicy zmobilizowani przez komisariat wojskowy do kopalń pobili na ulicy dwóch Czeczenów; policjanci ukryli pobitych na posterunku, ale robotnicy przyszli tam i zażądali ich wydania.
+    Minister spraw wewnętrznych ZSRR Krugłow donosił kierownictwu partii bolszewickiej i rządowi: „Po odmowie byli żołnierze odepchnęli funkcjonariuszy posterunku milicji, siłą wyciągnęli Czeczenów na ulicę i pobili ich. Potem robotnicy pobili szereg innych Czeczenów mieszkających w mieście. W wyniku bójki zabito 3, a rany odniosło 4 Czeczenów”(Citation: 533).
   uk: |-
     Чеченці прожили заслання під постійними нападами та провокаціями.
     Імперія сама зробила їх мішенню - тавром «зрадників», потуранням начальства і таємною поліцією, яка після кожного погрому призначала винними самих чеченців.

@@ -3,19 +3,24 @@ id: C0065
 created: 2026-04-25
 modified: 2026-08-31
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1888-01-01
 last_seen: 1888-12-31
 contributors: []
-name:
-  en: The Bohdan Khmelnytsky Monument (1888)
-  uk: Пам'ятник Богданові Хмельницькому (1888)
-  ru: Памятник Богдану Хмельницкому (1888)
+name: The Bohdan Khmelnytsky Monument (1888)
 description:
+  cs: |-
+    Ruské impérium roku 1888 postavilo v centru Kyjeva pomník Bohdanu Chmelnickému - znak příslušnosti města k impériu a „jednoty“ s Moskvou.
+    Podstavec nesl programové nápisy: „Chceme pod cara východního, pravoslavného“ a „Bohdanu Chmelnickému – jednotné nedělitelné Rusko“(Citation: 361).
+    Pomník odhalili 11. července 1888 na Sofijském náměstí; výbor pro jeho stavbu vedl Michail Juzefovič - úředník kyjevského školního obvodu, autor memoranda, které se stalo základem Emského ukazu z roku 1876(Citation: 361)(Citation: 362).
   en: |-
     In 1888 the Russian Empire put up in central Kyiv a monument to Bohdan Khmelnytsky - a sign of the city's belonging to the empire and of "unity" with Moscow.
     The pedestal bore programmatic inscriptions: "We will to be under the tsar of the east, the Orthodox one" and "To Bohdan Khmelnytsky – one and indivisible Russia"(Citation: 361).
     The monument was unveiled on 11 July 1888 on Sophia Square; the committee for its construction was headed by Mikhail Yuzefovich - an official of the Kyiv educational district and author of the memorandum that formed the basis of the Ems ukase of 1876(Citation: 361)(Citation: 362).
+  pl: |-
+    Imperium Rosyjskie w 1888 roku postawiło w centrum Kijowa pomnik Bohdana Chmielnickiego - znak przynależności miasta do imperium i „jedności” z Moskwą.
+    Na cokole były programowe napisy: „Chcemy pod cara wschodniego, prawosławnego” i „Bohdanowi Chmielnickiemu – jedna niepodzielna Rosja”(Citation: 361).
+    Pomnik odsłonięto 11 lipca 1888 roku na placu Sofijskim; komitetem budowy kierował Michaił Juzefowicz - urzędnik kijowskiego okręgu szkolnego, autor memoriału, który legł u podstaw ukazu emskiego z 1876 roku(Citation: 361)(Citation: 362).
   uk: |-
     Російська імперія 1888 року поставила в центрі Києва пам'ятник Богданові Хмельницькому - знак належності міста до імперії та «єднання» з Москвою.
     Постамент ніс програмні написи: «Волим под царя восточного, православного» і «Богдану Хмельницкому – единая неделимая Россия»(Citation: 361).

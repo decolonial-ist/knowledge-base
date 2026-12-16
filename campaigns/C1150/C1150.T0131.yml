@@ -1,35 +1,31 @@
 type: procedure
 id: C1150.T0131
 campaign:
-  C1150:
-    en: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
-    uk: Обман і силове утримання Бейбулата Таймієва Паскевичем, розкол Чечні на партії та примус до присяги (1828-1829)
-    ru: Обман и силовое удержание Бейбулата Таймиева Паскевичем, раскол Чечни на партии и принуждение к присяге (1828-1829)
+  C1150: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
 created: 2026-07-02
 modified: 2026-07-02
 version: '1.0'
 technique:
-  T0131:
-    en: Support for a Controlled Opposition
-    uk: Підтримка підконтрольної опозиції
-    ru: Поддержка подконтрольной оппозиции
-people: nokhchi
+  T0131: Support for a Controlled Opposition
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na jaře 1829 vrchní velitel Paskevič vystavěl správu Čečenska na záměrném udržování rozkolu národa na dvě soupeřící strany - šamchalovu a Bejbulatovu.
+    V pokynu veliteli vojsk na Kavkazské linii Emanuelovi z 16. května 1829 Paskevič napsal: „není pro nás bez užitku mít v Čečensku dvě strany, které, zůstanou-li obě poslušné naší vládě, se budou kvůli vzájemným rozbrojům zdržovat nepřátelských záměrů proti Rusům“(Citation: 104).
+    Za tím účelem rozeslal kurýry (posly se zvláštním pověřením) ke staršinům Bejbulatovy strany, veliteli levého křídla Kavkazské linie Engelgardtovi nařídil „napomáhat, jak jen to půjde“ jejich povolání a řádem z 2. srpna 1829 dosadil nad Čečence jako komisaře syna tarkovského šamchala(Citation: 104).
   en: |-
     In the spring of 1829, Commander-in-Chief Paskevich built the governance of Chechnya through the deliberate maintenance of a split of the people into two rival parties — the Shamkhal party and the Beibulat party.
     In his instruction of May 16, 1829 to Emanuel, commander of the troops on the Caucasian Line, Paskevich wrote: "it is not without use for us to have two parties in Chechnya which, both remaining obedient to our government, will through internecine strife be restrained from hostile designs against the Russians"(Citation: 104).
     To this end he dispatched couriers (messengers with a special commission) to the elders of the Beibulat party, instructed Engelhardt, commander of the left flank of the Caucasian Line, to "assist as far as possible" in summoning them, and by the regulation of August 2, 1829 placed the son of the Shamkhal of Tarki over the Chechens as commissar(Citation: 104).
+  pl: |-
+    Wiosną 1829 roku głównodowodzący Paskiewicz zbudował rządy nad Czeczenią na celowym podtrzymywaniu rozbicia narodu na dwa rywalizujące stronnictwa - szamchalskie i bejbułatowskie.
+    W rozkazie do dowodzącego wojskami na Linii Kaukaskiej Emanuela z 16 maja 1829 roku Paskiewicz pisał: „nie bez pożytku jest dla nas mieć w Czeczenii dwa stronnictwa, które, pozostając oba uległe naszemu rządowi, przez wewnętrzne waśnie będą powstrzymywane od wrogich zamysłów przeciw Rosjanom”(Citation: 104).
+    W tym celu rozesłał umyślnych (gońców ze specjalnym poleceniem) do starszyzny stronnictwa bejbułatowskiego, nakazał dowódcy lewego skrzydła Linii Kaukaskiej Engelhardtowi „pomagać, ile się da” w ich wezwaniu, a regulaminem z 2 sierpnia 1829 roku ustanowił nad Czeczenami komisarzem syna szamchała tarkowskiego(Citation: 104).
   uk: |-
     Навесні 1829 року головнокомандувач Паскевич вибудував управління Чечнею через навмисне підтримування розколу народу на дві суперницькі партії — шамхальську та бейбулатівську.
     У приписі командувачеві військ на Кавказькій лінії Емануелю від 16 травня 1829 року Паскевич писав: «не без користі нам мати в Чечні дві партії, які, залишаючись обидві покірними урядові нашому, міжусобними чварами утримуватимуться від ворожих замислів проти Росіян»(Citation: 104).

@@ -1,31 +1,25 @@
 type: procedure
 id: C1190.T0077
 campaign:
-  C1190:
-    en: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
-    uk: '«Бомби обрушилися на аули»: репресії та повітряні удари по гірській Чечні напередодні депортації (1941-1942)'
-    ru: '«Бомбы обрушились на аулы»: репрессии и воздушные удары по горной Чечне накануне депортации (1941-1942)'
+  C1190: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR v září 1941 vytvořil v rámci místních orgánů NKVD (předchůdce dnešní FSB), mimo jiné v Čečensku, zvláštní oddělení pro boj s banditismem a v Šatojském, Galančožském a Itum-Kalinském okrese - stálé operační skupiny, jejichž úkol historici J. Z. Achmadov a E. Ch. Chasmagomadov popisují slovy „rychle potlačovat jakékoli projevy banditismu“(Citation: 125).
+    První byla vojsková operace ve dnech 30. října - 15. listopadu 1941 v okresech vyhlášeného „povstání“: podle hlášení 141. pluku vnitřních vojsk NKVD (předchůdců dnešní Rosgvardie) bylo zabito 36 lidí, zapsaných jako „bandité“, a 251 zadrženo - „povstalců — 127, banditů — 7, banditů-povstalců — 13, dezertérů — 104“(Citation: 533).
+    5. prosince 1941 ve vesnici Gichi v Urus-Martanovském okrese pluk ve dvouhodinovém boji zničil skupinu deseti lidí, kterou hlášení nazývá „kádrovou bandou“ Kajdova Azaka: tři byli zabiti, sedm zadrženo(Citation: 533).
+    V tomtéž prosinci SSSR na podporu operačních skupin zformoval v Čečensku 178. motostřelecký prapor, v následujícím roce rozšířený na 141. pluk vojsk NKVD (v hlášení velitele je pluk označen jako střelecký, u historiků - jako horský střelecký)(Citation: 125).
+    Bilance pluku za rok 1941, od 25. října do 1. ledna 1942: zabito 59 lidí, zadrženo 390(Citation: 533).
   en: |-
     In September 1941 the USSR created special departments for the struggle against "banditry" within the local NKVD organs (a predecessor of today's FSB), including in Chechnya, and permanent operational groups in the Shatoy, Galanchozh and Itum-Kale districts, whose task the historians Ya.
     Z. Akhmadov and E. Kh.
@@ -34,6 +28,12 @@ description:
     On 5 December 1941, in the village of Gikhi in the Urus-Martan district, the regiment in a two-hour battle destroyed a group of ten people that the report calls the "cadre band" of Kaidov Azak: three were killed, seven detained(Citation: 533).
     In the same December, to support the operational groups, the USSR formed the 178th Motorized Rifle Battalion in Chechnya, expanded the following year into the 141st Regiment of NKVD troops (in the commander's report the regiment is called a rifle regiment, by the historians - a mountain-rifle one)(Citation: 125).
     The regiment's count for 1941, from 25 October to 1 January 1942: 59 people killed, 390 detained(Citation: 533).
+  pl: |-
+    We wrześniu 1941 roku ZSRR utworzył w miejscowych organach NKWD (poprzednika dzisiejszej FSB), w tym w Czeczenii, specjalne wydziały do walki z bandytyzmem, a w rejonach szatojskim, gałanczoskim i itum-kalińskim - stałe grupy operacyjne, których zadanie historycy J. Z. Achmadow i E. Ch. Chasmagomadow oddają słowami „szybko ukrócać wszelkie przejawy bandytyzmu”(Citation: 125).
+    Pierwsza była operacja wojskowa z 30 października - 15 listopada 1941 roku w rejonach ogłoszonego „powstania”: według raportu 141 pułku wojsk wewnętrznych NKWD (poprzedników dzisiejszej Rosgwardii) zabito 36 osób zapisanych jako „bandyci”, zatrzymano 251 - „powstańców — 127, bandytów — 7, bandytów-powstańców — 13, dezerterów — 104”(Citation: 533).
+    5 grudnia 1941 roku we wsi Gichi w rejonie urus-martanowskim pułk w dwugodzinnej walce zniszczył grupę dziesięciu osób, którą raport nazywa „kadrową bandą” Kajdowa Azaka: trzech zabito, siedmiu zatrzymano(Citation: 533).
+    W tym samym grudniu, by wesprzeć grupy operacyjne, ZSRR sformował w Czeczenii 178 zmotoryzowany batalion strzelecki, który w następnym roku rozwinięto w 141 pułk wojsk NKWD (w raporcie dowódcy pułk nazwano strzeleckim, u historyków - górskim strzeleckim)(Citation: 125).
+    Rachunek pułku za 1941 rok, od 25 października do 1 stycznia 1942 roku: zabito 59 osób, zatrzymano 390(Citation: 533).
   uk: |-
     СРСР у вересні 1941 року створив у складі місцевих органів НКВД (попередника сучасної ФСБ), зокрема в Чечні, особливі відділи боротьби з бандитизмом, а в Шатойському, Галанчозькому та Ітум-Калінському районах - постійні оперативні групи, чиє завдання історики Я. З. Ахмадов і Е. Х. Хасмагомадов передають словами «швидко припиняти будь-які прояви бандитизму»(Citation: 125).
     Першою стала військова операція 30 жовтня - 15 листопада 1941 року районами оголошеного «повстання»: за доповіддю 141-го полку внутрішніх військ НКВД (попередників сучасної Росгвардії), убито 36 людей, записаних «бандитами», затримано 251 - «повстанців — 127, бандитів — 7, бандповстанців — 13, дезертирів — 104»(Citation: 533).

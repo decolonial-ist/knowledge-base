@@ -3,15 +3,20 @@ id: C1176
 created: 2026-08-08
 modified: 2026-09-05
 version: '1.3'
-people: nokhchi
+people: Nokhchi
 first_seen: 1920-04-03
 last_seen: 1924-12-31
 contributors: []
-name:
-  en: 'Sovietization of Chechnya: revkoms in place of Soviets, punitive operations and Cheka executions (1920-1924)'
-  uk: 'Радянізація Чечні: ревкоми замість Рад, каральні операції та розстріли ЧК (1920-1924)'
-  ru: 'Советизация Чечни: ревкомы вместо Советов, карательные операции и расстрелы ЧК (1920-1924)'
+name: 'Sovietization of Chechnya: revkoms in place of Soviets, punitive operations and Cheka executions (1920-1924)'
 description:
+  cs: |-
+    V letech 1920-1924 sovětské Rusko zavádělo kontrolu nad Čečenskem: dosazovalo nevolené revoluční výbory místo zvolených sovětů, vedlo vojenské odzbrojovací operace s letectvem, rukama Čeky střílelo lidi bez soudu a bralo rukojmí.
+    Během sedmi let předtím prošlo Čečensko první světovou válkou, dvěma revolucemi roku 1917 a pokusem žít ve vlastním státě - Horské republice, vyhlášené v květnu 1918.
+    V roce 1919 obsazovala Čečensko Dobrovolnická armáda generála Děnikina - vojska bývalých imperiálních důstojníků, která bojovala s bolševiky za návrat Ruska v dřívějších hranicích; po jejím teroru zůstalo 21 zničených aulů a 15 tisíc mrtvých (kampaň C1174).
+    Do jara 1920 děnikinci ze Severního Kavkazu ustoupili a emirát šejcha Uzun-Chadžiho, který proti nim bojoval, se rozpadl sám: emír zemřel, „Do hrobu s ním odešel i emirát, bez jakýchkoli politických důsledků pro Čečensko a Dagestán“(Citation: 125).
+    Moci v kraji se chopili bolševici, které čečenské vesnice do té doby podporovaly proti Děnikinovi.
+    Rozkaz štábu Severokavkazského vojenského okruhu nařizoval: „Odzbrojení musí začít rovinným Čečenskem, aby byla zabezpečena oblast Grozného. Operace musí být vedena se vší opravdovostí, až po zničení nepokorných aulů“(Citation: 125).
+    Komisař Kavkazské pracovní armády Vračev si stěžoval na vlastní represivní aparát: zvláštní oddělení armády provádí hromadné popravy zastřelením, o kterých „... neví téměř nic nejen Revoluční tribunál nebo Politické oddělení armády, ale ani já, ani velitel armády“(Citation: 125).
   en: |-
     In 1920-1924 Soviet Russia imposed its control over Chechnya: it installed unelected revolutionary committees (revkoms) in place of elected Soviets, conducted military disarmament operations with the use of aviation, shot people without trial by the hands of the Cheka and took hostages.
     Seven years earlier Chechnya had gone through the First World War, the two revolutions of 1917 and an attempt to live in a state of its own - the Mountain Republic, proclaimed in May 1918.
@@ -20,6 +25,14 @@ description:
     Power in the land was taken by the Bolsheviks, whom the Chechen villages had until then supported against Denikin.
     An order of the staff of the North Caucasus Military District prescribed: "The disarmament must begin with lowland Chechnya, so as to secure the Grozny area. The operation must be conducted in real earnest, up to the destruction of the unsubmissive auls"(Citation: 125).
     Commissar of the Caucasus Labor Army Vrachev complained about his own punitive apparatus: the army's special department was carrying out mass shootings of which "... almost nothing is known not only to the Revolutionary Tribunal or the Political Department of the army, but to me or the army commander either"(Citation: 125).
+  pl: |-
+    W latach 1920-1924 Rosja Sowiecka ustanawiała kontrolę nad Czeczenią: stawiała niewybieralne rewkomy zamiast wybranych rad, prowadziła wojskowe operacje rozbrojeniowe z użyciem lotnictwa, rozstrzeliwała bez sądu rękami Czeka i brała zakładników.
+    W ciągu siedmiu wcześniejszych lat Czeczenia przeszła przez I wojnę światową, dwie rewolucje 1917 roku i próbę życia we własnym państwie - Republice Górskiej, proklamowanej w maju 1918 roku.
+    W 1919 roku Czeczenię zajmowała Armia Ochotnicza generała Denikina - wojska byłych imperialnych oficerów, które walczyły z bolszewikami o przywrócenie Rosji w dawnych granicach; po jej terrorze zostało 21 zburzonych aułów i 15 tysięcy zabitych (kampania C1174).
+    Do wiosny 1920 roku denikinowcy wycofali się z Kaukazu Północnego, a emirat szejka Uzun-Hadżiego, który z nimi walczył, rozpadł się sam: emir zmarł, „Do grobu poszedł z nim i emirat, bez żadnych politycznych następstw dla Czeczenii i Dagestanu”(Citation: 125).
+    Władzę w regionie przejęli bolszewicy, których czeczeńskie wsie wcześniej popierały przeciw Denikinowi.
+    Rozkaz sztabu Północnokaukaskiego Okręgu Wojskowego nakazywał: „Rozbrajanie ma się zacząć od równinnej Czeczenii, żeby zabezpieczyć rejon Groznego. Operację trzeba prowadzić jak najbardziej na serio, aż do zniszczenia niepokornych aułów”(Citation: 125).
+    Komisarz Kaukaskiej Armii Pracy Wraczow skarżył się na własny aparat karny: wydział specjalny armii dokonuje masowych rozstrzeliwań, o których „... prawie nic nie wiadomo nie tylko Trybunałowi Rewolucyjnemu czy Wydziałowi Politycznemu armii, ale ani mnie, ani dowódcy armii”(Citation: 125).
   uk: |-
     У 1920-1924 роках Радянська Росія встановлювала контроль над Чечнею: ставила невиборні ревкоми замість обраних Рад, вела військові операції з роззброєння із застосуванням авіації, розстрілювала без суду руками ЧК і брала заручників.
     За сім років до того Чечня пройшла через першу світову війну, дві революції 1917 року і спробу жити своєю державою - Гірською Республікою, проголошеною у травні 1918 року.

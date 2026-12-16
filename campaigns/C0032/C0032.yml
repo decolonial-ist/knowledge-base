@@ -3,18 +3,21 @@ id: C0032
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1768-01-01
 last_seen: 1774-12-31
 contributors: []
-name:
-  en: Russo-Turkish War and the Treaty of Küçük Kaynarca (1768–1774)
-  uk: Російсько-турецька війна та Кючук-Кайнарджійський договір (1768–1774)
-  ru: Русско-турецкая война и Кючук-Кайнарджийский договор (1768–1774)
+name: Russo-Turkish War and the Treaty of Küçük Kaynarca (1768–1774)
 description:
+  cs: |-
+    Využití ukrajinských zdrojů a kozáckých pluků k vítězství nad Osmany na Dunaji.
+    Diplomatické odříznutí Krymu od Osmanské říše uznáním fiktivní „nezávislosti“: podle článku III smlouvy „Všechny tatarské národy: krymské, budžacké, kubáňské, Jedisanci, Džambujlukové a Jedičkulové mají být bez výjimky oběma říšemi uznány za svobodné a zcela nezávislé na jakékoli cizí moci“(Citation: 146) – tato „nezávislost“ se o devět let později stala předehrou k anexi poloostrova.
   en: |-
     The use of Ukrainian resources and Cossack regiments for victory over the Ottomans on the Danube.
     The diplomatic severing of Crimea from the Ottoman Empire through the recognition of a fictitious "independence": under Article III of the treaty, "All the Tatar peoples: the Crimean, Budjak, Kuban, Yedisan, Jamboyluk, and Yedichkul, without exception, are to be recognized by both empires as free and entirely independent of any outside power"(Citation: 146) – this "independence" became the prologue to the annexation of the peninsula nine years later.
+  pl: |-
+    Wykorzystanie ukraińskich zasobów i pułków kozackich do zwycięstwa nad Osmanami nad Dunajem.
+    Dyplomatyczne odcięcie Krymu od Imperium Osmańskiego przez uznanie fikcyjnej „niepodległości”: według artykułu III traktatu „Wszystkie ludy tatarskie: krymskie, budziackie, kubańskie, jedysańskie, dżambujłuckie i jedyczkulskie, bez wyjątku mają być uznane przez oba imperia za wolne i całkowicie niezależne od jakiejkolwiek obcej władzy”(Citation: 146) - ta „niepodległość” stała się prologiem aneksji półwyspu dziewięć lat później.
   uk: |-
     Використання українських ресурсів і козацьких полків для перемоги над Османами на Дунаї.
     Дипломатичне відсічення Криму від Османської імперії через визнання фіктивної «незалежності»: за статтею III договору «Усі татарські народи: кримські, буджацькі, кубанські, єдисанці, жамбуйлуки і єдичкули, без вилучення від обох імперій мають бути визнані вільними і цілком незалежними від будь-якої сторонньої влади»(Citation: 146) – ця «незалежність» стала прологом анексії півострова через дев'ять років.

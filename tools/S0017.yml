@@ -4,15 +4,18 @@ created: 2026-04-02
 modified: 2026-08-09
 version: '1.1'
 kind: tool
-name:
-  en: Secret Police and Security Services
-  uk: Таємна поліція та Спецслужби
-  ru: Тайная полиция и Спецслужбы
+name: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Nástroje skrytého vměšování, podplácení elit, organizování zástupných válek, vyšetřování a institucionálního teroru proti nesouhlasícím.
+    Historické podoby: Preobraženský prikaz, Tajná kancelář, ruská FSK a FSB.
   en: |-
     Instruments of covert interference, bribery of elites, orchestration of proxy wars, interrogation, and institutional terror against dissenters.
     Historical incarnations: the Preobrazhensky Prikaz, the Secret Chancellery, the FSK and the FSB of Russia.
+  pl: |-
+    Narzędzia ukrytej ingerencji, przekupywania elit, organizowania wojen zastępczych, śledztw i instytucjonalnego terroru wobec tych, którzy się nie zgadzają.
+    Historyczne wcielenia: Prikaz Preobrażeński, Tajna Kancelaria, FSK i FSB Rosji.
   uk: |-
     Інструменти прихованого втручання, підкупу еліт, організації проксі-воєн, дізнання та інституційного терору проти незгодних.
     Історичні інкарнації: Преображенський приказ, Таємна канцелярія, ФСК та ФСБ Росії.

@@ -1,34 +1,49 @@
 type: procedure
 id: C0072.T0037
 campaign:
-  C0072:
-    en: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
-    uk: 'Радянсько-Українська війна: перше вторгнення і маріонетковий уряд (грудень 1917 - квітень 1918)'
-    ru: 'Советско-Украинская война: первое вторжение и марионеточное правительство (декабрь 1917 - апрель 1918)'
+  C0072: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
 created: 2026-04-27
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0037:
-    en: Puppet Government
-    uk: Маріонетковий уряд
-    ru: Марионеточное правительство
-people: ukrainians
+  T0037: Puppet Government
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors:
-- en: Palii Svitodar
-  uk: Палій Світодар
-  ru: Палий Светодар
+- Palii Svitodar
 description:
+  cs: |-
+    V prosinci 1917 svolali bolševici do Charkova svůj sjezd sovětů a vytvořili vládu podřízenou Petrohradu, „Lidový sekretariát“.
+    Cíl: vydávat válku Ruska proti Ukrajině za vnitřní boj Ukrajinců.
+    Encyklopedie dějin Ukrajiny jej popisuje takto: vytvořen „jako alternativa k Ukrajinské centrální radě a Generálnímu sekretariátu Ukrajinské centrální rady“, „působil v těsném kontaktu a pod přímým vedením nejvyšších státních a stranických institucí sovětského Ruska“(Citation: 24).
+    Sjezd prohlásil Ukrajinu za součást Ruska.
+    12. (25.) prosince 1917 přijal rezoluci o sebeurčení Ukrajiny.
+    V ní sjezd uznal „Ukrajinskou republiku jako federativní součást Ruské republiky“ a vyhlásil „rozhodný boj politice Centrální rady, zhoubné pro dělnicko-rolnické masy, s odhalováním jejího buržoazního, kontrarevolučního charakteru“(Citation: 490).
+    Sjezd zdůvodňoval své právo na moc převratem v Petrohradě a do rezoluce zapsal: „princip práva národů na sebeurčení, vyhlášený Únorovou revolucí, mohl být uveden v život jen díky Říjnové revoluci, která vedla k vytvoření Dělnicko-rolnické vlády — Rady lidových komisařů“(Citation: 490).
+    Vlastní zákony loutková vláda v Charkově neměla: zaváděla v Ukrajině hotové dekrety Petrohradu.
+    Tak rozhodl sám sjezd: „neprodleně rozšířit na území Ukrajinské republiky všechny dekrety a nařízení dělnicko-rolnické vlády Federace“ a „prohlásit za neplatná všechna nařízení Rady, která vydala a vydá“(Citation: 601).
+    Celou novou „všeukrajinskou“ sovětskou moc tvořilo 40 lidí zvolených sjezdem.
+    Rolníci mezi nimi nebyli: 20 míst sjezd ponechal rolnickému sjezdu, který se ještě nesešel(Citation: 602).
+    Prvními rozhodnutími se loutková vláda obrátila na Radu lidových komisařů (vláda sovětského Ruska) a zrušila odpověď Generálního sekretariátu (vláda Ukrajinské lidové republiky při Centrální radě) na ultimátum Petrohradu(Citation: 602).
+    Cíl své výzvy vysvětlila takto: „aby se předešlo možnosti vzniku bratrovražedné války mezi pracujícími národy, které obývají Rusko“(Citation: 602).
+    Toto ultimátum Rada lidových komisařů telegrafovala do Kyjeva dříve, 4. (17.) prosince(Citation: 194).
+    Kladlo Radě čtyři požadavky.
+    Nerozbíjet společnou frontu odvoláváním ukrajinských jednotek.
+    Nepropouštět bez souhlasu Petrohradu kozácké jednotky na Don, ke Kaledinovi (generál, ataman Vojska donského, moc Rady lidových komisařů neuznal).
+    Pomáhat vojskům sovětského Ruska proti Kaledinovi.
+    Zastavit odzbrojování sovětských pluků a Rudé gardy.
+    Rada lidových komisařů do ultimáta zapsala: „v případě, že do 48 hodin neobdrží uspokojivou odpověď na tyto otázky, bude Rada lidových komisařů mít za to, že Rada je ve stavu otevřené války proti sovětské moci v Rusku a na Ukrajině“(Citation: 621).
+    Generální sekretariát následujícího dne odpověděl odmítnutím(Citation: 194).
+    Loutková vláda toto odmítnutí stáhla.
+    Tak Petrohrad získal ukrajinskou vládu, která podmínky ultimáta přijímá.
+    Petrohrad měl svého člověka i uvnitř vlády.
+    Lidový tajemník pro mezinárodnostní záležitosti Bakinskij byl zároveň zástupcem Rady lidových komisařů Ruska(Citation: 24).
+    Historik Stanislav Kulčyckyj popisuje přímý dozor: „protože ukrajinské stranické centrum neexistovalo, postavil Lenin nad charkovskou vládu dočasného mimořádného komisaře“(Citation: 494).
+    Stal se jím Ordžonikidze, pracovník ústředního stranického aparátu(Citation: 494).
+    Časopis „Letopis revoljucii“ (vydával jej Istpart, stranická komise pro dějiny) psal v roce 1924: „Všeukrajinská vláda představovala centrum bez periferie, štáb bez armády, když neměla ani území, ani obyvatelstvo, které by jí podléhalo, ani ozbrojenou sílu“(Citation: 22).
   en: |-
     In December 1917 the Bolsheviks gathered their own congress of soviets in Kharkiv and created a government subordinate to Petrograd, the "People's Secretariat".
     The goal was to pass off Russia's war against Ukraine as an internal struggle among Ukrainians.
@@ -58,6 +73,35 @@ description:
     The historian Stanislav Kulchytsky describes direct supervision: "since no Ukrainian party centre existed, Lenin placed a temporary extraordinary commissar over the Kharkiv government"(Citation: 494).
     That commissar was Ordzhonikidze, an official of the central party apparatus(Citation: 494).
     The journal "Letopis revolyutsii" (a publication of Istpart, the party commission on history) wrote in 1924: "The all-Ukrainian government was a centre without a periphery, a headquarters without an army, when it had neither territory, nor a population subordinate to it, nor an armed force"(Citation: 22).
+  pl: |-
+    W grudniu 1917 roku bolszewicy zebrali w Charkowie własny zjazd Rad i utworzyli rząd podporządkowany Piotrogrodowi, „Sekretariat Ludowy”.
+    Cel: przedstawić wojnę Rosji przeciw Ukrainie jako wewnętrzną walkę Ukraińców.
+    Encyklopedia historii Ukrainy opisuje go tak: utworzony „jako alternatywa dla Ukraińskiej Centralnej Rady i Sekretariatu Generalnego Ukraińskiej Centralnej Rady”, „działał w ścisłym kontakcie i pod bezpośrednim kierownictwem najwyższych instytucji państwowych i partyjnych sowieckiej Rosji”(Citation: 24).
+    Zjazd ogłosił Ukrainę częścią Rosji.
+    12(25) grudnia 1917 roku przyjął rezolucję o samostanowieniu Ukrainy.
+    Zjazd uznał w niej „Republikę Ukraińską jako federacyjną część Republiki Rosyjskiej” i ogłosił „zdecydowaną walkę ze zgubną dla mas robotniczo-chłopskich polityką Centralnej Rady, ujawniając jej burżuazyjny, kontrrewolucyjny charakter”(Citation: 490).
+    Zjazd tłumaczył swoje prawo do władzy przewrotem w Piotrogrodzie i zapisał w rezolucji: „zasada prawa narodów do samostanowienia, ogłoszona przez rewolucję lutową, mogła zostać wcielona w życie tylko dzięki rewolucji październikowej, która doprowadziła do utworzenia Rządu Robotniczo-Chłopskiego — Rady Komisarzy Ludowych”(Citation: 490).
+    Własnych praw marionetkowy rząd w Charkowie nie miał: wprowadzał w Ukrainie gotowe dekrety Piotrogrodu.
+    Tak postanowił sam zjazd: „niezwłocznie rozciągnąć na terytorium Republiki Ukraińskiej wszystkie dekrety i rozporządzenia robotniczo-chłopskiego rządu Federacji” i „uznać za nieważne wszystkie rozporządzenia Rady, które wydała i wyda”(Citation: 601).
+    Cała nowa „wszechukraińska” władza sowiecka składała się z 40 osób wybranych przez zjazd.
+    Chłopów wśród nich nie było: 20 miejsc zjazd zostawił zjazdowi chłopskiemu, który jeszcze się nie zebrał(Citation: 602).
+    Pierwszymi decyzjami marionetkowy rząd zwrócił się do Rady Komisarzy Ludowych (rząd sowieckiej Rosji) i unieważnił odpowiedź Sekretariatu Generalnego (rząd Ukraińskiej Republiki Ludowej przy Centralnej Radzie) na ultimatum Piotrogrodu(Citation: 602).
+    Cel tego wystąpienia wyjaśnił tak: „aby uniknąć możliwości wybuchu bratobójczej wojny między narodami pracującymi, które zamieszkują Rosję”(Citation: 602).
+    To ultimatum Rada Komisarzy Ludowych przesłała telegraficznie do Kijowa wcześniej, 4(17) grudnia(Citation: 194).
+    Stawiało ono Radzie cztery żądania.
+    Nie rozbijać wspólnego frontu odwoływaniem ukraińskich oddziałów.
+    Nie przepuszczać bez zgody Piotrogrodu oddziałów kozackich nad Don, do Kaledina (generał, ataman Wojska Dońskiego, władzy Rady Komisarzy Ludowych nie uznał).
+    Pomagać wojskom sowieckiej Rosji przeciw Kaledinowi.
+    Zaprzestać rozbrajania sowieckich pułków i Czerwonej Gwardii.
+    Rada Komisarzy Ludowych zapisała w ultimatum: „w razie nieotrzymania zadowalającej odpowiedzi na te pytania w ciągu 48 godzin Rada Komisarzy Ludowych będzie uważać Radę za pozostającą w stanie otwartej wojny przeciw władzy sowieckiej w Rosji i na Ukrainie”(Citation: 621).
+    Sekretariat Generalny następnego dnia odpowiedział odmową(Citation: 194).
+    Marionetkowy rząd cofnął tę odmowę.
+    Tak Piotrogród dostał ukraiński rząd, który warunki ultimatum przyjmuje.
+    Piotrogród trzymał swojego człowieka także wewnątrz rządu.
+    Sekretarz ludowy do spraw międzynarodowościowych Bakinski był jednocześnie przedstawicielem Rady Komisarzy Ludowych Rosji(Citation: 24).
+    Historyk Stanisław Kulczycki opisuje bezpośredni nadzór: „ponieważ ukraińskiego centrum partyjnego nie było, Lenin postawił nad charkowskim rządem tymczasowego komisarza nadzwyczajnego”(Citation: 494).
+    Został nim Ordżonikidze, pracownik centralnego aparatu partyjnego(Citation: 494).
+    Czasopismo „Letopiś riewolucyi” (wydawnictwo Istpartu, partyjnej komisji do spraw historii) pisało w 1924 roku: „Rząd wszechukraiński był centrum bez peryferii, sztabem bez armii, gdy nie miał ani terytorium, ani podległej mu ludności, ani siły zbrojnej”(Citation: 22).
   uk: |-
     У грудні 1917 року більшовики зібрали в Харкові свій з'їзд Рад і створили уряд, підпорядкований Петрограду, «Народний секретаріат».
     Мета: видати війну Росії проти України за внутрішню боротьбу українців.

@@ -1,31 +1,21 @@
 type: procedure
 id: C1104.T0004
 campaign:
-  C1104:
-    en: Religious Frontier and the Fabrication of Historical Right (1550–1721)
-    uk: Релігійний фронтир і фабрикація історичного права (1550–1721)
-    ru: Религиозный фронтир и фабрикация исторического права (1550–1721)
+  C1104: Religious Frontier and the Fabrication of Historical Right (1550–1721)
 created: 2026-06-22
 modified: 2026-06-22
 version: '1.0'
 technique:
-  T0004:
-    en: Rewriting of History
-    uk: Переписування історії
-    ru: Переписывание истории
-people: nokhchi
+  T0004: Rewriting of History
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Vláda Moskevského carství fabrikovala historické narativy, aby právně zdůvodnila invazi na nová území: historik Michael Khodarkovsky uvádí, že úředníci v diplomatické korespondenci záměrně konstruovali fiktivní tvrzení, že původní národy Kavkazu byly prý odedávna moskevskými „poddanými v Rjazaňském kraji, kteří potom z Rjazaně uprchli a usadili se v horách“(Citation: 70).'
   en: 'The government of the Tsardom of Muscovy fabricated historical narratives to provide legal justification for the invasion of new territories: historian Michael Khodarkovsky points out that in diplomatic correspondence officials deliberately constructed fictitious claims that the Indigenous peoples of the Caucasus had allegedly, since ancient times, been Muscovite "subjects in the Riazan region, who then fled from Riazan and settled in the mountains"(Citation: 70).'
+  pl: 'Rząd Carstwa Moskiewskiego fabrykował narracje historyczne, żeby prawnie uzasadnić inwazję na nowe terytoria: historyk Michael Khodarkovsky wskazuje, że w korespondencji dyplomatycznej urzędnicy celowo konstruowali fikcyjne twierdzenia, że rdzenne narody Kaukazu rzekomo od dawien dawna były moskiewskimi „poddanymi w kraju riazańskim, a potem uciekły z Riazania i osiedliły się w górach”(Citation: 70).'
   uk: 'Уряд Московського царства фабрикував історичні наративи для юридичного обґрунтування вторгнення на нові території: історик Майкл Ходарковський вказує, що в дипломатичному листуванні чиновники навмисно конструювали фіктивні твердження про те, що корінні народи Кавказу нібито здавна були московськими «підданими в Рязанському краї, а потім втекли з Рязані й оселилися в горах»(Citation: 70).'
   ru: 'Правительство Московского царства фабриковало исторические нарративы для юридического обоснования вторжения на новые территории: историк Майкл Ходарковский указывает, что в дипломатической переписке чиновники намеренно конструировали фиктивные утверждения о том, что коренные народы Кавказа якобы издревле являлись московскими «подданными в Рязанском крае, а затем бежали из Рязани и поселились в горах»(Citation: 70).'

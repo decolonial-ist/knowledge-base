@@ -1,31 +1,21 @@
 type: procedure
 id: C1120.T0019
 campaign:
-  C1120:
-    en: Punitive campaign and the devastation of the Nokhchi mountain communities (1617–1618)
-    uk: Каральний похід і розорення гірських спільнот Нохчі (1617–1618)
-    ru: Карательный поход и разорение горных обществ нохчи (1617–1618)
+  C1120: Punitive campaign and the devastation of the Nokhchi mountain communities (1617–1618)
 created: 2026-06-14
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: 'Okupační správa Těrského města vyslala ozbrojené oddíly, které, jak caru Michailu Fjodorovičovi hlásili kabardský kníže Sunčalej Janglyčevič Čerkasskij a jeho syn, kabardský kníže Šoloch, přešly „přes hory a horskými roklemi, neschůdnými místy“(Citation: 82), aby potlačily společenství, která se nepodřídila.'
   en: 'The occupation administration of Tersky Town dispatched armed detachments which, as the Kabardian prince Sunchaley Yanglychevich Cherkassky and his son the Kabardian prince Sholokh reported to Tsar Mikhail Fyodorovich, made their way «across the mountains and through mountain crevices, impassable places»(Citation: 82) in order to suppress the defiant communities.'
+  pl: 'Administracja okupacyjna Terskiego Grodu wysłała oddziały zbrojne, które, jak donosili carowi Michałowi Fiodorowiczowi kabardyjski książę Sunczalej Janglyczewicz Czerkasski i jego syn, kabardyjski książę Szołoch, przeszły „przez góry i górskimi rozpadlinami, miejscami nie do przebycia”(Citation: 82), by stłumić społeczności, które się nie podporządkowały.'
   uk: 'Окупаційна адміністрація Терського міста направила збройні загони, які, як доповідали цареві Михайлу Федоровичу кабардинський князь Сунчалей Янгличевич Черкаський та його син кабардинський князь Шолох, здійснили перехід «через гори та гірськими розколинами, непрохідними місцями»(Citation: 82) для придушення громад, що не підкорилися.'
   ru: 'Оккупационная администрация Терского города направила вооруженные отряды, которые, как докладывали царю Михаилу Федоровичу кабардинский князь Сунчалей Янглычевич Черкасский и его сын кабардинский князь Шолох, совершили переход «через горы и горскими расселинами, непроходимыми месты»(Citation: 82) для подавления не подчинившихся обществ.'

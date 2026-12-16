@@ -1,35 +1,31 @@
 type: procedure
 id: C1021.T0099
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria držela zástupce vesnic u Sunži jako zástavu podřízenosti.
+    Imperiální generál Jermolov v „Zápiscích“ dosvědčuje, že když vojska vyšla k Sunže, „byli z jejich vesnic do tábora vzati amanáti“(Citation: 96).
+    Imperiální historik Potto potvrzuje, že Jermolov „vzal amanáty ze všech aulů, které seděly nad Sunžou“(Citation: 75).
   en: |-
     The Regular Army of the Russian Empire held representatives of the villages along the Sunzha as a pledge of submission.
     Imperial general Yermolov testifies in his “Notes” that when the troops advanced to the Sunzha, “amanats (hostages) from their villages were taken into the camp”(Citation: 96).
     Imperial historian Potto confirms that Yermolov “took amanats from all the auls sitting along the Sunzha”(Citation: 75).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego przetrzymywała przedstawicieli wsi nad Sunżą jako zastaw posłuszeństwa.
+    Imperialny generał Jermołow w „Zapiskach” zaświadcza, że gdy wojska wyszły nad Sunżę, „do obozu wzięto z ich wsi amanatów”(Citation: 96).
+    Imperialny historyk Potto potwierdza, że Jermołow „od wszystkich aułów położonych nad Sunżą wziął amanatów”(Citation: 75).
   uk: |-
     Регулярна армія Російської імперії утримувала представників присунженських селищ як заставу підпорядкування.
     Імперський генерал Єрмолов у «Записках» свідчить, що при виході військ до Сунжі «в табір були взяті від їхніх селищ аманати»(Citation: 96).

@@ -1,31 +1,21 @@
 type: procedure
 id: C0037.T0039
 campaign:
-  C0037:
-    en: Second and Third Partitions of the Polish-Lithuanian Commonwealth (1793–1795)
-    uk: Другий і третій поділи Речі Посполитої (1793–1795)
-    ru: Второй и третий разделы Речи Посполитой (1793–1795)
+  C0037: Second and Third Partitions of the Polish-Lithuanian Commonwealth (1793–1795)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0039:
-    en: Collusion with a Third Party Behind the People's Back
-    uk: Змова з третьою стороною за спиною народу
-    ru: Сговор с третьей стороной за спиной народа
-people: ukrainians
+  T0039: Collusion with a Third Party Behind the People's Back
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: 'Diplomatické spolčení velmocí za zády národů čtvrcené republiky: „Druhé dělení Polska provedlo Rusko společně s Pruskem“(Citation: 195), třetího se zúčastnily všechny tři monarchie – o osudu Pravobřeží se rozhodovalo v Petrohradě, Berlíně a Vídni.'
   en: 'The diplomatic collusion of the great powers behind the backs of the peoples of the dismembered republic: "Russia carried out the second partition of Poland jointly with Prussia"(Citation: 195); all three monarchies took part in the third – the fate of the Right Bank was decided in St. Petersburg, Berlin, and Vienna.'
+  pl: 'Dyplomatyczna zmowa wielkich mocarstw za plecami narodów rozczłonkowywanej republiki: „Drugiego rozbioru Polski Rosja dokonała wspólnie z Prusami”(Citation: 195), w trzecim uczestniczyły wszystkie trzy monarchie - o losie Prawobrzeża decydowano w Petersburgu, Berlinie i Wiedniu.'
   uk: 'Дипломатична змова великих держав за спинами народів розчленовуваної республіки: «Другий поділ Польщі Росія здійснила спільно з Пруссією»(Citation: 195), у третьому брали участь усі три монархії – долю Правобережжя вирішували в Петербурзі, Берліні та Відні.'
   ru: 'Дипломатический сговор великих держав за спиной народов расчленяемой республики: «Второй раздел Польши Россия осуществила совместно с Пруссией»(Citation: 195), в третьем участвовали все три монархии – судьбу Правобережья решали в Петербурге, Берлине и Вене.'

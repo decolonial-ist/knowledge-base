@@ -3,18 +3,21 @@ id: C0100
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 2014-02-20
 last_seen: 2014-03-18
 contributors: []
-name:
-  en: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
-  uk: 'Початок російсько-української війни: Збройне вторгнення та окупація Криму (2014)'
-  ru: 'Начало российско-украинской войны: Вооруженное вторжение и оккупация Крыма (2014)'
+name: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
 description:
+  cs: |-
+    Skrytá vojenská invaze a okupace Krymu, začátek ozbrojené agrese Ruské federace proti Ukrajině: zabrání správních budov vojáky bez rozlišovacích znaků, dosazení premiéra pod ruskou kontrolou a fiktivní referendum, které Valné shromáždění OSN prohlásilo za neplatné: „referendum konané v Autonomní republice Krym a ve městě Sevastopol dne 16. března 2014, které nemá žádnou platnost, nemůže být základem pro jakoukoli změnu statusu“(Citation: 202).
+    Právní stvrzení zabrání skončilo v Moskvě zákonem z 21. března 2014(Citation: 204).
   en: |-
     A covert military invasion and the occupation of Crimea, the beginning of Russia's armed aggression against Ukraine: the seizure of administrative buildings by troops without insignia, the installation of a controlled prime minister, and a sham referendum that the UN General Assembly declared void: "the referendum held in the Autonomous Republic of Crimea and the city of Sevastopol on 16 March 2014, having no validity, cannot form the basis for any alteration of the status"(Citation: 202).
     The legal formalization of the seizure was completed in Moscow by the law of March 21, 2014(Citation: 204).
+  pl: |-
+    Ukryta inwazja wojskowa i okupacja Krymu, początek zbrojnej agresji Federacji Rosyjskiej przeciwko Ukrainie: zagarnięcie budynków administracyjnych przez wojskowych bez oznaczeń, mianowanie podporządkowanego Rosji premiera i fikcyjne referendum, które Zgromadzenie Ogólne ONZ uznało za nieważne: „referendum przeprowadzone w Autonomicznej Republice Krymu i mieście Sewastopol 16 marca 2014 roku, jako pozbawione ważności, nie może stanowić podstawy jakiejkolwiek zmiany statusu”(Citation: 202).
+    Prawne sformalizowanie zagarnięcia zakończyło się w Moskwie ustawą z 21 marca 2014 roku(Citation: 204).
   uk: |-
     Приховане воєнне вторгнення та окупація Криму, початок збройної агресії РФ проти України: захоплення адміністративних будівель військовими без розпізнавальних знаків, призначення підконтрольного прем'єра та фіктивний референдум, який Генасамблея ООН визнала таким, що не має сили: «референдум, проведений в Автономній Республіці Крим та місті Севастополі 16 березня 2014 року, не маючи законної сили, не може бути основою для будь-якої зміни статусу»(Citation: 202).
     Юридичне оформлення захоплення завершилося в Москві законом від 21 березня 2014 року(Citation: 204).

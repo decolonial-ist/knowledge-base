@@ -1,36 +1,34 @@
 type: procedure
 id: C1140.T0152
 campaign:
-  C1140:
-    en: 'Bulgakov''s Punitive Expedition: Devastation of Chechen Villages and Coercion into Allegiance (1807)'
-    uk: 'Каральний похід Булгакова: розорення чеченських селищ і примус до підданства (1807)'
-    ru: 'Карательный поход Булгакова: разорение чеченских селений и принуждение к подданству (1807)'
+  C1140: 'Bulgakov''s Punitive Expedition: Devastation of Chechen Villages and Coercion into Allegiance (1807)'
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0152:
-    en: Pitting Neighboring Peoples Against Each Other
-    uk: Нацьковування сусідніх народів
-    ru: Стравливание соседних народов
-people: nokhchi
+  T0152: Pitting Neighboring Peoples Against Each Other
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium štvalo sousední původní národy proti sobě, aby jejich vzájemné nepřátelství oslabovalo odpor každého z nich a bránilo jim spojit se.
+    Pro tažení proti Čečencům roku 1807 nutil vrchní velitel na Kavkaze generál Gudovič Kabardince vytáhnout proti Nochčiům: za nedostavení se byla pro ty „určené z řad uzdeňů a begaulů“ stanovena pokuta „po 50 rublech ve stříbře a 2 býcích“.
+    Generál Delpozzo hlásil, že „přiměl Kabardince, aby vytáhli na tažení a spolu s našimi vojsky pomohli potrestat Čečence“, a přestože „přemluvit je bylo velmi těžké“, shromáždil přes 3 500 mužů, kteří „se přepravili přes řeku Těrek a dorazili… k řece Sunže“ proti čečenským a karabulackým vesnicím; sami Kabardinci přitom odmítali jít přímo „proti Čečencům“ jako souvěrcům a souhlasili, že budou působit jen „proti samotným Karabulakům“.
+    Cíl takového štvaní formuloval generál Gudovič přímo - „tyto dva národy mezi sebou znesvářit a přivést k nepřátelství jednoho proti druhému, a tím je časem oslabit“(Citation: 99).
   en: |-
     The Russian Empire set neighboring Indigenous peoples against one another so that their mutual enmity would weaken the resistance of each and prevent them from uniting.
     For the 1807 campaign against the Chechens, the commander-in-chief in the Caucasus, General Gudovich, coerced Kabardians into marching against the Nokhchi: for failure to appear, those “designated from the ranks of uzdens and begauls” faced a fine “of 50 r. in silver and 2 oxen.”
     General Delpozzo reported that he had “inclined the Kabardians to set out on the campaign and to assist together with our troops in punishing the Chechens,” and although “it was very difficult to persuade them,” he gathered over 3,500 men who “crossed the Terek River and arrived… at the Sunzha River” against the Chechen and Karabulak villages; at the same time, the Kabardians themselves refused to go directly “against the Chechens,” as their co-religionists, agreeing to act only “against the Karabulaks alone.”
     General Gudovich stated the aim of this incitement outright — “to set these two peoples at odds with each other and bring them into enmity against one another, and thereby weaken them over time”(Citation: 99).
+  pl: |-
+    Imperium Rosyjskie szczuło sąsiednie rdzenne narody na siebie nawzajem, żeby ich wzajemna wrogość osłabiała opór każdego z nich i nie pozwalała im się zjednoczyć.
+    Na wyprawę 1807 roku przeciw Czeczenom głównodowodzący na Kaukazie generał Gudowicz zmuszał Kabardyjczyków, by wystąpili przeciw Nochczi: za niestawienie się „wyznaczonych spośród uzdeni i begaułów” ustalono karę „po 50 rubli srebrem i 2 byki”.
+    Generał Delpozzo donosił, że „nakłonił Kabardyjczyków, by wyruszyli na wyprawę i razem z naszymi wojskami pomogli ukarać Czeczenów”, i choć „namówić ich było bardzo trudno”, zebrał ponad 3,500 ludzi, którzy „przeprawili się przez rzekę Terek i przybyli… nad rzekę Sunżę” przeciw wsiom czeczeńskim i karabułackim; sami Kabardyjczycy odmawiali przy tym pójścia wprost „przeciw Czeczenom”, jako współwyznawcom, i zgadzali się działać tylko „przeciw samym Karabułakom”.
+    Cel takiego szczucia generał Gudowicz formułował wprost - „te dwa narody skłócić ze sobą i doprowadzić do wrogości jednego przeciw drugiemu, a tym samym z czasem je osłabić”(Citation: 99).
   uk: |-
     Російська імперія нацьковувала сусідні корінні народи один на одного, щоб їхня взаємна ворожнеча ослаблювала опір кожного й не давала їм об'єднатися.
     Для походу 1807 року на Чеченців головнокомандувач на Кавказі генерал Гудович примушував Кабардинців виступити проти Нохчі: за неявку «призначених зі звань узденів і бегаулів» було встановлено штраф «по 50 р. с. і 2 биками».

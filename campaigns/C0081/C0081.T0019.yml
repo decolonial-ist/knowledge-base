@@ -1,31 +1,21 @@
 type: procedure
 id: C0081.T0019
 campaign:
-  C0081:
-    en: Annexation and Sovietization of Western Ukraine (1939–1941)
-    uk: Анексія та радянізація Західної України (1939–1941)
-    ru: Аннексия и советизация Западной Украины (1939–1941)
+  C0081: Annexation and Sovietization of Western Ukraine (1939–1941)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: ukrainians
+  T0019: Military Intervention
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Přímá ozbrojená invaze Rudé armády na polské území 17. září 1939 s cílem vojensky okupovat západoukrajinská území; zabrání bylo stvrzeno „smlouvou SSSR s Německem (28. září 1939)“, kterou „bylo potvrzeno začlenění západoukrajinských území do SSSR“(Citation: 194).'
   en: 'The direct armed invasion of Polish territory by the Red Army on September 17, 1939 for the military occupation of the western Ukrainian lands; the seizure was consolidated by "the treaty of the USSR with Germany (September 28, 1939)," which "confirmed the incorporation of the western Ukrainian lands into the USSR"(Citation: 194).'
+  pl: 'Bezpośrednia zbrojna inwazja Armii Czerwonej 17 września 1939 roku na terytorium Polski w celu wojskowej okupacji ziem zachodnioukraińskich; zagarnięcie zostało utrwalone „traktatem ZSRR z Niemcami (28 września 1939)”, którym „potwierdzono włączenie ziem zachodnioukraińskich w skład ZSRR”(Citation: 194).'
   uk: 'Пряме збройне вторгнення Червоної армії 17 вересня 1939 року на територію Польщі для воєнної окупації західноукраїнських земель; захоплення було закріплене «договором СРСР з Німеччиною (28 вересня 1939)», яким «було підтверджене включення західноукр. земель до складу СРСР»(Citation: 194).'
   ru: 'Прямое вооруженное вторжение Красной армии 17 сентября 1939 года на территорию Польши для военной оккупации западноукраинских земель; захват был закреплен «договором СССР с Германией (28 сентября 1939)», которым «было подтверждено включение западноукраинских земель в состав СССР»(Citation: 194).'

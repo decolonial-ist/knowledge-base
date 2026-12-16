@@ -4,23 +4,20 @@ created: 2026-09-27
 modified: 2026-10-18
 version: '1.0'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Impunity of Perpetrators
-  uk: Безкарність виконавців
-  ru: Безнаказанность исполнителей
+  TA0005: Persistence
+  TA0001: Legitimization of Domination
+name: Impunity of Perpetrators
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou svým vojákům, policistům a úředníkům zaručovat beztrestnost za zločiny proti původnímu národu: ukrývat viníky, předstírat vyšetřování, odpouštět amnestiemi a odměňovat.
+    Tak kolonizátor žene pachatele k novým zločinům a obětem ukazuje, že je zákon nechrání.
   en: |-
     Aggressors may guarantee their soldiers, police officers and officials impunity for crimes against the Indigenous people: hide the guilty, imitate investigations, pardon them through amnesties and reward them.
     This is how the colonizer drives the perpetrators to new crimes and shows the victims that the law does not protect them.
+  pl: |-
+    Agresorzy mogą gwarantować swoim żołnierzom, policjantom i urzędnikom bezkarność za zbrodnie przeciwko rdzennemu narodowi: ukrywać winnych, pozorować śledztwa, darować winy amnestiami i nagradzać.
+    W ten sposób kolonizator popycha sprawców do nowych zbrodni, a ofiarom pokazuje, że prawo ich nie chroni.
   uk: |-
     Агресори можуть гарантувати своїм солдатам, поліцейським і чиновникам безкарність за злочини проти корінного народу: переховувати винних, імітувати розслідування, прощати амністіями й нагороджувати.
     Так колонізатор штовхає виконавців на нові злочини, а жертвам показує, що закон їх не захищає.

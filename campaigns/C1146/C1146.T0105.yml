@@ -1,34 +1,28 @@
 type: procedure
 id: C1146.T0105
 campaign:
-  C1146:
-    en: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
-    uk: 'Придушення повстання Нохчі: розорення сіл і примусове вирубування лісів Грековим (1821-1822)'
-    ru: 'Подавление восстания нохчи: разорение сёл и принудительная рубка лесов Грековым (1821-1822)'
+  C1146: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historik D. A. Chožajev píše, že výprava velitele levého křídla Kavkazské linie Grekova „zničila… dva auly — Šali a Malaja Ataga“(Citation: 95).
+    Imperiální historik Potto potvrzuje: 1. března 1821 vojska osadu Ojsungur „úplně zbořila“ a v únoru 1822 Grekov „vypálil osady Šali a Malyje Atagi“(Citation: 75).
   en: |-
     Historian D. A. Khozhaev writes that the expedition of Grekov, commander of the left flank of the Caucasian Line, “destroyed… two auls — Shali and Malaya Ataga”(Citation: 95).
     The imperial historian Potto confirms: on March 1, 1821, the troops “destroyed completely” the village of Oisungur, and in February 1822 Grekov “burned the villages of Shali and Malye Atagi”(Citation: 75).
+  pl: |-
+    Historyk D. A. Chożajew pisze, że ekspedycja dowódcy lewego skrzydła Linii Kaukaskiej Griekowa „zniszczyła… dwa auły — Szali i Mała Ataga”(Citation: 95).
+    Imperialny historyk Potto potwierdza: 1 marca 1821 roku wojska wieś Ojsungur „zupełnie zburzyły”, a w lutym 1822 roku Griekow „spalił wsie Szali i Małe Atagi”(Citation: 75).
   uk: |-
     Історик Д. А. Хожаєв пише, що експедиція начальника лівого флангу Кавказької лінії Грекова «знищила… два аули — Шалі та Малу Атагу»(Citation: 95).
     Імперський історик Потто підтверджує: 1 березня 1821 року війська «цілковито зруйнували» селище Ойсунгур, а в лютому 1822 року Греков «спалив селища Шалі та Малі Атаги»(Citation: 75).

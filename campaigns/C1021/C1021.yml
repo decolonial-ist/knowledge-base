@@ -3,20 +3,27 @@ id: C1021
 created: 2026-06-25
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1817-01-01
 last_seen: 1818-12-31
 contributors: []
-name:
-  en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-  uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-  ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+name: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 description:
+  cs: |-
+    V letech 1817 až 1818 Ruské impérium silou přesouvalo opevněnou linii z Těreku na Sunžu a obsazené území společenství Nochčiů si upevňovalo stavbou pevnosti a provázelo to vyháněním obyvatel, braním rukojmí a nucením k podřízení.
+    Historik D. A. Chožajev zaznamenává, že přesun linie „svíral nepokořené Čečensko novými pevnostmi a opevněními“ a pevnost Groznaja se stavěla „na čečenské zemi“, kde „osm kvetoucích čečenských vesnic… bylo zničeno a obyvatelstvo vyhnáno ze své půdy“(Citation: 95).
+    Imperiální generál Jermolov, velitel Kavkazského sboru, ve svých „Zápiscích“ dosvědčuje nasazení vojsk („24. května se přepravil celý oddíl… přešel od Těreku k řece Sunže“), požadavek vůči staršinům „obnovit dávnou přísahu poslušnosti“ a braní amanátů (rukojmí) „z jejich vesnic“(Citation: 96).
+    Imperiální historik Potto potvrzuje založení pevnosti 10. června 1818 „o šesti bastionech, kterou Jermolov nazval Groznaja“(Citation: 75).
   en: |-
     Between 1817 and 1818, the Russian Empire forcibly moved the fortified line from the Terek to the Sunzha and secured the seized territory of the Nokhchi communities by building a fortress, accompanying this with the driving off of the population, the taking of hostages, and coercion into submission.
     Historian D. A. Khozhaev records that the relocation of the line "squeezed unsubdued Chechnya with new fortresses and fortifications," while the fortress of Groznaya was built "on Chechen land," where "eight flourishing Chechen villages… were destroyed, and the population driven off its lands"(Citation: 95).
     Imperial general Yermolov, commander of the Caucasus Corps, testifies in his "Notes" to the deployment of troops ("on May 24 the entire detachment crossed over… moved from the Terek to the Sunzha River"), to the demand that the elders "renew their long-standing oath of submission," and to the taking of amanats (hostages) "from their villages"(Citation: 96).
     Imperial historian Potto confirms the founding of the fortress on June 10, 1818, "with six bastions, which Yermolov named Groznaya"(Citation: 75).
+  pl: |-
+    Od 1817 do 1818 roku Imperium Rosyjskie siłą przenosiło umocnioną linię z Tereku nad Sunżę i umacniało się na zajętym terytorium społeczności Nochczi, budując twierdzę, a towarzyszyły temu wypędzanie ludności, branie zakładników i zmuszanie do posłuszeństwa.
+    Historyk D. A. Chożajew odnotowuje, że przeniesienie linii „ściskało niepokorną Czeczenię nowymi twierdzami i umocnieniami”, a twierdzę Groznaja budowano „na czeczeńskiej ziemi”, gdzie „osiem kwitnących czeczeńskich wsi… zniszczono, a ludność wypędzono z ziem”(Citation: 95).
+    Imperialny generał Jermołow, dowódca Korpusu Kaukaskiego, w swoich „Zapiskach” poświadcza wprowadzenie wojsk („24 maja przeprawił się cały oddział… przeszedł znad Tereku nad rzekę Sunżę”), żądanie, by starszyzna „odnowiła dawną przysięgę posłuszeństwa”, i wzięcie amanatów „z ich wsi”(Citation: 96).
+    Imperialny historyk Potto potwierdza założenie 10 czerwca 1818 roku twierdzy „o sześciu bastionach, którą Jermołow nazwał Groznaja”(Citation: 75).
   uk: |-
     У період з 1817 по 1818 рік Російська імперія силою переносила укріплену лінію з Терека на Сунжу та закріплювала зайняту територію товариств Нохчі будівництвом фортеці, супроводжуючи це зігнанням населення, захопленням заручників і примусом до підпорядкування.
     Історик Д. А. Хожаєв фіксує, що перенесення лінії «стискало непокірну Чечню новими фортецями та укріпленнями», а фортеця Грозна будувалася «на чеченській землі», де «вісім квітучих чеченських селищ… були знищені, а населення зігнане з земель»(Citation: 95).

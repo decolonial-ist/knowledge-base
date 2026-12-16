@@ -1,35 +1,31 @@
 type: procedure
 id: C1180.T0142
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0142:
-    en: Restriction of Settlement Geography
-    uk: Обмеження географії розселення
-    ru: Ограничение географии расселения
-people: nokhchi
+  T0142: Restriction of Settlement Geography
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Kolonizátor uzavřel čečenské a ingušské vyhnance v místech, kam je nastěhoval: komandatury zakázaly vzdalovat se bez jejich povolení a platilo společné ručení „desetidvorek“ - deset sousedních usedlostí ručilo jedna za druhou(Citation: 125).
+    Lidé přesto utíkali: od jara 1944 do konce roku 1950 - přes 20,6 tisíce útěků, téměř všechny uprchlíky čekisté zadrželi(Citation: 125).
+    V roce 1948 kolonizátor zakázal vyhnancům žít blíž než 100 kilometrů od hranice SSSR a přes 6 tisíc lidí znovu přesídlil do nitra Kazachstánu(Citation: 125).
   en: |-
     The colonizer locked the exiled Chechens and Ingush into their places of settlement: the commandant's offices forbade absences without their permission, and the mutual surety of the "ten-yard groups" was in force - ten neighboring households answered for one another(Citation: 125).
     People fled anyway: from the spring of 1944 to the end of 1950 - over 20.6 thousand escapes, and the chekists caught nearly all the escapees(Citation: 125).
     In 1948 the colonizer forbade the exiles to live within 100 kilometers of the USSR border and forcibly resettled over 6 thousand people deeper into Kazakhstan(Citation: 125).
+  pl: |-
+    Kolonizator zamknął zesłanych Czeczenów i Inguszów w miejscach osiedlenia: komendantury zakazały oddalania się bez ich zezwolenia, obowiązywała odpowiedzialność zbiorowa „dziesięciodworek” - dziesięć sąsiednich gospodarstw odpowiadało za siebie nawzajem(Citation: 125).
+    Ludzie i tak uciekali: od wiosny 1944 do końca 1950 roku - ponad 20,6 tysiąca ucieczek, prawie wszystkich zbiegów czekiści zatrzymali(Citation: 125).
+    W 1948 roku kolonizator zakazał zesłańcom mieszkać bliżej niż 100 kilometrów od granicy ZSRR i ponownie przesiedlił ponad 6 tysięcy osób w głąb Kazachstanu(Citation: 125).
   uk: |-
     Колонізатор замкнув засланих чеченців та інгушів у місцях вселення: комендатури заборонили відлучки без свого дозволу, діяла кругова порука «десятидвірок» - десять сусідніх дворів відповідали одне за одного(Citation: 125).
     Люди все одно тікали: за весну 1944 - кінець 1950 року - понад 20,6 тисячі втеч, майже всіх утікачів чекісти затримали(Citation: 125).

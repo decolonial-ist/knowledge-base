@@ -4,10 +4,7 @@ created: 2026-04-02
 modified: 2026-08-09
 version: '1.1'
 kind: tool
-name:
-  en: Supreme Privy Council (DEPRECATED)
-  uk: Верховна таємна рада (DEPRECATED)
-  ru: Верховный тайный совет (DEPRECATED)
+name: Supreme Privy Council (DEPRECATED)
 contributors: []
 aliases:
 - '1.1'

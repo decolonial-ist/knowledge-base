@@ -1,31 +1,27 @@
 type: procedure
 id: C1181.T0044
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0044:
-    en: Destruction of Local Knowledge Systems
-    uk: Знищення локальних систем знань
-    ru: Уничтожение локальных систем знаний
-people: nokhchi
+  T0044: Destruction of Local Knowledge Systems
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    SSSR nechal čečenské vyhnance bez školy v mateřském jazyce a bez psaného jazyka a z encyklopedií národ vyškrtl.
+    Ve školách se učilo kazašsky a kyrgyzsky.
+    Historička A. B. Kuzněcovová uvádí slova bývalých vyhnanců: „psaná čečenština a inguština byla zlikvidována“(Citation: 265).
+    MGB (předchůdkyně dnešní FSB) napočítalo k 1. lednu 1952 mimo povinnou školní docházku „dětí národností vysídlených ze severního Kavkazu - 33 702“ a vysvětlilo to „nedostatkem zimního oblečení a obuvi v souvislosti s těžkou hmotnou situací rodičů, neexistencí škol v řadě míst usídlení nebo vzdáleností škol od míst pobytu“(Citation: 620).
+    V létě 1956 objeli inspektoři místa vyhnanství a ohlásili Prezidiu Nejvyššího sovětu SSSR: „Výuka dětí ve školách v mateřském jazyce se neprováděla“, ve školním roce 1955/56 „se z 61 tis. dětí školního věku učilo jen 50 tis., čili 81 %“, a o negramotných, že „v některých okresech jejich počet dosahuje 40-50 %“(Citation: 533).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že „ze všech příruček a encyklopedií stalinské doby se pečlivě vymazávala každá zmínka o Čečencích a Inguších“ a lingvista J. Děšerijev „spáchal na tehdejší dobu skutečnou ‚ideologickou diverzi‘, když v roce 1953 vydal v Moskvě studii ‚Bacbijský jazyk‘“ - historici píší, že se tak „pokoušel zachovat pro potomky jazyk vajnašského národa, který měl podle rozhodnutí ‚otce národů‘ [Stalina] zmizet z povrchu země“ (Bacbijci v Zakavkazsku, vysvětlují, mluvili jedním z dialektů čečenštiny)(Citation: 125).
+    Titíž historici píší, že jazyk udržela sama čečenská inteligence: jejím úsilím vyšlo v létě 1955 první číslo čečenských novin „Kinchegaman bajrakch“ („Prapor práce“)(Citation: 125).
   en: |-
     The USSR left the exiled Chechens without schooling in their native language and without a written language, and struck the people out of the encyclopedias.
     Schooling was conducted in Kazakh and Kirghiz.
@@ -37,6 +33,14 @@ description:
     Khasmagomadov write that "from all the reference books and encyclopedias of the Stalin era any mention of the Chechens and Ingush was carefully expunged," while the linguist Yu.
     Desheriev "committed, for those times, a real 'ideological diversion' by publishing in Moscow in 1953 the study 'The Batsbi Language'" - the historians write that in this way he "tried to preserve for posterity the language of the Vainakh people, which by the decision of the 'father of the peoples' [Stalin] was to vanish from the face of the earth" (the Batsbi of Transcaucasia, they explain, spoke one of the dialects of Chechen)(Citation: 125).
     The same historians write that the Chechen intelligentsia itself held on to the language: by its efforts the first issue of the Chechen newspaper "Qinkhyegaman bayrakh" ("Banner of Labor") came out in the summer of 1955(Citation: 125).
+  pl: |-
+    ZSRR zostawił zesłanych Czeczenów bez szkoły w języku ojczystym i bez piśmiennictwa, a z encyklopedii naród wykreślił.
+    Nauka w szkołach odbywała się po kazachsku i kirgisku.
+    Historyczka A. B. Kuzniecowa przytacza słowa byłych zesłańców: „zlikwidowano piśmiennictwo w językach czeczeńskim i inguskim”(Citation: 265).
+    MGB (poprzednik dzisiejszej FSB) naliczyło na 1 stycznia 1952 roku nieobjętych obowiązkową nauką „dzieci narodowości wysiedlonych z Kaukazu Północnego - 33 702” i wyjaśniło to „brakiem zimowej odzieży i obuwia, w związku z ciężką sytuacją materialną rodziców, brakiem szkół w szeregu miejsc osiedlenia lub oddaleniem szkół od miejsc zamieszkania”(Citation: 620).
+    Latem 1956 roku kontrolerzy objechali miejsca zesłania i zameldowali Prezydium Rady Najwyższej ZSRR: „Nauczania dzieci w szkołach w języku ojczystym nie prowadzono”, w roku szkolnym 1955/56 „z 61 tys. dzieci w wieku szkolnym uczyło się tylko 50 tys., czyli 81 %”, a analfabetów „w niektórych rejonach liczba ich sięga 40-50 %”(Citation: 533).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że „ze wszystkich informatorów i encyklopedii czasów stalinowskich starannie wymazywano wzmianki o Czeczenach i Inguszach”, a językoznawca J. Deszerijew „dokonał, jak na tamte czasy, prawdziwej «dywersji ideologicznej», wydając w 1953 r. w Moskwie studium «Język bacbijski»” - historycy piszą, że w ten sposób „próbował zachować dla potomnych język narodu wajnachskiego, który decyzją «ojca narodów» [Stalina] miał zniknąć z powierzchni ziemi” (Bacbijczycy z Zakaukazia, wyjaśniają, mówili jednym z dialektów języka czeczeńskiego)(Citation: 125).
+    Ci sami historycy piszą, że język utrzymała sama czeczeńska inteligencja: jej staraniem latem 1955 roku wyszedł pierwszy numer czeczeńskiej gazety „Kinchegaman bajrakch” („Sztandar pracy”)(Citation: 125).
   uk: |-
     СРСР залишив засланих чеченців без школи рідною мовою і без писемності, а з енциклопедій народ викреслив.
     Навчання в школах ішло казахською та киргизькою мовами.

@@ -4,22 +4,28 @@ created: 2026-06-15
 modified: 2026-06-15
 version: '1.0'
 tactics:
-  TA0002:
-    en: Preparation for Seizure
-    uk: Підготовка до захоплення
-    ru: Подготовка к захвату
-name:
-  en: Comprehensive Reconnaissance of Territories
-  uk: Комплексна розвідка територій
-  ru: Комплексная разведка территорий
+  TA0002: Preparation for Seizure
+name: Comprehensive Reconnaissance of Territories
 contributors: []
 description:
+  cs: |-
+    Agresoři cíleně organizují sběr strategických, geografických, demografických a hospodářských údajů o cílových územích.
+    V rámci této techniky vysílá kolonizátor diplomaty, kupce, badatele nebo specializované výpravy, aby zjistili počet obyvatel možného objektu kolonizace, zhodnotili jeho obranyschopnost a infrastrukturu a prozkoumali nerostné suroviny a přírodní zdroje.
+    Získané informace metropole využívá k plánování následného násilného zabrání, nastolení kontroly nebo hospodářského vykořisťování.
+    Vyslanci kolonizátora se často snaží naklonit si obyvatelstvo dary, které jsou pro ně cenné (například skleněnými korálky, které připomínají předměty používané jako peníze a jsou vnímány jako cizí měna), nebo vzájemně výhodnou obchodní výměnou.
+    V některých případech jsou lidé zapojováni do rituálů, které pak kolonizátor vykládá jako prohlášení poddanství.
   en: |-
     Aggressors deliberately organize the collection of strategic, geographic, demographic, and economic data on target territories.
     Within this technique, the colonizer sends diplomats, merchants, explorers, or specialized expeditions to determine the population size of a potential object of colonization, assess its defensive capacity and infrastructure, and survey mineral deposits and natural resources.
     The information obtained is used by the metropole to plan a subsequent seizure by force, the establishment of control, or economic exploitation.
     The colonizer's emissaries often attempt to win over the population with gifts it values (for example, glass beads resembling objects used as money and perceived as foreign currency) or through mutually beneficial trade exchange.
     In some cases, people are drawn into participation in rituals that the colonizer later construes as a declaration of allegiance.
+  pl: |-
+    Agresorzy celowo organizują zbieranie danych strategicznych, geograficznych, demograficznych i gospodarczych o terytoriach obranych za cel.
+    W ramach tej techniki kolonizator wysyła dyplomatów, kupców, badaczy lub wyspecjalizowane ekspedycje, by ustalić liczbę ludności potencjalnego obiektu kolonizacji, ocenić jego zdolność obronną i infrastrukturę, a także rozpoznać złoża kopalin i zasoby naturalne.
+    Zdobyte informacje metropolia wykorzystuje do planowania późniejszego zagarnięcia siłą, ustanowienia kontroli lub wyzysku gospodarczego.
+    Często emisariusze kolonizatora próbują zjednać sobie ludność cennymi dla niej podarunkami (na przykład szklanymi paciorkami, które przypominają przedmioty używane jako pieniądze i są odbierane jako obca waluta) albo wzajemnie korzystną wymianą handlową.
+    W niektórych przypadkach ludzi wciąga się do udziału w rytuałach, które kolonizator potem traktuje jako deklarację poddaństwa.
   uk: |-
     Агресори цілеспрямовано організовують збір стратегічних, географічних, демографічних та економічних даних про цільові території.
     У межах цієї техніки колонізатор надсилає дипломатів, купців, дослідників або спеціалізовані експедиції для з'ясування чисельності населення потенційного об'єкта колонізації, оцінки його обороноздатності та інфраструктури, а також розвідки корисних копалин і природних ресурсів.

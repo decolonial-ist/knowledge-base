@@ -1,35 +1,31 @@
 type: procedure
 id: C1165.T0007
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0007:
-    en: Imposition of Its Own Picture of Reality
-    uk: Нав'язування власної картини реальності
-    ru: Навязывание своей картины реальности
-people: nokhchi
+  T0007: Imposition of Its Own Picture of Reality
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na začátku roku 1844, po porážkách imperiální armády v roce 1843, vydal generál Nejdgardt, hlava imperiálních vojsk na Kavkaze, provolání k horalům, které obraz války převrací: za uchvatitele v něm není vydáván imperiální generál, který přivedl vojska, ale Šamil (imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání).
+    Provolání líčí Šamila jako člověka, „který hlásá rovnost a vyhlazení všech dědičných vládců s jediným cílem zmocnit se dědictví chánů a beků“ a který „naplnil vaše auly nenáviděnými murtozigaty... zatížil vás těžkými daněmi...“ (murtazigatové - jízdní bojovníci stálého vojska imámátu)(Citation: 129).
+    Výsledek provolání popsal historik N. I. Pokrovskij krátce: „Ale nářky nepomáhaly“ - nářky nazývá samotné tyto imperiální domluvy(Citation: 129).
   en: |-
     At the beginning of 1844, after the defeats of the imperial army in 1843, general Neidhardt, head of the empire's troops in the Caucasus, issued a proclamation to the highlanders that inverted the picture of the war: the invader in it is not the imperial general who brought the troops, but Shamil (the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest).
     The proclamation paints Shamil as a man "who preaches equality and the extermination of all hereditary authorities with the sole aim of seizing the inheritances of the khans and beks" and who "has filled your auls with hated murtazigats... has burdened you with heavy taxes..." (murtazigats - mounted warriors of the Imamate's standing army)(Citation: 129).
     The result of the proclamation historian N. I. Pokrovsky described briefly: "But the wails did not help" - by wails he means these imperial exhortations themselves(Citation: 129).
+  pl: |-
+    Na początku 1844 roku, po klęskach armii imperialnej w 1843 roku, generał Neidhardt, zwierzchnik wojsk imperialnych na Kaukazie, wydał odezwę do górali, która odwracała obraz wojny: jako zaborcę przedstawiono w niej nie imperialnego generała, który przyprowadził wojska, lecz Szamila (imama, przywódcę oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi).
+    Odezwa maluje Szamila jako człowieka, „który głosi równość i wytępienie wszystkich dziedzicznych władz wyłącznie po to, by zawładnąć dziedzictwem chanów i beków” i który „napełnił wasze auły znienawidzonymi murtozigatami... obciążył was ciężkimi podatkami...” (murtazigaci - konni wojownicy stałego wojska imamatu)(Citation: 129).
+    Skutek odezwy historyk N. I. Pokrowski opisał krótko: „Lecz lamenty nie pomagały” - lamentami nazywa on same te imperialne napomnienia(Citation: 129).
   uk: |-
     На початку 1844 року, після поразок імперської армії в 1843 році, генерал Нейдгардт, глава імперських військ на Кавказі, видав відозву до горців, що перевертає картину війни: загарбником у ній виставлено не імперського генерала, який привів війська, а Шаміля (імама, керівника опору горців Дагестану і Чечні російському завоюванню).
     Відозва малює Шаміля людиною, «яка проповідує рівність і винищення всіх спадкових влад з єдиною метою заволодіти спадщинами ханів і беків» і яка «наповнила ваші аули ненависними муртозігатами... обтяжила вас тяжкими податками...» (муртазігати - кінні воїни постійного війська імамату)(Citation: 129).

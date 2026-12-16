@@ -1,31 +1,81 @@
 type: procedure
 id: C1193.T0099
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti brali čečenské civilisty jako rukojmí a propouštěli je výměnou za zajaté a zabité ruské vojáky, zbraně nebo peníze.
+
+    Ruští vojáci sestavovali seznamy zadržených Čečenců určených k výměně a zapisovali do nich lidi, kteří kvůli věku nemohli držet zbraň(Citation: 988).
+    Podle zprávy vězeňské správy ruského ministerstva vnitra předalo ministerstvo od 11. prosince 1994 do 22. července 1995 k výměně za zajaté ruské vojáky 141 vězňů filtračních táborů (více: „Systém filtračních táborů“)(Citation: 27).
+
+    Ruští milicionáři a vojáci slibovali, že zadrženého Čečence propustí, když jeho příbuzní přivezou peníze, ruského vojáka ze zajetí nebo tělo padlého(Citation: 27)(Citation: 988).
+    Okupanti využívali příbuzné rukojmích, aby zjistili, kde Ozbrojené síly Ičkerie drží zajaté Rusy: příbuzní hledali zajatce, aby vysvobodili své blízké, a ruská FSB od nich sbírala informace a 29. července 1995 sepsala zprávu o místech, kde jsou drženi ruští vojáci(Citation: 27)(Citation: 987).
+
+    9. ledna 1995 zadrželi ruští vojáci v Grozném Šamsu Magomadova (více: „Únosy lidí“).
+    V zimě 1995-1996 se jeho sestra Madina Magomadovová u plukovníka ruského ministerstva vnitra Piljugina domáhala, aby bratra vyměnili.
+    Memorialu vyprávěla: „Řekli mi: ‚Ano, tvůj bratr žije, vyměníme ho — najdi vojáka [zajatého ruského vojáka].‘ Našla jsem vojáka — prošla jsem všechny ty hory, vesnice, je válka, pod palbou jsem hledala vojáka — našla jsem ho, přinesla fotografii. Říkají mi: ‚Ten voják je dezertér, výměně nepodléhá…‘ … ‚Jdi, hledej důstojníka.‘ … našla jsem důstojníka, přinesla fotografii důstojníka... Říkají mi: promiňte, soudružko Magomadovová, vašeho bratra odsud odvezli a tam, kde má být, ho ještě nepřivezli. Nemůžeme ho najít.“
+    Okupanti Šamsu Magomadova nikdy nepropustili a o jeho osudu není nic známo(Citation: 27).
+
+    Ruští vojáci a tajné služby nabízeli k výměně zajaté příbuzné a osobní strážce prezidenta Ičkerie.
+    19. února 1995 okupanti v Grozném zadrželi Macharbiho Dudajeva, mladšího bratra prezidenta, a 6. dubna ho ruské ministerstvo vnitra nabídlo k výměně ve vsi Malyje Atagi jižně od Grozného spolu s 16 vězni filtračních táborů.
+    Ministerstvo vyměnilo vězně za zajatého ruského majora a prezidentova bratra propustilo zvlášť(Citation: 27)(Citation: 921)(Citation: 1136).
+    V noci na 28. května 1996 zadrželi ruští pohraničníci na letišti v Nalčiku, hlavním městě Kabardsko-Balkarska ovládaného Ruskem, vdovu po prezidentovi Ičkerie s jejím osobním strážcem a ruská FSB vdovu propustila, kdežto strážce vyměnila za zajatého ruského kněze(Citation: 712)(Citation: 1279).
+
+    Ruští vojáci a stráže filtračních táborů požadovali za zadržené Čečence výkupné.
+    Koncem března 1995 se strážní vojenského útvaru u stanice Assinovskaja na západě Ičkerie ptali zadržených Čečenců, kdo zaplatí víc, aby se dostal ven(Citation: 27).
+    V dubnu 1995 dostala stráž filtračního tábora na severovýchodním okraji Grozného za propuštění zadrženého Čečence pět milionů rublů(Citation: 986).
+    15. května 1995 posadili ruští vojáci zadrženého Čečence ze Šali, města jihovýchodně od Grozného, do jámy u svého útvaru, nabízeli mu, že ho za peníze pustí, a po 18 hodinách ho propustili(Citation: 922).
+    V prosinci 1995 zadrželi ruští vojáci na kontrolním stanovišti pět starších Čečenců a příbuzní je z filtračního tábora vykoupili za deset milionů rublů(Citation: 986).
+    17. dubna 1996 zadrželi ruští vojáci u vjezdu do Grozného Čečenku se dvěma bratry a požadovali za ně tři miliony rublů, večer pak všechny tři propustili a bratr jim peníze dal(Citation: 988).
+    18. dubna odvedli ruští vojáci z domů v osadě Novyje Aldy na jihozápadním okraji Grozného šest Čečenců a příbuzní je vykoupili z filtračního tábora v městském autoparku(Citation: 988).
+
+    Ruské ministerstvo vnitra a velení okupačních vojsk požadovaly za zadržené Čečence zajaté ruské vojáky, jejich těla a zbraně.
+    V březnu 1996 požadovali pracovníci ruského ministerstva vnitra po příbuzných Čečence, kterého od ledna drželi ve filtračním táboře v Grozném, aby vykopaly a přivezly těla tří důstojníků ruské milicejní speciální jednotky, a koncem března, když těla dostali, ho propustili(Citation: 27).
+    V březnu 1996 zadrželi vojáci ruského ministerstva vnitra na kontrolním stanovišti mezi vesnicemi Gojty a Staryje Atagi jižně od Grozného tři Čečence a 28. března je okupanti vyměnili za pět ruských vojáků(Citation: 657).
+    7. dubna 1996 odvezli ruští vojáci Saidaše Šamachurova z Gikalova, vsi jižně od Grozného, do Chankaly, hlavní základny okupačních vojsk na východním okraji Grozného, kde vyšetřovatelé požadovali, aby nahrál na magnetofon svou prosbu, ať ho vymění za 15 zajatých ruských vojáků a 48 stavebních dělníků.
+    27. dubna ho okupanti vyměnili za ruského vojáka(Citation: 657).
+    V květnu 1996 zadrželi příslušníci vnitřních vojsk ruského ministerstva vnitra (předchůdců dnešní Rosgvardie) v centru Grozného 17 až 20 Čečenců, kteří opravovali topné potrubí, a při výslechu požadovali, aby za ně příbuzní přivezli zbraně nebo zajaté ruské vojáky.
+    Následujícího večera je stráž pustila(Citation: 657).
+
+    Ruští vojáci brali rukojmí při útocích i v obklíčení.
+    7. dubna 1995 při útoku na Samašky, vesnici na západě Ičkerie, vzali okupanti jako rukojmí čtyři čečenské muže, zahnali je do jámy v garáži a stříleli do nich ze samopalů.
+    Jednoho okupanti zabili na místě, zraněného druhého - následující den, dva přežili (více: „Masové vraždění civilistů“)(Citation: 27).
+    10.-12. srpna 1996 drželi příslušníci vnitřních vojsk ruského ministerstva vnitra, obklíčení Ozbrojenými silami Ičkerie, v 9. městské nemocnici v Grozném jako rukojmí asi 500 nemocných, jejich příbuzných a zdravotníků.
+    12. srpna okupanti z nemocnice odešli, sto rukojmích si vzali jako živý štít a propustili je u bývalé autoškoly, kde stály ruské jednotky, když obránci vydali čtyři zajaté ruské vojáky (více: „Využívání lidí jako ‚živého štítu‘“)(Citation: 921)(Citation: 27).
+
+    11. a 12. srpna 1996, když Ozbrojené síly Ičkerie osvobozovaly Groznyj od okupantů, odváděli vojáci 101. brigády vnitřních vojsk ruského ministerstva vnitra čečenské muže ze čtvrtí kolem „15. městečka“, své základny v Leninově ulici, a drželi je tam jako rukojmí.
+    14. října 1996 Magomed Taramov vyprávěl Memorialu, jak ho 12. srpna ruští vojáci odvedli z domu i se synem Alimchanem: „Nejsme žádní ‚ozbrojenci‘ [tak Rusové nazývali Ozbrojené síly Ičkerie], ozbrojených akcí jsme se neúčastnili. Vyvedli nás na ulici a tam u zdi stojí ještě asi devět lidí... Celkem se nás sešlo asi čtyřiadvacet.“
+    Za propuštění rukojmích požadovali důstojníci brigády od příbuzných, aby přivezli raněné vojáky z obklíčených ruských kontrolních stanovišť a těla padlých nebo aby dosáhli toho, že armáda Ičkerie na tato stanoviště pustí jídlo.
+    Garib Asijalov, kterého ženy z rodin rukojmích přizvaly k jednání u „15. městečka“, v říjnu Memorialu zopakoval slova ruského důstojníka: „…jsem podřízen Kulikovovi [šéfovi ruského ministerstva vnitra]. Budeme měnit hlavu za hlavu — našeho raněného nebo zabitého za vašeho živého.“
+    Podle něj brigáda za raněné a zabité vojáky, které příbuzní vozili nákladním autem, propustila 32 rukojmích(Citation: 921).
+    16. srpna, když příbuzní přivezli na základnu těla osmi ruských vojáků, okupanti Magomeda a Alimchana Taramovovy propustili(Citation: 27).
+
+    17. srpna 1996 vojáci 101. brigády prohledali čtvrti u „15. městečka“ a odvedli odtud na základnu jako rukojmí čečenské muže.
+    Důstojníci brigády slíbili, že je propustí za těla ruských vojáků zakopaných u autobusového nádraží a chemického závodu, a 19. srpna, když ruští vojáci vyvezli přes pozice Ozbrojených sil Ičkerie 28 těl, rukojmí propustili.
+    Ochránci lidských práv z Memorialu zveřejnili jména dvanácti z nich(Citation: 921) a píšou, že u „15. městečka“ a v 9. městské nemocnici v Grozném brali příslušníci vnitřních vojsk rukojmí na přímý rozkaz velitelů svých jednotek(Citation: 27).
+
+    Generální tajemník OSN ve zprávě z 26. března 1996 uvedl sdělení lidskoprávních organizací: ruská vojska často zadržovala kteréhokoli čečenského muže, ať proti němu byly důkazy, nebo ne, aby ho vyměnila za zajaté ruské vojáky(Citation: 658).
+    Ochránci lidských práv z Memorialu píšou, že ruské úřady opakovaně využívaly civilní vězně filtračních táborů jako rukojmí a ve většině případů nabízely Ičkerii k výměně Čečence, kteří se bojů neúčastnili.
+    Podle závěru Memorialu se braní rukojmí stalo pro ruské vojáky stálou praxí(Citation: 27).
+
+    Ruští prokurátoři nepostavili před soud nikoho z okupantů, kteří brali rukojmí v 9. nemocnici a u „15. městečka“ v Grozném (více: „Beztrestnost pachatelů“)(Citation: 657)(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers took peaceful Chechens hostage and released them in exchange for captured and killed Russian servicemen, weapons or money.
@@ -88,6 +138,68 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci brali czeczeńskich cywilów jako zakładników i wypuszczali ich w zamian za wziętych do niewoli i zabitych rosyjskich wojskowych, broń albo pieniądze.
+
+    Rosyjscy wojskowi sporządzali listy zatrzymanych Czeczenów do wymiany i wpisywali na nie ludzi, którzy z racji wieku nie mogli trzymać broni w ręku(Citation: 988).
+    Według notatki służby więziennej MSW Rosji od 11 grudnia 1994 roku do 22 lipca 1995 roku ministerstwo przekazało do wymiany na wziętych do niewoli rosyjskich wojskowych 141 więźniów obozów filtracyjnych (więcej: „System obozów filtracyjnych”)(Citation: 27).
+
+    Rosyjscy milicjanci i żołnierze obiecywali wypuścić zatrzymanego Czeczena, jeśli jego bliscy przywiozą pieniądze, rosyjskiego żołnierza z niewoli albo ciało poległego(Citation: 27)(Citation: 988).
+    Okupanci wykorzystywali krewnych zakładników, żeby dowiedzieć się, gdzie Siły Zbrojne Iczkerii trzymają wziętych do niewoli Rosjan: bliscy szukali jeńców, żeby wydostać swoich, a FSB Rosji zbierała od nich informacje i 29 lipca 1995 roku sporządziła notatkę o miejscach, w których trzymani są rosyjscy żołnierze(Citation: 27)(Citation: 987).
+
+    9 stycznia 1995 roku rosyjscy wojskowi zatrzymali w Groznym Szamsu Magomadowa (więcej: „Porwania ludzi”).
+    Zimą 1995-1996 roku jego siostra Madina Magomadowa zabiegała u pułkownika MSW Rosji Pilugina o wymianę brata.
+    Opowiedziała „Memoriałowi”: „Powiedzieli mi: «Tak, twój brat żyje, wymienimy go — znajdź żołnierza [wziętego do niewoli rosyjskiego żołnierza]». Znalazłam żołnierza — przeszłam wszystkie te góry, wsie, trwa wojna, pod ostrzałem szukałam żołnierza — znalazłam, przyniosłam zdjęcie. Mówią mi: «Żołnierz — dezerter, nie podlega wymianie…» … «Idź, szukaj oficera». … znalazłam oficera, przyniosłam zdjęcie oficera... Mówią mi: przepraszamy, towarzyszko Magomadowa, pani brata stąd wywieźli, a tam, gdzie powinien być, jeszcze go nie przywieźli. Nie możemy go znaleźć”.
+    Okupanci nigdy nie uwolnili Szamsu Magomadowa i nic nie wiadomo o jego losie(Citation: 27).
+
+    Rosyjscy wojskowi i służby specjalne wystawiali na wymianę schwytanych krewnych i ochroniarzy prezydenta Iczkerii.
+    19 lutego 1995 roku okupanci zatrzymali w Groznym Macharbiego Dudajewa, młodszego brata prezydenta, a 6 kwietnia MSW Rosji wystawiło go na wymianę w Małych Atagach, wsi na południe od Groznego, razem z 16 więźniami obozów filtracyjnych.
+    Ministerstwo wymieniło więźniów na wziętego do niewoli rosyjskiego majora, a brata prezydenta wypuściło osobno(Citation: 27)(Citation: 921)(Citation: 1136).
+    W nocy z 27 na 28 maja 1996 roku rosyjscy pogranicznicy zatrzymali na lotnisku w Nalczyku, stolicy kontrolowanej przez Rosję Kabardo-Bałkarii, wdowę po prezydencie Iczkerii z jej ochroniarzem, i FSB Rosji wypuściła wdowę, a ochroniarza wymieniła na wziętego do niewoli rosyjskiego duchownego(Citation: 712)(Citation: 1279).
+
+    Rosyjscy żołnierze i strażnicy obozów filtracyjnych żądali okupu za zatrzymanych Czeczenów.
+    Pod koniec marca 1995 roku strażnicy jednostki wojskowej koło Assinowskiej, stanicy na zachodzie Iczkerii, pytali zatrzymanych Czeczenów, kto zapłaci więcej, żeby wyjść(Citation: 27).
+    W kwietniu 1995 roku strażnicy obozu filtracyjnego na północno-wschodnich obrzeżach Groznego dostali pięć milionów rubli za uwolnienie zatrzymanego Czeczena(Citation: 986).
+    15 maja 1995 roku rosyjscy żołnierze wsadzili zatrzymanego Czeczena z Szali, miasta na południowy wschód od Groznego, do dołu przy swojej jednostce, proponowali mu wyjście za pieniądze i po 18 godzinach go wypuścili(Citation: 922).
+    W grudniu 1995 roku rosyjscy wojskowi zatrzymali na posterunku pięciu Czeczenów w podeszłym wieku, a bliscy wykupili ich z obozu filtracyjnego za dziesięć milionów rubli(Citation: 986).
+    17 kwietnia 1996 roku rosyjscy żołnierze zatrzymali przy wjeździe do Groznego Czeczenkę z dwoma braćmi i zażądali za nich trzech milionów rubli, a wieczorem wypuścili całą trójkę i brat oddał im pieniądze(Citation: 988).
+    18 kwietnia rosyjscy wojskowi zabrali z domów w Nowych Ałdach, osiedlu na południowo-zachodnich obrzeżach Groznego, sześciu Czeczenów, a bliscy wykupili ich z obozu filtracyjnego w miejskiej bazie samochodowej(Citation: 988).
+
+    MSW Rosji i dowództwo wojsk okupacyjnych żądały za zatrzymanych Czeczenów wziętych do niewoli rosyjskich wojskowych, ich ciał i broni.
+    W marcu 1996 roku funkcjonariusze MSW Rosji zażądali od kobiet z rodziny Czeczena, którego od stycznia trzymano w obozie filtracyjnym w Groznym, żeby odkopały i przywiozły ciała trzech oficerów rosyjskich milicyjnych oddziałów specjalnych, i pod koniec marca, kiedy dostali ciała, wypuścili go(Citation: 27).
+    W marcu 1996 roku żołnierze MSW Rosji zatrzymali na posterunku między Gojtami a Starymi Atagami, wsiami na południe od Groznego, trzech Czeczenów, a 28 marca okupanci wymienili ich na pięciu rosyjskich żołnierzy(Citation: 657).
+    7 kwietnia 1996 roku rosyjscy wojskowi wywieźli Saidasza Szamachurowa z Gikałowa, wsi na południe od Groznego, do Chankały, głównej bazy wojsk okupacyjnych na wschodnich obrzeżach Groznego, gdzie śledczy żądali, żeby nagrał na magnetofon prośbę o wymianę go na 15 wziętych do niewoli rosyjskich żołnierzy i 48 budowlańców.
+    27 kwietnia okupanci wymienili go na rosyjskiego żołnierza(Citation: 657).
+    W maju 1996 roku żołnierze wojsk wewnętrznych MSW Rosji (poprzedników dzisiejszej Rosgwardii) zatrzymali w centrum Groznego od 17 do 20 Czeczenów, którzy naprawiali rury ciepłownicze, i na przesłuchaniu zażądali, żeby bliscy przywieźli za nich broń albo wziętych do niewoli rosyjskich wojskowych.
+    Następnego wieczoru strażnicy ich wypuścili(Citation: 657).
+
+    Rosyjscy żołnierze brali zakładników podczas szturmów i w okrążeniu.
+    7 kwietnia 1995 roku, podczas szturmu na Samaszki, wieś na zachodzie Iczkerii, okupanci wzięli jako zakładników czterech czeczeńskich mężczyzn, zapędzili ich do dołu w garażu i rozstrzelali z automatów.
+    Jednego okupanci zabili na miejscu, rannego drugiego - następnego dnia, dwóch przeżyło (więcej: „Masowe zabójstwa cywilów”)(Citation: 27).
+    10-12 sierpnia 1996 roku żołnierze wojsk wewnętrznych MSW Rosji, okrążeni przez Siły Zbrojne Iczkerii, trzymali jako zakładników około 500 chorych, ich bliskich i medyków w 9. szpitalu miejskim w Groznym.
+    12 sierpnia okupanci wyszli ze szpitala, biorąc stu zakładników jako żywą tarczę, i wypuścili ich przy dawnej szkole jazdy, gdzie stały rosyjskie oddziały, kiedy obrońcy oddali czterech wziętych do niewoli rosyjskich żołnierzy (więcej: „Używanie ludzi jako „żywych tarcz””)(Citation: 921)(Citation: 27).
+
+    11 i 12 sierpnia 1996 roku, kiedy Siły Zbrojne Iczkerii wyzwalały Grozny od okupantów, żołnierze 101. brygady wojsk wewnętrznych MSW Rosji zabierali czeczeńskich mężczyzn z kwartałów wokół „15. miasteczka”, swojej bazy przy ulicy Lenina, i trzymali ich tam jako zakładników.
+    14 października 1996 roku Magomed Taramow opowiedział „Memoriałowi”, jak 12 sierpnia rosyjscy wojskowi zabrali go z domu razem z synem Alimchanem: „Nie jesteśmy żadnymi bojówkarzami [tak Rosjanie nazywali Siły Zbrojne Iczkerii], nie braliśmy udziału w działaniach zbrojnych. Wyprowadzili nas na ulicę, a tam pod ścianą stoi jeszcze z dziewięć osób... W sumie zebrało się nas ze dwadzieścia cztery osoby”.
+    Za uwolnienie zakładników oficerowie brygady żądali od bliskich, żeby przywieźli rannych żołnierzy z okrążonych rosyjskich posterunków i ciała poległych albo wymogli, żeby armia Iczkerii przepuściła na te posterunki jedzenie.
+    Garib Asijałow, którego krewne zakładników wezwały na rozmowy przy „15. miasteczku”, w październiku przytoczył „Memoriałowi” słowa rosyjskiego oficera: „…ja podlegam Kulikowowi [szefowi MSW Rosji]. Będziemy wymieniać głowa za głowę — naszego rannego albo zabitego za waszego żywego”.
+    Według niego za rannych i zabitych żołnierzy, których bliscy przywozili ciężarówką, brygada wypuściła 32 zakładników(Citation: 921).
+    16 sierpnia, kiedy bliscy przywieźli do bazy ciała ośmiu rosyjskich wojskowych, okupanci uwolnili Magomeda i Alimchana Taramowów(Citation: 27).
+
+    17 sierpnia 1996 roku żołnierze 101. brygady przeszukali kwartały przy „15. miasteczku” i zabrali stamtąd do bazy jako zakładników czeczeńskich mężczyzn.
+    Oficerowie brygady obiecali wypuścić ich za ciała rosyjskich żołnierzy zakopanych przy dworcu autobusowym i zakładach chemicznych, i 19 sierpnia, kiedy rosyjscy żołnierze wywieźli przez pozycje Sił Zbrojnych Iczkerii 28 ciał, wypuścili zakładników.
+    Obrońcy praw człowieka z „Memoriału” opublikowali nazwiska dwunastu z nich(Citation: 921) i piszą, że przy „15. miasteczku” i w 9. szpitalu miejskim w Groznym żołnierze wojsk wewnętrznych brali zakładników na bezpośredni rozkaz dowódców swoich jednostek(Citation: 27).
+
+    Sekretarz Generalny ONZ w raporcie z 26 marca 1996 roku przytoczył doniesienia organizacji obrony praw człowieka: wojska rosyjskie często zatrzymywały każdego czeczeńskiego mężczyznę, bez względu na to, czy były przeciw niemu dowody, żeby wymienić go na wziętych do niewoli rosyjskich żołnierzy(Citation: 658).
+    Obrońcy praw człowieka z „Memoriału” piszą, że rosyjskie resorty nieraz wykorzystywały jako zakładników cywilnych więźniów obozów filtracyjnych i w większości przypadków proponowały Iczkerii na wymianę Czeczenów, którzy nie brali udziału w walkach.
+    Według wniosków „Memoriału” branie zakładników stało się dla rosyjskich wojskowych stałą praktyką(Citation: 27).
+
+    Rosyjscy prokuratorzy nie postawili przed sądem nikogo z okupantów, którzy wzięli zakładników w 9. szpitalu i przy „15. miasteczku” w Groznym (więcej: „Bezkarność sprawców”)(Citation: 657)(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти брали мирних чеченців у заручники й відпускали їх в обмін на полонених і вбитих російських військових, зброю або гроші.

@@ -1,31 +1,21 @@
 type: procedure
 id: C0077.T0052
 campaign:
-  C0077:
-    en: Forced Collectivization and Dekulakization (1928–1932)
-    uk: Насильницька колективізація та розкуркулення (1928–1932)
-    ru: Насильственная коллективизация и раскулачивание (1928–1932)
+  C0077: Forced Collectivization and Dekulakization (1928–1932)
 created: 2026-04-27
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0052:
-    en: Expropriation of Resources
-    uk: Вилучення ресурсів
-    ru: Изъятие ресурсов
-people: ukrainians
+  T0052: Expropriation of Resources
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: 'Masové zbavování majetku a nucené vysídlení statisíců rolníků, kteří kladli odpor (takzvaných „kurkulů“), do odlehlých zvláštních osídlení na Sibiři a na Severu(Citation: 22).'
   en: 'Mass dispossession and forced deportation of hundreds of thousands of resisting peasants (the so-called "kurkuls") to remote special settlements in Siberia and the North(Citation: 22).'
+  pl: 'Masowe pozbawianie majątku i przymusowe wysiedlanie setek tysięcy chłopów, którzy stawiali opór (tak zwanych „kurkuli”), do odległych specjalnych osiedleń na Syberii i Północy(Citation: 22).'
   uk: 'Масове позбавлення майна та примусове виселення сотень тисяч селян, які чинили опір (так званих «куркулів»), до віддалених спецпоселень Сибіру та Півночі(Citation: 22).'
   ru: 'Массовое лишение имущества и принудительное выселение сотен тысяч крестьян, оказывавших сопротивление (так называемых «куркулей»), в отдаленные спецпоселения Сибири и Севера(Citation: 22).'

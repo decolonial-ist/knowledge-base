@@ -1,31 +1,24 @@
 type: procedure
 id: C1163.T0146
 campaign:
-  C1163:
-    en: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
-    uk: Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)
-    ru: Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)
+  C1163: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
 created: 2026-07-23
 modified: 2026-07-23
 version: '1.0'
 technique:
-  T0146:
-    en: Administrative Corruption and Extortion
-    uk: Адміністративна корупція та здирництво
-    ru: Административная коррупция и вымогательство
-people: nokhchi
+  T0146: Administrative Corruption and Extortion
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Dozorci nad auly jmenovaní impériem (pristavové) v systému amanátů a daní Pulla, velitele levého křídla Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů), systematicky olupovali obyvatele zabraných aulů Čečenska pod záminkou poplatků.
+    Imperiální historik Jurov popsal mechanismus - pristavové žili z vymáhaných dávek, protože „ne všichni pristavové dostávali plat“: Čečencům „se pod záminkou vybírání daní a pokut odebíraly nejlepší zbraně a další zcela neškodné, ale cenné věci denní potřeby; stávalo se, že zcela nevinné lidi zatýkali na popud prostých a často zle smýšlejících tlumočníků... a během výprav se připouštěly nucené výběry“(Citation: 134).
+    Impérium o tom vědělo a neposlouchalo: historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou podle archivních dokumentů, že dva čečenští staršinové přivezli kabardskému knížeti Bekoviči-Čerkasskému, který sloužil impériu a měl vliv na řece Těrek, „petici sepsanou jménem mnoha Čečenců, v níž si stěžují na útlak a křivdy generálmajora Pulla“ - kníže odmítl petici přijmout(Citation: 125); podle Jurova Čečenci „proti němu sice připravili petici, ale neodvážili se ji podat ze strachu, že tento generál zůstane jejich nadřízeným jako dosud“(Citation: 134).
+    Imperiální přehled „Kraj po stránce politické a vojenské“, který ministr války impéria Černyšov poslal 2. dubna 1842 generálu Neidhardtovi, jenž se brzy postavil do čela imperiálních vojsk na Kavkaze, shrnul: „Šamil využil zneužívání moci, vymáhání dávek a rozhořčení vyvolaného odebíráním zbraní a ponenáhlu vzbouřil celé Čečensko“ (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání)(Citation: 129).
   en: |-
     The overseers appointed by the empire over the auls (the pristavs), within the amanat-and-tribute system of Pullo, commander of the left flank of the Caucasus Line (a chain of imperial fortifications on the land of the Nokhchi), systematically robbed the inhabitants of the seized auls of Chechnya under the guise of collections.
     The imperial historian Yurov described the mechanism - the pristavs lived off exactions, since "not all pristavs received a salary": from the Chechens, "under the pretext of collecting tributes and fines, the best weapons were taken away, and other entirely harmless but valuable articles of everyday use; it happened that people innocent of anything were arrested at the prompting of simple and often ill-intentioned interpreters... and during expeditions forced collections were permitted"(Citation: 134).
@@ -33,6 +26,11 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write from archival documents that two Chechen elders brought to the Kabardian prince Bekovich-Cherkassky, who served the empire and was influential on the Terek river, "a petition drawn up on behalf of many Chechens, in which they complain of the oppressions and injustices of major-general Pullo" - the prince refused to accept the petition(Citation: 125); according to Yurov, the Chechens "had prepared a petition against him, but did not dare to set it in motion for fear that this general would remain their superior as before"(Citation: 134).
     The empire's survey "The Region in Political and Military Respects", sent by the empire's Minister of War Chernyshev to general Neidhardt, who soon headed the empire's troops in the Caucasus, on 2 April 1842, summed it up: "taking advantage of the abuses, the exactions and the indignation arising from the confiscation of weapons, Shamil little by little stirred all Chechnya to revolt" (Shamil - imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest)(Citation: 129).
+  pl: |-
+    Wyznaczeni przez imperium nadzorcy aułów (prystawowie) w systemie amanatów i danin Pułły, dowódcy lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), systematycznie grabili mieszkańców zagarniętych aułów Czeczenii pod pozorem pobierania opłat.
+    Imperialny historyk Jurow opisał mechanizm - prystawowie żyli z haraczy, ponieważ „nie wszyscy prystawowie dostawali pensję”: Czeczenom „pod pretekstem ściągania danin i grzywien odbierano najlepszą broń i inne zupełnie nieszkodliwe, ale cenne przedmioty codziennego użytku; zdarzało się, że niczemu niewinnych ludzi aresztowano za podszeptem prostych i często działających w złej wierze tłumaczy... a podczas ekspedycji dopuszczano przymusowe zbieranie opłat”(Citation: 134).
+    Imperium wiedziało i nie słuchało: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą na podstawie dokumentów archiwalnych, że dwóch członków czeczeńskiej starszyzny przywiozło kabardyjskiemu księciu Bekowiczowi-Czerkaskiemu, który służył imperium i miał wpływy nad rzeką Terek, „petycję ułożoną w imieniu wielu Czeczenów, w której skarżą się oni na ucisk i niesprawiedliwości generała-majora Pułły” - książę odmówił przyjęcia petycji(Citation: 125); według Jurowa Czeczeni „przygotowali już przeciw niemu petycję, ale nie odważyli się nadać jej biegu ze strachu, że generał ten nadal pozostanie ich przełożonym”(Citation: 134).
+    Imperialny przegląd „Kraj pod względem politycznym i wojskowym”, wysłany przez ministra wojny imperium Czernyszowa generałowi Neidhardtowi, który wkrótce stanął na czele wojsk imperium na Kaukazie, 2 kwietnia 1842 roku, podsumował: „korzystając z nadużyć, haraczy i oburzenia wywołanego odebraniem broni, Szamil stopniowo podburzył całą Czeczenię” (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi)(Citation: 129).
   uk: |-
     Призначені імперією наглядачі над аулами (пристави) в аманатсько-податній системі Пулло, командувача лівого флангу Кавказької лінії (ланцюга імперських укріплень на землі нохчі), систематично грабували жителів захоплених аулів Чечні під виглядом зборів.
     Імперський історик Юров описав механізм - пристави жили з поборів, оскільки «не всі пристави отримували жалування»: у чеченців «під приводом стягнення податей і штрафів відбиралася найкраща зброя та інші цілком нешкідливі, але цінні речі повсякденного вжитку; траплялося, що ні в чому не винних людей арештовували за намовою простих і часто неблагонамірених перекладачів... під час же експедицій допускалися примусові збори»(Citation: 134).

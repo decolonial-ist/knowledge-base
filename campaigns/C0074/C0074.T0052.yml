@@ -1,31 +1,30 @@
 type: procedure
 id: C0074.T0052
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-04-27
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0052:
-    en: Expropriation of Resources
-    uk: Вилучення ресурсів
-    ru: Изъятие ресурсов
-people: ukrainians
+  T0052: Expropriation of Resources
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Náměstek ministra války sovětské koloniální správy Ukrajiny (USRR) Mežlauk 5. dubna 1919 telegrafoval Leninovi: na Ukrajinu se nelze dívat „jako na zemi zaslíbenou“ s nevyčerpatelnými zásobami - její zdroje je třeba v nejkratší lhůtě přičíst k celoruským a využít podle jednotného plánu(Citation: 592).
+    Lenin ve druhé polovině dubna 1919 navrhoval petrohradským organizacím vyvézt dělníky do Ukrajiny, aby doplnili zásoby potravin a paliva: „V mobilizaci dělníků v Pitěru pokračovat i na Ukrajinu a na Don… Radím vyslat tyto dělníky všechny do jednoho na Ukrajinu, na Don, na Východ na 3 měsíce. Je hloupé hladovět a hynout v Pitěru, když je možné vybojovat obilí a uhlí“(Citation: 576).
+    Tato správa dekretem z 12. dubna 1919 uložila každé vesnici odevzdávat státu množství obilí, které jí bylo stanoveno(Citation: 196).
+    Obilí Ukrajincům odebíral úřad pro zásobování potravinami této správy: posílal do vesnic ozbrojené oddíly dělníků a spolu s nimi obilí odebíraly oddíly tajné policie bolševiků - mimořádných komisí (Čeka) - a jednotky ruské armády(Citation: 196).
+    Tyto oddíly rolníkům zabavovaly majetek a nářadí, braly rukojmí a za jednoho obyvatele nutily ručit celou vesnici.
+    Oddíly téhož úřadu a Čeky zadržovaly na silnicích a železničních stanicích Ukrajince, kteří vezli obilí na výměnu nebo na prodej mimo státní monopol: potraviny jim odebíraly a převoz obilí trestaly až zastřelením(Citation: 196).
+    Odmítnutí vydat majetek stálo život: v červnu 1919 agenti chersonské újezdní mimořádné komise zadrželi 24letého rolníka Nykyfora Potačenka z vesnice Roksandrivka v Chersonském újezdu „za neochotu poskytnout koně“; podle usnesení komise ho zastřelili v noci na 15. června (vlastivědná publikace uvádí 15. července) ve sklepě Ťulpanovova domu - dvakrát se ze zasypaného hrobu dostal živý a zabili ho až třetí popravou(Citation: 574).
+
+    14. června 1919 Lenin telegrafoval do Kyjeva na tři adresy zároveň - šéfovi koloniální správy Rakovskému, jejímu ministru zásobování Šlichterovi a ministru války Podvojskému - a zásobování ruských frontů přenesl na ukrajinské obilí: „Vzhledem k naprosté nemožnosti zajistit potraviny pro Západní a Severní front z vyčerpaných zásob Centra přechází celá tíha tohoto celostátního úkolu přirozeně na delegaci Cekomprodarmu, kterou vede Orlov a která podle Trockého rozkazu pracuje pro celou ruskou armádu jako celek“; týmž telegramem požadoval od vojenského úřadu správy, aby této delegaci pomáhal, „aby mohla okamžitě vypravit náklady potravin armádám Západu a Severu“(Citation: 595).
+    O týden později, 21. června, Lenin poslal Rakovskému telegram s poznámkami „mimo jakékoli pořadí“ a „s ověřením, kdy přesně byl doručen“ a stanovil lhůtu: „Západní armáda v nejbližších dnech naprosto nezbytně potřebuje tři vlaky obilí. Naléhavě žádám přijmout nejenergičtější opatření k uspokojení této potřeby. Nouze je krajní“(Citation: 594).
   en: |-
     Mezhlauk, deputy war minister of the Soviet colonial administration of Ukraine (the UkrSSR), telegraphed Lenin on 5 April 1919: Ukraine must not be looked upon "as a promised land" of inexhaustible reserves - its resources had to be counted among the all-Russian ones as soon as possible and used under a single plan(Citation: 592).
     In the second half of April 1919 Lenin, head of the RSFSR government, proposed that the Petrograd organizations ship workers to Ukraine to replenish stocks of food and fuel: "Continue the mobilization of workers in Piter, extending it to Ukraine and the Don... I advise sending these workers en masse to Ukraine, the Don, the East for 3 months. It is foolish to starve and perish in Piter when bread and coal can be won back"(Citation: 576).
@@ -37,6 +36,17 @@ description:
 
     On 14 June 1919 Lenin telegraphed Kyiv at three addresses at once - Rakovsky, head of the colonial administration, Shlikhter, its food minister, and Podvoisky, its war minister - shifting the supply of the Russian fronts onto Ukrainian grain: "In view of the utter impossibility of provisioning the Western and Northern fronts from the exhausted stocks of the Centre, the whole weight of this state task naturally passes to the delegation of Tsekomprodarm, led by Orlov and working under Trotsky's order for the entire Russian army as a whole"; in the same telegram he demanded that the administration's war ministry assist this delegation "so that it can immediately move food freight to the armies of the West and North"(Citation: 595).
     A week later, on 21 June, Lenin sent Rakovsky a telegram marked "out of all turn" and "with verification of the exact time of delivery," setting a deadline: "The Western army absolutely needs three trainloads of bread within the coming days. I urgently request the most energetic measures to meet this need. The extremity is utmost"(Citation: 594).
+  pl: |-
+    Zastępca ministra wojny sowieckiej administracji kolonialnej Ukrainy (USRR) Mieżłauk 5 kwietnia 1919 roku telegrafował do Lenina: nie można patrzeć na Ukrainę „jak na ziemię obiecaną” z niewyczerpanymi zapasami - jej zasoby trzeba w najkrótszym czasie zaliczyć do ogólnorosyjskich i wykorzystać według jednolitego planu(Citation: 592).
+    Lenin w drugiej połowie kwietnia 1919 roku proponował organizacjom piotrogrodzkim, by wywieźć robotników do Ukrainy dla uzupełnienia zapasów żywności i paliwa: „Mobilizację robotników w Pitrze prowadzić dalej, i na Ukrainę, i nad Don… Radzę rzucić tych robotników co do jednego na Ukrainę, nad Don, na Wschód na 3 miesiące. Głupio głodować, ginąć w Pitrze, kiedy można wywalczyć chleb i węgiel”(Citation: 576).
+    Administracja ta dekretem z 12 kwietnia 1919 roku zobowiązała każdą wieś do oddawania państwu wyznaczonej jej ilości zboża(Citation: 196).
+    Zboże odbierał Ukraińcom resort żywności tej administracji: wysyłał do wsi uzbrojone oddziały robotników, a razem z nimi zboże odbierały oddziały tajnej policji bolszewików - komisji nadzwyczajnych (Czeka) - oraz jednostki armii rosyjskiej(Citation: 196).
+    Oddziały te konfiskowały chłopom mienie i inwentarz, brały zakładników, a za jednego mieszkańca kazały odpowiadać całej wsi.
+    Oddziały tego samego resortu i Czeki przechwytywały na drogach i stacjach kolejowych Ukraińców wiozących zboże na wymianę lub sprzedaż z pominięciem monopolu państwowego: żywność odbierały, a przewóz zboża karały aż po rozstrzelanie(Citation: 196).
+    Odmowa oddania mienia kosztowała życie: w czerwcu 1919 roku agenci chersońskiej powiatowej komisji nadzwyczajnej zatrzymali chłopa ze wsi Roksandriwka w powiecie chersońskim Nykyfora Potaczenkę, lat 24, „za niechęć do dostarczenia koni”; na mocy postanowienia komisji rozstrzelali go w nocy na 15 czerwca (publikacja krajoznawcza podaje 15 lipca) w piwnicy domu Tiulpanowa - dwa razy wydostawał się żywy z zasypanego grobu i zabili go dopiero trzecim rozstrzelaniem(Citation: 574).
+
+    14 czerwca 1919 roku Lenin telegrafował do Kijowa pod trzy adresy naraz - do szefa administracji kolonialnej Rakowskiego, jej ministra żywności Szlichtera i ministra wojny Podwojskiego - i przerzucił zaopatrzenie rosyjskich frontów na ukraińskie zboże: „Wobec całkowitej niemożności zaopatrzenia w żywność frontów Zachodniego i Północnego kosztem wyczerpanych zapasów Centrum cały ciężar tego ogólnopaństwowego zadania w naturalny sposób przechodzi na delegację Cekomprodarmu, kierowaną przez Orłowa i pracującą zgodnie z rozkazem Trockiego dla całej armii rosyjskiej jako całości”; w tym samym telegramie żądał od resortu wojny administracji pomocy dla tej delegacji, „aby mogła natychmiast wysłać ładunki żywności do armii Zachodu i Północy”(Citation: 595).
+    Tydzień później, 21 czerwca, Lenin posłał Rakowskiemu telegram z adnotacjami „poza wszelką kolejnością” i „ze sprawdzeniem, kiedy dokładnie doręczono”, i wyznaczył termin: „Armii Zachodniej absolutnie niezbędne są w najbliższych dniach trzy eszelony zboża. Usilnie proszę o podjęcie najbardziej energicznych kroków, by zaspokoić tę potrzebę. Ostateczność zupełna”(Citation: 594).
   uk: |-
     Заступник військового міністра радянської колоніальної адміністрації України (УСРР) Межлаук 5 квітня 1919 року телеграфував Леніну: не можна дивитися на Україну «як на обітовану землю» з невичерпними запасами - її ресурси треба якнайшвидше зарахувати до загальноросійських і використовувати за єдиним планом(Citation: 592).
     Ленін у другій половині квітня 1919 року пропонував петроградським організаціям вивезти робітників в Україну для поповнення запасів продовольства й палива: «Мобілізацію робітників у Пітері продовжити і на Україну, і на Дон… Раджу рушити цих робітників поголовно на Україну, на Дон, на Схід на 3 місяці. Нерозумно голодувати, гинути в Пітері, коли можна відвоювати хліб і вугілля»(Citation: 576).

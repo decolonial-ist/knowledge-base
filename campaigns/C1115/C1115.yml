@@ -3,15 +3,22 @@ id: C1115
 created: 2026-06-14
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1617-01-01
 last_seen: 1622-12-31
 contributors: []
-name:
-  en: Economic Exploitation and Creation of Dependency of the Nokhchi (1617–1622)
-  uk: Економічна експлуатація та створення залежності Нохчі (1617–1622)
-  ru: Экономическая эксплуатация и создание зависимости нохчи (1617–1622)
+name: Economic Exploitation and Creation of Dependency of the Nokhchi (1617–1622)
 description:
+  cs: |-
+    Okupační správa Moskevského carství v Těrském městě využívala podřízené Nochčie (Okočany) k plnění státních úkolů a uměle je udržovala v ekonomické závislosti.
+    Ve svém prosebném listu caru Michailu Fjodorovičovi okocký murza Kochostrov Bijtěmirov a sloužící Okočané z Těrského města popisovali, že jsou neustále nuceni válčit: „s těmi, kdo tě, panovníku, neposlouchají, bojujeme my, tvoji nevolníci, a nešetříme své hlavy, za tebe, panovníku, proléváme svou krev a pokládáme své hlavy“(Citation: 82).
+    Metropole přitom původnímu obyvatelstvu po pět let záměrně nevydávala základní prostředky k obživě.
+    V přípisu z Vyslaneckého prikazu do prikazu Kazaňského paláce se uvádí: „panovníkův obilný žold jim prý za minulé roky, za 125., 126., 127., 128. a 129. rok, nebyl vydán“(Citation: 82).
+    Výsledkem bylo vyčerpání obyvatelstva: Bijtěmirov hlásil, že „zůstali jsme bez chleba, hladem a všelijakou nouzí jsme docela zahynuli a upadli jsme, panovníku, do velkého dluhu a umíráme se ženami a dětmi hlady“(Citation: 82).
+    Aby krizi vyřešil, vydal se vůdce Nochčiů do Moskvy, ale při návratu na Kavkaz zahynul.
+    V přípisu z Vyslaneckého prikazu se konstatuje, že „Kochostrov-murza se se svým člověkem utopil v řece Oce“(Citation: 82), přičemž zástupci metropole rozhodli majetek zemřelého zabavit: „jeho šaty a všechny věci vzali do naší pokladny“(Citation: 82).
+    Smrt vyslance byla využita k dalšímu omezování práv Nochčiů.
+    V prosebném listu podaném caru Michailu Fjodorovičovi okocký murza Čepan Kochostrov uváděl, že se při té události „panovníkova výsadní listina ztratila spolu s ním“(Citation: 82), a okupační správa proto uměle snížila postavení jeho rodiny, aby jí mohla uložit povinnosti: ve výpisu Vyslaneckého prikazu pro hlášení se uvádí, že dědicové byli „ve všem postaveni na roveň Okočanům, oráčům, a berou od nich přípřeže a vozy“, zatímco dříve se od nich „žádné dávky nevybíraly“(Citation: 82).
   en: |-
     The occupation administration of the Tsardom of Muscovy in the town of Terki used the subordinated Nokhchi (Okochans) to carry out state tasks while artificially keeping them in a state of economic dependency.
     In their petition to Tsar Mikhail Fedorovich, the Okochan murza Kokhostrov Biytemirov and the serving Okochans of the town of Terki reported constant coercion into military action: «against your sovereign's disobedient ones we fight, we, your sovereign's kholops, not sparing our heads; for you, sovereign, we shed our blood and lay down our heads»(Citation: 82).
@@ -22,6 +29,16 @@ description:
     A memorandum from the Ambassadorial Prikaz states that «Kokhostrov-murza together with his man drowned in the Oka River»(Citation: 82), while representatives of the metropole resolved to confiscate the property of the deceased: «his clothing and all his belongings were taken into our treasury»(Citation: 82).
     The delegate's death was used to further curtail the rights of the Nokhchi.
     In a petition submitted to Tsar Mikhail Fedorovich, the Okochan murza Chepan Kokhostrov indicated that in the incident «the sovereign's charter of grant was lost together with him»(Citation: 82), as a result of which the occupation administration artificially lowered the status of his family in order to impose obligations upon it: an official extract of the Ambassadorial Prikaz records that the heirs were «made equal in everything with the Okochans, with the plowing people, and carts and wagons are taken from them», whereas previously from them «no taxes whatsoever had been taken»(Citation: 82).
+  pl: |-
+    Administracja okupacyjna Carstwa Moskiewskiego w Grodzie Terskim wykorzystywała podporządkowanych Nochczi (Okoczan) do zadań państwowych i sztucznie utrzymywała ich w zależności gospodarczej.
+    W swojej petycji do cara Michała Fiodorowicza okocki murza Kochostrow Bijtemirow i służebni Okoczanie z Grodu Terskiego informowali, że stale zmusza się ich do walki: „z tymi, którzy są ci, władco, nieposłuszni, bijemy się my, twoi niewolni słudzy, nie szczędząc głów, za ciebie, władco, przelewamy krew i kładziemy głowy”(Citation: 82).
+    Przy tym metropolia przez pięć lat celowo nie wydawała ludności rdzennej podstawowych środków do życia.
+    W nocie Prikazu Poselskiego do Prikazu Pałacu Kazańskiego odnotowano: „carskiego żołdu w zbożu za minione lata, za rok 125, 126, 127, 128 i 129, im nie dano”(Citation: 82).
+    Skutkiem było wyniszczenie ludności: Bijtemirow donosił, że „zostaliśmy bez chleba, z głodu i wszelkiej biedy do cna zmarnieliśmy i popadliśmy, władco, w wielki dług, i umieramy z żonami i dziećmi śmiercią głodową”(Citation: 82).
+    Aby rozwiązać kryzys, przywódca Nochczi udał się do Moskwy, jednak zginął w drodze powrotnej na Kaukaz.
+    W nocie Prikazu Poselskiego stwierdzono, że „Kochostrow-murza ze swoim człowiekiem utonął w rzece Oce”(Citation: 82), a przedstawiciele metropolii postanowili skonfiskować majątek zmarłego: „jego odzież i wszelki dobytek wzięto do naszego skarbu”(Citation: 82).
+    Śmierć delegata wykorzystano, by dalej ograniczać prawa Nochczi.
+    W petycji złożonej carowi Michałowi Fiodorowiczowi okocki murza Czepan Kochostrow wskazywał, że podczas tego zdarzenia „carski przywilej przepadł razem z nim”(Citation: 82), a w rezultacie administracja okupacyjna sztucznie obniżyła status jego rodziny, by obłożyć ją powinnościami: w wyciągu sprawozdawczym Prikazu Poselskiego odnotowano, że spadkobierców „zrównano we wszystkim z Okoczanami, z rolnikami, i biorą od nich furmanki i wozy”, podczas gdy wcześniej „nie pobierano od nich żadnych podatków”(Citation: 82).
   uk: |-
     Окупаційна адміністрація Московського царства в Терському місті використовувала підкорених Нохчі (Окочан) для виконання державних завдань, штучно утримуючи їх у стані економічної залежності.
     У своїй чолобитній цареві Михайлу Федоровичу окоцький мурза Кохостров Бійтеміров та служилі Окочани Терського міста звітували про постійний примус до воєнних дій: «з твоїми государевими непослушниками б'ємося ми, холопи твої государеві, не шкодуючи голів своїх, за тебе, государю, кров свою проливаємо і голови свої складаємо»(Citation: 82).

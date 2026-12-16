@@ -4,20 +4,22 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Legal Segregation of the Population
-  uk: Правова сегрегація населення
-  ru: Правовая сегрегация населения
+  TA0005: Persistence
+name: Legal Segregation of the Population
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou zákonem zavádět diskriminační normy, které omezují základní práva původního národa ve srovnání s lidmi z metropole.
+    Tato technika se používá k institucionálnímu upevnění kontroly.
+    Vytváření umělých překážek v přístupu ke vzdělání, státním úřadům, vlastnictví majetku nebo svobodě pohybu (včetně vytváření umělých zón osídlení) umožňuje kolonizátorovi marginalizovat místní obyvatelstvo a zafixovat jeho podřízené postavení v budované společenské hierarchii.
   en: |-
     Aggressors may introduce discriminatory norms at the legislative level that restrict the basic rights of the Indigenous people compared with representatives of the metropole.
     This technique is used for the institutional consolidation of control.
     Creating artificial barriers in access to education, government positions, property ownership, or freedom of movement (including the creation of zones of artificial settlement) allows the colonizer to marginalize the local population and fix its subordinate status in the social hierarchy being constructed.
+  pl: |-
+    Agresorzy mogą ustawowo wprowadzać dyskryminujące normy, które ograniczają podstawowe prawa rdzennego narodu w porównaniu z przedstawicielami metropolii.
+    Tę technikę stosuje się do instytucjonalnego utrwalenia kontroli.
+    Tworzenie sztucznych barier w dostępie do edukacji, stanowisk państwowych, posiadania majątku albo swobody przemieszczania się (w tym tworzenie stref sztucznego osiedlenia) pozwala kolonizatorowi marginalizować miejscową ludność i ugruntować jej podporządkowany status w budowanej hierarchii społecznej.
   uk: |-
     Агресори можуть на законодавчому рівні запроваджувати дискримінаційні норми, що обмежують базові права корінного народу порівняно з представниками метрополії.
     Ця техніка застосовується для інституційного закріплення контролю.

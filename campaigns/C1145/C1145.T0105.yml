@@ -1,31 +1,21 @@
 type: procedure
 id: C1145.T0105
 campaign:
-  C1145:
-    en: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
-    uk: Нічний напад на аул Топлі, спалення Герменчука та примушення Нохчі до вирубування власних лісів (1820)
-    ru: Ночное нападение на аул Топли, сожжение Герменчука и принуждение нохчи к рубке своих лесов (1820)
+  C1145: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Imperiální historik Potto píše, že po nočním útoku z aulu Topli zůstaly „doutnající trosky“ a na sklonku výpravy vojska „postoupila vpřed, vypálila Germenčug a táhla zpět do Grozné“, přestože aul stál prázdný(Citation: 75).'
   en: 'The imperial historian Potto writes that after the night attack the aul of Topli was left as “smoldering ruins,” and at the close of the campaign the troops “advanced forward, burned Germenchug, and drew back to Groznaya,” even though the aul stood empty(Citation: 75).'
+  pl: 'Imperialny historyk Potto pisze, że po nocnym napadzie auł Topli pozostał „dymiącymi ruinami”, a pod koniec wyprawy wojska „posunęły się naprzód, spaliły Germenczug i pociągnęły z powrotem do Groznej”, choć auł stał pusty(Citation: 75).'
   uk: 'Імперський історик Потто пише, що після нічного нападу аул Топлі залишився «руїнами, що куряться», а наприкінці походу війська «просунулися вперед, спалили Герменчуг і потяглися назад у Грозну», хоча аул стояв порожнім(Citation: 75).'
   ru: 'Имперский историк Потто пишет, что после ночного нападения аул Топли остался «курящимися развалинами», а на исходе похода войска «продвинулись вперед, сожгли Герменчуг и потянулись назад в Грозную», хотя аул стоял пустым(Citation: 75).'

@@ -1,34 +1,28 @@
 type: procedure
 id: C0081.T0127
 campaign:
-  C0081:
-    en: Annexation and Sovietization of Western Ukraine (1939–1941)
-    uk: Анексія та радянізація Західної України (1939–1941)
-    ru: Аннексия и советизация Западной Украины (1939–1941)
+  C0081: Annexation and Sovietization of Western Ukraine (1939–1941)
 created: 2026-04-27
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0127:
-    en: Deportation
-    uk: Депортація
-    ru: Депортация
-people: ukrainians
+  T0127: Deportation
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Masové nucené vysídlení podle rozpisu: „podle usnesení Rady lidových komisařů z 5. prosince 1939 a 2. března 1940 podléhali administrativnímu přesídlení zaměstnanci bývalých státních úřadů, soudních orgánů, policie, armády, obchodníci, polští osadníci, statkáři, majitelé závodů a továren a jejich rodiny“; celkem bylo „do odlehlých regionů SSSR vyvezeno až 1 mil. 250 tis. lidí“(Citation: 191).
+    Vlny byly oddělené: osadníky vysídlovali podle usnesení Rady lidových komisařů SSSR z 5. prosince 1939 č. 2010-558ss - jeho text zůstává v uzavřeném Archivu prezidenta Ruské federace (fond 93) a postup operace je znám z Instrukce NKVD schválené 29. prosince 1939(Citation: 402); rodiny důstojníků, policistů a vězeňských dozorců byly vysídlovány podle usnesení z 2. března 1940 č. 289-127ss(Citation: 401).
   en: |-
     Mass forced resettlement by quota: "under the resolutions of the Council of People's Commissars of December 5, 1939 and March 2, 1940, subject to administrative resettlement were the employees of the former state institutions, courts, police, army, merchants, Polish settlers, landowners, owners of plants and factories, and their families"; in total "up to 1,250,000 people were removed to remote regions of the USSR"(Citation: 191).
     The waves were separate: the osadniks were deported under the USSR Sovnarkom resolution of December 5, 1939, no. 2010-558ss - its text remains in the closed Archive of the President of the Russian Federation (fond 93), while the mechanics of the operation are known from the NKVD Instruction approved on December 29, 1939(Citation: 402); the families of officers, policemen and prison guards were deported under the resolution of March 2, 1940, no. 289-127ss(Citation: 401).
+  pl: |-
+    Masowe przymusowe wysiedlenie według rozdzielnika: „zgodnie z uchwałami Rady Komisarzy Ludowych z 5 grudnia 1939 i 2 marca 1940 administracyjnemu przesiedleniu podlegali pracownicy byłych instytucji państwowych, organów sądu, policji, wojska, kupcy, polscy osadnicy, ziemianie, właściciele zakładów i fabryk oraz ich rodziny”; łącznie „wywieziono do odległych regionów ZSRR do 1 mln 250 tys. osób”(Citation: 191).
+    Fale były odrębne: osadników wysiedlano na mocy uchwały Rady Komisarzy Ludowych ZSRR z 5 grudnia 1939 roku nr 2010-558ss - jej tekst pozostaje w zamkniętym Archiwum Prezydenta Federacji Rosyjskiej (zespół 93), a przebieg operacji znany jest z Instrukcji NKWD zatwierdzonej 29 grudnia 1939 roku(Citation: 402); rodziny oficerów, policjantów i strażników więziennych wysiedlano na mocy uchwały z 2 marca 1940 roku nr 289-127ss(Citation: 401).
   uk: |-
     Масове примусове виселення за розверсткою: «згідно з постановами Ради народних комісарів від 5 грудня 1939 та 2 березня 1940 адміністративному переселенню підлягали службовці колишніх державних установ, органів суду, поліції, армії, комерсанти, польські осадники, поміщики, власники заводів і фабрик та їх родини»; загалом «вивезено у віддалені регіони СРСР до 1 млн 250 тис. осіб»(Citation: 191).
     Хвилі були окремими: осадників виселяли за постановою РНК СРСР від 5 грудня 1939 року № 2010-558сс - її текст залишається в закритому Архіві Президента РФ (фонд 93), а порядок операції відомий з Інструкції НКВС, затвердженої 29 грудня 1939 року(Citation: 402); родини офіцерів, поліцейських і тюремників виселяли за постановою від 2 березня 1940 року № 289-127сс(Citation: 401).

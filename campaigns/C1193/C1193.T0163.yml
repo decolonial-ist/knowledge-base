@@ -1,31 +1,95 @@
 type: procedure
 id: C1193.T0163
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0163:
-    en: Desecration of the Dead
-    uk: Наруга над мертвими
-    ru: Надругательство над мёртвыми
-people: nokhchi
+  T0163: Desecration of the Dead
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti pálili těla Čečenců, které zabili, uřezávali mrtvým uši, tajně zakopávali těla v neoznačených hrobech a nevydávali je rodinám.
+
+    Ruští vojáci zabíjeli zadržené Čečence a těla tajně zakopávali u svých pozic a takové hroby byly nezřídka zaminované(Citation: 27).
+    Okupanti nepouštěli příbuzné na území útvarů a rodiny nacházely hroby, až když útvar odešel(Citation: 27)(Citation: 986).
+
+    V zabraných vesnicích ruští vojáci házeli těla Čečenců, které zabili, do zapálených domů nebo je polévali benzinem a zapalovali(Citation: 662)(Citation: 988).
+    Okupanti uřezávali mrtvým Čečencům uši(Citation: 657)(Citation: 988).
+
+    Ruští vojáci přiváželi nákladním autem „Ural“ na Karpinský hřbitov na západě Grozného těla z kontrolních stanovišť a z filtračních táborů, kam okupanti sváželi zadržené Čečence.
+    Hrobníci je ukládali do čerstvých jam, po třech až pěti do každé(Citation: 986).
+    Na začátku války ruská armáda odvezla část těl do Rostova, města na jihu Ruska, do chladírenských vagonů své 124. zdravotnické laboratoře a rodinám zabitých je nevydávala(Citation: 1185)(Citation: 988).
+
+    17. prosince 1994 ruští vojáci z obrněných transportérů rozstříleli u hranice s Ingušskem ovládaným Ruskem kolonu aut s uprchlíky z Grozného a zabili deset lidí.
+    Okupanti těla odvezli a ruská milice v Ingušsku našla jen jedno z nich(Citation: 27).
+    31. prosince 1994 okupanti zadrželi ve sklepě nemocnice v Grozném dva mladé Čečence, kteří se tam schovávali před ostřelováním.
+    Rodiče jednoho z nich si později vyzvedli jeho tělo z márnice v Moskvě a pohřbili ho doma, ale druhého příbuzní do roku 2015 nenašli(Citation: 1169).
+    Od prosince 1994 do května 1995 okupanti zadrželi v Grozném 27 Čečenců a odvezli je do filtračního tábora v Mozdoku, městě v Severní Osetii ovládané Ruskem, a do dubna 1996 odtamtud přivezli jejich těla.
+    Ty, které ruská eskorta cestou do Mozdoku zastřelila nebo vyhodila z auta, pohřbívali vesničané neidentifikované a příbuzní je potom nacházeli podle popisů těl a oblečení(Citation: 988).
+
+    28. ledna 1995 vojáci vnitřních vojsk ruského ministerstva vnitra (předchůdců dnešní Rosgvardie) vedli pod eskortou přes svůj útvar v ulici Majakovského v Grozném dva bratry ve věku 18 a 21 let, zastřelili je a tajně zakopali na dvoře domu na území útvaru.
+    2. dubna, když útvar odešel, jejich otec Chusejn Chamidov našel hrob podle vyprávění sousedky, za přítomnosti soudního lékaře vyzvedl těla ze země a pohřbil syny u svého domu(Citation: 27)(Citation: 988)(Citation: 1608).
+    Na konci března 1995 začali kriminalisté z Moskvy otevírat jámy s těly na hřbitově u konzervárny v Zavodském obvodu Grozného.
+    Soudní lékaři ruského ministerstva vnitra zapisovali jako příčinu smrti zastřelení, smrt v ohni nebo rány nožem a některá těla neměla hlavu(Citation: 986)(Citation: 988).
+
+    7. dubna 1995 okupační vojska zaútočila na Samašky, vesnici na západě Ičkerie.
+    7. a 8. dubna ruští vojáci obcházeli domy a zabíjeli čečenské civilisty (více: „Masové vraždění civilistů“).
+    Ve zprávě Pozorovatelské mise ruských lidskoprávních organizací z roku 1995 se píše: „Jsou zaznamenány četné výpovědi svědků o úmyslném pálení těl zahynulých obyvatel ruskými vojáky“.
+    Mise uvedla jména 13 lidí, jejichž těla okupanti spálili.
+    Večer 7. dubna ruští vojáci zabili Aliho Sugaipova, Emina Nadyrova, Chamzata Charcharojeva a jeho syna Achmeda a ráno 8. dubna našli spoluvesničané jejich spálená těla na jednom dvoře(Citation: 662).
+    Ruští tankisté zranili 62letého Dogu Catišajeva a vojáci ho zblízka zastřelili ze samopalu v domě č. 93 v ulici Šaripova, polili tělo benzinem a zapálili(Citation: 662).
+    20. dubna Tamara Mutijevová ze Samašek řekla pozorovatelům ruské lidskoprávní organizace Memorial, že ruští vojáci zabili a spálili její nevlastní sestru.
+    Andrej Blinušov, jeden z pozorovatelů, si zapsal do deníku: „Sestra a máma zabité dívky dodnes sbírají v troskách domu kousky jejích kostí“(Citation: 1136).
+
+    9. května 1995 vojáci 503. pluku ruské armády nezákonně zadrželi na kontrolním stanovišti Ajuba Domajeva, Aslambeka Sulejmanova a Šamchana Tašuchadžijeva ze Šali, města jihovýchodně od Grozného, a všechny tři zabili (více: „Vraždění zajatců a zadržených“).
+    Vladimir Jemeljaněnko, zpravodaj moskevského týdeníku „Moskovskije novosti“, 21. února 1996 řekl veřejnému tribunálu ruské nadace „Glasnosť“ v Moskvě, že vojáci nepouštěli příbuzné na území pluku a na jejich otázky „říkali, že tudy nikdo takový neprojížděl“(Citation: 986).
+    3. června 503. pluk odešel ze svého tábořiště na poli u Šali a voják základní služby, který z pluku utekl, ukázal rodinám, kde vojáci tři Čečence zakopali.
+    U tábořiště průzkumné roty, v hloubce dvou metrů, našli příbuzní těla Ajuba Domajeva a Aslambeka Sulejmanova.
+    Na jiném místě na poli vykopali auto rozdrcené pásy, kterým ti tři Čečenci jeli.
+    6. června našli tělo Šamchana Tašuchadžijeva na hřbitově na okraji Šali(Citation: 27)(Citation: 986).
+
+    V září 1995 čečenské ženy z Grozného našly u čerstvých jam na Karpinském hřbitově pět zelených vojenských beden od dělostřeleckých granátů, ve kterých ležely kosti s popelem, a předaly je misi OBSE.
+    Podle závěru expertizy ležely v jedné z beden spálené, kyselinou sírovou polité a na malé kousky rozbité ostatky lidí ve věku 20-23 let(Citation: 986).
+    Na začátku října 1995 česká novinářka Petra Procházková natočila na pravoslavném hřbitově v Grozném jámy s několika desítkami těl, kam okupanti v noci svými auty přiváželi nová těla, a oznámila to OBSE(Citation: 988).
+
+    Na konci února 1996 ruští vojáci zabili zadrženého Šaripa Batajeva, Čečence z Aršt, vesnice v Ingušsku ovládaném Ruskem, a zakopali tělo do hloubky 20 centimetrů na svahu kopce, pod zákopy průzkumníků 693. pluku 58. ruské armády.
+    20. března vyšetřovatelé z Ingušska tělo vykopali a ještě ten den bylo pohřbeno podle muslimského zvyku(Citation: 988).
+    Ruská vojska od 3. do 9. března 1996 útočila na Sernovodsk, vesnici na západě Ičkerie, a spálila tam mešitu, kam 4. března vesničané přinesli těla Čečenců zabitých okupanty, aby je později pohřbili(Citation: 1356).
+    11. března ženy ze Sernovodsku, které okupanti na několik hodin pustili domů, našly u vyhořelé mešity sedm spálených těl(Citation: 988).
+    Během útoku na Sernovodsk posádky ruských vrtulníků zranily raketami staršího Čečence v lázních u vesnice, kde žili uprchlíci, a zraněný zemřel na prahu svého pokoje.
+    Okupanti lázně prohledali a potom se na místě těla našly jen spálené ostatky(Citation: 988).
+    20. března 1996 ruští vojáci, kteří se vysadili z vrtulníku u mléčné farmy u Nagorného, vesnice poblíž Grozného, tam zastřelili zadržené neozbrojené Čečence: podle údajů Human Rights Watch - dva, podle údajů čečenského ženského výboru - pět.
+    Vrazi mrtvým uřezali uši a rozřezali jim břicha nožem(Citation: 657)(Citation: 988).
+    12. května 1996 se ruská vojska zmocnila Charsenoje, horské vesnice na jihu Ičkerie, a zastřelila sedm mladých Čečenců z vesnice.
+    Spoluvesničané jednoho z nich pohřbili, ale těla zbylých šesti okupanti příbuzným nikdy nevydali(Citation: 988).
+    15. července 1996 na severozápadním předměstí Grozného vojáci vnitřních vojsk ruského ministerstva vnitra ze dvou obrněných transportérů postříleli neozbrojené lidi v osobních autech.
+    Okupanti auta s těly zapálili a některým tělům uřezali uši(Citation: 1364)(Citation: 27).
+
+    Ve zprávě Human Rights Watch z roku 1997 se píše, že od března 1995 do ledna 1997 společnost „Oběti války“ v čele s Chusejnem Chamidovem pomohla vyzvednout z masových hrobů v Ičkerii 926 těl.
+    Soudní lékaři v Rostově zjistili jména 426 z nich a dalších asi 80 masových hrobů zůstalo do ledna 1997 neotevřených(Citation: 657).
+
+    V červnu 1996 prokuratura správy, kterou Rusko dosadilo v Grozném, předala ruským prokurátorům 342 spisů o zločinech okupantů, mezi nimi - o uřezaných uších a o tělech shozených z vrtulníků.
+    Ruští prokurátoři vrátili více než polovinu spisů k došetření a ostatní odložili nebo se jimi nezabývali (více: „Beztrestnost pachatelů“)(Citation: 657).
+    3. října 1996, měsíc po mírových dohodách v Chasavjurtu, předseda vlády Ruska Černomyrdin a Zelimchan Jandarbijev, úřadující prezident Ičkerie, podepsali v Moskvě prohlášení.
+    Rusko se v něm zavázalo, že na první žádost Ičkerie bude zpřístupňovat místa hrobů k průzkumu a vykopávkám(Citation: 799).
+    K polovině října 1996 ruští úředníci navzdory prohlášení nedovolovali společnosti „Oběti války“ otevírat hroby: říkali, že žádná těla nemají, nebo požadovali úplatky(Citation: 657).
+
+    V prosinci 1997 v chladírenských vagonech 124. laboratoře ruské armády v Rostově stále leželo několik desítek těl Čečenců zabalených do přikrývek.
+    Delegace Ičkerie přijížděla do Rostova a žádala o jejich vrácení, ale pracovníci laboratoře nevrátili ani jedno tělo(Citation: 1185).
+    V roce 2019 Alexandr Čerkasov z Memorialu sdělil, že několik let předtím z chladicích boxů 124. laboratoře vyvezli asi stovku neidentifikovaných ostatků z doby války: část poslali do Čečenské republiky, část pohřbili pod čísly na moskevských hřbitovech(Citation: 1191).
+
+    V roce 2014 ruští vojáci našli v Okťabrském obvodu Grozného hromadný hrob z první války s ostatky více než 160 lidí a odvezli je na expertizu do Rostova.
+    Podle závěru expertů tam kromě dvou ruských vojáků leželi s největší pravděpodobností civilisté - muži, ženy a děti.
+    31. prosince 2016 přivezli ostatky 109 lidí z tohoto hrobu z Rostova do Grozného.
+    Příbuzní dva z nich poznali podle genetických profilů a odvezli si je, zbylých 107 bylo pohřbeno ve dvou dočasných hromadných hrobech na hřbitově u vesnice Pobedinskoje u Grozného a seznamy mrtvých příbuzní nedostali(Citation: 1171)(Citation: 1179).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers burned the bodies of the Chechens they had killed, cut off the ears of the dead, secretly buried bodies in unmarked graves and did not give them back to the families.
@@ -102,6 +166,82 @@ description:
     According to the experts, apart from two Russian servicemen, those lying there were most likely civilian men, women and children.
     On 31 December 2016, the remains of 109 people from this grave were brought from Rostov to Grozny.
     Relatives identified two of them by genetic profiles and took them, while the other 107 were buried in two temporary mass graves at the cemetery near the village of Pobedinskoye outside Grozny, and the relatives received no lists of the dead(Citation: 1171)(Citation: 1179).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci palili ciała zabitych przez siebie Czeczenów, obcinali martwym uszy, potajemnie zakopywali ciała w bezimiennych grobach i nie oddawali ich rodzinom.
+
+    Rosyjscy wojskowi zabijali zatrzymanych Czeczenów i potajemnie zakopywali ciała przy swoich pozycjach, a takie groby nieraz okazywały się zaminowane(Citation: 27).
+    Okupanci nie wpuszczali bliskich na teren jednostek i rodziny znajdowały groby dopiero wtedy, gdy jednostka odchodziła(Citation: 27)(Citation: 986).
+
+    W zagarniętych wsiach rosyjscy żołnierze wrzucali ciała zabitych przez siebie Czeczenów do podpalonych domów albo polewali je benzyną i podpalali(Citation: 662)(Citation: 988).
+    Okupanci obcinali martwym Czeczenom uszy(Citation: 657)(Citation: 988).
+
+    Rosyjscy wojskowi ciężarówką „Urał” przywozili na cmentarz Karpiński na zachodzie Groznego ciała z punktów kontrolnych i z obozów filtracyjnych, do których okupanci zwozili zatrzymanych Czeczenów.
+    Grabarze układali je w świeżych dołach, od trzech do pięciu w każdym(Citation: 986).
+    Na początku wojny armia rosyjska wywiozła część ciał do Rostowa, miasta na południu Rosji, do wagonów chłodni swojego 124. laboratorium medycznego i nie oddawała ich rodzinom zabitych(Citation: 1185)(Citation: 988).
+
+    17 grudnia 1994 roku rosyjscy żołnierze z transporterów opancerzonych rozstrzelali przy granicy z kontrolowaną przez Rosję Inguszetią kolumnę samochodów z uchodźcami z Groznego i zabili dziesięć osób.
+    Okupanci wywieźli ciała, a rosyjska milicja w Inguszetii znalazła tylko jedno z nich(Citation: 27).
+    31 grudnia 1994 roku okupanci zatrzymali w piwnicy szpitala w Groznym dwóch młodych Czeczenów, którzy chowali się tam przed ostrzałem.
+    Rodzice jednego z nich później odebrali jego ciało z kostnicy w Moskwie i pochowali u siebie, a drugiego bliscy do 2015 roku nie odnaleźli(Citation: 1169).
+    Od grudnia 1994 roku do maja 1995 roku okupanci zatrzymali w Groznym 27 Czeczenów i wywieźli do obozu filtracyjnego w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej, a do kwietnia 1996 roku przywieziono stamtąd ich ciała.
+    Tych, których rosyjscy konwojenci w drodze do Mozdoku rozstrzelali albo wyrzucili z samochodu, mieszkańcy wsi chowali jako niezidentyfikowanych, a bliscy potem odnajdywali ich po opisach ciał i ubrań(Citation: 988).
+
+    28 stycznia 1995 roku żołnierze wojsk wewnętrznych MSW Rosji (poprzedników dzisiejszej Rosgwardii) prowadzili pod konwojem przez swoją jednostkę przy ulicy Majakowskiego w Groznym dwóch braci, w wieku 18 i 21 lat, rozstrzelali ich i potajemnie zakopali na podwórzu domu na terenie jednostki.
+    2 kwietnia, kiedy jednostka odeszła, ich ojciec Chusejn Chamidow znalazł grób dzięki opowieści sąsiadki, wydobył ciała z ziemi w obecności lekarza sądowego i pochował synów przy swoim domu(Citation: 27)(Citation: 988)(Citation: 1608).
+    Pod koniec marca 1995 roku milicja kryminalna z Moskwy zaczęła otwierać doły z ciałami na cmentarzu koło fabryki konserw w dzielnicy Zawodskiej w Groznym.
+    Lekarze sądowi MSW Rosji wpisywali jako przyczynę śmierci rozstrzelanie, śmierć w ogniu albo rany od noża, a niektóre ciała nie miały głowy(Citation: 986)(Citation: 988).
+
+    7 kwietnia 1995 roku wojska okupacyjne szturmowały Samaszki, wieś na zachodzie Iczkerii.
+    7 i 8 kwietnia rosyjscy wojskowi chodzili od domu do domu i zabijali czeczeńskich cywilów (więcej: „Masowe zabójstwa cywilów”).
+    W raporcie Misji Obserwacyjnej rosyjskich organizacji obrony praw człowieka z 1995 roku napisano: „Odnotowano liczne relacje świadków o umyślnym paleniu przez rosyjskich wojskowych ciał mieszkańców, którzy zginęli”.
+    Misja wymieniła z imienia i nazwiska 13 osób, których ciała spalili okupanci.
+    Wieczorem 7 kwietnia rosyjscy żołnierze zabili Alego Sugaipowa, Emina Nadyrowa, Chamzata Charcharojewa i jego syna Achmeda, a rano 8 kwietnia sąsiedzi ze wsi znaleźli ich spalone ciała na jednym podwórzu(Citation: 662).
+    Rosyjscy czołgiści ranili 62-letniego Dogu Catiszajewa, a żołnierze zastrzelili go z bliska z karabinu automatycznego w domu numer 93 przy ulicy Szaripowa, oblali ciało benzyną i podpalili(Citation: 662).
+    20 kwietnia Tamara Mutijewa z Samaszek opowiedziała obserwatorom rosyjskiej organizacji obrony praw człowieka „Memoriał”, że rosyjscy wojskowi zabili i spalili jej przyrodnią siostrę.
+    Andriej Blinuszow, jeden z obserwatorów, zapisał w dzienniku: „Do dziś siostra i mama zabitej dziewczyny zbierają w ruinach domu kawałeczki jej kości”(Citation: 1136).
+
+    9 maja 1995 roku żołnierze 503. pułku armii rosyjskiej bezprawnie zatrzymali na punkcie kontrolnym Ajuba Domajewa, Asłambeka Sulejmanowa i Szamchana Taszuchadżijewa z Szali, miasta na południowy wschód od Groznego, i zabili wszystkich trzech (więcej: „Zabijanie jeńców i zatrzymanych”).
+    Władimir Jemieljanienko, korespondent moskiewskiego tygodnika „Moskowskije Nowosti”, 21 lutego 1996 roku opowiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Moskwie, że wojskowi nie wpuszczali bliskich na teren pułku i na ich pytania „mówili, że tacy tędy nie przejeżdżali”(Citation: 986).
+    3 czerwca 503. pułk odszedł ze swojego obozowiska na polu koło Szali, a żołnierz służby zasadniczej, który uciekł z pułku, pokazał rodzinom, gdzie żołnierze zakopali trzech Czeczenów.
+    Przy obozowisku kompanii rozpoznawczej, na głębokości dwóch metrów, bliscy znaleźli ciała Ajuba Domajewa i Asłambeka Sulejmanowa.
+    W innym miejscu na polu odkopali zmiażdżony gąsienicami samochód, którym jechali trzej Czeczeni.
+    6 czerwca ciało Szamchana Taszuchadżijewa znaleziono na cmentarzu na obrzeżach Szali(Citation: 27)(Citation: 986).
+
+    We wrześniu 1995 roku czeczeńskie kobiety z Groznego znalazły przy świeżych dołach na cmentarzu Karpińskim pięć zielonych wojskowych skrzynek po pociskach, w których leżały kości z popiołem, i przekazały je misji OBWE.
+    Według ekspertyzy w jednej ze skrzynek leżały spalone, oblane kwasem siarkowym i rozbite na drobne kawałki szczątki ludzi w wieku 20-23 lat(Citation: 986).
+    Na początku października 1995 roku czeska dziennikarka Petra Procházková sfilmowała na cmentarzu prawosławnym w Groznym doły z kilkudziesięcioma ciałami, do których okupanci nocą swoimi samochodami przywozili nowe ciała, i zawiadomiła o tym OBWE(Citation: 988).
+
+    Pod koniec lutego 1996 roku rosyjscy wojskowi zabili zatrzymanego Szaripa Batajewa, Czeczena z Arszty, wsi w kontrolowanej przez Rosję Inguszetii, i zakopali ciało na głębokości 20 centymetrów na zboczu wzgórza, poniżej okopów zwiadowców 693. pułku 58. armii rosyjskiej.
+    20 marca śledczy z Inguszetii wykopali ciało i tego samego dnia pochowano je według muzułmańskiego obyczaju(Citation: 988).
+    Wojska rosyjskie od 3 do 9 marca 1996 roku szturmowały Sernowodsk, wieś na zachodzie Iczkerii, i spaliły tam meczet, do którego 4 marca mieszkańcy wsi przynieśli ciała Czeczenów zabitych przez okupantów, żeby pochować je później(Citation: 1356).
+    11 marca kobiety z Sernowodska, które okupanci na kilka godzin wpuścili do domów, znalazły przy spalonym meczecie siedem spalonych ciał(Citation: 988).
+    Podczas szturmu na Sernowodsk załogi rosyjskich śmigłowców raniły rakietami starszego Czeczena w uzdrowisku koło wsi, gdzie mieszkali uchodźcy, i ranny zmarł na progu swojego pokoju.
+    Okupanci przeszukali uzdrowisko i potem w miejscu, gdzie leżało ciało, znaleziono tylko spalone szczątki(Citation: 988).
+    20 marca 1996 roku rosyjscy żołnierze, którzy wysiedli ze śmigłowca przy fermie mlecznej koło Nagornego, wsi obok Groznego, rozstrzelali tam zatrzymanych nieuzbrojonych Czeczenów: według danych Human Rights Watch - dwóch, według danych czeczeńskiego komitetu kobiet - pięciu.
+    Zabójcy obcięli martwym uszy i rozcięli im brzuchy nożem(Citation: 657)(Citation: 988).
+    12 maja 1996 roku wojska rosyjskie zagarnęły Charsenoj, górską wieś na południu Iczkerii, i rozstrzelały siedmiu młodych Czeczenów ze wsi.
+    Sąsiedzi ze wsi pochowali jednego z nich, a ciał pozostałych sześciu okupanci nigdy nie oddali bliskim(Citation: 988).
+    15 lipca 1996 roku na północno-zachodnim przedmieściu Groznego żołnierze wojsk wewnętrznych MSW Rosji z dwóch transporterów opancerzonych rozstrzelali nieuzbrojonych ludzi w samochodach osobowych.
+    Okupanci podpalili samochody z ciałami, a niektórym ciałom obcięli uszy(Citation: 1364)(Citation: 27).
+
+    W raporcie Human Rights Watch z 1997 roku napisano, że od marca 1995 roku do stycznia 1997 roku stowarzyszenie „Ofiary Wojny” z Chusejnem Chamidowem na czele pomogło wydobyć z masowych grobów w Iczkerii 926 ciał.
+    Lekarze sądowi w Rostowie ustalili nazwiska 426 z nich, a jeszcze około 80 masowych grobów do stycznia 1997 roku nie otwarto(Citation: 657).
+
+    W czerwcu 1996 roku prokuratura administracji zainstalowanej przez Rosję w Groznym przekazała rosyjskim prokuratorom 342 sprawy o zbrodniach okupantów, wśród nich - o obciętych uszach i o ciałach zrzuconych ze śmigłowców.
+    Rosyjscy prokuratorzy zwrócili ponad połowę spraw do dodatkowego śledztwa, a pozostałe umorzyli albo nie rozpatrywali (więcej: „Bezkarność sprawców”)(Citation: 657).
+    3 października 1996 roku, miesiąc po porozumieniach pokojowych w Chasawjurcie, premier Rosji Czernomyrdin i Zelimchan Jandarbijew, pełniący obowiązki prezydenta Iczkerii, podpisali w Moskwie oświadczenie.
+    Na jego mocy Rosja zobowiązała się na pierwsze żądanie Iczkerii otwierać dostęp do miejsc pochówku, żeby można je było zbadać i rozkopać(Citation: 799).
+    W połowie października 1996 roku rosyjscy urzędnicy wbrew oświadczeniu nie pozwalali stowarzyszeniu „Ofiary Wojny” otwierać grobów: mówili, że ciał u nich nie ma, albo żądali łapówek(Citation: 657).
+
+    W grudniu 1997 roku w wagonach chłodniach 124. laboratorium armii rosyjskiej w Rostowie wciąż leżało kilkadziesiąt ciał Czeczenów, zawiniętych w koce.
+    Delegacja Iczkerii przyjeżdżała do Rostowa i prosiła o ich zwrot, ale pracownicy laboratorium nie zwrócili ani jednego ciała(Citation: 1185).
+    W 2019 roku Aleksandr Czerkasow z „Memoriału” poinformował, że kilka lat wcześniej z chłodni 124. laboratorium wywieziono około stu niezidentyfikowanych szczątków z czasów wojny: część wysłano do Republiki Czeczeńskiej, część pochowano pod numerami na cmentarzach Moskwy(Citation: 1191).
+
+    W 2014 roku rosyjscy wojskowi znaleźli w dzielnicy Oktiabrskiej w Groznym zbiorową mogiłę z czasów pierwszej wojny ze szczątkami ponad 160 osób i wywieźli je do ekspertyzy do Rostowa.
+    Według ekspertów oprócz dwóch rosyjskich wojskowych leżeli tam najprawdopodobniej cywile: mężczyźni, kobiety i dzieci.
+    31 grudnia 2016 roku szczątki 109 osób z tej mogiły przywieziono z Rostowa do Groznego.
+    Krewni rozpoznali dwie osoby po profilach genetycznych i zabrali je, a pozostałych 107 pochowano w dwóch tymczasowych zbiorowych mogiłach na cmentarzu koło wsi Pobiedinskoje pod Groznym, i bliscy nie dostali list ofiar(Citation: 1171)(Citation: 1179).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти палили тіла вбитих ними чеченців, відрізали мертвим вуха, таємно закопували тіла в безіменних могилах і не віддавали родинам.

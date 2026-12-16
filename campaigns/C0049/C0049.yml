@@ -3,18 +3,21 @@ id: C0049
 created: 2026-04-25
 modified: 2026-08-09
 version: '1.3'
-people: ukrainians
+people: Ukrainians
 first_seen: 1892-01-01
 last_seen: 1905-12-31
 contributors: []
-name:
-  en: Ban on the Language in Books and Public Speeches (1892–1905)
-  uk: Заборона мови в книжках і публічних виступах (1892–1905)
-  ru: Запрет языка в книгах и публичных выступлениях (1892–1905)
+name: Ban on the Language in Books and Public Speeches (1892–1905)
 description:
+  cs: |-
+    Státní kampaň za vytlačení jazyka z veřejného prostoru a literatury: roku 1892 Hlavní správa pro záležitosti tisku nařídila cenzurnímu výboru potlačovat překlady do ukrajinštiny, „a snižovat tak počet takových netalentovaných děl z čistě státních důvodů“(Citation: 159); na archeologickém sjezdu v Kyjevě roku 1899 zakázali vědcům z rakouské Ukrajiny přednášet referáty ukrajinsky - ti se na protest odmítli zúčastnit(Citation: 431); při odhalení pomníku Kotljarevského v Poltavě 30.–31. srpna 1903 směli ukrajinsky promluvit jen hosté z Haliče, kdežto místním to starosta města zakázal s odvoláním na rozkaz ministerstva vnitra(Citation: 431).
+    Zákaz postihl dokonce i dětskou literaturu: oběžníkem z roku 1895 byly zakázány ukrajinské knihy „pro dětskou četbu“(Citation: 181).
   en: |-
     A state campaign to drive the language out of public space and literature: in 1892 the Main Administration for Press Affairs directed the censorship committee to suppress translations into Ukrainian, "reducing the number of such talentless works for purely state purposes"(Citation: 159); at the archaeological congress in Kyiv in 1899, scholars from Austrian-ruled Ukraine were forbidden to read papers in Ukrainian - in protest they withdrew from participation(Citation: 431); at the unveiling of the Kotliarevsky monument in Poltava on 30-31 August 1903, only guests from Galicia were allowed to speak Ukrainian, while the mayor forbade the locals to do so, citing an order of the ministry of internal affairs(Citation: 431).
     Even children's literature fell under the ban: the 1895 circular prohibited Ukrainian books "for children's reading"(Citation: 181).
+  pl: |-
+    Państwowa kampania wypierania języka z przestrzeni publicznej i literatury: w 1892 roku Główny Zarząd do spraw Prasy nakazał komitetowi cenzury ukrócać przekłady na ukraiński, „ograniczając liczbę takich miernych utworów w celach czysto państwowych”(Citation: 159); na zjeździe archeologicznym w Kijowie w 1899 roku uczonym z austriackiej Ukrainy zakazano wygłaszać referaty po ukraińsku - na znak protestu zrezygnowali oni z udziału(Citation: 431); na odsłonięciu pomnika Kotlarewskiego w Połtawie 30–31 sierpnia 1903 roku przemawiać po ukraińsku pozwolono tylko gościom z Galicji, a miejscowym burmistrz zakazał, powołując się na rozkaz ministerstwa spraw wewnętrznych(Citation: 431).
+    Zakaz objął nawet literaturę dla dzieci: cyrkularzem z 1895 roku zakazano ukraińskich książek „do czytania dla dzieci”(Citation: 181).
   uk: |-
     Державна кампанія з витіснення мови з публічного простору та літератури: 1892 року Головне управління у справах друку приписало цензурному комітету припиняти переклади українською, «скорочуючи число таких бездарних творів у цілях чисто державних»(Citation: 159); на археологічному конгресі в Києві 1899 року вченим з підавстрійської України заборонили читати доповіді українською - на знак протесту ті відмовилися від участі(Citation: 431); на відкритті пам'ятника Котляревському в Полтаві 30–31 серпня 1903 року промовляти по-українському дозволили лише гостям з Галичини, а місцевим міський голова заборонив, пославшись на наказ міністерства внутрішніх справ(Citation: 431).
     Під заборону потрапила навіть дитяча література: циркуляром 1895 року заборонено українські книжки «для дитячого читання»(Citation: 181).

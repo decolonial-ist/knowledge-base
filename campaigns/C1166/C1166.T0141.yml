@@ -1,35 +1,31 @@
 type: procedure
 id: C1166.T0141
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0141:
-    en: Creation of Economic Hopelessness
-    uk: Створення економічної безвиході
-    ru: Создание экономической безысходности
-people: nokhchi
+  T0141: Creation of Economic Hopelessness
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Vytlačování Čečenců z hor stálo na odnímání prostředků k životu - a impérium o tom psalo otevřeně.
+    Voroncov, místodržitel a vrchní velitel na Kavkaze, oznámil ministru války Černyševovi ve služebním dopise (přípisu) z 25. října 1847: „stísnění v prostředcích k životu a při pohledu na své neustálé nezdary Čečenci váhají a ve velkém počtu rodin se už stěhují na naše území“(Citation: 126).
+    Generál Slepcov na tom v hlášení ze 4. října 1850 stavěl výpočet do budoucna: horská společenství, „stísněná našimi budoucími osadami v údolí, ... budou nevyhnutelně následovat příklad svých krajanů“ - tedy také sejdou k opevněním(Citation: 107).
   en: |-
     The squeezing of the Chechens out of the mountains was built on depriving them of the means of life - and the empire wrote about this openly.
     Vorontsov, viceroy and commander-in-chief in the Caucasus, reported to Minister of War Chernyshev in an official letter (otnosheniye) of 25 October 1847: "constrained in their means of life, seeing their constant failures, the Chechens waver, and a large number of families are already resettling into our bounds"(Citation: 126).
     General Sleptsov, in a report of 4 October 1850, built on this a calculation for the future: the mountain communities, "constrained by our future settlements in the valley, ... will inevitably follow the example of their compatriots" - that is, they too would come down to the fortifications(Citation: 107).
+  pl: |-
+    Wypieranie Czeczenów z gór opierało się na pozbawianiu ich środków do życia - a imperium pisało o tym otwarcie.
+    Woroncow, namiestnik i głównodowodzący na Kaukazie, doniósł ministrowi wojny Czernyszowowi w piśmie służbowym (otnoszenije) z 25 października 1847 roku: „ograniczeni w środkach do życia, widząc swoje ciągłe niepowodzenia, Czeczeni wahają się i w dużej liczbie rodzin już przesiedlają się w nasze granice”(Citation: 126).
+    Generał Slepcow w raporcie z 4 października 1850 roku opierał na tym rachubę na przyszłość: górskie wspólnoty, „ścieśnione przez nasze przyszłe osady w dolinie, ... nieuchronnie pójdą za przykładem swoich rodaków” - czyli też zejdą pod umocnienia(Citation: 107).
   uk: |-
     Видавлювання чеченців з гір будувалося на позбавленні засобів життя - й імперія писала про це відкрито.
     Воронцов, намісник і головнокомандувач на Кавказі, доповів військовому міністрові Чернишову службовим листом (отношенієм) від 25 жовтня 1847 року: «стиснуті в засобах життя, бачачи постійні свої невдачі, чеченці вагаються і у великому числі родин уже переселяються в наші межі»(Citation: 126).

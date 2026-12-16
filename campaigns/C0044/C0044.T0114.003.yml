@@ -1,34 +1,28 @@
 type: procedure
 id: C0044.T0114.003
 campaign:
-  C0044:
-    en: Russification of Education and Religion (1769–1786)
-    uk: Русифікація освіти та релігії (1769–1786)
-    ru: Русификация образования и религии (1769–1786)
+  C0044: Russification of Education and Religion (1769–1786)
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0114.003:
-    en: Conversion of Schools to the Metropole's Language
-    uk: Переведення шкіл на мову метрополії
-    ru: Перевод школ на язык метрополии
-people: ukrainians
+  T0114.003: Conversion of Schools to the Metropole's Language
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Rusifikace výuky v hlavním vzdělávacím ústavu země: od roku 1784 zavedl metropolita Samujil Myslavskyj v Kyjevsko-mohyljanské akademii nové třídy zeměpisu a dějepisu s instrukcí vést je „v čistém ruském jazyce“ a instrukcí z 26. října 1784 žádal od učitelů a studentů dodržování „pravidel pravopisu vlastního ruskému jazyku“ - učitelům za opomenutí hrozilo zbavení úřadu, studentům - vyloučení z duchovního stavu(Citation: 415).
+    Sjednocení dovršila instrukce z 13. února 1786: „neprodleně zavést v Kyjevské akademii způsob výuky uzákoněný pro všechny školy ve Všeruském impériu“(Citation: 181) – Kyjevsko-mohyljanská akademie byla převáděna na celoimperiální řád výuky.
   en: |-
     The Russification of teaching in the country's principal institution of learning: from 1784 metropolitan Samuil Myslavsky introduced new classes of geography and history at the Kyiv-Mohyla Academy with an order to conduct them "in pure Russian," and by his order of 26 October 1784 demanded that teachers and students observe "the rules of orthography proper to the Russian language" - teachers faced dismissal for lapses, and students expulsion from the clerical estate(Citation: 415).
     The unification was completed by the order of February 13, 1786: "to adopt immediately for the Kyiv Academy the mode of instruction legalized for all schools in the All-Russian Empire"(Citation: 181) – the Kyiv-Mohyla Academy was transferred to the empire-wide mode of teaching.
+  pl: |-
+    Rusyfikacja nauczania w głównej uczelni kraju: od 1784 roku metropolita Samuel Mysławski wprowadził w Akademii Kijowsko-Mohylańskiej nowe klasy geografii i historii z nakazem, by prowadzić je „w czystym języku rosyjskim”, a nakazem z 26 października 1784 roku zażądał od nauczycieli i studentów przestrzegania „zasad pisowni właściwej językowi rosyjskiemu” - nauczycielom za uchybienia groziło usunięcie ze stanowiska, studentom - wykluczenie ze stanu duchownego(Citation: 415).
+    Ujednolicenie zakończył nakaz z 13 lutego 1786 roku: „nadać niezwłocznie Akademii Kijowskiej sposób nauczania ustanowiony prawem dla wszystkich szkół w Imperium Wszechrosyjskim”(Citation: 181) - Akademię Kijowsko-Mohylańską przestawiano na ogólnoimperialny porządek nauczania.
   uk: |-
     Русифікація викладання в головному навчальному закладі країни: з 1784 року митрополит Самуїл Миславський завів у Києво-Могилянській академії нові класи географії та історії з наказом вести їх «чистою російською мовою», а наказом від 26 жовтня 1784 року вимагав від учителів і студентів дотримання «правил правопису, властивого російській мові» - учителям за недогляд загрожувало усунення з посади, студентам - виключення з духовного відомства(Citation: 415).
     Уніфікацію завершив наказ від 13 лютого 1786 року: «надати негайно Академії Київській образ навчання, для всіх училищ в Імперії Всеросійській узаконений»(Citation: 181) – Києво-Могилянську академію переводили на загальноімперський порядок викладання.

@@ -1,31 +1,21 @@
 type: procedure
 id: C0075.T0039
 campaign:
-  C0075:
-    en: Institutional Absorption through a "Military-Political Union" (1919–1921)
-    uk: Інституційне поглинання через «військово-політичний союз» (1919–1921)
-    ru: Институциональное поглощение через «военно-политический союз» (1919–1921)
+  C0075: Institutional Absorption through a "Military-Political Union" (1919–1921)
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
 technique:
-  T0039:
-    en: Collusion with a Third Party Behind the People's Back
-    uk: Змова з третьою стороною за спиною народу
-    ru: Сговор с третьей стороной за спиной народа
-people: ukrainians
+  T0039: Collusion with a Third Party Behind the People's Back
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: 'Podpis Rižské mírové smlouvy v březnu 1921: zákulisní rozdělení sfér vlivu a území Ukrajiny s Polskem za zády ukrajinského národa, legalizované formální účastí loutkové Ukrajinské SSR(Citation: 25).'
   en: 'The signing of the Treaty of Riga in March 1921: a backroom division of spheres of influence and Ukrainian territories with Poland behind the back of the Ukrainian people, legalized through the formal participation of the puppet Ukrainian SSR(Citation: 25).'
+  pl: 'Podpisanie ryskiego traktatu pokojowego w marcu 1921 roku: zakulisowy podział stref wpływów i terytoriów Ukrainy z Polską za plecami narodu ukraińskiego, zalegalizowany formalnym udziałem marionetkowej USRR(Citation: 25).'
   uk: 'Підписання Ризького мирного договору в березні 1921 року: кулуарний поділ сфер впливу і територій України з Польщею за спиною українського народу, легалізований формальною участю маріонеткової УСРР(Citation: 25).'
   ru: 'Подписание Рижского мирного договора в марте 1921 года: кулуарный раздел сфер влияния и территорий Украины с Польшей за спиной украинского народа, легализованный формальным участием марионеточной УССР(Citation: 25).'

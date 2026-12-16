@@ -1,34 +1,28 @@
 type: procedure
 id: C0079.T0004
 campaign:
-  C0079:
-    en: Cultural Terror and the "Executed Renaissance" (1933–1938)
-    uk: Культурний терор і «Розстріляне відродження» (1933–1938)
-    ru: Культурный террор и «Расстрелянное возрождение» (1933–1938)
+  C0079: Cultural Terror and the "Executed Renaissance" (1933–1938)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0004:
-    en: Rewriting of History
-    uk: Переписування історії
-    ru: Переписывание истории
-people: ukrainians
+  T0004: Rewriting of History
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0021:
-    en: Propaganda
-    uk: Пропаганда
-    ru: Пропаганда
+  S0021: Propaganda
 contributors: []
 description:
+  cs: |-
+    Konstruování nového sovětsko-imperiálního historického kánonu jako náhražky ukrajinské minulosti: „od konce 30. let 20. století se v historické vědě SSSR prosadila teze“, hlásaná v pracích B. Grekova, K. Huslystého a F. Jastrebova, „o Kyjevské Rusi jako o ‚společné kolébce‘ dějin ukrajinského, ruského a běloruského národa“, a „v roce 1939 B. Grekov předložil tezi o etnické jednotě ‚ruského národa‘ v době Kyjevské Rusi“(Citation: 186).
+    Toto schéma vytlačovalo koncepci M. Hruševského a popíralo samostatnost dějin Ukrajiny.
   en: |-
     The construction of a new Soviet-imperial historical canon to supplant the Ukrainian past: "from the late 1930s a thesis took hold in the historical scholarship of the USSR," proclaimed in the works of B. Grekov, K. Huslystyi, and F. Yastrebov, "of Kyivan Rus as the 'common cradle' of the history of the Ukrainian, Russian, and Belarusian peoples," and "in 1939 B. Grekov advanced the proposition of the ethnic unity of the 'Rus people' in the era of Kyivan Rus"(Citation: 186).
     This scheme displaced M. Hrushevsky's conception and denied the independence of Ukraine's history.
+  pl: |-
+    Konstruowanie nowego sowiecko-imperialnego kanonu historycznego, by podmienić ukraińską przeszłość: „od końca lat 30. XX wieku w nauce historycznej ZSRR utrwaliła się teza”, ogłoszona w pracach B. Griekowa, K. Husłystego i F. Jastrebowa, „o Rusi Kijowskiej jako o «wspólnej kolebce» historii narodów ukraińskiego, rosyjskiego i białoruskiego”, a „w 1939 B. Griekow wysunął twierdzenie o etnicznej jedności «narodu ruskiego» w epoce Rusi Kijowskiej”(Citation: 186).
+    Ten schemat wypierał koncepcję M. Hruszewskiego i negował odrębność historii Ukrainy.
   uk: |-
     Конструювання нового радянсько-імперського історичного канону для підміни українського минулого: «від кін. 1930-х рр. в істор. науці СРСР утвердилася теза», проголошена в працях Б. Грекова, К. Гуслистого та Ф. Ястребова, «про Київ. Русь як про „спільну колиску“ історії укр., рос. і білорус. народів», а «1939 Б.Греков висунув положення про етнічну єдність „руського народу“ в добу Київ. Русі»(Citation: 186).
     Ця схема витісняла концепцію М. Грушевського та заперечувала самостійність історії України.

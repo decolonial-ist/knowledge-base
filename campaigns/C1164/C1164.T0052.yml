@@ -1,35 +1,31 @@
 type: procedure
 id: C1164.T0052
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0052:
-    en: Expropriation of Resources
-    uk: Вилучення ресурсів
-    ru: Изъятие ресурсов
-people: nokhchi
+  T0052: Expropriation of Resources
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium zabíralo majetek a půdu Čečenců nařízeními.
+    V dubnu 1840 imperiální nařízení předepsalo „zabavit auchovská stáda, kdekoli se na pastvě v kumyckém panství nacházejí“ (Auchovci - čečenské společenství na severovýchodě, u kumycké hranice)(Citation: 126).
+    Půdu Čečenců impérium rozdávalo loajalistům: dopis současníka z Tiflisu, který cituje historik N. I. Pokrovskij, uvádí mezi příčinami povstání roku 1840 „přidělení pozemků, které vlastnili Čečenci, knížeti Bekoviči Čerkasskému“ (Bekovič-Čerkasskij - kabardský kníže v ruských službách)(Citation: 129).
   en: |-
     The empire seized the Chechens' property and land by decree.
     In April 1840 an imperial directive prescribed "to sequester the Aukh herds wherever they are found at pasture in the Kumyk domain" (the Aukhovites - a Chechen community in the north-east, by the Kumyk border)(Citation: 126).
     The land of the Chechens the empire handed out to loyalists: a contemporary's letter from Tiflis, cited by historian N. I. Pokrovsky, names among the causes of the 1840 uprising "the endowment of prince Bekovich-Cherkassky with lands owned by the Chechens" (Bekovich-Cherkassky - a Kabardian prince in Russian service)(Citation: 129).
+  pl: |-
+    Imperium zabierało majątek i ziemię Czeczenów zarządzeniami.
+    W kwietniu 1840 roku imperialne zarządzenie nakazało „zaaresztować auchowskie stada, gdziekolwiek tylko znajdują się one na pastwisku w kumyckich posiadłościach” (Auchowcy - czeczeńska społeczność na północnym wschodzie, przy granicy kumyckiej)(Citation: 126).
+    Ziemię Czeczenów imperium rozdawało lojalistom: list ówczesnego świadka z Tyflisu, który przytacza historyk N. I. Pokrowski, wymienia wśród przyczyn powstania 1840 roku „nadanie księciu Bekowiczowi Czerkaskiemu ziem, które posiadali Czeczeni” (Bekowicz-Czerkaski - kabardyjski książę w rosyjskiej służbie)(Citation: 129).
   uk: |-
     Імперія вилучала майно і землю чеченців розпорядженнями.
     У квітні 1840 року імперське розпорядження приписало «заарештувати ауховські стада, де тільки такі на пасовищі в кумицькому володінні знаходяться» (ауховці - чеченська громада на північному сході, біля кумицького кордону)(Citation: 126).

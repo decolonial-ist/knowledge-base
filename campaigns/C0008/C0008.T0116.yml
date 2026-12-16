@@ -1,34 +1,28 @@
 type: procedure
 id: C0008.T0116
 campaign:
-  C0008:
-    en: Annexation of the Kyiv Metropolis by the Moscow Patriarchate (1685–1690)
-    uk: Анексія Київської митрополії Московським патріархатом (1685–1690)
-    ru: Аннексия Киевской митрополии Московским патриархатом (1685–1690)
+  C0008: Annexation of the Kyiv Metropolis by the Moscow Patriarchate (1685–1690)
 created: 2026-04-25
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0116:
-    en: Religious Assimilation
-    uk: Релігійна асиміляція
-    ru: Религиозная ассимиляция
-people: ukrainians
+  T0116: Religious Assimilation
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0011:
-    en: Moscow Patriarchate
-    uk: Московський патріархат
-    ru: Московский патриархат
+  S0011: Moscow Patriarchate
 contributors: []
 description:
+  cs: |-
+    Hned po podřízení začalo vnucování moskevských církevních norem a obřadů, které odsouvalo místní tradici na okraj.
+    Kanonickou nezákonnost samotného aktu Ekumenický patriarchát zaznamenal přímo: „odtržení Kyjevské metropolie a na ní závislých pravoslavných církví Litvy a Polska od našeho Stolce, stejně jako jejich připojení ke Svaté církvi moskevské byly od samého počátku provedeny zcela v nesouladu se zákonnými kanonickými předpisy“(Citation: 164).
   en: |-
     Immediately after the subordination began the imposition of Muscovite church standards and rites, marginalizing the local tradition.
     The Ecumenical Patriarchate recorded the canonical illegality of the act itself directly: "the alienation from our Throne of the Metropolitanate of Kyiv and of the Orthodox Churches of Lithuania and Poland dependent on it, as well as their attachment to the Holy Church of Moscow, were from the very beginning carried out entirely out of accord with the lawful canonical prescriptions"(Citation: 164).
+  pl: |-
+    Zaraz po podporządkowaniu zaczęło się narzucanie moskiewskich standardów i obrzędów cerkiewnych, które spychało lokalną tradycję na margines.
+    Kanoniczną bezprawność samego aktu Patriarchat Ekumeniczny stwierdził wprost: „oderwanie od naszego Tronu Metropolii Kijowa i zależnych od niej Cerkwi Prawosławnych Litwy i Polski, a także przyłączenie ich do Świętej Cerkwi Moskwy, od samego początku zostały dokonane zupełnie niezgodnie z prawomocnymi przepisami kanonicznymi”(Citation: 164).
   uk: |-
     Одразу після підпорядкування почалося нав'язування московських церковних стандартів та обрядів, що маргіналізувало локальну традицію.
     Канонічну незаконність самого акту Вселенський патріархат зафіксував прямо: «відчуження від нашого Престолу Митрополії Києва й залежних від неї Православних Церков Литви та Польщі, а рівно ж прилучення їх до Святої Церкви Москви, з самого початку були здійснені зовсім не у згоді із законними канонічними приписами»(Citation: 164).

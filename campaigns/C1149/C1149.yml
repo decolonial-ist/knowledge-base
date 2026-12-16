@@ -3,15 +3,24 @@ id: C1149
 created: 2026-07-02
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1826-01-01
 last_seen: 1827-12-31
 contributors: []
-name:
-  en: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
-  uk: Знищення аулу біженців Узені-Юрт, вимагання заручників із Гельдигена та захоплення мешканців Самашок під час жнив (1826-1827)
-  ru: Уничтожение аула беженцев Узени-Юрт, вымогание заложников с Гельдигена и захват жителей Самашек на жатве (1826-1827)
+name: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
 description:
+  cs: |-
+    Po Jermolovově trestné výpravě, která v roce 1826 zpustošila vesnice Nochčiů na rovině, se část obyvatel vyhlazených vesnic odmítla přestěhovat pod kontrolu dobyvatele a ukryla se v lesích.
+    Imperiální historik Potto přiznává: „obyvatelé některých aulů, které Jermolov vyhladil, se ukryli v lesích, a protože se nechtěli vystěhovat, opustili dokonce i svá pole osetá obilím“(Citation: 78).
+    Vesnice Uzeni-Jurt na břehu Argunu se stala útočištěm těchto lidí a oporou karabulackého vůdce Astemira, spolubojovníka Bejbulata Tajmijeva v povstání roku 1825.
+    V noci na 10. ledna 1827 generál Laptěv, velitel levého křídla Kavkazské linie, skrytě vyvedl proti vesnici oddíl 350 liniových kozáků se dvěma jízdními děly a přinutil k účasti i čtyři sta Čečenců z podřízených společenství.
+    Potto psal: ti „přeplavali Argun a měli jít oklikou, aby obyvatelům odřízli ústup k lesu“(Citation: 78).
+    Obyvatelé, které varoval jezdec, uprchli za Argun.
+    Potto zaznamenal: kozáci dostihli prchající a „chytili... tři ženy a zabili a zranili asi patnáct lidí“, načež „byla vesnice Uzeni-Jurt se vším majetkem a dokonce i s domácím dobytkem zničena do základů“(Citation: 78).
+    Téže zimy si Laptěv vynutil od vesnice Geldigen rukojmí a odmítl výkupné za zajatého mladého muže z Geldigenu.
+    Potto psal: „Laptěv odmítl všechny nabídky a žádal jediné - amanáty“(Citation: 78).
+    V létě 1827 generál Engelhardt, který ho vystřídal, nastražil léčku při žních u aulu Samašky.
+    Potto přiznává: obyvatele volně pustili na pole a pak „se všechno, co bylo na poli, ocitlo v obklíčení hustého kozáckého řetězu“; obyvatelstvo propustili, ale zajali vůdce Tara-Adzujeva a rodinu vůdce odporu Bakar-Bulatova a obilí Galgajců, kteří žili u aulu, „spálili... nastojato“(Citation: 78).
   en: |-
     After Yermolov's punitive campaign, which devastated the lowland villages of the Nokhchi in 1826, some inhabitants of the destroyed villages refused to resettle under the conqueror's control and took refuge in the forests.
     The imperial historian Potto admits: "the inhabitants of some auls destroyed by Yermolov took refuge in the forests and, unwilling to resettle, abandoned even their fields sown with grain"(Citation: 78).
@@ -24,6 +33,18 @@ description:
     Potto wrote: "Laptev rejected all offers and demanded one thing - amanats (hostages)"(Citation: 78).
     In the summer of 1827 his successor, General Engelhardt, set an ambush during the harvest near the aul of Samashki.
     Potto admits: the inhabitants were freely allowed onto the fields, and then "everything that was in the field turned out to be encircled by a dense Cossack cordon"; the population was released, while the leader Tara-Adzuev and the family of the resistance leader Bakar-Bulatov were taken prisoner, and the grain of the Galgai, who lived by the aul, was "burned... standing in the field"(Citation: 78).
+  pl: |-
+    Po wyprawie karnej Jermołowa, która w 1826 roku spustoszyła równinne wsie Nochczi, część mieszkańców unicestwionych wsi odmówiła przesiedlenia się pod kontrolę najeźdźcy i schroniła się w lasach.
+    Imperialny historyk Potto przyznaje: „mieszkańcy niektórych aułów, unicestwionych przez Jermołowa, schronili się w lasach i, nie chcąc się wysiedlać, porzucili nawet swoje pola obsiane zbożem”(Citation: 78).
+    Wieś Uzeni-Jurt na brzegu Argunu stała się schronieniem tych ludzi i oparciem dla karabułackiego przywódcy Astemira, towarzysza Bejbułata Tajmijewa w powstaniu 1825 roku.
+    W noc poprzedzającą 10 stycznia 1827 roku generał Łaptiew, dowódca lewego skrzydła Linii Kaukaskiej, skrycie wyprowadził na wieś oddział 350 Kozaków liniowych z dwoma działami konnymi i zmusił do udziału także czterystu Czeczenów z podporządkowanych społeczności.
+    Potto pisał: oni „przepłynęli Argun i mieli iść okrężną drogą, żeby odciąć mieszkańcom odwrót do lasu”(Citation: 78).
+    Mieszkańcy, ostrzeżeni przez jeźdźca, uciekli za Argun.
+    Potto odnotował: Kozacy dopadli uciekających, „schwytali... trzy kobiety, a zabili i ranili jakieś piętnaście osób”, po czym „wieś Uzeni-Jurt, z całym mieniem, a nawet z bydłem domowym, została doszczętnie zniszczona”(Citation: 78).
+    Tej samej zimy Łaptiew wymusił od wsi Geldigen zakładników i odrzucił okup za schwytanego młodego mieszkańca Geldigenu.
+    Potto pisał: „Łaptiew odrzucił wszystkie propozycje i zażądał jednego - amanatów”(Citation: 78).
+    Latem 1827 roku generał Engelhardt, który go zastąpił, urządził zasadzkę podczas żniw pod aułem Samaszki.
+    Potto przyznaje: mieszkańców swobodnie przepuszczono na pola, potem „wszystko, co znajdowało się na polu, okazało się otoczone gęstym kozackim łańcuchem”; ludność wypuszczono, ale wzięto do niewoli przywódcę Tara-Adzujewa i rodzinę przywódcy oporu Bakar-Bułatowa, a zboże Gałgajów, którzy mieszkali przy aule, „wypalono... na pniu”(Citation: 78).
   uk: |-
     Після карального походу Єрмолова, що розорив рівнинні села Нохчі 1826 року, частина жителів винищених сіл відмовилася переселятися під контроль завойовника й сховалася в лісах.
     Імперський історик Потто визнає: «жителі деяких аулів, винищених Єрмоловим, сховалися в лісах і, не бажаючи виселятися, покинули навіть свої поля, засіяні хлібом»(Citation: 78).

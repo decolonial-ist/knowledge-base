@@ -1,37 +1,37 @@
 type: procedure
 id: C1167.T0140
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium vykácelo Kačkalykovský les, ochranu východního Čečenska, za půldruhého měsíce.
+    Generál Baklanov, vykonavatel, zapsal v pamětech: „5. ledna 1852 jsem soustředil... tři prapory pěchoty... pustil jsem se do kácení lesa; během měsíce jsem došel k Mičuku... a do 16. února 1852 jsem vyčistil les na 100 sažení od břehu a na 300 sažení podél řeky“ (sažeň - o něco víc než dva metry)(Citation: 131).
+    Výsledek zapsal imperiální historik Volkonskij: „staletý, hluboký les, který horalům sloužil jako hlavní ochrana a obrana, padl navždy a Kačkalykovský hřbet se obnažil“(Citation: 119).
+    Kalkul písemně vyložil Voroncov, místodržitel a vrchní velitel na Kavkaze, - v dopise císaři z 1.-20. března 1854, když před dovolenou předával úřad.
+    Kácení popsal jako mnohaletý systém: „Je to důležité dílo, dobře zahájené generálem Frejtagem a poté značně posunuté každoročními expedicemi za kácením lesů, které vedli generálové Nestěrov, Kozlovskij a kníže Barjatinskij“(Citation: 107), a výsledek počítal takto: Čečenci vytlačení z roviny do Černých hor se tam neuživí a „v brzké době k nám musí přejít, nebo vyhlásit podrobení na místě; pak se slabé obyvatelstvo Ičkerinců samo neudrží“(Citation: 107).
   en: |-
     The empire felled the Qachqalyq forest, the shield of eastern Chechnya, in a month and a half.
     General Baklanov, the executor, recorded in his memoirs: "On 5 January 1852 I concentrated... three battalions of infantry... set about felling the forest; within a month I reached the Michuk... having cleared by 16 February 1852 the forest 100 sazhens from the bank, and 300 sazhens along the river" (a sazhen is slightly more than two meters)(Citation: 131).
     The result was recorded by imperial historian Volkonsky: "the ancient, dense forest that had served the highlanders as their chief defense and protection fell forever, and the Qachqalyq ridge was laid bare"(Citation: 119).
     The calculation was set out in writing by Vorontsov, viceroy and commander-in-chief in the Caucasus, in a letter to the Emperor of 1-20 March 1854, as he was handing over affairs before his leave.
     The felling he described as a system of many years: "This important business, well begun by Gen. Freytag and then strongly advanced by the annual expeditions for the felling of forests by Generals Nesterov, Kozlovsky and Prince Baryatinsky"(Citation: 107), and the result he reckoned thus: the Chechens, forced off the plain into the Black Mountains, would not be able to feed themselves there and "must in a short time come over to us, or declare submission where they are; then the weak population of the Ichkerians alone will not be able to hold out"(Citation: 107).
+  pl: |-
+    Imperium wyrąbało Las Kaczkałykowski, osłonę wschodniej Czeczenii, w półtora miesiąca.
+    Generał Bakłanow, wykonawca, zapisał we wspomnieniach: „5 stycznia 1852 r. zgromadziłem... trzy bataliony piechoty... przystąpiłem do wyrębu lasu; w ciągu miesiąca doszedłem do Miczuku... i do 16 lutego 1852 r. oczyściłem las na 100 sążni od brzegu, a wzdłuż rzeki na 300 sążni” (sążeń - trochę ponad dwa metry)(Citation: 131).
+    Wynik zapisał imperialny historyk Wołkonski: „wiekowy, gęsty las, który służył góralom za główną osłonę i obronę, padł na zawsze, a Grzbiet Kaczkałykowski został obnażony”(Citation: 119).
+    Kalkulację wyłożył na piśmie Woroncow, namiestnik i głównodowodzący na Kaukazie, - w liście do cesarza z 1-20 marca 1854 roku, gdy przekazywał sprawy przed urlopem.
+    Wyrąb opisał jako wieloletni system: „Ta ważna sprawa, dobrze rozpoczęta przez gen. Frejtaga, a potem mocno posunięta naprzód dzięki corocznym ekspedycjom do wyrębu lasów gen. Niestierowa, Kozłowskiego i ks. Bariatinskiego”(Citation: 107), a wynik obliczał tak: Czeczeni wyparci z równiny w Czarne Góry nie zdołają się tam wyżywić i „wkrótce muszą przejść do nas albo ogłosić pokorę na miejscu; wtedy słaba ludność Iczkeryjczyków sama nie zdoła się utrzymać”(Citation: 107).
   uk: |-
     Імперія звела Качкаликівський ліс, захист східної Чечні, за півтора місяця.
     Генерал Бакланов, виконавець, записав у мемуарах: «5-го січня 1852 р. я зосередив... три батальйони піхоти... взявся до рубки лісу; протягом місяця дійшов до Мічука... очистивши до 16-го лютого 1852 р. ліс від берега на 100, а по річці на 300 сажнів» (сажень - трохи більше двох метрів)(Citation: 131).

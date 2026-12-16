@@ -1,36 +1,34 @@
 type: procedure
 id: C1168.T0147
 campaign:
-  C1168:
-    en: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
-    uk: 'Просіки і голод: завоювання Чечні Євдокимовим (1857-1859)'
-    ru: 'Просеки и голод: завоевание Чечни Евдокимовым (1857-1859)'
+  C1168: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    7. prosince 1857 se podle deníku generála Jevdokimova, který velel Čečenskému oddílu, „dostavili vyslanci veškerého obyvatelstva údolí Chulchulau s nabídkou, že vyjádří podrobení a přesídlí na naše území“ - zápis uvádí historik N. I. Pokrovskij(Citation: 129).
+    „V dubnu 1858 se vzdávají Gojtinci a po nich Gechinci. Do poloviny dubna může ruské velení s konečnou platností prohlásit, že dobytí Malého Čečenska dokončilo“(Citation: 129).
+    „V srpnu 1858 Šatojevci složili zbraně“(Citation: 95) - týž Jevdokimovův deník to datuje 7. srpnem a vysvětluje příčinu: „Jakmile Šatojevci uviděli, že je Tavlinci opouštějí a že máme v úmyslu se v kraji, který jsme obsadili, pevně usadit, ihned ke mně poslali vyslance s nabídkou podrobení a s prosbou o dovolení usadit se na místech svých bývalých aulů“(Citation: 109); „5. dubna Čeberlojevci vyhnali naíba a podrobili se“, a „12. dubna uznali svou bezmoc před ruskou armádou auchovští Čečenci“(Citation: 95).
+    Kapitulaci stvrzoval i papír se sliby: v lednu 1859, při postupu na Veděno, byla rozšířena proklamace vrchního velitele Barjatinského k čečenskému národu - plný text uvádí historik D. A. Chožajev: „ruská vláda vám ponechává, abyste navždy zcela svobodně vyznávali víru svých otců“, „nikdy vás nebudou povolávat za vojáky a neudělají z vás kozáky“, „uděluje se vám úleva na tři roky... po uplynutí této lhůty budete muset na vydržování svých lidových správ odvádět po třech rublech z domu“, „vládci nad vámi ustanovení budou vládnout podle šaríe a adatu“ (šaría - islámské právo; adat - zvykové právo horalů)(Citation: 95).
   en: |-
     On 7 December 1857, according to the journal of General Yevdokimov, who commanded the Chechen Detachment, "deputies appeared from the entire population of the Khulkhulau valley with an offer to bring submission and to resettle within our bounds" - the entry is cited by historian N. I. Pokrovsky(Citation: 129).
     "In April 1858 the Goyta people surrender, followed by the Gekhi people. By mid-April the Russian command can definitively declare the conquest of Lesser Chechnya completed"(Citation: 129).
     "In August 1858 the Shatoy people laid down their arms"(Citation: 95) - the same journal of Yevdokimov dates this to 7 August and explains the cause: "As soon as the Shatoy people saw that the Tavlintsy were abandoning them and that we intended to entrench ourselves firmly in the territory we had occupied, they at once sent deputies to me with an offer of submission and a request for permission to settle at the sites of their former auls"(Citation: 109); "on 5 April the Cheberloy people expelled the naib and submitted", while "on 12 April the Aukh Chechens acknowledged their powerlessness before the Russian army"(Citation: 95).
     Capitulation was also formalized by paper bearing promises: in January 1859, during the advance on Vedeno, a proclamation by commander-in-chief Baryatinsky to the Chechen people was circulated - the full text is given by historian D. A. Khozhayev: "the Russian government grants you complete freedom to practice forever the faith of your fathers", "you will never be called up as soldiers and will not be turned into Cossacks", "you are granted an exemption for three years... upon expiry of this term you will have to contribute three rubles per household for the upkeep of your popular administrations", "the governors set over you will rule according to sharia and adat" (sharia - Islamic law; adat - customary law of the highlanders)(Citation: 95).
+  pl: |-
+    7 grudnia 1857 roku, według dziennika generała Jewdokimowa, który dowodził Oddziałem Czeczeńskim, „stawili się delegaci całej ludności doliny Chułchułau z propozycją, że okażą pokorę i przesiedlą się w nasze granice” - zapis przytacza historyk N. I. Pokrowski(Citation: 129).
+    „W kwietniu 1858 r. poddają się Gojtyńcy, a zaraz za nimi Gechińcy. W połowie kwietnia rosyjskie dowództwo może ostatecznie ogłosić, że zakończyło podbój Małej Czeczenii”(Citation: 129).
+    „W sierpniu 1858 roku Szatojowcy złożyli broń”(Citation: 95) - ten sam dziennik Jewdokimowa datuje to na 7 sierpnia i wyjaśnia przyczynę: „Gdy tylko Szatojowcy zobaczyli, że Tawlińcy ich opuszczają i że zamierzamy trwale usadowić się w zajętym przez nas kraju, natychmiast przysłali do mnie delegatów z propozycją pokory i z prośbą o pozwolenie, by osiedlić się w miejscach swoich dawnych aułów”(Citation: 109); „5 kwietnia Czeberłojowcy wypędzili naiba i ukorzyli się”, a „12 kwietnia swoją bezsilność wobec armii rosyjskiej uznali auchowscy Czeczeni”(Citation: 95).
+    Kapitulację potwierdzał też papier z obietnicami: w styczniu 1859 roku, podczas natarcia na Wedeno, rozpowszechniono proklamację głównodowodzącego Bariatinskiego do narodu czeczeńskiego - pełny tekst przytacza historyk D. A. Chożajew: „rząd rosyjski pozwala wam zupełnie swobodnie i na zawsze wyznawać wiarę waszych ojców”, „nigdy nie będą was brać do wojska i nie zamienią was w kozaków”, „przyznaje się wam ulgę na trzy lata... po upływie tego terminu będziecie musieli na utrzymanie waszych zarządów ludowych wpłacać po trzy ruble od domu”, „postawieni nad wami rządcy będą rządzić według szariatu i adatu” (szariat - prawo islamskie; adat - prawo zwyczajowe górali)(Citation: 95).
   uk: |-
     7 грудня 1857 року, за журналом генерала Євдокимова, який командував Чеченським загоном, «з'явилися депутати від усього народонаселення долини Хулхулау з пропозицією принести покірність і переселитися в наші межі» - запис наводить історик М. І. Покровський(Citation: 129).
     «У квітні 1858 р. здаються гойтинці, а слідом за ними гехінці. До середини квітня російське командування може остаточно заявити, що завоювання Малої Чечні ним закінчено»(Citation: 129).

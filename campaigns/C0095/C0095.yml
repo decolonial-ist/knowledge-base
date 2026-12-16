@@ -3,19 +3,24 @@ id: C0095
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1991-08-18
 last_seen: 1991-08-21
 contributors: []
-name:
-  en: Attempted Coup d'État by the GKChP (August 1991)
-  uk: Спроба державного перевороту ГКЧП (серпень 1991)
-  ru: Попытка государственного переворота ГКЧП (август 1991)
+name: Attempted Coup d'État by the GKChP (August 1991)
 description:
+  cs: |-
+    Ozbrojená vzpoura konzervativního křídla sovětského vedení, KGB a armády s cílem zastavit rozpad SSSR a silou udržet republiky.
+    Státní výbor pro výjimečný stav vyhlásil: „zavést výjimečný stav v jednotlivých oblastech SSSR na dobu 6 měsíců od 4 hodin moskevského času 19. srpna 1991… vytvořit Státní výbor pro výjimečný stav v SSSR“(Citation: 176).
+    Krach puče otevřel cestu k nezávislosti: Akt vyhlášení nezávislosti byl přijat „vzhledem ke smrtelnému nebezpečí, které nad Ukrajinou vyvstalo v souvislosti se státním převratem v SSSR 19. srpna 1991“(Citation: 175).
   en: |-
     An armed mutiny by the conservative wing of the Soviet leadership, the KGB, and the army aimed at halting the USSR's disintegration and holding the republics by force.
     The State Committee for the State of Emergency declared: "to introduce a state of emergency in particular localities of the USSR for a term of 6 months from 4 a.m. Moscow time on August 19, 1991… to form the State Committee for the State of Emergency in the USSR"(Citation: 176).
     The putsch's failure opened the way to independence: the Act of Declaration was adopted "proceeding from the mortal danger that had loomed over Ukraine in connection with the coup d'état in the USSR on August 19, 1991"(Citation: 175).
+  pl: |-
+    Zbrojny bunt konserwatywnego skrzydła sowieckiego kierownictwa, KGB i armii, którego celem było zatrzymać rozpad ZSRR i siłą utrzymać republiki.
+    GKCzP ogłosił: „wprowadzić stan wyjątkowy na niektórych obszarach ZSRR na okres 6 miesięcy od godziny 4 czasu moskiewskiego 19 sierpnia 1991 roku… utworzyć Państwowy Komitet Stanu Wyjątkowego w ZSRR”(Citation: 176).
+    Klęska puczu otworzyła drogę do niepodległości: Akt ogłoszenia niepodległości przyjęto „wobec śmiertelnego niebezpieczeństwa, które zawisło nad Ukrainą w związku z zamachem stanu w ZSRR 19 sierpnia 1991 roku”(Citation: 175).
   uk: |-
     Збройний заколот консервативного крила радянського керівництва, КДБ та армії з метою зупинити розпад СРСР і силою втримати республіки.
     ГКЧП оголосив: «ввести надзвичайний стан в окремих місцевостях СРСР на строк 6 місяців з 4 години за московським часом 19 серпня 1991 року… утворити Державний комітет з надзвичайного стану в СРСР»(Citation: 176).

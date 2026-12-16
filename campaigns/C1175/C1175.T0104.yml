@@ -1,34 +1,24 @@
 type: procedure
 id: C1175.T0104
 campaign:
-  C1175:
-    en: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
-    uk: 'Колективні покарання епохи абрецтва: штрафи, постій військ і висилки за Зелімхана (1905-1913)'
-    ru: 'Коллективные наказания эпохи абречества: штрафы, постой войск и высылки за Зелимхана (1905-1913)'
+  C1175: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
 created: 2026-08-06
 modified: 2026-08-06
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: '10. října 1905 na grozněnském tržišti vojska Ruského impéria střílela ne na pogromisty, ale na Čečence, které napadali ozbrojení záložníci: historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že vojáci Širvanského pluku v čele s plukovníkem Popovem použili zbraně, „...stříleli ukrývající se Čečence, vyhledávali je po půdách a ve sklepích, zatímco záložníci a chuligáni před očima nadřízených demolovali a rabovali obchody“; podle výpočtu historiků bylo při pogromu postiženo 27 Čečenců, z nichž 17 bylo zabito(Citation: 125).'
   en: |-
     On 10 October 1905, at the Grozny market, the troops of the Russian Empire fired not at the pogromists but at the Chechens whom armed reservists were attacking: historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that the soldiers of the Shirvansky regiment, led by Colonel Popov, used their weapons, "...shooting the hiding Chechens, hunting them down in attics and cellars, while the reservists and hooligans smashed and looted shops before the eyes of the authorities"; by the historians' count, 27 Chechens were harmed in the pogrom, of whom 17 were killed(Citation: 125).
+  pl: '10 października 1905 roku na targu w Groznym wojska Imperium Rosyjskiego strzelały nie do sprawców pogromu, lecz do Czeczenów, na których pogrom urządzili uzbrojeni rezerwiści: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że żołnierze pułku szyrwańskiego na czele z pułkownikiem Popowem użyli broni, „...rozstrzeliwując ukrywających się Czeczenów, wyszukując ich po strychach i piwnicach, podczas gdy rezerwiści i chuligani na oczach dowództwa demolowali i grabili sklepy”; według wyliczeń historyków podczas pogromu ucierpiało 27 Czeczenów, z których 17 zabito(Citation: 125).'
   uk: '10 жовтня 1905 року на грозненському ринку війська Російської імперії стріляли не по погромниках, а по чеченцях, яких громили озброєні запасні: історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть, що солдати Ширванського полку на чолі з полковником Поповим застосували зброю, «...розстрілюючи чеченців, які ховалися, розшукуючи їх по горищах і підвалах, у той час як запасні та хулігани громили і грабували на очах у начальства магазини»; за підрахунком істориків, у ході погрому постраждало 27 чеченців, з яких 17 було вбито(Citation: 125).'
   ru: '10 октября 1905 года на грозненском рынке войска Российской империи стреляли не по погромщикам, а по чеченцам, которых громили вооружённые запасные: историки Я. З. Ахмадов и Э. Х. Хасмагомадов пишут, что солдаты Ширванского полка во главе с полковником Поповым применили оружие, «...расстреливая прятавшихся чеченцев, разыскивая их по чердакам и подвалам, в то время как запасные и хулиганы громили и грабили на глазах у начальства магазины»; по подсчёту историков, в ходе погрома пострадало 27 чеченцев, из которых 17 были убиты(Citation: 125).'

@@ -1,31 +1,28 @@
 type: procedure
 id: C1164.T0077
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1839-1840 se trestné výpady imperiálních vojsk valily Čečenskem ve vlnách.
+    V květnu 1839 generál Grabbe, velitel vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), vtrhl do Ičkerie (hornatého jihovýchodního Čečenska); cíl pojmenoval sám v hlášení ministru války Černyšovovi z 10. května 1839: „potrestat jak tuto vesnici [Benoj], tak všechny ostatní nepokorné vsi“(Citation: 126).
+    Výsledek přiznal imperiální důstojník Miljutin, účastník invaze: „Vypálení několika auchovských a ičkerských vesnic nejbližší horaly jen ještě víc rozzuřilo a sám konec našeho nájezdu přece jen vypadal tak, jako by nezvané hosty vyhnali“(Citation: 137).
+    V zimě vojska generála Pulla, který velel levému křídlu Kavkazské linie, dvakrát prošla auly, které se podřídily: od 18. do 30. prosince 1839 - 28 aulů Malého Čečenska (rovinné a podhorské západní části Čečenska), od 26. ledna 1840 - auly podél řeky Mičik; historik Š. A. Gapurov o těchto taženích píše: „Bez výjimky vybíral od zbídačených lidí daně, odzbrojoval je, požadoval vydání zajatců, nutil je kácet les“(Citation: 132).
+    Po povstání tresty pokračovaly: koncem dubna 1840 vojska vytáhla do Auchu (čečenské oblasti na severovýchodě) - imperiální historik Jurov zapsal: „Když zničili sady a sakle vydali ohni...“ (sakle - dům horala)(Citation: 134); od 6. do 14. července oddíl generála Galafejeva, který po Pullovi převzal vojska levého křídla, prošel Malým Čečenskem - historik N. I. Pokrovskij: „Od 6. do 14. července generál Galafejev prošel Malým Čečenskem ohněm a mečem“(Citation: 129); imperiální cíl uvádí historik D. A. Chožajev: „exemplárně potrestat“ Čečence, „kteří se přidali k Šamilovi“ (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání)(Citation: 95).
+    Podzimní tažení posvětil generál Golovin, velitel Samostatného kavkazského sboru, pokynem generálu Grabbemu ze 17. srpna 1840 „použít vojska... k přísnému potrestání vzbouřených Čečenců“(Citation: 126); plán schválil Mikuláš I. prostřednictvím ministra války Černyšova 10. září 1840(Citation: 135).
+    Galafejevův oddíl prošel Velkým Čečenskem (rovinnou východní částí Čečenska) od 26. září do 18. října, Grabbeho oddíly - od 27. října do 5. listopadu Malým a od 10. do 18. listopadu Velkým Čečenskem(Citation: 129).
+    Kalkul poslední výpravy historik N. I. Pokrovskij podává podle Grabbeho hlášení: „Doufal, že tato výprava udělá ohromující dojem“(Citation: 129).
   en: |-
     In 1839-1840 punitive marches of imperial troops swept across Chechnya in waves.
     In May 1839 general Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), invaded Ichkeria (mountainous south-eastern Chechnya); he named the goal himself in a report to Minister of War Chernyshev of 10 May 1839: "to punish both this village [Benoy] and all other unsubmissive villages"(Citation: 126).
@@ -36,6 +33,16 @@ description:
     The autumn marches were sanctioned by general Golovin, commander of the Separate Caucasus Corps, in an instruction to general Grabbe of 17 August 1840 "to employ the troops... for the strict punishment of the mutinous Chechens"(Citation: 126); Nicholas I approved the plan through Minister of War Chernyshev on 10 September 1840(Citation: 135).
     Galafeyev's detachment passed through Greater Chechnya (the lowland eastern part of Chechnya) from 26 September to 18 October; Grabbe's detachments - through Lesser Chechnya from 27 October to 5 November and through Greater Chechnya from 10 to 18 November(Citation: 129).
     Historian N. I. Pokrovsky conveys the calculation of the last expedition from Grabbe's dispatches: "He counted on the stunning impression of this expedition"(Citation: 129).
+  pl: |-
+    W latach 1839-1840 wypady karne wojsk imperialnych szły przez Czeczenię falami.
+    W maju 1839 roku generał Grabbe, dowódca wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), wtargnął do Iczkerii (górskiej południowo-wschodniej Czeczenii); cel nazwał sam w raporcie do ministra wojny Czernyszowa z 10 maja 1839 roku: „ukarać zarówno tę wieś [Benoj], jak i wszystkie pozostałe nieuległe wsie”(Citation: 126).
+    Jaki był wynik, przyznał imperialny oficer Milutin, uczestnik inwazji: „Spalenie kilku wsi auchowskich i iczkeryjskich tylko jeszcze bardziej rozjątrzyło najbliższych górali, a sam koniec naszego najazdu mimo wszystko wyglądał tak, jakby to oni wypędzili nieproszonych gości”(Citation: 137).
+    Zimą wojska generała Pułły, który dowodził lewym skrzydłem Linii Kaukaskiej, dwukrotnie przeszły przez auły, które się podporządkowały: od 18 do 30 grudnia 1839 roku - 28 aułów Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii), od 26 stycznia 1840 roku - auły nad rzeką Miczik; historyk Sz.
+    A. Gapurow pisze o tych wyprawach: „Od wszystkich bez wyjątku nędzarzy ściągał podatki, rozbrajał ich, żądał wydania jeńców, zmuszał do rąbania lasu”(Citation: 132).
+    Po powstaniu kary trwały dalej: pod koniec kwietnia 1840 roku wojska wyruszyły do Auchu (czeczeńskiego regionu na północnym wschodzie) - imperialny historyk Jurow zapisał: „Zniszczywszy sady i oddawszy sakle na pastwę ognia...” (sakla - dom górala)(Citation: 134); od 6 do 14 lipca oddział generała Gałafiejewa, który przejął wojska lewego skrzydła po Pulle, przeszedł przez Małą Czeczenię - historyk N. I. Pokrowski: „Od 6 do 14 lipca generał Gałafiejew przeszedł przez Małą Czeczenię ogniem i mieczem”(Citation: 129); imperialny cel przytacza historyk D. A. Chożajew: „przykładnie ukarać przyłączonych do Szamila” Czeczenów (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi)(Citation: 95).
+    Jesienne wyprawy usankcjonował generał Gołowin, dowódca Samodzielnego Korpusu Kaukaskiego, poleceniem dla generała Grabbego z 17 sierpnia 1840 roku „użyć wojsk... do surowego ukarania zbuntowanych Czeczenów”(Citation: 126); plan zatwierdził Mikołaj I przez ministra wojny Czernyszowa 10 września 1840 roku(Citation: 135).
+    Oddział Gałafiejewa przeszedł przez Wielką Czeczenię (równinną wschodnią część Czeczenii) od 26 września do 18 października, oddziały Grabbego - od 27 października do 5 listopada przez Małą i od 10 do 18 listopada przez Wielką Czeczenię(Citation: 129).
+    Kalkulację ostatniej ekspedycji historyk N. I. Pokrowski podaje według meldunków Grabbego: „Liczył na ogłuszające wrażenie po tej ekspedycji”(Citation: 129).
   uk: |-
     У 1839-1840 роках каральні виходи імперських військ ішли Чечнею хвилями.
     У травні 1839 року генерал Граббе, командувач військ Кавказької лінії (ланцюга імперських укріплень на землі нохчі), вторгся в Ічкерію (гірську південно-східну Чечню); мету він назвав сам рапортом військовому міністру Чернишову від 10 травня 1839 року: «покарати як це селище [Беной], так і всі інші непокірні села»(Citation: 126).

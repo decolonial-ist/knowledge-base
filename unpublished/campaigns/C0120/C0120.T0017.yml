@@ -1,29 +1,17 @@
 type: procedure
 id: C0120.T0017
 campaign:
-  C0120:
-    en: Sham Referendums and the Annexation of Four Provinces (2022)
-    uk: Псевдореферендуми та анексія чотирьох областей (2022)
-    ru: Псевдореферендумы и аннексия четырёх областей (2022)
+  C0120: Sham Referendums and the Annexation of Four Provinces (2022)
 created: 2026-08-16
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0017:
-    en: Annexation of Territories
-    uk: Анексія територій
-    ru: Аннексия территорий
-people: ukrainians
+  T0017: Annexation of Territories
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: ''

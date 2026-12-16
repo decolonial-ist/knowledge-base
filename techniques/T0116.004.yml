@@ -4,24 +4,21 @@ created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 parent:
-  T0116:
-    en: Religious Assimilation
-    uk: Релігійна асиміляція
-    ru: Религиозная ассимиляция
+  T0116: Religious Assimilation
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Ban on the Indigenous People's Religious Practice
-  uk: Заборона релігійної практики корінного народу
-  ru: Запрет религиозной практики коренного народа
+  TA0005: Persistence
+name: Ban on the Indigenous People's Religious Practice
 contributors: []
 description:
+  cs: |-
+    V rámci náboženské asimilace mohou agresoři zakazovat a pronásledovat víru kolonizovaných jako takovou - právě náboženství původního národa, nikoli náboženství obecně - a nenabízet přitom náhradou vlastní víru: prohlašovat svatyně za „uzavřené“, zakazovat poutě a společné obřady, soudit za tisk a šíření posvátných knih a učebnic, evidovat věřící a duchovní vůdce a „neutralizovat“ je.
+    Vyčištění sakrální sféry od místní víry je první etapou asimilace: na uprázdněné místo pak přicházejí svátky a náboženství metropole a o generaci později připadá kolonizovaným příslušnost k němu přirozená.
   en: |-
     As part of religious assimilation, aggressors may ban and persecute the faith of the colonised as such - specifically the religion of the indigenous people, not religion in general - without offering their own faith in return: declaring shrines "closed," banning pilgrimage and collective rites, prosecuting the printing and distribution of sacred books and textbooks, registering believers and spiritual leaders and "neutralising" them.
     Clearing the sacred sphere of the local faith is the first stage of assimilation: the holidays and religion of the metropole then move into the vacated space, and within a generation belonging to it looks natural to the colonised.
+  pl: |-
+    W ramach asymilacji religijnej agresorzy mogą zakazywać wiary kolonizowanych jako takiej i ją prześladować - właśnie religię rdzennego narodu, a nie religię w ogóle - nie proponując w zamian własnej wiary: ogłaszać miejsca święte „zamkniętymi”, zakazywać pielgrzymek i zbiorowych obrzędów, sądzić za druk i rozpowszechnianie świętych ksiąg i podręczników, wpisywać wiernych i przewodników duchowych do ewidencji i ich „neutralizować”.
+    Oczyszczenie sfery sakralnej z miejscowej wiary to pierwszy etap asymilacji: na opustoszałe miejsce przychodzą potem święta i religia metropolii, a pokolenie później przynależność do niej wydaje się skolonizowanym naturalna.
   uk: |-
     У межах релігійної асиміляції агресори можуть забороняти й переслідувати віру колонізованих як таку - саме релігію корінного народу, а не релігію взагалі, - не пропонуючи своєї віри натомість: оголошувати святині «закритими», забороняти паломництво та колективні обряди, судити за друк і поширення священних книг і підручників, брати вірян і духовних наставників на облік і «нейтралізовувати» їх.
     Розчищення сакральної сфери від місцевої віри - перший етап асиміляції: на спорожніле місце потім приходять свята й релігія метрополії, а через покоління належність до неї виглядає для колонізованих природною.

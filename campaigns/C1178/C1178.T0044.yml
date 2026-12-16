@@ -1,31 +1,33 @@
 type: procedure
 id: C1178.T0044
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0044:
-    en: Destruction of Local Knowledge Systems
-    uk: Знищення локальних систем знань
-    ru: Уничтожение локальных систем знаний
-people: nokhchi
+  T0044: Destruction of Local Knowledge Systems
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Zakazujícími akty z let 1925-1929 ruský kolonizátor ničil dětské školy čečenského národa.
+    Chjužar je základní škola při mešitě: mulla (duchovní) nebo kádí (soudce islámského práva) učil děti číst Korán, psát arabsky a počítat; povolení k otevření nebylo potřeba, škola žila z peněz rodičů a z darů věřících(Citation: 66).
+    Taková škola stála skoro v každé vesnici a jinou národ neměl.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Doslova při každé mešitě fungovaly školy, které vyučovaly arabský jazyk a písmo a také základy aritmetiky“(Citation: 125); o prvních sovětských letech: „zatímco duchovní školy při mešitách existovaly v naprosté většině vesnic, světskou školu bylo teprve třeba vytvořit znovu, protože nepočetné ‚horalské‘ školy, které v Těrské oblasti existovaly před revolucí, zanikly“(Citation: 125).
+    Ministerstva vnitra a osvěty RSFSR tajnou instrukcí o výuce muslimské věrouky z 21. srpna 1925 povolila výuku muslimské věrouky „pouze v mešitách“ a „výhradně pro osoby, které dosáhly věku 14 let“, se zvláštním povolením místního imperiálního orgánu pro každý případ a s údaji o každém učiteli - až po stavovskou příslušnost před revolucí; na výuku všeobecně vzdělávacích předmětů pod rouškou věrouky ministerstva nařídila dohlížet a nepřipouštět ji(Citation: 536).
+    Pro školu, která přijímala děti a učila je psát a počítat, to byl zákaz činnosti.
+    Čečenci se nepodřídili a stavěli školy dál.
+    Předseda krajské komise, která prověřovala Čečenskou oblast, Nagajev v tajné zprávě předsednictvu Severokavkazského krajského výkonného výboru ze 4. srpna 1928 uvedl počty: k 1. lednu 1927 bylo v Čečensku 138 arabských škol s 2068 žáky, k 1. lednu 1928 - 180 škol se třemi tisíci žáků, vedle 105 sovětských škol; růst arabských škol Nagajev nazval „nejvážnější politickou otázkou“(Citation: 533).
+    Čečenci mařili i násilné zavírání - J. Z. Achmadov a E. Ch. Chasmagomadov píší: „pokusy zavírat školy při mešitách silou vyvolávaly protesty obyvatel, často provázené odmítnutím stavět sovětské školy, jak se to stalo v aulech Gudermes a Ačchoj-Martan“(Citation: 125).
+    Nejvyšší orgán okupační moci a vláda RSFSR usnesením „O náboženských sdruženích“ z 8. dubna 1929 zakázaly náboženským sdružením dětská shromáždění, skupiny a kroužky „pro výuku náboženství“ a stanovily: „Výuka jakýchkoli náboženských věrouk ve státních, veřejných a soukromých vzdělávacích a výchovných zařízeních se nepřipouští“(Citation: 540).
+    Vytlačit chjužar hned se nepodařilo: v květnu 1930 v Čečensku a Ingušsku ještě fungovalo 168 náboženských škol(Citation: 125).
+    Na místo chjužaru SSSR dosazoval svou školu a převáděl ji na ruštinu - J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Jestliže se ve školním roce 1928/29 v Čečensku učilo v mateřském jazyce 79,8 % všech školáků, pak v roce 1930/31 už jen polovina“(Citation: 125).
+    Historik K. G. Dendijev řadí zavírání duchovních škol vedle zdanění mullů daní z příjmu, zrušení šaríatských soudů a předání mešit „pro hospodářské potřeby“(Citation: 544); kolonizátor také v roce 1929 předal zakát - dary muslimů, ze kterých škola žila, - od mullů svým výborům.
   en: |-
     By prohibitive acts of 1925-1929 the Russian colonizer destroyed the children's schools of the Chechen people.
     The khyuzhar is the elementary school at the mosque: a mullah (clergyman) or a qadi (judge of Islamic law) taught children to read the Quran, to write in Arabic and to count; no permit was needed to open one, and the school lived on parents' money and believers' donations(Citation: 66).
@@ -46,6 +48,20 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "If in the 1928/29 school year 79.8% of all schoolchildren in Chechnya were taught in their native language, in 1930/31 it was already only half"(Citation: 125).
     Historian K. G. Dendiev places the closing of the religious schools in one row with the imposition of income tax on the mullahs, the abolition of the sharia courts and the handover of mosques "for economic needs"(Citation: 544); the colonizer also handed over the zakat - the Muslims' donations on which the school lived - from the mullahs to its own committees in 1929.
+  pl: |-
+    Zakazami z lat 1925-1929 rosyjski kolonizator niszczył szkoły dla dzieci narodu czeczeńskiego.
+    Hużar to szkoła początkowa przy meczecie: mułła (duchowny) albo kadi (sędzia prawa islamskiego) uczył dzieci czytać Koran, pisać po arabsku i liczyć; zezwolenia na otwarcie nie było trzeba, szkoła utrzymywała się z pieniędzy rodziców i datków wiernych(Citation: 66).
+    Taka szkoła stała prawie w każdej wsi i innej naród nie miał.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Dosłownie przy każdym meczecie działały szkoły, które uczyły języka i pisma arabskiego, a także podstaw arytmetyki”(Citation: 125); o pierwszych latach sowieckich: „o ile szkoły duchowne przy meczetach istniały w przeważającej większości wsi, o tyle szkołę świecką trzeba było dopiero stworzyć od nowa, bo nieliczne szkoły «górskie», które istniały w obwodzie terskim przed rewolucją, przestały działać”(Citation: 125).
+    Ministerstwa spraw wewnętrznych i oświaty RFSRR tajną instrukcją o nauczaniu wiary muzułmańskiej z 21 sierpnia 1925 roku pozwoliły nauczać wiary muzułmańskiej „tylko w meczetach” i „wyłącznie osoby, które ukończyły 14 lat”, za osobnym zezwoleniem miejscowego organu imperialnego na każdy przypadek i z danymi o każdym nauczycielu - aż po stan, do którego należał przed rewolucją; nauczanie przedmiotów ogólnokształcących pod pozorem nauki wiary ministerstwa kazały śledzić i do niego nie dopuszczać(Citation: 536).
+    Dla szkoły, która przyjmowała dzieci i uczyła je pisać i liczyć, był to zakaz działania.
+    Czeczeni się nie podporządkowali i dalej budowali szkoły.
+    Przewodniczący komisji krajowej, która skontrolowała obwód czeczeński, Nagajew w tajnej notatce służbowej do prezydium Północnokaukaskiego Krajowego Komitetu Wykonawczego z 4 sierpnia 1928 roku podał zestawienie: 1 stycznia 1927 roku w Czeczenii było 138 szkół arabskich z 2068 uczniami, 1 stycznia 1928 roku - 180 szkół z trzema tysiącami uczniów, przy 105 szkołach sowieckich; wzrost liczby szkół arabskich Nagajew nazwał „najpoważniejszą kwestią polityczną”(Citation: 533).
+    Czeczeni udaremniali też zamykanie szkół siłą - J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „próby zamykania siłą szkół przy meczetach wywoływały protesty ludności, którym często towarzyszyła odmowa budowania szkół sowieckich, jak to było w aułach Gudermes i Aczchoj-Martan”(Citation: 125).
+    Najwyższy organ władzy okupacyjnej i rząd RFSRR uchwałą „O zrzeszeniach religijnych” z 8 kwietnia 1929 roku zakazały zrzeszeniom religijnym zebrań, grup i kółek dla dzieci „do nauki religii” i postanowiły: „Nie dopuszcza się nauczania jakichkolwiek wierzeń religijnych w państwowych, społecznych i prywatnych placówkach oświatowych i wychowawczych”(Citation: 540).
+    Hużaru nie udało się wyprzeć od razu: w maju 1930 roku w Czeczenii i Inguszetii wciąż działało 168 szkół religijnych(Citation: 125).
+    W miejsce hużaru ZSRR stawiał swoją szkołę i przestawiał ją na język rosyjski - J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Jeśli w roku szkolnym 1928/29 w języku ojczystym uczyło się w Czeczenii 79,8% wszystkich uczących się dzieci, to w roku 1930/31 już tylko połowa”(Citation: 125).
+    Historyk K. G. Dendijew stawia zamykanie szkół duchownych w jednym rzędzie z obłożeniem mułłów podatkiem dochodowym, zniesieniem sądów szariackich i przekazywaniem meczetów „na potrzeby gospodarcze”(Citation: 544); kolonizator przekazał też zakat - datki muzułmanów, z których szkoła się utrzymywała - od mułłów swoim komitetom w 1929 roku.
   uk: |-
     Заборонними актами 1925-1929 років російський колонізатор знищував дитячі школи чеченського народу.
     Хьуьжар - початкова школа при мечеті: мулла (священнослужитель) або каді (суддя за ісламським правом) навчав дітей читати Коран, писати арабською і рахувати; дозволу на відкриття не вимагалося, школа жила на гроші батьків і пожертви вірян(Citation: 66).

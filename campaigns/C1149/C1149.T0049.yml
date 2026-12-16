@@ -1,36 +1,34 @@
 type: procedure
 id: C1149.T0049
 campaign:
-  C1149:
-    en: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
-    uk: Знищення аулу біженців Узені-Юрт, вимагання заручників із Гельдигена та захоплення мешканців Самашок під час жнив (1826-1827)
-    ru: Уничтожение аула беженцев Узени-Юрт, вымогание заложников с Гельдигена и захват жителей Самашек на жатве (1826-1827)
+  C1149: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
 created: 2026-07-02
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: nokhchi
+  T0049: Forced Mobilization
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V noci na 10. ledna 1827 generál Laptěv, velitel levého křídla Kavkazské linie, donutil čtyři sta Čečenců z podřízených společenství, aby se zúčastnili nájezdu na vesnici Nochčiů Uzeni-Jurt s bojovým úkolem proti vlastním krajanům.
+    Imperiální historik Potto napsal: oni „přeplavali Argun a měli jít oklikou, aby obyvatelům odřízli ústup k lesu“(Citation: 78).
+    V létě 1827 generál Engelgardt, velitel levého křídla Kavkazské linie, přinutil k účasti na léčce na obyvatele Samašek vedle stovky mozdockých kozáků, jak zaznamenal Potto, „stejný počet mírných Čečenců“(Citation: 78).
+    Podřízenost těchto společenství se udržovala systémem rukojmí, což dokládá stejná Laptěvova praxe vůči Geldigenu.
   en: |-
     On the night of January 10, 1827, General Laptev, commander of the left flank of the Caucasian Line, forced four hundred Chechens of subordinated communities to take part in a raid on the Nokhchi village of Uzeni-Yurt with a combat mission against their compatriots.
     The imperial historian Potto wrote: they "swam across the Argun and were to go by a roundabout road in order to cut off the inhabitants' retreat to the forest"(Citation: 78).
     In the summer of 1827, General Engelhardt, commander of the left flank of the Caucasian Line, compelled to take part in the ambush on the inhabitants of Samashki, alongside a hundred Mozdok Cossacks, as Potto recorded, "as many peaceable Chechens"(Citation: 78).
     The subjugation of these communities was maintained by a system of hostages, as documented by Laptev's same practice with regard to Geldigen.
+  pl: |-
+    W nocy poprzedzającej 10 stycznia 1827 roku generał Łaptiew, dowódca lewego skrzydła Linii Kaukaskiej, zmusił czterystu Czeczenów z podporządkowanych wspólnot do udziału w rajdzie na wieś Nochczi Uzeni-Jurt z zadaniem bojowym przeciw rodakom.
+    Imperialny historyk Potto pisał: oni „przepłynęli Argun i mieli iść okrężną drogą, żeby odciąć mieszkańcom odwrót do lasu”(Citation: 78).
+    Latem 1827 roku generał Engelhardt, dowódca lewego skrzydła Linii Kaukaskiej, zmusił do udziału w zasadzce na mieszkańców Samaszek, obok setki mozdockich Kozaków, jak odnotował Potto, „tyle samo pokojowych Czeczenów”(Citation: 78).
+    Podporządkowanie tych wspólnot utrzymywano systemem zakładników, co dokumentuje taka sama praktyka Łaptiewa wobec Geldigenu.
   uk: |-
     У ніч на 10 січня 1827 року генерал Лаптєв, начальник лівого флангу Кавказької лінії, примусив чотириста Чеченців підкорених громад брати участь у рейді на нохчі-селище Узені-Юрт із бойовим завданням проти співвітчизників.
     Імперський історик Потто писав: вони «перепливли Аргун і мали йти обхідною дорогою, щоб відрізати мешканцям відступ до лісу»(Citation: 78).

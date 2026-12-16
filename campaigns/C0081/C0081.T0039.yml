@@ -1,35 +1,31 @@
 type: procedure
 id: C0081.T0039
 campaign:
-  C0081:
-    en: Annexation and Sovietization of Western Ukraine (1939–1941)
-    uk: Анексія та радянізація Західної України (1939–1941)
-    ru: Аннексия и советизация Западной Украины (1939–1941)
+  C0081: Annexation and Sovietization of Western Ukraine (1939–1941)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0039:
-    en: Collusion with a Third Party Behind the People's Back
-    uk: Змова з третьою стороною за спиною народу
-    ru: Сговор с третьей стороной за спиной народа
-people: ukrainians
+  T0039: Collusion with a Third Party Behind the People's Back
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Rozdělení východní Evropy za zády jejích národů: tajný protokol stanovil, že „V případě územně-politického přeuspořádání oblastí náležejících k polskému státu bude hranice sfér zájmů Německa a SSSR probíhat přibližně po linii řek Narew, Visla a San“(Citation: 166).
+    O půl století později Sjezd lidových poslanců SSSR „uznává tajné protokoly za právně neudržitelné a neplatné od okamžiku jejich podpisu“(Citation: 172).
+    Invaze byla kryta Molotovovou nótou polskému velvyslanci Grzybowskému (17. září 1939): „Polský stát a jeho vláda fakticky přestaly existovat“(Citation: 165).
   en: |-
     The partition of Eastern Europe behind the backs of its peoples: the secret protocol established that "in the event of a territorial-political rearrangement of the areas belonging to the Polish state, the boundary of the spheres of interest of Germany and the USSR shall run approximately along the line of the rivers Narew, Vistula, and San"(Citation: 166).
     Half a century later the Congress of People's Deputies of the USSR "recognizes the secret protocols as legally untenable and invalid from the moment of their signing"(Citation: 172).
     The invasion was covered by Molotov's note to the Polish ambassador Grzybowski (17 September 1939): "the Polish state and its government have in fact ceased to exist"(Citation: 165).
+  pl: |-
+    Podział Europy Wschodniej za plecami jej narodów: tajny protokół ustalił, że „W razie terytorialno-politycznego przekształcenia obszarów wchodzących w skład Państwa Polskiego granica stref interesów Niemiec i ZSRR będzie przebiegać w przybliżeniu wzdłuż linii rzek Narwi, Wisły i Sanu”(Citation: 166).
+    Pół wieku później Zjazd Deputowanych Ludowych ZSRR „uznaje tajne protokoły za prawnie bezpodstawne i nieważne od chwili ich podpisania”(Citation: 172).
+    Inwazję osłaniała nota Mołotowa do polskiego ambasadora Grzybowskiego (17 września 1939): „Państwo polskie i jego rząd faktycznie przestały istnieć”(Citation: 165).
   uk: |-
     Поділ Східної Європи за спиною її народів: секретний протокол установив, що «У разі територіально-політичної перебудови областей, що входять до складу Польської держави, кордон сфер інтересів Німеччини і СРСР проходитиме приблизно по лінії річок Нарев, Вісла і Сян»(Citation: 166).
     Пів століття по тому З'їзд народних депутатів СРСР «визнає секретні протоколи юридично неспроможними і недійсними з моменту їх підписання»(Citation: 172).

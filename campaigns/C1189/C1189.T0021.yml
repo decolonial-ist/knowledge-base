@@ -1,31 +1,27 @@
 type: procedure
 id: C1189.T0021
 campaign:
-  C1189:
-    en: 'First World War in Chechnya: removal of the "unreliable element" into the "Savage Division", extraordinary security and mobilization of strikers (1914-1917)'
-    uk: 'Перша світова війна в Чечні: вивіз «ненадійного елементу» в «Дику дивізію», надзвичайна охорона і мобілізація страйкарів (1914-1917)'
-    ru: 'Первая мировая война в Чечне: вывоз «ненадежного элемента» в «Дикую дивизию», чрезвычайная охрана и мобилизация бастующих (1914-1917)'
+  C1189: 'First World War in Chechnya: removal of the "unreliable element" into the "Savage Division", extraordinary security and mobilization of strikers (1914-1917)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium s počátkem světové války v roce 1914 odvezlo z Čečenska na frontu ty, které považovalo za nebezpečné.
+    Čečenský spisovatel Ch. D. Ošajev, rodák z osady Vozdviženskaja a svědek událostí, napsal: „Stejně jako po roce 1905 se místodržitelství na Kavkaze za války rozhodlo vyvést z Čečenska všechen nespolehlivý živel, který neměl pro své ruce uplatnění a který mohl carské správě způsobit mnoho starostí ‚v těžké životní chvíli‘. Ti, kdo se skrývali před úřady a projevili přání jít do války, dostávali amnestii“(Citation: 368).
+    K tomu impérium v roce 1914 vytvořilo Kavkazskou jízdní divizi, přezdívanou „Divoká“, - šest národních pluků z horalů po čtyřech jízdních setninách: Čečenský, Dagestánský, Ingušský, Kabardský, Tatarský a Čerkeský(Citation: 125).
+    Stejný cíl později pojmenoval generál Děnikin, který v občanské válce stanul v čele Dobrovolnické armády, jež v roce 1919 obsadila Čečensko (kampaň C1174): „Div ne jediným důvodem tohoto formování byla snaha odstranit z území Kavkazu nejneklidnější živly“(Citation: 125).
+    Ty, kdo zůstali, drželo impérium pod posílenými posádkami - Ch. D. Ošajev napsal: „Za války byly posádky opevnění Vedeno, Šatoj a Vozdviženskaja zvětšeny, stovky povozů s potravinami, zbraněmi a výstrojí zaplnily sklady těchto opevnění hned v prvních dnech války“(Citation: 368).
+    V srpnu 1916 vojáci Osetského pěšího divizionu, kteří procházeli výcvikem v pevnosti Vozdviženskaja, odmítli plnit rozkazy a oddalovali odjezd na frontu; vojenské velení přesunulo z Grozného pěší prapor a ten 26. srpna vystoupení rozstřílel - historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „zahynulo 16 a zraněno bylo přes 30 vojáků divizionu“; část uprchlých se ukryla v čečenských aulech a domech(Citation: 125)(Citation: 127).
+    Za podněcování zatkla imperiální správa dva obyvatele Starých Atagů - Murdu Chamidova a Džabraila Tolgajeva; titíž historici píší: „Oba byli odsouzeni k trestu smrti a unikli mu jen díky únorové revoluci roku 1917“(Citation: 125).
   en: |-
     With the start of the world war in 1914 the Russian Empire carried off to the front from Chechnya those it considered dangerous.
     The Chechen writer Kh.
@@ -38,6 +34,14 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "16 were killed and over 30 soldiers of the divizion wounded"; some of those who fled took shelter in Chechen auls and homes(Citation: 125)(Citation: 127).
     For instigation the imperial administration arrested two residents of Starye Atagi - Murda Khamidov and Dzhabrail Tolgaev; the same historians write: "Both were sentenced to death and escaped it only thanks to the February Revolution of 1917"(Citation: 125).
+  pl: |-
+    Wraz z wybuchem wojny światowej w 1914 roku Imperium Rosyjskie wywiozło z Czeczenii na front tych, których uważało za niebezpiecznych.
+    Czeczeński pisarz Ch. D. Oszajew, urodzony w słobodzie Wozdwiżenskiej i świadek wydarzeń, pisał: „Tak jak po 1905 roku, namiestnictwo na Kaukazie postanowiło w czasie wojny wywieźć z Czeczenii cały niepewny element, który nie miał zajęcia dla swoich rąk i mógł przysporzyć carskiej administracji wielu kłopotów «w trudnej chwili życia». Ukrywający się przed władzą, którzy wyrazili chęć pójścia na wojnę, byli amnestionowani”(Citation: 368).
+    W tym celu imperium utworzyło w 1914 roku Kaukaską Dywizję Konną, przezwaną „Dziką”, - sześć narodowych pułków złożonych z górali, po cztery konne sotnie każdy: Czeczeński, Dagestański, Inguski, Kabardyński, Tatarski i Czerkieski(Citation: 125).
+    Ten sam cel wskazał później generał Denikin, który w czasie wojny domowej stanął na czele Armii Ochotniczej, a ta w 1919 roku zajęła Czeczenię (kampania C1174): „Bodaj jedyną przyczyną utworzenia tej formacji było dążenie do usunięcia z terytorium Kaukazu najbardziej niespokojnych elementów”(Citation: 125).
+    Tych, którzy zostali, imperium trzymało pod wzmocnionymi garnizonami - Ch. D. Oszajew pisał: „W czasie wojny garnizony umocnień Wedeno, Szatoj, Wozdwiżenskiej zostały powiększone, setki wozów żywności, broni i amunicji już w pierwszych dniach wojny przepełniły składy tych umocnień”(Citation: 368).
+    W sierpniu 1916 roku żołnierze Osetyjskiego Dywizjonu Pieszego, którzy szkolili się w twierdzy Wozdwiżenskiej, odmówili wykonywania rozkazów i odwlekali wyjazd na front; dowództwo wojskowe przerzuciło z Groznego batalion piechoty, a ten 26 sierpnia rozstrzelał protest - historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „zginęło 16, a ponad 30 żołnierzy dywizjonu zostało rannych”; część zbiegłych ukryła się w czeczeńskich aułach i domach(Citation: 125)(Citation: 127).
+    Za podżeganie imperialna administracja aresztowała dwóch mieszkańców Starych Atagów - Murdę Chamidowa i Dżabraiła Tołgajewa; ci sami historycy piszą: „Obaj zostali skazani na karę śmierci i uniknęli jej tylko dzięki rewolucji lutowej 1917 r.”(Citation: 125).
   uk: |-
     Російська імперія з початком світової війни в 1914 році вивезла з Чечні на фронт тих, кого вважала небезпечними.
     Чеченський письменник Х. Д. Ошаєв, уродженець слободи Воздвиженської і свідок подій, писав: «Як і після 1905 року, намісництво на Кавказі, під час війни, вирішило вивести з Чечні весь ненадійний елемент, що не мав застосування своїм рукам і міг завдати царській адміністрації багато клопоту «у хвилину життя скрутну». Ті, хто переховувався від влади і виявив бажання йти на війну, амністувалися»(Citation: 368).

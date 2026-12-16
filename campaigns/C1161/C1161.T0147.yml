@@ -1,35 +1,31 @@
 type: procedure
 id: C1161.T0147
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V únoru a březnu 1837 Fezeho vojska vyhlazovala auly těch, kdo se vyhýbali, a odebírala čečenským společenstvím přísahy impériu jednu za druhou - Rozenova hlášení ministru války Černyšovovi je počítají podle dat: 6. února Šali („složili přísahu poslušnosti naší vládě a dali jako její zástavu amanáty“), 8. února Germenčuk („obnovena přísaha poddanství“), 15. února Geldigen („složili přísahu věrného poddanství a vydali amanáty vybrané z nejlepších rodin“), 21. února šest aulů na Mičiku, 25. února auly podél Jaman-su od Balan-su po Biletli a na Aksaji(Citation: 105).
+    Do 24. února podle hlášení z 11. března Feze „přivedl k poslušnosti Čečence žijící podél řeky Mičik“; koncem března u tábora u Ustar-chanu vojska odebrala přísahu staršinům Gojtinského lesa a Martanské soutěsky - ti „složili přísahu věrného poddanství J. V. (Jeho Veličenstvu císaři) a dali amanáty jako záruku své poslušnosti“(Citation: 105).
+    Přísaha před vojsky, která právě vyhladila sousední auly, stvrzovala podrobení jako právní skutečnost (amanát - člověk, kterého impérium bralo obci jako záruku podrobení).
   en: |-
     In February-March 1837, Feze's troops, annihilating the auls of those who evaded, took oaths to the empire from the Chechen communities one after another - Rozen's reports to Minister of War Chernyshev count them by date: on 6 February Shali ("brought an oath of submission to our government and presented amanats as its pledge"), on 8 February Germenchuk ("the oath of subjecthood was renewed"), on 15 February Geldigen ("brought an oath of allegiance and handed over amanats chosen from the best families"), on 21 February six auls of the Michik, on 25 February the auls along the Yaman-su from Balan-su to Biletli and on the Aksai(Citation: 105).
     By 24 February, according to the report of 11 March, Feze "brought to submission the Chechens dwelling along the Michik river"; at the end of March, at the camp at Ustar-khan, the troops took an oath from the elders of the Goyta forest and the Martan gorge - they "brought an oath of allegiance to the Sovereign Emperor and presented amanats as security for their submission"(Citation: 105).
     An oath taken under the guns of troops that had just annihilated the neighboring auls fixed subordination as a legal fact (amanat - a person whom the empire took from a community as a guarantee of subordination).
+  pl: |-
+    W lutym i marcu 1837 roku wojska Fezego, unicestwiając auły tych, którzy się uchylali, brały od czeczeńskich społeczności przysięgi składane imperium, jedną po drugiej - raporty Rozena dla ministra wojny Czernyszowa wyliczają je według dat: 6 lutego Szali („złożyli przysięgę na uległość naszemu rządowi i dali amanatów jako jej zastaw”), 8 lutego Germenczuk („odnowiono przysięgę na poddaństwo”), 15 lutego Geldigen („złożyli przysięgę na wierne poddaństwo i wydali amanatów wybranych z najlepszych rodzin”), 21 lutego sześć aułów nad Miczikiem, 25 lutego auły nad Jaman-su od Bałan-su do Biletli i nad Aksajem(Citation: 105).
+    Do 24 lutego, według raportu z 11 marca, Feze „przywiódł do uległości Czeczenów mieszkających nad rz. Miczik”; pod koniec marca przy obozie pod Ustar-chanem wojska wzięły przysięgę od starszyzny lasu gojtyńskiego i wąwozu martańskiego - ci „złożyli przysięgę na wierne poddaństwo N. C. (Najjaśniejszemu Cesarzowi) i dali amanatów jako zabezpieczenie swojej uległości”(Citation: 105).
+    Przysięga pod lufami wojsk, które dopiero co unicestwiły sąsiednie auły, utrwalała podporządkowanie jako fakt prawny (amanat - człowiek, którego imperium zabierało wspólnocie jako gwarancję podporządkowania).
   uk: |-
     У лютому-березні 1837 року війська Фезе, винищуючи аули тих, хто ухилявся, брали з чеченських громад присяги імперії одну за одною - рапорти Розена військовому міністру Чернишову рахують їх за датами: 6 лютого Шалі («принесли присягу на покірність нашому уряду і представили в заставу оної аманатів»), 8 лютого Герменчук («поновлена присяга на підданство»), 15 лютого Гельдіген («принесли присягу на вірнопідданство і видали за вибором з кращих сімейств аманатів»), 21 лютого шість аулів Мічика, 25 лютого аули по Яман-су від Балан-су до Білетлі і на Аксаї(Citation: 105).
     До 24 лютого, за рапортом від 11 березня, Фезе «привів до покірності чеченців, що мешкають по р. Мічику»; наприкінці березня біля табору при Устар-хані війська взяли присягу зі старшин Гойтинського лісу і Мартанського міжгір'я - ті «принесли присягу на вірнопідданство Г. І. (Государю Імператору) і представили аманатів у забезпечення своєї покірності»(Citation: 105).

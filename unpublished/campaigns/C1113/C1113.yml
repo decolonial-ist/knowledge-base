@@ -3,14 +3,11 @@ id: C1113
 created: 2026-06-12
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1604-01-01
 last_seen: 1605-01-01
 contributors: []
-name:
-  en: '[UNCONFIRMED — awaiting primary source] Military intervention and the rout of Buturlin''s forces (1604–1605) [UNCONFIRMED — awaiting primary source]'
-  uk: '[НЕ ПІДТВЕРДЖЕНО — очікує першоджерела] Воєнна інтервенція та розгром військ Бутурліна (1604–1605) [НЕ ПІДТВЕРДЖЕНО — очікує першоджерела]'
-  ru: '[НЕ ПОДТВЕРЖДЕНО — ждёт первоисточника] Военная интервенция и разгром войск Бутурлина (1604–1605) [НЕ ПОДТВЕРЖДЕНО — ждёт первоисточника]'
+name: '[UNCONFIRMED — awaiting primary source] Military intervention and the rout of Buturlin''s forces (1604–1605) [UNCONFIRMED — awaiting primary source]'
 description:
   en: |-
     The occupation administration of the Tsardom of Muscovy undertook a large-scale armed invasion of the lands of the Nokhchi.

@@ -3,19 +3,24 @@ id: C0005
 created: 2026-04-24
 modified: 2026-09-05
 version: '1.4'
-people: ukrainians
+people: Ukrainians
 first_seen: 1667-01-01
 last_seen: 1667-01-01
 contributors: []
-name:
-  en: Truce of Andrusovo (1667)
-  uk: Андрусівське перемир'я (1667)
-  ru: Андрусовское перемирие (1667)
+name: Truce of Andrusovo (1667)
 description:
+  cs: |-
+    Dohoda Ruského carství a Republiky obou národů o rozdělení Hetmanátu podél Dněpru bez účasti Ukrajinců: „Ruský stát dosáhl značných územních zisků… Avšak pravobřežní Ukrajina, Polock, Vitebsk a další běloruská města, kde byly ruské posádky, zůstávaly Republice obou národů“(Citation: 187).
+    Právní stvrzení rozkolu Ukrajiny a přeměna Záporoží v nárazníkové pásmo: „podle smlouvy z roku 1667 bylo pod společnou správou Moskvy a Varšavy“(Citation: 4).
+    Hruševskyj zaznamenává reakci na rozdělení: „na moskevskou vládu se snášely velké výčitky, že při uzavírání příměří roku 1667 souhlasila s postoupením pravobřežní Ukrajiny Polsku: rozdělila se o Ukrajinu s Polskem a nedodržela, co slíbila, když brala Ukrajinu pod carskou ruku“(Citation: 250).
   en: |-
     An agreement on the partition of the Hetmanate along the Dnipro between the Tsardom of Muscovy and the Polish-Lithuanian Commonwealth without Ukrainian participation: "The Russian state received significant territorial acquisitions… However, Right-Bank Ukraine, Polotsk, Vitebsk, and other Belarusian cities with Russian garrisons remained with the Commonwealth"(Citation: 187).
     The legal entrenchment of Ukraine's split and the transformation of Zaporizhzhia into a buffer zone: "under the treaty of 1667 it was under the joint rule of Moscow and Warsaw"(Citation: 4).
     Hrushevsky records the reaction to the partition: "there was great resentment against the Muscovite government for agreeing to cede Right-Bank Ukraine to Poland in the armistice of 1667: it divided Ukraine with Poland and did not keep what it had promised when taking Ukraine under the tsar's hand"(Citation: 250).
+  pl: |-
+    Układ o podziale Hetmańszczyzny wzdłuż Dniepru między Carstwem Rosyjskim a Rzecząpospolitą bez udziału Ukraińców: „Państwo rosyjskie uzyskało znaczne nabytki terytorialne… Jednak Ukraina Prawobrzeżna, Połock, Witebsk i inne białoruskie miasta, w których stały rosyjskie garnizony, pozostawały przy Rzeczypospolitej”(Citation: 187).
+    Prawne utrwalenie rozbicia Ukrainy i zamiana Zaporoża w strefę buforową: „na mocy układu z 1667 roku było pod wspólnymi rządami Moskwy i Warszawy”(Citation: 4).
+    Hruszewski odnotowuje reakcję na podział: „były wielkie pretensje do rządu moskiewskiego, że zgodził się odstąpić Polsce prawobrzeżną Ukrainę, zawierając rozejm 1667 roku: podzielił się Ukrainą z Polską, nie dotrzymał tego, co obiecał, kiedy brał Ukrainę pod carską rękę”(Citation: 250).
   uk: |-
     Угода про поділ Гетьманщини по Дніпру між Московським царством і Річчю Посполитою без участі українців: «Російська держава отримала значні територіальні надбання… Однак Правобережна Україна, Полоцьк, Вітебськ та інші білоруські міста, де були російські гарнізони, зберігалися за Річчю Посполитою»(Citation: 187).
     Юридичне закріплення розколу України та перетворення Запорожжя на буферну зону: «за договором 1667 року було у спільному правлінні Москви і Варшави»(Citation: 4).

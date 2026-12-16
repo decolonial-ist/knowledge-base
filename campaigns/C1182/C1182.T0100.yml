@@ -1,31 +1,31 @@
 type: procedure
 id: C1182.T0100
 campaign:
-  C1182:
-    en: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
-    uk: '«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)'
-    ru: '«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)'
+  C1182: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
 created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 technique:
-  T0100:
-    en: Seizure of Religious Institutions
-    uk: Захоплення релігійних інститутів
-    ru: Захват религиозных институтов
-people: nokhchi
+  T0100: Seizure of Religious Institutions
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Po návratu Čečenců z vyhnanství kolonizátor nedovolil otevřít ani jednu mešitu a prostřednictvím svých úředníků rozhodoval, kdo a kde se smí modlit.
+    Úředník pro dohled nad náboženstvím Muzarov psal ve zprávě 25. srpna 1983: „V Čečensko-Ingušsku v předříjnovém období [před rokem 1917] neomezeně vládla muslimská ideologie. Bylo zde 2675 mešit, 60 tis. múridů [členů náboženských bratrstev], 38 šejchů [náboženských učitelů, hlav bratrstev], 2850 mulláhů [islámských duchovních] a 140 duchovních škol. Po obnovení autonomie republiky v roce 1957 to dopadlo tak, že na území Čečensko-ingušské ASSR nebyla ani jedna mešita“(Citation: 643).
+    Mešity nezmizely samy od sebe.
+    Kolonizátor většinu z nich zavřel už před válkou: historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že náboženské školy se „po zavření většiny mešit… přestěhovaly do domů mulláhů a znalců islámu“(Citation: 125).
+    Historik Dalchan Chožajev píše, že v letech vyhnanství „byly vyhazovány do povětří… středověké krypty a předrevoluční mešity, hrobky a svatyně“(Citation: 553); historici Achmadov a Chasmagomadov dodávají, že v Grozném byla „zničena městská mešita“(Citation: 125).
+    Budovy, které zůstaly stát, kolonizátor zabral pro kluby a sklady.
+    21. ledna 1967 podalo 277 věřících z Nazraňského okresu žádost o otevření mešity ve vesnici Barsuki; úředník pro dohled nad náboženstvím Asaulka oznámil do Moskvy, že okresní správa rozhodnutím z 10. června 1967 odmítla „žádost projednat s odůvodněním, že, jak zjistila kontrola, ‚mnohé podpisy pod žádostí nepořídily osoby uvedené v žádosti, ale jsou padělané, příjmení některých osob jsou smyšlená‘“(Citation: 646).
+    11. listopadu 1969 vláda regionu, podřízená Moskvě, usnesením „O opatřeních k posílení kontroly nad dodržováním zákonů o náboženských kultech“ zapsala, že v okresech „služebníci kultu v řadě případů svévolně stavějí a otevírají modlitebny, pořádají kolektivní obřady na veřejných místech, organizují poutě věřících k takzvaným ‚svatým místům‘“, a „účinná opatření zaměřená na postupné ukončení jejich činnosti se nepřijímají“(Citation: 640).
+    18. května 1977 úředník pro dohled nad náboženstvím Bobov hlásil šéfovi této vlády Kerimovovi: „v republice nejsou žádná muslimská náboženská sdružení ani služebníci kultu registrovaní u orgánů moci, zároveň v rozporu se zákonem neoficiálně působí 263 muslimských náboženských společností a skupin“(Citation: 644).
+    19. srpna 1980 Bobov oznámil do Moskvy: v republice „je 62 budov bývalých mešit… 17 pro kluby a školy, 25 jako skladové prostory, 8 jako tovární dílny, pošty, obchody, 2 jsou předány do užívání věřícím“(Citation: 645).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že okupační úřady regionu „přímo zakazovaly otevírat v čečenských a ingušských vesnicích mešity, ale ani nedovolovaly početným múridským [náboženským] obcím otevřeně konat náboženské obřady“(Citation: 125).
   en: |-
     After the return of the Chechens from exile the coloniser did not allow a single mosque to be opened and, through its officials, decided who could pray and where.
     Muzarov, an official supervising religion, wrote in a report of 25 August 1983: "In Chechen-Ingushetia in the pre-October period [before 1917] Muslim ideology reigned supreme. There were 2,675 mosques, 60 thousand murids [members of religious brotherhoods], 38 sheikhs [religious mentors, heads of brotherhoods], 2,850 mullahs [Islamic clergymen] and 140 religious schools. After the restoration of the republic's autonomy in 1957 it so happened that on the territory of the Chechen-Ingush ASSR there was not a single mosque"(Citation: 643).
@@ -42,6 +42,18 @@ description:
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that the region's occupation authorities "directly forbade the opening of mosques in Chechen and Ingush villages, and did not allow the numerous murid [religious] communities to perform religious rites openly either"(Citation: 125).
+  pl: |-
+    Po powrocie Czeczenów z zesłania kolonizator nie pozwolił otworzyć ani jednego meczetu i przez swoich urzędników decydował, kto i gdzie może się modlić.
+    Urzędnik nadzorujący religię Muzarow pisał w sprawozdaniu 25 sierpnia 1983 roku: „W Czeczeno-Inguszetii w okresie przedpaździernikowym [przed 1917 rokiem] niepodzielnie panowała ideologia muzułmańska. Było tu 2675 meczetów, 60 tys. murydów [członków bractw religijnych], 38 szejków [nauczycieli religijnych, przywódców bractw], 2850 mułłów [duchownych islamskich] i 140 szkół duchownych. Po przywróceniu autonomii republiki w 1957 r. tak się złożyło, że na terytorium Czeczeńsko-Inguskiej ASRR nie było ani jednego meczetu”(Citation: 643).
+    Meczety nie zniknęły same.
+    Kolonizator zamknął większość z nich jeszcze przed wojną: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że szkoły religijne „po zamknięciu większości meczetów… przeniosły się do domów mułłów i znawców islamu”(Citation: 125).
+    Historyk Dalchan Chożajew pisze, że w latach zesłania „wysadzano… średniowieczne krypty grobowe i przedrewolucyjne meczety, grobowce i sanktuaria”(Citation: 553); historycy Achmadow i Chasmagomadow dodają, że w Groznym „zniszczono meczet miejski”(Citation: 125).
+    Ocalałe budynki kolonizator zajął na kluby i magazyny.
+    21 stycznia 1967 roku 277 wiernych z rejonu nazrańskiego złożyło wniosek o otwarcie meczetu we wsi Barsuki; urzędnik nadzorujący religię Asaułka poinformował Moskwę, że administracja rejonowa decyzją z 10 czerwca 1967 roku odmówiła „rozpatrzenia wniosku z tego powodu, że, jak ustaliła kontrola, «wiele podpisów pod wnioskiem złożyły nie osoby wskazane we wniosku, lecz je podrobiono, nazwiska niektórych osób są zmyślone»”(Citation: 646).
+    11 listopada 1969 roku rząd regionu, podporządkowany Moskwie, w uchwale „O środkach wzmocnienia kontroli nad przestrzeganiem ustawodawstwa o kultach religijnych” zapisał, że w rejonach „słudzy kultu w wielu przypadkach samowolnie budują i otwierają domy modlitwy, urządzają zbiorowe obrzędy w miejscach publicznych, organizują pielgrzymki wiernych do tak zwanych «miejsc świętych»”, a „skutecznych środków, które miałyby stopniowo położyć kres ich działalności, się nie podejmuje”(Citation: 640).
+    18 maja 1977 roku urzędnik nadzorujący religię Bobow meldował szefowi tego rządu Kierimowowi: „w republice nie ma zarejestrowanych w organach władzy muzułmańskich zrzeszeń religijnych ani sług kultu, a jednocześnie, wbrew prawu, nieoficjalnie działają 263 muzułmańskie stowarzyszenia i grupy religijne”(Citation: 644).
+    19 sierpnia 1980 roku Bobow poinformował Moskwę: w republice „są 62 budynki dawnych meczetów… 17 jako kluby i szkoły, 25 jako pomieszczenia magazynowe, 8 jako hale fabryczne, urzędy pocztowe, sklepy, 2 przekazano do użytku wiernych”(Citation: 645).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że okupacyjne władze regionu „wprost zakazywały otwierania meczetów w czeczeńskich i inguskich wsiach, ale też nie pozwalały licznym wspólnotom murydzkim [religijnym] otwarcie odprawiać obrzędów religijnych”(Citation: 125).
   uk: |-
     Після повернення чеченців із заслання колонізатор не дозволив відкрити жодної мечеті і через своїх чиновників вирішував, кому і де молитися.
     Чиновник з нагляду за релігією Музаров писав у звіті 25 серпня 1983 року: «У Чечено-Інгушетії в дожовтневий період [до 1917 року] неподільно панувала мусульманська ідеологія. Тут налічувалося 2675 мечетей, 60 тис. мюридів [членів релігійних братств], 38 шейхів [релігійних наставників, глав братств], 2850 мулл [ісламських священнослужителів] і 140 духовних шкіл. Після відновлення автономії республіки в 1957 р. склалося так, що на території Чечено-Інгуської АРСР не було жодної мечеті»(Citation: 643).

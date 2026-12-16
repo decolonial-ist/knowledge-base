@@ -1,31 +1,21 @@
 type: procedure
 id: C0007.T0008
 campaign:
-  C0007:
-    en: Kolomak Articles (1687)
-    uk: Коломацькі статті (1687)
-    ru: Коломакские статьи (1687)
+  C0007: Kolomak Articles (1687)
 created: 2026-04-25
 modified: 2026-04-25
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: ukrainians
+  T0008: Deprivation of Agency
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: '„V tomto ustanovení článků byla poprvé otevřeně vyhlášena snaha carské vlády proměnit Ukrajinu v oblast začleněnou do Ruského státu s běžnými právy“(Citation: 3).'
   en: '"In this provision of the articles, the tsarist government''s aspiration to turn Ukraine into a region incorporated into the Russian state on ordinary terms was openly declared for the first time"(Citation: 3).'
+  pl: '„W tym postanowieniu artykułów po raz pierwszy jawnie ogłaszano dążenie rządu carskiego do zamiany Ukrainy w prowincję, która na zwykłych prawach wchodzi w skład państwa rosyjskiego”(Citation: 3).'
   uk: '«У цьому положенні статей уперше явно проголошувалося прагнення царського уряду перетворити Україну на область, що входить до складу Російської держави на звичайних правах»(Citation: 3).'
   ru: '«В этом положении статей впервые явно объявлялось стремление царского правительства превратить Украину в область на обычных правах входящую в состав Российского государства»(Citation: 3).'

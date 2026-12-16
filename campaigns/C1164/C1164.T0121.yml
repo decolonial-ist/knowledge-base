@@ -1,31 +1,26 @@
 type: procedure
 id: C1164.T0121
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0121:
-    en: Artificial Famine
-    uk: Штучний голод
-    ru: Искусственный голод
-people: nokhchi
+  T0121: Artificial Famine
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na jaře 1840 impérium zavedlo v Čečensku obilnou blokádu v době, kdy tam byl hlad už zdokumentován.
+    14. března 1840 generál Pirjatinskij, velitel středu Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), hlásil: „v celém Čečensku není vůbec žádné obilí, lid trpí hladem velikou nouzi“(Citation: 126).
+    O tři týdny později, 8. dubna 1840, generál Grabbe, velitel vojsk Kavkazské linie, pokynem generálu Galafejevovi schválil zákaz, který Galafejev zavedl: „Vaše nařízení o zákazu prodeje obilí plně schvaluji a dovoluji vám rozšířit tento zákaz na všechny ty části svěřeného kraje, kde to uznáte za potřebné“(Citation: 126).
+    V létě vojska ničila úrodu přímo na polích: deník vojenských operací oddílu generála Galafejeva (6.-17. července 1840) jmenuje cíl přímo - „potrestání vzbouřených vesnic jejich vyhlazením a zničením prostředků k obživě, neboť nyní lze předvídat jistý nedostatek potravin u obyvatel“(Citation: 135).
+    Na podzim ničili zásoby těsně před zimou: imperiální přehled z 27. října 1840 zaznamenává - vojska táhla a „cestou zničila velmi značné množství zásob potravin a sena“(Citation: 126).
+    Kalkulaci přiznal generál Golovin, velitel Samostatného kavkazského sboru (hlava imperiálních vojsk a správy na Kavkaze), v memorandu z 26. dubna 1841: „Marně jsme čekali, že po loňské výpravě, při níž byly zničeny zásoby potravin horalů, jejich vesnice a různý majetek, otřesou hlad, mráz a krajní bída krutou mocí buřiče“ („buřič“ - imperiální nálepka pro Šamila, vůdce odporu horalů)(Citation: 129).
   en: |-
     In spring 1840 the empire imposed a grain blockade on Chechnya amid famine that was already documented.
     On 14 March 1840 general Piryatinsky, commander of the centre of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), reported: "throughout Chechnya there is no grain at all, the people suffer great extremity from famine"(Citation: 126).
@@ -33,6 +28,13 @@ description:
     In summer the troops destroyed the harvest where it stood: the journal of military operations of general Galafeyev's detachment (6-17 July 1840) names the goal outright - "the punishment of the mutinous villages by annihilating them and destroying their means of existence, for now a certain shortage in the inhabitants' food supply can be foreseen"(Citation: 135).
     In autumn the stores were annihilated just before winter: the imperial survey of 27 October 1840 records that the troops marched, "having annihilated on their way a very considerable quantity of stores of food and hay"(Citation: 126).
     General Golovin, commander of the Separate Caucasus Corps (head of the empire's troops and administration in the Caucasus), admitted the calculation in a memorandum of 26 April 1841: "In vain did we expect that after the annihilation, in last year's expedition, of the highlanders' food stores, their villages and various property, famine, cold and extreme destitution would shake the fierce power of the instigator" ("instigator" - the empire's label for Shamil, leader of the highlanders' resistance)(Citation: 129).
+  pl: |-
+    Wiosną 1840 roku imperium wprowadziło w Czeczenii blokadę zbożową, gdy głód był już udokumentowany.
+    14 marca 1840 roku generał Piriatinski, dowódca centrum Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), donosił: „w całej Czeczenii zupełnie nie ma zboża, lud cierpi z głodu wielką nędzę”(Citation: 126).
+    Trzy tygodnie później, 8 kwietnia 1840 roku, generał Grabbe, dowódca wojsk Linii Kaukaskiej, poleceniem dla generała Gałafiejewa usankcjonował zakaz, który tamten wprowadził: „Pańskie zarządzenie o zakazie sprzedaży zboża w pełni aprobuję i pozwalam Panu rozszerzyć ten zakaz na wszystkie te części powierzonego kraju, gdzie uzna Pan to za potrzebne”(Citation: 126).
+    Latem wojska niszczyły plony na pniu: dziennik działań wojennych oddziału generała Gałafiejewa (6-17 lipca 1840 roku) nazywa cel wprost - „ukaranie zbuntowanych wsi przez ich zagładę i zniszczenie środków do życia, gdyż teraz można przewidzieć pewny niedostatek żywności u mieszkańców”(Citation: 135).
+    Jesienią zapasy niszczono tuż przed zimą: imperialny przegląd z 27 października 1840 roku odnotowuje - wojska szły, „zniszczywszy po drodze bardzo znaczną ilość zapasów żywności i siana”(Citation: 126).
+    Do tej kalkulacji przyznał się generał Gołowin, dowódca Samodzielnego Korpusu Kaukaskiego (zwierzchnik imperialnych wojsk i administracji na Kaukazie), w notatce z 26 kwietnia 1841 roku: „Na próżno oczekiwaliśmy, że po zniszczeniu podczas zeszłorocznej ekspedycji zapasów żywności górali, ich wsi i różnego dobytku głód, mróz i skrajna nędza zachwieją okrutną władzą wichrzyciela” („wichrzyciel” - imperialna etykieta Szamila, przywódcy oporu górali)(Citation: 129).
   uk: |-
     Навесні 1840 року імперія запровадила в Чечні хлібну блокаду при вже задокументованому голоді.
     14 березня 1840 року генерал Пірятинський, начальник центру Кавказької лінії (ланцюга імперських укріплень на землі нохчі), доносив: «по всій Чечні немає зовсім хліба, народ терпить велику від голоду скруту»(Citation: 126).

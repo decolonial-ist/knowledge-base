@@ -1,36 +1,30 @@
 type: procedure
 id: C1110.T0041
 campaign:
-  C1110:
-    en: Founding and Fortification of the Terek Town (1588–1623)
-    uk: Закладення та зміцнення Терського міста (1588–1623)
-    ru: Закладка и укрепление Терского города (1588–1623)
+  C1110: Founding and Fortification of the Terek Town (1588–1623)
 created: 2026-06-12
 modified: 2026-06-12
 version: '1.0'
 technique:
-  T0041:
-    en: Implantation of Officials and Military Personnel
-    uk: Підселення чиновників і військових
-    ru: Подселение чиновников и военных
-people: nokhchi
+  T0041: Implantation of Officials and Military Personnel
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na území se usazoval stálý vojenský kontingent vydržovaný státem: historička I. Ch. Tchamokova cituje carský ukaz, podle něhož „v roce 1623 byl ‚na prosbu těrských a grebenských kozáků‘ poslán na Těrek carský ukaz o vyplacení platu 30 atamanům a 470 řadovým kozákům“(Citation: 85).
+    K udržení pozic se také posílaly nové síly: historička I. Ch. Tchamokova uvádí, že „v roce 1589, brzy poté, co bylo město postaveno, tam měli z Astrachaně poslat 800 střelců a kozáků, ale astrachaňský vojevoda poslal jen 600 lidí“(Citation: 85).
   en: |-
     A permanent military contingent maintained at state expense was stationed in the territory: historian I. Kh.
     Tkhamokova quotes a tsar's decree according to which «in 1623, «upon the petition of the Terek and Greben Cossacks», a tsar's decree was sent to the Terek ordering the payment of salaries to 30 atamans and 470 rank-and-file Cossacks»(Citation: 85).
     New personnel were also sent in to hold the positions: historian I. Kh.
     Tkhamokova notes that «in 1589, soon after the town was built, 800 streltsy and Cossacks were to be sent there from Astrakhan, but the Astrakhan voivode sent only 600 men»(Citation: 85).
+  pl: |-
+    Na terytorium osadzano stały kontyngent wojskowy na utrzymaniu państwa: historyczka I. Ch. Tchamokowa cytuje ukaz carski, zgodnie z którym „w 1623 roku «na prośbę Kozaków terskich i grebieńskich» nad Terek wysłano ukaz carski o wypłacie żołdu 30 atamanom i 470 szeregowym Kozakom”(Citation: 85).
+    Żeby utrzymać pozycje, przysyłano też nowych ludzi: historyczka I. Ch. Tchamokowa odnotowuje, że „w 1589 roku, wkrótce po zbudowaniu grodu, miano tam przysłać z Astrachania 800 strzelców i Kozaków, ale wojewoda astrachański przysłał tylko 600 ludzi”(Citation: 85).
   uk: |-
     На території закріплювався постійний військовий контингент на державному утриманні: історик І. Х. Тхамокова цитує царський указ, згідно з яким «у 1623 р. «за чолобитною терських і гребінських козаків» на Терек було надіслано царський указ про видачу жалування 30 отаманам і 470 рядовим козакам»(Citation: 85).
     Для утримання позицій також надсилали нові кадри: історик І. Х. Тхамокова зазначає, що «у 1589 р., невдовзі після того, як місто було збудоване, туди мали прислати з Астрахані 800 стрільців і козаків, але астраханський воєвода прислав лише 600 осіб»(Citation: 85).

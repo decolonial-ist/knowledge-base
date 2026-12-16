@@ -3,18 +3,21 @@ id: C0084
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1944-01-01
 last_seen: 1951-12-31
 contributors: []
-name:
-  en: Suppression of UPA Resistance and Operation "Vistula" (1944–1951)
-  uk: Придушення опору УПА та операція «Вісла» (1944–1951)
-  ru: Подавление сопротивления УПА и операция «Висла» (1944–1951)
+name: Suppression of UPA Resistance and Operation "Vistula" (1944–1951)
 description:
+  cs: |-
+    Válka vojsk NKVD/MGB proti Ukrajinské povstalecké armádě (UPA) v západní Ukrajině: čekisticko-vojskové operace, masové represivní akce a nucený odvoz rodin povstalců na Sibiř - v letech 1944–52 „bylo z území Západní Ukrajiny deportováno na zvláštní osídlení do odlehlých oblastí SSSR 203 662 lidí“(Citation: 191).
+    Vyvrcholením se stalo spolčení s třetí stranou - akce „Visla“ (1947) dohodnutá s prosovětskou vládou Polska, „závěrečná etapa nucené deportace Ukrajinců“ „z pradědovských zemí Lemkovska, Nadsaní, Cholmska a Podlesí“, provedená proto, aby UPA přišla o sociální základnu(Citation: 185).
   en: |-
     A war waged by NKVD/MGB troops against the Ukrainian Insurgent Army (UPA) in western Ukraine: chekist-military operations, mass repressive actions, and the forced removal of insurgents' families to Siberia - in 1944–52 "203,662 people were deported from the territory of Western Ukraine to special settlements in remote regions of the USSR"(Citation: 191).
     Its finale was the use of collusion with a third party - Operation "Vistula" (1947), coordinated with the pro-Soviet government of Poland, "the concluding stage of the forced deportation of Ukrainians" "from the ancestral lands of Lemkivshchyna, Nadsiannia, Kholmshchyna, and Pidliashshia," carried out to deprive the UPA of its social base(Citation: 185).
+  pl: |-
+    Wojna wojsk NKWD/MGB przeciwko Ukraińskiej Powstańczej Armii (UPA) w Zachodniej Ukrainie: operacje czekistowsko-wojskowe, masowe akcje represyjne i przymusowe wywożenie rodzin powstańców na Syberię - w latach 1944–52 „z terytorium Zachodniej Ukrainy zesłano na specjalne osiedlenie do odległych rejonów ZSRR 203 662 osoby”(Citation: 191).
+    Finałem stało się użycie zmowy ze stroną trzecią - uzgodniona z prosowieckim rządem Polski akcja „Wisła” (1947), „końcowy etap przymusowej deportacji Ukraińców” „z pradziadowskich ziem Łemkowszczyzny, Nadsania, Chełmszczyzny i Podlasia”, przeprowadzona po to, by pozbawić UPA zaplecza społecznego(Citation: 185).
   uk: |-
     Війна військ НКВС/МДБ проти Української повстанської армії (УПА) в Західній Україні: чекістсько-військові операції, масові репресивні акції та примусове вивезення родин повстанців до Сибіру - за 1944–52 роки «із території Західної України вислано на спецпоселення у віддалені райони СРСР 203 662 особи»(Citation: 191).
     Фіналом стало застосування змови з третьою стороною - узгоджена з прорадянським урядом Польщі акція «Вісла» (1947), «завершальний етап примусової депортації українців» «з прабатьківських земель Лемківщини, Надсяння, Холмщини та Підляшшя», проведена, щоб позбавити УПА соціальної бази(Citation: 185).

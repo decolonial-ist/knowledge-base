@@ -1,35 +1,30 @@
 type: procedure
 id: C0041.T0057
 campaign:
-  C0041:
-    en: Introduction of Military Settlements and Liquidation of the Danubian Sich (1817–1828)
-    uk: Запровадження військових поселень і ліквідація Задунайської Січі (1817–1828)
-    ru: Введение военных поселений и ликвидация Задунайской Сечи (1817–1828)
+  C0041: Introduction of Military Settlements and Liquidation of the Danubian Sich (1817–1828)
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0057:
-    en: Labor Exploitation
-    uk: Експлуатація праці
-    ru: Эксплуатация труда
-people: ukrainians
+  T0057: Labor Exploitation
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Převedení kozáků do postavení bezprávných vojenských osadníků (arakčejevština), které vyvolalo povstání roku 1817: „Podnětem k němu se stal rozkaz o zrušení Bužského kozáckého vojska a přeměně kozáků ve vojenské osadníky… Zúčtování s povstalými kozáky bylo mimořádně kruté, mnohé z nich posekali šavlemi, utopili v Jižním Buhu, umrskali pruty“(Citation: 185).
+    Akty byly dva, na opačných stranách povstání: osobní ukaz ze 17. dubna 1817 předal okruh Bužského vojska „do přímé vojenské správy“ (PSZRI, sv. XXXIV, č. 26.802) - právě ten se stal podnětem; ukaz z 8. října 1817 (č. 27.081), už po potlačení, stvrdil likvidaci: „název Bužského kozáckého vojska se ruší“(Citation: 448).
   en: |-
     The transfer of Cossacks to the status of rightless military settlers (the Arakcheev system), which provoked the uprising of 1817: "The trigger was the order abolishing the Buh Cossack Host and turning the Cossacks into military settlers… The reprisal against the rebellious Cossacks was extraordinarily brutal: many were cut down with sabers, drowned in the Southern Buh, flogged to death"(Citation: 185).
     There were two acts, on opposite sides of the uprising: the nominal decree of April 17, 1817 transferred the Buh Host's district "into direct military administration" (PSZRI, vol.
     XXXIV, no. 26,802) - this was the trigger; the decree of October 8, 1817 (no. 27,081), issued after the suppression, formalized the liquidation: "the name of the Buh Cossack Host is abolished"(Citation: 448).
+  pl: |-
+    Sprowadzenie Kozaków do położenia pozbawionych praw kolonistów wojskowych (arakczejewszczyzna), które wywołało powstanie 1817 roku: „Impulsem do niego stał się rozkaz o zniesieniu Bohskiego Wojska Kozackiego i zamienieniu Kozaków w kolonistów wojskowych… Ze zbuntowanymi Kozakami rozprawiono się niezwykle okrutnie, wielu z nich porąbano szablami, utopiono w Bohu, zachłostano batogami na śmierć”(Citation: 185).
+    Akty były dwa, po dwóch stronach powstania: imienny ukaz z 17 kwietnia 1817 roku przekazał okręg Wojska Bohskiego „pod bezpośredni zarząd wojskowy” (PSZRI, t.
+    XXXIV, № 26.802) - to on stał się impulsem; ukaz z 8 października 1817 roku (№ 27.081), już po stłumieniu, nadał likwidacji formę prawną: „nazwa Bohskiego Wojska Kozackiego zostaje zniesiona”(Citation: 448).
   uk: |-
     Переведення козаків на становище безправних військових поселенців (аракчеєвщина), що спровокувало повстання 1817 року: «Поштовхом до нього став наказ про скасування Бузького козацького війська і перетворення козаків на військ. поселенців… Розправа з повсталими козаками була надзвичайно жорстокою, багатьох із них порубали шаблями, потопили в Пд. Бузі, засікли батогами»(Citation: 185).
     Актів було два, по різні боки повстання: іменний указ від 17 квітня 1817 року передав округ Бузького війська «в безпосереднє військове управління» (ПСЗРІ, т. XXXIV, № 26.802) - він і став поштовхом; указ від 8 жовтня 1817 року (№ 27.081), уже після придушення, оформив ліквідацію: «назва Бузького козачого війська знищується»(Citation: 448).

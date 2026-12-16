@@ -4,20 +4,22 @@ created: 2026-08-06
 modified: 2026-08-06
 version: '1.0'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Desecration of the Dead
-  uk: Наруга над мертвими
-  ru: Надругательство над мёртвыми
+  TA0004: Defense Impairment
+name: Desecration of the Dead
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou hanobit těla zabitých - vystavovat je na odiv, vozit je jako trofeje, odpírat rodinám vydání ostatků i místo hrobu.
+    Je to čin určený živým: z těla dělají zastrašující a ponižující vzkaz komunitě.
+    Hanobení těl je zakázáno jako útok na lidskou důstojnost (Římský statut, článek 8(2)(b)(xxi); pravidlo č. 113 studie Mezinárodního výboru Červeného kříže o obyčejovém právu) a povinnost vracet ostatky rodinám je zakotvena v pravidle č. 114.
   en: |-
     Aggressors may mock the bodies of the dead - put them on display, carry them around as trophies, refuse families the remains and a place of burial.
     This is an act aimed at the living: the body is turned into a message to the community, one of intimidation and humiliation.
     Desecration of bodies is prohibited as an outrage upon personal dignity (Rome Statute, Article 8(2)(b)(xxi); customary Rule 113 of the ICRC study), and the duty to return the remains to the families is fixed by Rule 114.
+  pl: |-
+    Agresorzy mogą pastwić się nad ciałami zabitych - wystawiać je na pokaz, wozić jako trofea, odmawiać rodzinom wydania szczątków i miejsca pochówku.
+    To akt przeznaczony dla żywych: ciało zamienia się w przesłanie dla wspólnoty, zastraszające i upokarzające.
+    Bezczeszczenie ciał jest zakazane jako zamach na godność osobistą (Statut rzymski, artykuł 8(2)(b)(xxi); zasada zwyczajowa 113 studium MKCK), a obowiązek zwracania szczątków rodzinom zapisano w zasadzie 114.
   uk: |-
     Агресори можуть глумитися над тілами вбитих - виставляти їх напоказ, возити як трофеї, відмовляти сім'ям у видачі останків і місці могили.
     Це акт для живих: тіло перетворюють на послання громаді - залякувальне і принизливе.

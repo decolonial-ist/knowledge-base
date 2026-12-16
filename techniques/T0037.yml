@@ -4,23 +4,20 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Puppet Government
-  uk: Маріонетковий уряд
-  ru: Марионеточное правительство
+  TA0003: Seizure of Governance
+  TA0005: Persistence
+name: Puppet Government
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou na okupovaných územích uměle vytvářet a dosazovat orgány moci, které jsou jim plně podřízené.
+    Vytvoření loutkové vlády umožňuje agresorovi nejprve předstírat vnitřní občanský konflikt, aby uchvátil správu, a poté spravovat region cizíma rukama, aby se v něm dlouhodobě institucionálně upevnil.
   en: |-
     Aggressors may artificially create and install fully controlled organs of power in occupied territories.
     Forming a puppet government allows the aggressor to simulate an internal civil conflict for the initial seizure of governance, and then to rule the region by proxy for long-term institutional consolidation.
+  pl: |-
+    Agresorzy mogą sztucznie tworzyć i ustanawiać na okupowanych terytoriach całkowicie kontrolowane przez siebie organy władzy.
+    Utworzenie rządu marionetkowego pozwala agresorowi pozorować wojnę domową dla początkowego zagarnięcia władzy, a potem rządzić regionem cudzymi rękami dla długotrwałego instytucjonalnego utrwalenia.
   uk: |-
     Агресори можуть штучно створювати та встановлювати на окупованих територіях повністю підконтрольні їм органи влади.
     Формування маріонеткового уряду дозволяє агресору симулювати внутрішній громадянський конфлікт для початкового захоплення управління, а потім керувати регіоном чужими руками задля довгострокового інституційного закріплення.

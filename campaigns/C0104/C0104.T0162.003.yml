@@ -1,31 +1,51 @@
 type: procedure
 id: C0104.T0162.003
 campaign:
-  C0104:
-    en: 'Soviet-Ukrainian War: Third Invasion and the Final Soviet Occupation (December 1919 - November 1921)'
-    uk: 'Радянсько-Українська війна: третє вторгнення і остаточна радянська окупація (грудень 1919 - листопад 1921)'
-    ru: 'Советско-Украинская война: третье вторжение и окончательная советская оккупация (декабрь 1919 - ноябрь 1921)'
+  C0104: 'Soviet-Ukrainian War: Third Invasion and the Final Soviet Occupation (December 1919 - November 1921)'
 created: 2026-08-16
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.003:
-    en: Killing of Prisoners and Detainees
-    uk: Вбивство полонених і затриманих
-    ru: Убийство пленных и задержанных
-people: ukrainians
+  T0162.003: Killing of Prisoners and Detainees
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1921 vojáci Armády Ukrajinské lidové republiky (ULR), kteří v listopadu 1920 ustoupili za řeku Zbruč, sestavili oddíly a vrátili se do Ukrajiny, aby vyvolali povstání proti sovětské moci.
+    Tomuto tažení se říká Druhý zimní pochod(Citation: 186).
+    17. listopadu 1921 okupační vojska pod velením Kotovského obklíčila oddíl ULR u vesnice Mali Myňky na severu Žytomyrské oblasti(Citation: 186).
+
+    Zajaté Ukrajince odvezli do sousední vesnice Bazar a zavřeli v kostele.
+    Soudit je přijela z Kyjeva výjezdní komise Čeky - tajné policie sovětského Ruska, předchůdkyně dnešní FSB; komunisté jí říkali „mimořádná pětka“.
+    Její usnesení, podepsané v Bazaru 22. listopadu 1921, vešlo do sbírky rozkazů vojskům Kyjevského vojenského okruhu pod číslem 2578 z 26. listopadu 1921(Citation: 500).
+
+    Průběh boje popsala ruská komise takto: „V boji bylo posekáno přes 400 lidí a zajato 537 lidí, včetně raněných… Celkem před mimořádnou komisi (pětku) předstoupilo 443 lidí, ostatní zemřeli na zranění před příchodem komise nebo byli v těžkém stavu a byli ponecháni do vyléčení“(Citation: 500).
+
+    Motiv popravy komise zapsala v témže dokumentu: „Vedena příkazem revolučního svědomí… a s cílem předejít podobným zločinům… a ukázat celému kapitalistickému světu a jeho žoldnéřům, že moc sovětů nemilosrdně trestá každého, kdo se pokusí narušit její mírovou práci, Mimořádná pětka rozhoduje: 1. Osoby uvedené v přiloženém seznamu, v počtu 359 lidí, jako zaryté, aktivní bandity — ZASTŘELIT“(Citation: 500).
+
+    Osud ostatních ukrajinských zajatců komise popsala v témže dokumentu: jedenačtyřicet lidí z vyššího velitelského sboru a civilní správy nařídila poslat k dalšímu výslechu vyšetřovacím orgánům a dvaačtyřicet bývalých rudoarmějců, kteří o rok dříve padli do zajetí, - na prověrku do zvláštního oddělení Kyjevského vojenského okruhu(Citation: 500).
+
+    Usnesení podepsali předseda komise Garkavyj, členové Livšic, Ivanov, Kotovskij a Frinovskij, tajemník Litvinov.
+    Kotovskij, který rozsudek podepsal, velel právě těm vojskům, která oddíl u vesnice Mali Myňky obklíčila.
+    Rozkaz pro okruh podepsali velitel vojsk okruhu Jakir, člen Revoluční vojenské rady okruhu Zatonskij a náčelník štábu okruhu Pauka(Citation: 500).
+
+    Sovětské velení nabídlo zajatcům, aby přešli do služby v Rudé armádě; nesouhlasil nikdo(Citation: 25)(Citation: 185).
+    Popravu kolonizátoři provedli před očima sehnaných lidí: den předtím přinutili místní rolníky vykopat v rokli u Bazaru dlouhý příkop a na místo popravy svezli obyvatele okolních vesnic(Citation: 500).
+    Před příkopem se jeden z komisařů ještě jednou zeptal, kdo chce vstoupit do Rudé armády.
+    Z řady odpověděli: „Do vas služyty ne pidemo!.. Striljajte!.. Narod vam toho ne prostyť!“ - „K vám sloužit nepůjdeme!.. Střílejte!.. Národ vám to neodpustí!“(Citation: 500).
+    Odsouzení se objali a zazpívali „Šče ne vmerla Ukrajina“ - píseň, která se o sedmdesát let později, po vyhlášení nezávislosti Ukrajiny v roce 1991, stala státní hymnou Ukrajiny a je jí dodnes(Citation: 334).
+    Za zpěvu hymny sovětská vojska zastřelila všech 359 ukrajinských zajatců u vesnice Bazar(Citation: 500)(Citation: 25).
+    Svědectví shromáždila spojka ukrajinského podzemí, která byla ve vesnicích Mali Myňky a Bazar hned po popravě(Citation: 500).
+
+    Přesný den popravy se v pramenech liší, mezi 21. a 23. listopadem(Citation: 500)(Citation: 185)(Citation: 186).
+
+    Jmenný seznam všech 359 zastřelených otiskl setník O. Špilinskyj v Kališi v roce 1932; později seznam přetiskli spolu s textem usnesení(Citation: 500).
+
+    Historička Larysa Jakubova píše: „Tato poprava se stala tragickým symbolem Ukrajinské revoluce z let 1917—1921. Ozbrojený boj pravidelné Armády ULR skončil“(Citation: 25).
   en: |-
     In the autumn of 1921 the soldiers of the Army of the Ukrainian People's Republic (UNR), who had retreated across the Zbruch River in November 1920, formed detachments and returned to Ukraine to raise an uprising against Soviet rule.
     This raid is known as the Second Winter Campaign(Citation: 186).
@@ -58,6 +78,38 @@ description:
     The list of all 359 executed men, name by name, was published by Sotnyk O. Shpilinskyi in Kalisz in 1932; the list was later reprinted together with the text of the resolution(Citation: 500).
 
     Historian Larysa Yakubova writes: «This execution became a tragic symbol of the Ukrainian Revolution of 1917—1921. The armed struggle of the regular UNR Army came to an end»(Citation: 25).
+  pl: |-
+    Jesienią 1921 roku żołnierze Armii Ukraińskiej Republiki Ludowej, którzy w listopadzie 1920 roku wycofali się za rzekę Zbrucz, zebrali oddziały i wrócili do Ukrainy, żeby wzniecić powstanie przeciw władzy sowieckiej.
+    Ten rajd nazywa się Drugim Pochodem Zimowym(Citation: 186).
+    17 listopada 1921 roku wojska okupacyjne pod dowództwem Kotowskiego okrążyły oddział Ukraińskiej Republiki Ludowej koło wsi Małe Mińki na północy obwodu żytomierskiego(Citation: 186).
+
+    Wziętych do niewoli Ukraińców przewieziono do sąsiedniej wsi Bazar i zamknięto w cerkwi.
+    Sądzić ich przyjechała z Kijowa komisja wyjazdowa Czeki - tajnej policji sowieckiej Rosji, poprzedniczki dzisiejszej FSB; komuniści nazywali ją „nadzwyczajną piątką”.
+    Jej postanowienie, podpisane w Bazarze 22 listopada 1921 roku, weszło do zbioru rozkazów dla wojsk Kijowskiego Okręgu Wojskowego pod numerem 2578 z 26 listopada 1921 roku(Citation: 500).
+
+    Przebieg walki rosyjska komisja opisała tak: „Zarąbano w walce ponad 400 ludzi i schwytano 537 ludzi, w tym także rannych… Ogółem przed komisją nadzwyczajną (piątką) stanęło 443 ludzi, pozostali zmarli z ran przed przybyciem komisji albo byli w ciężkim stanie i zostali pozostawieni do wyleczenia”(Citation: 500).
+
+    Motyw egzekucji komisja zapisała w tym samym dokumencie: „Kierując się nakazem rewolucyjnego sumienia… i aby zapobiec podobnym przestępstwom… i pokazać całemu światu kapitalistycznemu i jego najmitom, że władza Rad bezlitośnie karze każdego, kto usiłuje zakłócić jej pokojową pracę, Nadzwyczajna Piątka postanawia: 1. Osoby wymienione w załączonej do niniejszego liście, w liczbie 359 ludzi, jako zatwardziałych, aktywnych bandytów — ROZSTRZELAĆ”(Citation: 500).
+
+    Los pozostałych ukraińskich jeńców komisja opisała w tym samym dokumencie: czterdziestu jeden ludzi z wyższego dowództwa i zarządu cywilnego kazała skierować na dodatkowe przesłuchanie do organów śledczych, a czterdziestu dwóch byłych czerwonoarmistów, którzy rok wcześniej dostali się do niewoli, - do wydziału specjalnego Kijowskiego Okręgu Wojskowego na sprawdzenie(Citation: 500).
+
+    Postanowienie podpisali przewodniczący komisji Garkawy, członkowie Liwszyc, Iwanow, Kotowski i Frinowski, sekretarz Litwinow.
+    Kotowski, który złożył podpis pod wyrokiem, dowodził tymi samymi wojskami, które okrążyły oddział pod Małymi Mińkami.
+    Rozkaz dla okręgu podpisali dowódca wojsk okręgu Jakir, członek Rewolucyjnej Rady Wojskowej okręgu Zatonski i szef sztabu okręgu Pauka(Citation: 500).
+
+    Dowództwo sowieckie zaproponowało jeńcom przejście na służbę do Armii Czerwonej; nie zgodził się nikt(Citation: 25)(Citation: 185).
+    Rozstrzelanie kolonizatorzy przeprowadzili na oczach spędzonych ludzi: w przeddzień zmusili miejscowych chłopów do wykopania długiego rowu w jarze pod Bazarem, a na miejsce egzekucji zwieźli mieszkańców okolicznych wsi(Citation: 500).
+    Przed rowem jeden z komisarzy jeszcze raz zapytał, kto chce wstąpić do Armii Czerwonej.
+    Z szeregu odpowiedziano: „Do was służyty ne pidemo!.. Strilajte!.. Narod wam toho ne prostyt’!” - „Do was na służbę nie pójdziemy!.. Strzelajcie!.. Naród wam tego nie wybaczy!”(Citation: 500).
+    Skazani objęli się i zaśpiewali „Szcze ne wmerła Ukrajina” - pieśń, która siedemdziesiąt lat później, po ogłoszeniu niepodległości Ukrainy w 1991 roku, stała się hymnem państwowym Ukrainy i pozostaje nim do dziś(Citation: 334).
+    Przy śpiewie hymnu wojska sowieckie rozstrzelały wszystkich 359 ukraińskich jeńców koło wsi Bazar(Citation: 500)(Citation: 25).
+    Świadectwa zebrała łączniczka ukraińskiego podziemia, która była w Małych Mińkach i Bazarze zaraz po egzekucji(Citation: 500).
+
+    Źródła podają różny dokładny dzień egzekucji, między 21 a 23 listopada(Citation: 500)(Citation: 185)(Citation: 186).
+
+    Imienną listę wszystkich 359 rozstrzelanych wydrukował sotnik O. Szpilinski w Kaliszu w 1932 roku; później listę przedrukowano razem z tekstem postanowienia(Citation: 500).
+
+    Historyczka Łarysa Jakubowa pisze: „Ta egzekucja stała się tragicznym symbolem Rewolucji Ukraińskiej lat 1917—1921. Walka zbrojna regularnej Armii Ukraińskiej Republiki Ludowej zakończyła się”(Citation: 25).
   uk: |-
     Восени 1921 року воїни Армії Української Народної Республіки (УНР), які відступили за річку Збруч у листопаді 1920 року, зібрали загони й повернулися в Україну, щоб підняти повстання проти радянської влади.
     Цей рейд називають Другим зимовим походом(Citation: 186).

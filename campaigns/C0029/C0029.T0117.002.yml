@@ -1,31 +1,21 @@
 type: procedure
 id: C0029.T0117.002
 campaign:
-  C0029:
-    en: The Governing Council of the Hetman Government and the Lubny Treaty (1734–1750)
-    uk: Правління гетьманського уряду та Лубенський договір (1734–1750)
-    ru: Правление гетманского правительства и Лубенский договор (1734–1750)
+  C0029: The Governing Council of the Hetman Government and the Lubny Treaty (1734–1750)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0117.002:
-    en: Encouragement of Mixed Marriages
-    uk: Заохочення змішаних шлюбів
-    ru: Поощрение смешанных браков
-people: ukrainians
+  T0117.002: Encouragement of Mixed Marriages
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Cílená demografická asimilace podle tajného ukazu Anny z 31. ledna 1734 správci Šachovskému: „abyste se podle svého umu tajně a potichu zvlášť snažil odvracet Malorusy od spříznění sňatkem… a pobízet je a obratně přivádět ke spříznění sňatkem s… velkoruským národem“(Citation: 158).'
   en: 'Targeted demographic assimilation under Anna''s secret decree of January 31, 1734 to governor Shakhovskoy: "that you with your skill, secretly and quietly, take special pains to divert the Little Russians from kinship… and to encourage them and skillfully bring them into kinship with… the Great Russian people"(Citation: 158).'
+  pl: 'Celowa asymilacja demograficzna na mocy tajnego ukazu Anny z 31 stycznia 1734 roku do zarządcy Szachowskiego: „abyście ze swoją zręcznością potajemnie i po cichu szczególnie starali się odwodzić Małorosjan od powinowactwa… a nakłaniać ich i zręcznie doprowadzać do powinowactwa z… narodem wielkorosyjskim”(Citation: 158).'
   uk: 'Цілеспрямована демографічна асиміляція за секретним указом Анни від 31 січня 1734 року правителеві Шаховському: «аби ви за вашою вправністю секретно, під рукою, особливо трудилися малоросіян від спорідненості… відводити, а спонукати їх і вправним чином приводити у спорідненість з… великоросійським народом»(Citation: 158).'
   ru: 'Целенаправленная демографическая ассимиляция по секретному указу Анны от 31 января 1734 года правителю Шаховскому: «дабы вы по вашему іскуству секретно под рукою особливо трудились малороссіянъ от свойства… отводить, а побуждать их і іскуснымъ образомъ приводить в свойство с… великороссійскимъ народомъ»(Citation: 158).'

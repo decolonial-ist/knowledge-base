@@ -1,31 +1,45 @@
 type: procedure
 id: C1193.T0112
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0112:
-    en: Theft of Cultural Property
-    uk: Крадіжка культурних цінностей
-    ru: Кража культурных ценностей
-people: nokhchi
+  T0112: Theft of Cultural Property
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Ruští vojáci rabovali muzea a domy Čečenců v Grozném a odborníci ruského ministerstva kultury odvezli z ruin do Moskvy nejcennější z obrazů, které se zachovaly.
+
+    Od 1. do 4. ledna 1995 okupanti ostřelovali budovu, kde sídlilo Čečenské národní muzeum a Muzeum výtvarných umění, a obě muzea skoro úplně spálili (více: „Ničení historické paměti“)(Citation: 27).
+
+    Až do jara 1995 ruští vojáci nepouštěli do ruin muzeí nikoho z Čečenců a vyrabovali to, co se zachovalo.
+    Okupanti si brali exponáty jako trofeje, podle hodnosti a funkce(Citation: 988).
+
+    Ruští vojáci nakládali exponáty Národního muzea na obrněné transportéry(Citation: 988).
+    Velitelé okupačních vojsk s pomocí vojáků odvezli z oddělení rukopisů muzea nejedno nákladní auto starobylých knih směrem na Mozdok, město v Severní Osetii, a na Ingušsko, obojí ovládané Ruskem(Citation: 988).
+
+    V únoru 1995 příslušníci FSK (předchůdkyně dnešní FSB) naskládali obrazy a další umělecká díla z ruin do 20tunového železničního kontejneru(Citation: 27).
+    Na konci března přivezlo ruské ministerstvo pro mimořádné situace do Grozného pět odborníků ruského ministerstva kultury a moskevských muzeí.
+    Skupina díla z kontejneru sepsala(Citation: 986).
+    Zástupce ředitele muzejního centra ministerstva kultury Chotin, jeden z těch pěti, v únoru 1996 řekl veřejnému tribunálu ruské nadace Glasnosť v Moskvě: „Pokusili jsme se vynést z trosek všechno, co bylo možné. Zachovalost děl přitom byla prakticky nulová. … Zakonzervovali jsme, předběžně dali do slušného stavu a odvezli řádově 60 děl výtvarného umění“(Citation: 986).
+    Ředitel Národního muzea Isa Adajev v květnu 1996 řekl tomuto tribunálu v Praze: „Odborníci na umění, kteří přijeli z Moskvy, pomáhali krást věci a vybírali ty potřebné podle stupně jejich významu. Tito odborníci nechávali na místě to, čemu sami říkali ‚nepotřebné harampádí‘“(Citation: 988).
+
+    V roce 1995, při zabírání Grozného, ruští vojáci dvakrát vykradli domácí knihovnu čečenského novináře Aslana Dukajeva ve městě a jeho sestra zachránila jen několik knih(Citation: 1613).
+    V roce 1995, po zabrání Grozného, vojáci útvaru 3111 Dzeržinského divize vnitřních vojsk ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) prohledali dům Čečence na okraji města a odvezli sbírku starobylých rukopisů, knih a ikon, kterou tam uchovával bývalý zástupce ředitele Grozněnské filharmonie Michail Patalov.
+    Jeho oznámení prošlo jedenácti instancemi prokuratury, prokuratura zahájila řízení, ale případ se nepohnul z místa(Citation: 27).
+
+    V červenci 1995 delegace Ičkerie na jednáních s Ruskem v Grozném požadovala vrácení exponátů Národního muzea.
+    Ruská delegace ústně slíbila, že se tím bude zabývat(Citation: 988).
+    O sedm měsíců později, v únoru 1996, ležely odvezené obrazy v depozitářích ruského ministerstva kultury a čekaly na restaurování(Citation: 986).
+    V červenci 2002 viselo 43 děl grozněnského Muzea výtvarných umění v Moskvě na výstavě Treťjakovské galerie(Citation: 1611).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russian servicemen looted museums and the homes of Chechens in Grozny, and specialists of the Russian ministry of culture took the most valuable of the surviving paintings from the ruins to Moscow.
@@ -52,6 +66,32 @@ description:
     The Russian delegation verbally promised to look into it(Citation: 988).
     Seven months later, in February 1996, the removed paintings lay in the storerooms of the Russian ministry of culture awaiting restoration(Citation: 986).
     In July 2002, 43 works from the Grozny Museum of Fine Arts hung in Moscow at an exhibition of the Tretyakov Gallery(Citation: 1611).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosyjscy wojskowi grabili muzea i domy Czeczenów w Groznym, a specjaliści ministerstwa kultury Rosji wywieźli z ruin do Moskwy najcenniejsze z ocalałych obrazów.
+
+    Od 1 do 4 stycznia 1995 roku okupanci ostrzeliwali budynek, w którym mieściły się Czeczeńskie Muzeum Narodowe i Muzeum Sztuk Pięknych, i prawie całkiem spalili oba muzea (więcej: „Niszczenie pamięci historycznej”)(Citation: 27).
+
+    Do wiosny 1995 roku rosyjscy wojskowi nie wpuszczali do ruin muzeów nikogo z Czeczenów i rozgrabili to, co ocalało.
+    Okupanci zabierali eksponaty jako trofea, według stopnia i stanowiska(Citation: 988).
+
+    Rosyjscy żołnierze ładowali eksponaty Muzeum Narodowego na transportery opancerzone(Citation: 988).
+    Dowódcy wojsk okupacyjnych z pomocą żołnierzy wywieźli z działu rękopisów muzeum niejedną ciężarówkę dawnych ksiąg w stronę Mozdoku, miasta w Osetii Północnej, i Inguszetii, kontrolowanych przez Rosję(Citation: 988).
+
+    W lutym 1995 roku funkcjonariusze FSK (poprzedniczki dzisiejszej FSB) złożyli obrazy i inne dzieła sztuki z ruin do 20-tonowego kontenera kolejowego(Citation: 27).
+    Pod koniec marca rosyjskie ministerstwo do spraw sytuacji nadzwyczajnych przywiozło do Groznego pięciu specjalistów z ministerstwa kultury Rosji i moskiewskich muzeów.
+    Grupa opisała dzieła z kontenera(Citation: 986).
+    Zastępca dyrektora centrum muzealnego ministerstwa kultury Chotin, jeden z tych pięciu, w lutym 1996 roku opowiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Moskwie: „Próbowaliśmy wynieść z ruin wszystko, co było możliwe. Przy tym stan zachowania dzieł był praktycznie zerowy. … Zakonserwowaliśmy, wstępnie doprowadziliśmy do przyzwoitego wyglądu i wywieźliśmy około 60 dzieł sztuk plastycznych”(Citation: 986).
+    Dyrektor Muzeum Narodowego Isa Adajew w maju 1996 roku powiedział temu trybunałowi w Pradze: „Eksperci, historycy sztuki, którzy przyjechali z Moskwy, pomagali kraść rzeczy, wybierając potrzebne według stopnia ich ważności. Ci eksperci zostawiali, według ich słów, «niepotrzebne rupiecie»”(Citation: 988).
+
+    W 1995 roku, podczas zagarniania Groznego, rosyjscy żołnierze dwukrotnie ograbili domową bibliotekę czeczeńskiego dziennikarza Asłana Dukajewa w mieście, a jego siostra uratowała tylko kilka książek(Citation: 1613).
+    W 1995 roku, po zagarnięciu Groznego, żołnierze jednostki 3111 dywizji wojsk wewnętrznych MSW Rosji imienia Dzierżyńskiego (poprzednicy dzisiejszej Rosgwardii) przeszukali dom Czeczena na obrzeżach miasta i wywieźli kolekcję dawnych rękopisów, ksiąg i ikon, którą przechowywał tam były zastępca dyrektora Filharmonii Groznieńskiej Michaił Patałow.
+    Jego zawiadomienie przeszło przez jedenaście instancji prokuratury, prokuratura wszczęła sprawę, ale sprawa stanęła w miejscu(Citation: 27).
+
+    W lipcu 1995 roku delegacja Iczkerii na rokowaniach z Rosją w Groznym zażądała zwrotu eksponatów Muzeum Narodowego.
+    Delegacja rosyjska ustnie obiecała się tym zająć(Citation: 988).
+    Siedem miesięcy później, w lutym 1996 roku, wywiezione obrazy leżały w magazynach ministerstwa kultury Rosji i czekały na konserwację(Citation: 986).
+    W lipcu 2002 roku 43 prace z Muzeum Sztuk Pięknych w Groznym wisiały w Moskwie na wystawie Galerii Tretiakowskiej(Citation: 1611).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Російські військові грабували музеї та будинки чеченців у Грозному, а фахівці міністерства культури Росії вивезли з руїн до Москви найцінніші з уцілілих картин.

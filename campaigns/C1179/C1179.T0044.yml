@@ -1,36 +1,30 @@
 type: procedure
 id: C1179.T0044
 campaign:
-  C1179:
-    en: The Great Terror in Chechen-Ingushetia (1937-1940)
-    uk: Великий терор у Чечено-Інгушетії (1937-1940)
-    ru: Большой террор в Чечено-Ингушетии (1937-1940)
+  C1179: The Great Terror in Chechen-Ingushetia (1937-1940)
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0044:
-    en: Destruction of Local Knowledge Systems
-    uk: Знищення локальних систем знань
-    ru: Уничтожение локальных систем знаний
-people: nokhchi
+  T0044: Destruction of Local Knowledge Systems
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    13. listopadu 1937 byro oblastního výboru strany („obkom VKS(b)“) schválilo dva seznamy, které se nesměly zveřejnit: č. 25/97 - o stažení literatury vydané v republice - a č. 31/107 - o povinném stažení knih z knihoven a z knižního obchodu; zákaz postihl díla 29 autorů, mezi nimiž historik K. G. Dendijev jmenuje D. Madajeva, Ch. Jandarova, N. Muzajeva, D. Malsagova a Ch. Ošajeva(Citation: 544).
+    První čečenská literární díla vznikla na začátku 20. let 20. století(Citation: 125) - kolonizátor stahoval a zakazoval literaturu, které nebylo ani dvacet let.
   en: |-
     On 13 November 1937 the bureau of the oblast committee of the party (the "obkom VKP(b)") approved two lists not subject to disclosure: No. 25/97 - on the removal of literature published in the republic - and No. 31/107 - on the mandatory removal of books from libraries and the book trade; the ban covered the works of 29 authors, among whom the historian K. G. Dendiev names D. Madayev, Kh.
     Yandarov, N. Muzayev, D. Malsagov and Kh.
     Oshaev(Citation: 544).
     The first Chechen literary works had appeared in the early 1920s(Citation: 125) - the colonizer was removing and banning a literature not yet twenty years old.
+  pl: |-
+    13 listopada 1937 roku biuro komitetu obwodowego partii („obkom WKP(b)”) zatwierdziło dwie listy, których nie wolno było ujawniać: nr 25/97 - o usunięciu literatury wydanej w republice - i nr 31/107 - o obowiązkowym usunięciu książek z bibliotek i sieci księgarskiej; zakazem objęto utwory 29 autorów, wśród których historyk K. G. Dendijew wymienia D. Madajewa, Ch. Jandarowa, N. Muzajewa, D. Malsagowa i Ch. Oszajewa(Citation: 544).
+    Pierwsze czeczeńskie utwory literackie pojawiły się na początku lat dwudziestych XX wieku(Citation: 125) - kolonizator usuwał z obiegu i obejmował zakazem literaturę, która nie miała nawet dwudziestu lat.
   uk: |-
     13 листопада 1937 року бюро обласного комітету партії («обком ВКП(б)») затвердило два списки, що не підлягали розголошенню: № 25/97 - про вилучення літератури, виданої в республіці, - і № 31/107 - про вилучення книжок в обов'язковому порядку з бібліотек і книготорговельної мережі; під заборону потрапили твори 29 авторів, серед яких історик К. Г. Дендієв називає Д. Мадаєва, Х. Яндарова, Н. Музаєва, Д. Мальсагова і Х. Ошаєва(Citation: 544).
     Перші чеченські літературні твори з'явилися на початку 1920-х років(Citation: 125) - колонізатор вилучав і забороняв літературу, якій не було й двадцяти років.

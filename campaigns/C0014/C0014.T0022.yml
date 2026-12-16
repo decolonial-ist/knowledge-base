@@ -1,34 +1,28 @@
 type: procedure
 id: C0014.T0022
 campaign:
-  C0014:
-    en: Liquidation of the Zaporozhian Sich (1709)
-    uk: Ліквідація Запорозької Січі (1709)
-    ru: Ликвидация Запорожской Сечи (1709)
+  C0014: Liquidation of the Zaporozhian Sich (1709)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: ukrainians
+  T0022: Terror
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Veřejné popravy zajatců pro zastrašení: „Kozáky a staršiny věšeli, stínali jim hlavy, hanobili hroby starých Záporožců“(Citation: 3).
+    Hlavu zastupujícího atamana okázale poslali do Záporoží(Citation: 3).
   en: |-
     Public executions of prisoners as intimidation: "Cossacks and officers were hanged, their heads were cut off, and the graves of old Zaporozhians were desecrated"(Citation: 3).
     The head of the acting otaman was demonstratively sent to Zaporizhzhia(Citation: 3).
+  pl: |-
+    Publiczne egzekucje jeńców dla zastraszenia: „Kozaków i starszyznę wieszano, ścinano im głowy, bezczeszczono groby starych Zaporożców”(Citation: 3).
+    Głowę atamana nakaźnego ostentacyjnie odesłano na Zaporoże(Citation: 3).
   uk: |-
     Публічні страти полонених для залякування: «Козаків і старшин вішали, їм рубали голови, оскверняли могили старих запорожців»(Citation: 3).
     Голову наказного отамана демонстративно відправили на Запорожжя(Citation: 3).

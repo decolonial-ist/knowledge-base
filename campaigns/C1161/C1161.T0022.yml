@@ -1,36 +1,34 @@
 type: procedure
 id: C1161.T0022
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-07-21
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Fezeho jarní tažení Čečenskem (únor-duben 1837) stálo na demonstrativním násilí, které se proměňovalo v přísahy.
+    Rozenovo hlášení ministru války Černyšovovi ze 4. března 1837 zaznamenává výsledek ničení aulů: „Čečenci, zachvácení strachem z předchozích akcí... upadli do velké sklíčenosti“(Citation: 105) - načež šly přísahy jedna za druhou.
+    Sám Feze svůj kalkul oznámil generálu Veljaminovovi 15. března 1837: jednal „s úmyslem využít pokud možno panického strachu“, kterým po boji u Avtur „byli zachváceni Tavlinci a Andijci“(Citation: 126); stejným slovem popisuje Rozenovo hlášení z 11. března požadavek, aby se podrobili Andijci - „ve snaze využít strachu“(Citation: 105).
+    Strach vyháněl lidi z jejich půdy: po březnových zátazích v lesích byli obyvatelé podle hlášení z 12. dubna „tímto pátráním donuceni odejít do vzdálených hor“(Citation: 105).
   en: |-
     Feze's spring tour across Chechnya (February-April 1837) was built on demonstrative violence converted into submission.
     Rozen's report to Minister of War Chernyshev of 4 March 1837 records the result of the annihilation of the auls: "the Chechens, gripped by fear from the preceding actions... fell into great despondency"(Citation: 105) - after which the oaths followed one after another.
     Feze himself reported the calculation to General Velyaminov on 15 March 1837: he acted "with the intention of making use, as far as possible, of the panic fear" that had gripped "the Tavlins and the Andians" after the battle at Avtury(Citation: 126); Rozen's report of 11 March uses the same word for the demand of submission from the Andians - "wishing to make use of the fear"(Citation: 105).
     Fear drove people off their land: after the March sweeps through the forests the inhabitants, according to the report of 12 April, "were compelled by these searches to withdraw into the distant mountains"(Citation: 105).
+  pl: |-
+    Wiosenny objazd Fezego po Czeczenii (luty-kwiecień 1837) opierał się na pokazowej przemocy, którą zamieniano w przysięgę.
+    Raport Rozena dla ministra wojny Czernyszowa z 4 marca 1837 odnotowuje skutek niszczenia aułów: „Czeczeni, ogarnięci strachem po wcześniejszych działaniach... popadli w wielkie przygnębienie”(Citation: 105) - po czym przysięgi poszły jedna za drugą.
+    Sam Feze przedstawił tę kalkulację generałowi Wieljaminowowi 15 marca 1837: działał „z zamiarem wykorzystania w miarę możności panicznego strachu”, którym po bitwie pod Awturami „ogarnięci byli Tawlińcy i Andyjczycy”(Citation: 126); tym samym słowem raport Rozena z 11 marca opisuje żądanie podporządkowania się skierowane do Andyjczyków - „chcąc wykorzystać strach”(Citation: 105).
+    Strach wypędzał ludzi z ich ziemi: po marcowych obławach w lasach mieszkańcy, według raportu z 12 kwietnia, „tymi wypadami zmuszeni byli odejść w odległe góry”(Citation: 105).
   uk: |-
     Весняний тур Фезе по Чечні (лютий-квітень 1837) будувався на демонстративному насильстві, що конвертувалося в покірність.
     Рапорт Розена військовому міністру Чернишову від 4 березня 1837 фіксує результат винищення аулів: «чеченці, охоплені страхом від попередніх дій... прийшли у велике зневір'я»(Citation: 105) - після чого присяги пішли одна за одною.

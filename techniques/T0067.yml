@@ -4,20 +4,22 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-name:
-  en: Use as a Buffer Zone
-  uk: Використання як буферної зони
-  ru: Использование в качестве буферной зоны
+  TA0006: Extraction of Benefits
+name: Use as a Buffer Zone
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou zabraná území cíleně využívat jako nárazník mezi sebou a vnějšími hrozbami.
+    Tato technika slouží k získávání prospěchu tím, že zajišťuje dlouhodobou vojenskou a geopolitickou bezpečnost kolonizátora.
+    Taková praxe umožňuje vytvořit ochrannou šedou zónu, která tlumí vnější údery a náklady jakýchkoli konfliktů přenáší výhradně na kolonizované národy, a přitom chrání centrální regiony agresora.
   en: |-
     Aggressors may deliberately use captured territories as a buffer between themselves and external threats.
     This technique serves the extraction of benefits by ensuring the long-term military and geopolitical security of the colonizer.
     Such a practice makes it possible to create a protective gray zone that absorbs external strikes and shifts the costs of any conflicts exclusively onto the colonized peoples, while shielding the aggressor's central regions.
+  pl: |-
+    Agresorzy mogą celowo wykorzystywać zagarnięte terytoria jako warstwę między sobą a zagrożeniami zewnętrznymi.
+    Ta technika służy czerpaniu korzyści przez zapewnienie kolonizatorowi długotrwałego bezpieczeństwa wojskowego i geopolitycznego.
+    Taka praktyka pozwala stworzyć ochronną szarą strefę, która amortyzuje uderzenia z zewnątrz i przerzuca koszty wszelkich konfliktów wyłącznie na kolonizowane narody, chroniąc przy tym centralne regiony agresora.
   uk: |-
     Агресори можуть цілеспрямовано використовувати захоплені території як прошарок між собою та зовнішніми загрозами.
     Ця техніка слугує отриманню вигоди шляхом забезпечення довгострокової військової та геополітичної безпеки колонізатора.

@@ -1,35 +1,31 @@
 type: procedure
 id: C1167.T0099
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    I když impérium přijímalo přeběhlíky z vedení imamátu, jistilo se rukojmími.
+    Když na začátku února 1854 přecházel na stranu impéria Umajev, naíb Malého Čečenska (místodržitel imáma Šamila, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání), pristav (dozorce jmenovaný impériem) požadoval záruku - podplukovník Preděmirov v hlášení generálu Vrevskému z 6. února 1854: „protože jsem se obával jeho zrady a nechtěl jsem kvůli němu přijít o lidi, požadoval jsem, aby nejprve dal amanáta. 3. února byl k pristavovi jako amanát dopraven Endirejův syn“ (amanát - člověk, kterého si impérium bralo z obce jako rukojmí)(Citation: 126).
+    Naíbovo dítě se stalo cenou za otcovo právo vzdát se.
   en: |-
     Even when receiving defectors from the top of the Imamate, the empire insured itself with hostages.
     When at the beginning of February 1854 Umayev, naib of Lesser Chechnya (a deputy of Imam Shamil, leader of the highlanders' resistance of Dagestan and Chechnya to the Russian conquest), was coming over to the imperial side, the pristav (an imperial superintendent) demanded a guarantee - Lieutenant Colonel Predemirov, in a report to General Vrevsky of 6 February 1854: "fearing treason on his part and not wishing thereby to suffer a loss in men because of him, I demanded that he first give an amanat. On 3 February the son of Endirey was delivered as an amanat to the pristav" (an amanat is a person whom the empire took from a community as a hostage)(Citation: 126).
     The naib's child became the price of the father's right to surrender.
+  pl: |-
+    Nawet przyjmując zbiegów z kierownictwa imamatu, imperium zabezpieczało się zakładnikami.
+    Kiedy na początku lutego 1854 roku na stronę imperium przechodził Umajew, naib Małej Czeczenii (namiestnik imama Szamila, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi), prystaw (wyznaczony przez imperium nadzorca) zażądał gwarancji - podpułkownik Priediemirow w raporcie do generała Wriewskiego z 6 lutego 1854 roku: „obawiając się zdrady z jego strony i nie chcąc przez to ponieść z jego powodu strat w ludziach, zażądałem, by najpierw dał amanata. 3 lutego prystawowi dostarczono jako amanata syna Endireja” (amanat - człowiek, którego imperium zabierało ze wspólnoty jako zakładnika)(Citation: 126).
+    Dziecko naiba stało się zapłatą za prawo ojca do poddania się.
   uk: |-
     Навіть приймаючи перебіжчиків з верхівки імамату, імперія страхувалася заручниками.
     Коли на початку лютого 1854 року на імперський бік переходив Умаєв, наїб Малої Чечні (намісник імама Шаміля, керівника опору горців Дагестану і Чечні російському завоюванню), пристав (призначений імперією наглядач) зажадав гарантію - підполковник Предеміров рапортом генералу Вревському від 6 лютого 1854 року: «побоюючись з його боку зради і не бажаючи через те зазнати через нього втрати в людях, я зажадав, щоб він попередньо дав аманата. 3-го лютого був доставлений в аманати до пристава син Ендірея» (аманат - людина, яку імперія забирала з громади як заручника)(Citation: 126).

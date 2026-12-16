@@ -4,21 +4,25 @@ created: 2026-04-26
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-name:
-  en: Seizure of Power Through Election Manipulation
-  uk: Захоплення влади через маніпуляцію виборами
-  ru: Захват власти через манипуляцию выборами
+  TA0003: Seizure of Governance
+name: Seizure of Power Through Election Manipulation
 contributors: []
 description:
+  cs: |-
+    Agresor využívá legitimní demokratické mechanismy (volby, sjezdy, parlamentní procedury) státu, který je jeho obětí, aby zevnitř uchvátil moc.
+    Na rozdíl od pořádání falešných referend na již okupovaných územích se tato technika používá proti dosud suverénním, nezávislým institucím.
+    Infiltrací agentů, falšováním kvót zastoupení, paděláním mandátů a uplácením delegátů agresor uměle vytváří většinu.
+    Cílem je donutit legitimní orgán moci, aby formálně zákonným způsobem odhlasoval, že se vzdává suverenity nebo předává pravomoci silám ovládaným metropolí.
   en: |-
     The aggressor uses the legitimate democratic mechanisms (elections, congresses, parliamentary procedures) of the victim state to seize power from within.
     Unlike the holding of fake referendums in already occupied territories, this technique is applied to still sovereign, independent institutions.
     Through the infiltration of agents, falsification of representation quotas, forgery of mandates, and bribery of delegates, the aggressor artificially forms a majority.
     The goal is to compel a legitimate body of power to vote, in a formally lawful manner, to renounce sovereignty or transfer powers to forces controlled by the metropole.
+  pl: |-
+    Agresor używa prawowitych mechanizmów demokratycznych (wyborów, zjazdów, procedur parlamentarnych) państwa-ofiary, by przejąć władzę od środka.
+    W odróżnieniu od przeprowadzania fałszywych referendów na już okupowanych terytoriach tę technikę stosuje się wobec jeszcze suwerennych, niezależnych instytucji.
+    Wprowadzając agenturę, fałszując kwoty reprezentacji, podrabiając mandaty i przekupując delegatów, agresor sztucznie tworzy większość.
+    Celem jest zmuszenie prawowitego organu władzy, by formalnie zgodnie z prawem zagłosował za zrzeczeniem się suwerenności lub przekazaniem uprawnień siłom kontrolowanym przez metropolię.
   uk: |-
     Агресор використовує легітимні демократичні механізми (вибори, з'їзди, парламентські процедури) держави-жертви для перехоплення влади зсередини.
     На відміну від проведення фейкових референдумів на вже окупованих територіях, ця техніка застосовується до ще суверенних, незалежних інституцій.

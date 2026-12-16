@@ -1,31 +1,61 @@
 type: procedure
 id: C1193.T0146
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0146:
-    en: Administrative Corruption and Extortion
-    uk: Адміністративна корупція та здирництво
-    ru: Административная коррупция и вымогательство
-people: nokhchi
+  T0146: Administrative Corruption and Extortion
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Ruští vojáci a milicionáři vymáhali na Čečencích peníze, zlato, auta a další cennosti.
+
+    Na kontrolních stanovištích ruští milicionáři a vojáci vybírali od řidičů peníze za průjezd a brali Čečencům auta.
+    Taková stanoviště stála v Grozném na každé zastávce a na silnici z Gudermesu do Argunu, měst východně od Grozného(Citation: 988).
+
+    Ruská ostraha filtračních táborů a jam u vojenských útvarů požadovala od zadržených Čečenců peníze za propuštění (více: „Braní rukojmí“)(Citation: 986)(Citation: 922).
+
+    Ruská vojska obkličovala vesnice a brala od Čečenců peníze za to, že je nebudou bombardovat a nechají Čečence odjet(Citation: 988)(Citation: 1359).
+    Ruští vojáci požadovali zbraně, které Čečenci neměli, a místo nich brali peníze.
+    Často měsíc po zaplacení vesnici obklíčil nový ruský útvar a znovu požadoval peníze(Citation: 988).
+
+    7.-8. dubna 1995 ruští vojáci, kteří útočili na Samašky, vesnici na západě Ičkerie, vyvedli ze sklepa muže z ulice Vygonnaja a požadovali po ženách zlato a peníze za to, že muže neodvedou.
+    Okupanti muže svlečené a svázané drátem odvezli do jam u Assinovské, sousední stanice, a do filtračního tábora v Mozdoku, městě v Ruskem ovládané Severní Osetii (více: „Systém filtračních táborů“)(Citation: 1136).
+    V květnu štáb společného uskupení vnitřních vojsk ruského ministerstva vnitra v Ičkerii zakázal v „Poučení“ vojákům na stanovištích brát projíždějícím Čečencům věci a potraviny(Citation: 27).
+
+    V létě 1995 začala loutková vláda v Grozném vyplácet z ruského rozpočtu odškodné Čečencům, jejichž domy okupanti zničili(Citation: 1166)(Citation: 27).
+    Úředníci loutkové vlády, kteří výplaty rozdělovali, si obvykle nechávali 15 až 50 % peněz každé rodiny.
+    Podle výpočtu čečenského novináře Musy Muradova dostalo peníze nanejvýš půldruhého tisíce z 60 tisíc rodin v Grozném, které přišly o bydlení(Citation: 1166).
+    Na podzim 1995 ruští vojáci na kontrolních stanovištích u Ačchoj-Martanu a Sernovodsku, vesnic na západě Ičkerie, vybírali od každého, kdo do vesnice vcházel nebo z ní vycházel, 100 000 rublů (23 dolarů) u Ačchoj-Martanu a 50 000 rublů u Sernovodsku(Citation: 658).
+
+    Před útokem v březnu 1996 Čečenci v Samaškách prodávali krávy, aby koupili zbraně, odevzdali je ruským vojákům a zachránili své domy.
+    Zinaida Bajsajeva, která ve vesnici žila, 22. dubna 1996 v Moskvě řekla veřejnému tribunálu ruské nadace Glasnosť: „Přibližně 9-10krát jsme dali peníze, aby nás nebombardovali. Ale stejně nás každou noc ostřelovali“.
+    V noci na 14. března 1996 okupanti obklíčili Samašky.
+    Ruští vojáci řekli starostovi vesnice a stařešinům, že poskytnou „koridor“, aby v noci z vesnice odešli bojovníci Ozbrojených sil Ičkerie, a potom zkontrolují doklady a odejdou.
+    Zajnap Bajsajeva z této vesnice řekla tribunálu Glasnosti: „Za ten koridor na hodinu si řekli, jak mi vyprávěli, o 58 milionů rublů. Ty peníze vybrali od obyvatel vesnice. Můj bratr dal milion [rublů] — poslední, co vydělal… Všechny peníze se předávaly na kontrolní stanoviště tomu, kdo tam velel“.
+    Za druhý „koridor“, kterým měli z vesnice odejít čečenští civilisté, požadovali ruští vojáci 10 tisíc dolarů.
+    Čečenci ze Samašek řekli ochráncům lidských práv z Memorialu, že 14. března starosta vesnice odvezl na 13. ruské kontrolní stanoviště zbraně a 50 milionů rublů (10 tisíc dolarů).
+    Ráno 15. března dali okupanti Čečencům dvě hodiny na odchod z vesnice (více: „Falešný koridor“) a zahájili útok(Citation: 988).
+
+    Na jaře 1996 okupanti a loutková vláda v Grozném nutili vesnice podepisovat „Protokoly o míru a shodě“ a odevzdávat zbraně (více: „Kolektivní tresty“)(Citation: 27).
+    Čečenci v Gechi, vesnici jihozápadně od Grozného, zaplatili při podpisu „Protokolu o míru a shodě“ ruským vojákům kolem sta milionů rublů.
+    V Mesker-Jurtu, vesnici jihovýchodně od Grozného, dostali okupanti sto tisíc rublů z každého domu(Citation: 988).
+    7. dubna 1996 ruští vojáci přikázali Saidaši Šamachurovovi z Gikalova, vesnice jižně od Grozného, aby jel svým autem do Chankaly, hlavní základny okupačních vojsk na východním okraji Grozného.
+    27. dubna ho okupanti vyměnili za zajatého ruského vojáka (více: „Braní rukojmí“) a o tři dny později mu vrátili auto, za které si vzali 2000 dolarů a ještě jednoho zajatce(Citation: 657).
+    V dubnu 1996 okupanti obklíčili Šali, město jihovýchodně od Grozného, a ruští vojáci na stanovišti nepouštěli Čečence z města, požadovali po nich peníze a stříleli před nimi do země.
+    26. dubna odešlo ze Šali pěšky více než tisíc čečenských žen a dětí(Citation: 27)(Citation: 1359).
+
+    Ve zprávě pozorovatelské mise ruských lidskoprávních organizací z roku 1995 se uvádí, že ruská ostraha vymáhala peníze tam, kde držela zadržené Čečence před odesláním do filtračních táborů, protože tato místa nikdo nekontroloval a neměla oficiální status(Citation: 922).
+
+    Navzdory „Poučení“ ruští vojáci a milicionáři vybírali na kontrolních stanovištích výpalné až do konce války v roce 1996 a Čečenci si na ně stěžovali ochráncům lidských práv(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russian servicemen and police officers extorted money, gold, cars and other valuables from Chechens.
@@ -68,6 +98,48 @@ description:
     The 1995 report of the observer mission of Russian human rights organizations says that Russian guards extorted money where they held detained Chechens before sending them to filtration camps, because no one controlled these places and they had no official status(Citation: 922).
 
     Despite the "Memo", Russian servicemen and police officers kept extorting payments at checkpoints until the end of the war in 1996, and Chechens complained about them to human rights defenders(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosyjscy wojskowi i milicjanci wymuszali od Czeczenów pieniądze, złoto, samochody i inne kosztowności.
+
+    Na posterunkach kontrolnych rosyjscy milicjanci i żołnierze brali od kierowców pieniądze za przejazd i odbierali Czeczenom samochody.
+    Takie posterunki stały w Groznym na każdym przystanku i na drodze z Gudermesu do Argunu, miast na wschód od Groznego(Citation: 988).
+
+    Rosyjscy strażnicy obozów filtracyjnych i dołów przy jednostkach wojskowych żądali od zatrzymanych Czeczenów pieniędzy za zwolnienie (więcej: „Branie zakładników”)(Citation: 986)(Citation: 922).
+
+    Wojska rosyjskie okrążały wsie i brały od Czeczenów pieniądze za to, że nie będą tych wsi bombardować i pozwolą Czeczenom wyjechać(Citation: 988)(Citation: 1359).
+    Rosyjscy wojskowi żądali broni, której Czeczeni nie mieli, i brali zamiast niej pieniądze.
+    Często miesiąc po zapłacie nowa rosyjska jednostka okrążała wieś i znów żądała pieniędzy(Citation: 988).
+
+    7-8 kwietnia 1995 roku rosyjscy żołnierze, którzy szturmowali Samaszki, wieś na zachodzie Iczkerii, wyprowadzili z piwnicy mężczyzn z ulicy Wygonnej i zażądali od kobiet złota i pieniędzy za to, że nie zabiorą mężczyzn.
+    Okupanci wywieźli mężczyzn rozebranych i związanych drutem do dołów koło Assinowskiej, sąsiedniej stanicy, i do obozu filtracyjnego w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej (więcej: „System obozów filtracyjnych”)(Citation: 1136).
+    W maju sztab połączonego zgrupowania wojsk wewnętrznych MSW Rosji w Iczkerii zakazał w „Pouczeniu” żołnierzom na posterunkach brać od przejeżdżających Czeczenów rzeczy i żywność(Citation: 27).
+
+    Latem 1995 roku marionetkowy rząd w Groznym zaczął wypłacać z rosyjskiego budżetu odszkodowania Czeczenom, których domy zniszczyli okupanci(Citation: 1166)(Citation: 27).
+    Urzędnicy marionetkowego rządu, którzy rozdzielali wypłaty, zwykle zabierali dla siebie od 15 do 50% pieniędzy każdej rodziny.
+    Według wyliczeń czeczeńskiego dziennikarza Musy Muradowa z 60 tysięcy rodzin w Groznym, które straciły mieszkania, pieniądze dostało nie więcej niż półtora tysiąca(Citation: 1166).
+    Jesienią 1995 roku rosyjscy żołnierze na posterunkach kontrolnych koło Aczchoj-Martanu i Sernowodska, wsi na zachodzie Iczkerii, brali od każdego, kto wchodził do wsi lub z niej wychodził, 100 000 rubli (23 dolary) koło Aczchoj-Martanu i 50 000 rubli koło Sernowodska(Citation: 658).
+
+    Przed szturmem w marcu 1996 roku Czeczeni w Samaszkach sprzedawali krowy, żeby kupić broń, oddać ją rosyjskim wojskowym i ocalić swoje domy.
+    Zinaida Bajsajewa, która mieszkała we wsi, 22 kwietnia 1996 roku opowiedziała w Moskwie trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „Mniej więcej 9-10 razy dawaliśmy pieniądze, żeby nas nie bombardowali. Ale i tak ostrzeliwali nas co noc”.
+    W nocy poprzedzającej 14 marca 1996 roku okupanci okrążyli Samaszki.
+    Rosyjscy wojskowi powiedzieli naczelnikowi wsi i starszyźnie, że dadzą „korytarz”, żeby nocą ze wsi wyszli bojownicy Sił Zbrojnych Iczkerii, a potem sprawdzą paszporty i odejdą.
+    Zajnap Bajsajewa z tej wsi opowiedziała trybunałowi „Głasnosti”: „Za ten korytarz na godzinę zażądali, jak mi mówiono, 58 milionów rubli. Te pieniądze zebrano od mieszkańców wsi. Mój brat oddał milion [rubli] — ostatnie, co zarobił… Wszystkie pieniądze przekazywano na posterunek kontrolny, temu, kto tam dowodził”.
+    Za drugi „korytarz”, którym ze wsi mieli wyjść czeczeńscy cywile, rosyjscy wojskowi zażądali 10 tysięcy dolarów.
+    Czeczeni z Samaszek opowiedzieli obrońcom praw człowieka z „Memoriału”, że 14 marca naczelnik wsi zawiózł na rosyjski posterunek kontrolny nr 13 broń i 50 milionów rubli (10 tysięcy dolarów).
+    Rankiem 15 marca okupanci dali Czeczenom dwie godziny na wyjście ze wsi (więcej: „Fałszywy korytarz”) i zaczęli szturm(Citation: 988).
+
+    Wiosną 1996 roku okupanci i marionetkowy rząd w Groznym zmuszali wsie do podpisywania „Protokołów o pokoju i zgodzie” i oddawania broni (więcej: „Kary zbiorowe”)(Citation: 27).
+    Czeczeni w Gechi, wsi na południowy zachód od Groznego, przy podpisaniu „Protokołu o pokoju i zgodzie” zapłacili rosyjskim wojskowym około stu milionów rubli.
+    W Mesker-Jurcie, wsi na południowy wschód od Groznego, okupanci dostali po sto tysięcy rubli od każdego domu(Citation: 988).
+    7 kwietnia 1996 roku rosyjscy wojskowi kazali Saidaszowi Szamachurowowi z Gikałowa, wsi na południe od Groznego, jechać własnym samochodem do Chankały, głównej bazy wojsk okupacyjnych na wschodnim skraju Groznego.
+    27 kwietnia okupanci wymienili go na wziętego do niewoli rosyjskiego żołnierza (więcej: „Branie zakładników”), a po trzech dniach zwrócili mu samochód, biorąc za niego 2000 dolarów i jeszcze jednego jeńca(Citation: 657).
+    W kwietniu 1996 roku okupanci okrążyli Szali, miasto na południowy wschód od Groznego, a rosyjscy żołnierze na posterunku nie wypuszczali Czeczenów z miasta, żądali od nich pieniędzy i strzelali przed nimi w ziemię.
+    26 kwietnia ponad tysiąc czeczeńskich kobiet i dzieci wyszło z Szali pieszo(Citation: 27)(Citation: 1359).
+
+    W raporcie misji obserwacyjnej rosyjskich organizacji praw człowieka z 1995 roku napisano, że rosyjscy strażnicy wymuszali pieniądze tam, gdzie trzymali zatrzymanych Czeczenów przed wysłaniem do obozów filtracyjnych, bo tych miejsc nikt nie kontrolował i nie miały one oficjalnego statusu(Citation: 922).
+
+    Wbrew „Pouczeniu” rosyjscy wojskowi i milicjanci pobierali haracz na posterunkach kontrolnych do końca wojny w 1996 roku, a Czeczeni skarżyli się na nich obrońcom praw człowieka(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Російські військові та міліціонери вимагали в чеченців гроші, золото, автомобілі та інші цінності.

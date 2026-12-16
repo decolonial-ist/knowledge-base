@@ -4,24 +4,23 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Labor Exploitation
-  uk: Експлуатація праці
-  ru: Эксплуатация труда
+  TA0006: Extraction of Benefits
+  TA0004: Defense Impairment
+name: Labor Exploitation
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou místní obyvatelstvo nuceně nasazovat na těžké, nebezpečné nebo neplacené práce v zájmu metropole.
+    Tato technika slouží k přímému získávání prospěchu využíváním bezplatné nebo krajně levné pracovní síly pro státní megaprojekty, vojenské nebo průmyslové potřeby kolonizátora.
+    Zároveň se tato praxe používá k neutralizaci obrany: odčerpání práceschopného obyvatelstva z ekonomiky regionu a práce v podmínkách spojených s vysokou úmrtností společnost fyzicky vyčerpávají a snižují její demografický potenciál.
   en: |-
     Aggressors may forcibly conscript the local population into heavy, dangerous, or unpaid labor in the interests of the metropole.
     This technique serves the direct extraction of benefits through the use of free or extremely cheap labor for the implementation of the colonizer's state megaprojects and military or industrial needs.
     At the same time, this practice is used for the neutralization of defenses: the removal of the able-bodied population from the region's economy and labor under conditions associated with high mortality physically exhaust the society and reduce its demographic potential.
+  pl: |-
+    Agresorzy mogą przymusowo kierować miejscową ludność do ciężkich, niebezpiecznych lub nieopłacanych prac w interesie metropolii.
+    Ta technika służy bezpośredniemu czerpaniu korzyści przez wykorzystywanie darmowej lub skrajnie taniej siły roboczej do realizacji państwowych megaprojektów, wojskowych lub przemysłowych potrzeb kolonizatora.
+    Jednocześnie tę praktykę stosuje się do neutralizacji obrony: odebranie gospodarce regionu ludności zdolnej do pracy i praca w warunkach związanych z wysoką śmiertelnością fizycznie wyczerpują społeczeństwo i obniżają jego potencjał demograficzny.
   uk: |-
     Агресори можуть примусово залучати місцеве населення до важких, небезпечних або неоплачуваних робіт в інтересах метрополії.
     Ця техніка слугує прямому отриманню вигоди завдяки використанню безоплатної або гранично дешевої робочої сили для реалізації державних мегапроєктів, воєнних чи промислових потреб колонізатора.

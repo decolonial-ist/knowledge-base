@@ -1,35 +1,31 @@
 type: procedure
 id: C1152.T0140
 campaign:
-  C1152:
-    en: 'Burning of Lowland Chechnya by Velyaminov''s Expedition: Demolition of Villages from the Sunzha to Mairtup, Seizure of Astemir''s Family, Collective Penalties Imposed on Chechen Villages, the Cutting Down of Fleeing Inhabitants of Dzulgai-Yurt, and Destruction of Winter Stores (1830-1831)'
-    uk: 'Випалювання рівнинної Чечні експедицією Вельямінова: знесення сіл від Сунжі до Маїртупа, захоплення сім''ї Астемира, колективні стягнення з чеченських сіл, рубання жителів Дзулгай-Юрта, які тікали, та винищення зимових запасів (1830-1831)'
-    ru: 'Выжигание плоскостной Чечни экспедицией Вельяминова: снос сёл от Сунжи до Маиртупа, захват семьи Астемира, коллективные взыскания с чеченских сёл, рубка бегущих жителей Дзулгай-Юрта и истребление зимних запасов (1830-1831)'
+  C1152: 'Burning of Lowland Chechnya by Velyaminov''s Expedition: Demolition of Villages from the Sunzha to Mairtup, Seizure of Astemir''s Family, Collective Penalties Imposed on Chechen Villages, the Cutting Down of Fleeing Inhabitants of Dzulgai-Yurt, and Destruction of Winter Stores (1830-1831)'
 created: 2026-07-03
 modified: 2026-07-03
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V lednu 1831 vojska generála Veljaminova vykácela průsek a vyčistila cestu lesem mezi vesnicí Aldy a pevností Groznaja, čímž obyvatele připravovala o lesní úkryt kvůli vojenskému průchodu na jih.
+    Imperiální historik Potto napsal: Veljaminov „se pustil do kácení průseku a čištění cesty mezi Aldy a Groznou, aby si připravil zajištěnou bránu na jih“(Citation: 78).
+    21. ledna 1831 byl vyhlazen Mairtup „s jeho nádhernými sady a plantážemi“ - byly zničeny dlouholeté sady, základ způsobu života vesnice(Citation: 78).
   en: |-
     In January 1831, General Velyaminov's troops cut a clearing and cleared a road through the forest between the settlement of Aldy and the Groznaya fortress, depriving the inhabitants of forest cover for the sake of a military passage to the south.
     The imperial historian Potto wrote: Velyaminov “set about cutting a clearing and clearing a road between Aldy and Groznaya in order to prepare for himself a secure gateway to the south”(Citation: 78).
     On January 21, 1831, Mairtup was exterminated “with its luxuriant gardens and plantations” — orchards of many years' standing, the foundation of the village's way of life, were destroyed(Citation: 78).
+  pl: |-
+    W styczniu 1831 roku wojska generała Wieljaminowa wyrąbały przesiekę i oczyściły drogę przez las między wsią Ałdy a twierdzą Groznaja, pozbawiając mieszkańców leśnego schronienia dla wojskowego przejścia na południe.
+    Imperialny historyk Potto pisał: Wieljaminow „zabrał się do rąbania przesieki i oczyszczania drogi między Ałdami a Grozną, żeby przygotować sobie zabezpieczoną bramę na południe”(Citation: 78).
+    21 stycznia 1831 roku unicestwiono Mairtup „z jego wspaniałymi sadami i plantacjami” - zniszczono wieloletnie sady, podstawę życia wsi(Citation: 78).
   uk: |-
     У січні 1831 війська генерала Вельямінова вирубали просіку та розчистили дорогу через ліс між селищем Алди й фортецею Грозною, позбавляючи жителів лісового укриття заради військового проходу на південь.
     Імперський історик Потто писав: Вельямінов «узявся рубати просіку й розчищати дорогу між Алдами та Грозною, щоб приготувати собі забезпечені ворота на південь»(Citation: 78).

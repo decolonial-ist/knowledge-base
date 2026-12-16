@@ -1,31 +1,24 @@
 type: procedure
 id: C1170.T0056
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0056:
-    en: Taxation
-    uk: Оподаткування
-    ru: Налогообложение
-people: nokhchi
+  T0056: Taxation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Historička Z. Ch. Ibragimovová píše: správní aparát v Čečensku a Ingušsku od 60. let 19. století „byl vydržován hlavně z prostředků vybíraných od lidu“(Citation: 252).
+    Vojenské povinnosti horalů impérium nedůvěřovalo - a místo ní je zatížilo peněžní dávkou: zákony z 2. a 9. června 1887 byl pro muslimy Těrské oblasti zaveden peněžní poplatek místo vojenské služby, jehož výše „nepřesahovala 22 kopějek z ‚dýmu‘“(Citation: 252) („dým“ - samostatný dvůr, domácnost)(Citation: 252); historici J. Z. Achmadov a E. Ch. Chasmagomadov potvrzují: „v roce 1887 ruská vláda pro ně zavedla zvláštní peněžní poplatek“(Citation: 125).
+    Dál poplatky jen rostly: „Od roku 1887 do roku 1905 vzrostla suma daní z 228,1 na 678,8 tis. rublů, to znamená, že se za tyto roky zvýšila téměř třikrát“, a podymné - daň z každého dvora - „v Těrské oblasti dosáhlo v 90. letech až 70 kop. z děsjatiny, zatímco v téže době ve vnitřních guberniích země nebylo vyšší než 17 kop., tedy 4krát nižší“(Citation: 252).
+    Kromě poplatku nesly vesnické obce povinnosti: vydržování stařešiny a obecní správy, cest, příkopů a stráží(Citation: 125).
   en: |-
     Historian Z. Kh.
     Ibragimova writes: from the 1860s the administrative apparatus in Chechnya and Ingushetia "was maintained chiefly on funds collected from the people"(Citation: 252).
@@ -34,6 +27,11 @@ description:
     Khasmagomadov confirm: "in 1887 the Russian government introduced a special monetary levy for them"(Citation: 125).
     From then on the levies only grew: "From 1887 to 1905 the sum of taxes rose from 228.1 to 678.8 thousand rubles, that is, it nearly tripled over these years", while the podymnaya tax - the tax on each household - "in the Terek oblast reached in the 1890s up to 70 kopecks per desiatina, while at that time in the interior provinces of the country it was no more than 17 kopecks, or four times less"(Citation: 252).
     On top of the levy, village communities bore obligations in kind: maintaining the elder and the village board, the roads, ditches and watch posts(Citation: 125).
+  pl: |-
+    Historyczka Z. Ch. Ibragimowa pisze: aparat administracyjny w Czeczenii i Inguszetii od lat sześćdziesiątych XIX wieku „utrzymywano głównie ze środków zbieranych od ludności”(Citation: 252).
+    W służbę wojskową górali imperium nie wierzyło - i w zamian obłożyło ich opłatą w pieniądzu: ustawami z 2 i 9 czerwca 1887 roku dla muzułmanów obwodu terskiego wprowadzono opłatę pieniężną zamiast służby wojskowej, która „nie przekraczała 22 kopiejek od «dymu»”(Citation: 252) („dym” - osobna zagroda, gospodarstwo domowe)(Citation: 252); historycy J. Z. Achmadow i E. Ch. Chasmagomadow potwierdzają: „w 1887 r. rząd rosyjski wprowadził dla nich specjalną opłatę pieniężną”(Citation: 125).
+    Dalej opłaty tylko rosły: „Od 1887 do 1905 r. suma podatków wzrosła z 228,1 do 678,8 tys. rubli, czyli zwiększyła się przez te lata prawie trzykrotnie”, a podymne - podatek od każdej zagrody - „w obwodzie terskim doszło w latach 90. do 70 kop. za dziesięcinę, a w tym czasie w wewnętrznych guberniach kraju wynosiło nie więcej niż 17 kop., czyli 4 razy mniej”(Citation: 252).
+    Poza opłatą wspólnoty wiejskie ponosiły powinności: utrzymanie starszyny i zarządu, dróg, rowów i wart(Citation: 125).
   uk: |-
     Історик З. Х. Ібрагімова пише: адміністративний апарат у Чечні та Інгушетії з 1860-х років «утримувався в основному на кошти, що збиралися з народу»(Citation: 252).
     У військову повинність горців імперія не вірила - і обклала їх натомість грошима: законами 2 і 9 червня 1887 року для мусульман Терської області запроваджено грошовий збір замість військової служби, розміром «не перевищував 22 копійок з «диму»»(Citation: 252) («дим» - окремий двір, домогосподарство)(Citation: 252); історики Я. З. Ахмадов і Е. Х. Хасмагомадов підтверджують: «у 1887 р. російський уряд запровадив для них спеціальний грошовий збір»(Citation: 125).

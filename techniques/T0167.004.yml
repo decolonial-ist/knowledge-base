@@ -4,28 +4,22 @@ created: 2026-09-27
 modified: 2026-10-18
 version: '1.0'
 parent:
-  T0167:
-    en: Perfidy
-    uk: Віроломство
-    ru: Вероломство
+  T0167: Perfidy
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0002:
-    en: Preparation for Seizure
-    uk: Підготовка до захоплення
-    ru: Подготовка к захвату
-name:
-  en: Negotiations as Cover for an Attack
-  uk: Переговори як прикриття нападу
-  ru: Переговоры как прикрытие нападения
+  TA0004: Defense Impairment
+  TA0002: Preparation for Seizure
+name: Negotiations as Cover for an Attack
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou vést jednání, domlouvat schůzky a slibovat, že nezaútočí, i když už jsou rozhodnuti zaútočit, aby se původní národ nepřipravoval k obraně.
+    Kolonizátor útočí během jednání nebo hned po něm, anebo se zmocňuje těch, kdo přišli na schůzku.
   en: |-
     Aggressors may hold negotiations, schedule meetings and promise not to attack, having already decided to attack, so that the Indigenous people do not prepare to defend themselves.
     The colonizer attacks during the negotiations or right after them, or captures those who came to the meeting.
+  pl: |-
+    Agresorzy mogą prowadzić negocjacje, wyznaczać spotkania i obiecywać, że nie napadną, choć już postanowili napaść, po to, żeby rdzenny naród nie przygotowywał się do obrony.
+    Kolonizator atakuje w czasie negocjacji lub zaraz po nich albo pojmuje tych, którzy przyszli na spotkanie.
   uk: |-
     Агресори можуть вести переговори, призначати зустрічі й обіцяти не нападати, уже вирішивши напасти, щоб корінний народ не готувався до оборони.
     Колонізатор атакує під час переговорів або одразу після них, або ж захоплює тих, хто прийшов на зустріч.

@@ -1,31 +1,74 @@
 type: procedure
 id: C1193.T0027
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0027:
-    en: Expulsion and Barring of Foreign Missions
-    uk: Видворення та недопуск зовнішніх місій
-    ru: Выдворение и недопуск внешних миссий
-people: nokhchi
+  T0027: Expulsion and Barring of Foreign Missions
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko vyhošťovalo z Ičkerie ochránce lidských práv a vytlačovalo z republiky mezinárodní mise, které zaznamenávaly zločiny okupantů.
+
+    9. prosince 1994, dva dny před otevřenou invazí, předseda ruské vlády Černomyrdin usnesením č. 1360 nařídil příslušníkům ministerstva vnitra a FSK (předchůdkyně dnešní FSB) vyhošťovat z Ičkerie příchozí, které budou považovat za hrozbu pro bezpečnost(Citation: 651).
+    Podle tohoto usnesení okupanti opakovaně vyhošťovali z republiky ochránce lidských práv(Citation: 27).
+
+    Ruští vojáci na kontrolních stanovištích nepouštěli ochránce lidských práv, poslance ruského parlamentu a Červený kříž do vesnic, na které útočili.
+    Když poslanci a ochránci lidských práv přijížděli kontrolovat filtrační tábory, důstojníci okupačních vojsk jim nedovolovali mluvit se zadrženými Čečenci(Citation: 662)(Citation: 27).
+
+    Ruští politici a velitelé mnohokrát žádali odvolání Tima Guldimanna, vedoucího mise Organizace pro bezpečnost a spolupráci v Evropě (OBSE), která od 24. dubna 1995 pracovala v Grozném(Citation: 681)(Citation: 1152).
+
+    27. ledna 1995 ruské ministerstvo obrany nedovolilo Sergeji Kovaljovovi, tehdy zmocněnci pro lidská práva v Rusku, jet s delegací OBSE do filtračního tábora v Mozdoku, městě v Ruskem ovládané Severní Osetii.
+    Členové delegace tam viděli Čečence se stopami bití (více: „Mučení a týrání“)(Citation: 27)(Citation: 1301)(Citation: 1375).
+    26. března 1995 příslušníci ruské speciální jednotky milice zadrželi u Samašek, vesnice na západě Ičkerie, účastníky protiválečného „Pochodu míru“ z ruských občanských a náboženských organizací, odvezli je do Nazraně, města v Ruskem ovládaném Ingušsku, do Assinovské, stanice na západě Ičkerie, a část do Moskvy.
+    11. dubna ruští vojáci na kontrolním stanovišti nepustili účastníky pochodu do Samašek(Citation: 662)(Citation: 1136).
+
+    7. a 8. dubna 1995 vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) útočila na Samašky a zabila 103 čečenských civilistů (více: „Masové vraždění civilistů“)(Citation: 662).
+    Od 8. dubna ruští vojáci na kontrolním stanovišti u vesnice nepouštěli do Samašek pozorovatele lidskoprávní mise Sergeje Kovaljova, bývalého zmocněnce pro lidská práva v Rusku(Citation: 1136)(Citation: 27).
+    11. dubna poslanci ruského parlamentu Boris Titěnko a Anatolij Šabad hodinu přemlouvali velitele stanoviště, aby je pustili.
+    Andrej Blinušov, pozorovatel Memorialu, si do deníku zapsal odpověď: „k vjezdu do Samašek je třeba písemné povolení velitele uskupení vojsk ministerstva vnitra generálplukovníka Kulikova“(Citation: 1136).
+    12. dubna ruští vojáci pustili pozorovatele s poslanci do vesnice.
+    13. dubna velitel okupačních vojsk v Ičkerii Kulikov zakázal pouštět do Samašek všechny, kdo nejsou ve vesnici hlášeni k pobytu, včetně ochránců lidských práv(Citation: 662)(Citation: 27).
+
+    Okupanti odvezli čečenské muže zadržené v Samaškách do filtračního tábora v Mozdoku (více: „Systém filtračních táborů“).
+    19. dubna 1995 tam Andrej Blinušov a poslanec ruského parlamentu Julij Rybakov přijeli na kontrolu.
+    Ve zprávě mise ochránců lidských práv se píše: „ze střediska [filtračního tábora] byla nečekaně odvezena veškerá hlavní dokumentace a individuální dotazování zadržených bylo přerušeno“.
+    Generál Jegorov, který v dubnu vystřídal Kulikova v čele okupačních vojsk, oběma oznámil, že kontrola skončila(Citation: 662).
+
+    19.-20. dubna 1995 plukovníci okupačních vojsk Lebeděv a Charčenko popírali, že u Assinovské jsou jámy, do kterých zavírají lidi, a nepustili k tam zadrženým Čečencům poslance ruského parlamentu Valerije Borščova, vedoucího lidskoprávní mise Sergeje Kovaljova a pracovníky Memorialu (více: „Systém filtračních táborů“)(Citation: 662)(Citation: 1136)(Citation: 27).
+    26. května 1995 okupanti podle usnesení č. 1360 násilím odvezli od Assinovské do Mozdoku dva pozorovatele lidskoprávní mise, Alexandra Lavuta a Borise Smuškeviče.
+    V červnu oba pozorovatelé znovu pracovali v Grozném(Citation: 27).
+    2. června Kulikov, který v té době znovu velel okupačním vojskům, nařídil Lékařům bez hranic, aby do šesti hodin večer stáhli týmy ze Šatoje a Machket, vesnic na jihu Ičkerie, a oznámil, že se dva měsíce nesmí na jihu republiky objevit žádná charitativní organizace.
+    Téhož dne oba týmy z těchto vesnic odjely(Citation: 1381)(Citation: 27).
+
+    7. října 1995 neznámí lidé vypálili rakety na budovu mise OBSE v Grozném a Ruskem jmenovaný starosta města požadoval, aby mise odjela.
+    Loutková vláda starostovo rozhodnutí zrušila, ale 12. října OBSE kvůli ohrožení pracovníků dočasně zmenšila misi ze šesti lidí na dva(Citation: 1146)(Citation: 1382)(Citation: 27).
+    Koncem října 1995 okupanti na kontrolním stanovišti nepustili do Sernovodsku, vesnice na západě Ičkerie, dva členy britského křesťanského společenství, které vystupuje proti válkám.
+    Členové společenství projeli do vesnice přes pole(Citation: 988).
+
+    Od 3. do 9. března 1996, zatímco okupanti útočili na Sernovodsk, ruští vojáci na kontrolních stanovištích nepouštěli pozorovatele Memorialu Alexandra Gurjanova k vesnici blíž než na 400 metrů(Citation: 988).
+    8. března ruští vojáci na kontrolním stanovišti u vjezdu do Sernovodsku stříleli na dva poslance ruského parlamentu a velitel stanoviště pohrozil, že je příště zastřelí(Citation: 988).
+    10. března ruský vojenský velitel Sernovodsku zakázal pouštět do vesnice novináře, ochránce lidských práv, cizince a Červený kříž a okupanti pohrozili, že budou střílet na vozy Červeného kříže a dalších humanitárních organizací, pokud je od vesnice neodvezou(Citation: 27).
+    Od 4. do 9. dubna okupanti nepustili do Sernovodsku a Samašek delegaci britského křesťanského společenství, přestože 5. dubna ruský prezident Jelcin oznámil, že mezinárodní pozorovatelé mohou po republice volně jezdit(Citation: 988).
+
+    9. června 1996 loutková vláda prohlásila, že Tim Guldimann překročil pravomoci, když vedl přímá jednání s delegací Ičkerie, a označila přítomnost mise OBSE v republice za nežádoucí(Citation: 1389)(Citation: 27).
+    24. června velitel okupačních vojsk Tichomirov na tiskové konferenci obvinil vedoucího mise, že straní Ičkerii a může zmařit jednání o zastavení palby(Citation: 1388).
+    Na začátku srpna 1996, kdy Ozbrojené síly Ičkerie útočily na okupanty v Grozném, ruští piloti zasáhli budovu mise dvěma raketami z vrtulníků.
+    Čtyři její pracovníci se osm dní ukrývali ve sklepě a nebyli zraněni(Citation: 681).
+
+    Ve zprávě Human Rights Watch z ledna 1997 se píše, že ruské úřady opakovaně bránily Mezinárodnímu výboru Červeného kříže navštěvovat lidi zadržené v trestních věcech souvisejících s válkou a požadovaly, aby výbor nejprve získal povolení soudce(Citation: 657).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia expelled human rights defenders from Ichkeria and squeezed out of the republic the international missions that were recording the crimes of the occupiers.
@@ -81,6 +124,61 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja wydalała z Iczkerii obrońców praw człowieka i wypychała z republiki misje międzynarodowe, które spisywały zbrodnie okupantów.
+
+    9 grudnia 1994 roku, dwa dni przed otwartą inwazją, premier Rosji Czernomyrdin rozporządzeniem nr 1360 rozkazał funkcjonariuszom MSW i FSK (poprzedniczki dzisiejszej FSB) wydalać z Iczkerii przyjezdnych, których uznają za zagrożenie dla bezpieczeństwa(Citation: 651).
+    Na podstawie tego rozporządzenia okupanci nieraz wydalali z republiki obrońców praw człowieka(Citation: 27).
+
+    Rosyjscy wojskowi w punktach kontrolnych nie wpuszczali obrońców praw człowieka, deputowanych rosyjskiego parlamentu i Czerwonego Krzyża do wsi, które szturmowali.
+    Kiedy deputowani i obrońcy praw człowieka przyjeżdżali kontrolować obozy filtracyjne, oficerowie wojsk okupacyjnych nie pozwalali im porozmawiać z zatrzymanymi Czeczenami(Citation: 662)(Citation: 27).
+
+    Rosyjscy politycy i dowódcy wiele razy żądali odwołania Tima Guldimanna, szefa misji Organizacji Bezpieczeństwa i Współpracy w Europie (OBWE), która od 24 kwietnia 1995 roku pracowała w Groznym(Citation: 681)(Citation: 1152).
+
+    27 stycznia 1995 roku Ministerstwo Obrony Rosji nie pozwoliło Siergiejowi Kowalowowi, wtedy rzecznikowi praw człowieka w Rosji, pojechać z delegacją OBWE do obozu filtracyjnego w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej.
+    Członkowie delegacji zobaczyli tam Czeczenów ze śladami pobicia (więcej: „Tortury i znęcanie się”)(Citation: 27)(Citation: 1301)(Citation: 1375).
+    26 marca 1995 roku funkcjonariusze rosyjskich milicyjnych oddziałów specjalnych zatrzymali pod Samaszkami, wsią na zachodzie Iczkerii, uczestników antywojennego „Marszu Pokoju” z rosyjskich organizacji społecznych i religijnych, wywieźli ich do Nazrania, miasta w kontrolowanej przez Rosję Inguszetii, do Assinowskiej, stanicy na zachodzie Iczkerii, a część - do Moskwy.
+    11 kwietnia rosyjscy wojskowi w punkcie kontrolnym nie wpuścili uczestników marszu do Samaszek(Citation: 662)(Citation: 1136).
+
+    7 i 8 kwietnia 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) szturmowały Samaszki i zabiły 103 czeczeńskich cywilów (więcej: „Masowe zabójstwa cywilów”)(Citation: 662).
+    Od 8 kwietnia rosyjscy wojskowi w punkcie kontrolnym pod wsią nie wpuszczali do Samaszek obserwatorów misji obrońców praw człowieka Siergieja Kowalowa, byłego rzecznika praw człowieka w Rosji(Citation: 1136)(Citation: 27).
+    11 kwietnia deputowani rosyjskiego parlamentu Boris Titienko i Anatolij Szabad przez godzinę namawiali dowódców posterunku, żeby ich przepuścili.
+    Andriej Blinuszow, obserwator „Memoriału”, zapisał w dzienniku odpowiedź: „na wjazd do Samaszek potrzebne jest pisemne zezwolenie dowódcy zgrupowania wojsk MSW generała pułkownika Kulikowa”(Citation: 1136).
+    12 kwietnia rosyjscy wojskowi wpuścili do wsi obserwatorów z deputowanymi.
+    13 kwietnia dowódca wojsk okupacyjnych w Iczkerii Kulikow zakazał wpuszczać do Samaszek wszystkich, którzy nie są zameldowani we wsi, w tym obrońców praw człowieka(Citation: 662)(Citation: 27).
+
+    Okupanci wywieźli czeczeńskich mężczyzn zatrzymanych w Samaszkach do obozu filtracyjnego w Mozdoku (więcej: „System obozów filtracyjnych”).
+    19 kwietnia 1995 roku Andriej Blinuszow i deputowany rosyjskiego parlamentu Julij Rybakow przyjechali tam na kontrolę.
+    W raporcie misji obrońców praw człowieka napisano: „z punktu [obozu filtracyjnego] niespodziewanie wywieziono całą podstawową dokumentację i przerwano indywidualne rozmowy z zatrzymanymi”.
+    Generał Jegorow, który w kwietniu zastąpił Kulikowa na czele wojsk okupacyjnych, oznajmił obu, że kontrola jest skończona(Citation: 662).
+
+    19-20 kwietnia 1995 roku pułkownicy wojsk okupacyjnych Lebiediew i Charczenko zaprzeczali, że pod Assinowską są doły, do których wsadza się ludzi, i nie dopuścili do zatrzymanych tam Czeczenów deputowanego rosyjskiego parlamentu Walerija Borszczowa, szefa misji obrońców praw człowieka Siergieja Kowalowa i pracowników „Memoriału” (więcej: „System obozów filtracyjnych”)(Citation: 662)(Citation: 1136)(Citation: 27).
+    26 maja 1995 roku okupanci na podstawie rozporządzenia nr 1360 siłą wywieźli spod Assinowskiej do Mozdoku dwóch obserwatorów misji obrońców praw człowieka, Aleksandra Ławuta i Borisa Smuszkiewicza.
+    W czerwcu obaj obserwatorzy znów pracowali w Groznym(Citation: 27).
+    2 czerwca Kulikow, w tym czasie znów dowodzący wojskami okupacyjnymi, rozkazał „Lekarzom bez Granic” do szóstej wieczorem wycofać zespoły z Szatoju i Machkietów, wsi na południu Iczkerii, i ogłosił, że przez dwa miesiące żadna organizacja charytatywna nie może pojawić się na południu republiki.
+    Tego samego dnia oba zespoły wyjechały z tych wsi(Citation: 1381)(Citation: 27).
+
+    7 października 1995 roku nieznani sprawcy ostrzelali rakietami budynek misji OBWE w Groznym, a mianowany przez Rosję mer miasta zażądał, żeby misja wyjechała.
+    Marionetkowy rząd uchylił decyzję mera, ale 12 października OBWE z powodu zagrożenia dla pracowników tymczasowo zmniejszyła misję z sześciu osób do dwóch(Citation: 1146)(Citation: 1382)(Citation: 27).
+    Pod koniec października 1995 roku okupanci w punkcie kontrolnym nie wpuścili do Siernowodska, wsi na zachodzie Iczkerii, dwóch członków brytyjskiej wspólnoty chrześcijańskiej, która sprzeciwia się wojnom.
+    Członkowie wspólnoty przejechali do wsi przez pole(Citation: 988).
+
+    Od 3 do 9 marca 1996 roku, kiedy okupanci szturmowali Siernowodsk, rosyjscy żołnierze w punktach kontrolnych nie dopuszczali obserwatora „Memoriału” Aleksandra Gurjanowa do wsi bliżej niż na 400 metrów(Citation: 988).
+    8 marca rosyjscy wojskowi w punkcie kontrolnym przy wjeździe do Siernowodska ostrzelali dwóch deputowanych rosyjskiego parlamentu, a dowódca punktu kontrolnego zagroził, że następnym razem ich rozstrzela(Citation: 988).
+    10 marca rosyjski komendant wojskowy Siernowodska zakazał wpuszczać do wsi dziennikarzy, obrońców praw człowieka, cudzoziemców i Czerwony Krzyż, a okupanci zagrozili, że ostrzelają samochody Czerwonego Krzyża i innych organizacji humanitarnych, jeśli nie zostaną zabrane spod wsi(Citation: 27).
+    Od 4 do 9 kwietnia okupanci nie wpuścili do Siernowodska i Samaszek delegacji brytyjskiej wspólnoty chrześcijańskiej, chociaż 5 kwietnia prezydent Rosji Jelcyn ogłosił, że międzynarodowi obserwatorzy mogą swobodnie jeździć po republice(Citation: 988).
+
+    9 czerwca 1996 roku marionetkowy rząd oświadczył, że Tim Guldimann przekroczył uprawnienia, kiedy prowadził bezpośrednie rokowania z delegacją Iczkerii, i nazwał obecność misji OBWE w republice niepożądaną(Citation: 1389)(Citation: 27).
+    24 czerwca dowódca wojsk okupacyjnych Tichomirow na konferencji prasowej oskarżył szefa misji o to, że trzyma stronę Iczkerii i może doprowadzić do zerwania rokowań o zawieszeniu broni(Citation: 1388).
+    Na początku sierpnia 1996 roku, kiedy Siły Zbrojne Iczkerii atakowały okupantów w Groznym, rosyjscy piloci trafili w budynek misji dwiema rakietami ze śmigłowców.
+    Czterech jej pracowników przez osiem dni chowało się w piwnicy i nie ucierpiało(Citation: 681).
+
+    W raporcie Human Rights Watch ze stycznia 1997 roku napisano, że rosyjskie urzędy nieraz przeszkadzały Międzynarodowemu Komitetowi Czerwonego Krzyża odwiedzać ludzi zatrzymanych w sprawach karnych w związku z wojną i żądały, żeby komitet najpierw uzyskał zgodę sędziego(Citation: 657).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія висилала з Ічкерії правозахисників і видавлювала з республіки міжнародні місії, які записували злочини окупантів.

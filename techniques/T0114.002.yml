@@ -4,24 +4,21 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 parent:
-  T0114:
-    en: Educational Assimilation
-    uk: Освітня асиміляція
-    ru: Образовательная ассимиляция
+  T0114: Educational Assimilation
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Financial Discrimination Against Teachers
-  uk: Фінансова дискримінація педагогів
-  ru: Финансовая дискриминация педагогов
+  TA0005: Persistence
+name: Financial Discrimination Against Teachers
 contributors: []
 description:
+  cs: |-
+    V rámci vzdělávací asimilace mohou agresoři zavádět nerovné platové podmínky, odměňovat učitele, kteří vyučují v jazyce metropole, a uměle snižovat platy nebo odebírat příplatky učitelům místního jazyka.
+    Vytváření finanční nerovnosti vytlačuje národní kádry ze vzdělávacího systému a ekonomicky nutí školy přecházet na standardy kolonizátora.
   en: |-
     As part of educational assimilation, aggressors may establish unequal pay conditions, rewarding teachers who teach in the language of the metropole while artificially lowering the pay rates of, or withholding bonuses from, teachers of the local language.
     The creation of financial inequality squeezes national cadres out of the education system and economically coerces schools into adopting the colonizer's standards.
+  pl: |-
+    W ramach asymilacji edukacyjnej agresorzy mogą ustanawiać nierówne warunki wynagradzania, nagradzając nauczycieli uczących w języku metropolii i sztucznie zaniżając stawki lub odbierając dodatki nauczycielom miejscowego języka.
+    Tworzenie nierówności finansowej wypycha narodowe kadry z systemu edukacji i ekonomicznie zmusza szkoły do przechodzenia na standardy kolonizatora.
   uk: |-
     У межах освітньої асиміляції агресори можуть установлювати нерівні умови оплати праці, заохочуючи вчителів, які викладають мовою метрополії, і штучно занижуючи ставки або позбавляючи надбавок викладачів місцевої мови.
     Створення фінансової нерівності видавлює національні кадри із системи освіти та економічно примушує школи переходити на стандарти колонізатора.

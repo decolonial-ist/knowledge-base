@@ -3,20 +3,27 @@ id: C0012
 created: 2026-04-24
 modified: 2026-09-05
 version: '1.3'
-people: ukrainians
+people: Ukrainians
 first_seen: 1708-10-01
 last_seen: 1708-11-02
 contributors: []
-name:
-  en: Mazepa's Defection to Sweden and the Baturyn Massacre (1708)
-  uk: Перехід Мазепи на бік Швеції та Батуринська різанина (1708)
-  ru: Переход Мазепы на сторону Швеции и Батуринская резня (1708)
+name: Mazepa's Defection to Sweden and the Baturyn Massacre (1708)
 description:
+  cs: |-
+    V odpověď na pokus autonomie vypovědět vazalství pravidelná moskevská armáda zničila hetmanské hlavní město Baturyn.
+    Petr přikázal: „a Baturyn na znamení zrádcům (protože se bránili) a ostatním pro výstrahu celý spálit“(Citation: 3).
+    Vraždění bylo provázeno terorem proti civilnímu obyvatelstvu: „Funck pobil přes tisíc lidí v městečku Tereja (Terejská sloboda) a městečko spálil“(Citation: 170), a celkem „při baturynské tragédii zahynulo asi 15 tisíc Ukrajinců, včetně všech žen a dětí“(Citation: 3).
+    Souběžně s masakrem běžela propaganda: „Mezi lid byly rozeslány carské listy, které líčily, že Mazepa přešel ke Švédům, aby vydal Ukrajinu Polsku, zavedl v Ukrajině unii a vymýtil pravou víru; že to byl odpadlík od Boha, tajný katolík“(Citation: 250).
   en: |-
     In response to the autonomy's attempt to break vassalage, the regular Muscovite army destroyed the hetman's capital, Baturyn.
     Peter ordered: "and Baturyn, as a sign to the traitors (since they resisted), burn down entirely as an example to others"(Citation: 3).
     The reprisal was accompanied by terror against the civilian population: "Funck slaughtered more than a thousand people in the small town of Terey (Tereyska sloboda) and burned the town down"(Citation: 170), and in total "about 15 thousand Ukrainians died in the Baturyn tragedy, including all the women and children"(Citation: 3).
     The massacre ran in parallel with propaganda: "Tsarist letters were circulated among the people claiming that Mazepa had gone over to the Swedes in order to hand Ukraine to Poland, to introduce the Union in Ukraine and eradicate the pious faith; that he was an apostate, a secret Catholic"(Citation: 250).
+  pl: |-
+    W odpowiedzi na to, że autonomia próbowała zerwać zależność wasalną, regularna armia moskiewska zniszczyła hetmańską stolicę Baturyn.
+    Piotr rozkazał: „a Baturyn na znak dla zdrajców (bo się bronili), innym dla przykładu, spalić cały”(Citation: 3).
+    Rozprawianiu się z ludźmi towarzyszył terror wobec ludności cywilnej: „Funck wymordował ponad tysiąc ludzi w małym miasteczku Tereja (słobodzie Terejskiej) i spalił to miasteczko”(Citation: 170), a łącznie „w tragedii baturyńskiej zginęło około 15 tysięcy Ukraińców, w tym wszystkie kobiety i dzieci”(Citation: 3).
+    Równolegle z rzezią szła propaganda: „Rozesłano do ludu carskie listy, w których przedstawiano, że Mazepa przeszedł do Szwedów, żeby oddać Ukrainę pod Polskę, zaprowadzić w Ukrainie unię, a pobożną wiarę wykorzenić; że był odstępcą od Boga, tajnym katolikiem”(Citation: 250).
   uk: |-
     У відповідь на спробу автономії розірвати васалітет регулярне московське військо знищило гетьманську столицю Батурин.
     Петро наказав: «а Батурин на знак зрадникам (позаяк боронилися) іншим на приклад спалити весь»(Citation: 3).

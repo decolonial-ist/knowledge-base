@@ -1,31 +1,30 @@
 type: procedure
 id: C0074.T0159
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0159:
-    en: Collective Punishment
-    uk: Колективні покарання
-    ru: Коллективные наказания
-people: ukrainians
+  T0159: Collective Punishment
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ústřední orgán koloniální správy Ukrajiny (VUCIK) se 29. června 1919 usnesl: „Přijmout nejenergičtější opatření k potlačení kulackých povstání a vystoupení band a použít přitom ukládání kontribucí bouřícím se oblastem a braní rukojmí“; usnesení podepsali Polozov v zastoupení předsedy tohoto orgánu a jeho tajemník Lapčinskij(Citation: 578).
+    Ručit podle tohoto usnesení - penězi a rukojmími - neměl ten, kdo povstal, ale celá oblast naráz.
+
+    Ke konci roku Moskva tuto praxi zakotvila už pro celou armádu: 11. prosince 1919 ministr války RSFSR Trockij a vrchní velitel ozbrojených sil RSFSR Kameněv podepsali tajný rozkaz č. 579 - každá armáda „se zavazuje v oblasti svého působení odzbrojit obyvatelstvo všemi prostředky, které má k dispozici (agitace, agenturní rozvědka, placení za odevzdané zbraně penězi i v naturáliích, plošné prohlídky, pokuty v penězích i v naturáliích, kolektivní ručení, systém rukojmí, zastřelení viníků atd., atd.)“, a tento rozkaz, jak se v něm říká, se vztahuje „v první řadě na armády vstupující do Ukrajiny“(Citation: 579).
+
+    26. července 1919 zmocněnec Rady obrany téže správy Skrypnyk telegrafoval z oblasti povstání Zeleného - stejnými slovy jako rozkazy: „Povstání rolníků Trypilského rajónu je však potlačeno... teď zbývá... vymoci na něm všechny výdaje, které dělnicko-rolnický stát vynaložil na potlačení“, - a upřesňoval: „Je nutné provést vymáhání v produktech, vymoci na rolnících výdaje způsobené povstáním“(Citation: 593).
+    V Mohylivu-Podilském, kterého se sovětská vojska 5. dubna 1919 zmocnila bez boje, městu hned uložili nucenou platbu - telegram do Byra ukrajinského tisku s podpisem Ivanického oznamoval: „ve městě je vzorný pořádek, s nímž je spokojena dokonce i buržoazie, navzdory uložené kontribuci ve výši jednoho a půl milionu“(Citation: 596).
+    V hlášeních Zvláštní vyšetřovací komise při velení bílých (VSJUR) je o Oděse zapsáno: „400 lidí bylo za nezaplacení kontribucí posláno na nucené práce“, a o Izjumu v Charkovské gubernii - „očití svědci vyprávěli o oloupení všech rodin bez výjimky, jejichž příbuzní odešli ke ‚kadetům‘“(Citation: 574).
+
+    Ve Fastivu v Kyjevské gubernii nucenou platbu, uloženou městu za sovětské moci, zaplatila židovská obec - pracovník Redakčního kolegia, orgánu, který shromažďoval svědectví o pogromech, Ch. Hofman zapsal: „Celou uloženou kontribuci téměř úplně zaplatili Židé, přestože jsou chudší a je jich podstatně méně než křesťanů. Mnoho Židů bylo vzato jako rukojmí, dlouho seděli ve vězení, mnozí museli Fastiv úplně opustit“(Citation: 568).
   en: |-
     On 29 June 1919 the central organ of the colonial administration of Ukraine (the VUTsIK) resolved: "To take the most energetic measures to suppress kulak uprisings and the actions of bands, applying the imposition of contributions on rebellious localities and the taking of hostages"; the resolution was signed for the chairman of that organ by Polozov and by its secretary Lapchinsky(Citation: 578).
     Under this resolution it was not the one who rose who had to answer - in money and in hostages - but the whole locality at once.
@@ -38,6 +37,17 @@ description:
 
     In Fastiv in Kyiv province the forced payment imposed on the town under the Soviet authority was paid by the Jewish community - Kh.
     Hofman, an officer of the Editorial Board, the body collecting testimony on the pogroms, recorded: "The entire imposed contribution was paid almost wholly by the Jews, notwithstanding that they are poorer and considerably fewer than the Christians. Many Jews were taken hostage, sat long in prison, many had to leave Fastiv altogether"(Citation: 568).
+  pl: |-
+    Centralny organ administracji kolonialnej Ukrainy (WUCIK) 29 czerwca 1919 roku postanowił: „Podjąć najbardziej energiczne kroki dla stłumienia kułackich powstań i wystąpień band, stosując nakładanie kontrybucji na buntujące się miejscowości i branie zakładników”; uchwałę podpisali za przewodniczącego tego organu Połozow i jego sekretarz Łapczynski(Citation: 578).
+    Odpowiadać według tej uchwały - pieniędzmi i zakładnikami - miał nie ten, kto powstał, lecz cała miejscowość naraz.
+
+    Pod koniec roku Moskwa utrwaliła tę praktykę już dla całej armii: 11 grudnia 1919 roku minister wojny RFSRR Trocki i głównodowodzący siłami zbrojnymi RFSRR Kamieniew podpisali tajny rozkaz nr 579 - każda armia „ma obowiązek w rejonie swoich działań rozbroić ludność za pomocą wszystkich środków, jakie ma do dyspozycji (agitacja, wywiad agenturalny, płacenie za oddawaną broń pieniędzmi i w naturze, powszechne rewizje, grzywny w pieniądzach i w naturze, odpowiedzialność zbiorowa, system zakładników, rozstrzeliwanie winnych itd., itd.)”, a rozkaz ten, jak powiedziano w nim samym, dotyczy „w pierwszej kolejności armii wkraczających do Ukrainy”(Citation: 579).
+
+    26 lipca 1919 roku pełnomocnik Rady Obrony tej samej administracji Skrypnyk telegrafował z rejonu powstania Zełenego - tymi samymi słowami co rozkazy: „Powstanie zaś chłopów rejonu trypolskiego stłumiono... teraz pozostaje... ściągnięcie z niego wszystkich wydatków, jakie państwo robotniczo-chłopskie poniosło na stłumienie” - i uściślał: „Trzeba przeprowadzić ściągnięcie w produktach, ściągnięcie z chłopów wydatków wywołanych powstaniem”(Citation: 593).
+    W Mohylowie Podolskim, który wojska sowieckie zagarnęły 5 kwietnia 1919 roku bez walki, na miasto od razu nałożono przymusową opłatę - telegram do Biura Prasy Ukraińskiej z podpisem Iwanickiego donosił: „w mieście wzorowy porządek, z którego nawet burżuazja jest zadowolona, mimo nałożonej kontrybucji w wysokości półtora miliona”(Citation: 596).
+    W meldunkach Specjalnej Komisji Śledczej przy dowództwie białych (Sił Zbrojnych Południa Rosji) zapisano o Odessie: „400 osób za niezapłacenie kontrybucji wysłano na roboty przymusowe”, a o Iziumie w guberni charkowskiej - „naoczni świadkowie opowiadali o ograbieniu wszystkich bez wyjątku rodzin, których krewni poszli do «kadetów»”(Citation: 574).
+
+    W Fastowie w guberni kijowskiej przymusową opłatę, nałożoną na miasto za władzy sowieckiej, wniosła gmina żydowska - pracownik Kolegium Redakcyjnego, organu, który zbierał świadectwa o pogromach, Ch. Hofman zapisał: „Całą nałożoną kontrybucję prawie w całości zapłacili Żydzi, mimo że są biedniejsi i jest ich znacznie mniej niż chrześcijan. Wielu Żydów wzięto jako zakładników, długo siedzieli w więzieniu, wielu musiało całkiem opuścić Fastów”(Citation: 568).
   uk: |-
     Центральний орган колоніальної адміністрації України (ВУЦВК) 29 червня 1919 року постановив: «Ужити найенергійніших заходів до придушення куркульських повстань і виступів банд, застосовуючи обкладення контрибуцією бунтівних місцевостей і взяття заручників»; підписали постанову за голову цього органу Полозов і його секретар Лапчинський(Citation: 578).
     Відповідати за цією постановою - грішми й заручниками - мав не той, хто повстав, а вся місцевість разом.

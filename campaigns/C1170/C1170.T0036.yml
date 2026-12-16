@@ -1,31 +1,25 @@
 type: procedure
 id: C1170.T0036
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0036:
-    en: Installation of a New System of Governance
-    uk: Встановлення нової системи управління
-    ru: Установка новой системы управления
-people: nokhchi
+  T0036: Installation of a New System of Governance
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    1. dubna 1858 „Řád o správě Kavkazské armády“ vytvořil při Hlavním štábu zvláštní oddělení pro horské národy - historička Z. Ch. Ibragimovová to nazývá „prvním zákonným potvrzením systému ‚vojensko-lidové správy‘, který se fakticky vytvořil s postupujícím dobýváním kraje“(Citation: 252).
+    V roce 1859, „v souvislosti s reformou místní správy a zavedením Řádu o Hlavní správě kavkazského místodržitele“, byla Státní kontrola „zbavena možnosti sledovat činnost místních úřadů“: v rámci Hlavní správy místodržitele zřídili zvláštní kontrolní odbor, který se nezodpovídal ústřednímu úřadu, ale přímo náčelníkovi Hlavní správy(Citation: 252).
+    16. ledna 1860 císař Alexandr II. schválil řád, kterým bylo Levé křídlo Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů) přejmenováno na Těrskou oblast(Citation: 252).
+    24. května 1860 Barjatinskij, místodržitel na Kavkaze, nařídil vytvořit při Hlavním štábu Kavkazské armády „Kancelář pro správu kavkazských horalů“ - později se jmenovala „Kavkazská horalská správa“, potom „Kavkazská vojensko-lidová správa“(Citation: 252).
+    25. prosince 1860 byly schváleny „prozatímní personální stavy vojensko-lidové správy Těrské oblasti“: oblast byla rozdělena na šest okruhů - Kabardský, Vladikavkazský, Čečenský, Kumycký, Ičkerijský a Argunský(Citation: 252).
   en: |-
     On 1 April 1858 the "Regulation on the Administration of the Caucasus Army" created a special section for the mountain peoples at the Main Staff - historian Z. Kh.
     Ibragimova calls this "the first legislative confirmation of the system of 'military-popular administration' that had in fact taken shape as the land was being conquered"(Citation: 252).
@@ -33,6 +27,12 @@ description:
     On 16 January 1860 Emperor Alexander II approved the regulation by which the Left Wing of the Caucasus Line (the chain of imperial fortifications on Nokhchi land) was renamed the Terek oblast(Citation: 252).
     On 24 May 1860 Baryatinsky, viceroy in the Caucasus, ordered the creation at the Main Staff of the Caucasus Army of a "Chancellery for the Administration of the Caucasus Highlanders" - later it was called the "Caucasus Mountain Administration", then the "Caucasus Military-Popular Administration"(Citation: 252).
     On 25 December 1860 the "provisional staffing tables of the military-popular administration of the Terek oblast" were approved: the oblast was divided into six okrugs (districts) - Kabardian, Vladikavkaz, Chechen, Kumyk, Ichkerian and Argun(Citation: 252).
+  pl: |-
+    1 kwietnia 1858 roku „Przepisy o zarządzie Armii Kaukaskiej” utworzyły przy Sztabie Głównym osobny wydział do spraw ludów górskich - historyczka Z. Ch. Ibragimowa nazywa to „pierwszym ustawowym zatwierdzeniem systemu «zarządu wojskowo-ludowego», który faktycznie ukształtował się w miarę podboju kraju”(Citation: 252).
+    W 1859 roku, „w związku z reformą miejscowej administracji i wejściem w życie Przepisów o Zarządzie Głównym namiestnika Kaukazu”, Kontrola Państwowa została „pozbawiona możliwości śledzenia działalności władz miejscowych”: w składzie Zarządu Głównego namiestnika utworzono osobny departament kontroli, który odpowiadał nie przed urzędem centralnym, lecz przed samym naczelnikiem Zarządu Głównego(Citation: 252).
+    16 stycznia 1860 roku cesarz Aleksander II zatwierdził przepisy, którymi Lewe Skrzydło Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi) przemianowano na obwód terski(Citation: 252).
+    24 maja 1860 roku Bariatinski, namiestnik na Kaukazie, kazał utworzyć przy Sztabie Głównym Armii Kaukaskiej „Kancelarię do spraw zarządu góralami kaukaskimi” - później nazywała się ona „Kaukaski Zarząd Górski”, a potem „Kaukaski Zarząd Wojskowo-Ludowy”(Citation: 252).
+    25 grudnia 1860 roku zatwierdzono „tymczasowe etaty zarządu wojskowo-ludowego obwodu terskiego”: obwód podzielono na sześć okręgów - kabardyński, władykaukaski, czeczeński, kumycki, iczkeryjski i arguński(Citation: 252).
   uk: |-
     1 квітня 1858 року «Положення про управління Кавказькою Армією» створило при Головному штабі особливе відділення у справах горських народів - історик З. Х. Ібрагімова називає це «першим законодавчим затвердженням системи «військово-народного управління», що фактично склалася в міру завоювання краю»(Citation: 252).
     У 1859 році, «у зв'язку з реформою місцевої адміністрації та введенням у дію Положення про Головне управління намісника Кавказького», Держконтроль був «позбавлений можливості стежити за діяльністю місцевої влади»: у складі Головного управління намісника заснували особливий контрольний департамент, підзвітний не центральному відомству, а самому начальникові Головного управління(Citation: 252).

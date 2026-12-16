@@ -1,31 +1,30 @@
 type: procedure
 id: C0074.T0162.004
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.004:
-    en: Torture and Abuse
-    uk: Катування та знущання
-    ru: Пытки и истязания
-people: ukrainians
+  T0162.004: Torture and Abuse
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Tajná policie bolševiků týrala v zabraných městech zadržené Ukrajince: výslechy s bitím a mučením bez ohledu na pohlaví a věk, kobky ve skříních a sklepy zatopené vodou, předstírané popravy, stálí kati placení za každého zastřeleného.
+    V Kyjevě to zaznamenal Červený kříž: zpráva Ústředního výboru Ruské společnosti Červeného kříže o činnosti kyjevské tajné policie, sestavená podle pozorování zdravotních sester za únor - srpen 1919 a podepsaná úřadujícím předsedou výboru lékařem Lodyženským, popisuje výslechy: „Jakmile se člověk dostal do moci Čeky [tajné policie], ztrácel všechna lidská práva... Hned od prvního výslechu začínal křik... začínalo kruté bití doprovázené ponižováním. Věk ani pohlaví před ním nechránily“ - „čtrnáctiletou dceru herečky J. K. Čalejevové krutě zbili před očima matky, aby z dcery i z matky dostali upřímnější výpověď“, vyšetřovatel zbil 60letou Vorovskou v přítomnosti její zatčené dcery(Citation: 569).
+    Zatčené Ukrajince drželi ve sklepě bez oken zatopeném vodou a ve skříni ve zdi - v ní se podle zprávy „dalo jen sedět skrčeně“.
+    Vyšetřovali pomocí předstíraných poprav: Ustinského „odváděli na popraviště do sklepa, svlékali, pokládali na podlahu... Výstřel skutečně zazněl, ale vypočítaný tak, aby kulka proletěla blízko, ale mimo. Tak blízko, že... všechna kůže na Ustinského rukou byla spálená. Taková střelba se opakovala mnohokrát. Nakonec Ustinského zastřelili“; Solnceva nutili přihlížet popravám a zavírali ho do sklepa jako „posledního živého mezi ještě nevychladlými mrtvolami“ - v noci při výslechu zešílel, což na žádost vyšetřovatelů potvrdil psychiatr Kiričevskij, sám vězeň.
+    Jedna ze sester shrnula sedm měsíců pozorování takto: „nebyly tu vytržené nehty ani nárameníky přibité k ramenům, ani stažená kůže, ani lidé opaření vařící vodou. Ale celý jejich život byl jedním nepřetržitým mučením“(Citation: 569).
+
+    V Oděse očitý svědek, který byl vězněn v oděské tajné policii a v roce 1919 tamtéž vydal vzpomínky pod pseudonymem K. Alinin, zapsal podle slov stálého kata Abaše, jak jeden z vedoucích této tajné policie vedl výslech: ten „‚rozměňoval člověka po částech‘. Obvykle si sedal před svou oběť a začínal se jí vyptávat. - Důstojník? - mhouřil oči... a mířeným výstřelem z revolveru prostřeloval mučedníkovi ruku. - Možná plukovník? - A kulka tříštila loket“; za každého zastřeleného podle slov téhož Abaše tajná policie katovi platila(Citation: 597).
+
+    V Charkově velitel charkovské tajné policie Sajenko týral vyslýchané sám: jeho „oblíbený způsob“ podle výpovědí, které shromáždila vyšetřovací komise bílých, vypadal takto: „zabodával dýku na centimetr do těla vyslýchaného a pak jí v ráně otáčel“, týrání probíhalo „v kanceláři vyšetřovatele ‚zvláštního oddělení‘, před očima Jakimoviče, jeho pomocníků a vyšetřovatele Ljubarského“.
+    Totéž nezávisle potvrdil levý eser Karelin, vězněný v charkovské věznici: „Sajenko obvykle všechny odsouzené střílel vlastnoručně... Před námi v charkovské věznici zastřelil nemocného na nosítkách“(Citation: 562).
   en: |-
     The Bolsheviks' secret police tortured detained Ukrainians in the captured cities: interrogations with beatings and torture regardless of sex or age, closet-cells and cellars flooded with water, staged executions, staff executioners paid per person shot.
     In Kyiv this was put on record by the Red Cross: the report of the Central Committee of the Russian Red Cross Society on the activity of the Kyiv secret police, compiled from the observations of nursing sisters over February - August 1919 and signed by the committee's acting chairman, doctor Lodyzhensky, describes the interrogations: "As soon as a person fell into the power of the ChK [the secret police], he lost all human rights... From the very first interrogation the screaming began... cruel beatings began, accompanied by abuse. Neither age nor sex protected from them" - "the fourteen-year-old daughter of the actress E. K. Chaleeva was cruelly beaten before her mother's eyes, to extract more candid testimony from both daughter and mother"; an investigator beat 60-year-old Vorovskaya in the presence of her arrested daughter(Citation: 569).
@@ -37,6 +36,17 @@ description:
 
     In Kharkiv Saenko, commandant of the Kharkiv secret police, tortured the interrogated himself: his "favourite method," by testimony collected by the Whites' investigative commission, was this: "he would plunge a dagger a centimetre into the body of the person under interrogation and then turn it in the wound," and the torture went on "in the office of the investigator of the 'special department,' before the eyes of Yakimovich, his assistants and investigator Lyubarsky."
     The same was independently confirmed by the left SR Karelin, held in the Kharkiv prison: "Usually Saenko shot all the condemned with his own hand... In our presence in the Kharkiv prison he shot a sick man on a stretcher"(Citation: 562).
+  pl: |-
+    Tajna policja bolszewików katowała w zagarniętych miastach zatrzymanych Ukraińców: przesłuchania z biciem i torturami bez względu na płeć i wiek, karcery-szafy i zalane wodą piwnice, inscenizowane rozstrzelania, etatowi kaci opłacani od każdego rozstrzelanego.
+    W Kijowie udokumentował to Czerwony Krzyż: raport Komitetu Centralnego Rosyjskiego Towarzystwa Czerwonego Krzyża o działalności kijowskiej tajnej policji, sporządzony na podstawie obserwacji sióstr miłosierdzia z okresu luty - sierpień 1919 roku i podpisany przez pełniącego obowiązki przewodniczącego komitetu lekarza Łodyżenskiego, opisuje przesłuchania: „Gdy tylko człowiek dostawał się we władzę Czeka [tajnej policji], tracił wszelkie ludzkie prawa... Od pierwszego przesłuchania zaczynał się krzyk... zaczynało się okrutne bicie połączone ze znęcaniem się. Ani wiek, ani płeć nie chroniły przed nim” - „czternastoletnią córkę artystki J. K. Czalejewej okrutnie pobito na oczach matki, żeby wydobyć bardziej szczere zeznania i od córki, i od matki”, śledczy pobił 60-letnią Worowską w obecności jej aresztowanej córki(Citation: 569).
+    Aresztowanych Ukraińców trzymano w zalanej wodą piwnicy bez okien i w szafie ściennej - w niej, według raportu, „można było tylko siedzieć skulonym”.
+    Śledztwo prowadzono za pomocą inscenizowanych egzekucji: Ustinskiego „odprowadzano na miejsce egzekucji do piwnicy, rozbierano, kładziono na podłodze... Strzał rzeczywiście padał, ale tak obliczony, żeby kula przeleciała blisko, lecz obok. Tak blisko, że... cała skóra na rękach Ustinskiego była poparzona. Takie strzelanie powtarzano wiele razy. W końcu Ustinskiego zastrzelono”; Sołncewa zmuszano, by był przy egzekucjach, i zamykano w piwnicy jako „ostatniego żywego wśród niewystygłych trupów” - nocą na przesłuchaniu oszalał, co na żądanie śledczych stwierdził lekarz psychiatra Kiriczewski, sam więzień.
+    Wynik siedmiu miesięcy obserwacji jedna z sióstr ujęła tak: „nie było ani wyrwanych paznokci, ani pagonów przybitych do ramion, ani zdartej skóry, ani ludzi oparzonych wrzątkiem. Ale całe ich życie było jedną nieprzerwaną torturą”(Citation: 569).
+
+    W Odessie naoczny świadek, który siedział w areszcie odeskiej tajnej policji i wydał wspomnienia tamże w 1919 roku pod pseudonimem K. Alinin, zapisał ze słów etatowego kata Abasza, jak jeden z szefów tej tajnej policji prowadził przesłuchanie: on „«rozmieniał człowieka na części». Zwykle siadał przed swoją ofiarą i zaczynał ją wypytywać. - Oficer? - mrużył oczy... i wycelowawszy z rewolweru, przestrzeliwał dłoń męczennika. - A może pułkownik? - I kula roztrzaskiwała łokieć”; za każdego rozstrzelanego, według słów tegoż Abasza, tajna policja płaciła katu(Citation: 597).
+
+    W Charkowie komendant charkowskiej tajnej policji Sajenko sam katował przesłuchiwanych: jego „ulubiony sposób”, według zeznań zebranych przez komisję śledczą białych, wyglądał tak: „wbijał sztylet na centymetr w ciało przesłuchiwanego, a potem obracał go w ranie”, katowanie odbywało się „w gabinecie śledczego «wydziału specjalnego», na oczach Jakimowicza, jego pomocników i śledczego Lubarskiego”.
+    To samo niezależnie potwierdził lewicowy eser Karielin, który siedział w charkowskim więzieniu: „Zwykle wszystkich skazanych Sajenko rozstrzeliwał własnoręcznie... Przy nas w charkowskim więzieniu zastrzelił chorego na noszach”(Citation: 562).
   uk: |-
     Таємна поліція більшовиків катувала в захоплених містах затриманих українців: допити з побоями й тортурами без різниці статі та віку, карцери-шафи й залиті водою погреби, інсценовані розстріли, штатні кати з платою за розстріляного.
     У Києві це зафіксував Червоний Хрест: доповідь Центрального комітету Російського товариства Червоного Хреста про діяльність київської таємної поліції, складена за спостереженнями сестер милосердя за лютий - серпень 1919 року й підписана виконувачем обов'язків голови комітету лікарем Лодиженським, описує допити: «Щойно людина потрапляла у владу ЧК [таємної поліції], вона втрачала всі людські права... З першого ж допиту починався крик... починалися жорстокі, супроводжувані знущаннями, побої. Ні вік, ні стать не захищали від них» - «чотирнадцятирічну доньку артистки Є. К. Чалєєвої жорстоко побили на очах матері, щоб добитися відвертіших свідчень і від доньки, і від матері», слідчий побив 60-річну Воровську в присутності її заарештованої доньки(Citation: 569).

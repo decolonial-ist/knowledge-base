@@ -4,25 +4,26 @@ created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 tactics:
-  TA0002:
-    en: Preparation for Seizure
-    uk: Підготовка до захоплення
-    ru: Подготовка к захвату
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Pitting Neighboring Peoples Against Each Other
-  uk: Нацьковування сусідніх народів
-  ru: Стравливание соседних народов
+  TA0002: Preparation for Seizure
+  TA0004: Defense Impairment
+name: Pitting Neighboring Peoples Against Each Other
 contributors: []
 description:
+  cs: |-
+    Metropole záměrně zasévá a udržuje nepřátelství mezi sousedními původními národy, aby se navzájem oslabovaly a nespojily se proti ní.
+    Místo aby čelil jednotnému odporu, kolonizátor ho rozděluje: štve jeden národ proti druhému, vyzbrojuje a odměňuje loajální proti nepoddajným, mění společné nepřátelství vůči impériu ve vzájemné sváry podrobovaných.
+    Mechanismus se opírá o rozdíly, které už existují nebo jsou uměle rozdmýchávány - rodové, územní, konfesní - a upevňuje je jako trvalou linii rozkolu, čímž původním národům bere možnost vystoupit společně.
+    Metropole přitom šetří vlastní vojska, část potlačování přenáší na poštvanou stranu a sebe staví do role rozhodčího.
   en: |-
     The metropole deliberately sows and sustains enmity between neighboring Indigenous peoples so that they weaken one another and do not unite against it.
     Instead of confronting a united resistance, the colonizer divides it: it sets one people against another, arms and rewards the loyal against the defiant, and converts the shared hostility toward the empire into mutual discord among those being subjugated.
     The mechanism relies on already existing or artificially inflamed differences — clan-based, territorial, confessional — and entrenches them as a permanent line of division, depriving Indigenous peoples of the ability to act together.
     The metropole meanwhile preserves its own troops, shifting part of the suppression onto the incited side and presenting itself as an arbiter.
+  pl: |-
+    Metropolia celowo sieje i podtrzymuje wrogość między sąsiednimi rdzennymi narodami, żeby osłabiały się nawzajem i nie zjednoczyły się przeciw niej.
+    Zamiast mierzyć się ze zjednoczonym oporem, kolonizator go dzieli: szczuje jeden naród na drugi, zbroi i nagradza lojalnych przeciw niepokornym, zamienia wspólną wrogość wobec imperium we wzajemne waśnie podbijanych.
+    Mechanizm opiera się na istniejących już lub sztucznie rozdmuchiwanych różnicach - rodowych, terytorialnych, wyznaniowych - i utrwala je jako stałą linię podziału, odbierając rdzennym narodom możliwość wspólnego wystąpienia.
+    Metropolia oszczędza przy tym własne wojska, przerzucając część tłumienia na stronę, którą poszczuła, i przedstawiając siebie jako arbitra.
   uk: |-
     Метрополія навмисно сіє та підтримує ворожнечу між сусідніми корінними народами, щоб вони ослаблювали одне одного й не об'єдналися проти неї.
     Замість того щоб протистояти єдиному опору, колонізатор розділяє його: нацьковує один народ на інший, озброює та винагороджує лояльних проти непокірних, переводить спільну ворожість до імперії у взаємний розбрат підкорюваних.

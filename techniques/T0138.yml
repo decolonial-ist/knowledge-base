@@ -4,19 +4,19 @@ created: 2026-04-27
 modified: 2026-08-30
 version: '1.3'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Nuclear Blackmail
-  uk: Ядерний шантаж
-  ru: Ядерный шантаж
+  TA0004: Defense Impairment
+name: Nuclear Blackmail
 contributors: []
 description:
+  cs: |-
+    Agresoři využívají hrozbu použití jaderných zbraní nebo vytvářejí rizika radiační katastrofy (tím, že se vojensky zmocňují jaderných elektráren).
+    Cílem je zastrašit světové společenství, odradit od pomoci zvenčí a donutit stát, který je obětí, ke kapitulaci(Citation: 2).
   en: |-
     Aggressors use the threat of nuclear weapons or create risks of a radiation disaster (through the military seizure of nuclear power plants).
     This is done to intimidate the international community, deter external assistance, and coerce the victim state into capitulation(Citation: 2).
+  pl: |-
+    Agresorzy posługują się groźbą użycia broni jądrowej albo stwarzają ryzyko katastrofy radiacyjnej (przez zbrojne zagarnięcie elektrowni atomowych).
+    Robi się to po to, by zastraszyć społeczność międzynarodową, powstrzymać pomoc z zewnątrz i zmusić państwo-ofiarę do kapitulacji(Citation: 2).
   uk: |-
     Агресори використовують загрозу застосування ядерної зброї або створюють ризики радіаційної катастрофи (шляхом воєнного захоплення атомних електростанцій).
     Це робиться для залякування світової спільноти, стримування зовнішньої допомоги та примушення держави-жертви до капітуляції(Citation: 2).

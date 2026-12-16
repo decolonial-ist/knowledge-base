@@ -1,31 +1,124 @@
 type: procedure
 id: C1193.T0165
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0165:
-    en: Indiscriminate Attacks
-    uk: Невибіркові напади
-    ru: Неизбирательные нападения
-people: nokhchi
+  T0165: Indiscriminate Attacks
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Ruská vojska bombardovala a ostřelovala města Ičkerie a nerozlišovala přitom obytné domy od vojenských cílů(Citation: 27).
+
+    Ruské letectvo shazovalo na Ičkerii neřízené bomby a kazetové bomby s kuličkami nebo jehlami(Citation: 27).
+    Posádky ruských vrtulníků střílely na města a vesnice neřízenými raketami(Citation: 986)(Citation: 988).
+    Okupační vojska ostřelovala obytné čtvrti z hlavňového dělostřelectva, minometů a salvových raketometů „Grad“ a „Uragan“, které nemohou vést mířenou palbu(Citation: 27).
+    V Grozném, hlavním městě Ičkerie, shazovali ruští vojáci na obytné domy s lidmi hlubinné bomby, jakými se potápějí ponorky.
+    Taková bomba prorazí desítku betonových stropů a vybuchne uvnitř domu(Citation: 27).
+
+    Okupanti ostřelovali tržiště a nemocnice(Citation: 27).
+    Ruská vojska bombardovala vesnice před útokem, po zabrání i během „příměří“ s Ičkerií (více: „Falešné příměří“)(Citation: 27).
+
+    Ruští letci bombardovali a dělostřelci ostřelovali města a vesnice Ičkerie po celou válku, od září 1994 do srpna 1996.
+    2. září 1994 ruští letci zasáhli raketami tři vesnice dvacet kilometrů od Grozného(Citation: 710)(Citation: 1338).
+    23. listopadu letci ostřelovali drůbežárnu v Šali a zranili sedm čečenských civilistů(Citation: 1339).
+    25. listopadu letci udeřili na letiště v Grozném a na obytné domy vedle něj a podle různých údajů zabili tři nebo šest lidí(Citation: 1087)(Citation: 1059).
+    26. listopadu, když ruští tankisté útočili na Groznyj, letci město ostřelovali.
+    Podle údajů agentury Čečenpress zabili tankisté a letci 25 až 39 civilistů(Citation: 1158)(Citation: 1424)(Citation: 2375).
+    29. listopadu letci ostřelovali raketami letiště a centrum Grozného a podle údajů Departementu státní bezpečnosti Ičkerie zabili 14 lidí(Citation: 1340)(Citation: 1159).
+    30. listopadu ruské letectvo dvakrát bombardovalo Groznyj a podle slov poradce prezidenta Ičkerie zabilo až 80 lidí(Citation: 1087)(Citation: 1415).
+    3. prosince 1994 ruský letec shodil bombu na pětipodlažní obytný dům v Argunu, městě východně od Grozného, ale bomba prorazila zeď a nevybuchla(Citation: 986).
+    12. prosince ruští letci z vrtulníků a letadel bombardovali obytné čtvrti Dolinského, osady severozápadně od Grozného(Citation: 26)(Citation: 27).
+    13. prosince letci ostřelovali čtyři auta s uprchlíky u vesnice Novyj Šaroj na západě Ičkerie a zabili tři uprchlíky(Citation: 27)(Citation: 986).
+
+    Od 18. prosince 1994 ruské letectvo bombardovalo Groznyj a od 19. prosince do útoku 31. prosince - každý den(Citation: 27).
+    Velitel ruského vojenského letectva Dějněkin 21. března 1995 řekl v rozhovoru pro deník Moskovskij komsomolec, že do 29. prosince letci kvůli špatnému počasí nemohli nad městem používat bomby a rakety s laserovým nebo televizním naváděním.
+    Ruští letci shazovali na město neřízené bomby skrz mraky z výšky pěti až sedmi kilometrů, kdy podle velitelových slov „zem není vůbec vidět“(Citation: 27).
+    V lednu a únoru 1995 ruská vojska ostřelovala obytné čtvrti Grozného z hlavňového dělostřelectva a salvových raketometů a letci město bombardovali.
+    Andrej Mironov, ruský ochránce lidských práv, který v Grozném prožil tři měsíce, v únoru 1996 v Moskvě vyprávěl veřejnému tribunálu ruské nadace Glasnosť: „A pak ostřelování skončí, vyjdeš z domu a vidíš: tady mrtvoly, tam mrtvoly. Leží tam staří lidé. Vedle sáňky, na sáňkách konev s vodou“.
+    O jehlách, kterými okupanti plnili granáty a bomby, řekl ochránce lidských práv tribunálu: „Byl jimi zasypaný celý Groznyj. Tyto prvky se hodí jen k zasažení nechráněných lidí“(Citation: 986).
+    Ochránci lidských práv z Memorialu píší, že ruští letci vědomě bombardovali Groznyj bez míření a že takové údery nevyhnutelně zabíjely mnoho obyvatel města.
+    Podle odhadu Pozorovatelské mise ruských lidskoprávních organizací zabili okupanti od prosince 1994 do března 1995 ve městě 25-29 tisíc civilistů (více: „Masové vraždění civilistů“)(Citation: 27).
+
+    V noci na 21. prosince 1994 ruští dělostřelci zasáhli granátem dům v Novoarťomovu, vesnici u Grozného, a zabili pět dětí.
+    Další dvě čečenské dívky z tohoto domu zemřely na následky zranění v nemocnici(Citation: 27).
+    24. prosince leželo v márnici Ústřední republikové nemocnice v Grozném 19 neidentifikovaných těl obyvatel města, které zabili ruští letci(Citation: 27).
+    Od 26. do 28. prosince 1994 ruské letectvo bombardovalo asi 40 vesnic(Citation: 27).
+    29. prosince přivezli do márnice Ústřední republikové nemocnice těla dvou dětí, dvou žen a dalších čtyř lidí, které ruští dělostřelci zabili při ostřelování okrajů Grozného(Citation: 27).
+
+    3. ledna 1995 ruští letci ostřelovali autobusovou zastávku u vesnice Staryje Atagi jižně od Grozného a zabili tam řidiče nákladního auta, které stálo vedle, a několik dalších lidí(Citation: 654).
+    Téhož dne ruské letectvo shodilo kazetové bomby na bazar, nemocnici a trh s auty v Šali(Citation: 27)(Citation: 986).
+    Podle výpočtů ochránce lidských práv Andreje Mironova zabili letci jedinou bombou na trhu s auty 130 až 160 lidí(Citation: 986).
+    31. ledna dělostřelci ostřelovali Samašky a v Čapajevově ulici zabili čtyři lidi.
+    2. února dělostřelci zasáhli z minometu jeden dvůr v této ulici a ráno zabili ženu a 14letou dívku a odpoledne - tři lidi na pohřbu(Citation: 662).
+    11. nebo 12. března 1995 letci bombardovali Mozdockou ulici v Šali a zničili v ní 68 domů(Citation: 27).
+    22.-23. března posádka ruského vrtulníku ostřelovala nákladní auto s uprchlíky u vesnice Mesker-Jurt nedaleko Šali a zabila řidiče a spolujezdce(Citation: 27).
+    26. března posádky šesti ruských vrtulníků ostřelovaly raketami Samašky a těžce zranily čtyři lidi(Citation: 662).
+    6. dubna dělostřelci ostřelovali z „Gradu“ a raketami Niki-Chitu, horskou vesnici na jihovýchodě Ičkerie, a zabili dvě čečenské děti(Citation: 27)(Citation: 739).
+    24. dubna 1995 letci bombardovali Nožaj-Jurt, vesnici na jihovýchodě republiky, kde nebyli bojovníci armády Ičkerie, a zabili čtyři Čečence(Citation: 739)(Citation: 655).
+    Podle údajů mezinárodní organizace Lékaři bez hranic přivezli za 15 dní před 27. květnem 1995 do nemocnice v Šatoji, horské vesnici na jihu Ičkerie, 74 lidí, které zranili ruští letci(Citation: 1381).
+    8. října 1995 ruští letci bombardovali Rošni-Ču, vesnici jihozápadně od Grozného, a podle slov vesničanů zabili 28 lidí - čečenských civilistů a bojovníků armády Ičkerie(Citation: 1435)(Citation: 27).
+    Od 14. do 20. prosince 1995 ruská vojska ostřelovala a bombardovala obytné čtvrti, nemocnice a mešitu v Gudermesu, druhém největším městě Ičkerie(Citation: 27).
+    Velitel okupačních vojsk Škirko uvedl 267 civilistů zabitých v Gudermesu(Citation: 27)(Citation: 656).
+
+    Od 11. do 20. února 1996 ruská vojska ostřelovala Novogrozněnskij, osadu na východě Ičkerie, a podle údajů agentury Agence France-Presse zabila nejméně 50 čečenských civilistů(Citation: 27).
+    Jaromír Štětina, zpravodaj české agentury Epicentrum, se na tiskové konferenci zeptal velitele okupační armády Tichomirova, zda generál ví o civilistech v osadě.
+    Velitel novináři odpověděl: „Nemůžeme určit rozdíl mezi ozbrojencem [tak Rusové nazývali bojovníky Ozbrojených sil Ičkerie] a civilním obyvatelem“(Citation: 988).
+    Do prvních březnových dnů roku 1996 dělostřelci ničili vesnice Alleroj a Centoroj, kam byli obránci osady nuceni ustoupit, a v ostřelování pokračovali i poté, co odtud obránci odešli.
+    Dělostřelci v těchto vesnicích zabili čečenské civilisty(Citation: 27).
+    Od 3. do 9. března dělostřelci ostřelovali Sernovodsk, vesnici na západě Ičkerie, a zabili nejméně 45 civilistů(Citation: 27).
+    Od 6. do 8. března, kdy Ozbrojené síly Ičkerie osvobodily větší část Grozného, ruská vojska ostřelovala obytné čtvrti města a po odchodu obránců ještě několik dní - jeho jižní čtvrti.
+    Podle údajů ruské vojenské prokuratury zahynulo v Grozném ve dnech 6.-11. března 250 civilistů(Citation: 1127)(Citation: 27).
+
+    V noci na 14. března 1996 ruská vojska obklíčila Samašky, vesnici na západě Ičkerie, kde žilo asi 12 000 lidí.
+    15. března dali ruští vojáci Čečencům ve vesnici dvě hodiny na odchod před útokem a asi polovina z nich odejít nestihla (více: „Falešný koridor“).
+    V 10:16 začala ruská vojska ostřelovat Samašky z obrněných transportérů, tanků, hlavňového dělostřelectva a minometů, z vrtulníků a letadel a Čečenci, kteří ve vesnici zůstali, se schovávali ve sklepech(Citation: 27).
+    Viktor Kuročkin, poslanec ruského parlamentu, 24. dubna 1996 v Moskvě vyprávěl tribunálu Glasnosti: „Pracovalo tam osm nebo deset ‚Uraganů‘ [salvových raketometů] — a to je ta nejstrašnější zbraň pro obydlená místa“(Citation: 988).
+    Ochránce lidských práv Andrej Mironov byl 17. března ve Slepcovské, stanici v Ingušsku ovládaném Ruskem, a 20. dubna tribunálu vyprávěl: „Počítal jsem výbuchy. Nejdřív to byl jeden výbuch za sekundu, potom víc. Vesnice byla ostřelována asi šest dní. Z toho zhruba pět dní — jeden výbuch za sekundu nebo o něco častěji (1-2 výbuchy za sekundu), tedy nejméně 70 tisíc granátů za den“(Citation: 988).
+    Do 19. března, kdy ruská vojska otevřela cestu z obklíčení, zničili okupanti v Samaškách téměř všechny domy(Citation: 27).
+    Zdroje se rozcházejí v počtu čečenských civilistů, které okupanti ve vesnici během útoku zabili: 35 podle seznamu vesničanů(Citation: 27), nebo asi 600 podle slov lékařky, která v Samaškách léčila lidi(Citation: 1127)(Citation: 988).
+
+    28. března 1996 ruský letec shodil dvě bomby na Katyr-Jurt, vesnici jihozápadně od Grozného, a zabil devět lidí z rodiny Chažgirijevových, mezi nimi dvě těhotné ženy a čtyři děti(Citation: 27)(Citation: 988).
+    3. a 4. dubna 1996 letci bombardovali Šalaži, vesnici jihozápadně od Grozného, a zabili tři Čečence(Citation: 27)(Citation: 988).
+    25. dubna 1996 letci bombardovali Šali obklíčené ruskými vojsky, kde zůstávalo asi 50 tisíc civilistů(Citation: 1395).
+    Letci zabili čečenské civilisty a zranili, jak řekl přednosta Šalinského okresu agentuře Interfax, 29 lidí(Citation: 27).
+    Téhož dne ruské letectvo bombardovalo Čiški, horskou vesnici jižně od Grozného, a zabilo jednu Čečenku(Citation: 27).
+    7. května posádky pěti ruských vrtulníků udeřily na Urus-Martan, město jihozápadně od Grozného, a zabily na tržišti pět Čečenců(Citation: 27)(Citation: 1278).
+    10. a 12. května posádky vrtulníků město znovu ostřelovaly a pokaždé zabily jednoho člověka(Citation: 27)(Citation: 988).
+
+    V červenci 1996 ruská vojska ostřelovala a bombardovala Gechi, vesnici jihozápadně od Grozného, a podle údajů deníku Izvestija zabila 19 čečenských civilistů(Citation: 27)(Citation: 1364).
+    Dělostřelci ostřelovali z „Gradu“ a „Uraganu“ Machkety, horskou vesnici Vedenského okresu na jihovýchodě Ičkerie, a do 15. července tam zabili 25 čečenských civilistů(Citation: 27)(Citation: 1127)(Citation: 1364).
+    15. července posádky sedmi ruských vrtulníků zničily raketami šest domů ve vesnici Staryje Atagi (více: „Kolektivní tresty“)(Citation: 1127)(Citation: 1363).
+    V červenci 1996 ruská vojska při ostřelování Darga, Belgatoje, Vedena a dalších vesnic Vedenského okresu zabila nejméně 30 Čečenců(Citation: 1127).
+    Od 20. července do prvních srpnových dnů roku 1996 ruští letci nepřetržitě bombardovali vesnice pěti okresů na jihu republiky(Citation: 27).
+
+    V srpnu 1996, když armáda Ičkerie zaútočila na okupanty v Grozném, ruští letci město bombardovali, přestože jim nízká oblačnost nedovolovala mířit(Citation: 27).
+    Podle odhadu novinářů zabili okupanti v Grozném od 6. do 22. srpna 1996 asi 2000 civilních obyvatel města.
+    Ochránci lidských práv z Memorialu píší, že přesné počty nikdo nevedl(Citation: 27).
+    7. srpna letci zničili chirurgické oddělení 4. městské nemocnice a zabili sedm zdravotníků(Citation: 27).
+    14. srpna posádka ruského vrtulníku pět kilometrů od Grozného ostřelovala osobní auta s civilisty a zabila nejméně čtyři lidi, mezi nimi dvě děti(Citation: 1273).
+    Téhož dne ruští letci bombardovali Komsomolskoje, vesnici severovýchodně od Grozného, a zabili devět Čečenců(Citation: 1274).
+    17. srpna 1996 vojáci 101. brigády vnitřních vojsk ministerstva vnitra Ruska (předchůdci dnešní Rosgvardie) stříleli ze samopalů, kulometů obrněných vozidel a minometů na obytné domy u „15. městečka“, své základny v Grozném, a zabili čtyři lidi(Citation: 921).
+    Od 19. do 21. srpna ruští dělostřelci ostřelovali v Grozném Černorečje, jižní část města(Citation: 27), Gribojedovovu ulici(Citation: 27) a náměstí Minutka(Citation: 1127) a 20. srpna vypálili na město 60 raket „Gradu“(Citation: 27)(Citation: 1127).
+    V Černorečji 19. srpna dělostřelci zabili starší ženu(Citation: 27).
+    21. srpna letci shodili z velké výšky zápalné bomby na pětipodlažní domy v ulicích Sajchanovově a Uljanovově, kde nebyli bojovníci armády Ičkerie(Citation: 1127)(Citation: 27).
+    Domy uvnitř vyhořely a lidé, kteří se schovávali ve sklepech, přežili(Citation: 27).
+
+    Ochránci lidských práv z Memorialu píší, že střelba bez rozlišování cílů byla po celou válku jedním z hlavních rysů počínání ruských vojáků a že bombardováním a ostřelováním nejvíc trpěli civilisté(Citation: 27).
+    25. ledna 1996 zvláštní zpravodaj OSN pro mimosoudní popravy napsal ve zprávě pro Komisi OSN pro lidská práva, že ruští vojáci zabili tisíce občanů Ičkerie, mimo jiné když úmyslně a bez rozlišování ostřelovali obytné čtvrti z těžkých zbraní a bombardovali je(Citation: 739).
+    Není známo, kolik takových zločinů spáchala okupační vojska od září 1994 do srpna 1996.
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russian troops bombed and shelled the towns of Ichkeria without distinguishing residential houses from military targets(Citation: 27).
@@ -131,6 +224,111 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Wojska rosyjskie bombardowały i ostrzeliwały miasta Iczkerii, nie odróżniając domów mieszkalnych od celów wojskowych(Citation: 27).
+
+    Rosyjskie lotnictwo zrzucało na Iczkerię bomby niekierowane i bomby kasetowe z kulkami lub igłami(Citation: 27).
+    Załogi rosyjskich śmigłowców strzelały do miast i wsi niekierowanymi rakietami(Citation: 986)(Citation: 988).
+    Wojska okupacyjne ostrzeliwały dzielnice mieszkalne z artylerii lufowej, moździerzy i wieloprowadnicowych wyrzutni rakietowych „Grad” i „Uragan”, które nie mogą razić celnie(Citation: 27).
+    W Groznym, stolicy Iczkerii, rosyjscy wojskowi zrzucali na domy mieszkalne z ludźmi bomby głębinowe, którymi zatapia się okręty podwodne.
+    Taka bomba przebija około dziesięciu betonowych stropów i wybucha wewnątrz domu(Citation: 27).
+
+    Okupanci ostrzeliwali targowiska i szpitale(Citation: 27).
+    Wojska rosyjskie bombardowały wsie przed szturmem, po ich zagarnięciu i podczas „rozejmów” z Iczkerią (więcej: „Fałszywy rozejm”)(Citation: 27).
+
+    Rosyjscy lotnicy bombardowali, a artylerzyści ostrzeliwali miasta i wsie Iczkerii przez całą wojnę, od września 1994 roku do sierpnia 1996 roku.
+    2 września 1994 roku rosyjscy lotnicy uderzyli rakietami w trzy wsie dwadzieścia kilometrów od Groznego(Citation: 710)(Citation: 1338).
+    23 listopada lotnicy ostrzelali fermę drobiu w Szali i ranili siedmiu czeczeńskich cywilów(Citation: 1339).
+    25 listopada lotnicy uderzyli w lotnisko w Groznym i w pobliskie domy mieszkalne i, według różnych danych, zabili trzy albo sześć osób(Citation: 1087)(Citation: 1059).
+    26 listopada, gdy rosyjscy czołgiści szturmowali Grozny, lotnicy ostrzeliwali miasto.
+    Według agencji „Czeczenpress” czołgiści i lotnicy zabili od 25 do 39 cywilów(Citation: 1158)(Citation: 1424)(Citation: 2375).
+    29 listopada lotnicy ostrzelali rakietami lotnisko i centrum Groznego i, według Departamentu Bezpieczeństwa Państwowego Iczkerii, zabili 14 osób(Citation: 1340)(Citation: 1159).
+    30 listopada rosyjskie lotnictwo dwukrotnie bombardowało Grozny i, jak powiedział doradca prezydenta Iczkerii, zabiło do 80 osób(Citation: 1087)(Citation: 1415).
+    3 grudnia 1994 roku rosyjski lotnik zrzucił bombę na pięciokondygnacyjny blok mieszkalny w Argunie, mieście na wschód od Groznego, ale bomba przebiła ścianę i nie wybuchła(Citation: 986).
+    12 grudnia rosyjscy lotnicy ze śmigłowców i samolotów bombardowali dzielnice mieszkalne Dolinskiego, osiedla na północny zachód od Groznego(Citation: 26)(Citation: 27).
+    13 grudnia lotnicy ostrzelali cztery samochody z uchodźcami koło wsi Nowy Szaroj na zachodzie Iczkerii i zabili trzech uchodźców(Citation: 27)(Citation: 986).
+
+    Od 18 grudnia 1994 roku rosyjskie lotnictwo bombardowało Grozny, a od 19 grudnia do szturmu 31 grudnia - codziennie(Citation: 27).
+    Dowódca rosyjskiego lotnictwa wojskowego Diejniekin 21 marca 1995 roku powiedział w wywiadzie dla gazety „Moskowskij Komsomolec”, że do 29 grudnia z powodu złej pogody lotnicy nie mogli używać nad miastem bomb i rakiet naprowadzanych laserowo lub telewizyjnie.
+    Rosyjscy lotnicy zrzucali na miasto bomby niekierowane przez chmury z wysokości pięciu-siedmiu kilometrów, gdy, według słów dowódcy, „ziemi w ogóle nie widać”(Citation: 27).
+    W styczniu i lutym 1995 roku wojska rosyjskie ostrzeliwały dzielnice mieszkalne Groznego z artylerii lufowej i wieloprowadnicowych wyrzutni rakietowych, a lotnicy bombardowali miasto.
+    Andriej Mironow, rosyjski obrońca praw człowieka, który spędził w Groznym trzy miesiące, w lutym 1996 roku opowiedział w Moskwie trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „I oto ostrzał się skończył, wychodzisz z domu i widzisz: tu trupy, tam trupy. Leżą starzy ludzie. Obok sanki, na sankach bańka z wodą”.
+    O igłach, którymi okupanci napełniali pociski i bomby, obrońca praw człowieka powiedział trybunałowi: „Cały Grozny był nimi zasypany. Te elementy nadają się tylko do rażenia nieosłoniętych ludzi”(Citation: 986).
+    Obrońcy praw człowieka z „Memoriału” piszą, że rosyjscy lotnicy świadomie bombardowali Grozny bez celowania i że takie uderzenia nieuchronnie zabijały wielu mieszkańców miasta.
+    Według szacunków Misji Obserwacyjnej rosyjskich organizacji praw człowieka od grudnia 1994 roku do marca 1995 roku okupanci zabili w mieście 25-29 tysięcy cywilów (więcej: „Masowe zabójstwa cywilów”)(Citation: 27).
+
+    W nocy z 20 na 21 grudnia 1994 roku rosyjscy artylerzyści trafili pociskiem w dom w Nowoartiomowie, wsi koło Groznego, i zabili pięcioro dzieci.
+    Jeszcze dwie czeczeńskie dziewczynki z tego domu zmarły z ran w szpitalu(Citation: 27).
+    24 grudnia w kostnicy Centralnego Szpitala Republikańskiego w Groznym leżało 19 niezidentyfikowanych ciał mieszkańców miasta, których zabili rosyjscy lotnicy(Citation: 27).
+    Od 26 do 28 grudnia 1994 roku rosyjskie lotnictwo bombardowało około 40 wsi(Citation: 27).
+    29 grudnia do kostnicy Centralnego Szpitala Republikańskiego przywieziono ciała dwojga dzieci, dwóch kobiet i jeszcze czterech osób, które rosyjscy artylerzyści zabili podczas ostrzału obrzeży Groznego(Citation: 27).
+
+    3 stycznia 1995 roku rosyjscy lotnicy ostrzelali przystanek autobusowy koło Starych Atagów, wsi na południe od Groznego, i zabili tam kierowcę stojącej obok ciężarówki i jeszcze kilka osób(Citation: 654).
+    Tego dnia rosyjskie lotnictwo zrzuciło bomby kasetowe na bazar, szpital i giełdę samochodową w Szali(Citation: 27)(Citation: 986).
+    Według obliczeń obrońcy praw człowieka Andrieja Mironowa jedną bombą na giełdzie samochodowej lotnicy zabili od 130 do 160 osób(Citation: 986).
+    31 stycznia artylerzyści ostrzelali Samaszki i zabili na ulicy Czapajewa cztery osoby.
+    2 lutego artylerzyści trafili z moździerza w jedno podwórze przy tej ulicy i zabili rano kobietę i 14-letnią dziewczynkę, a w ciągu dnia - trzy osoby na pogrzebie(Citation: 662).
+    11 lub 12 marca 1995 roku lotnicy bombardowali ulicę Mozdokską w Szali i zburzyli przy niej 68 domów(Citation: 27).
+    22-23 marca załoga rosyjskiego śmigłowca ostrzelała ciężarówkę z uchodźcami koło wsi Mesker-Jurt w pobliżu Szali i zabiła kierowcę i pasażera(Citation: 27).
+    26 marca załogi sześciu rosyjskich śmigłowców ostrzelały rakietami Samaszki i ciężko raniły cztery osoby(Citation: 662).
+    6 kwietnia artylerzyści ostrzelali z „Gradu” i rakietami Niki-Chitę, górską wieś na południowym wschodzie Iczkerii, i zabili dwoje czeczeńskich dzieci(Citation: 27)(Citation: 739).
+    24 kwietnia 1995 roku lotnicy bombardowali Nożaj-Jurt, wieś na południowym wschodzie republiki, gdzie nie było bojowników armii Iczkerii, i zabili czterech Czeczenów(Citation: 739)(Citation: 655).
+    Według międzynarodowej organizacji „Lekarze bez Granic” w ciągu 15 dni przed 27 maja 1995 roku do szpitala w Szatoju, górskiej wsi na południu Iczkerii, przywieziono 74 osoby, które ranili rosyjscy lotnicy(Citation: 1381).
+    8 października 1995 roku rosyjscy lotnicy bombardowali Roszni-Czu, wieś na południowy zachód od Groznego, i, według mieszkańców wsi, zabili 28 osób - czeczeńskich cywilów i bojowników armii Iczkerii(Citation: 1435)(Citation: 27).
+    Od 14 do 20 grudnia 1995 roku wojska rosyjskie ostrzeliwały i bombardowały dzielnice mieszkalne, szpitale i meczet Gudermesu, drugiego co do wielkości miasta Iczkerii(Citation: 27).
+    Dowódca wojsk okupacyjnych Szkirko podał liczbę 267 cywilów zabitych w Gudermesie(Citation: 27)(Citation: 656).
+
+    Od 11 do 20 lutego 1996 roku wojska rosyjskie ostrzeliwały Nowogroznienskij, osiedle na wschodzie Iczkerii, i, według agencji Agence France-Presse, zabiły co najmniej 50 czeczeńskich cywilów(Citation: 27).
+    Jaromír Štětina, korespondent czeskiej agencji „Epicentrum”, na konferencji prasowej zapytał dowódcę armii okupacyjnej Tichomirowa, czy generał wie o cywilach w osiedlu.
+    Dowódca odpowiedział dziennikarzowi: „Nie możemy ustalić różnicy między bojówkarzem [tak Rosjanie nazywali bojowników Sił Zbrojnych Iczkerii] a cywilnym mieszkańcem”(Citation: 988).
+    Do pierwszych dni marca 1996 roku artylerzyści burzyli wsie Alleroj i Centoroj, dokąd byli zmuszeni wycofać się obrońcy osiedla, i dalej je ostrzeliwali po tym, jak obrońcy stamtąd odeszli.
+    Artylerzyści zabili w tych wsiach czeczeńskich cywilów(Citation: 27).
+    Od 3 do 9 marca artylerzyści ostrzeliwali Siernowodsk, wieś na zachodzie Iczkerii, i zabili co najmniej 45 cywilów(Citation: 27).
+    Od 6 do 8 marca, gdy Siły Zbrojne Iczkerii wyzwoliły większą część Groznego, wojska rosyjskie ostrzeliwały dzielnice mieszkalne miasta, a po odejściu obrońców jeszcze przez kilka dni - jego południowe dzielnice.
+    Według rosyjskiej prokuratury wojskowej w dniach 6-11 marca w Groznym zginęło 250 cywilów(Citation: 1127)(Citation: 27).
+
+    W nocy z 13 na 14 marca 1996 roku wojska rosyjskie otoczyły Samaszki, wieś na zachodzie Iczkerii, gdzie mieszkało około 12 000 osób.
+    15 marca rosyjscy wojskowi dali Czeczenom we wsi dwie godziny na wyjście przed szturmem i około połowy z nich nie zdążyło wyjść (więcej: „Fałszywy korytarz”).
+    O 10:16 wojska rosyjskie zaczęły ostrzeliwać Samaszki z transporterów opancerzonych, czołgów, artylerii lufowej i moździerzy, ze śmigłowców i samolotów, a Czeczeni, którzy zostali we wsi, chowali się w piwnicach(Citation: 27).
+    Wiktor Kuroczkin, deputowany rosyjskiego parlamentu, 24 kwietnia 1996 roku w Moskwie opowiedział trybunałowi „Głasnosti”: „Działało tam osiem albo dziesięć «Uraganów» [wieloprowadnicowych wyrzutni rakietowych], — a to najstraszniejsza broń dla zamieszkanych miejscowości”(Citation: 988).
+    Obrońca praw człowieka Andriej Mironow 17 marca był w Slepcowskiej, stanicy w kontrolowanej przez Rosję Inguszetii, i 20 kwietnia opowiedział trybunałowi: „Liczyłem wybuchy. Najpierw był to jeden wybuch na sekundę, potem więcej. Wieś ostrzeliwano jakieś sześć dni. Z tego mniej więcej pięć dni — jeden wybuch na sekundę albo trochę częściej (1-2 wybuchy na sekundę), czyli nie mniej niż 70 tysięcy pocisków na dobę”(Citation: 988).
+    Do 19 marca, gdy wojska rosyjskie otworzyły wyjście z okrążenia, okupanci zburzyli w Samaszkach prawie wszystkie domy(Citation: 27).
+    Źródła podają różne liczby czeczeńskich cywilów, których okupanci zabili we wsi podczas szturmu: 35 według listy mieszkańców wsi(Citation: 27) albo około 600 według lekarki, która leczyła ludzi w Samaszkach(Citation: 1127)(Citation: 988).
+
+    28 marca 1996 roku rosyjski lotnik zrzucił dwie bomby na Katyr-Jurt, wieś na południowy zachód od Groznego, i zabił dziewięć osób z rodziny Chażgirijewów, wśród nich dwie ciężarne kobiety i czworo dzieci(Citation: 27)(Citation: 988).
+    3 i 4 kwietnia 1996 roku lotnicy bombardowali Szałaży, wieś na południowy zachód od Groznego, i zabili trzech Czeczenów(Citation: 27)(Citation: 988).
+    25 kwietnia 1996 roku lotnicy bombardowali otoczone przez wojska rosyjskie Szali, gdzie pozostawało około 50 tysięcy cywilów(Citation: 1395).
+    Lotnicy zabili czeczeńskich cywilów, a ranili, jak powiedział agencji „Interfax” naczelnik rejonu szalińskiego, 29 osób(Citation: 27).
+    Tego dnia rosyjskie lotnictwo bombardowało Cziszki, górską wieś na południe od Groznego, i zabiło jedną Czeczenkę(Citation: 27).
+    7 maja załogi pięciu rosyjskich śmigłowców uderzyły w Urus-Martan, miasto na południowy zachód od Groznego, i zabiły na targowisku pięciu Czeczenów(Citation: 27)(Citation: 1278).
+    10 i 12 maja załogi śmigłowców znów ostrzelały miasto i za każdym razem zabiły po jednej osobie(Citation: 27)(Citation: 988).
+
+    W lipcu 1996 roku wojska rosyjskie ostrzeliwały i bombardowały Gechi, wieś na południowy zachód od Groznego, i, według gazety „Izwiestija”, zabiły 19 czeczeńskich cywilów(Citation: 27)(Citation: 1364).
+    Artylerzyści ostrzeliwali z „Gradu” i „Uraganu” Machkety, górską wieś rejonu wedeńskiego na południowym wschodzie Iczkerii, i do 15 lipca zabili tam 25 czeczeńskich cywilów(Citation: 27)(Citation: 1127)(Citation: 1364).
+    15 lipca załogi siedmiu rosyjskich śmigłowców zburzyły rakietami sześć domów w Starych Atagach (więcej: „Kary zbiorowe”)(Citation: 1127)(Citation: 1363).
+    W lipcu 1996 roku, ostrzeliwując Dargo, Belgatoj, Wedeno i inne wsie rejonu wedeńskiego, wojska rosyjskie zabiły co najmniej 30 Czeczenów(Citation: 1127).
+    Od 20 lipca do pierwszych dni sierpnia 1996 roku rosyjscy lotnicy bez przerwy bombardowali wsie pięciu rejonów na południu republiki(Citation: 27).
+
+    W sierpniu 1996 roku, gdy armia Iczkerii atakowała okupantów w Groznym, rosyjscy lotnicy bombardowali miasto, choć niskie chmury nie pozwalały im celować(Citation: 27).
+    Według szacunków dziennikarzy od 6 do 22 sierpnia 1996 roku okupanci zabili w Groznym około 2000 cywilnych mieszkańców miasta.
+    Obrońcy praw człowieka z „Memoriału” piszą, że nikt nie prowadził dokładnych obliczeń(Citation: 27).
+    7 sierpnia lotnicy zburzyli oddział chirurgiczny Szpitala Miejskiego nr 4 i zabili siedmiu pracowników medycznych(Citation: 27).
+    14 sierpnia załoga rosyjskiego śmigłowca pięć kilometrów od Groznego ostrzelała samochody osobowe z cywilami i zabiła co najmniej cztery osoby, wśród nich dwoje dzieci(Citation: 1273).
+    Tego dnia rosyjscy lotnicy bombardowali Komsomolskoje, wieś na północny wschód od Groznego, i zabili dziewięciu Czeczenów(Citation: 1274).
+    17 sierpnia 1996 roku żołnierze 101. brygady wojsk wewnętrznych MSW Rosji (poprzednicy dzisiejszej Rosgwardii) strzelali z automatów, karabinów maszynowych wozów opancerzonych i moździerzy do domów mieszkalnych koło „15. miasteczka”, swojej bazy w Groznym, i zabili cztery osoby(Citation: 921).
+    Od 19 do 21 sierpnia rosyjscy artylerzyści ostrzeliwali w Groznym Czernoriecze, południową dzielnicę miasta(Citation: 27), ulicę Gribojedowa(Citation: 27) i plac Minutka(Citation: 1127), a 20 sierpnia wystrzelili w miasto 60 rakiet „Gradu”(Citation: 27)(Citation: 1127).
+    W Czernorieczu 19 sierpnia artylerzyści zabili starszą kobietę(Citation: 27).
+    21 sierpnia lotnicy zrzucili z dużej wysokości bomby zapalające na pięciokondygnacyjne bloki przy ulicach Sajchanowa i Uljanowa, gdzie nie było bojowników armii Iczkerii(Citation: 1127)(Citation: 27).
+    Bloki wypaliły się od środka, a ludzie, którzy chowali się w piwnicach, przeżyli(Citation: 27).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że strzelanie bez rozróżniania celów było jedną z głównych cech działań rosyjskich wojskowych przez całą wojnę i że od bombardowań i ostrzałów najbardziej cierpieli cywile(Citation: 27).
+    25 stycznia 1996 roku specjalny sprawozdawca ONZ do spraw egzekucji pozasądowych napisał w raporcie dla Komisji Praw Człowieka ONZ, że rosyjscy wojskowi zabili tysiące obywateli Iczkerii, między innymi wtedy, gdy celowo i bez rozróżnienia ostrzeliwali dzielnice mieszkalne z ciężkiej broni i bombardowali je(Citation: 739).
+    Nie wiadomo, ile takich zbrodni popełniły wojska okupacyjne od września 1994 roku do sierpnia 1996 roku.
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Російські війська бомбили й обстрілювали міста Ічкерії, не відрізняючи житлових будинків від військових цілей(Citation: 27).

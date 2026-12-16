@@ -1,34 +1,28 @@
 type: procedure
 id: C1180.T0030
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0030:
-    en: Administrative-Territorial Division
-    uk: Адміністративно-територіальний поділ
-    ru: Административно-территориальное деление
-people: nokhchi
+  T0030: Administrative-Territorial Division
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Kolonizátor zrušil samotnou republiku Čečenců a Ingušů a jejich zemi rozporcoval mezi sousedy: 7. března 1944 vydalo Prezidium Nejvyššího sovětu SSSR dekret „O likvidaci Čečensko-ingušské ASSR a o správním uspořádání jejího území“(Citation: 260): rovinné Čečensko připadlo do tehdy vytvořeného Grozněnského okruhu Stavropolského kraje - o měsíc později ho kolonizátor přeměnil na Grozněnskou oblast(Citation: 533), horská část byla rozdělena mezi Gruzínskou SSR (dnešní Gruzii) a Dagestánskou ASSR (dnešní Dagestán v rámci Ruska), ingušská území byla předána Severní Osetii(Citation: 125).
+    Právně bylo zrušení stvrzeno zákonem z 25. června 1946(Citation: 260).
   en: |-
     The colonizer abolished the very republic of the Chechens and Ingush and carved up their land among its neighbors: on 7 March 1944 the Presidium of the Supreme Soviet of the USSR issued the decree "On the Liquidation of the Checheno-Ingush ASSR and the Administrative Organization of Its Territory"(Citation: 260): lowland Chechnya went into the newly created Grozny Okrug of Stavropol Krai - a month later the colonizer transformed it into Grozny Oblast(Citation: 533); the mountain part was divided between the Georgian SSR (today's Georgia) and the Dagestan ASSR (today's Dagestan within Russia), and the Ingush lands were handed to North Ossetia(Citation: 125).
     The abolition was given legal form by the law of 25 June 1946(Citation: 260).
+  pl: |-
+    Kolonizator zniósł samą republikę Czeczenów i Inguszów i pokroił ich ziemię między sąsiadów: 7 marca 1944 roku Prezydium Rady Najwyższej ZSRR wydało dekret „O likwidacji Czeczeno-Inguskiej ASRR i o ustroju administracyjnym jej terytorium”(Citation: 260): równinna Czeczenia weszła do utworzonego w tym samym czasie okręgu groznieńskiego Kraju Stawropolskiego - po miesiącu kolonizator przekształcił go w obwód groznieński(Citation: 533), część górską podzielono między Gruzińską SRR (dzisiejszą Gruzję) i Dagestańską ASRR (dzisiejszy Dagestan w składzie Rosji), ziemie inguskie przekazano Osetii Północnej(Citation: 125).
+    Prawnie zniesienie republiki utrwalono ustawą z 25 czerwca 1946 roku(Citation: 260).
   uk: |-
     Колонізатор скасував саму республіку чеченців та інгушів і розкраяв їхню землю між сусідами: 7 березня 1944 року Президія Верховної Ради СРСР видала указ «Про ліквідацію Чечено-Інгушської АРСР та про адміністративний устрій її території»(Citation: 260): рівнинна Чечня увійшла до створеного тоді ж Грозненського округу Ставропольського краю - через місяць колонізатор перетворив його на Грозненську область(Citation: 533), гірську частину поділено між Грузинською РСР (нинішньою Грузією) та Дагестанською АРСР (нинішнім Дагестаном у складі Росії), інгушські землі передано Північній Осетії(Citation: 125).
     Юридично скасування закріплено законом від 25 червня 1946 року(Citation: 260).

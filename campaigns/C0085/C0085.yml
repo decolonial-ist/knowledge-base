@@ -3,18 +3,21 @@ id: C0085
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1946-08-01
 last_seen: 1953-03-05
 contributors: []
-name:
-  en: Postwar Ideological Terror ("Zhdanovshchina") (1946–1953)
-  uk: Повоєнний ідеологічний терор («Жданівщина») (1946–1953)
-  ru: Послевоенный идеологический террор («Ждановщина») (1946–1953)
+name: Postwar Ideological Terror ("Zhdanovshchina") (1946–1953)
 description:
+  cs: |-
+    Návrat k totální kontrole nad kulturou po relativním uvolnění válečných let: rozbití ukrajinské tvůrčí inteligence, obvinění z „buržoazního nacionalismu“ (útoky na Rylského, Janovského, štvanice na Sosjuru za báseň „Milujte Ukrajinu“).
+    Souběžně probíhala státní antisemitská kampaň: „18. července 1952 vyneslo Vojenské kolegium Nejvyššího soudu SSSR rozsudek smrti nad 13 osobami, mezi nimi nad 5 rodáky z Ukrajiny… 12. srpna 1952 byli všichni popraveni“(Citation: 189), a v lednu 1953 začal „případ lékařů“.
   en: |-
     A return to total control over culture after the relative relaxations of the war years: the rout of the Ukrainian creative intelligentsia, accusations of "bourgeois nationalism" (attacks on Rylsky, Yanovsky, the persecution of Sosiura for the poem "Love Ukraine").
     In parallel ran a state antisemitic campaign: "On July 18, 1952 the Military Collegium of the USSR Supreme Court passed death sentences on 13 people, including 5 natives of Ukraine… on August 12, 1952 they were all executed"(Citation: 189), and in January 1953 the "Doctors' Plot" began.
+  pl: |-
+    Powrót do totalnej kontroli nad kulturą po względnym poluzowaniu z lat wojny: rozgromienie ukraińskiej inteligencji twórczej, oskarżenia o „burżuazyjny nacjonalizm” (ataki na Rylskiego, Janowskiego, nagonka na Sosiurę za wiersz „Kochajcie Ukrainę”).
+    Równolegle trwała państwowa kampania antysemicka: „18 lipca 1952 Kolegium Wojskowe Sądu Najwyższego ZSRR skazało na śmierć 13 osób, w tym 5 pochodzących z Ukrainy… 12 sierpnia 1952 wszystkie stracono”(Citation: 189), a w styczniu 1953 roku zaczęła się „sprawa lekarzy”.
   uk: |-
     Повернення до тотального контролю над культурою після відносних послаблень воєнних років: розгром української творчої інтелігенції, звинувачення в «буржуазному націоналізмі» (нападки на Рильського, Яновського, цькування Сосюри за вірш «Любіть Україну»).
     Паралельно тривала державна антисемітська кампанія: «18 лип. 1952 Військ. колегія Верховного Суду СРСР винесла смертний вирок 13 особам, у т. ч. 5 вихідцям з України… 12 серп. 1952 всі вони були страчені»(Citation: 189), а в січні 1953 року почалася «Справа лікарів».

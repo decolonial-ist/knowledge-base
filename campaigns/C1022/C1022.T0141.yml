@@ -1,31 +1,25 @@
 type: procedure
 id: C1022.T0141
 campaign:
-  C1022:
-    en: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
-    uk: 'Мухаджирство: виселення чеченців до Османської імперії, заборона повернення та заміщення населення (1858-1872)'
-    ru: 'Мухаджирство: выселение чеченцев в Османскую империю, запрет возвращения и замещение населения (1858-1872)'
+  C1022: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
 created: 2026-05-12
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0141:
-    en: Creation of Economic Hopelessness
-    uk: Створення економічної безвиході
-    ru: Создание экономической безысходности
-people: nokhchi
+  T0141: Creation of Economic Hopelessness
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Hlavním prostředkem k vyhnání horalů se však stalo to, že byli připraveni o základní zdroj obživy – půdu. Předání rozsáhlé půdy na rovinách kozáckým stanicím nechávalo tisíce horalů bez prostředků k obživě“(Citation: 125).
+    Imperiální statistika zaznamenávala výsledek: „na každou rodinu v aulech připadá 0,5 – 10 děsjatin... Při takové tísni nelze považovat za zajištěný nejen rozvoj hospodářství, ale ani samu existenci národa“ (děsjatina - o něco víc než hektar)(Citation: 255).
+    Vlastní vykonavatelé operace přitom hlásili opak.
+    Náčelník Argunského okruhu major A. Ippolitov psal náčelníkovi Těrské oblasti generálu Loris-Melikovovi: „Mohu Vaší Jasnosti s jistotou říci, že na dobrovolné přesídlení do Turecka lid ani nepomýšlí, na obecném shromáždění mi oznámili, že půjdou jen tehdy, až odejde celé Čečensko do jednoho, nebo tehdy, až jim odejít přikážou“(Citation: 251).
+    Plukovník Bellik 25. března 1865 hlásil témuž Loris-Melikovovi slova jednoho Čečence: „nepůjdeme do Turecka a nepustíme ty, kdo se tam chystají; v Turecku nás čeká smrt, čeká nás i tady, ale tady je příjemnější, protože tady je naše vlast a tady leží naši otcové, pobití Rusy“(Citation: 251).
   en: |-
     Historians Ya.
     Z. Akhmadov and E. Kh.
@@ -34,6 +28,12 @@ description:
     Meanwhile the operation's own executors were reporting the opposite.
     The head of the Argun okrug, Major A. Ippolitov, wrote to the head of the Terek oblast, General Loris-Melikov: "I can positively tell Your Excellency that the people are not even thinking of voluntary resettlement to Turkey; at a general assembly they declared to me that they would go only when the whole of Chechnya leaves to the last man, or when they are ordered to go"(Citation: 251).
     Colonel Bellik on 25 March 1865 reported to the same Loris-Melikov the words of a Chechen: "we will not go to Turkey and will not let those go who are preparing to; in Turkey death awaits us, and it awaits us here too, but here it is more pleasant, because here is our homeland and here lie our fathers, slain by the Russians"(Citation: 251).
+  pl: |-
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Głównym zaś środkiem wypędzenia górali stało się pozbawienie ich podstawowego źródła utrzymania – ziemi. Przekazanie rozległych ziem na równinach pod stanice kozackie zostawiało tysiące górali bez środków do życia”(Citation: 125).
+    Imperialna statystyka odnotowywała wynik: „na każdą rodzinę w aułach przypada 0,5 – 10 dziesięcin... Przy takiej ciasnocie nie tylko rozwoju gospodarstw, ale nawet istnienia narodu nie można uważać za zapewnione” (dziesięcina - nieco ponad hektar)(Citation: 255).
+    Tymczasem sami wykonawcy operacji donosili coś przeciwnego.
+    Naczelnik okręgu arguńskiego major A. Ippolitow pisał do naczelnika obwodu terskiego generała Loris-Mielikowa: „Mogę stanowczo powiedzieć Waszej Ekscelencji, że o dobrowolnym przesiedleniu do Turcji lud nawet nie myśli, na ogólnym zebraniu oświadczyli mi, że pójdą dopiero wtedy, gdy cała Czeczenia odejdzie co do jednego, albo wtedy, gdy każą im iść”(Citation: 251).
+    Pułkownik Biellik 25 marca 1865 roku donosił temu samemu Loris-Mielikowowi słowa Czeczena: „nie pójdziemy do Turcji i nie puścimy tych, którzy się tam wybierają; w Turcji czeka nas śmierć, czeka nas ona i tutaj, ale tutaj jest milsza, bo tu jest nasza ojczyzna i tu leżą nasi ojcowie, zabici przez Rosjan”(Citation: 251).
   uk: |-
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «Головним же засобом для вигнання горців стало позбавлення їх основного джерела існування – землі. Передача великих земель на рівнинах під козачі станиці залишала без засобів до існування тисячі горців»(Citation: 125).
     Імперська статистика фіксувала підсумок: «на кожну родину в аулах припадає 0,5 – 10 десятин... За такої тісноти не тільки розвиток господарств, а навіть існування народу не може вважатися забезпеченим» (десятина - трохи більше гектара)(Citation: 255).

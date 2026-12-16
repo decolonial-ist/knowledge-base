@@ -4,20 +4,22 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Cultivation of a Logic of Superiority
-  uk: Культивування логіки вищості
-  ru: Культивирование логики превосходства
+  TA0001: Legitimization of Domination
+name: Cultivation of a Logic of Superiority
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou systematicky ideologicky zpracovávat vlastní obyvatelstvo a vytvářet kult výjimečnosti a mesianismu.
+    V rámci takového paradigmatu se kultura kolonizátora prohlašuje za vyspělou a za nositelku pokroku, zatímco kultura kolonizovaných národů je cíleně marginalizována a líčena jako zaostalá, odvozená nebo jako taková, která vůbec nemá právo na samostatnou existenci.
+    To slouží jako základní ideologické ospravedlnění pozdější dominance.
   en: |-
     Aggressors may conduct systematic ideological indoctrination of their own population, cultivating a cult of exceptionalism and messianism.
     Within this paradigm, the colonizer's culture is proclaimed superior and a bearer of progress, while the culture of the colonized peoples is deliberately marginalized and portrayed as backward, derivative, or altogether lacking the right to independent existence.
     This serves as the basic ideological justification for subsequent domination.
+  pl: |-
+    Agresorzy mogą prowadzić systemową indoktrynację ideologiczną własnej ludności, budując kult wyjątkowości i mesjanizmu.
+    W ramach takiego paradygmatu kulturę kolonizatora ogłasza się wysoką i niosącą postęp, natomiast kulturę kolonizowanych narodów celowo się marginalizuje, przedstawia jako zacofaną, wtórną albo w ogóle niemającą prawa do samodzielnego istnienia.
+    Służy to za podstawowe ideologiczne usprawiedliwienie późniejszej dominacji.
   uk: |-
     Агресори можуть проводити системну ідеологічну обробку власного населення, формуючи культ винятковості та месіанства.
     У межах такої парадигми культура колонізатора проголошується високою та такою, що несе прогрес, тоді як культура колонізованих народів цілеспрямовано маргіналізується, подається як відстала, вторинна або взагалі така, що не має права на самостійне існування.

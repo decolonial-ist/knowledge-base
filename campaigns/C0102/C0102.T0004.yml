@@ -1,35 +1,31 @@
 type: procedure
 id: C0102.T0004
 campaign:
-  C0102:
-    en: Ideological Preparation for the Full-Scale Invasion (2020–2021)
-    uk: Ідеологічна підготовка до повномасштабного вторгнення (2020–2021)
-    ru: Идеологическая подготовка к полномасштабному вторжению (2020–2021)
+  C0102: Ideological Preparation for the Full-Scale Invasion (2020–2021)
 created: 2026-04-27
 modified: 2026-08-08
 version: '1.0'
 technique:
-  T0004:
-    en: Rewriting of History
-    uk: Переписування історії
-    ru: Переписывание истории
-people: ukrainians
+  T0004: Rewriting of History
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Zveřejnění manifestu „O historické jednotě Rusů a Ukrajinců“ (červenec 2021), který konstruuje pseudohistorický mýtus: „Rusové a Ukrajinci – jeden národ, jeden celek“, a současné hranice se prohlašují za výsledek toho, že „kroky bolševiků, jimiž od Ruska odtrhli jeho historická území, se za zločinný akt nepovažují“(Citation: 245).
+    V témže článku se popisuje, jak Lenin osobně „přesvědčoval“ vedoucí představitele Doněcko-krivorožské republiky, aby „působili v rámci Sovětské Ukrajiny“, a ÚV RKS(b) rozhodl „vytvořit na sjezdu ‚jednu vládu pro celou Ukrajinu‘“(Citation: 245).
+    V předvečer invaze byla teze dovedena do krajnosti: v projevu 21. února 2022 Putin prohlásil, že „současná Ukrajina byla celá a úplně vytvořena Ruskem, přesněji bolševickým, komunistickým Ruskem“, a zemi nazval „Ukrajina Vladimira Iljiče Lenina“ - „On je jejím autorem a architektem“(Citation: 317).
   en: |-
     The publication of the manifesto "On the Historical Unity of Russians and Ukrainians" (July 2021), constructing a pseudo-historical myth: "Russians and Ukrainians are one people, a single whole," while modern borders are declared the result of the fact that "the Bolsheviks' actions in severing from Russia its historical territories are not considered a criminal act"(Citation: 245).
     The same article describes how Lenin personally "persuaded" the leaders of the Donetsk-Kryvyi Rih republic "to act within Soviet Ukraine," and how the Central Committee resolved "to create at the congress 'one government for all of Ukraine'"(Citation: 245).
     On the eve of the invasion the thesis was taken to its limit: in his address of February 21, 2022 Putin declared that "modern Ukraine was entirely and wholly created by Russia, or, to be more precise, by Bolshevik, communist Russia," and called the country "Ukraine named after Vladimir Ilyich Lenin" - "He is its author and architect"(Citation: 317).
+  pl: |-
+    Publikacja manifestu „O historycznej jedności Rosjan i Ukraińców” (lipiec 2021), który konstruuje pseudohistoryczny mit: „Rosjanie i Ukraińcy – to jeden naród, jedna całość”, a współczesne granice ogłasza się skutkiem tego, że „działań bolszewików polegających na oderwaniu od Rosji jej historycznych terytoriów nie uważa się za akt przestępczy”(Citation: 245).
+    W tym samym artykule opisano, jak Lenin osobiście „przekonywał” przywódców Republiki Doniecko-Krzyworoskiej do tego, by „działać w składzie Sowieckiej Ukrainy”, a KC RKP(b) postanowił „utworzyć na zjeździe «jeden rząd dla całej Ukrainy»”(Citation: 245).
+    W przededniu inwazji tezę doprowadzono do skrajności: w orędziu z 21 lutego 2022 roku Putin ogłosił, że „współczesna Ukraina została w całości i bez reszty stworzona przez Rosję, a ściślej, przez bolszewicką, komunistyczną Rosję”, a kraj nazwał „Ukrainą imienia Władimira Iljicza Lenina” - „To on jest jej autorem i architektem”(Citation: 317).
   uk: |-
     Публікація маніфесту «Про історичну єдність росіян та українців» (липень 2021), що конструює псевдоісторичний міф: «росіяни й українці – один народ, єдине ціле», а сучасні кордони оголошуються результатом того, що «дії більшовиків з відторгнення від Росії її історичних територій злочинним актом не вважаються»(Citation: 245).
     У тій самій статті описується, як Ленін особисто «переконував» керівників Донецько-Криворізької республіки «діяти у складі Радянської України», а ЦК РКП(б) постановив «створити на з'їзді „один уряд для всієї України“»(Citation: 245).

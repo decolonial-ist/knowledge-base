@@ -1,31 +1,26 @@
 type: procedure
 id: C1167.T0015
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0015:
-    en: Bribery of Elites
-    uk: Підкуп еліт
-    ru: Подкуп элит
-people: nokhchi
+  T0015: Bribery of Elites
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium okázale odměňovalo přeběhlíky z vedení odporu hodnostmi, penězi a půdou.
+    Bata Šamurzajev, Šamilův naíb (místodržitel imáma, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání), přešel k impériu na podzim 1851 a dostal odměny.
+    Barjatinskij, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), v dopise Voroncovovi, místodržiteli na Kavkaze, z 24. února 1852 žádal - „jak velkou odměnu si Bata zaslouží, a prosím vás pro něj o odpuštění a dále o to, aby mu za Avtury byla vrácena hodnost a penze 400 rublů ročně; také vás prosím o důstojnickou hodnost pro jeho syna... který nám často sloužil jako průvodce“(Citation: 129).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Bata Šamurzajev se aktivně účastnil války proti imámovi, byl povýšen na kapitána a odměněn 500 děsjatinami půdy... jako příklad pro další možné přeběhlíky“(Citation: 125).
+    Přes Batu předával Voroncov, místodržitel na Kavkaze, Čečencům ultimáta - v dopise Barjatinskému z 21. března 1852: „Požádal jsem Batu, aby obyvatelům severní části Velkého Čečenska důrazně opakoval, že jim nedovolíme sít ani kosit, pokud neprohlásí, že se podrobují“(Citation: 129).
+    Imperiální historik Volkonskij systém podplácení otevřeně přiznal: impérium působilo „prostřednictvím jejich vlastních souvěrců a osob, jako byl Batij Šamurzov“, a to „nejen pouhými slovy, ale i něčím lákavějším a podstatnějším - zvláště za časů Voroncova a Barjatinského“(Citation: 119).
   en: |-
     The empire demonstratively rewarded defectors from the leadership of the resistance with ranks, money and land.
     Bata Shamurzayev, a naib of Shamil (deputy of the Imam, leader of the highlanders' resistance of Dagestan and Chechnya to the Russian conquest), went over to the empire in the autumn of 1851 and received rewards.
@@ -35,6 +30,13 @@ description:
     Khasmagomadov write: "Bata Shamurzayev took an active part in the war against the Imam, was promoted to captain and awarded 500 desiatinas of land... as an example for other potential defectors"(Citation: 125).
     Through Bata, Vorontsov, viceroy in the Caucasus, conveyed ultimatums to the Chechens - in a letter to Baryatinsky of 21 March 1852: "I asked Bata to insistently repeat to the inhabitants of the northern part of Greater Chechnya that we will not allow them to sow or to mow, unless they declare submission"(Citation: 129).
     Imperial historian Volkonsky admitted the system of bribery plainly: the empire acted "through their own co-religionists and persons like Bati Shamurzov," and "not with words alone, but with something more enticing and substantial - especially in the times of Vorontsov and Baryatinsky"(Citation: 119).
+  pl: |-
+    Imperium demonstracyjnie nagradzało zbiegów z kierownictwa oporu rangami, pieniędzmi i ziemią.
+    Bata Szamurzajew, naib Szamila (namiestnik imama, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi), przeszedł na stronę imperium jesienią 1851 roku i dostał nagrody.
+    Bariatinski, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), w liście do Woroncowa, namiestnika na Kaukazie, z 24 lutego 1852 roku prosił - „na jak wielką nagrodę zasługuje Bata, i proszę Pana o przebaczenie dla niego, a potem, za Awtur, o przywrócenie mu rangi i renty 400 rubli rocznie; proszę Pana także o stopień oficerski dla jego syna... który często służył nam za przewodnika”(Citation: 129).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Bata Szamurzajew aktywnie uczestniczył w wojnie przeciw imamowi, został awansowany na kapitana i nagrodzony 500 dziesięcinami ziemi... jako przykład dla innych potencjalnych zbiegów”(Citation: 125).
+    Przez Batę Woroncow, namiestnik na Kaukazie, przekazywał Czeczenom ultimata - w liście do Bariatinskiego z 21 marca 1852 roku: „Prosiłem Batę, by usilnie powtarzał mieszkańcom północnej części Wielkiej Czeczenii, że nie pozwolimy im ani siać, ani kosić, jeśli nie okażą pokory”(Citation: 129).
+    Imperialny historyk Wołkonski otwarcie przyznał, że system przekupstwa istniał: imperium działało „przez ich własnych współwyznawców i osoby podobne do Batija Szamurzowa”, przy czym „nie samymi tylko słowami, lecz także czymś bardziej kuszącym i konkretnym - zwłaszcza w czasach Woroncowa i Bariatinskiego”(Citation: 119).
   uk: |-
     Імперія демонстративно винагороджувала перебіжчиків з верхівки опору чинами, грошима і землею.
     Бата Шамурзаєв, наїб Шаміля (намісник імама, керівника опору горців Дагестану і Чечні російському завоюванню), перейшов до імперії восени 1851 року й отримав нагороди.

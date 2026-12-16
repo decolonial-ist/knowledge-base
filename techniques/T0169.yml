@@ -4,23 +4,20 @@ created: 2026-11-01
 modified: 2026-11-01
 version: '1.0'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Creation of Counterfeit Institutions
-  uk: Створення інститутів-двійників
-  ru: Создание институтов-двойников
+  TA0003: Seizure of Governance
+  TA0005: Persistence
+name: Creation of Counterfeit Institutions
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou instituce původního národa nahrazovat svými dvojníky: rušit jeho nezávislá média, zastupitelské orgány a občanské organizace a na jejich místě vytvářet ovládané: s „národní“ vývěskou, v jeho jazyce, pod starým názvem a logem.
+    Tak kolonizátor mluví k národu jeho hlasem a vydává svou propagandu a své lidi za národ sám.
   en: |-
     Aggressors may replace the institutions of the Indigenous people with counterfeits of their own: shut down their independent media, representative bodies and civic organizations, and set up controlled ones in their place, with a "national" façade, in their language, under the old name and logo.
     This is how the colonizer speaks to the people in their own voice and passes off its propaganda and its own people as the nation itself.
+  pl: |-
+    Agresorzy mogą podmieniać instytucje rdzennego narodu własnymi sobowtórami: zamykać jego niezależne media, organy przedstawicielskie i organizacje społeczne, a na ich miejscu tworzyć kontrolowane: z „narodowym” szyldem, w jego języku, pod starą nazwą i logo.
+    W ten sposób kolonizator mówi do narodu jego własnym głosem i przedstawia swoją propagandę i swoich ludzi jako sam naród.
   uk: |-
     Агресори можуть підміняти інститути корінного народу своїми двійниками: закривати його незалежні ЗМІ, представницькі органи та громадські організації, а на їхньому місці створювати підконтрольні: з «національною» вивіскою, його мовою, під старою назвою і логотипом.
     Так колонізатор говорить з народом його голосом і видає свою пропаганду та своїх людей за сам народ.

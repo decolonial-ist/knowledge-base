@@ -4,16 +4,21 @@ created: 2026-05-31
 modified: 2026-08-09
 version: '1.1'
 kind: tool
-name:
-  en: Government
-  uk: Уряд
-  ru: Правительство
+name: Government
 contributors: []
 description:
+  cs: |-
+    Nástroj vnitřní správy a institucionálního donucování.
+    Začíná se používat ve chvíli, kdy už je území zbaveno mezinárodní subjektivity a de facto přeměněno ve vnitřní kolonii.
+    Zahrnuje práci celého státního a byrokratického aparátu metropole: vydávání diskriminačních zákonů a dekretů, změny správních hranic, systémovou kulturní a vzdělávací asimilaci, sociální inženýrství a také právní legalizaci kontroly (prostřednictvím sčítání lidu nebo předstíraných referend).
   en: |-
     An instrument of internal administration and institutional coercion.
     It comes into use once a territory has already been stripped of international subjecthood and de facto turned into an internal colony.
     It encompasses the work of the metropole's entire state and bureaucratic apparatus: the issuance of discriminatory laws and decrees, changes to administrative borders, systematic cultural and educational assimilation, social engineering, and the legal formalization of control (through population censuses or imitation referendums).
+  pl: |-
+    Narzędzie wewnętrznego administrowania i instytucjonalnego przymusu.
+    Zaczyna się je stosować wtedy, gdy terytorium jest już pozbawione podmiotowości międzynarodowej i de facto zamienione w kolonię wewnętrzną.
+    Obejmuje pracę całego aparatu państwowego i biurokratycznego metropolii: wydawanie dyskryminujących ustaw i dekretów, zmienianie granic administracyjnych, systemową asymilację kulturową i edukacyjną, inżynierię społeczną, a także prawną legalizację kontroli (przez spisy ludności lub pozorowane referenda).
   uk: |-
     Інструмент внутрішнього адміністрування та інституційного примусу.
     Починає застосовуватися тоді, коли територія вже позбавлена міжнародної суб'єктності й де-факто перетворена на внутрішню колонію.

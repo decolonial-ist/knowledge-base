@@ -1,31 +1,21 @@
 type: procedure
 id: C0059.T0116.001
 campaign:
-  C0059:
-    en: Liquidation of the Greek Catholic Church (1839)
-    uk: Ліквідація греко-католицької церкви (1839)
-    ru: Ликвидация греко-католической церкви (1839)
+  C0059: Liquidation of the Greek Catholic Church (1839)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0116.001:
-    en: Forced Conversion to the Metropole's Religion
-    uk: Насильницьке навернення до релігії метрополії
-    ru: Насильственное обращение в религию метрополии
-people: ukrainians
+  T0116.001: Forced Conversion to the Metropole's Religion
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0011:
-    en: Moscow Patriarchate
-    uk: Московський патріархат
-    ru: Московский патриархат
+  S0011: Moscow Patriarchate
 contributors: []
 description:
+  cs: 'Nucené převedení uniatských věřících Pravobřežní Ukrajiny do státní církve impéria (Nejsvětější synod; patriarchát byl v Rusku zrušen až do roku 1917) kvůli duchovní asimilaci obyvatelstva: baziliánské kláštery – opora unie – byly do poloviny 19. století zlikvidovány v celém impériu(Citation: 206).'
   en: 'The forced transfer of the Uniate faithful of the Right Bank into the empire''s state church (the Holy Synod; the patriarchate in Russia was abolished until 1917) for the spiritual assimilation of the population: the Basilian monasteries – the mainstay of the Union – were liquidated throughout the empire by the mid-19th century(Citation: 206).'
+  pl: 'Przymusowe przeniesienie unickich wiernych Prawobrzeża do państwowej Cerkwi imperium (Świątobliwy Synod; patriarchat w Rosji był zniesiony do 1917 roku) dla duchowej asymilacji ludności: klasztory bazyliańskie – ostoja unii – zlikwidowano w całym imperium do połowy XIX wieku(Citation: 206).'
   uk: 'Примусове переведення унійних вірян Правобережжя до державної церкви імперії (Святійший Синод; патріаршество в Росії було скасоване до 1917 року) для духовної асиміляції населення: василіанські монастирі – опору унії – було ліквідовано по всій імперії до середини XIX століття(Citation: 206).'
   ru: 'Принудительный перевод униатских верующих Правобережья в государственную церковь империи (Святейший Синод; патриаршество в России было упразднено до 1917 года) для духовной ассимиляции населения: базилианские монастыри – опора унии – были ликвидированы по всей империи к середине XIX века(Citation: 206).'

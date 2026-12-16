@@ -1,0 +1,2228 @@
+{
+    "TA0001": {
+        "cs": "Legitimizace nadvlády",
+        "pl": "Legitymizacja dominacji",
+        "uk": "Легітимізація домінування",
+        "ru": "Легитимизация доминирования"
+    },
+    "TA0002": {
+        "cs": "Příprava na zabrání",
+        "pl": "Przygotowanie do zagarnięcia",
+        "uk": "Підготовка до захоплення",
+        "ru": "Подготовка к захвату"
+    },
+    "TA0003": {
+        "cs": "Uchvácení správy",
+        "pl": "Zagarnięcie władzy",
+        "uk": "Захоплення управління",
+        "ru": "Захват управления"
+    },
+    "TA0004": {
+        "cs": "Oslabení obrany",
+        "pl": "Osłabianie obrony",
+        "uk": "Ослаблення захисту",
+        "ru": "Ослабление защиты"
+    },
+    "TA0005": {
+        "cs": "Upevnění",
+        "pl": "Utrwalenie",
+        "uk": "Закріплення",
+        "ru": "Закрепление"
+    },
+    "TA0006": {
+        "cs": "Získávání prospěchu",
+        "pl": "Czerpanie korzyści",
+        "uk": "Отримання вигоди",
+        "ru": "Извлечение выгоды"
+    },
+    "T0001": {
+        "cs": "Vnucování obrazu zaostalosti",
+        "pl": "Narzucanie obrazu zacofania",
+        "uk": "Нав'язування образу відсталості",
+        "ru": "Навязывание образа отсталости"
+    },
+    "T0003": {
+        "cs": "Pěstování logiky nadřazenosti",
+        "pl": "Kultywowanie logiki wyższości",
+        "uk": "Культивування логіки вищості",
+        "ru": "Культивирование логики превосходства"
+    },
+    "T0004": {
+        "cs": "Přepisování dějin",
+        "pl": "Przepisywanie historii",
+        "uk": "Переписування історії",
+        "ru": "Переписывание истории"
+    },
+    "T0005": {
+        "cs": "Přivlastnění statusu oběti agresorem",
+        "pl": "Przywłaszczanie statusu ofiary przez agresora",
+        "uk": "Привласнення статусу жертви агресором",
+        "ru": "Присвоение статуса жертвы агрессором"
+    },
+    "T0006": {
+        "cs": "Dehumanizace",
+        "pl": "Dehumanizacja",
+        "uk": "Дегуманізація",
+        "ru": "Дегуманизация"
+    },
+    "T0007": {
+        "cs": "Vnucování vlastního obrazu reality",
+        "pl": "Narzucanie własnego obrazu rzeczywistości",
+        "uk": "Нав'язування власної картини реальності",
+        "ru": "Навязывание своей картины реальности"
+    },
+    "T0007.001": {
+        "cs": "Lži o vlastních činech",
+        "pl": "Kłamstwa o własnych działaniach",
+        "uk": "Брехня про власні дії",
+        "ru": "Ложь о собственных действиях"
+    },
+    "T0007.002": {
+        "cs": "Okupace jako záchrana",
+        "pl": "Okupacja jako wybawienie",
+        "uk": "Окупація як порятунок",
+        "ru": "Оккупация как спасение"
+    },
+    "T0008": {
+        "cs": "Zbavování subjektivity",
+        "pl": "Pozbawianie podmiotowości",
+        "uk": "Позбавлення суб'єктності",
+        "ru": "Лишение субъектности"
+    },
+    "T0010": {
+        "cs": "Neuznávání samostatné identity",
+        "pl": "Nieuznawanie odrębnej tożsamości",
+        "uk": "Невизнання самостійної ідентичності",
+        "ru": "Непризнание самостоятельной идентичности"
+    },
+    "T0011": {
+        "cs": "Skupování médií a aktiv",
+        "pl": "Wykupywanie mediów i aktywów",
+        "uk": "Скуповування медіа та активів",
+        "ru": "Скупка медиа и активов"
+    },
+    "T0012": {
+        "cs": "Podpora separatismu",
+        "pl": "Wspieranie separatyzmu",
+        "uk": "Підтримка сепаратизму",
+        "ru": "Поддержка сепаратизма"
+    },
+    "T0013": {
+        "cs": "Vytváření sítě agentů vlivu",
+        "pl": "Tworzenie agentury wpływu",
+        "uk": "Створення агентури впливу",
+        "ru": "Создание агентуры влияния"
+    },
+    "T0014": {
+        "cs": "Sponzorování domácích radikálních uskupení",
+        "pl": "Sponsorowanie wewnętrznych ugrupowań radykalnych",
+        "uk": "Спонсорування внутрішніх радикальних угруповань",
+        "ru": "Спонсирование внутренних радикальных группировок"
+    },
+    "T0015": {
+        "cs": "Uplácení elit",
+        "pl": "Przekupywanie elit",
+        "uk": "Підкуп еліт",
+        "ru": "Подкуп элит"
+    },
+    "T0016": {
+        "uk": "Створення фіктивних пригноблених груп (DEPRECATED)",
+        "ru": "Создание фиктивных угнетенных групп (DEPRECATED)"
+    },
+    "T0017": {
+        "cs": "Anexe území",
+        "pl": "Aneksja terytoriów",
+        "uk": "Анексія територій",
+        "ru": "Аннексия территорий"
+    },
+    "T0018": {
+        "cs": "Zástupná válka",
+        "pl": "Wojna zastępcza",
+        "uk": "Проксі-війна",
+        "ru": "Прокси-война"
+    },
+    "T0019": {
+        "cs": "Vojenská intervence",
+        "pl": "Interwencja zbrojna",
+        "uk": "Воєнна інтервенція",
+        "ru": "Военная интервенция"
+    },
+    "T0020": {
+        "cs": "Organizování převratu",
+        "pl": "Organizowanie zamachu stanu",
+        "uk": "Організація перевороту",
+        "ru": "Организация переворота"
+    },
+    "T0021": {
+        "cs": "Neutralizace opozice",
+        "pl": "Neutralizacja opozycji",
+        "uk": "Нейтралізація опозиції",
+        "ru": "Нейтрализация оппозиции"
+    },
+    "T0022": {
+        "cs": "Teror",
+        "pl": "Terror",
+        "uk": "Терор",
+        "ru": "Террор"
+    },
+    "T0023": {
+        "cs": "Systém filtračních táborů",
+        "pl": "System obozów filtracyjnych",
+        "uk": "Система фільтраційних таборів",
+        "ru": "Система фильтрационных лагерей"
+    },
+    "T0024": {
+        "cs": "Ospravedlňování náboženstvím",
+        "pl": "Usprawiedliwianie religią",
+        "uk": "Виправдання через релігію",
+        "ru": "Оправдание через религию"
+    },
+    "T0025": {
+        "cs": "Informační izolace",
+        "pl": "Izolacja informacyjna",
+        "uk": "Інформаційна ізоляція",
+        "ru": "Информационная изоляция"
+    },
+    "T0026": {
+        "cs": "Ničení místních médií",
+        "pl": "Niszczenie lokalnych mediów",
+        "uk": "Знищення локальних медіа",
+        "ru": "Уничтожение локальных медиа"
+    },
+    "T0027": {
+        "cs": "Vyhošťování a nevpouštění mezinárodních misí",
+        "pl": "Wydalanie i niedopuszczanie misji międzynarodowych",
+        "uk": "Видворення та недопуск зовнішніх місій",
+        "ru": "Выдворение и недопуск внешних миссий"
+    },
+    "T0028": {
+        "uk": "Фальшивий компроміс/пастка (DEPRECATED)",
+        "ru": "Ложный компромисс/ловушка (DEPRECATED)"
+    },
+    "T0030": {
+        "cs": "Územně správní členění",
+        "pl": "Podział administracyjno-terytorialny",
+        "uk": "Адміністративно-територіальний поділ",
+        "ru": "Административно-территориальное деление"
+    },
+    "T0031": {
+        "cs": "Omezování suverenity",
+        "pl": "Ograniczanie suwerenności",
+        "uk": "Обмеження суверенітету",
+        "ru": "Ограничение суверенитета"
+    },
+    "T0032": {
+        "cs": "Právní segregace obyvatelstva",
+        "pl": "Segregacja prawna ludności",
+        "uk": "Правова сегрегація населення",
+        "ru": "Правовая сегрегация населения"
+    },
+    "T0035": {
+        "cs": "Nucená pasportizace",
+        "pl": "Przymusowa paszportyzacja",
+        "uk": "Примусова паспортизація",
+        "ru": "Принудительная паспортизация"
+    },
+    "T0036": {
+        "cs": "Zavedení nového systému správy",
+        "pl": "Wprowadzanie nowego systemu rządów",
+        "uk": "Встановлення нової системи управління",
+        "ru": "Установка новой системы управления"
+    },
+    "T0037": {
+        "cs": "Loutková vláda",
+        "pl": "Rząd marionetkowy",
+        "uk": "Маріонетковий уряд",
+        "ru": "Марионеточное правительство"
+    },
+    "T0038": {
+        "cs": "Kontrola nad ekonomikou",
+        "pl": "Kontrola gospodarcza",
+        "uk": "Економічний контроль",
+        "ru": "Экономический контроль"
+    },
+    "T0039": {
+        "cs": "Spolčení s třetí stranou za zády národa",
+        "pl": "Zmowa ze stroną trzecią za plecami narodu",
+        "uk": "Змова з третьою стороною за спиною народу",
+        "ru": "Сговор с третьей стороной за спиной народа"
+    },
+    "T0041": {
+        "cs": "Usazování úředníků a vojáků",
+        "pl": "Osiedlanie urzędników i wojskowych",
+        "uk": "Підселення чиновників і військових",
+        "ru": "Подселение чиновников и военных"
+    },
+    "T0042": {
+        "cs": "Přepisování školních osnov",
+        "pl": "Przepisywanie programów szkolnych",
+        "uk": "Переписування шкільних програм",
+        "ru": "Переписывание школьных программ"
+    },
+    "T0043": {
+        "cs": "Vymazávání a přejmenovávání zeměpisných názvů",
+        "pl": "Wymazywanie i zmienianie nazw miejscowych",
+        "uk": "Стирання та перейменування топонімів",
+        "ru": "Стирание и переименование топонимов"
+    },
+    "T0044": {
+        "cs": "Ničení místních systémů vědění",
+        "pl": "Niszczenie lokalnych systemów wiedzy",
+        "uk": "Знищення локальних систем знань",
+        "ru": "Уничтожение локальных систем знаний"
+    },
+    "T0045": {
+        "cs": "Ničení historické paměti",
+        "pl": "Niszczenie pamięci historycznej",
+        "uk": "Знищення історичної пам'яті",
+        "ru": "Уничтожение исторической памяти"
+    },
+    "T0045.001": {
+        "cs": "Ničení svatyní a nekropolí",
+        "pl": "Niszczenie miejsc świętych i nekropolii",
+        "uk": "Знищення святинь і некрополів",
+        "ru": "Уничтожение святынь и некрополей"
+    },
+    "T0045.002": {
+        "cs": "Pálení knih a archivů",
+        "pl": "Palenie książek i archiwów",
+        "uk": "Спалення книг та архівів",
+        "ru": "Сожжение книг и архивов"
+    },
+    "T0046": {
+        "cs": "Vytváření ekonomické závislosti",
+        "pl": "Tworzenie zależności gospodarczej",
+        "uk": "Створення економічної залежності",
+        "ru": "Создание экономической зависимости"
+    },
+    "T0049": {
+        "cs": "Nucená mobilizace",
+        "pl": "Przymusowa mobilizacja",
+        "uk": "Примусова мобілізація",
+        "ru": "Принудительная мобилизация"
+    },
+    "T0051": {
+        "cs": "Vytváření nebezpečných provozů",
+        "pl": "Tworzenie niebezpiecznych zakładów przemysłowych",
+        "uk": "Створення небезпечних виробництв",
+        "ru": "Создание опасных производств"
+    },
+    "T0052": {
+        "cs": "Zábor zdrojů",
+        "pl": "Zabór zasobów",
+        "uk": "Вилучення ресурсів",
+        "ru": "Изъятие ресурсов"
+    },
+    "T0053": {
+        "cs": "Únosy lidí",
+        "pl": "Porwania ludzi",
+        "uk": "Викрадення людей",
+        "ru": "Похищение людей"
+    },
+    "T0056": {
+        "cs": "Zdanění",
+        "pl": "Opodatkowanie",
+        "uk": "Оподаткування",
+        "ru": "Налогообложение"
+    },
+    "T0057": {
+        "cs": "Vykořisťování práce",
+        "pl": "Wyzysk pracy",
+        "uk": "Експлуатація праці",
+        "ru": "Эксплуатация труда"
+    },
+    "T0066": {
+        "cs": "Prodej území",
+        "pl": "Sprzedaż terytorium",
+        "uk": "Продаж території",
+        "ru": "Продажа территории"
+    },
+    "T0067": {
+        "cs": "Využívání jako nárazníkové zóny",
+        "pl": "Wykorzystywanie jako strefy buforowej",
+        "uk": "Використання як буферної зони",
+        "ru": "Использование в качестве буферной зоны"
+    },
+    "T0077": {
+        "cs": "Trestné výpravy",
+        "pl": "Ekspedycje karne",
+        "uk": "Каральні експедиції",
+        "ru": "Карательные экспедиции"
+    },
+    "T0088": {
+        "cs": "Fiktivní smlouvy",
+        "pl": "Fikcyjne traktaty",
+        "uk": "Фіктивні договори",
+        "ru": "Фиктивные договоры"
+    },
+    "T0099": {
+        "cs": "Braní rukojmí",
+        "pl": "Branie zakładników",
+        "uk": "Захоплення заручників",
+        "ru": "Захват заложников"
+    },
+    "T0100": {
+        "cs": "Uchvácení náboženských institucí",
+        "pl": "Przejmowanie instytucji religijnych",
+        "uk": "Захоплення релігійних інститутів",
+        "ru": "Захват религиозных институтов"
+    },
+    "T0101": {
+        "cs": "Cenzura",
+        "pl": "Cenzura",
+        "uk": "Цензура",
+        "ru": "Цензура"
+    },
+    "T0102": {
+        "cs": "Vykořisťování zdrojů",
+        "pl": "Eksploatacja zasobów",
+        "uk": "Ресурсна експлуатація",
+        "ru": "Ресурсная эксплуатация"
+    },
+    "T0104": {
+        "cs": "Masové vraždění civilistů",
+        "pl": "Masowe zabójstwa cywilów",
+        "uk": "Масові вбивства цивільних",
+        "ru": "Массовые убийства гражданских"
+    },
+    "T0105": {
+        "cs": "Totální ničení infrastruktury",
+        "pl": "Totalne niszczenie infrastruktury",
+        "uk": "Тотальне знищення інфраструктури",
+        "ru": "Тотальное уничтожение инфраструктуры"
+    },
+    "T0107": {
+        "cs": "Dopravní blokáda",
+        "pl": "Blokada transportowa",
+        "uk": "Транспортна блокада",
+        "ru": "Транспортная блокада"
+    },
+    "T0108": {
+        "cs": "Ekonomická blokáda",
+        "pl": "Blokada gospodarcza",
+        "uk": "Економічна блокада",
+        "ru": "Экономическая блокада"
+    },
+    "T0109": {
+        "cs": "Předstírání projevu vůle lidu",
+        "pl": "Pozorowanie woli narodu",
+        "uk": "Імітація народного волевиявлення",
+        "ru": "Имитация народного волеизъявления"
+    },
+    "T0111": {
+        "cs": "Využívání lidí jako „živého štítu“",
+        "pl": "Używanie ludzi jako „żywych tarcz”",
+        "uk": "Використання людей як «живого щита»",
+        "ru": "Использование людей как «живого щита»"
+    },
+    "T0112": {
+        "cs": "Krádež kulturních statků",
+        "pl": "Kradzież dóbr kultury",
+        "uk": "Крадіжка культурних цінностей",
+        "ru": "Кража культурных ценностей"
+    },
+    "T0113": {
+        "cs": "Jazyková asimilace",
+        "pl": "Asymilacja językowa",
+        "uk": "Лінгвістична асиміляція",
+        "ru": "Лингвистическая ассимиляция"
+    },
+    "T0113.001": {
+        "cs": "Legislativní zákaz mateřského jazyka",
+        "pl": "Ustawowy zakaz języka ojczystego",
+        "uk": "Законодавча заборона рідної мови",
+        "ru": "Законодательный запрет родного языка"
+    },
+    "T0113.002": {
+        "cs": "Vyloučení mateřského jazyka z úředního styku",
+        "pl": "Wykluczenie języka ojczystego z obiegu urzędowego",
+        "uk": "Виключення рідної мови з діловодства",
+        "ru": "Исключение родного языка из делопроизводства"
+    },
+    "T0114": {
+        "cs": "Vzdělávací asimilace",
+        "pl": "Asymilacja edukacyjna",
+        "uk": "Освітня асиміляція",
+        "ru": "Образовательная ассимиляция"
+    },
+    "T0114.001": {
+        "cs": "Vnucování asymetrické dvojjazyčnosti a nepovinnosti",
+        "pl": "Narzucanie asymetrycznej dwujęzyczności i fakultatywności",
+        "uk": "Нав'язування асиметричної двомовності та факультативності",
+        "ru": "Навязывание асимметричного двуязычия и факультативности"
+    },
+    "T0114.002": {
+        "cs": "Finanční diskriminace pedagogů",
+        "pl": "Dyskryminacja finansowa nauczycieli",
+        "uk": "Фінансова дискримінація педагогів",
+        "ru": "Финансовая дискриминация педагогов"
+    },
+    "T0114.003": {
+        "cs": "Převádění škol na jazyk metropole",
+        "pl": "Przestawianie szkół na język metropolii",
+        "uk": "Переведення шкіл на мову метрополії",
+        "ru": "Перевод школ на язык метрополии"
+    },
+    "T0115": {
+        "cs": "Kulturní asimilace",
+        "pl": "Asymilacja kulturowa",
+        "uk": "Культурна асиміляція",
+        "ru": "Культурная ассимиляция"
+    },
+    "T0115.001": {
+        "cs": "Změna abecedy mateřského jazyka",
+        "pl": "Zmiana alfabetu języka ojczystego",
+        "uk": "Зміна абетки рідної мови",
+        "ru": "Смена алфавита родного языка"
+    },
+    "T0115.002": {
+        "cs": "Folklorizace rodné kultury",
+        "pl": "Folkloryzacja rodzimej kultury",
+        "uk": "Фольклоризація рідної культури",
+        "ru": "Фольклоризация родной культуры"
+    },
+    "T0115.003": {
+        "cs": "Kulturní šovinismus",
+        "pl": "Szowinizm kulturowy",
+        "uk": "Культурний шовінізм",
+        "ru": "Культурный шовинизм"
+    },
+    "T0116": {
+        "cs": "Náboženská asimilace",
+        "pl": "Asymilacja religijna",
+        "uk": "Релігійна асиміляція",
+        "ru": "Религиозная ассимиляция"
+    },
+    "T0116.001": {
+        "cs": "Násilné obracení na náboženství metropole",
+        "pl": "Przymusowe nawracanie na religię metropolii",
+        "uk": "Насильницьке навернення до релігії метрополії",
+        "ru": "Насильственное обращение в религию метрополии"
+    },
+    "T0116.002": {
+        "cs": "Vnucování kalendáře svátků metropole",
+        "pl": "Narzucanie kalendarza świąt metropolii",
+        "uk": "Нав'язування календаря свят метрополії",
+        "ru": "Навязывание календаря праздников метрополии"
+    },
+    "T0116.003": {
+        "cs": "Zákaz bohoslužeb v mateřském jazyce",
+        "pl": "Zakaz nabożeństw w języku ojczystym",
+        "uk": "Заборона богослужінь рідною мовою",
+        "ru": "Запрет богослужений на родном языке"
+    },
+    "T0116.004": {
+        "cs": "Zákaz náboženské praxe původního národa",
+        "pl": "Zakaz praktyk religijnych rdzennego narodu",
+        "uk": "Заборона релігійної практики корінного народу",
+        "ru": "Запрет религиозной практики коренного народа"
+    },
+    "T0117": {
+        "cs": "Demografická asimilace",
+        "pl": "Asymilacja demograficzna",
+        "uk": "Демографічна асиміляція",
+        "ru": "Демографическая ассимиляция"
+    },
+    "T0117.001": {
+        "cs": "Migrační nahrazování",
+        "pl": "Migracyjne zastępowanie ludności",
+        "uk": "Міграційне заміщення",
+        "ru": "Миграционное замещение"
+    },
+    "T0117.002": {
+        "cs": "Pobízení ke smíšeným manželstvím",
+        "pl": "Zachęcanie do małżeństw mieszanych",
+        "uk": "Заохочення змішаних шлюбів",
+        "ru": "Поощрение смешанных браков"
+    },
+    "T0118": {
+        "cs": "Vyhlazení podle území",
+        "pl": "Eksterminacja według kryterium terytorialnego",
+        "uk": "Винищення за територіальною ознакою",
+        "ru": "Истребление по территориальному признаку"
+    },
+    "T0120": {
+        "cs": "Vyhlazení podle identity",
+        "pl": "Eksterminacja według kryterium tożsamości",
+        "uk": "Винищення за ознакою ідентичності",
+        "ru": "Истребление по признаку идентичности"
+    },
+    "T0121": {
+        "cs": "Umělý hladomor",
+        "pl": "Sztuczny głód",
+        "uk": "Штучний голод",
+        "ru": "Искусственный голод"
+    },
+    "T0122": {
+        "cs": "Zdravotnická a humanitární blokáda",
+        "pl": "Blokada medyczna i humanitarna",
+        "uk": "Медична та гуманітарна блокада",
+        "ru": "Медицинская и гуманитарная блокада"
+    },
+    "T0123": {
+        "cs": "Odříznutí od pitné vody",
+        "pl": "Pozbawianie wody pitnej",
+        "uk": "Позбавлення питної води",
+        "ru": "Лишение питьевой воды"
+    },
+    "T0124": {
+        "cs": "Odříznutí od elektřiny a tepla",
+        "pl": "Pozbawianie prądu i ogrzewania",
+        "uk": "Позбавлення електрики та опалення",
+        "ru": "Лишение электричества и отопления"
+    },
+    "T0125": {
+        "cs": "Násilné odebírání dětí",
+        "pl": "Przymusowe odbieranie dzieci",
+        "uk": "Насильницьке вилучення дітей",
+        "ru": "Насильственное изъятие детей"
+    },
+    "T0126": {
+        "cs": "Bránění rození dětí",
+        "pl": "Zapobieganie urodzeniom",
+        "uk": "Запобігання дітонародженню",
+        "ru": "Предотвращение деторождения"
+    },
+    "T0127": {
+        "cs": "Deportace",
+        "pl": "Deportacja",
+        "uk": "Депортація",
+        "ru": "Депортация"
+    },
+    "T0128": {
+        "cs": "Likvidace národních společenských organizací",
+        "pl": "Likwidacja narodowych organizacji społecznych",
+        "uk": "Ліквідація національних громадських організацій",
+        "ru": "Ликвидация национальных общественных организаций"
+    },
+    "T0129": {
+        "cs": "Zákaz národních jmen",
+        "pl": "Zakaz imion narodowych",
+        "uk": "Заборона національних імен",
+        "ru": "Запрет национальных имен"
+    },
+    "T0130": {
+        "cs": "Finanční pobídky pro asimilátory",
+        "pl": "Finansowe zachęty dla asymilatorów",
+        "uk": "Фінансове стимулювання асиміляторів",
+        "ru": "Финансовое стимулирование ассимиляторов"
+    },
+    "T0131": {
+        "cs": "Podpora řízené opozice",
+        "pl": "Wspieranie koncesjonowanej opozycji",
+        "uk": "Підтримка підконтрольної опозиції",
+        "ru": "Поддержка подконтрольной оппозиции"
+    },
+    "T0132": {
+        "cs": "Pronikání do místních politických struktur",
+        "pl": "Infiltracja lokalnych struktur politycznych",
+        "uk": "Впровадження своїх людей у місцеві політичні структури",
+        "ru": "Внедрение в местные политические структуры"
+    },
+    "T0133": {
+        "cs": "Uchvácení moci manipulací s volbami",
+        "pl": "Zagarnięcie władzy przez manipulowanie wyborami",
+        "uk": "Захоплення влади через маніпуляцію виборами",
+        "ru": "Захват власти через манипуляцию выборами"
+    },
+    "T0134": {
+        "cs": "Využívání jako potravy pro děla",
+        "pl": "Wykorzystywanie jako mięsa armatniego",
+        "uk": "Використання як гарматного м'яса",
+        "ru": "Использование в качестве пушечного мяса"
+    },
+    "T0135": {
+        "cs": "Trestná psychiatrie",
+        "pl": "Psychiatria represyjna",
+        "uk": "Каральна психіатрія",
+        "ru": "Карательная психиатрия"
+    },
+    "T0136": {
+        "cs": "Kybernetické operace",
+        "pl": "Cyberoperacje",
+        "uk": "Кібероперації",
+        "ru": "Кибероперации"
+    },
+    "T0137": {
+        "cs": "Dezinformace",
+        "pl": "Dezinformacja",
+        "uk": "Дезінформація",
+        "ru": "Дезинформация"
+    },
+    "T0138": {
+        "cs": "Jaderné vydírání",
+        "pl": "Szantaż nuklearny",
+        "uk": "Ядерний шантаж",
+        "ru": "Ядерный шантаж"
+    },
+    "T0139": {
+        "cs": "Budování pevností",
+        "pl": "Budowa twierdz",
+        "uk": "Зведення фортець",
+        "ru": "Возведение крепостей"
+    },
+    "T0140": {
+        "cs": "Devastace přírodní krajiny",
+        "pl": "Niszczenie krajobrazu naturalnego",
+        "uk": "Руйнування природного ландшафту",
+        "ru": "Разрушение природного ландшафта"
+    },
+    "T0141": {
+        "cs": "Vytváření ekonomické bezvýchodnosti",
+        "pl": "Pozbawianie perspektyw gospodarczych",
+        "uk": "Створення економічної безвиході",
+        "ru": "Создание экономической безысходности"
+    },
+    "T0142": {
+        "cs": "Omezování oblastí osídlení",
+        "pl": "Ograniczanie obszarów osiedlania się",
+        "uk": "Обмеження географії розселення",
+        "ru": "Ограничение географии расселения"
+    },
+    "T0143": {
+        "cs": "Pěstování imperiální diaspory",
+        "pl": "Kultywowanie imperialnej diaspory",
+        "uk": "Культивування імперської діаспори",
+        "ru": "Культивирование имперской диаспоры"
+    },
+    "T0144": {
+        "uk": "Створення вторинного/негативного образу в кіно, літературі та візуальній пропаганді",
+        "ru": "Создание вторичного/негативного образа в кино, литературе и визуальной пропаганде"
+    },
+    "T0146": {
+        "cs": "Administrativní korupce a vydírání",
+        "pl": "Korupcja administracyjna i wymuszenia",
+        "uk": "Адміністративна корупція та здирництво",
+        "ru": "Административная коррупция и вымогательство"
+    },
+    "T0147": {
+        "cs": "Nucená formalizace poddanství",
+        "pl": "Wymuszanie poddaństwa",
+        "uk": "Примусове оформлення підданства",
+        "ru": "Принудительное оформление подданства"
+    },
+    "T0148": {
+        "cs": "Loupeživé nájezdy",
+        "pl": "Łupieżcze najazdy",
+        "uk": "Розбійницькі набіги",
+        "ru": "Разбойные набеги"
+    },
+    "T0149": {
+        "cs": "Obchod s otroky",
+        "pl": "Handel niewolnikami",
+        "uk": "Работоргівля",
+        "ru": "Работорговля"
+    },
+    "T0150": {
+        "cs": "Komplexní průzkum území",
+        "pl": "Kompleksowe rozpoznanie terytoriów",
+        "uk": "Комплексна розвідка територій",
+        "ru": "Комплексная разведка территорий"
+    },
+    "T0151": {
+        "cs": "Nastolení cizorodé správy",
+        "pl": "Narzucanie obcych rządów",
+        "uk": "Встановлення чужорідного управління",
+        "ru": "Установление чужеродного управления"
+    },
+    "T0152": {
+        "cs": "Štvaní sousedních národů proti sobě",
+        "pl": "Skłócanie sąsiednich narodów",
+        "uk": "Нацьковування сусідніх народів",
+        "ru": "Стравливание соседних народов"
+    },
+    "T0153": {
+        "cs": "Vytváření loutkových náboženských institucí",
+        "pl": "Tworzenie marionetkowych instytucji religijnych",
+        "uk": "Створення маріонеткових релігійних інститутів",
+        "ru": "Создание марионеточных религиозных институтов"
+    },
+    "T0154": {
+        "cs": "Výchova kolaborantské elity",
+        "pl": "Hodowanie elity kolaborantów",
+        "uk": "Вирощування колабораціоністської еліти",
+        "ru": "Выращивание коллаборационистской элиты"
+    },
+    "T0155": {
+        "cs": "Nucené odzbrojení",
+        "pl": "Przymusowe rozbrajanie",
+        "uk": "Примусове роззброєння",
+        "ru": "Принудительное разоружение"
+    },
+    "T0156": {
+        "cs": "Nucené vydávání uprchlých a povstalců",
+        "pl": "Wymuszanie wydawania zbiegów i powstańców",
+        "uk": "Примусова видача втікачів і повстанців",
+        "ru": "Принудительная выдача беглых и повстанцев"
+    },
+    "T0157": {
+        "cs": "Nucené veřejné pokání",
+        "pl": "Wymuszona publiczna skrucha",
+        "uk": "Примусове публічне каяття",
+        "ru": "Принудительное публичное покаяние"
+    },
+    "T0158": {
+        "cs": "Značkování území imperiálními symboly",
+        "pl": "Znakowanie terytorium symbolami imperialnymi",
+        "uk": "Маркування території імперськими символами",
+        "ru": "Маркировка территории имперскими символами"
+    },
+    "T0159": {
+        "cs": "Kolektivní tresty",
+        "pl": "Kary zbiorowe",
+        "uk": "Колективні покарання",
+        "ru": "Коллективные наказания"
+    },
+    "T0160": {
+        "cs": "Fiktivní soudy",
+        "pl": "Fikcyjne sądy",
+        "uk": "Фіктивні суди",
+        "ru": "Фиктивные суды"
+    },
+    "T0161": {
+        "cs": "Sexualizované násilí",
+        "pl": "Przemoc seksualizowana",
+        "uk": "Сексуалізоване насильство",
+        "ru": "Сексуализированное насилие"
+    },
+    "T0162": {
+        "cs": "Násilnosti na zajatcích a zadržených",
+        "pl": "Rozprawianie się z jeńcami i zatrzymanymi",
+        "uk": "Розправи над полоненими й затриманими",
+        "ru": "Расправы над пленными и задержанными"
+    },
+    "T0162.001": {
+        "cs": "Odepření pardonu",
+        "pl": "Niedawanie pardonu",
+        "uk": "Відмова в пощаді",
+        "ru": "Отказ в пощаде"
+    },
+    "T0162.002": {
+        "cs": "Vraždění těch, kdo se vzdávají",
+        "pl": "Zabijanie poddających się",
+        "uk": "Вбивство тих, хто здається",
+        "ru": "Убийство сдающихся"
+    },
+    "T0162.003": {
+        "cs": "Vraždění zajatců a zadržených",
+        "pl": "Zabijanie jeńców i zatrzymanych",
+        "uk": "Вбивство полонених і затриманих",
+        "ru": "Убийство пленных и задержанных"
+    },
+    "T0162.004": {
+        "cs": "Mučení a týrání",
+        "pl": "Tortury i znęcanie się",
+        "uk": "Катування та знущання",
+        "ru": "Пытки и истязания"
+    },
+    "T0163": {
+        "cs": "Hanobení mrtvých",
+        "pl": "Bezczeszczenie zwłok",
+        "uk": "Наруга над мертвими",
+        "ru": "Надругательство над мёртвыми"
+    },
+    "T0164": {
+        "cs": "Plenění",
+        "pl": "Grabież",
+        "uk": "Мародерство",
+        "ru": "Мародерство"
+    },
+    "T0165": {
+        "cs": "Nerozlišující útoky",
+        "pl": "Ataki bez rozróżnienia",
+        "uk": "Невибіркові напади",
+        "ru": "Неизбирательные нападения"
+    },
+    "T0166": {
+        "cs": "Fabrikování zločinců",
+        "pl": "Fabrykowanie przestępców",
+        "uk": "Фабрикація злочинців",
+        "ru": "Фабрикация преступников"
+    },
+    "T0167": {
+        "cs": "Proradnost",
+        "pl": "Wiarołomstwo",
+        "uk": "Віроломство",
+        "ru": "Вероломство"
+    },
+    "T0167.001": {
+        "cs": "Falešné záruky bezpečnosti",
+        "pl": "Fałszywe gwarancje bezpieczeństwa",
+        "uk": "Фальшиві гарантії безпеки",
+        "ru": "Ложные гарантии безопасности"
+    },
+    "T0167.002": {
+        "cs": "Falešné příměří",
+        "pl": "Fałszywy rozejm",
+        "uk": "Фальшиве перемир'я",
+        "ru": "Ложное перемирие"
+    },
+    "T0167.003": {
+        "cs": "Falešný koridor",
+        "pl": "Fałszywy korytarz",
+        "uk": "Фальшивий коридор",
+        "ru": "Ложный коридор"
+    },
+    "T0167.004": {
+        "cs": "Vyjednávání jako zástěrka útoku",
+        "pl": "Negocjacje jako przykrywka ataku",
+        "uk": "Переговори як прикриття нападу",
+        "ru": "Переговоры как прикрытие нападения"
+    },
+    "T0168": {
+        "cs": "Beztrestnost pachatelů",
+        "pl": "Bezkarność sprawców",
+        "uk": "Безкарність виконавців",
+        "ru": "Безнаказанность исполнителей"
+    },
+    "T0169": {
+        "cs": "Vytváření dvojníků institucí",
+        "pl": "Tworzenie instytucji-sobowtórów",
+        "uk": "Створення інститутів-двійників",
+        "ru": "Создание институтов-двойников"
+    },
+    "G0008": {
+        "cs": "Moskevské carství",
+        "pl": "Carstwo Moskiewskie",
+        "uk": "Московське царство",
+        "ru": "Московское Царство"
+    },
+    "G0009": {
+        "cs": "Ruské impérium",
+        "pl": "Imperium Rosyjskie",
+        "uk": "Російська імперія",
+        "ru": "Российская Империя"
+    },
+    "G0010": {
+        "cs": "SSSR",
+        "pl": "ZSRR",
+        "uk": "СРСР",
+        "ru": "СССР"
+    },
+    "G0011": {
+        "cs": "Ruská federace",
+        "pl": "Federacja Rosyjska",
+        "uk": "Російська Федерація",
+        "ru": "Российская Федерация"
+    },
+    "G0012": {
+        "cs": "Ruská republika",
+        "pl": "Republika Rosyjska",
+        "uk": "Російська республіка",
+        "ru": "Российская республика (РС)"
+    },
+    "G0013": {
+        "cs": "Sovětské Rusko (RSFSR)",
+        "pl": "Rosja Sowiecka (RFSRR)",
+        "uk": "Радянська Росія (РРФСР)",
+        "ru": "Советская Россия (РСФСР)"
+    },
+    "G0014": {
+        "cs": "Bílé hnutí (Ozbrojené síly jižního Ruska)",
+        "pl": "Ruch białych (Siły Zbrojne Południa Rosji)",
+        "uk": "Білий рух (ЗСПР)",
+        "ru": "Белое движение (ВСЮР)"
+    },
+    "S0008": {
+        "cs": "Vláda",
+        "pl": "Rząd",
+        "uk": "Уряд",
+        "ru": "Правительство"
+    },
+    "S0009": {
+        "cs": "Diplomacie",
+        "pl": "Dyplomacja",
+        "uk": "Дипломатія",
+        "ru": "Дипломатия"
+    },
+    "S0010": {
+        "cs": "Pravidelná armáda",
+        "pl": "Armia regularna",
+        "uk": "Регулярна армія",
+        "ru": "Регулярная армия"
+    },
+    "S0011": {
+        "cs": "Moskevský patriarchát",
+        "pl": "Patriarchat Moskiewski",
+        "uk": "Московський патріархат",
+        "ru": "Московский патриархат"
+    },
+    "S0012": {
+        "cs": "Okupační a podřízené správy",
+        "pl": "Administracje okupacyjne i podporządkowane",
+        "uk": "Окупаційні та підконтрольні адміністрації",
+        "ru": "Оккупационные и подконтрольные администрации"
+    },
+    "S0013": {
+        "uk": "Царська канцелярія (DEPRECATED)",
+        "ru": "Царская канцелярия (DEPRECATED)"
+    },
+    "S0014": {
+        "uk": "Урядовий сенат (DEPRECATED)",
+        "ru": "Правительствующий сенат (DEPRECATED)"
+    },
+    "S0015": {
+        "uk": "Малоросійська колегія (DEPRECATED)",
+        "ru": "Малороссийская коллегия (DEPRECATED)"
+    },
+    "S0016": {
+        "uk": "Імперські колегії (DEPRECATED)",
+        "ru": "Имперские Коллегии (DEPRECATED)"
+    },
+    "S0017": {
+        "cs": "Tajná policie a tajné služby",
+        "pl": "Tajna policja i służby specjalne",
+        "uk": "Таємна поліція та Спецслужби",
+        "ru": "Тайная полиция и Спецслужбы"
+    },
+    "S0018": {
+        "uk": "Верховна таємна рада (DEPRECATED)",
+        "ru": "Верховный тайный совет (DEPRECATED)"
+    },
+    "S0019": {
+        "uk": "Прямий указ чинного правителя (DEPRECATED)",
+        "ru": "Прямой указ текущего правителя (DEPRECATED)"
+    },
+    "S0020": {
+        "cs": "Řízená opozice",
+        "pl": "Koncesjonowana opozycja",
+        "uk": "Підконтрольна опозиція",
+        "ru": "Подконтрольная оппозиция"
+    },
+    "S0021": {
+        "cs": "Propaganda",
+        "pl": "Propaganda",
+        "uk": "Пропаганда",
+        "ru": "Пропаганда"
+    },
+    "S0022": {
+        "cs": "Trestná medicína a psychiatrie",
+        "pl": "Medycyna i psychiatria represyjna",
+        "uk": "Каральна медицина та психіатрія",
+        "ru": "Карательная медицина и психиатрия"
+    },
+    "S0023": {
+        "uk": "Обмеження внутрішньої міграції - Прописка",
+        "ru": "Ограничение внутренней миграции - Прописка"
+    },
+    "S0024": {
+        "cs": "Policejní aparát",
+        "pl": "Aparat policyjny",
+        "uk": "Поліцейський апарат",
+        "ru": "Полицейский аппарат"
+    },
+    "S0025": {
+        "cs": "Militarizovaní osadníci",
+        "pl": "Zmilitaryzowani osadnicy",
+        "uk": "Воєнізовані поселенці",
+        "ru": "Военизированные поселенцы"
+    },
+    "S0026": {
+        "cs": "Žoldnéři a soukromé vojenské společnosti",
+        "pl": "Najemnicy i prywatne firmy wojskowe",
+        "uk": "Найманці та приватні військові компанії",
+        "ru": "Наёмники и частные военные компании"
+    },
+    "S0027": {
+        "cs": "Loutkové domobrany",
+        "pl": "Marionetkowe formacje zbrojne",
+        "uk": "Маріонеткові ополчення",
+        "ru": "Марионеточные ополчения"
+    },
+    "C0001": {
+        "cs": "Perejaslavská rada (1654)",
+        "pl": "Rada perejasławska (1654)",
+        "uk": "Переяславська рада (1654)",
+        "ru": "Переяславская рада (1654)"
+    },
+    "C0002": {
+        "cs": "Vilenské příměří (1656)",
+        "pl": "Rozejm wileński (1656)",
+        "uk": "Віленське перемир'я (1656)",
+        "ru": "Виленское перемирие (1656)"
+    },
+    "C0003": {
+        "cs": "Moskevsko-ukrajinská válka (1658–1659)",
+        "pl": "Wojna moskiewsko-ukraińska (1658–1659)",
+        "uk": "Московсько-українська війна (1658–1659)",
+        "ru": "Московско-украинская война (1658–1659)"
+    },
+    "C0004": {
+        "cs": "Perejaslavské články (1659)",
+        "pl": "Artykuły perejasławskie (1659)",
+        "uk": "Переяславські статті (1659)",
+        "ru": "Переяславские статьи (1659)"
+    },
+    "C0005": {
+        "cs": "Andrušovské příměří (1667)",
+        "pl": "Rozejm andruszowski (1667)",
+        "uk": "Андрусівське перемир'я (1667)",
+        "ru": "Андрусовское перемирие (1667)"
+    },
+    "C0006": {
+        "cs": "Vydání „Synopsis“ (1674)",
+        "pl": "Wydanie „Synopsisu” (1674)",
+        "uk": "Видання «Синопсиса» (1674)",
+        "ru": "Издание «Синопсиса» (1674)"
+    },
+    "C0007": {
+        "cs": "Kolomacké články (1687)",
+        "pl": "Artykuły kołomackie (1687)",
+        "uk": "Коломацькі статті (1687)",
+        "ru": "Коломакские статьи (1687)"
+    },
+    "C0008": {
+        "cs": "Anexe Kyjevské metropolie Moskevským patriarchátem (1685–1690)",
+        "pl": "Aneksja metropolii kijowskiej przez Patriarchat Moskiewski (1685–1690)",
+        "uk": "Анексія Київської митрополії Московським патріархатом (1685–1690)",
+        "ru": "Аннексия Киевской митрополии Московским патриархатом (1685–1690)"
+    },
+    "C0009": {
+        "cs": "„Věčný mír“ s Polskem (1686)",
+        "pl": "„Pokój wieczysty” z Polską (1686)",
+        "uk": "«Вічний мир» з Польщею (1686)",
+        "ru": "«Вечный мир» с Польшей (1686)"
+    },
+    "C0010": {
+        "cs": "Azovská tažení a stavba pevností (1695–1700)",
+        "pl": "Wyprawy azowskie i budowa twierdz (1695–1700)",
+        "uk": "Азовські походи та будівництво фортець (1695–1700)",
+        "ru": "Азовские походы и строительство крепостей (1695–1700)"
+    },
+    "C0011": {
+        "cs": "Integrační reformy Petra I. a severní válka (1700–1708)",
+        "pl": "Reformy integracyjne Piotra I i wielka wojna północna (1700–1708)",
+        "uk": "Інтеграційні реформи Петра I та Північна війна (1700–1708)",
+        "ru": "Интеграционные реформы Петра I и Северная война (1700–1708)"
+    },
+    "C0012": {
+        "cs": "Přechod Mazepy na stranu Švédska a baturynský masakr (1708)",
+        "pl": "Przejście Mazepy na stronę Szwecji i rzeź Baturyna (1708)",
+        "uk": "Перехід Мазепи на бік Швеції та Батуринська різанина (1708)",
+        "ru": "Переход Мазепы на сторону Швеции и Батуринская резня (1708)"
+    },
+    "C0013": {
+        "cs": "Lebedynské popravy (1708–1709)",
+        "pl": "Egzekucje w Łebedynie (1708–1709)",
+        "uk": "Лебединські страти (1708–1709)",
+        "ru": "Лебединские казни (1708–1709)"
+    },
+    "C0014": {
+        "cs": "Likvidace Záporožské Siče (1709)",
+        "pl": "Likwidacja Siczy Zaporoskiej (1709)",
+        "uk": "Ліквідація Запорозької Січі (1709)",
+        "ru": "Ликвидация Запорожской Сечи (1709)"
+    },
+    "C0015": {
+        "cs": "Bitva u Poltavy a konečné rozdrcení Hetmanátu (1709)",
+        "pl": "Bitwa pod Połtawą i ostateczne rozbicie Hetmańszczyzny (1709)",
+        "uk": "Полтавська битва та остаточний розгром Гетьманщини (1709)",
+        "ru": "Полтавская битва и окончательный разгром Гетманщины (1709)"
+    },
+    "C0016": {
+        "cs": "Rešetylivské články (1709)",
+        "pl": "Artykuły reszetyłowskie (1709)",
+        "uk": "Решетилівські статті (1709)",
+        "ru": "Решетиловские статьи (1709)"
+    },
+    "C0017": {
+        "cs": "Nucená práce na imperiálních stavbách: Ladožský kanál (1704–1725)",
+        "pl": "Praca przymusowa na imperialnych budowach: Kanał Ładoski (1704–1725)",
+        "uk": "Примусова праця на імперських будовах: Ладозький канал (1704–1725)",
+        "ru": "Принудительный труд на имперских стройках: Ладожский канал (1704–1725)"
+    },
+    "C0018": {
+        "cs": "Případ Pavla Polubotka (1723)",
+        "pl": "Sprawa Pawła Połubotka (1723)",
+        "uk": "Справа Павла Полуботка (1723)",
+        "ru": "Дело Павла Полуботка (1723)"
+    },
+    "C0019": {
+        "cs": "Boj u Krut a postřílení zajatců (leden 1918)",
+        "pl": "Bitwa pod Krutami i rozstrzelanie jeńców (styczeń 1918)",
+        "uk": "Бій під Крутами і розстріл полонених (січень 1918)",
+        "ru": "Бой под Крутами и расстрел пленных (январь 1918)"
+    },
+    "C0023": {
+        "cs": "Zřízení Maloruského prikazu (1663)",
+        "pl": "Utworzenie Prikazu Małorosyjskiego (1663)",
+        "uk": "Створення Малоросійського приказу (1663)",
+        "ru": "Создание Малороссийского приказа (1663)"
+    },
+    "C0024": {
+        "cs": "Moskevské články Ivana Brjuchoveckého (1665)",
+        "pl": "Artykuły moskiewskie Iwana Brzuchowieckiego (1665)",
+        "uk": "Московські статті Івана Брюховецького (1665)",
+        "ru": "Московские статьи Ивана Брюховецкого (1665)"
+    },
+    "C0025": {
+        "cs": "Konotopské články Ivana Samojlovyče (1672)",
+        "pl": "Artykuły konotopskie Iwana Samojłowicza (1672)",
+        "uk": "Конотопські статті Івана Самойловича (1672)",
+        "ru": "Конотопские статьи Ивана Самойловича (1672)"
+    },
+    "C0026": {
+        "cs": "Likvidace kozáctva v Pravobřežní Ukrajině (1699)",
+        "pl": "Likwidacja kozaczyzny w Ukrainie Prawobrzeżnej (1699)",
+        "uk": "Ліквідація козацтва на Правобережній Україні (1699)",
+        "ru": "Ликвидация казачества на Правобережной Украине (1699)"
+    },
+    "C0027": {
+        "cs": "Tažení Pylypa Orlyka na Pravobřeží (1711)",
+        "pl": "Wyprawa Pyłypa Orłyka na Prawobrzeże (1711)",
+        "uk": "Похід Пилипа Орлика на Правобережжя (1711)",
+        "ru": "Поход Пилипа Орлика на Правобережье (1711)"
+    },
+    "C0028": {
+        "cs": "Rozhodné body (1728)",
+        "pl": "„Punkty decydujące” (1728)",
+        "uk": "Рішительні пункти (1728)",
+        "ru": "Решительные пункты (1728)"
+    },
+    "C0029": {
+        "cs": "Správa hetmanské vlády a lubenská smlouva (1734–1750)",
+        "pl": "Zarząd Urzędu Hetmańskiego i traktat łubieński (1734–1750)",
+        "uk": "Правління гетьманського уряду та Лубенський договір (1734–1750)",
+        "ru": "Правление гетманского правительства и Лубенский договор (1734–1750)"
+    },
+    "C0030": {
+        "cs": "Likvidace instituce hetmanství a druhé Maloruské kolegium (1764)",
+        "pl": "Likwidacja urzędu hetmańskiego i Drugie Kolegium Małorosyjskie (1764)",
+        "uk": "Ліквідація інституту гетьманства та Друга Малоросійська колегія (1764)",
+        "ru": "Ликвидация института гетманства и Вторая Малороссийская коллегия (1764)"
+    },
+    "C0031": {
+        "cs": "Zrušení kozáckého zřízení ve Slobodské Ukrajině (1765)",
+        "pl": "Zniesienie ustroju kozackiego w Ukrainie Słobodzkiej (1765)",
+        "uk": "Скасування козацького устрою в Слобідській Україні (1765)",
+        "ru": "Отмена казацкого устройства в Слободской Украине (1765)"
+    },
+    "C0032": {
+        "cs": "Rusko-turecká válka a kučuk-kajnardžská smlouva (1768–1774)",
+        "pl": "Wojna rosyjsko-turecka i traktat w Küczük Kajnardży (1768–1774)",
+        "uk": "Російсько-турецька війна та Кючук-Кайнарджійський договір (1768–1774)",
+        "ru": "Русско-турецкая война и Кючук-Кайнарджийский договор (1768–1774)"
+    },
+    "C0033": {
+        "cs": "Vojenská likvidace Záporožské Siče (1775)",
+        "pl": "Zbrojna likwidacja Siczy Zaporoskiej (1775)",
+        "uk": "Військова ліквідація Запорозької Січі (1775)",
+        "ru": "Военная ликвидация Запорожской Сечи (1775)"
+    },
+    "C0034": {
+        "cs": "Administrativní demontáž a znevolnění Levobřeží (1781–1786)",
+        "pl": "Demontaż administracyjny Lewobrzeża i wprowadzenie poddaństwa chłopów (1781–1786)",
+        "uk": "Адміністративний демонтаж і закріпачення Лівобережжя (1781–1786)",
+        "ru": "Административный демонтаж и закрепощение Левобережья (1781–1786)"
+    },
+    "C0035": {
+        "cs": "Vojenská anexe Krymského chanátu (1783)",
+        "pl": "Zbrojna aneksja Chanatu Krymskiego (1783)",
+        "uk": "Військова анексія Кримського ханства (1783)",
+        "ru": "Военная аннексия Крымского ханства (1783)"
+    },
+    "C0036": {
+        "cs": "Zřízení „pásma osídlení“ (1791)",
+        "pl": "Ustanowienie „strefy osiedlenia” (1791)",
+        "uk": "Запровадження «Смуги осілості» (1791)",
+        "ru": "Учреждение «Черты оседлости» (1791)"
+    },
+    "C0037": {
+        "cs": "Druhé a třetí dělení Republiky obou národů (1793–1795)",
+        "pl": "Drugi i trzeci rozbiór Rzeczypospolitej (1793–1795)",
+        "uk": "Другий і третій поділи Речі Посполитої (1793–1795)",
+        "ru": "Второй и третий разделы Речи Посполитой (1793–1795)"
+    },
+    "C0038": {
+        "cs": "Zřízení Maloruské generální gubernie (1801–1811)",
+        "pl": "Utworzenie Generał-gubernatorstwa Małorosyjskiego (1801–1811)",
+        "uk": "Створення Малоросійського генерал-губернаторства (1801–1811)",
+        "ru": "Создание Малороссийского генерал-губернаторства (1801–1811)"
+    },
+    "C0039": {
+        "cs": "Rusko-turecká válka a anexe Besarábie (1806–1812)",
+        "pl": "Wojna rosyjsko-turecka i aneksja Besarabii (1806–1812)",
+        "uk": "Російсько-турецька війна та анексія Бессарабії (1806–1812)",
+        "ru": "Русско-турецкая война и аннексия Бессарабии (1806–1812)"
+    },
+    "C0040": {
+        "cs": "Válka s Napoleonem: nucená mobilizace a podvod (1812)",
+        "pl": "Wojna z Napoleonem: przymusowa mobilizacja i oszustwo (1812)",
+        "uk": "Війна з Наполеоном: примусова мобілізація та обман (1812)",
+        "ru": "Война с Наполеоном: принудительная мобилизация и обман (1812)"
+    },
+    "C0041": {
+        "cs": "Zavedení vojenských osad a likvidace Zadunajské Siče (1817–1828)",
+        "pl": "Wprowadzenie kolonii wojskowych i likwidacja Siczy Zadunajskiej (1817–1828)",
+        "uk": "Запровадження військових поселень і ліквідація Задунайської Січі (1817–1828)",
+        "ru": "Введение военных поселений и ликвидация Задунайской Сечи (1817–1828)"
+    },
+    "C0042": {
+        "cs": "Zničení archivů Kyjevskopečerské lávry (1718)",
+        "pl": "Zniszczenie archiwów Ławry Kijowsko-Peczerskiej (1718)",
+        "uk": "Знищення архівів Києво-Печерської лаври (1718)",
+        "ru": "Уничтожение архивов Киево-Печерской лавры (1718)"
+    },
+    "C0043": {
+        "cs": "Zákaz ukrajinského knihtisku (1720)",
+        "pl": "Zakaz druku ukraińskich książek (1720)",
+        "uk": "Заборона українського книгодрукування (1720)",
+        "ru": "Запрет украинского книгопечатания (1720)"
+    },
+    "C0044": {
+        "cs": "Rusifikace vzdělávání a náboženství (1769–1786)",
+        "pl": "Rusyfikacja oświaty i religii (1769–1786)",
+        "uk": "Русифікація освіти та релігії (1769–1786)",
+        "ru": "Русификация образования и религии (1769–1786)"
+    },
+    "C0045": {
+        "cs": "Zrušení magdeburského práva (1831)",
+        "pl": "Zniesienie prawa magdeburskiego (1831)",
+        "uk": "Скасування Магдебурзького права (1831)",
+        "ru": "Отмена Магдебургского права (1831)"
+    },
+    "C0046": {
+        "cs": "Valujevův oběžník: zákaz jazyka a škol (1862–1869)",
+        "pl": "Cyrkularz wałujewski: zakaz języka i szkół (1862–1869)",
+        "uk": "Валуєвський циркуляр: заборона мови та шкіл (1862–1869)",
+        "ru": "Валуевский циркуляр: запрет языка и школ (1862–1869)"
+    },
+    "C0047": {
+        "cs": "Emský ukaz a totální cenzura (1876–1887)",
+        "pl": "Ukaz emski i totalna cenzura (1876–1887)",
+        "uk": "Емський указ і тотальна цензура (1876–1887)",
+        "ru": "Эмский указ и тотальная цензура (1876–1887)"
+    },
+    "C0049": {
+        "cs": "Zákaz jazyka v knihách a veřejných vystoupeních (1892–1905)",
+        "pl": "Zakaz języka w książkach i wystąpieniach publicznych (1892–1905)",
+        "uk": "Заборона мови в книжках і публічних виступах (1892–1905)",
+        "ru": "Запрет языка в книгах и публичных выступлениях (1892–1905)"
+    },
+    "C0050": {
+        "cs": "Zničení ukrajinských spolků a segregace (1906–1910)",
+        "pl": "Niszczenie ukraińskich towarzystw i segregacja (1906–1910)",
+        "uk": "Знищення українських товариств і сегрегація (1906–1910)",
+        "ru": "Уничтожение украинских обществ и сегрегация (1906–1910)"
+    },
+    "C0051": {
+        "cs": "Zákaz kultury a tisku před první světovou válkou (1913–1914)",
+        "pl": "Zakaz kultury i prasy przed I wojną światową (1913–1914)",
+        "uk": "Заборона культури та преси напередодні Першої світової війни (1913–1914)",
+        "ru": "Запрет культуры и прессы перед Первой мировой войной (1913–1914)"
+    },
+    "C0052": {
+        "cs": "Stalinský teror a konec ukrajinizace (1922–1939)",
+        "pl": "Terror stalinowski i koniec ukrainizacji (1922–1939)",
+        "uk": "Сталінський терор і кінець українізації (1922–1939)",
+        "ru": "Сталинский террор и конец украинизации (1922–1939)"
+    },
+    "C0053": {
+        "cs": "Vytvoření jednotného „sovětského lidu“ (1958–1970)",
+        "pl": "Tworzenie jednego „narodu sowieckiego” (1958–1970)",
+        "uk": "Створення єдиного «радянського народу» (1958–1970)",
+        "ru": "Создание единого «советского народа» (1958–1970)"
+    },
+    "C0054": {
+        "cs": "Finanční rusifikace škol (1978–1983)",
+        "pl": "Finansowa rusyfikacja szkół (1978–1983)",
+        "uk": "Фінансова русифікація шкіл (1978–1983)",
+        "ru": "Финансовая русификация школ (1978–1983)"
+    },
+    "C0055": {
+        "cs": "Zákon Kivalova-Kolesničenka (2012)",
+        "pl": "Ustawa Kiwałowa-Kołesniczenki (2012)",
+        "uk": "Закон Ківалова-Колесніченка (2012)",
+        "ru": "Закон Кивалова-Колесниченко (2012)"
+    },
+    "C0056": {
+        "cs": "Potlačení šebelynského povstání (1829)",
+        "pl": "Stłumienie powstania szebelińskiego (1829)",
+        "uk": "Придушення Шебелинського повстання (1829)",
+        "ru": "Подавление Шебелинского восстания (1829)"
+    },
+    "C0057": {
+        "cs": "Potlačení listopadového povstání (1830–1831)",
+        "pl": "Stłumienie powstania listopadowego (1830–1831)",
+        "uk": "Придушення Листопадового повстання (1830–1831)",
+        "ru": "Подавление Ноябрьского восстания (1830–1831)"
+    },
+    "C0058": {
+        "cs": "Potlačení hajdamáckého povstání Ustyma Karmaljuka (do roku 1835)",
+        "pl": "Stłumienie hajdamackiego powstania Ustyma Karmeluka (do 1835)",
+        "uk": "Придушення гайдамацького повстання Устима Кармалюка (до 1835)",
+        "ru": "Подавление гайдамацкого восстания Устима Кармалюка (до 1835)"
+    },
+    "C0059": {
+        "cs": "Likvidace řeckokatolické církve (1839)",
+        "pl": "Likwidacja Kościoła unickiego (1839)",
+        "uk": "Ліквідація греко-католицької церкви (1839)",
+        "ru": "Ликвидация греко-католической церкви (1839)"
+    },
+    "C0060": {
+        "cs": "Rozdrcení Cyrilometodějského bratrstva (1847)",
+        "pl": "Rozbicie Bractwa Cyryla i Metodego (1847)",
+        "uk": "Розгром Кирило-Мефодіївського товариства (1847)",
+        "ru": "Разгром Кирилло-Мефодиевского общества (1847)"
+    },
+    "C0061": {
+        "cs": "Krymská válka a potlačení „kyjevské kozáčiny“ (1853–1856)",
+        "pl": "Wojna krymska i stłumienie „kozaczyzny kijowskiej” (1853–1856)",
+        "uk": "Кримська війна та придушення «Київської козаччини» (1853–1856)",
+        "ru": "Крымская война и подавление «Киевской козаччины» (1853–1856)"
+    },
+    "C0062": {
+        "cs": "Potlačení lednového povstání (1863–1864)",
+        "pl": "Stłumienie powstania styczniowego (1863–1864)",
+        "uk": "Придушення Січневого повстання (1863–1864)",
+        "ru": "Подавление Январского восстания (1863–1864)"
+    },
+    "C0063": {
+        "cs": "Formování ideologie velmocenského šovinismu (1864–1876)",
+        "pl": "Kształtowanie ideologii wielkomocarstwowego szowinizmu (1864–1876)",
+        "uk": "Формування ідеології великодержавного шовінізму (1864–1876)",
+        "ru": "Формирование идеологии великодержавного шовинизма (1864–1876)"
+    },
+    "C0064": {
+        "cs": "Rusko-turecká válka a panslavismus (1877–1878)",
+        "pl": "Wojna rosyjsko-turecka i panslawizm (1877–1878)",
+        "uk": "Російсько-турецька війна та панславізм (1877–1878)",
+        "ru": "Русско-турецкая война и панславизм (1877–1878)"
+    },
+    "C0065": {
+        "cs": "Pomník Bohdana Chmelnického (1888)",
+        "pl": "Pomnik Bohdana Chmielnickiego (1888)",
+        "uk": "Пам'ятник Богданові Хмельницькому (1888)",
+        "ru": "Памятник Богдану Хмельницкому (1888)"
+    },
+    "C0066": {
+        "cs": "Průmyslová kolonizace a vykořisťování zdrojů Jihu (1890)",
+        "pl": "Kolonizacja przemysłowa i eksploatacja zasobów Południa (1890)",
+        "uk": "Промислова колонізація та ресурсна експлуатація Півдня (1890)",
+        "ru": "Промышленная колонизация и ресурсная эксплуатация Юга (1890)"
+    },
+    "C0067": {
+        "cs": "Všeruské sčítání lidu a vymazávání identity (1897)",
+        "pl": "Ogólnorosyjski spis ludności i wymazywanie tożsamości (1897)",
+        "uk": "Всеросійський перепис і стирання ідентичності (1897)",
+        "ru": "Всероссийская перепись и стирание идентичности (1897)"
+    },
+    "C0068": {
+        "cs": "Černosotněnský teror a pogromy (1905–1907)",
+        "pl": "Terror czarnosecinny i pogromy (1905–1907)",
+        "uk": "Чорносотенний терор і погроми (1905–1907)",
+        "ru": "Черносотенный террор и погромы (1905–1907)"
+    },
+    "C0069": {
+        "cs": "Stolypinské represe a masové vysídlení (1906–1914)",
+        "pl": "Represje stołypinowskie i masowe wysiedlenia (1906–1914)",
+        "uk": "Столипінські репресії та масове виселення (1906–1914)",
+        "ru": "Столыпинские репрессии и массовое выселение (1906–1914)"
+    },
+    "C0070": {
+        "cs": "První světová válka a okupace Haliče (1914–1917)",
+        "pl": "I wojna światowa i okupacja Galicji (1914–1917)",
+        "uk": "Перша світова війна та окупація Галичини (1914–1917)",
+        "ru": "Первая мировая война и оккупация Галичины (1914–1917)"
+    },
+    "C0071": {
+        "cs": "Nezdar politického uchvácení Ukrajinské lidové republiky v Kyjevě (listopad – prosinec 1917)",
+        "pl": "Fiasko politycznego przejęcia Ukraińskiej Republiki Ludowej w Kijowie (listopad – grudzień 1917)",
+        "uk": "Провал політичного захоплення УНР у Києві (листопад – грудень 1917)",
+        "ru": "Провал политического захвата УНР в Киеве (ноябрь – декабрь 1917)"
+    },
+    "C0072": {
+        "cs": "Sovětsko-ukrajinská válka: první invaze a loutková vláda (prosinec 1917 - duben 1918)",
+        "pl": "Wojna sowiecko-ukraińska: pierwsza inwazja i rząd marionetkowy (grudzień 1917 - kwiecień 1918)",
+        "uk": "Радянсько-Українська війна: перше вторгнення і маріонетковий уряд (грудень 1917 - квітень 1918)",
+        "ru": "Советско-Украинская война: первое вторжение и марионеточное правительство (декабрь 1917 - апрель 1918)"
+    },
+    "C0073": {
+        "cs": "Umělý separatismus a rozčlenění území (leden – březen 1918)",
+        "pl": "Sztuczny separatyzm i rozczłonkowanie terytoriów (styczeń – marzec 1918)",
+        "uk": "Штучний сепаратизм і розчленування територій (січень – березень 1918)",
+        "ru": "Искусственный сепаратизм и расчленение территорий (январь – март 1918)"
+    },
+    "C0074": {
+        "cs": "Sovětsko-ukrajinská válka: druhá invaze a vyčerpání zdrojů (1919)",
+        "pl": "Wojna sowiecko-ukraińska: druga inwazja i drenaż zasobów (1919)",
+        "uk": "Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)",
+        "ru": "Советско-Украинская война: второе вторжение и ресурсное истощение (1919)"
+    },
+    "C0075": {
+        "cs": "Institucionální pohlcení prostřednictvím „vojensko-politického svazu“ (1919–1921)",
+        "pl": "Wchłonięcie instytucjonalne poprzez „sojusz wojskowo-polityczny” (1919–1921)",
+        "uk": "Інституційне поглинання через «військово-політичний союз» (1919–1921)",
+        "ru": "Институциональное поглощение через «военно-политический союз» (1919–1921)"
+    },
+    "C0076": {
+        "cs": "Právní pohlcení vytvořením SSSR (1922–1924)",
+        "pl": "Wchłonięcie prawne poprzez utworzenie ZSRR (1922–1924)",
+        "uk": "Юридичне поглинання через створення СРСР (1922–1924)",
+        "ru": "Юридическое поглощение через создание СССР (1922–1924)"
+    },
+    "C0077": {
+        "cs": "Násilná kolektivizace a rozkulačování (1928–1932)",
+        "pl": "Przymusowa kolektywizacja i rozkułaczanie (1928–1932)",
+        "uk": "Насильницька колективізація та розкуркулення (1928–1932)",
+        "ru": "Насильственная коллективизация и раскулачивание (1928–1932)"
+    },
+    "C0078": {
+        "cs": "Teror hladem: Holodomor (1932–1933)",
+        "pl": "Terror głodem: Hołodomor (1932–1933)",
+        "uk": "Терор голодом: Голодомор (1932–1933)",
+        "ru": "Террор голодом: Голодомор (1932–1933)"
+    },
+    "C0079": {
+        "cs": "Kulturní teror a „rozstřílené obrození“ (1933–1938)",
+        "pl": "Terror kulturowy i „Rozstrzelane odrodzenie” (1933–1938)",
+        "uk": "Культурний терор і «Розстріляне відродження» (1933–1938)",
+        "ru": "Культурный террор и «Расстрелянное возрождение» (1933–1938)"
+    },
+    "C0080": {
+        "cs": "Národnostní operace NKVD a institucionální rusifikace (1937–1939)",
+        "pl": "Operacje narodowościowe NKWD i instytucjonalna rusyfikacja (1937–1939)",
+        "uk": "Національні операції НКВС та інституційна русифікація (1937–1939)",
+        "ru": "Национальные операции НКВД и институциональная русификация (1937–1939)"
+    },
+    "C0081": {
+        "cs": "Anexe a sovětizace západní Ukrajiny (1939–1941)",
+        "pl": "Aneksja i sowietyzacja Zachodniej Ukrainy (1939–1941)",
+        "uk": "Анексія та радянізація Західної України (1939–1941)",
+        "ru": "Аннексия и советизация Западной Украины (1939–1941)"
+    },
+    "C0082": {
+        "cs": "Taktika „spálené země“ a zločinná mobilizace (1941–1945)",
+        "pl": "Taktyka „spalonej ziemi” i zbrodnicza mobilizacja (1941–1945)",
+        "uk": "Тактика «випаленої землі» та злочинна мобілізація (1941–1945)",
+        "ru": "Тактика «выжженной земли» и преступная мобилизация (1941–1945)"
+    },
+    "C0084": {
+        "cs": "Potlačení odporu UPA a operace „Visla“ (1944–1951)",
+        "pl": "Tłumienie oporu UPA i akcja „Wisła” (1944–1951)",
+        "uk": "Придушення опору УПА та операція «Вісла» (1944–1951)",
+        "ru": "Подавление сопротивления УПА и операция «Висла» (1944–1951)"
+    },
+    "C0085": {
+        "cs": "Poválečný ideologický teror („ždanovština“) (1946–1953)",
+        "pl": "Powojenny terror ideologiczny („żdanowszczyzna”) (1946–1953)",
+        "uk": "Повоєнний ідеологічний терор («Жданівщина») (1946–1953)",
+        "ru": "Послевоенный идеологический террор («Ждановщина») (1946–1953)"
+    },
+    "C0086": {
+        "cs": "Potlačení povstání v Gulagu (1953–1954)",
+        "pl": "Stłumienie powstań w Gułagu (1953–1954)",
+        "uk": "Придушення повстань у ГУЛАГу (1953–1954)",
+        "ru": "Подавление восстаний в ГУЛАГе (1953–1954)"
+    },
+    "C0087": {
+        "cs": "Ideologická kampaň „300. výročí znovusjednocení“ a předání Krymu (1954)",
+        "pl": "Kampania ideologiczna „300-lecie ponownego zjednoczenia” i przekazanie Krymu (1954)",
+        "uk": "Ідеологічна кампанія «300-річчя возз'єднання» та передача Криму (1954)",
+        "ru": "Идеологическая кампания «300-летие воссоединения» и передача Крыма (1954)"
+    },
+    "C0088": {
+        "cs": "První vlna represí proti „šedesátníkům“ (1965–1968)",
+        "pl": "Pierwsza fala represji wobec „szistdesiatnyków” (1965–1968)",
+        "uk": "Перша хвиля репресій проти «шістдесятників» (1965–1968)",
+        "ru": "Первая волна репрессий против «шестидесятников» (1965–1968)"
+    },
+    "C0089": {
+        "cs": "„Generální pogrom“ obránců lidských práv a represivní psychiatrie (1972–1985)",
+        "pl": "„Generalny pogrom” obrońców praw człowieka i psychiatria represyjna (1972–1985)",
+        "uk": "«Генеральний погром» правозахисників і каральна психіатрія (1972–1985)",
+        "ru": "«Генеральный погром» правозащитников и карательная психиатрия (1972–1985)"
+    },
+    "C0090": {
+        "cs": "Informační blokáda kolem černobylské katastrofy (1986)",
+        "pl": "Blokada informacyjna wokół katastrofy w Czarnobylu (1986)",
+        "uk": "Інформаційна блокада навколо Чорнобильської катастрофи (1986)",
+        "ru": "Информационная блокада вокруг Чернобыльской катастрофы (1986)"
+    },
+    "C0091": {
+        "cs": "Brzdění demokratických reforem a působení proti Lidovému hnutí Ukrajiny (1989–1990)",
+        "pl": "Hamowanie reform demokratycznych i przeciwdziałanie Ludowemu Ruchowi Ukrainy (1989–1990)",
+        "uk": "Гальмування демократичних реформ і протидія Народному Руху (1989–1990)",
+        "ru": "Торможение демократических реформ и противодействие Народному Руху (1989–1990)"
+    },
+    "C0093": {
+        "cs": "Manipulativní referendum o zachování SSSR (březen 1991)",
+        "pl": "Manipulacyjne referendum w sprawie zachowania ZSRR (marzec 1991)",
+        "uk": "Маніпулятивний референдум про збереження СРСР (березень 1991)",
+        "ru": "Манипулятивный референдум о сохранении СССР (март 1991)"
+    },
+    "C0094": {
+        "cs": "Diplomatické vydírání (projev „Kyjevský kotlet“, srpen 1991)",
+        "pl": "Szantaż dyplomatyczny (przemówienie „Chicken Kiev”, sierpień 1991)",
+        "uk": "Дипломатичний шантаж (промова «Котлета по-київськи», серпень 1991)",
+        "ru": "Дипломатический шантаж (речь «Котлета по-киевски» август 1991)"
+    },
+    "C0095": {
+        "cs": "Pokus o státní převrat GKČP (srpen 1991)",
+        "pl": "Próba zamachu stanu GKCzP (sierpień 1991)",
+        "uk": "Спроба державного перевороту ГКЧП (серпень 1991)",
+        "ru": "Попытка государственного переворота ГКЧП (август 1991)"
+    },
+    "C0096": {
+        "cs": "Vměšování do voleb a působení proti „oranžové revoluci“ (2004)",
+        "pl": "Ingerencja w wybory i przeciwdziałanie „pomarańczowej rewolucji” (2004)",
+        "uk": "Втручання у вибори та протидія «Помаранчевій революції» (2004)",
+        "ru": "Вмешательство в выборы и противодействие «Оранжевой революции» (2004)"
+    },
+    "C0097": {
+        "cs": "Plynové války a energetické vydírání (2006–2009)",
+        "pl": "Wojny gazowe i szantaż energetyczny (2006–2009)",
+        "uk": "Газові війни та енергетичний шантаж (2006–2009)",
+        "ru": "Газовые войны и энергетический шантаж (2006–2009)"
+    },
+    "C0098": {
+        "cs": "Diplomatický útok proti rozšíření NATO (2008)",
+        "pl": "Ofensywa dyplomatyczna przeciw rozszerzeniu NATO (2008)",
+        "uk": "Дипломатична атака проти розширення НАТО (2008)",
+        "ru": "Дипломатическая атака против расширения НАТО (2008)"
+    },
+    "C0099": {
+        "cs": "Zmaření přidružení k EU (2013–2014)",
+        "pl": "Storpedowanie stowarzyszenia z UE (2013–2014)",
+        "uk": "Зрив асоціації з ЄС (2013–2014)",
+        "ru": "Срыв ассоциации с ЕС (2013–2014)"
+    },
+    "C0100": {
+        "cs": "Začátek rusko-ukrajinské války: ozbrojená invaze a okupace Krymu (2014)",
+        "pl": "Początek wojny rosyjsko-ukraińskiej: zbrojna inwazja i okupacja Krymu (2014)",
+        "uk": "Початок російсько-української війни: Збройне вторгнення та окупація Криму (2014)",
+        "ru": "Начало российско-украинской войны: Вооруженное вторжение и оккупация Крыма (2014)"
+    },
+    "C0101": {
+        "cs": "Pokračování rusko-ukrajinské války: ozbrojená agrese na Donbasu (2014–2015)",
+        "pl": "Ciąg dalszy wojny rosyjsko-ukraińskiej: zbrojna agresja w Donbasie (2014–2015)",
+        "uk": "Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)",
+        "ru": "Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)"
+    },
+    "C0102": {
+        "cs": "Ideologická příprava na invazi v plném rozsahu (2020–2021)",
+        "pl": "Ideologiczne przygotowanie pełnoskalowej inwazji (2020–2021)",
+        "uk": "Ідеологічна підготовка до повномасштабного вторгнення (2020–2021)",
+        "ru": "Идеологическая подготовка к полномасштабному вторжению (2020–2021)"
+    },
+    "C0103": {
+        "cs": "Invaze v plném rozsahu (od 24. února 2022)",
+        "pl": "Pełnoskalowa inwazja (od 24 lutego 2022)",
+        "uk": "Повномасштабне вторгнення (з 24 лютого 2022)",
+        "ru": "Полномасштабное вторжение (с 24 февраля 2022)"
+    },
+    "C0104": {
+        "cs": "Sovětsko-ukrajinská válka: třetí invaze a konečná sovětská okupace (prosinec 1919 - listopad 1921)",
+        "pl": "Wojna sowiecko-ukraińska: trzecia inwazja i ostateczna okupacja sowiecka (grudzień 1919 - listopad 1921)",
+        "uk": "Радянсько-Українська війна: третє вторгнення і остаточна радянська окупація (грудень 1919 - листопад 1921)",
+        "ru": "Советско-Украинская война: третье вторжение и окончательная советская оккупация (декабрь 1919 - ноябрь 1921)"
+    },
+    "C0105": {
+        "uk": "Різанина в Бучі (2022)",
+        "ru": "Резня в Буче (2022)"
+    },
+    "C0106": {
+        "uk": "Ірпінь: розстріл евакуації (2022)",
+        "ru": "Ирпень: расстрел эвакуации (2022)"
+    },
+    "C0107": {
+        "uk": "Ягідне: концтабір у шкільному підвалі (2022)",
+        "ru": "Ягодное: концлагерь в школьном подвале (2022)"
+    },
+    "C0108": {
+        "uk": "«Людське сафарі»: полювання на цивільних Херсонщини (з 2024)",
+        "ru": "«Человеческое сафари»: охота на гражданских Херсонщины (с 2024)"
+    },
+    "C0109": {
+        "cs": "„Historická cesta“ (1909–1911)",
+        "pl": "„Droga historyczna” (1909–1911)",
+        "uk": "«Історичний шлях» (1909–1911)",
+        "ru": "«Исторический путь» (1909–1911)"
+    },
+    "C0110": {
+        "cs": "Pomník Alexandra II. v Kyjevě (1911)",
+        "pl": "Pomnik Aleksandra II w Kijowie (1911)",
+        "uk": "Пам'ятник Олександрові II у Києві (1911)",
+        "ru": "Памятник Александру II в Киеве (1911)"
+    },
+    "C0111": {
+        "uk": "Підрив Каховської ГЕС та екоцид пониззя Дніпра (2023)",
+        "ru": "Подрыв Каховской ГЭС и экоцид низовьев Днепра (2023)"
+    },
+    "C0112": {
+        "uk": "Обстріли Харкова (з 2022)",
+        "ru": "Обстрелы Харькова (с 2022)"
+    },
+    "C0113": {
+        "uk": "Удари по Львову (з 2022)",
+        "ru": "Удары по Львову (с 2022)"
+    },
+    "C0114": {
+        "uk": "Ракетний удар по Вінниці (2022)",
+        "ru": "Ракетный удар по Виннице (2022)"
+    },
+    "C0115": {
+        "uk": "Катівнева окупація Балаклії (2022)",
+        "ru": "Пыточная оккупация Балаклеи (2022)"
+    },
+    "C0116": {
+        "uk": "Ізюм: катівні та масове поховання (2022)",
+        "ru": "Изюм: пыточные и массовое захоронение (2022)"
+    },
+    "C0117": {
+        "uk": "Окупація та звільнення Херсона (2022)",
+        "ru": "Оккупация и освобождение Херсона (2022)"
+    },
+    "C0118": {
+        "uk": "Окупаційний режим Запорізької області (з 2022)",
+        "ru": "Оккупационный режим Запорожской области (с 2022)"
+    },
+    "C0119": {
+        "uk": "Захоплення Запорізької АЕС та ядерний шантаж (з 2022)",
+        "ru": "Захват Запорожской АЭС и ядерный шантаж (с 2022)"
+    },
+    "C0120": {
+        "uk": "Псевдореферендуми та анексія чотирьох областей (2022)",
+        "ru": "Псевдореферендумы и аннексия четырёх областей (2022)"
+    },
+    "C0121": {
+        "uk": "Ракетний терор проти тилових міст (з 2022)",
+        "ru": "Ракетный террор по тыловым городам (с 2022)"
+    },
+    "C0122": {
+        "uk": "Депортація українських дітей (з 2022)",
+        "ru": "Депортация украинских детей (с 2022)"
+    },
+    "C0123": {
+        "uk": "Система фільтрації (з 2022)",
+        "ru": "Система фильтрации (с 2022)"
+    },
+    "C0124": {
+        "uk": "Оленівка: вбивство військовополонених (2022)",
+        "ru": "Оленовка: убийство военнопленных (2022)"
+    },
+    "C0125": {
+        "uk": "Пограбування окупованих територій (з 2022)",
+        "ru": "Разграбление оккупированных территорий (с 2022)"
+    },
+    "C0126": {
+        "uk": "Війна проти енергосистеми (з 2022)",
+        "ru": "Война против энергосистемы (с 2022)"
+    },
+    "C0199": {
+        "uk": "Блокада і знищення Маріуполя (2022)",
+        "ru": "Блокада и разрушение Мариуполя (2022)"
+    },
+    "C1020": {
+        "uk": "Економічне видавлювання та демографічне накачування Кавказу (1809–1825)",
+        "ru": "Экономическое выдавливание и демографическая накачка Кавказа (1809–1825)"
+    },
+    "C1021": {
+        "cs": "Zničení vesnic Nochčiů na Sunže a stavba pevnosti Groznaja na jejich místě (1817–1818)",
+        "pl": "Zniszczenie wsi narodu Nochczi nad Sunżą i budowa twierdzy Groznaja na ich miejscu (1817–1818)",
+        "uk": "Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)",
+        "ru": "Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)"
+    },
+    "C1022": {
+        "cs": "Muhadžirství: vysídlení Čečenců do Osmanské říše, zákaz návratu a nahrazení obyvatelstva (1858-1872)",
+        "pl": "Muhadżyrstwo: wysiedlenie Czeczenów do Imperium Osmańskiego, zakaz powrotu i zastąpienie ludności (1858-1872)",
+        "uk": "Мухаджирство: виселення чеченців до Османської імперії, заборона повернення та заміщення населення (1858-1872)",
+        "ru": "Мухаджирство: выселение чеченцев в Османскую империю, запрет возвращения и замещение населения (1858-1872)"
+    },
+    "C1027": {
+        "uk": "Економічна та транспортна блокада Ічкерії (1992–1994)",
+        "ru": "Экономическая и транспортная блокада Ичкерии (1992–1994)"
+    },
+    "C1028": {
+        "uk": "Проксі-війна та політична дестабілізація (1993–1994)",
+        "ru": "Прокси-война и политическая дестабилизация (1993–1994)"
+    },
+    "C1029": {
+        "uk": "Воєнна інтервенція та невибірковий терор (1994–1996)",
+        "ru": "Военная интервенция и неизбирательный террор (1994–1996)"
+    },
+    "C1030": {
+        "uk": "Інституційний терор і фільтраційні табори (1994–1996)",
+        "ru": "Институциональный террор и фильтрационные лагеря (1994–1996)"
+    },
+    "C1031": {
+        "uk": "Використання «живого щита» і заручників (1995–1996)",
+        "ru": "Использование «живого щита» и заложников (1995–1996)"
+    },
+    "C1032": {
+        "uk": "Знищення історичної пам'яті та культури (1994–1995)",
+        "ru": "Уничтожение исторической памяти и культуры (1994–1995)"
+    },
+    "C1033": {
+        "uk": "Встановлення маріонеткового уряду через фіктивні вибори (1995–1996)",
+        "ru": "Установка марионеточного правительства через фиктивные выборы (1995–1996)"
+    },
+    "C1104": {
+        "cs": "Náboženské pomezí a fabrikace historického práva (1550–1721)",
+        "pl": "Religijne pogranicze i fabrykowanie prawa historycznego (1550–1721)",
+        "uk": "Релігійний фронтир і фабрикація історичного права (1550–1721)",
+        "ru": "Религиозный фронтир и фабрикация исторического права (1550–1721)"
+    },
+    "C1105": {
+        "cs": "Založení prvního předmostí na řece Sunže (1567)",
+        "pl": "Założenie pierwszego przyczółka nad rzeką Sunżą (1567)",
+        "uk": "Закладення першого плацдарму на річці Сунжа (1567)",
+        "ru": "Закладка первого плацдарма на реке Сунжа (1567)"
+    },
+    "C1106": {
+        "cs": "Propagandistická inverze rolí a dehumanizace (1800–1864)",
+        "pl": "Propagandowe odwrócenie ról i dehumanizacja (1800–1864)",
+        "uk": "Пропагандистська інверсія ролей і дегуманізація (1800–1864 рр.)",
+        "ru": "Пропагандистская инверсия ролей и дегуманизация (1800–1864 гг.)"
+    },
+    "C1107": {
+        "cs": "Podplácení elit, nucení k poddanství a braní amanátů (1645–1658)",
+        "pl": "Przekupywanie elit, zmuszanie do poddaństwa i branie amanatów (1645–1658)",
+        "uk": "Підкуп еліт, примус до підданства та взяття аманатів (1645–1658)",
+        "ru": "Подкуп элит, принуждение к подданству и взятие аманатов (1645–1658)"
+    },
+    "C1108": {
+        "cs": "Vnucování obrazu zaostalosti a „civilizační“ mise (1721 – první desetiletí 19. století)",
+        "pl": "Narzucanie obrazu zacofania i misja „cywilizacyjna” (1721 – pierwsza dekada XIX w.)",
+        "uk": "Нав’язування образу відсталості та «цивілізаторська» місія (1721–1800-ті рр.)",
+        "ru": "Навязывание образа отсталости и «цивилизаторская» миссия (1721–1800-е гг.)"
+    },
+    "C1109": {
+        "cs": "Cyklická obnova a likvidace opevnění na řece Sunže (1571–1653)",
+        "pl": "Cykliczna odbudowa i likwidacja umocnień nad rzeką Sunżą (1571–1653)",
+        "uk": "Циклічна перебудова та ліквідація укріплень на річці Сунжа (1571–1653)",
+        "ru": "Циклическая перестройка и ликвидация укреплений на реке Сунжа (1571–1653)"
+    },
+    "C1110": {
+        "cs": "Založení a opevnění Těrského města (1588–1623)",
+        "pl": "Założenie i umocnienie Grodu Terskiego (1588–1623)",
+        "uk": "Закладення та зміцнення Терського міста (1588–1623)",
+        "ru": "Закладка и укрепление Терского города (1588–1623)"
+    },
+    "C1112": {
+        "cs": "Začátek politického podřizování Nochčiů (1588–1591)",
+        "pl": "Początek politycznego podporządkowywania Nochczi (1588–1591)",
+        "uk": "Початок політичного підпорядкування Нохчі (1588–1591)",
+        "ru": "Начало политического подчинения нохчи (1588–1591)"
+    },
+    "C1113": {
+        "uk": "[НЕ ПІДТВЕРДЖЕНО — очікує першоджерела] Воєнна інтервенція та розгром військ Бутурліна (1604–1605) [НЕ ПІДТВЕРДЖЕНО — очікує першоджерела]",
+        "ru": "[НЕ ПОДТВЕРЖДЕНО — ждёт первоисточника] Военная интервенция и разгром войск Бутурлина (1604–1605) [НЕ ПОДТВЕРЖДЕНО — ждёт первоисточника]"
+    },
+    "C1114": {
+        "cs": "Zbavení Nochčiů subjektivity a zavedení cizí správy (1614–1616)",
+        "pl": "Pozbawienie Nochczi podmiotowości i narzucenie obcych rządów (1614–1616)",
+        "uk": "Позбавлення Нохчі суб'єктності та встановлення чужорідного управління (1614–1616)",
+        "ru": "Лишение нохчи субъектности и установление чужеродного управления (1614–1616)"
+    },
+    "C1115": {
+        "cs": "Hospodářské vykořisťování a vytváření závislosti Nochčiů (1617–1622)",
+        "pl": "Wyzysk gospodarczy i tworzenie zależności Nochczi (1617–1622)",
+        "uk": "Економічна експлуатація та створення залежності Нохчі (1617–1622)",
+        "ru": "Экономическая эксплуатация и создание зависимости нохчи (1617–1622)"
+    },
+    "C1116": {
+        "cs": "Využívání Nochčiů ve vojenských výpravách, intervence a uvalení jasaku (1626–1628)",
+        "pl": "Wykorzystywanie Nochczi w wyprawach wojennych, interwencja i nałożenie jasaku (1626–1628)",
+        "uk": "Використання Нохчі у воєнних експедиціях, інтервенція та обкладення ясаком (1626–1628)",
+        "ru": "Использование нохчи в военных экспедициях, интервенция и обложение ясаком (1626–1628)"
+    },
+    "C1117": {
+        "cs": "Policejní evidence a omezení usídlování (1631–1640)",
+        "pl": "Ewidencja policyjna i ograniczanie osiedlania się (1631–1640)",
+        "uk": "Поліцейський облік та обмеження розселення (1631–1640)",
+        "ru": "Полицейский учет и ограничение расселения (1631–1640)"
+    },
+    "C1119": {
+        "cs": "Komplexní průzkum území a pokus o nucení k poddanství (1658–1660)",
+        "pl": "Kompleksowe rozpoznanie terytoriów i próba zmuszenia do poddaństwa (1658–1660)",
+        "uk": "Комплексна розвідка територій і спроба примусу до підданства (1658–1660)",
+        "ru": "Комплексная разведка территорий и попытка принуждения к подданству (1658–1660)"
+    },
+    "C1120": {
+        "cs": "Trestná výprava a zpustošení horských společenství Nochčiů (1617–1618)",
+        "pl": "Wyprawa karna i spustoszenie ziem górskich społeczności Nochczi (1617–1618)",
+        "uk": "Каральний похід і розорення гірських спільнот Нохчі (1617–1618)",
+        "ru": "Карательный поход и разорение горных обществ нохчи (1617–1618)"
+    },
+    "C1122": {
+        "cs": "Zavedení cizí správy a mobilizace Nochčiů do krymských tažení (1661–1676)",
+        "pl": "Narzucenie obcych rządów i mobilizacja Nochczi na wyprawy krymskie (1661–1676)",
+        "uk": "Встановлення чужорідного управління та мобілізація Нохчі в Кримські походи (1661–1676)",
+        "ru": "Установление чужеродного управления и мобилизация нохчи в Крымские походы (1661–1676)"
+    },
+    "C1123": {
+        "cs": "Nucená mobilizace Nochčiů do rusko-turecké války (1677–1679)",
+        "pl": "Przymusowa mobilizacja Nochczi na wojnę rosyjsko-turecką (1677–1679)",
+        "uk": "Примусова мобілізація Нохчі на російсько-турецьку війну (1677–1679)",
+        "ru": "Принудительная мобилизация нохчи на русско-турецкую войну (1677–1679)"
+    },
+    "C1124": {
+        "cs": "Trestné nájezdy a hospodářské škrcení Nochčiů (1691–1700)",
+        "pl": "Rajdy karne i gospodarcze dławienie Nochczi (1691–1700)",
+        "uk": "Каральні рейди та економічне удушення Нохчі (1691–1700)",
+        "ru": "Карательные рейды и экономическое удушение нохчи (1691–1700)"
+    },
+    "C1126": {
+        "cs": "Potlačení povstání Murata Kučukova a teror proti původnímu obyvatelstvu (1708)",
+        "pl": "Stłumienie powstania Murata Kuczukowa i terror wobec ludności rdzennej (1708)",
+        "uk": "Придушення повстання Мурата Кучукова і терор проти корінного населення (1708)",
+        "ru": "Подавление восстания Мурата Кучукова и террор против коренного населения (1708)"
+    },
+    "C1127": {
+        "cs": "Posílení pohraniční linie a průzkum zdrojů (1711–1717)",
+        "pl": "Umacnianie linii granicznej i rozpoznanie zasobów (1711–1717)",
+        "uk": "Зміцнення прикордонної лінії та розвідка ресурсів (1711–1717)",
+        "ru": "Укрепление пограничной линии и разведка ресурсов (1711–1717)"
+    },
+    "C1128": {
+        "cs": "Loupežné výpravy kozáků a spojeneckých knížat (1718–1721)",
+        "pl": "Łupieżcze wyprawy Kozaków i sprzymierzonych książąt (1718–1721)",
+        "uk": "Грабіжницькі експедиції козаків та союзних князів (1718–1721)",
+        "ru": "Грабительские экспедиции казаков и союзных князей (1718–1721)"
+    },
+    "C1129": {
+        "cs": "Potlačení povstání, vojenská intervence a nucené stvrzení poddanství (1722)",
+        "pl": "Stłumienie powstania, interwencja zbrojna i wymuszanie poddaństwa (1722)",
+        "uk": "Придушення повстання, воєнна інтервенція та примусове оформлення підданства (1722)",
+        "ru": "Подавление восстания, военная интервенция и принудительное оформление подданства (1722)"
+    },
+    "C1130": {
+        "cs": "Stavba pevnosti Svatého Kříže a nucené přesídlení (1722–1724)",
+        "pl": "Budowa twierdzy Świętego Krzyża i przymusowe przesiedlenia (1722–1724)",
+        "uk": "Зведення фортеці Святого Хреста та примусове переселення (1722–1724)",
+        "ru": "Возведение крепости Святого Креста и принудительное переселение (1722–1724)"
+    },
+    "C1131": {
+        "cs": "Hospodářská diskriminace a průzkum území (1726–1728)",
+        "pl": "Dyskryminacja gospodarcza i rozpoznanie terytoriów (1726–1728)",
+        "uk": "Економічна дискримінація та розвідка територій (1726–1728)",
+        "ru": "Экономическая дискриминация и разведка территорий (1726–1728)"
+    },
+    "C1132": {
+        "cs": "Ozbrojené povstání na rovině, výprava generála Douglase a rozdrcení trestného oddílu plukovníka Kocha (1732)",
+        "pl": "Zbrojne powstanie na równinie, ekspedycja generała Douglasa i rozbicie oddziału karnego pułkownika Kocha (1732)",
+        "uk": "Збройне повстання на рівнині, експедиція генерала Дугласа та розгром карального загону полковника Коха (1732)",
+        "ru": "Вооруженное восстание на равнине, экспедиция генерала Дугласа и разгром карательного отряда полковника Коха (1732)"
+    },
+    "C1133": {
+        "cs": "Podplácení šlechty a institucionalizace systému rukojmí (1735)",
+        "pl": "Przekupywanie możnych i instytucjonalizacja systemu zakładników (1735)",
+        "uk": "Підкуп знаті та інституціоналізація системи заручників (1735)",
+        "ru": "Подкуп знати и институционализация системы заложников (1735)"
+    },
+    "C1134": {
+        "cs": "Stavba opevněných stanic, usazování kozáků na hranicích a držení rukojmí (1736–1740)",
+        "pl": "Budowa umocnionych stanic, osiedlanie Kozaków na granicach i przetrzymywanie zakładników (1736–1740)",
+        "uk": "Зведення укріплених станиць, підселення Козаків на кордонах та утримання заручників (1736–1740)",
+        "ru": "Возведение укрепленных станиц, подселение казаков на границах и удержание заложников (1736–1740)"
+    },
+    "C1135": {
+        "cs": "Rozšíření systému podplácení a nucení horských společenství k poddanství (1741–1748)",
+        "pl": "Rozszerzanie systemu przekupstwa i zmuszanie górskich społeczności do poddaństwa (1741–1748)",
+        "uk": "Розширення системи підкупу та примус гірських суспільств до підданства (1741–1748)",
+        "ru": "Расширение системы подкупа и принуждение горных обществ к подданству (1741–1748)"
+    },
+    "C1136": {
+        "cs": "Vykořisťování vesnice Solža (Sunženskaja) jako základny zdrojů a její trestné zpustošení za ozbrojený odpor Nochčiů (1818)",
+        "pl": "Eksploatacja wsi Solża (Sunżenskaja) jako bazy zasobów i jej karne spustoszenie za zbrojny opór Nochczi (1818)",
+        "uk": "Експлуатація села Сольжа (Сунженська) як ресурсної бази та його каральне розорення за збройну відсіч Нохчі (1818)",
+        "ru": "Эксплуатация села Сольжа (Сунженская) как ресурсной базы и его карательное разорение за вооружённый отпор нохчи (1818)"
+    },
+    "C1137": {
+        "uk": "[НЕ ПІДТВЕРДЖЕНО - очікує першоджерела] Ціціановська політика голоду та каральних рейдів проти Нохчі (1803-1805) [НЕ ПІДТВЕРДЖЕНО - очікує першоджерела]",
+        "ru": "[НЕ ПОДТВЕРЖДЕНО - ждет первоисточника] Цициановская политика голода и карательных рейдов против нохчи (1803-1805) [НЕ ПОДТВЕРЖДЕНО - ждет первоисточника]"
+    },
+    "C1139": {
+        "cs": "Neúspěšný pokus o podplacení staršinů Nochčiů hospodářskými sliby výměnou za poddanství (1806)",
+        "pl": "Nieudana próba przekupienia starszyzny Nochczi obietnicami gospodarczymi w zamian za poddaństwo (1806)",
+        "uk": "Невдала спроба підкупу старшин Нохчі економічними обіцянками в обмін на підданство (1806)",
+        "ru": "Неудачная попытка подкупа старшин нохчи экономическими посулами в обмен на подданство (1806)"
+    },
+    "C1140": {
+        "cs": "Trestná výprava Bulgakova: zpustošení čečenských vesnic a nucení k poddanství (1807)",
+        "pl": "Wyprawa karna Bułgakowa: spustoszenie czeczeńskich wsi i zmuszanie do poddaństwa (1807)",
+        "uk": "Каральний похід Булгакова: розорення чеченських селищ і примус до підданства (1807)",
+        "ru": "Карательный поход Булгакова: разорение чеченских селений и принуждение к подданству (1807)"
+    },
+    "C1141": {
+        "cs": "Uchycení se v Čečensku: podplácení staršinů, hospodářská kontrola a štvaní sousedů proti sobě (1809-1811)",
+        "pl": "Umacnianie się w Czeczenii: przekupywanie starszyzny, kontrola gospodarcza i skłócanie sąsiadów (1809-1811)",
+        "uk": "Закріплення в Чечні: підкуп старшин, економічний контроль і нацьковування сусідів (1809-1811)",
+        "ru": "Закрепление в Чечне: подкуп старшин, экономический контроль и стравливание соседей (1809-1811)"
+    },
+    "C1142": {
+        "cs": "Trestné zpustošení vesnic Nochčiů na Sunže a štvaní sousedních národů proti nim za Rtiščeva (1813-1816)",
+        "pl": "Karne spustoszenie wsi narodu Nochczi nad Sunżą i podjudzanie przeciw nim sąsiednich narodów za rządów Rtiszczewa (1813-1816)",
+        "uk": "Каральне розорення присунженських селищ Нохчі та нацьковування проти них сусідніх народів за Ртіщева (1813-1816)",
+        "ru": "Карательное разорение присунженских селений нохчи и стравливание против них соседних народов при Ртищеве (1813-1816)"
+    },
+    "C1143": {
+        "cs": "Exemplární zničení aulu Dadi-Jurt a stavba pevnosti Vnězapnaja k vytlačení Nochčiů z Kumycké roviny (1819)",
+        "pl": "Pokazowe zniszczenie aułu Dadi-Jurt i budowa twierdzy Wniezapnaja w celu wyparcia Nochczi z równiny kumyckiej (1819)",
+        "uk": "Показове знищення аулу Даді-юрт і зведення фортеці Внезапної для витіснення Нохчі з кумицької рівнини (1819)",
+        "ru": "Показательное уничтожение аула Дади-юрт и возведение крепости Внезапной для вытеснения нохчи с кумыкской плоскости (1819)"
+    },
+    "C1144": {
+        "cs": "Zpustošení kačkalykských vesnic Nochčiů a vytlačení obyvatel za hory po dadi-jurtském teroru (1819)",
+        "pl": "Spustoszenie kaczkałyckich wsi Nochczi i wyparcie mieszkańców za góry po terrorze w Dadi-Jurcie (1819)",
+        "uk": "Розорення качкаликівських селищ Нохчі та витіснення жителів за гори після даді-юртівського терору (1819)",
+        "ru": "Разорение качкалыкских селений нохчи и вытеснение жителей за горы после дади-юртского террора (1819)"
+    },
+    "C1145": {
+        "cs": "Noční útok na aul Topli, vypálení Germenčuku a nucení Nochčiů ke kácení vlastních lesů (1820)",
+        "pl": "Nocny napad na auł Topli, spalenie Germenczuka i zmuszanie Nochczi do wyrębu własnych lasów (1820)",
+        "uk": "Нічний напад на аул Топлі, спалення Герменчука та примушення Нохчі до вирубування власних лісів (1820)",
+        "ru": "Ночное нападение на аул Топли, сожжение Герменчука и принуждение нохчи к рубке своих лесов (1820)"
+    },
+    "C1146": {
+        "cs": "Potlačení povstání Nochčiů: zpustošení vesnic a nucené kácení lesů Grekovem (1821-1822)",
+        "pl": "Stłumienie powstania Nochczi przez Griekowa: spustoszenie wsi i zmuszanie do wyrębu lasów (1821-1822)",
+        "uk": "Придушення повстання Нохчі: розорення сіл і примусове вирубування лісів Грековим (1821-1822)",
+        "ru": "Подавление восстания нохчи: разорение сёл и принудительная рубка лесов Грековым (1821-1822)"
+    },
+    "C1147": {
+        "cs": "Masová vražda staršinů svolaných k exemplárnímu potrestání v Gerzel-aulu (1825)",
+        "pl": "Masowe zabójstwo starszyzny zwołanej na pokazową egzekucję w Gerzel-aule (1825)",
+        "uk": "Масове вбивство старшин, скликаних на показову екзекуцію в Герзель-аулі (1825)",
+        "ru": "Массовое убийство старшин, созванных на показательную экзекуцию в Герзель-ауле (1825)"
+    },
+    "C1148": {
+        "cs": "Zpustošení rovinných vesnic Nochčiů při trestné výpravě Jermolova (1826)",
+        "pl": "Spustoszenie równinnych wsi Nochczi w wyprawie karnej Jermołowa (1826)",
+        "uk": "Розорення рівнинних сіл Нохчі в каральному поході Єрмолова (1826)",
+        "ru": "Разорение равнинных сёл нохчи в карательном походе Ермолова (1826)"
+    },
+    "C1149": {
+        "cs": "Zničení aulu uprchlíků Uzeni-Jurt, vymáhání rukojmí od Geldigenu a zajetí obyvatel Samašek při žních (1826-1827)",
+        "pl": "Zniszczenie aułu uchodźców Uzeni-Jurt, wymuszenie zakładników od Geldigenu i pojmanie mieszkańców Samaszek podczas żniw (1826-1827)",
+        "uk": "Знищення аулу біженців Узені-Юрт, вимагання заручників із Гельдигена та захоплення мешканців Самашок під час жнив (1826-1827)",
+        "ru": "Уничтожение аула беженцев Узени-Юрт, вымогание заложников с Гельдигена и захват жителей Самашек на жатве (1826-1827)"
+    },
+    "C1150": {
+        "cs": "Oklamání a násilné zadržování Bejbulata Tajmijeva Paskevičem, rozštěpení Čečenska na frakce a nucení k přísaze (1828-1829)",
+        "pl": "Oszukanie i przetrzymywanie siłą Bejbułata Tajmijewa przez Paskiewicza, rozbicie Czeczenii na stronnictwa i zmuszanie do przysięgi (1828-1829)",
+        "uk": "Обман і силове утримання Бейбулата Таймієва Паскевичем, розкол Чечні на партії та примус до присяги (1828-1829)",
+        "ru": "Обман и силовое удержание Бейбулата Таймиева Паскевичем, раскол Чечни на партии и принуждение к присяге (1828-1829)"
+    },
+    "C1151": {
+        "cs": "Instrumentalizace živelní pohromy kolonizátory: Paskevič a Rozen prohlašují zemětřesení za „Boží trest pro národ Nochčiů za neposlušnost vůči impériu“ (1830)",
+        "pl": "Instrumentalizacja klęski żywiołowej przez kolonizatorów: Paskiewicz i Rosen ogłaszają trzęsienie ziemi „karą Bożą dla narodu Nochczi za nieposłuszeństwo wobec imperium” (1830)",
+        "uk": "Інструменталізація стихійного лиха колонізаторами: Паскевич і Розен оголошують землетрус «Божою карою народові Нохчі за непокору імперії» (1830)",
+        "ru": "Инструментализация стихийного бедствия колонизаторами: Паскевич и Розен объявляют землетрясение «Божьей карой народу нохчи за неповиновение империи» (1830)"
+    },
+    "C1152": {
+        "cs": "Vypalování rovinného Čečenska výpravou Veljaminova: bourání vesnic od Sunže po Mairtup, zajetí rodiny Astemira, kolektivní postihy čečenských vesnic, posekání prchajících obyvatel Dzulgaj-Jurtu a zničení zimních zásob (1830-1831)",
+        "pl": "Wypalanie równinnej Czeczenii przez ekspedycję Wieljaminowa: burzenie wsi od Sunży po Mairtup, pojmanie rodziny Astemira, zbiorowe kary nakładane na czeczeńskie wsie, wyrzynanie uciekających mieszkańców Dzułgaj-Jurtu i niszczenie zapasów zimowych (1830-1831)",
+        "uk": "Випалювання рівнинної Чечні експедицією Вельямінова: знесення сіл від Сунжі до Маїртупа, захоплення сім'ї Астемира, колективні стягнення з чеченських сіл, рубання жителів Дзулгай-Юрта, які тікали, та винищення зимових запасів (1830-1831)",
+        "ru": "Выжигание плоскостной Чечни экспедицией Вельяминова: снос сёл от Сунжи до Маиртупа, захват семьи Астемира, коллективные взыскания с чеченских сёл, рубка бегущих жителей Дзулгай-Юрта и истребление зимних запасов (1830-1831)"
+    },
+    "C1153": {
+        "cs": "Vražda vůdce čečenského odporu Bejbulata Tajmijeva, připravená imperiálním velením (1831)",
+        "pl": "Zabójstwo przywódcy czeczeńskiego oporu Bejbułata Tajmijewa, przygotowane przez imperialne dowództwo (1831)",
+        "uk": "Вбивство лідера чеченського опору Бейбулата Таймієва, підготовлене імперським командуванням (1831)",
+        "ru": "Убийство лидера чеченского сопротивления Бейбулата Таймиева, подготовленное имперским командованием (1831)"
+    },
+    "C1154": {
+        "cs": "Zimní nájezdy Veljaminova na čečenské chutory a vesnice podél Sunže: zajetí žen a zpustošení usedlostí (1831-1832)",
+        "pl": "Zimowe najazdy Wieljaminowa na czeczeńskie chutory i wsie nad Sunżą: branie kobiet do niewoli i pustoszenie zagród (1831-1832)",
+        "uk": "Зимові набіги Вельямінова на чеченські хутори й села вздовж Сунжі: полонення жінок і розорення дворів (1831-1832)",
+        "ru": "Зимние набеги Вельяминова на чеченские хутора и сёла по Сунже: пленение женщин и разорение дворов (1831-1832)"
+    },
+    "C1155": {
+        "cs": "Vyhlazení 61 vesnic rovinného Čečenska a horské Ičkerie Rozenovými vojsky, upálení obránců Germenčuku zaživa a vymáhání rukojmí od 80 vesnic (1832)",
+        "pl": "Zagłada 61 wsi równinnej Czeczenii i górskiej Iczkerii z rąk wojsk Rosena, spalenie żywcem obrońców Germenczuka i wymuszenie zakładników od 80 wsi (1832)",
+        "uk": "Винищення 61 селища рівнинної Чечні та гірської Ічкерії військами Розена, спалення живцем захисників Герменчука та вимагання заручників від 80 сіл (1832)",
+        "ru": "Истребление 61 селения равнинной Чечни и горной Ичкерии войсками Розена, сожжение заживо защитников Герменчука и вымогание заложников от 80 сёл (1832)"
+    },
+    "C1156": {
+        "cs": "Tajný průzkum Čečenska Rozenovými topografy a zpustošení Zandaku Pullovým oddílem: zajetí 31 obyvatel a odehnání dobytka (1835-1836)",
+        "pl": "Tajne rozpoznanie Czeczenii przez topografów Rosena i spustoszenie Zandaku przez oddział Pułły: wzięcie do niewoli 31 mieszkańców i uprowadzenie bydła (1835-1836)",
+        "uk": "Таємна розвідка Чечні топографами Розена та розорення Зандака загоном Пулло: полон 31 жителя і викрадення худоби (1835-1836)",
+        "ru": "Тайная разведка Чечни топографами Розена и разорение Зандака отрядом Пулло: пленение 31 жителя и угон скота (1835-1836)"
+    },
+    "C1157": {
+        "cs": "Nucení zpustošeného Zandaku k podřízení a dani plukovníkem Pullem (1836)",
+        "pl": "Zmuszenie przez pułkownika Pułłę spustoszonego Zandaku do podporządkowania się i płacenia daniny (1836)",
+        "uk": "Примус зруйнованого Зандака до підпорядкування й податі полковником Пулло (1836)",
+        "ru": "Принуждение разорённого Зандака к подчинению и подати полковником Пулло (1836)"
+    },
+    "C1158": {
+        "cs": "Vyvraždění obyvatel Kiškeroj-Jurtu Pullovým oddílem: 76 zabitých, 40 zajatých, vypálení vesnice i se zásobami (prosinec 1836)",
+        "pl": "Eksterminacja mieszkańców Kiszkeroj-Jurtu przez oddział Pułły: 76 zabitych, 40 jeńców, spalenie wsi wraz z zapasami (grudzień 1836)",
+        "uk": "Винищення жителів Кишкерой-Юрта загоном Пулло: 76 убитих, 40 полонених, спалення села із запасами (грудень 1836)",
+        "ru": "Истребление жителей Кишкерой-Юрта отрядом Пулло: 76 убитых, 40 пленных, сожжение села с запасами (декабрь 1836)"
+    },
+    "C1159": {
+        "cs": "Neúspěšný pokus o náboženské podřízení horalů impériu najmutím kazatele Tadž ad-Dina Mustafina (1836-1841)",
+        "pl": "Nieudana próba religijnego podporządkowania kaukaskich górali władzy imperium przez wynajęcie kaznodziei Tadż ad-Dina Mustafina (1836-1841)",
+        "uk": "Невдала спроба релігійного підпорядкування горців імперії через найм проповідника Тадж ад-Діна Мустафіна (1836-1841)",
+        "ru": "Неудачная попытка религиозного подчинения горцев империи через наём проповедника Тадж ад-Дина Мустафина (1836-1841)"
+    },
+    "C1160": {
+        "cs": "Vyhlazení Malého Čečenska výpravou Fezeho: 92 zajatých, více než tisíc vypálených saklí (leden 1837)",
+        "pl": "Zagłada Małej Czeczenii z rąk ekspedycji Fezego: 92 jeńców, ponad tysiąc spalonych sakli (styczeń 1837)",
+        "uk": "Винищення Малої Чечні експедицією Фезе: 92 полонених, понад тисяча спалених сакель (січень 1837)",
+        "ru": "Истребление Малой Чечни экспедицией Фезе: 92 пленных, более тысячи сожжённых саклей (январь 1837)"
+    },
+    "C1161": {
+        "cs": "Nucení Čečenska k přísaze při jarní objížďce Fezeho: amanáti od společenství donucených k přísaze, zničení aulů podél Džalky, pokuta v dobytku (únor-duben 1837)",
+        "pl": "Zmuszanie Czeczenii do przysięgi podczas wiosennego objazdu Fezego: amanaci od społeczności zmuszonych do przysięgi, niszczenie aułów nad Dżałką, grzywna w bydle (luty-kwiecień 1837)",
+        "uk": "Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)",
+        "ru": "Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)"
+    },
+    "C1162": {
+        "cs": "Pokus o podplacení Šamila slibem moci nad Dagestánem, aby se dostavil k Mikuláši I. do Tiflisu, a předvolání čečenského imáma Tašu-Hadžiho (1837)",
+        "pl": "Próba przekupienia Szamila obietnicą władzy nad Dagestanem w zamian za stawienie się przed Mikołajem I w Tyflisie oraz wezwanie czeczeńskiego imama Taszu-Hadżiego (1837)",
+        "uk": "Спроба підкупу Шаміля обіцянкою влади над Дагестаном заради явки до Миколи I в Тифліс і виклик чеченського імама Ташу-Хаджі (1837)",
+        "ru": "Попытка подкупа Шамиля обещанием власти над Дагестаном ради явки к Николаю I в Тифлис и вызов чеченского имама Ташу-Хаджи (1837)"
+    },
+    "C1163": {
+        "cs": "Systém amanátů a daní plukovníka Pulla v zabraných aulech Čečenska (1836-1840)",
+        "pl": "System amanatów i danin pułkownika Pułły w zagarniętych aułach Czeczenii (1836-1840)",
+        "uk": "Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)",
+        "ru": "Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)"
+    },
+    "C1164": {
+        "cs": "Nucení Čečenska k podřízení po rozdrcení Achulga a potlačení všeobecného povstání roku 1840 (1838-1840)",
+        "pl": "Zmuszanie Czeczenii do podporządkowania się po zniszczeniu Achulgo i stłumienie powszechnego powstania 1840 roku (1838-1840)",
+        "uk": "Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)",
+        "ru": "Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)"
+    },
+    "C1165": {
+        "cs": "„Sevření Čečenska ze všech stran“: blokáda, tajná válka, trestné výpravy a Sunženská linie (1840-1846)",
+        "pl": "„Ścieśnienie Czeczenii ze wszystkich stron”: blokada, tajna wojna, ekspedycje karne i Linia Sunżeńska (1840-1846)",
+        "uk": "«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)",
+        "ru": "«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)"
+    },
+    "C1166": {
+        "cs": "„Rozsudek smrti“ nad Malým Čečenskem: masakr v Dubově chutoru, průseky, pevnosti, vyvraždění obyvatelstva a stanice na místě vypálených aulů (1847-1851)",
+        "pl": "„Wyrok śmierci” na Małą Czeczenię: rzeź w chutorze Duby, przesieki, twierdze, eksterminacja ludności i stanice na miejscu spalonych aułów (1847-1851)",
+        "uk": "«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)",
+        "ru": "«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)"
+    },
+    "C1167": {
+        "cs": "„Ani orat, ani sít“: pogrom Čečenska, organizovaný hlad, kupování elit a instituce podřízení (1852-1857)",
+        "pl": "„Ani orać, ani siać”: pogrom Czeczenii, zorganizowany głód, przekupywanie elit i instytucje podporządkowania (1852-1857)",
+        "uk": "«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)",
+        "ru": "«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)"
+    },
+    "C1168": {
+        "cs": "Průseky a hlad: podmanění Čečenska Jevdokimovem (1857-1859)",
+        "pl": "Przesieki i głód: podbój Czeczenii przez Jewdokimowa (1857-1859)",
+        "uk": "Просіки і голод: завоювання Чечні Євдокимовим (1857-1859)",
+        "ru": "Просеки и голод: завоевание Чечни Евдокимовым (1857-1859)"
+    },
+    "C1169": {
+        "cs": "Potlačení povstání z let 1860-1861, poprava Bajsangura a postřílení zikristů u Šali (1860-1864)",
+        "pl": "Stłumienie powstań 1860-1861, egzekucja Bajsangura i rozstrzelanie zikrystów pod Szali (1860-1864)",
+        "uk": "Придушення повстань 1860-1861 років, страта Байсангура і розстріл зікристів біля Шалі (1860-1864)",
+        "ru": "Подавление восстаний 1860-1861 годов, казнь Байсангура и расстрел зикристов у Шали (1860-1864)"
+    },
+    "C1170": {
+        "cs": "„Vojensko-lidová správa“: koloniální režim Těrské oblasti (1858-1917)",
+        "pl": "„Zarząd wojskowo-ludowy”: kolonialny reżim obwodu terskiego (1858-1917)",
+        "uk": "«Військово-народне управління»: колоніальний режим Терської області (1858-1917)",
+        "ru": "«Военно-народное управление»: колониальный режим Терской области (1858-1917)"
+    },
+    "C1171": {
+        "cs": "Pozemková loupež: koloniální přerozdělení půdy, nedostatek půdy a kozácká kolonizace Těrské oblasti (1860-1917)",
+        "pl": "Grabież ziemi: kolonialny podział gruntów, głód ziemi i kozacka kolonizacja obwodu terskiego (1860-1917)",
+        "uk": "Земельне пограбування: колоніальний переділ землі, малоземелля та козача колонізація Терської області (1860-1917)",
+        "ru": "Земельное ограбление: колониальный передел земли, малоземелье и казачья колонизация Терской области (1860-1917)"
+    },
+    "C1172": {
+        "cs": "„Koste všechno, bijte a věšte bez milosti“: potlačení povstání roku 1877 a popravy v Grozném (1877-1878)",
+        "pl": "„Koście wszystko, bijcie i wieszajcie bez litości”: stłumienie powstania 1877 roku i egzekucje w Groznym (1877-1878)",
+        "uk": "«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)",
+        "ru": "«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)"
+    },
+    "C1173": {
+        "cs": "Koloniální ropa: zábor grozněnského nerostného bohatství a renta kozáckého vojska (1845-1917)",
+        "pl": "Kolonialna ropa: zabór grozneńskich złóż i renta wojska kozackiego (1845-1917)",
+        "uk": "Колоніальна нафта: вилучення грозненських надр і рента козацького війська (1845-1917)",
+        "ru": "Колониальная нефть: изъятие грозненских недр и рента казачьего войска (1845-1917)"
+    },
+    "C1174": {
+        "cs": "Děnikinský teror v Čečensku: zbořené auly a 15 tisíc mrtvých (1919)",
+        "pl": "Terror denikinowski w Czeczenii: zburzone auły i 15 tysięcy zabitych (1919)",
+        "uk": "Денікінський терор у Чечні: зруйновані аули і 15 тисяч загиблих (1919)",
+        "ru": "Деникинский террор в Чечне: разрушенные аулы и 15 тысяч погибших (1919)"
+    },
+    "C1175": {
+        "cs": "Kolektivní tresty v éře abreků: pokuty, ubytování vojsk a posílání do vyhnanství za Zelimchana (1905-1913)",
+        "pl": "Kary zbiorowe epoki abreków: grzywny, kwaterunek wojsk i zsyłki za Zelimchana (1905-1913)",
+        "uk": "Колективні покарання епохи абрецтва: штрафи, постій військ і висилки за Зелімхана (1905-1913)",
+        "ru": "Коллективные наказания эпохи абречества: штрафы, постой войск и высылки за Зелимхана (1905-1913)"
+    },
+    "C1176": {
+        "cs": "Sovětizace Čečenska: revoluční výbory místo sovětů, trestné operace a popravy Čeky (1920-1924)",
+        "pl": "Sowietyzacja Czeczenii: rewkomy zamiast rad, operacje karne i egzekucje Czeka (1920-1924)",
+        "uk": "Радянізація Чечні: ревкоми замість Рад, каральні операції та розстріли ЧК (1920-1924)",
+        "ru": "Советизация Чечни: ревкомы вместо Советов, карательные операции и расстрелы ЧК (1920-1924)"
+    },
+    "C1177": {
+        "cs": "Odzbrojení Čečenska: vojenská operace s dělostřeleckým ostřelováním a bombardováním aulů (1925)",
+        "pl": "Rozbrojenie Czeczenii: operacja wojskowa z ostrzałem artyleryjskim i bombardowaniem aułów (1925)",
+        "uk": "Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)",
+        "ru": "Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)"
+    },
+    "C1178": {
+        "cs": "Kolektivizace Čečenska (1927-1936)",
+        "pl": "Kolektywizacja Czeczenii (1927-1936)",
+        "uk": "Колективізація Чечні (1927-1936)",
+        "ru": "Коллективизация Чечни (1927-1936)"
+    },
+    "C1179": {
+        "cs": "Velký teror v Čečensko-Ingušsku (1937-1940)",
+        "pl": "Wielki Terror w Czeczeno-Inguszetii (1937-1940)",
+        "uk": "Великий терор у Чечено-Інгушетії (1937-1940)",
+        "ru": "Большой террор в Чечено-Ингушетии (1937-1940)"
+    },
+    "C1180": {
+        "cs": "Operace „Čečevica“: totální deportace čečenského národa a režim zvláštního osídlení (1943-1949)",
+        "pl": "Operacja „Czeczewica”: totalna deportacja narodu czeczeńskiego i reżim specjalnego osiedlenia (1943-1949)",
+        "uk": "Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)",
+        "ru": "Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)"
+    },
+    "C1181": {
+        "cs": "„Posláni do vyhnanství navěky“: život ve zvláštním osídlení a návrat do obsazené vlasti (1949-1965)",
+        "pl": "„Zesłani na zawsze”: życie na specjalnym osiedleniu i powrót do zajętej ojczyzny (1949-1965)",
+        "uk": "«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)",
+        "ru": "«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)"
+    },
+    "C1182": {
+        "cs": "„Jen omilostněni“: cizí moc a potlačování národního života Čečenců a Ingušů (1965-1989)",
+        "pl": "„Tylko ułaskawieni”: obca władza i tłumienie życia narodowego Czeczenów i Inguszów (1965-1989)",
+        "uk": "«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)",
+        "ru": "«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)"
+    },
+    "C1183": {
+        "cs": "Neuznání a pokus o vojenskou invazi: odpověď Moskvy na nezávislost Čečenské republiky (září-listopad 1991)",
+        "pl": "Nieuznanie i próba zbrojnej inwazji: odpowiedź Moskwy na niepodległość Republiki Czeczeńskiej (wrzesień-listopad 1991)",
+        "uk": "Невизнання і спроба воєнного вторгнення: відповідь Москви на незалежність Чеченської Республіки (вересень-листопад 1991)",
+        "ru": "Непризнание и попытка военного вторжения: ответ Москвы на независимость Чеченской Республики (сентябрь-ноябрь 1991)"
+    },
+    "C1189": {
+        "cs": "První světová válka v Čečensku: odvoz „nespolehlivého živlu“ do „Divoké divize“, mimořádná ochrana a mobilizace stávkujících (1914-1917)",
+        "pl": "I wojna światowa w Czeczenii: wywóz „niepewnego elementu” do „Dzikiej Dywizji”, stan ochrony nadzwyczajnej i mobilizacja strajkujących (1914-1917)",
+        "uk": "Перша світова війна в Чечні: вивіз «ненадійного елементу» в «Дику дивізію», надзвичайна охорона і мобілізація страйкарів (1914-1917)",
+        "ru": "Первая мировая война в Чечне: вывоз «ненадежного элемента» в «Дикую дивизию», чрезвычайная охрана и мобилизация бастующих (1914-1917)"
+    },
+    "C1190": {
+        "cs": "„Bomby se snesly na auly“: represe a letecké údery na horské Čečensko v předvečer deportace (1941-1942)",
+        "pl": "„Bomby spadły na auły”: represje i naloty na górską Czeczenię w przededniu deportacji (1941-1942)",
+        "uk": "«Бомби обрушилися на аули»: репресії та повітряні удари по гірській Чечні напередодні депортації (1941-1942)",
+        "ru": "«Бомбы обрушились на аулы»: репрессии и воздушные удары по горной Чечне накануне депортации (1941-1942)"
+    },
+    "C1193": {
+        "cs": "První rusko-čečenská válka (1994–1996)",
+        "pl": "Pierwsza wojna rosyjsko-czeczeńska (1994–1996)",
+        "uk": "Перша російсько-чеченська війна (1994–1996)",
+        "ru": "Первая Русско-Чеченская война (1994–1996)"
+    },
+    "Palii Svitodar": {
+        "uk": "Палій Світодар",
+        "ru": "Палий Светодар"
+    }
+}

@@ -1,31 +1,25 @@
 type: procedure
 id: C1169.T0077
 campaign:
-  C1169:
-    en: Suppression of the 1860-1861 uprisings, the execution of Baysangur, and the shooting of the zikrists near Shali (1860-1864)
-    uk: Придушення повстань 1860-1861 років, страта Байсангура і розстріл зікристів біля Шалі (1860-1864)
-    ru: Подавление восстаний 1860-1861 годов, казнь Байсангура и расстрел зикристов у Шали (1860-1864)
+  C1169: Suppression of the 1860-1861 uprisings, the execution of Baysangur, and the shooting of the zikrists near Shali (1860-1864)
 created: 2026-08-03
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na začátku června 1860 byla do Benoje, kam se svévolně vrátily vysídlené rodiny v čele s Bajsangurem z Benoje, hlavou tohoto společenství za imáma Šamila (vůdce odporu horalů proti ruskému dobývání), přivedena vojska, kozáci a milice(Citation: 125).
+    28. září 1860 se vojska Benoje zmocnila útokem: historici J. Z. Achmadov a E. Ch. Chasmagomadov píší - „zoufalý odpor... byl rychle potlačen dělostřeleckou palbou“; historička Z. Ch. Ibragimovová datuje zabrání aulu na 26. září a dodává: „Odvetné represe byly namířeny proti veškerému obyvatelstvu povstaleckých okruhů“(Citation: 125)(Citation: 251).
+    V prosinci 1860 - lednu 1861 prošla Ičkerií operace generála Kunduchova - deset pěších praporů, čtyři sotně kozáků a sedm sotní čečenské milice: „k pronásledování povstalců se široce používaly ‚létavé‘ oddíly a hlavní masa vojsk byla nasazena k ‚pročesávání‘ terénu“(Citation: 125).
+    Od jara do pozdního podzimu 1861 podle historičky Z. Ch. Ibragimovové „na území Čečenska, od řeky Assy po aul Gechi, operovala vojenská trestná výprava... která silou zbraní vysídlovala Čečence do podhůří a na rovinu“(Citation: 251).
+    Na podzim 1861 tři oddíly donutily poslední vůdce povstání, aby se vzdali, - imperiální hlášení z 22. prosince 1861 to shrnuje: „Vytrvalé akce našich vojsk v kruté zimě loňského roku... donutily Ičkerijce projevit bezpodmínečnou pokoru“(Citation: 109).
   en: |-
     In early June 1860, troops, Cossacks, and militia were sent into Benoy, where the deported families had returned without permission, led by Baysangur of Benoy, head of that society under Imam Shamil (the leader of the highlanders’ resistance to the Russian conquest)(Citation: 125).
     On 28 September 1860 the troops took Benoy by storm: the historians Ya.
@@ -36,6 +30,12 @@ description:
     From spring until late autumn 1861, according to the historian Z. Kh.
     Ibragimova, "on the territory of Chechnya, from the Assa river to the aul of Gekhi, a military-punitive expedition operated... evicting the Chechens by force of arms into the foothills and onto the plain"(Citation: 251).
     In autumn 1861 three detachments forced the last leaders of the uprising to surrender - an imperial report of 22 December 1861 sums it up: "The persistent actions of our troops in the severe winter of last year... compelled the Ichkerians to declare unconditional submission"(Citation: 109).
+  pl: |-
+    Na początku czerwca 1860 roku do Benoju, dokąd samowolnie wróciły wysiedlone rodziny na czele z Bajsangurem Benojewskim, głową tej wspólnoty za imama Szamila (przywódcy oporu górali przeciw rosyjskiemu podbojowi), wprowadzono wojska, Kozaków i milicję(Citation: 125).
+    28 września 1860 roku wojska wzięły Benoj szturmem: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą - „rozpaczliwy opór... został szybko stłumiony ogniem artylerii”; historyczka Z. Ch. Ibragimowa datuje zajęcie aułu na 26 września i dodaje: „Odwetowe represje skierowano przeciw całej ludności okręgów objętych powstaniem”(Citation: 125)(Citation: 251).
+    W grudniu 1860 - styczniu 1861 roku przez Iczkerię przeszła operacja generała Kunduchowa - dziesięć batalionów piechoty, cztery sotnie Kozaków i siedem sotni czeczeńskiej milicji: „do ścigania powstańców szeroko używano «lotnych» oddziałów, a główną masę wojsk skierowano do «przeczesywania» terenu”(Citation: 125).
+    Od wiosny do późnej jesieni 1861 roku, według historyczki Z. Ch. Ibragimowej, „na terytorium Czeczenii, od rzeki Assy do aułu Gechi, działała wojskowa ekspedycja karna... która siłą oręża wysiedlała Czeczenów na pogórze i na równinę”(Citation: 251).
+    Jesienią 1861 roku trzy oddziały zmusiły do poddania się ostatnich przywódców powstania - imperialny raport z 22 grudnia 1861 roku podsumowuje: „Wytrwałe działania naszych wojsk w surową zimę zeszłego roku... zmusiły Iczkeryjczyków do wyrażenia bezwarunkowej uległości”(Citation: 109).
   uk: |-
     На початку червня 1860 року в Беной, куди самовільно повернулися виселені родини на чолі з Байсангуром Беноєвським, головою цього товариства за імама Шаміля (керівника опору горців російському завоюванню), введено війська, козаків і міліцію(Citation: 125).
     28 вересня 1860 року війська взяли Беной штурмом: історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть - «відчайдушний опір... був швидко придушений вогнем артилерії»; історик З. Х. Ібрагімова датує зайняття аулу 26 вересня і додає: «Репресії у відповідь були спрямовані на все населення повсталих округів»(Citation: 125)(Citation: 251).

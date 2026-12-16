@@ -1,36 +1,34 @@
 type: procedure
 id: C0065.T0158
 campaign:
-  C0065:
-    en: The Bohdan Khmelnytsky Monument (1888)
-    uk: Пам'ятник Богданові Хмельницькому (1888)
-    ru: Памятник Богдану Хмельницкому (1888)
+  C0065: The Bohdan Khmelnytsky Monument (1888)
 created: 2026-08-05
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0158:
-    en: Territorial Marking with Imperial Symbols
-    uk: Маркування території імперськими символами
-    ru: Маркировка территории имперскими символами
-people: ukrainians
+  T0158: Territorial Marking with Imperial Symbols
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Ruské impérium odhalilo 11. července 1888 na Sofijském náměstí v Kyjevě pomník Bohdana Chmelnického - znak „jednoty“ s Moskvou: na levé straně podstavce stála data „1654-1888“, která počítala dějiny města od Perejaslavské rady(Citation: 361).
+    Výbor pro stavbu vedl Michail Juzefovič(Citation: 361) - úředník kyjevského školního okruhu, autor memoranda, které se stalo základem Emského ukazu z roku 1876(Citation: 362).
+    Porada svolaná na základě tohoto memoranda, která zasedala za účasti Juzefoviče, rozhodla „nepřipouštět dovoz do impéria, bez zvláštního povolení Hlavní správy pro záležitosti tisku, jakýchkoli knih a brožur vydávaných v zahraničí v maloruském nářečí“ a „tisk a vydávání původních děl a překladů v témže nářečí v impériu zakázat, s výjimkou pouze: a) historických dokumentů a památek a b) děl krásné literatury“ - přičemž ta poslední se připouštěla jen v ruském pravopise a podle rukopisu, který prošel cenzurou(Citation: 386).
+    Podle dekretu Rady lidových komisařů Ukrajinské SSR ze 7. května 1919 o odstranění pomníků postavených carům a carským přisluhovačům z náměstí a ulic srazili z podstavce dva nápisy ze tří; zbylý nařídil sejmout předseda Kyjevského gubernského výkonného výboru Hryňko - 6. února 1925 si to do deníku zapsal akademik Jefremov - a nakonec boční desky nahradili prázdnými a na čelním kameni vytesali „Bohdan Chmelnyckyj 1888“(Citation: 361).
   en: |-
     On 11 July 1888 the Russian Empire unveiled the Bohdan Khmelnytsky monument on Sophia Square in Kyiv - a sign of "unity" with Moscow: on the left side of the pedestal stood the dates "1654-1888," counting the city's history from the Pereiaslav Rada(Citation: 361).
     The committee for its construction was headed by Mikhail Yuzefovich(Citation: 361) - an official of the Kyiv educational district and author of the memorandum that formed the basis of the Ems ukase of 1876(Citation: 362).
     The conference convened over that memorandum, sitting with Yuzefovich's participation, resolved "not to permit the import into the empire, without special authorization of the Main Administration for Press Affairs, of any books or brochures whatsoever published abroad in the Little Russian dialect," and "to forbid the printing and publishing in the empire of original works and translations in that dialect, with the sole exceptions of: a) historical documents and monuments and b) works of belles-lettres" - the latter permitted only in Russian orthography and from a manuscript reviewed by the censorship(Citation: 386).
     Under the decree of the Council of People's Commissars of the Ukrainian SSR of 7 May 1919 on removing from squares and streets the monuments put up to tsars and tsarist minions, two of the three inscriptions were knocked off the pedestal; the remaining one was ordered removed by Hrynko, chairman of the Kyiv gubernia executive committee - academician Yefremov recorded this in his diary on 6 February 1925 - and in the end the side plaques were replaced with blank ones, while "Bohdan Khmelnytskyi 1888" was carved on the front stone(Citation: 361).
+  pl: |-
+    Imperium Rosyjskie 11 lipca 1888 roku odsłoniło na placu Sofijskim w Kijowie pomnik Bohdana Chmielnickiego - znak „jedności” z Moskwą: na lewej stronie cokołu widniały daty „1654-1888”, które liczyły historię miasta od rady perejasławskiej(Citation: 361).
+    Komitetem budowy kierował Michaił Juzefowicz(Citation: 361) - urzędnik kijowskiego okręgu naukowego, autor memoriału, który legł u podstaw ukazu emskiego z 1876 roku(Citation: 362).
+    Narada, zwołana w sprawie tego memoriału i obradująca z udziałem Juzefowicza, postanowiła „nie dopuszczać do wwozu w granice imperium, bez osobnego zezwolenia Głównego Zarządu do spraw Prasy, jakichkolwiek książek i broszur wydawanych za granicą w narzeczu małoruskim”, a „drukowania i wydawania w imperium utworów oryginalnych i przekładów w tymże narzeczu zakazać, z wyjątkiem jedynie: a) dokumentów i zabytków historycznych oraz b) utworów literatury pięknej” - przy czym te ostatnie dopuszczano tylko w rosyjskiej pisowni i na podstawie rękopisu przejrzanego przez cenzurę(Citation: 386).
+    Z cokołu zbito dwa napisy z trzech na mocy dekretu Rady Komisarzy Ludowych USRR z 7 maja 1919 roku o usunięciu z placów i ulic pomników postawionych carom i carskim sługusom; pozostały kazał zdjąć przewodniczący kijowskiego gubernialnego komitetu wykonawczego Hryńko - zapisał to 6 lutego 1925 roku w dzienniku akademik Jefremow - i ostatecznie boczne płyty zastąpiono pustymi, a na kamieniu frontowym wykuto „Bohdan Chmelnyćkyj 1888”(Citation: 361).
   uk: |-
     Російська імперія 11 липня 1888 року відкрила на Софійській площі Києва пам'ятник Богданові Хмельницькому - знак «єднання» з Москвою: на лівому боці постамента стояли дати «1654-1888», що відлічували історію міста від Переяславської ради(Citation: 361).
     Комітет із спорудження очолював Михайло Юзефович(Citation: 361) - чиновник київського навчального округу, автор записки, що лягла в основу Емського указу 1876 року(Citation: 362).

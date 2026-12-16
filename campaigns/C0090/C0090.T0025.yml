@@ -1,31 +1,21 @@
 type: procedure
 id: C0090.T0025
 campaign:
-  C0090:
-    en: Information Blockade Around the Chornobyl Disaster (1986)
-    uk: Інформаційна блокада навколо Чорнобильської катастрофи (1986)
-    ru: Информационная блокада вокруг Чернобыльской катастрофы (1986)
+  C0090: Information Blockade Around the Chornobyl Disaster (1986)
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
 technique:
-  T0025:
-    en: Information Isolation
-    uk: Інформаційна ізоляція
-    ru: Информационная изоляция
-people: ukrainians
+  T0025: Information Isolation
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Vědomé zatajování rozsahu havárie v jaderné elektrárně Černobyl svazovým vedením v Moskvě před vlastním obyvatelstvem i mezinárodními organizacemi, upírání informací o míře radiačního ohrožení Ukrajincům(Citation: 38).'
   en: 'Deliberate concealment by the union leadership in Moscow of the scale of the Chornobyl NPP disaster from its own population and international organizations, depriving Ukrainians of information about the level of the radiation threat(Citation: 38).'
+  pl: 'Świadome ukrywanie przez kierownictwo związkowe w Moskwie skali awarii w Czarnobylskiej Elektrowni Jądrowej przed własną ludnością i organizacjami międzynarodowymi, pozbawianie Ukraińców informacji o poziomie zagrożenia radiacyjnego(Citation: 38).'
   uk: 'Свідоме приховування союзним керівництвом у Москві масштабів аварії на ЧАЕС від власного населення та міжнародних організацій, позбавлення Українців інформації про рівень радіаційної загрози(Citation: 38).'
   ru: 'Сознательное сокрытие союзным руководством в Москве масштабов аварии на ЧАЭС от собственного населения и международных организаций, лишение украинцев информации об уровне радиационной угрозы(Citation: 38).'

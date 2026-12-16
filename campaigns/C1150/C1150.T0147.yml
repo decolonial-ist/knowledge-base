@@ -1,37 +1,37 @@
 type: procedure
 id: C1150.T0147
 campaign:
-  C1150:
-    en: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
-    uk: Обман і силове утримання Бейбулата Таймієва Паскевичем, розкол Чечні на партії та примус до присяги (1828-1829)
-    ru: Обман и силовое удержание Бейбулата Таймиева Паскевичем, раскол Чечни на партии и принуждение к присяге (1828-1829)
+  C1150: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
 created: 2026-07-02
 modified: 2026-07-02
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    6. března 1829 byli Bejbulat Tajmijev a 120 staršinů Čečenska v Tarki donuceni složit přísahu prostřednictvím tarkovského šamchala.
+    Historik D. A. Chožajev zaznamenal vynucenost tohoto kroku: staršinové „se snažili vyhnout podřízení carským správcům, odvrátit od Čečenska hrozbu neustálých nájezdů“(Citation: 95).
+    Sami Čečenci v žádosti Paskevičovi z dubna 1829 zdokumentovali pozadí, na kterém se přísaha podepisovala: imperiální velení „zatýkalo, zajímalo, věšelo a posílalo do vyhnanství na Sibiř a na jiná místa mnohé z těch, kteří byli poslušní a sloužili velikému Panovníkovi“(Citation: 104).
+    Velitel vojsk na Kavkazské linii Emanuel v hlášení Paskevičovi z 15. května 1829 stanovil podmínku uznání přísahy: ta „bude uznána za dobře míněnou teprve tehdy, až bezpodmínečně složí přísahu a vydají amanáty“(Citation: 104).
+    Zatímco držel Bejbulata v Tiflisu, zakotvil Paskevič poddanství „Usnesením o poslušnosti Čečenců Rusku“ a řádem z 2. srpna 1829(Citation: 95)(Citation: 104).
   en: |-
     On March 6, 1829, in Tarki, Beibulat Taimiev and 120 elders of Chechnya were forced to take an oath of allegiance through the Shamkhal of Tarki.
     The historian D. A. Khozhaev recorded the coerced nature of this step: the elders "tried to avoid subordination to the tsarist superintendents, to avert from Chechnya the threat of constant raids"(Citation: 95).
     The Chechens themselves, in a petition to Paskevich in April 1829, documented the backdrop against which the submission was being signed: the imperial command "arrested, took captive, hanged and exiled to Siberia and to other places many of those who, being obedient, served the great Sovereign"(Citation: 104).
     Emanuel, commander of the troops on the Caucasian Line, in a report to Paskevich of May 15, 1829, made the recognition of submission conditional: it "will be recognized as well-intentioned only when they unconditionally take the oath and hand over amanats"(Citation: 104).
     Holding Beibulat in Tiflis, Paskevich sealed the subjecthood with the "Regulation on the Submission of the Chechens to Russia" and the statute of August 2, 1829(Citation: 95)(Citation: 104).
+  pl: |-
+    6 marca 1829 roku w Tarkach Bejbułat Tajmijew i 120 członków starszyzny Czeczenii zostali zmuszeni do złożenia przysięgi za pośrednictwem szamchała tarkowskiego.
+    Historyk D. A. Chożajew odnotował wymuszony charakter tego kroku: starszyzna „próbowała uniknąć podporządkowania carskim prystawom, odwrócić od Czeczenii groźbę ciągłych najazdów”(Citation: 95).
+    Sami Czeczeni w petycji do Paskiewicza w kwietniu 1829 roku udokumentowali tło, na którym podpisywano przysięgę: imperialni dowódcy „aresztowali, brali do niewoli, wieszali i zsyłali na Syberię i w inne miejsca wielu z tych, którzy, będąc ulegli, służyli wielkiemu Monarsze”(Citation: 104).
+    Dowodzący wojskami na Linii Kaukaskiej Emanuel w raporcie do Paskiewicza z 15 maja 1829 roku postawił warunek uznania przysięgi: ta „dopiero wtedy zostanie uznana za szczerą, gdy bezwarunkowo złożą przysięgę i wydadzą amanatów”(Citation: 104).
+    Przetrzymując Bejbułata w Tyflisie, Paskiewicz utrwalił poddaństwo „Postanowieniem o uległości Czeczenów wobec Rosji” i regulaminem z 2 sierpnia 1829 roku(Citation: 95)(Citation: 104).
   uk: |-
     6 березня 1829 року в Тарках Бейбулат Таймієв зі 120 старшинами Чечні були змушені скласти присягу через шамхала Тарковського.
     Історик Д. А. Хожаєв фіксував вимушеність цього кроку: старшини «намагалися уникнути підпорядкування царським приставам, відвести від Чечні загрозу постійних набігів»(Citation: 95).

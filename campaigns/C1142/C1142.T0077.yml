@@ -1,37 +1,37 @@
 type: procedure
 id: C1142.T0077
 campaign:
-  C1142:
-    en: Punitive devastation of the Nokhchi villages along the Sunzha and pitting neighboring peoples against them under Rtishchev (1813-1816)
-    uk: Каральне розорення присунженських селищ Нохчі та нацьковування проти них сусідніх народів за Ртіщева (1813-1816)
-    ru: Карательное разорение присунженских селений нохчи и стравливание против них соседних народов при Ртищеве (1813-1816)
+  C1142: Punitive devastation of the Nokhchi villages along the Sunzha and pitting neighboring peoples against them under Rtishchev (1813-1816)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium podnikalo trestné nájezdy za Těrek, aby Nochčie silou donutilo k podřízení.
+    Imperiální historik Potto píše, že plukovník Eristov „podruhé přešel za Těrek a po urputném boji vyhladil několik vesnic na Sunže“(Citation: 74).
+    Trestný, a nikoli obranný ráz těchto nájezdů přiznávaly i samy imperiální špičky.
+    Vrchní velitel generál Rtiščev odsuzoval „podobné výpravy“ a žádal, aby si horaly získávali „ne zbraněmi, ale vlídným zacházením“(Citation: 74).
+    Císař Alexandr I. se dozvěděl „o dalším nájezdu plukovníka Eristova na pokojné Čečensko“ a zvláštním reskriptem nařídil „nastolit klid na Kavkazské linii přátelstvím a vlídnou shovívavostí“(Citation: 95).
   en: |-
     The Russian Empire carried out punitive raids beyond the Terek in order to force the Nokhchi into submission.
     The imperial historian Potto writes that Colonel Eristov «crossed the Terek a second time and, after a stubborn battle, destroyed several villages along the Sunzha»(Citation: 74).
     The punitive, rather than defensive, character of these raids was acknowledged by the imperial leadership itself.
     Commander-in-chief General Rtishchev condemned «such expeditions» and demanded that the mountaineers be won over «not by arms, but by kind treatment»(Citation: 74).
     Emperor Alexander I, upon learning «of yet another raid on peaceful Chechnya by Colonel Eristov», ordered by a special rescript «to establish tranquility on the Caucasian Line through friendliness and gentle indulgence»(Citation: 95).
+  pl: |-
+    Imperium Rosyjskie dokonywało karnych rajdów za Terek, żeby siłą zmusić Nochczi do podporządkowania się.
+    Imperialny historyk Potto pisze, że pułkownik Eristow „po raz drugi przeszedł za Terek i po zaciętym boju unicestwił kilka wsi nad Sunżą”(Citation: 74).
+    Karny, a nie obronny charakter tych rajdów przyznawała też sama wierchuszka imperium.
+    Głównodowodzący generał Rtiszczew potępiał „podobne ekspedycje” i żądał, by zjednywać górali „nie bronią, lecz łagodnym traktowaniem”(Citation: 74).
+    Cesarz Aleksander I, dowiedziawszy się „o kolejnym najeździe pułkownika Eristowa na pokojową Czeczenię”, osobnym reskryptem kazał „zaprowadzić spokój na Linii Kaukaskiej życzliwością i łagodną pobłażliwością”(Citation: 95).
   uk: |-
     Російська імперія здійснювала каральні рейди за Терек, щоб силою примусити Нохчі до підпорядкування.
     Імперський історик Потто пише, що полковник Ерістов «вдруге перейшов за Терек і, після впертого бою, винищив кілька селищ по Сунжі»(Citation: 74).

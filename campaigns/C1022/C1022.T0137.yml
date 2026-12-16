@@ -1,35 +1,31 @@
 type: procedure
 id: C1022.T0137
 campaign:
-  C1022:
-    en: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
-    uk: 'Мухаджирство: виселення чеченців до Османської імперії, заборона повернення та заміщення населення (1858-1872)'
-    ru: 'Мухаджирство: выселение чеченцев в Османскую империю, запрет возвращения и замещение населения (1858-1872)'
+  C1022: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0137:
-    en: Disinformation
-    uk: Дезінформація
-    ru: Дезинформация
-people: nokhchi
+  T0137: Disinformation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Náčelník Těrské oblasti generál Loris-Melikov ve zvláštní depeši Hlavnímu štábu Kavkazské armády zdůrazňoval: „Pro úspěch věci je nezbytné, aby horalé nejenže nevěděli o našem přání napomáhat přesídlení, ale místní moc je naopak má od tohoto záměru jakoby odrazovat“(Citation: 125); jejím provedením pověřili náčelníka Středního vojenského úseku Tumanova a ten o ní podával zprávy samotnému Loris-Melikovovi: „Za první a nezbytnou podmínku k tomu, aby se v Čečencích probudilo přání přesídlit do Turecka, považuji neprozradit, že toto přání vychází od vlády... všechno to tedy musí zůstat v nejhlubší tajnosti; na našem umu bude záviset, zda bez krveprolití nebo zvláštních nepokojů dovršíme to veliké…“(Citation: 251).
+    V Čečensku „se šířily padělané proklamace, údajně vydané tureckou vládou, v nichž se přesídlencům slibovalo srdečné přijetí a dobré hmotné zabezpečení“(Citation: 125) - sám Loris-Melikov písemně žádal, aby mu poslali vzory tureckých proklamací „k šíření mezi obyvatelstvem“(Citation: 251).
+    Agenti strašili lid budoucností: „šířili provokační zvěsti, že žádný Čečenec nedostane ani kousek půdy, že všechna mládež bude odvedena na vojnu, že muslimské náboženství bude brzy zakázáno a všichni se stanou křesťany“(Citation: 251).
   en: |-
     The head of the Terek oblast, General Loris-Melikov, stressed in a special dispatch to the Main Staff of the Caucasus Army: "For the success of the affair it is necessary that the highlanders not only not know of our desire to assist the resettlement, but the local authorities must, on the contrary, as it were dissuade them from this intention"(Citation: 125); its execution was entrusted to the head of the Middle Military Division, Tumanov, and he reported on it to Loris-Melikov himself: "The first and indispensable condition for arousing in the Chechens the desire to resettle to Turkey I consider to be not revealing that this desire comes from the government... consequently, all this must remain in the deepest secrecy; on our skill it will depend to complete the great [work] without bloodshed or particular disorders…"(Citation: 251).
     In Chechnya "forged proclamations were circulated, purporting to come from the Turkish government, in which the migrants were promised a cordial welcome and good material provision"(Citation: 125) - Loris-Melikov himself asked in writing to be sent samples of Turkish proclamations "for circulation among the population"(Citation: 251).
     Agents frightened the people with the future: they "spread provocative rumours that not a single Chechen would receive a scrap of land, that all the young men would be given up as soldiers, that the Muslim religion would sooner be banned and everyone would become Christians"(Citation: 251).
+  pl: |-
+    Naczelnik obwodu terskiego generał Loris-Mielikow w specjalnej depeszy do Sztabu Głównego Armii Kaukaskiej podkreślał: „Dla powodzenia sprawy trzeba, żeby górale nie tylko nie wiedzieli, że chcemy pomagać w przesiedleniu, ale miejscowa władza powinna przeciwnie, niejako odwodzić ich od tego zamiaru”(Citation: 125); jej wykonanie powierzono naczelnikowi Środkowego Oddziału Wojskowego Tumanowowi, a on zdawał z niej sprawę samemu Loris-Mielikowowi: „Za pierwszy i nieodzowny warunek wzbudzenia w Czeczenach chęci przesiedlenia się do Turcji uważam nieujawnianie, że chęć ta wychodzi od rządu... a zatem wszystko to musi pozostać w najgłębszej tajemnicy; od naszej zręczności będzie zależeć, czy bez rozlewu krwi i szczególnych zaburzeń dokończymy wielkie…”(Citation: 251).
+    W Czeczenii „rozpowszechniano podrobione odezwy, rzekomo pochodzące od rządu tureckiego, w których przesiedleńcom obiecywano serdeczne przyjęcie i dobre zabezpieczenie materialne”(Citation: 125) - sam Loris-Mielikow na piśmie prosił, żeby przysłano mu wzory tureckich odezw „do rozpowszechniania wśród ludności”(Citation: 251).
+    Agenci straszyli naród przyszłością: „rozpuszczali prowokacyjne pogłoski, że żaden Czeczen nie dostanie ani skrawka ziemi, że cała młodzież zostanie oddana do wojska, że religia muzułmańska prędzej zostanie zakazana i wszyscy staną się chrześcijanami”(Citation: 251).
   uk: |-
     Начальник Терської області генерал Лорис-Меліков у спеціальній депеші до Головного штабу Кавказької армії підкреслював: «Для успіху справи необхідно, щоб горці не тільки не знали про наше бажання сприяти переселенню, а й місцева влада мусить, навпаки, ніби відхиляти їх від цього наміру»(Citation: 125); виконувати її доручили начальникові Середнього військового відділу Туманову, і він звітував про неї самому Лорис-Мелікову: «Першою і неодмінною умовою для збудження в чеченцях бажання переселитися до Туреччини вважаю невиявлення того, що бажання це походить від уряду... отже, все це має залишатися в найглибшій таємниці; від нашого вміння залежатиме без кровопролиття чи особливих негараздів довершити велике…»(Citation: 251).
     У Чечні «поширювалися підроблені прокламації, нібито від турецького уряду, в яких переселенцям обіцяли гостинний прийом і добре матеріальне забезпечення»(Citation: 125) - сам Лорис-Меліков письмово просив надіслати йому зразки турецьких прокламацій «для поширення серед населення»(Citation: 251).

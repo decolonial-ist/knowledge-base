@@ -1,31 +1,26 @@
 type: procedure
 id: C1168.T0127
 campaign:
-  C1168:
-    en: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
-    uk: 'Просіки і голод: завоювання Чечні Євдокимовим (1857-1859)'
-    ru: 'Просеки и голод: завоевание Чечни Евдокимовым (1857-1859)'
+  C1168: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0127:
-    en: Deportation
-    uk: Депортація
-    ru: Депортация
-people: nokhchi
+  T0127: Deportation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historik D. A. Chožajev píše o jaru 1859: „Všechny podrobené horaly ihned pod eskortou carských vojsk přesidlovali na rovinu pod dozor“(Citation: 95).
+    Na rovinu, tedy do nížiny pod dozor, hnali lidi hned: v prosinci 1857 bylo až 400 domácností, které vyšly z vyhlazovaných aulů, posláno pod krytím vojsk do Umachan-jurtu(Citation: 109).
+    Po dobytí Veděna přikázal generál Jevdokimov svému podřízenému Nosticovi „přistoupit k přesídlení Čečenců žijících mezi Chulchulau a Gudermesem“: 8. dubna 1859 se „až 300 rodin, které žily v nejbližších chutorech na pravém břehu Chulchulau, ihned dostavilo do tábora se svými svršky a dobytkem“(Citation: 109).
+    Odpor proti přesídlení zaznamenávají samy imperiální dokumenty: naíb (imámův správce okruhu) Osman „se několikrát pokoušel projít kolem oddílu na rovinu a snažil se přesídlení Čečenců zabránit“(Citation: 109); zvlášť, podle deníku vojenských operací nejpozději z 9. dubna 1859, „Ičkerinci, Auchovci a Salatavci, kteří se shromáždili ve velkém počtu, chtěli zabránit přesídlení“ obyvatel od Aksaje(Citation: 126).
+    Aulům na horním toku Fortangy a Assy, donuceným v listopadu 1858 ke kapitulaci, určili vysídlení s odkladem: „zůstat na místech, která zaujímají, ještě po dobu tří měsíců, s časným jarem se pak vystěhují na rovinu Malého Čečenska do Galaševského společenství“(Citation: 109).
+    Jako poslední se držel Benoj: historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že Jevdokimov „se na podzim 1859 a na začátku roku 1860 pustil do obyvatel horského společenství Benoj“, z nichž část „rozstěhovali po okolních aulech a chutorech“(Citation: 125).
   en: |-
     Historian D. A. Khozhayev writes of the springs of 1859: "All the subdued highlanders were immediately, under convoy of the tsarist troops, resettled onto the plain for surveillance"(Citation: 95).
     To the plain, that is down to the lowland under surveillance, people were driven at once: in December 1857 up to 400 households that had come out of the auls being annihilated were sent under troop cover to Umakhan-yurt(Citation: 109).
@@ -35,6 +30,13 @@ description:
     Benoy held out longest: historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that Yevdokimov "in the autumn of 1859 and at the beginning of 1860 set about the inhabitants of the mountain society of Benoy", part of whom "were dispersed among the surrounding auls and hamlets"(Citation: 125).
+  pl: |-
+    Historyk D. A. Chożajew pisze o wiośnie 1859 roku: „Wszystkich ujarzmionych górali natychmiast, pod konwojem wojsk carskich, przesiedlano na płaszczyznę pod nadzór”(Citation: 95).
+    Na płaszczyznę, czyli na równinę pod nadzór, pędzono od razu: w grudniu 1857 roku do 400 zagród, które wyszły z unicestwianych aułów, skierowano pod osłoną wojsk do Umachan-Jurtu(Citation: 109).
+    Po zdobyciu Wedeno generał Jewdokimow rozkazał swojemu podwładnemu Nosticowi „przystąpić do przesiedlania Czeczenów, którzy mieszkają między Chułchułau a Gudermesem”: 8 kwietnia 1859 roku „do 300 rodz., które mieszkały w najbliższych chutorach na prawym brzegu Chułchułau, natychmiast stawiło się w obozie ze swoim dobytkiem i bydłem”(Citation: 109).
+    Opór wobec przesiedlania odnotowują same imperialne dokumenty: naib (zarządca okręgu przy imamie) Osman „kilka razy próbował przejść obok oddziału na płaszczyznę i starał się przeszkodzić przesiedlaniu Czeczenów”(Citation: 109); osobno, według dziennika działań wojennych nie później niż z 9 kwietnia 1859 roku, „Iczkeryjczycy, Auchowcy i Sałatawcy, zebrawszy się w dużej liczbie, chcieli przeszkodzić przesiedleniu” mieszkańców znad Aksaju(Citation: 126).
+    Aułom w górnym biegu Fortangi i Assy, które zmuszono do kapitulacji w listopadzie 1858 roku, wysiedlenie wyznaczono z odroczeniem: „pozostać w zajmowanych przez nie miejscach jeszcze przez trzy miesiące, a wczesną wiosną wysiedlą się na płaszczyznę Małej Czeczenii do społeczności gałaszewskiej”(Citation: 109).
+    Jako ostatni trzymał się Benoj: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że Jewdokimow „jesienią 1859 r. i na początku 1860 r. wziął się za mieszkańców górskiej społeczności Benoj”, których część „rozsiedlono po okolicznych aułach i chutorach”(Citation: 125).
   uk: |-
     Історик Д. А. Хожаєв пише про весни 1859 року: «Усіх покорених горців тут же, під конвоєм царських військ, переселяли на площину для нагляду»(Citation: 95).
     На площину, тобто на рівнину під нагляд, гнали одразу: у грудні 1857 року до 400 дворів, що вийшли з винищуваних аулів, направлено під прикриттям військ в Умахан-юрт(Citation: 109).

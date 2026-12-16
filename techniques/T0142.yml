@@ -4,27 +4,21 @@ created: 2026-05-18
 modified: 2026-05-18
 version: '1.0'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Restriction of Settlement Geography
-  uk: Обмеження географії розселення
-  ru: Ограничение географии расселения
+  TA0004: Defense Impairment
+  TA0006: Extraction of Benefits
+  TA0005: Persistence
+name: Restriction of Settlement Geography
 contributors: []
 description:
+  cs: |-
+    Koloniální úřady často používají právní nebo správní zákaz usazovat se v místech tradičního osídlení nebo se stěhovat.
+    Taková praxe slouží k tomu, aby se původnímu obyvatelstvu zabránilo v přístupu ke zdrojům důležitým pro kolonizátory, např. k řekám; aby bylo původní obyvatelstvo donuceno k emigraci, protože nemá hospodářské ani sociální vyhlídky a bydlení je drahé; aby vznikly podmínky pro migraci skupin, kterým impérium dává přednost, na nová území; a konečně aby se oslabila možnost organizovaného odporu.
   en: |-
     Colonial authorities often impose legal or administrative bans on settling in places of traditional residence or on resettlement.
     This practice is used to prevent the Indigenous population from accessing resources important to the colonizers, e.g., rivers; to force the Indigenous population into emigration due to the absence of economic and social prospects and the high cost of housing; to create conditions for the migration of groups preferred by the empire to the new territories; and, finally, to reduce the capacity for organized resistance.
+  pl: |-
+    Władze kolonialne nierzadko stosują prawny lub administracyjny zakaz osiedlania się w miejscach tradycyjnego zamieszkania albo zakaz przesiedlania się.
+    Taką praktykę stosuje się po to, by nie dopuścić ludności rdzennej do zasobów ważnych dla kolonizatorów, np. rzek; by zmusić ludność rdzenną do emigracji z powodu braku perspektyw gospodarczych i społecznych oraz drożyzny mieszkań; by stworzyć warunki do migracji grup preferowanych przez imperium na nowe terytoria; wreszcie, by zmniejszyć możliwość zorganizowanego oporu.
   uk: |-
     Колоніальна влада нерідко використовує юридичну або адміністративну заборону на розселення в місцях традиційного проживання чи на переселення.
     Подібна практика застосовується для запобігання доступу корінного населення до важливих для колонізаторів ресурсів, напр., річок; для примушення корінного населення до еміграції через відсутність економічних і соціальних перспектив та дорожнечу житла; для створення умов для міграції бажаних для імперії груп на нові території; нарешті, для зниження можливості організованого спротиву.

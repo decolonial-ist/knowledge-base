@@ -1,31 +1,53 @@
 type: procedure
 id: C1193.T0123
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0123:
-    en: Deprivation of Drinking Water
-    uk: Позбавлення питної води
-    ru: Лишение питьевой воды
-people: nokhchi
+  T0123: Deprivation of Drinking Water
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti nechávali Čečence bez pitné vody.
+
+    Ruští letci a dělostřelci v Grozném, hlavním městě Ičkerie, opakovaně ničili rozvodny a vodovod a nechávali tak obyvatele města bez vody(Citation: 986)(Citation: 1407).
+
+    Ruští vojáci stříleli z obrněných transportérů a vrtulníků na Čečence, kteří šli pro vodu (více: „Nerozlišující útoky“)(Citation: 654)(Citation: 988).
+
+    31. ledna 1995 okupanti ostřelovali z tanků a vrtulníků Samašky, vesnici na západě Ičkerie, a nechali Čečence ve vesnici bez vody (více: „Nerozlišující útoky“)(Citation: 662).
+    V únoru 1995 ruské dělostřelectvo ostřelovalo a letectvo bombardovalo Argun, město východně od Grozného.
+    Čečenci v Argunu se ukrývali ve sklepích a pro vodu vycházeli jen mezi sedmou a devátou ráno a posádky ruských vrtulníků střílely na kolemjdoucí v ulicích(Citation: 654).
+
+    Při útoku na Groznyj v únoru 1995 ruští vojáci v osadě Katajama na území města zastřelili kanonem z obrněného transportéru 28letou Dženčurajevu, když nesla vodu.
+    Její bratr se pokoušel donést tělo domů a přežil, i když ho okupanti zranili do ramene.
+    Lipkan Bazajeva, pedagožka z Grozného a manželka bratrance zabité, v květnu 1996 v Praze řekla veřejnému tribunálu ruské nadace Glasnosť: „Šla pro vodu, protože si myslela, že ženu nezabijí“(Citation: 988).
+
+    7. dubna 1995 vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) a příslušníci OMON (speciální jednotky milice) zaútočili na Samašky.
+    8. dubna ruští vojáci prohledávali domy ve vesnici a většinu z nich zapálili (více: „Totální ničení infrastruktury“).
+    Ráno 8. dubna ruští vojáci zahnali Juzbeka Šovchalova, stařešinu Samašek, do sklepa jeho domu v ulici Kooperativnaja a sklep se naplnil kouřem.
+    V dubnu 1995 stařešina vyprávěl Pozorovatelské misi ruských lidskoprávních organizací, jak odtamtud vyběhl s popáleninami: „běžím a říkám si, aspoň že tam stála konev s vodou. Ne, vynesli ji a tu vodu pijí. Všichni sedí na druhé straně ulice, sedí, smějí se a louskají semínka“(Citation: 662)(Citation: 27).
+    10. dubna Čečenka příjmením Karnukajeva z ulice Rabočaja vyprávěla misi o vojácích na dvoře sousedů, kde se 8. dubna ukrývala: „Říkají bábě: ‚To je vaše pitná voda?‘. Ona říká: ‚Ano, to je čistá voda‘. ‚Tak se napřed napijte sami‘. Vzala hrnek, napila se vody, pak pijí sami a vodu rozlili, nenechali ani kapku. Všechny ty sudy a konve převrátili a vodu vylili. Pro případ, že by hořelo, aby se nedalo hasit. Asi tak uvažovali“(Citation: 662).
+
+    Do 12. dubna 1995 ruští vojáci v Samaškách prostříleli sudy na vodu a Čečenci ve vesnici ji neměli v čem uchovávat(Citation: 986).
+    V deníku pozorovatele Memorialu je 14. dubna zapsáno, že do vesnice nejde voda, plyn ani elektřina.
+    Ten den velení ruského ministerstva vnitra zjednodušilo vjezd do Samašek a Kosov, poradce prezidenta Ruskem ovládaného Ingušska, zařídil dovoz chleba a vody do vesnice(Citation: 1136).
+
+    Na jaře 1996, rok poté, co se ruská vojska zmocnila Grozného, netekla v bytech ve městě voda a na člověka připadaly dva až tři litry denně.
+    Obyvatelé města chodili pro vodu 5-10 kilometrů daleko a nabírali ji ze špinavé řeky Sunži, která městem protéká(Citation: 988).
+    V srpnu 1996 ruští letci bombardovali Groznyj a dělostřelci město ostřelovali (více: „Nerozlišující útoky“).
+    V bulletinu Mezinárodního výboru Červeného kříže z 2. září 1996 se uvádí, že po těchto úderech zůstalo všech 80 tisíc lidí v Grozném bez pitné vody a že se inženýři Červeného kříže na konci srpna dostali k jediné fungující čerpací stanici vody ve městě a začali vodu rozdávat, tři litry na člověka a den(Citation: 1407).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers left Chechens without drinking water.
@@ -60,6 +82,40 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci zostawiali Czeczenów bez wody pitnej.
+
+    Rosyjscy lotnicy i artylerzyści nieraz niszczyli w Groznym, stolicy Iczkerii, podstacje i wodociąg, zostawiając mieszkańców miasta bez wody(Citation: 986)(Citation: 1407).
+
+    Rosyjscy wojskowi strzelali z transporterów opancerzonych i śmigłowców do Czeczenów, którzy szli po wodę (więcej: „Ataki bez rozróżnienia”)(Citation: 654)(Citation: 988).
+
+    31 stycznia 1995 roku okupanci ostrzelali Samaszki, wieś na zachodzie Iczkerii, z czołgów i ze śmigłowców, zostawiając Czeczenów we wsi bez wody (więcej: „Ataki bez rozróżnienia”)(Citation: 662).
+    W lutym 1995 roku rosyjska artyleria ostrzeliwała, a lotnictwo bombardowało Argun, miasto na wschód od Groznego.
+    Czeczeni w Argunie chowali się w piwnicach i wychodzili po wodę tylko między siódmą a dziewiątą rano, a załogi rosyjskich śmigłowców strzelały do przechodniów na ulicach(Citation: 654).
+
+    Podczas szturmu na Grozny w lutym 1995 roku rosyjscy wojskowi na osiedlu Katajama w granicach miasta zastrzelili z działka transportera opancerzonego 28-letnią Dżenczurajewą, gdy niosła wodę.
+    Jej brat próbował donieść ciało do domu i przeżył, choć okupanci ranili go w ramię.
+    Lipkan Bazajewa, wykładowczyni z Groznego i żona kuzyna zabitej, w maju 1996 roku opowiedziała w Pradze trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „Poszła po wodę, sądząc, że kobiety nie zabiją”(Citation: 988).
+
+    7 kwietnia 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) i omonowcy (milicyjne oddziały specjalne) szturmowali Samaszki.
+    8 kwietnia rosyjscy żołnierze przeszukiwali domy we wsi i podpalili większość z nich (więcej: „Totalne niszczenie infrastruktury”).
+    Rankiem 8 kwietnia rosyjscy wojskowi zapędzili Juzbeka Szowchałowa, członka starszyzny Samaszek, do piwnicy jego domu przy ulicy Kooperatiwnej, i piwnica wypełniła się dymem.
+    W kwietniu 1995 roku członek starszyzny opowiedział Misji Obserwacyjnej rosyjskich organizacji praw człowieka, jak wybiegł stamtąd z oparzeniami: „biegnę, myślę, chociaż bańka z wodą tam stała. Nie, wynieśli ją, piją wodę. Wszyscy siedzą po tamtej stronie ulicy, siedzą, śmieją się, łuskają pestki słonecznika”(Citation: 662)(Citation: 27).
+    10 kwietnia Czeczenka o nazwisku Karnukajewa z ulicy Raboczej opowiedziała misji o żołnierzach na podwórzu sąsiadów, gdzie chowała się 8 kwietnia: „Mówią do babki: «To wasza woda do picia?». Ta mówi: «Tak, to czysta woda». «No to najpierw sami pijcie». Wzięła kubek, napiła się wody, potem sami piją i rozlali ją, ani kropli nie zostawili. Wszystkie te beczki i bańki poprzewracali i wylali wodę. W razie czego, jeśli będzie pożar, żeby nie gasili. Pewnie tak myśleli”(Citation: 662).
+
+    Do 12 kwietnia 1995 roku rosyjscy wojskowi przestrzelili w Samaszkach beczki na wodę i Czeczeni we wsi nie mieli w czym jej trzymać(Citation: 986).
+    W dzienniku obserwatora „Memoriału” pod datą 14 kwietnia zapisano, że do wsi nie dostarcza się wody, gazu ani prądu.
+    Tego dnia dowództwo MSW Rosji ułatwiło wjazd do Samaszek, a doradca prezydenta kontrolowanej przez Rosję Inguszetii Kosow zorganizował dowóz chleba i wody do wsi(Citation: 1136).
+
+    Wiosną 1996 roku, rok po tym, jak wojska rosyjskie zagarnęły Grozny, w mieszkaniach w mieście nie było wody, a na człowieka przypadały dwa-trzy litry na dobę.
+    Mieszkańcy miasta chodzili po wodę 5-10 kilometrów i brali ją z brudnej rzeki Sunży, która płynie przez miasto(Citation: 988).
+    W sierpniu 1996 roku rosyjscy lotnicy bombardowali Grozny, a artylerzyści ostrzeliwali miasto (więcej: „Ataki bez rozróżnienia”).
+    W biuletynie Międzynarodowego Komitetu Czerwonego Krzyża z 2 września 1996 roku napisano, że po tych uderzeniach wszystkie 80 tysięcy osób w Groznym zostało bez wody pitnej, a pod koniec sierpnia inżynierowie Czerwonego Krzyża dotarli do jedynej działającej stacji pomp w mieście i zaczęli rozdawać wodę, po trzy litry na osobę dziennie(Citation: 1407).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти залишали чеченців без питної води.

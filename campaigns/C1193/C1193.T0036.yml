@@ -1,31 +1,52 @@
 type: procedure
 id: C1193.T0036
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0036:
-    en: Installation of a New System of Governance
-    uk: Встановлення нової системи управління
-    ru: Установка новой системы управления
-people: nokhchi
+  T0036: Installation of a New System of Governance
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti na zabraném území Ičkerie zřizovali své správní orgány místo zvoleného vedení republiky.
+
+    30. listopadu 1994, jedenáct dní před otevřenou invazí, ruský prezident Jelcin tajným dekretem č. 2137 nařídil vytvořit pro Ičkerii zvláštní správu pod velením ruských vojáků.
+    V čele této správy stála „řídicí skupina“ ruského ministra obrany Gračova.
+    Gračov dostal právo řídit práci všech ruských úřadů, vojsk a tajných služeb v Ičkerii a odvolávat jejich úředníky(Citation: 652)(Citation: 27).
+
+    V zabraných městech a vesnicích zřizovalo velení okupačních vojsk vojenské komandatury s širokými pravomocemi nad Čečenci(Citation: 27).
+
+    17. prosince 1994 ruský prezident Jelcin dekretem č. 2200 nařídil ruské vládě, aby do pěti dnů vytvořila v Ičkerii okupační civilní správu z místních poboček ruských ministerstev a úřadů(Citation: 985).
+    Do čela správy Jelcin postavil svého zplnomocněného zástupce v Ičkerii, ministra pro záležitosti národností Jegorova.
+    20. prosince ruská vláda usnesením č. 1411 uložila všem podnikům, organizacím a institucím Ičkerie plnit Jegorovova rozhodnutí, dokud v republice nezačnou v plném rozsahu platit ústava a zákony Ruska(Citation: 27).
+
+    Prokuratura a milice loutkové vlády byly součástí ruské prokuratury a ruského ministerstva vnitra (více: „Loutková vláda“)(Citation: 27).
+
+    V lednu 1995 Rusko postavilo do čela okupační správy místo Jegorova Semjonova, za sovětské moci jednoho z vedoucích představitelů Čečensko-Ingušska.
+    Semjonovovými zástupci se stali tři dosazenci z loutkové opozice(Citation: 27).
+    29. prosince 1995 ruský prezident Jelcin dekretem č. 1430 předal ruskému ministru vnitra Kulikovovi řízení ochrany pořádku, boje se zločinností a odzbrojování armády republiky v Ičkerii(Citation: 27).
+
+    19. února 1996 ruský prezident dekretem č. 214 zrušil dekret č. 2200, kterým vytvořil okupační správu(Citation: 985).
+    V březnu 1996 šéf správy Semjonov odešel z funkce(Citation: 27).
+    5. června 1996 ruské ministerstvo vnitra vytvořilo v Grozném, hlavním městě Ičkerie, Koordinační centrum v čele s prvním náměstkem ruského ministra vnitra Golubcem(Citation: 27).
+
+    29. března 1995 István Gyarmati, osobní zástupce předsedy Organizace pro bezpečnost a spolupráci v Evropě (OBSE), podal Stálé radě OBSE ve Vídni zprávu o cestě do Ičkerie.
+    V tiskové zprávě OBSE o jeho zprávě se píše: „Zpráva vyjádřila obavu, že nově zřízené místní orgány v Čečenské republice vnímá mnoho Čečenců jako sobě cizí a že čečenští politici, kteří podporují federální [ruské] orgány, nemají podporu obyvatelstva“(Citation: 1142).
+
+    23. listopadu 1996 ruský prezident Jelcin dekretem č. 1590 nařídil stáhnout z Čečenské republiky 101. brigádu vnitřních vojsk (předchůdců dnešní Rosgvardie) a 205. brigádu ruské armády a ruskému ministerstvu vnitra povolil chránit lidi a důležité objekty jen po dohodě s vedením Čečenské republiky(Citation: 1164)(Citation: 1127).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
+    27. ledna 1997 občané Ičkerie zvolili parlament a prezidenta - Aslana Maschadova(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     On the seized land of Ichkeria, the occupiers installed their own organs of governance in place of the elected leadership of the republic.
@@ -59,6 +80,39 @@ description:
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
     On 27 January 1997, the citizens of Ichkeria elected a parliament and a president - Aslan Maskhadov(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci ustanawiali na zagarniętej ziemi Iczkerii swoje organy władzy zamiast wybranego kierownictwa republiki.
+
+    30 listopada 1994 roku, jedenaście dni przed otwartą inwazją, prezydent Rosji Jelcyn tajnym dekretem nr 2137 kazał utworzyć dla Iczkerii specjalny zarząd pod zwierzchnictwem rosyjskich wojskowych.
+    Na czele tego zarządu stała „grupa kierownictwa” ministra obrony Rosji Graczowa.
+    Graczow dostał prawo kierować pracą wszystkich rosyjskich urzędów, wojsk i służb specjalnych w Iczkerii i odsuwać ich urzędników ze stanowisk(Citation: 652)(Citation: 27).
+
+    W zagarniętych miastach i wsiach dowództwo wojsk okupacyjnych ustanawiało komendantury wojskowe z szerokimi uprawnieniami wobec Czeczenów(Citation: 27).
+
+    17 grudnia 1994 roku prezydent Rosji Jelcyn dekretem nr 2200 kazał rządowi Rosji w pięć dni utworzyć w Iczkerii okupacyjną administrację cywilną z miejscowych oddziałów rosyjskich ministerstw i urzędów(Citation: 985).
+    Na czele administracji Jelcyn postawił swojego pełnomocnego przedstawiciela w Iczkerii, ministra do spraw narodowości Jegorowa.
+    20 grudnia rząd Rosji rozporządzeniem nr 1411 zobowiązał wszystkie przedsiębiorstwa, organizacje i instytucje Iczkerii do wykonywania decyzji Jegorowa, dopóki w republice w pełni nie zaczną działać Konstytucja i ustawy Rosji(Citation: 27).
+
+    Prokuratura i milicja marionetkowego rządu wchodziły w skład rosyjskiej prokuratury i MSW (więcej: „Rząd marionetkowy”)(Citation: 27).
+
+    W styczniu 1995 roku Rosja postawiła na czele administracji okupacyjnej zamiast Jegorowa Siemionowa, za władzy sowieckiej jednego z szefów Czeczeno-Inguszetii.
+    Zastępcami Siemionowa zostali trzej nominaci z marionetkowej opozycji(Citation: 27).
+    29 grudnia 1995 roku prezydent Rosji Jelcyn dekretem nr 1430 oddał ministrowi spraw wewnętrznych Rosji Kulikowowi kierowanie w Iczkerii ochroną porządku, walką z przestępczością i rozbrajaniem armii republiki(Citation: 27).
+
+    19 lutego 1996 roku prezydent Rosji dekretem nr 214 uchylił dekret nr 2200, którym utworzył administrację okupacyjną(Citation: 985).
+    W marcu 1996 roku szef administracji Siemionow odszedł ze stanowiska(Citation: 27).
+    5 czerwca 1996 roku MSW Rosji utworzyło w Groznym, stolicy Iczkerii, Centrum Koordynacyjne z pierwszym zastępcą ministra spraw wewnętrznych Rosji Gołubcem na czele(Citation: 27).
+
+    29 marca 1995 roku István Gyarmati, osobisty przedstawiciel przewodniczącego Organizacji Bezpieczeństwa i Współpracy w Europie (OBWE), złożył Stałej Radzie OBWE w Wiedniu sprawozdanie z podróży do Iczkerii.
+    W komunikacie prasowym OBWE o sprawozdaniu napisano: „Wielu Czeczenów uważa nowo utworzone władze lokalne w Republice Czeczeńskiej za obce sobie, a czeczeńscy politycy, którzy popierają władze federalne [rosyjskie], nie mają poparcia ludności”(Citation: 1142).
+
+    23 listopada 1996 roku prezydent Rosji Jelcyn dekretem nr 1590 rozkazał wycofać z Republiki Czeczeńskiej 101. brygadę wojsk wewnętrznych (poprzedników dzisiejszej Rosgwardii) i 205. brygadę armii rosyjskiej, a MSW Rosji pozwolił ochraniać ludzi i ważne obiekty tylko w porozumieniu z kierownictwem Republiki Czeczeńskiej(Citation: 1164)(Citation: 1127).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
+    27 stycznia 1997 roku obywatele Iczkerii wybrali parlament i prezydenta - Asłana Maschadowa(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти ставили на захопленій землі Ічкерії свої органи управління замість обраного керівництва республіки.

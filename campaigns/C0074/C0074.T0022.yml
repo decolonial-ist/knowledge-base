@@ -1,31 +1,31 @@
 type: procedure
 id: C0074.T0022
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-04-27
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: ukrainians
+  T0022: Terror
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    V zabraném Kyjevě okupanti za rok 1919 zastřelili stovky lidí: zabíjeli v noci, jména zabitých denně tiskli v novinách a v posledním srpnovém týdnu vyhlásili „týden rudého teroru“.
+    Očitá svědkyně - Kyjevanka Kateryna Koval-Medzvedska, která ve městě pod moskevskou okupací prožila sedm měsíců, od února do srpna 1919.
+    Zapsala: 24. srpna 1919 „byl oficiálně vyhlášen ‚týden rudého teroru‘ - krev se lila proudem. Peters, Vorošilov a Lacis, toho dne všemocní, neberou ohled na členy vlády Rakovského, Manuilského a další, kteří podepisovali příkazy k propuštění těch či oněch osob z Čeky, a nařizují je střílet ‚v rámci rudého teroru‘“.
+    Lidi stříleli v noci: „Od 2 do 4 hodin zlověstné noční ticho v nešťastném, zmučeném městě rušily ojedinělé výstřely a pronikavé zvuky automobilové sirény. Lidé, kteří bydleli poblíž některé ze 17 ček roztroušených po městě, chápali, že to střílejí naše bratry, jejichž křik a sténání rudí kati přehlušovali ostře pronikavými zvuky sirén“(Citation: 560).
+
+    Od 24. do 30. srpna včetně noviny „Izvěstija“ - list kyjevské okupační moci - denně zveřejňovaly seznamy desítek lidí zastřelených „v rámci rudého teroru“; 26. srpna „byl zveřejněn seznam 167 osob zastřelených ‚v rámci rudého teroru‘“ - byli mezi nimi lidé, o jejichž propuštění očitá svědkyně dva dny předtím četla příkaz v kanceláři ústředního orgánu koloniální správy (VUCIK).
+    „A kolik lidí hynulo bez oznámení, prostě mizeli beze stopy!“(Citation: 560).
+    Jeden z takových novinových seznamů se dochoval v přetisku: zastupující náčelník Informačního oddělení bílých Šumacher uvedl v „Souhrnu zpráv o zločinech a nezákonnostech bolševiků“ č. 25 výčet lidí zastřelených okupanty, otištěný v kyjevských „Izvěstijích“: profesor, gymnaziální učitel, kupci, majitelé domů, advokáti, bývalý kyjevský gubernátor Sukovkin, bývalý vicegubernátor Někljudov, 80letý Slinko(Citation: 574).
+    Sama forma oznámení pocházela z Moskvy: usnesení vlády RSFSR „O rudém teroru“ z 5. září 1918 s podpisy ministra spravedlnosti Kurského a ministra vnitra Petrovského požadovalo „zveřejňovat jména všech zastřelených a také důvody, proč bylo vůči nim toto opatření použito“ - kyjevské seznamy s formulí „v rámci rudého teroru“ uváděly jména i důvod - to, co usnesení požadovalo(Citation: 563).
+
+    Šéf sovětské koloniální správy Ukrajiny Rakovskij 9. srpna 1919 psal Leninovi, že kyjevská tajná policie se nechala unést střílením lidí podle narychlo sestavených seznamů a že v Kyjevě bylo celkem zastřeleno více než 300 lidí(Citation: 564), a předseda ukrajinské tajné policie Lacis ve výkazové knize z roku 1920 uvedl vlastní statistiku: „Kyjevskou mimořádnou komisí společně s V.U.Č.K. zastřeleno 825“ lidí za rok 1919 do října(Citation: 567).
   en: |-
     In captured Kyiv the occupiers shot hundreds of people over 1919: they killed at night, printed the names of the dead daily in a newspaper, and in the last week of August proclaimed a "week of red terror."
     An eyewitness - Kateryna Koval-Medzvedska, a Kyivan who lived seven months in the city under Moscow's occupation, from February to August 1919 - recorded that on 24 August 1919 "a 'week of red terror' was officially proclaimed - blood flowed in rivers. Peters, Voroshilov and Latsis, all-powerful that day, took no account of government members Rakovsky, Manuilsky and others who signed orders for releases from the Cheka, but ordered those people shot 'in the order of red terror.'" The shooting was done at night: "From 2 to 4 o'clock the sinister night silence of the unhappy, tormented city was broken by single shots and the piercing sounds of a car siren. People living near one of the 17 chekas scattered across the city understood that our brothers were being shot, their cries and groans drowned out by the red executioners with the shrill piercing sounds of sirens"(Citation: 560).
@@ -36,6 +36,18 @@ description:
     The very form of the announcements came from Moscow: the RSFSR government's resolution "On Red Terror" of 5 September 1918, signed by justice minister Kursky and interior minister Petrovsky, required "publishing the names of all those shot, as well as the grounds for applying this measure to them" - the Kyiv lists with the formula "in the order of red terror" delivered names and grounds, exactly what the resolution demanded(Citation: 563).
 
     The head of the Soviet colonial administration of Ukraine, Rakovsky, wrote to Lenin on 9 August 1919 that the Kyiv secret police had been carried away with executions by hastily drawn-up lists and that more than 300 people had been shot in Kyiv in total(Citation: 564), while Latsis, chairman of the Ukrainian secret police, gave his own statistics in his 1920 report book: "Shot by the Kyiv Extraordinary Commission jointly with the V.U.Ch.K. - 825" people in 1919 up to October(Citation: 567).
+  pl: |-
+    W zagarniętym Kijowie okupanci w ciągu 1919 roku rozstrzelali setki ludzi: zabijali nocami, nazwiska zabitych codziennie drukowali w gazecie, a w ostatnim tygodniu sierpnia ogłosili „tydzień czerwonego terroru”.
+    Naoczna świadkini - kijowianka Kateryna Kowal-Medzwedska, która mieszkała w mieście pod moskiewską okupacją siedem miesięcy, od lutego do sierpnia 1919 roku.
+    Zapisała: 24 sierpnia 1919 roku „oficjalnie ogłoszono «tydzień czerwonego terroru» - krew polała się rzekami. Wszechwładni tego dnia Peters, Woroszyłow i Łacis nie liczą się z członkami rządu Rakowskim, Manuilskim i innymi, którzy podpisywali nakazy zwolnienia z Czeki tych czy innych osób, tylko każą je rozstrzeliwać «w trybie czerwonego terroru»”.
+    Rozstrzeliwali nocami: „Od godziny 2 do 4 złowrogą nocną ciszę w nieszczęsnym, umęczonym mieście przerywały pojedyncze strzały i przenikliwe dźwięki syreny samochodowej. Ludzie mieszkający w pobliżu jednej z 17 rozrzuconych po mieście czerezwyczajek rozumieli, że to rozstrzeliwują naszych braci, których krzyki i jęki czerwoni kaci zagłuszali ostrym, przenikliwym dźwiękiem syren”(Citation: 560).
+
+    Od 24 do 30 sierpnia włącznie gazeta „Izwiestija” - pismo kijowskiej władzy okupacyjnej - codziennie ogłaszała listy dziesiątków rozstrzelanych „w trybie czerwonego terroru”; 26 sierpnia „ogłoszono listę 167 osób rozstrzelanych «w trybie czerwonego terroru»” - wśród nich ludzie, o których zwolnieniu świadkini dwa dni wcześniej czytała rozkaz w kancelarii centralnego organu administracji kolonialnej (WUCIK).
+    „A iluż ludzi ginęło bez ogłoszenia, po prostu znikali bez śladu!”(Citation: 560).
+    Jedna z takich gazetowych list ocalała w przedruku: pełniący obowiązki naczelnika Oddziału Informacyjnego białych Szumacher przytoczył w „Zestawieniu wiadomości o zbrodniach i bezprawiu bolszewików” nr 25 wydrukowany w kijowskich „Izwiestijach” wykaz rozstrzelanych przez okupantów: profesor, nauczyciel gimnazjum, kupcy, właściciele domów, adwokaci przysięgli, były gubernator kijowski Sukowkin, były wicegubernator Niekludow, 80-letni Slinko(Citation: 574).
+    Sama forma ogłoszeń szła z Moskwy: uchwała rządu RFSRR „O czerwonym terrorze” z 5 września 1918 roku z podpisami ministra sprawiedliwości Kurskiego i ministra spraw wewnętrznych Pietrowskiego wymagała, by „publikować nazwiska wszystkich rozstrzelanych, a także podstawy zastosowania wobec nich tego środka” - kijowskie listy z formułą „w trybie czerwonego terroru” podawały nazwiska i podstawę - to, czego wymagała uchwała(Citation: 563).
+
+    Szef sowieckiej administracji kolonialnej Ukrainy Rakowski 9 sierpnia 1919 roku pisał do Lenina, że kijowska tajna policja dała się ponieść rozstrzeliwaniom według naprędce sporządzonych list i że łącznie w Kijowie rozstrzelano ponad 300 osób(Citation: 564), a przewodniczący ukraińskiej tajnej policji Łacis w książce sprawozdawczej z 1920 roku podał własną statystykę: „Przez Kijowską Komisję Nadzwyczajną wspólnie z W.U.Cz.K. rozstrzelano 825” osób w 1919 roku do października(Citation: 567).
   uk: |-
     У захопленому Києві окупанти за 1919 рік розстріляли сотні людей: убивали ночами, імена вбитих щодня друкували в газеті, а в останній тиждень серпня оголосили «тиждень червоного терору».
     Очевидиця - киянка Катерина Коваль-Медзвєдська, що прожила в місті під московською окупацією сім місяців, з лютого по серпень 1919 року.

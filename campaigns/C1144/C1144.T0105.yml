@@ -1,36 +1,34 @@
 type: procedure
 id: C1144.T0105
 campaign:
-  C1144:
-    en: Devastation of the Kachkalyk villages of the Nokhchi and displacement of their inhabitants beyond the mountains after the Dadi-Yurt terror (1819)
-    uk: Розорення качкаликівських селищ Нохчі та витіснення жителів за гори після даді-юртівського терору (1819)
-    ru: Разорение качкалыкских селений нохчи и вытеснение жителей за горы после дади-юртского террора (1819)
+  C1144: Devastation of the Kachkalyk villages of the Nokhchi and displacement of their inhabitants beyond the mountains after the Dadi-Yurt terror (1819)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium do základů srovnávalo vesnice Nochčiů se zemí.
+    Historik D. A. Chožajev píše, že po Dadi-Jurtu byly kačkalycké vesnice Isti-su, Nojberdy, Alleroj a další „vzaty útokem a zničeny“(Citation: 95).
+    Generál Jermolov ve svých „Zápiscích“ píše, že Nojen-berdy a Allajar-aul byly „úplně zpustošeny“(Citation: 96).
+    Imperiální historik Potto potvrzuje, že „obě vesnice byly úplně zpustošeny“(Citation: 75).
   en: |-
     The Russian Empire wiped Nokhchi villages off the face of the earth.
     Historian D. A. Khozhaev writes that following Dadi-Yurt, the Kachkalyk villages of Isti-Su, Noiberdy, Alleroy, and others were “taken by storm and destroyed”(Citation: 95).
     General Yermolov writes in his “Notes” that Noyen-Berdy and Allayar-Aul were “utterly devastated”(Citation: 96).
     The imperial historian Potto confirms that “both villages were completely devastated”(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie doszczętnie ścierało wsie Nochczi z powierzchni ziemi.
+    Historyk D. A. Chożajew pisze, że w ślad za Dadi-Jurtem kaczkałyckie wsie Isti-su, Nojberdy, Alleroj i inne zostały „zdobyte szturmem i zniszczone”(Citation: 95).
+    Generał Jermołow w swoich „Zapiskach” pisze, że Nojen-berdy i Ałłajar-auł zostały „spustoszone zupełnie”(Citation: 96).
+    Imperialny historyk Potto potwierdza, że „obie wsie zostały zupełnie spustoszone”(Citation: 75).
   uk: |-
     Російська імперія стирала нохчійські селища з землі дощенту.
     Історик Д. А. Хожаєв пише, що слідом за Даді-юртом качкаликські села Істі-су, Нойберди, Аллерой та інші були «взяті штурмом і знищені»(Citation: 95).

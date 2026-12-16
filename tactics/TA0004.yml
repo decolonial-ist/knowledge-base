@@ -5,14 +5,17 @@ modified: 2026-07-12
 version: '1.0'
 shortname: neutralization
 order: 4
-name:
-  en: Defense Impairment
-  uk: Ослаблення захисту
-  ru: Ослабление защиты
+name: Defense Impairment
 description:
+  cs: |-
+    Podkopání kolektivní schopnosti klást odpor: fyzická likvidace a deportace elit, odzbrojení, represe proti opozici, ničení autonomních institucí - armády, církve, samosprávy, školství.
+    Tak se oslabují nástroje kolektivní obrany a samoorganizace.
   en: |-
     Undermining the collective capacity to resist: physical destruction and deportation of elites, disarmament, repression of the opposition, dismantling of autonomous institutions – the army, the church, self-government, education.
     The instruments of collective defense and self-organization are eroded.
+  pl: |-
+    Podważanie zbiorowej zdolności do stawiania oporu: fizyczne niszczenie i deportacja elit, rozbrajanie, represje wobec opozycji, niszczenie autonomicznych instytucji - armii, Kościołów, samorządu, oświaty.
+    Tak osłabia się narzędzia zbiorowej obrony i samoorganizacji.
   uk: |-
     Підрив колективної здатності чинити опір: фізичне знищення та депортація еліт, роззброєння, репресії проти опозиції, руйнування автономних інституцій – армії, церкви, самоврядування, освіти.
     Так послаблюються інструменти колективного захисту та самоорганізації.

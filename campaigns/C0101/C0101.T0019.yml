@@ -1,35 +1,31 @@
 type: procedure
 id: C0101.T0019
 campaign:
-  C0101:
-    en: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
-    uk: 'Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)'
-    ru: 'Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)'
+  C0101: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
 created: 2026-04-27
 modified: 2026-09-18
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: ukrainians
+  T0019: Military Intervention
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Otevřený přechod státní hranice pravidelnými vojsky Ruské federace v létě a na podzim 2014, aby zachránila separatisty před porážkou: velitel „DLR“ přiznal, že rozhodující roli sehráli ruští vojáci, kteří přijížděli „o dovolené“ - „na Mariupol útočili hlavně ‚dovolenkáři‘. Když odešli, zůstala vratká jak frontová linie, tak možnosti“(Citation: 247).
+    Ofenziva vyústila v těžké ztráty ukrajinské armády u Ilovajsku a Debalceve.
+    Přítomnost pravidelných vojsk pokračovala i v roce 2015: příslušníci GRU zajatí u Ščasti byli „vojáci 3. samostatné gardové brigády zvláštního určení Hlavní správy Generálního štábu Ozbrojených sil RF, kteří 26. března přijeli na území Ukrajiny a byli ubytováni v Luhansku“(Citation: 328).
   en: |-
     The overt crossing of the state border by regular Russian troops in the summer and autumn of 2014 to save the separatists from defeat: the "DNR" commander admitted that the decisive role was played by Russian servicemen who came "on leave" - "it was mostly 'vacationers' who advanced on Mariupol. When they left, both the front line and the opportunities became precarious"(Citation: 247).
     The offensive resulted in heavy losses for the Ukrainian army near Ilovaisk and Debaltseve.
     The presence of regular troops continued into 2015: the GRU men captured near Shchastia were "soldiers of the 3rd Separate Guards Special Purpose Brigade of the Main Directorate of the General Staff of the Russian Armed Forces, who arrived on the territory of Ukraine on March 26 and were quartered in Luhansk"(Citation: 328).
+  pl: |-
+    Otwarte przekroczenie granicy państwowej przez regularne wojska Federacji Rosyjskiej latem i jesienią 2014 roku, żeby uratować separatystów przed rozgromieniem: dowódca „DRL” przyznał, że decydującą rolę odegrali rosyjscy wojskowi, którzy przyjeżdżali „na urlopie” - „na Mariupol nacierali głównie «urlopowicze». Kiedy odeszli, chwiejna pozostała i linia frontu, i możliwości”(Citation: 247).
+    Natarcie skończyło się ciężkimi stratami armii ukraińskiej pod Iłowajskiem i Debalcewem.
+    Obecność regularnych wojsk trwała także w 2015 roku: wzięci do niewoli pod Szczastiem ludzie z GRU to „żołnierze 3 Samodzielnej Gwardyjskiej Brygady Specjalnego Przeznaczenia Głównego Zarządu Sztabu Generalnego Sił Zbrojnych Federacji Rosyjskiej, którzy 26 marca przybyli na terytorium Ukrainy i zostali zakwaterowani w Ługańsku”(Citation: 328).
   uk: |-
     Відкритий перехід державного кордону регулярними військами РФ улітку-восени 2014 року для порятунку сепаратистів від розгрому: командир «ДНР» визнав, що вирішальну роль відіграли російські військові, які приїжджали «у відпустці» - «в основному на Маріуполь наступали «відпускники». Коли вони пішли, хиткою залишилися і лінія фронту, і можливості»(Citation: 247).
     Наступ обернувся важкими втратами української армії під Іловайськом і Дебальцевим.

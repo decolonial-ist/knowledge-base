@@ -1,31 +1,25 @@
 type: procedure
 id: C1170.T0022
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na začátku 20. století začaly těrské úřady nasazovat vojenské oddíly a kozácké jednotky k hromadným prohlídkám v horalských aulech - formálně kvůli zabavování zbraní a „zadržování uprchlých“(Citation: 125).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, v co se to měnilo: plošné prohlídky v horalských vesnicích „byly zpravidla provázeny loupežemi a dalším nezákonným jednáním vojáků a kozáků, což všemožně podporovalo těrské vedení, které neustále hledalo záminku k použití tvrdších opatření vůči horalům“(Citation: 125).
+    Jak doslova tato podpora fungovala, je vidět na listopadu 1902: při prohlídce, kterou kozáci uspořádali na tržišti vesnice Šaami-Jurt, začaly hromadné nepokoje, ataman stanice Samaškinskaja Gridněv svým lidem zakázal použít střelné zbraně a střet se obešel bez krveprolití - načež náčelník Těrské oblasti Gridněva odvolal z funkce a kozákům, kteří se nepokojů účastnili, vyjádřil nespokojenost s jejich „pasivitou“(Citation: 125).
+    Souhlas s tím přicházel z nejvyšších míst: když náčelník Těrské oblasti hlásil, že střety mezi Čečenci a kozáky působí hmotné škody a oběti na životech a že je třeba tyto skupiny obyvatelstva od sebe oddělit, Mikuláš II. odpověděl, že „právě toto sousedství udržuje v kozácích jejich starou dědovskou udatnost, a proto není vůbec zapotřebí přijímat opatření ke zmírnění situace“(Citation: 251).
+    Krveprolití v čečenských vesnicích nebylo pro moc vedlejší škodou, ale pracovním stavem kraje.
   en: |-
     At the start of the twentieth century the Terek authorities began to bring in military detachments and Cossack units for mass searches of highland auls - formally to confiscate weapons and to "detain fugitives"(Citation: 125).
     Historians Ya.
@@ -34,6 +28,12 @@ description:
     How literally this encouragement worked is visible in November 1902: during a search staged by Cossacks at the bazaar of the village of Shaami-Yurt mass disturbances broke out, the ataman of the Samashkinskaya stanitsa, Gridnev, forbade his men to use firearms, and the clash ended without bloodshed - after which the head of the Terek oblast removed Gridnev from his post and expressed displeasure to the Cossacks who had taken part in the disturbances for their "passivity"(Citation: 125).
     The sanction came from the very top: when the head of the Terek oblast reported that the clashes between Chechens and Cossacks were bringing material damage and human casualties and that these groups of the population should be kept apart, Nicholas II replied that "it is precisely this neighbourhood that keeps up in the Cossacks their old ancestral daring, and therefore there is no need whatever to take measures to soften the situation"(Citation: 251).
     Bloodshed in Chechen villages was for the authorities not an incidental cost but the working condition of the land.
+  pl: |-
+    Na początku XX wieku władze terskie zaczęły ściągać oddziały wojskowe i pododdziały kozackie do masowych rewizji w górskich aułach - formalnie w celu odebrania broni i „zatrzymania zbiegów”(Citation: 125).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, w co się to zamieniało: powszechnym rewizjom w górskich wsiach „z reguły towarzyszyły grabieże i inne bezprawne działania żołnierzy i Kozaków, do czego na wszelkie sposoby zachęcała terska zwierzchność, która stale szukała pretekstu, by zastosować wobec górali ostrzejsze środki”(Citation: 125).
+    Jak dosłownie działała ta zachęta, widać po listopadzie 1902 roku: podczas rewizji, którą Kozacy urządzili na bazarze wsi Szaami-Jurt, wybuchły masowe zamieszki, ataman stanicy Samaszkinskiej Gridniew zakazał swoim używać broni palnej i starcie obeszło się bez rozlewu krwi - po czym naczelnik obwodu terskiego usunął Gridniewa ze stanowiska, a Kozakom, którzy brali udział w zamieszkach, wyraził niezadowolenie z ich „bierności”(Citation: 125).
+    Przyzwolenie na to szło z samej góry: gdy naczelnik obwodu terskiego zameldował, że starcia między Czeczenami a Kozakami przynoszą straty materialne i ofiary w ludziach i że te grupy ludności należy rozdzielić, Mikołaj II odpowiedział, że „właśnie to sąsiedztwo podtrzymuje w Kozakach ich starą, odziedziczoną po dziadach brawurę, a zatem nie ma żadnej potrzeby podejmować kroków, by złagodzić sytuację”(Citation: 251).
+    Rozlew krwi w czeczeńskich wsiach nie był dla władzy kosztem ubocznym, lecz normalnym stanem kraju.
   uk: |-
     На початку XX століття терська влада почала залучати військові команди та козачі підрозділи до масових обшуків у горських аулах - формально для вилучення зброї та «затримання втікачів»(Citation: 125).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть, на що це перетворювалося: повальні обшуки в горських селищах «як правило, супроводжувалися грабежами та іншими незаконними діями солдатів і козаків, що всіляко заохочувалося терським начальством, яке постійно шукало привід для застосування жорсткіших заходів щодо горців»(Citation: 125).

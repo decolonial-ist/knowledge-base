@@ -1,31 +1,24 @@
 type: procedure
 id: C1177.T0105
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při odzbrojování Čečenska vojska SSSR ničila vesnice, které nesplnily ultimátum, až po úplné srovnání se zemí: aul Chakmedy - přes 300 usedlostí - byl zničen celý, v aulu Daj bylo zničeno 20 domů, Urus-Martan byl tři dny a noci pod dělostřeleckou palbou a leteckými údery.
+    Přeživší společník imáma Nažmuddina Gocinského - duchovní hlavy odporu v Dagestánu a Čečensku, za nímž vojska táhla do hor, - vyprávěl roku 1936 ve varšavském časopise „Severnyj Kavkaz“: „Poté byla palba přenesena na nejbližší auly, z nichž aul Chakmedy (přes 300 usedlostí) byl úplně zničen“(Citation: 484).
+    Aul Daj, středisko odporu pátého bojového úseku, popisuje historik A. J. Laškov podle dokumentů vojenského archivu: „Ostřelováním a bombardováním aul Daj značně utrpěl: 20 domů bylo zničeno, došlo k nečetným lidským obětem“(Citation: 477).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou: „...aul Urus-Martan byl tři dny a noci vystaven dělostřeleckému ostřelování a leteckým úderům, aul Daj bombardovali třikrát, dva dny dělostřelectvo ostřelovalo auly společenství Zumsoj“(Citation: 125).
   en: |-
     Disarming Chechnya, the troops of the USSR destroyed the villages that had not met the ultimatum, up to complete demolition: the aul of Khakmedy - more than 300 households - was destroyed entirely, in the aul of Dai 20 houses were destroyed, Urus-Martan stood for three days under artillery fire and air strikes.
     A surviving companion of imam Nazhmuddin Gotsinsky - the spiritual head of the resistance in Dagestan and Chechnya, whom the troops pursued into the mountains - related in 1936 in the Warsaw journal Severny Kavkaz: "Then the fire was transferred to the nearest auls, of which the aul of Khakmedy (more than 300 households) was completely destroyed"(Citation: 484).
@@ -34,6 +27,11 @@ description:
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "...the aul of Urus-Martan was subjected to artillery shelling and air strikes for three days, the aul of Dai was bombed three times, for two days artillery shelled the auls of the Zumsoy society"(Citation: 125).
+  pl: |-
+    Rozbrajając Czeczenię, wojska ZSRR burzyły wsie, które nie spełniły ultimatum, aż po całkowite zrównanie z ziemią: auł Chakmedy - ponad 300 zagród - zniszczono w całości, w aule Daj zburzono 20 domów, Urus-Martan przez trzy doby był pod ogniem artylerii i uderzeniami lotnictwa.
+    Ocalały towarzysz imama Nażmuddina Gocinskiego - duchowego przywódcy oporu w Dagestanie i Czeczenii, za którym wojska szły w góry - opowiadał w 1936 roku w warszawskim czasopiśmie „Siewiernyj Kawkaz”: „Następnie ogień przeniesiono na najbliższe auły, z których auł Chakmedy (ponad 300 zagród) został całkowicie zburzony”(Citation: 484).
+    Auł Daj, ośrodek oporu w piątym odcinku bojowym, historyk A. J. Łaszkow opisuje według dokumentów archiwum wojskowego: „Od ostrzału i bombardowań auł Daj poważnie ucierpiał: 20 domów zostało zburzonych, były nieliczne ofiary w ludziach”(Citation: 477).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „...auł Urus-Martan przez trzy doby był ostrzeliwany przez artylerię i atakowany z powietrza, auł Daj bombardowano trzykrotnie, przez dwa dni artyleria ostrzeliwała auły wspólnoty Zumsoj”(Citation: 125).
   uk: |-
     Роззброюючи Чечню, війська СРСР руйнували села, що не виконали ультиматуму, аж до повного знесення: аул Хакмеди - понад 300 дворів - знищено цілком, в аулі Дай зруйновано 20 будинків, Урус-Мартан три доби стояв під артилерійським вогнем і авіаударами.
     Вцілілий супутник імама Нажмуддіна Гоцинського - духовного глави опору в Дагестані та Чечні, за яким війська йшли в гори, - розповідав 1936 року у варшавському журналі «Северный Кавказ»: «Потім вогонь було перенесено на найближчі аули, з яких аул Хакмеди (понад 300 дворів) було цілковито зруйновано»(Citation: 484).

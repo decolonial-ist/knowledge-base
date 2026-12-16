@@ -1,35 +1,31 @@
 type: procedure
 id: C1149.T0099
 campaign:
-  C1149:
-    en: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
-    uk: Знищення аулу біженців Узені-Юрт, вимагання заручників із Гельдигена та захоплення мешканців Самашок під час жнив (1826-1827)
-    ru: Уничтожение аула беженцев Узени-Юрт, вымогание заложников с Гельдигена и захват жителей Самашек на жатве (1826-1827)
+  C1149: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
 created: 2026-07-02
 modified: 2026-07-02
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V zimě 1826-1827 si generál Laptěv, velitel levého křídla Kavkazské linie, vynutil od vesnice Geldigen amanáty a jako páku použil chyceného mladého muže z Geldigenu.
+    Mladík přistoupil na zinscenované „zajetí“, aby od vesnice odvrátil chystaný úder: okupace nenechala vesnici jiný způsob, jak si koupit bezpečí, než vydat rukojmí.
+    Imperiální historik Potto přiznává: Laptěv, když dostal toho člověka do rukou, „odmítl všechny nabídky a žádal jediné - amanáty. Chtě nechtě bylo nutné tuto podmínku přijmout a Geldigenští, kteří vždy stáli v čele krvavých hnutí, zanechali v našich rukou rukojmí svého klidu“(Citation: 78).
   en: |-
     In the winter of 1826–1827, General Laptev, commander of the left flank of the Caucasian Line, extorted amanats (hostages) from the village of Geldigen, using a captured young man of Geldigen as leverage.
     The young man agreed to a staged "captivity" in order to avert the strike being prepared against the village: the occupation left the village no other way to buy safety than by handing over hostages.
     The imperial historian Potto admits: Laptev, having got the man into his hands, "rejected all offers and demanded one thing only — amanats. Willy-nilly this condition had to be accepted, and the people of Geldigen, who had always stood at the head of bloody movements, left in our hands the hostages of their tranquility"(Citation: 78).
+  pl: |-
+    Zimą 1826-1827 roku generał Łaptiew, dowódca lewego skrzydła Linii Kaukaskiej, wymusił od wsi Geldigen amanatów, używając schwytanego młodego mieszkańca Geldigenu jako środka nacisku.
+    Młodzieniec zgodził się na zainscenizowaną „niewolę”, żeby odwrócić od wsi przygotowywany cios: okupacja nie zostawiła wsi innego sposobu kupienia bezpieczeństwa niż wydanie zakładników.
+    Imperialny historyk Potto przyznaje: Łaptiew, dostawszy człowieka w swoje ręce, „odrzucił wszystkie propozycje i zażądał jednego - amanatów. Chcąc nie chcąc, trzeba było przyjąć ten warunek, i mieszkańcy Geldigenu, zawsze stojący na czele krwawych wystąpień, zostawili w naszych rękach zakładników swojego spokoju”(Citation: 78).
   uk: |-
     Узимку 1826–1827 років генерал Лаптєв, начальник лівого флангу Кавказької лінії, витребував із селища Гельдиген аманатів, використавши схопленого молодого гельдигенця як важіль.
     Юнак пішов на постановочний «полон», щоб відвести від села удар, який готувався: окупація не залишила селу іншого способу купити безпеку, крім видачі заручників.

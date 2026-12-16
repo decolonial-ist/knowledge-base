@@ -1,31 +1,58 @@
 type: procedure
 id: C1193.T0101
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0101:
-    en: Censorship
-    uk: Цензура
-    ru: Цензура
-people: nokhchi
+  T0101: Censorship
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko rozhodovalo, kteří novináři smějí v Ičkerii pracovat, zabavovalo jim natočené kazety a pronásledovalo je za reportáže o válce.
+
+    1. prosince 1994, deset dní před otevřenou invazí, zřídil předseda ruské vlády Černomyrdin nařízením č. 1886-r Dočasné informační centrum(Citation: 1341)(Citation: 27).
+    9. prosince ruská vláda usnesením č. 1360 uložila centru, aby novinářům vydávalo akreditaci, tedy povolení pracovat v Ičkerii, a okamžitě ji odebíralo za informace, které centrum uzná za nepravdivé.
+    Vláda dala ruskému ministerstvu vnitra a FSK (předchůdkyni dnešní FSB) právo vyhošťovat z Ičkerie lidi odjinud, které uznají za nebezpečné(Citation: 651).
+
+    29. prosince 1994 ruské ministerstvo vnitra oznámilo, že akreditace Dočasného informačního centra nedává právo jezdit tam, kde stojí ruská vnitřní vojska (předchůdci dnešní Rosgvardie)(Citation: 27).
+
+    Koncem ledna 1995 zřídila ruská vláda Mobilní informační centrum v Mozdoku, městě v Severní Osetii ovládané Ruskem, kde sídlil štáb okupantů.
+    Jen akreditace tohoto centra dávala novinářům právo pobývat v „zóně bojových akcí“, a tam - jen pod dohledem vojáků nebo úředníků.
+    Okupanti za tuto zónu obvykle považovali celou Ičkerii(Citation: 27).
+
+    Ruští vojáci vyhošťovali z republiky novináře bez akreditace a novináře s akreditací zadržovali a zabavovali jim kazety a techniku s vysvětlením, že je potřeba ještě akreditace ministerstva obrany nebo ministerstva vnitra(Citation: 27).
+
+    15. prosince 1994 místopředseda ruské vlády Soskovec oznámil, že vláda může televizní stanici NTV odebrat vysílací licenci za reportáže o obětech války v Ičkerii.
+    Po protestech veřejnosti vláda od této hrozby ustoupila(Citation: 1335).
+
+    Koncem května 1995 zatkli příslušníci ruské FSB u stanice Assinovskaja na západě Ičkerie novináře NTV za to, že natáčeli pozice ruských vojsk, přestože to velitel ruské divize povolil.
+    FSB držela novináře šest hodin ve filtračním táboře a pak je propustila (více: „Systém filtračních táborů“)(Citation: 988).
+    3. června 1995 zatkli ruští vojáci tři zahraniční novináře na hranici Ičkerie s Dagestánem ovládaným Ruskem a vyčinili jim, že nemají potřebnou akreditaci.
+    O čtyři dny později, 7. června, pustili okupanti novináře do Moskvy, ale kazety a film jim zabavili(Citation: 1335).
+
+    25. června 1995 natočila Jelena Masjuková, novinářka ruské televizní stanice NTV, rozhovor se Šamilem Basajevem, polním velitelem Ozbrojených sil Ičkerie, v Nožaj-Jurtovském okrese na jihovýchodě republiky(Citation: 1335).
+    V dubnu 1996 novinářka v Moskvě řekla veřejnému tribunálu ruské nadace Glasnosť: „Aby člověk dostal akreditaci pro práci v Čečensku, musel se dostat na vojenské letiště v Mozdoku, kde se akreditace vydávaly, — ale aby na letiště projel, musel tu akreditaci už mít.“
+    O cestě za Šamilem Basajevem tribunálu řekla: „Abych se dostala do čečenské vesnice, kde podle mých předpokladů tehdy Basajev byl, musela jsem obejít ruská kontrolní stanoviště a ujít 12 kilometrů pěšky“(Citation: 988).
+    13. července 1995 zahájila Generální prokuratura Ruska proti Jeleně Masjukové trestní stíhání za to, že vyšetřovatelům neřekla, kde rozhovor pořídila.
+    Koncem srpna prokuratura stíhání zastavila bez obvinění a požádala úřad ruské vlády pro tisk, aby zajistil, že se takové rozhovory nebudou opakovat(Citation: 1335).
+
+    Od 6. do 9. března 1996, zatímco Ozbrojené síly Ičkerie útočily na okupanty v Grozném, zakázali ruští úředníci televizním štábům ve městě natáčet(Citation: 1121).
+    8. srpna 1996 nařídil ruský voják na kontrolním stanovišti u Grozného čtyřem novinářům zahraničních médií, aby se otočili zpět, a pohrozil, že jim zničí techniku, a když se otočili, okupanti vystřelili na jejich auto z granátometu a minuli.
+    O dvě hodiny později ostřelovali ruští letci novináře z vrtulníků u jiného vjezdu do města, ale nikoho nezranili(Citation: 1121).
+
+    Ve zprávě za rok 1996 mezinárodní organizace Committee to Protect Journalists napsala, že ruská vojska po celou válku neuznávala akreditaci novinářů, znehodnocovala jim filmy, ničila techniku a střílela na jejich auta z kontrolních stanovišť a bojových vrtulníků(Citation: 1121).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia decided which journalists could work in Ichkeria, confiscated their footage and persecuted them for reporting on the war.
@@ -65,6 +92,45 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja decydowała, którzy dziennikarze mogą pracować w Iczkerii, odbierała im nagrane kasety i prześladowała ich za reportaże o wojnie.
+
+    1 grudnia 1994 roku, dziesięć dni przed otwartą inwazją, premier Rosji Czernomyrdin zarządzeniem nr 1886-r utworzył Tymczasowe Centrum Informacyjne(Citation: 1341)(Citation: 27).
+    9 grudnia rozporządzeniem nr 1360 rosyjski rząd polecił centrum wydawać dziennikarzom akredytację, czyli pozwolenie na pracę w Iczkerii, i natychmiast odbierać ją za informacje, które centrum uzna za nieprawdziwe.
+    Rząd dał MSW Rosji i FSK (poprzedniczce dzisiejszej FSB) prawo wydalać z Iczkerii przyjezdnych, których uznają za niebezpiecznych(Citation: 651).
+
+    29 grudnia 1994 roku MSW Rosji ogłosiło, że akredytacja Tymczasowego Centrum Informacyjnego nie daje prawa jeździć tam, gdzie stoją rosyjskie wojska wewnętrzne (poprzednicy dzisiejszej Rosgwardii)(Citation: 27).
+
+    Pod koniec stycznia 1995 roku rosyjski rząd utworzył Mobilne Centrum Informacyjne w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej, gdzie stał sztab okupantów.
+    Tylko akredytacja tego centrum dawała dziennikarzom prawo przebywać w „strefie działań bojowych”, a tam - tylko pod nadzorem wojskowych albo urzędników.
+    Okupanci zwykle uznawali za tę strefę całą Iczkerię(Citation: 27).
+
+    Rosyjscy wojskowi wydalali z republiki dziennikarzy bez akredytacji, a dziennikarzy z akredytacją zatrzymywali i odbierali im kasety i sprzęt, tłumacząc, że potrzebna jest jeszcze akredytacja ministerstwa obrony albo MSW(Citation: 27).
+
+    15 grudnia 1994 roku wicepremier Rosji Soskowiec ogłosił, że rząd może odebrać stacji telewizyjnej NTV licencję na nadawanie za reportaże o ofiarach wojny w Iczkerii.
+    Po społecznym proteście rząd wycofał się z tej groźby(Citation: 1335).
+
+    Pod koniec maja 1995 roku funkcjonariusze FSB Rosji koło stanicy Assinowskaja na zachodzie Iczkerii aresztowali dziennikarzy NTV za to, że filmowali pozycje wojsk rosyjskich, chociaż dowódca rosyjskiej dywizji na to pozwolił.
+    FSB sześć godzin trzymała dziennikarzy w obozie filtracyjnym i wypuściła (więcej: „System obozów filtracyjnych”)(Citation: 988).
+    3 czerwca 1995 roku rosyjscy wojskowi aresztowali trzech zagranicznych dziennikarzy na granicy Iczkerii z kontrolowanym przez Rosję Dagestanem i zbesztali ich za to, że nie mają potrzebnej akredytacji.
+    Po czterech dniach, 7 czerwca, okupanci wypuścili dziennikarzy do Moskwy, a kasety i klisze odebrali(Citation: 1335).
+
+    25 czerwca 1995 roku Jelena Masiuk, dziennikarka rosyjskiej stacji telewizyjnej NTV, nagrała wywiad z Szamilem Basajewem, jednym z dowódców Sił Zbrojnych Iczkerii, w rejonie nożaj-jurtowskim na południowym wschodzie republiki(Citation: 1335).
+    W kwietniu 1996 roku dziennikarka powiedziała w Moskwie trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „Żeby dostać akredytację do pracy w Czeczenii, trzeba było dotrzeć na lotnisko wojskowe w Mozdoku, gdzie wydawano akredytacje — ale żeby wjechać na lotnisko, trzeba było tę akredytację już mieć”.
+    O drodze do Szamila Basajewa powiedziała trybunałowi: „Żeby dostać się do czeczeńskiej wsi, w której, jak przypuszczałam, był wtedy Basajew, musiałam przejść 12 kilometrów pieszo, omijając rosyjskie posterunki”(Citation: 988).
+    13 lipca 1995 roku Prokuratura Generalna Rosji wszczęła przeciw Jelenie Masiuk sprawę karną za to, że nie powiedziała śledczym, gdzie przeprowadziła wywiad.
+    Pod koniec sierpnia prokuratura umorzyła sprawę bez postawienia zarzutów i poprosiła urząd rządu Rosji do spraw prasy, żeby zadbał, by takie wywiady się nie powtarzały(Citation: 1335).
+
+    Od 6 do 9 marca 1996 roku, kiedy Siły Zbrojne Iczkerii atakowały okupantów w Groznym, rosyjscy urzędnicy zabronili ekipom telewizyjnym w mieście filmować(Citation: 1121).
+    8 sierpnia 1996 roku rosyjski żołnierz na posterunku pod Groznym kazał czterem dziennikarzom zagranicznych mediów zawrócić i zagroził, że zniszczy sprzęt, a kiedy zawrócili, okupanci strzelili do ich samochodu z granatnika i chybili.
+    Dwie godziny później rosyjscy lotnicy ostrzelali dziennikarzy ze śmigłowców przy innym wjeździe do miasta, ale nikogo nie ranili(Citation: 1121).
+
+    W raporcie za 1996 rok międzynarodowa organizacja Committee to Protect Journalists napisała, że wojska rosyjskie przez całą wojnę nie uznawały akredytacji dziennikarzy, psuły ich klisze, niszczyły sprzęt i strzelały do ich samochodów z posterunków i śmigłowców bojowych(Citation: 1121).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія вирішувала, яким журналістам працювати в Ічкерії, відбирала в них відзняті касети і переслідувала за репортажі про війну.

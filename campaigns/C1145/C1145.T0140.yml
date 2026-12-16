@@ -1,34 +1,28 @@
 type: procedure
 id: C1145.T0140
 campaign:
-  C1145:
-    en: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
-    uk: Нічний напад на аул Топлі, спалення Герменчука та примушення Нохчі до вирубування власних лісів (1820)
-    ru: Ночное нападение на аул Топли, сожжение Герменчука и принуждение нохчи к рубке своих лесов (1820)
+  C1145: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium kácelo lesy Nochčiů, aby jejich vesnice připravilo o přirozenou ochranu a otevřelo vojskům cestu.
+    Imperiální historik Potto píše, že „hluboký les“, který se táhl od Argunu k Džalce a byl „překážkou pro zničení germenčugských polí a pastvin“, byl za tři dny proťat širokým průsekem, „který otevíral velkou pláň, na níž stál Germenčug a množství aulů“(Citation: 75).
   en: |-
     The Russian Empire cut down the forests of the Nokhchi to strip their villages of natural protection and open a path for the troops.
     The imperial historian Potto writes that the “dense forest” stretching from the Argun to the Dzhalka, which served as “an obstacle to the destruction of the Germenchug fields and pastures,” was cut through in three days by a wide clearing “opening onto a large glade on which stood Germenchug and a multitude of auls”(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie wycinało lasy Nochczi, żeby pozbawić ich wsie naturalnej osłony i otworzyć wojskom drogę.
+    Imperialny historyk Potto pisze, że „nieprzebyty las”, który ciągnął się od Argunu do Dżałki i był „przeszkodą w zniszczeniu germenczuskich pól i pastwisk”, w trzy dni przecięto szeroką przesieką, „otwierającą dużą polanę, na której stał Germenczug i mnóstwo aułów”(Citation: 75).
   uk: |-
     Російська імперія зводила ліси Нохчі, щоб позбавити їхні села природного захисту та відкрити військам шлях.
     Імперський історик Потто пише, що «дрімучий ліс», який тягнувся від Аргуна до Джалки і слугував «перепоною для знищення герменчузьких полів і пасовищ», за три дні був прорубаний широкою просікою, «що відкривала велику галявину, на якій стояв Герменчуг і безліч аулів»(Citation: 75).

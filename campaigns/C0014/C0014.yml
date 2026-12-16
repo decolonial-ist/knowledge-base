@@ -3,18 +3,21 @@ id: C0014
 created: 2026-04-24
 modified: 2026-09-05
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1709-01-01
 last_seen: 1709-05-01
 contributors: []
-name:
-  en: Liquidation of the Zaporozhian Sich (1709)
-  uk: Ліквідація Запорозької Січі (1709)
-  ru: Ликвидация Запорожской Сечи (1709)
+name: Liquidation of the Zaporozhian Sich (1709)
 description:
+  cs: |-
+    Vojenská operace moskevských vojsk s cílem úplně zničit Záporožskou (Čortomlyckou) Sič jako autonomní vojenské centrum v odvetě za to, že podpořila Karla XII.: „Když Petr prohrál boj o Záporoží na dálku, rozhodl se jít cestou Baturynu — zničit Sič“(Citation: 3).
+    Současníci zaznamenali cíl impéria přímo – Orlyk psal, že Moskva zamýšlí „vykořenit Nízové záporožské vojsko a jeho jméno navěky vymazat“(Citation: 4).
   en: |-
     A military operation of Muscovite troops to completely destroy the Zaporozhian (Chortomlyk) Sich as an autonomous military center in revenge for its support of Charles XII: "Having lost the proxy battle for Zaporizhzhia, Peter decided to follow the path of Baturyn — to destroy the Sich"(Citation: 3).
     Contemporaries recorded the empire's goal directly – Orlyk wrote that Moscow intended "to eradicate the Zaporozhian Host of the Lower Dnipro and to efface its very name forever"(Citation: 4).
+  pl: |-
+    Operacja zbrojna wojsk moskiewskich, której celem było całkowite zburzenie Siczy Zaporoskiej (Czortomłyckiej) jako autonomicznego ośrodka wojskowego w odwecie za poparcie Karola XII: „Przegrawszy zaoczną walkę o Zaporoże, Piotr postanowił pójść drogą Baturyna — zniszczyć Sicz”(Citation: 3).
+    Współcześni zapisali cel imperium wprost - Orłyk pisał, że Moskwa zamierzyła „Wojsko Zaporoskie Niżowe wykorzenić i imię jego na wieki zetrzeć”(Citation: 4).
   uk: |-
     Воєнна операція московських військ із повного зруйнування Запорозької (Чортомлицької) Січі як автономного військового центру в помсту за підтримку Карла XII: «Програвши заочний бій за Запорожжя, Петро вирішив піти шляхом Батурина — знищити Січ»(Citation: 3).
     Сучасники зафіксували мету імперії прямо – Орлик писав, що Москва задумала «Військо Запорозьке Низове викоренити й ім'я того вічно згладити»(Citation: 4).

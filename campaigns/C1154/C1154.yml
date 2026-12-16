@@ -3,15 +3,18 @@ id: C1154
 created: 2026-07-03
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1831-12-23
 last_seen: 1832-02-29
 contributors: []
-name:
-  en: 'Velyaminov''s winter raids on Chechen hamlets and villages along the Sunzha: capture of women and devastation of homesteads (1831-1832)'
-  uk: 'Зимові набіги Вельямінова на чеченські хутори й села вздовж Сунжі: полонення жінок і розорення дворів (1831-1832)'
-  ru: 'Зимние набеги Вельяминова на чеченские хутора и сёла по Сунже: пленение женщин и разорение дворов (1831-1832)'
+name: 'Velyaminov''s winter raids on Chechen hamlets and villages along the Sunzha: capture of women and devastation of homesteads (1831-1832)'
 description:
+  cs: |-
+    V prosinci 1831 generál Veljaminov, aniž rozpustil oddíl tábořící u pevnosti Groznaja, přešel k taktice nájezdů na čečenské vesnice.
+    Imperiální historik Volkonskij psal: Veljaminov se „rozhodl znepokojovat nepřítele a odvádět jeho pozornost od našich hranic. Tak 23. prosince 1831 vyslal na nájezd velitele Mozdockého kozáckého pluku podplukovníka Zasse, který zpustošil na pravé straně Sunži několik čečenských chutorů ležících naproti vsi Čertugaj a přivedl do tábora tři zajaté ženy a až 250 kusů dobytka. Při tomto nájezdu nepřítel zanechal na místě 7 těl“(Citation: 116).
+    V únoru 1832 taktika nájezdů přerostla ve výpravu po vesnicích ležících na řece Sunže nad pevností Groznaja.
+    Imperiální přehled vojenských operací přiznává: „generálporučík Veljaminov podnikl v únoru 1832 výpravu k potrestání čečenských vesnic ležících od pevnosti Groznaja vzhůru po Sunže“(Citation: 105).
+    Historik J. Z. Achmadov psal o témže úderu: „Další velká výprava byla namířena proti čečenským aulům ležícím na březích Sunži“(Citation: 125).
   en: |-
     In December 1831, General Velyaminov, without disbanding the detachment encamped near the fortress of Groznaya, switched to a tactic of raids on Chechen settlements.
     The imperial historian Volkonsky wrote: Velyaminov “decided to harass the enemy and divert his attention from our borders. Thus, on December 23, 1831, he sent on a raid the commander of the Mozdok Cossack Regiment, Lieutenant Colonel Zass, who devastated several Chechen hamlets on the right side of the Sunzha, lying opposite the village of Chertugai, and delivered to the camp three captive women and up to 250 head of cattle. In this raid the enemy left 7 bodies on the spot”(Citation: 116).
@@ -19,6 +22,12 @@ description:
     The imperial review of military operations admits: “Lieutenant General Velyaminov in February 1832 undertook an expedition to punish the Chechen villages lying up the Sunzha from the fortress of Groznaya”(Citation: 105).
     The historian Ya.
     Z. Akhmadov wrote of the same strike: “Another large expedition was directed against the Chechen auls located along the banks of the Sunzha”(Citation: 125).
+  pl: |-
+    W grudniu 1831 roku generał Wieljaminow, nie rozpuszczając oddziału, który stał obozem pod twierdzą Groznaja, przeszedł do taktyki najazdów na czeczeńskie wsie.
+    Imperialny historyk Wołkonski pisał: Wieljaminow „postanowił nękać nieprzyjaciela i odciągać jego uwagę od naszych granic. I tak 23 grudnia 1831 roku wysłał na najazd dowódcę mozdockiego pułku kozackiego podpułkownika Zassa, który spustoszył po prawej stronie Sunży kilka czeczeńskich chutorów leżących naprzeciw wsi Czertugaj i przyprowadził do obozu trzy kobiety wzięte do niewoli oraz do 250 sztuk bydła. Podczas tego najazdu nieprzyjaciel zostawił na miejscu 7 ciał”(Citation: 116).
+    W lutym 1832 roku taktyka najazdów przerodziła się w ekspedycję po wsiach, które stały nad rzeką Sunżą powyżej twierdzy Groznaja.
+    Imperialny przegląd działań wojennych przyznaje: „generał lejtnant Wieljaminow w lutym 1832 roku podjął ekspedycję, żeby ukarać czeczeńskie wsie leżące od twierdzy Groznaja w górę Sunży”(Citation: 105).
+    Historyk J. Z. Achmadow pisał o tym samym uderzeniu: „Inną dużą ekspedycję skierowano przeciwko czeczeńskim aułom położonym na brzegach Sunży”(Citation: 125).
   uk: |-
     У грудні 1831 року генерал Вельямінов, не розпускаючи загону, що стояв табором біля фортеці Грозної, перейшов до тактики набігів на чеченські селища.
     Імперський історик Волконський писав: Вельямінов «вирішив непокоїти ворога і відволікати його увагу від наших меж. Так, 23 грудня 1831 року він відправив у набіг командира Моздокського козачого полку підполковника Засса, який розорив по правий бік Сунжі кілька чеченських хуторів, що лежали навпроти с. Чертугай, і доставив у табір трьох полонених жінок та до 250 голів худоби. Під час цього набігу ворог залишив на місці 7 тіл»(Citation: 116).

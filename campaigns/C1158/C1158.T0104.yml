@@ -1,35 +1,31 @@
 type: procedure
 id: C1158.T0104
 campaign:
-  C1158:
-    en: 'Extermination of the Inhabitants of Kishkeroy-Yurt by Pullo''s Detachment: 76 Killed, 40 Captured, Village Burned with Its Stores (December 1836)'
-    uk: 'Винищення жителів Кишкерой-Юрта загоном Пулло: 76 убитих, 40 полонених, спалення села із запасами (грудень 1836)'
-    ru: 'Истребление жителей Кишкерой-Юрта отрядом Пулло: 76 убитых, 40 пленных, сожжение села с запасами (декабрь 1836)'
+  C1158: 'Extermination of the Inhabitants of Kishkeroy-Yurt by Pullo''s Detachment: 76 Killed, 40 Captured, Village Burned with Its Stores (December 1836)'
 created: 2026-07-16
 modified: 2026-07-16
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    28. prosince 1836 při náhlém obklíčení Kiškeroj-Jurtu Pullova vojska zabíjela obyvatele, kteří se pokoušeli zachránit, i rodiny v domech: „ti, kdo hledali záchranu v útěku, byli chyceni nebo pobiti“, „obyvatelé, kteří se s rodinami zavřeli v domech, byli vyháněni bodáky“, dva lidi vykouřila dýmem „ze slámy naházené do komínů“(Citation: 126).
+    Při obsazení vesnice bylo nalezeno 76 těl zabitých(Citation: 126).
+    Část obyvatel se bránila se zbraní v ruce a mezi 76 zabitými jsou i ti, kdo padli se zbraní; technika se zaznamenává podle zabíjení prchajících a rodin zavřených v domech.
   en: |-
     On 28 December 1836, during the sudden encirclement of Kishkeroy-Yurt, Pullo's troops killed inhabitants who tried to escape, as well as families in their houses: "those seeking salvation in flight were caught or exterminated", "the inhabitants, having barricaded themselves in their houses with their families, were put to the bayonet", and two were smoked out "by straw thrown into the chimneys"(Citation: 126).
     Upon the occupation of the village, 76 bodies of the slain were found(Citation: 126).
     Some of the inhabitants mounted an armed defense, and among the 76 killed are those who fell bearing arms; the technique is recorded on the basis of the killing of those fleeing and of families trapped in their houses.
+  pl: |-
+    28 grudnia 1836 roku podczas nagłego okrążenia Kiszkeroj-Jurtu wojska Pułły zabijały mieszkańców, którzy próbowali się ratować, i rodziny w domach: „ci, którzy szukali ratunku w ucieczce, zostali schwytani albo wybici”, „mieszkańców, którzy zamknęli się w domach z rodzinami, wypierano bagnetami”, dwóch wykurzono dymem „z wrzuconej do kominów słomy”(Citation: 126).
+    Po zajęciu wsi znaleziono 76 ciał zabitych(Citation: 126).
+    Część mieszkańców broniła się zbrojnie i wśród 76 zabitych są polegli z bronią w ręku; technikę odnotowuje się na podstawie zabijania uciekających i rodzin zamkniętych w domach.
   uk: |-
     28 грудня 1836 під час раптового оточення Кишкерой-Юрта війська Пулло вбивали жителів, які намагалися врятуватися, і родини в будинках: «ті, що шукали порятунку у втечі, були спіймані або винищені», «жителі, замкнувшись у будинках з сім'ями, вибивані були багнетами», двох викурили димом «від кинутої в труби соломи»(Citation: 126).
     При занятті села знайдено 76 тіл убитих(Citation: 126).

@@ -1,31 +1,21 @@
 type: procedure
 id: C0045.T0113.002
 campaign:
-  C0045:
-    en: Abolition of Magdeburg Rights (1831)
-    uk: Скасування Магдебурзького права (1831)
-    ru: Отмена Магдебургского права (1831)
+  C0045: Abolition of Magdeburg Rights (1831)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0113.002:
-    en: Exclusion of the Native Language from Official Use
-    uk: Виключення рідної мови з діловодства
-    ru: Исключение родного языка из делопроизводства
-people: ukrainians
+  T0113.002: Exclusion of the Native Language from Official Use
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Vytlačení mateřského jazyka z úřední sféry měst: s likvidací zbytků magdeburské samosprávy zmizela i poslední institucionální opora místní právní tradice – soudní řízení v ukrajinštině bylo utlumeno už s rozšířením celoruského soudního systému v 80. letech 18. století(Citation: 194).'
   en: 'The displacement of the native language from the official sphere of the cities: with the liquidation of the remnants of Magdeburg self-government, the last institutional support for the local legal tradition disappeared – Ukrainian-language court proceedings had been curtailed as early as the extension of the all-Russian judicial system in the 1780s(Citation: 194).'
+  pl: 'Wypieranie języka ojczystego ze sfery urzędowej miast: wraz z likwidacją resztek samorządu magdeburskiego zniknęło też ostatnie instytucjonalne oparcie dla miejscowej tradycji prawnej - ukraińskojęzyczne sądownictwo zwinięto już wraz z rozciągnięciem ogólnorosyjskiego systemu sądowego w latach osiemdziesiątych XVIII wieku(Citation: 194).'
   uk: 'Витіснення рідної мови з офіційної сфери міст: із ліквідацією решток магдебурзького самоврядування зникла й остання інституційна опора місцевої правової традиції – україномовне судочинство було згорнуто ще з поширенням загальноросійської судової системи у 1780-х роках(Citation: 194).'
   ru: 'Вытеснение родного языка из официальной сферы городов: с ликвидацией остатков магдебургского самоуправления исчезла и последняя институциональная опора для местной правовой традиции – украиноязычное судопроизводство было свернуто еще с распространением общероссийской судебной системы в 1780-х годах(Citation: 194).'

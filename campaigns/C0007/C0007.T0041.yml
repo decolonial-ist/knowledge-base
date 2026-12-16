@@ -1,31 +1,21 @@
 type: procedure
 id: C0007.T0041
 campaign:
-  C0007:
-    en: Kolomak Articles (1687)
-    uk: Коломацькі статті (1687)
-    ru: Коломакские статьи (1687)
+  C0007: Kolomak Articles (1687)
 created: 2026-04-24
 modified: 2026-04-24
 version: '1.0'
 technique:
-  T0041:
-    en: Implantation of Officials and Military Personnel
-    uk: Підселення чиновників і військових
-    ru: Подселение чиновников и военных
-people: ukrainians
+  T0041: Implantation of Officials and Military Personnel
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Aby si Moskevské carství zajistilo stálý ozbrojený dohled nad nejvyšším vedením autonomie a předešlo povstáním, rozmístilo svá pravidelná vojska přímo v hetmanově hlavním městě: „při hetmanovi v Baturynu má být pro jeho ochranu a bezpečí moskevský střelecký pluk...“(Citation: 4).'
   en: 'To ensure constant armed oversight of the autonomy''s top leadership and to prevent uprisings, the Tsardom of Muscovy stationed its regular troops directly in the hetman''s capital: "with the hetman in Baturyn, for his protection and safety, there shall be a Muscovite streltsy regiment..."(Citation: 4).'
+  pl: 'Żeby zapewnić stały zbrojny nadzór nad najwyższym kierownictwem autonomii i zapobiec powstaniom, Carstwo Moskiewskie rozmieściło swoje regularne wojska wprost w stolicy hetmańskiej: „przy hetmanie w Baturynie, dla jego ochrony i bezpieczeństwa, ma stać moskiewski pułk strzelecki...”(Citation: 4).'
   uk: 'Для забезпечення постійного силового нагляду за вищим керівництвом автономії та запобігання повстанням Московське царство розмістило свої регулярні війська прямо в гетьманській столиці: «при гетьмані в Батурині для охорони й цілості його бути полку московському стрілецькому...»(Citation: 4).'
   ru: 'Для обеспечения постоянного силового надзора за высшим руководством автономии и предотвращения восстаний, Московское царство разместило свои регулярные войска прямо в гетманской столице: «при гетмане в Батурине для охранения и целости его, быть полку московскому стрелецкому...»(Citation: 4).'

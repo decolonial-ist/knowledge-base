@@ -1,31 +1,75 @@
 type: procedure
 id: C1193.T0107
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0107:
-    en: Transport Blockade
-    uk: Транспортна блокада
-    ru: Транспортная блокада
-people: nokhchi
+  T0107: Transport Blockade
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti obkličovali vesnice Ičkerie kruhem kontrolních stanovišť a nepropouštěli lidi ani vozidla.
+
+    9. prosince 1994, dva dny před otevřenou invazí, nařídil předseda ruské vlády Černomyrdin usnesením č. 1360 ministerstvu vnitra uzavřít hranice Čečenské republiky a ministerstvu obrany dočasně zakázat lety nad ní(Citation: 651).
+    1. února 1995 okupanti uzavřeli kontrolními stanovišti hranici Ičkerie s Ingušskem ovládaným Ruskem(Citation: 27).
+
+    Od konce února 1995 stavěly jednotky ruského ministerstva vnitra kontrolní stanoviště na silnicích mezi vesnicemi na západě Ičkerie(Citation: 662).
+    Na konci března 1996 stála kontrolní stanoviště na těchto silnicích skoro na každém kilometru(Citation: 988).
+
+    Ruští vojáci na kontrolních stanovištích pouštěli do vesnic a měst jen ty, kdo tam byli hlášeni k pobytu(Citation: 27)(Citation: 1351).
+    Na stanovištích ruští vojáci nezákonně zadržovali čečenské muže, kteří odcházeli z obklíčených vesnic, a odváželi je do filtračních táborů v Grozném a v Mozdoku, Pjatigorsku a Stavropolu - městech ovládaných Ruskem na severozápad od Ičkerie (více: „Systém filtračních táborů“)(Citation: 27).
+
+    V únoru 1995 ruští vojáci z kontrolních stanovišť u Samašek, vesnice na západě Ičkerie, za soumraku stříleli po všech autech, i po sanitkách(Citation: 988).
+    V druhé polovině února vojáci na kontrolním stanovišti č. 13 u vesnice přestali pouštět dovnitř nákladní auta(Citation: 662).
+    Od 13. března 1995 ruští vojáci uzavřeli všechny silnice do Samašek a 25 dní, až do útoku 7. dubna, drželi vesnici v blokádě(Citation: 662).
+    7. dubna, v den útoku na Samašky, okupanti zastavili na kontrolním stanovišti ministerstva vnitra 12 aut s Čečenci, kteří z vesnice odjížděli, a než začalo ostřelování, pustili ven asi sto lidí.
+    Část mužů z nich ruští vojáci odvezli vrtulníkem do filtračního tábora v Mozdoku a ti, kdo nestihli odjet, zůstali ve vesnici pod palbou(Citation: 662).
+    8. dubna se u ruského kontrolního stanoviště na křižovatce silnic ze Samašek a ze Sernovodsku, vesnice na západě Ičkerie u hranice s Ingušskem, shromáždilo 800-1000 lidí.
+    Na rozkaz velitele okupačních vojsk Kulikova velitelé stanoviště nepustili do Samašek pozorovatele ani Čečence z vesnice.
+    11. dubna ruská stráž kontrolního stanoviště č. 13 nepustila do Samašek čečenské ženy, které tam šly s protiválečným pochodem(Citation: 1136).
+
+    30. září 1995 vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) a ruské speciální jednotky milice obklíčily Sernovodsk.
+    Okupanti požadovali, aby Čečenci z vesnice odzbrojili bojovníky Ozbrojených sil Ičkerie a uvolnili cestu ruské vojenské technice (více: „Kolektivní tresty“)(Citation: 27).
+    Podle údajů Memorialu bylo ve vesnici přes 10 000 lidí, podle údajů OSN 20 000 a dalších více než 3000 uprchlíků žilo v budovách lázní na okraji(Citation: 27)(Citation: 658).
+    26. října ruská vojska uzavřela poslední silnici do Sernovodsku a přestala do vesnice pouštět jakákoli auta, i ta s jídlem (více: „Zdravotnická a humanitární blokáda“)(Citation: 27).
+    Patricia Krokol, představitelka britského křesťanského společenství odpůrců války, toho dne projela do vesnice přes pole a 20. dubna 1996 v Moskvě řekla veřejnému tribunálu ruské nadace Glasnosť: „V 11 dopoledne jsme se dostali do Sernovodsku a za 40 minut uzavřeli i tuhle silnici, postavili tam 14 tanků“(Citation: 988).
+    V listopadu začali ruští vojáci pouštět do vesnice čtyřikrát denně autobus s lidmi a sanitku(Citation: 27)(Citation: 1402)(Citation: 659).
+
+    Ruská vojska držela Sernovodsk v obklíčení déle než pět měsíců, až do útoku 3. března 1996.
+    4. března okupanti otevřeli cestu z vesnice, ale ruští vojáci a příslušníci ministerstva vnitra na stanovištích nedovolovali lidem odjíždět vlastními auty.
+    Toho dne odešlo ze Sernovodsku asi 10 000 lidí.
+    5. března okupanti vjezd i výjezd znovu uzavřeli a ve vesnici zůstalo asi 7000 čečenských civilistů (více: „Falešný koridor“).
+    Ostřelováním ruská vojska stovky z nich zabila a zranila (více: „Nerozlišující útoky“).
+    9. března, po zabrání Sernovodsku, ruští vojáci otevřeli vjezd do vesnice i výjezd z ní a teprve tehdy Čečenci odvezli raněné(Citation: 27)(Citation: 1402)(Citation: 659).
+
+    10.-11. prosince 1995 ruská armáda obklíčila Gudermes, druhé největší město Ičkerie, na východ od Grozného, a nikoho z něj nepouštěla.
+    14. prosince Ozbrojené síly Ičkerie město osvobodily a 19.-20. prosince se ho zmocnila ruská vojska (více: „Nerozlišující útoky“)(Citation: 656).
+    Od 11. do 20. prosince 1995, před „volbami“, které Rusko v Ičkerii vypsalo, zakázal velitel okupačních vojsk Škirko vjezd do Grozného autům bez propustek (více: „Předstírání projevu vůle lidu“)(Citation: 27).
+
+    14. března 1996 jednotky vnitřních vojsk ruského ministerstva vnitra a ruské 58. armády obklíčily Samašky a nikoho nepouštěly přes kontrolní stanoviště na jižní silnici k vesnici Novyj Šaroj(Citation: 988).
+    19. března okupanti pustili Čečence z obklíčení(Citation: 27).
+    Začátkem dubna 1996 ruští letci ve dne každých 15-20 minut bombardovali jedinou silnici ze Šali, města na jihovýchod od Grozného, do Vedena, okresního města v horách na jihovýchodě Ičkerie (více: „Nerozlišující útoky“).
+    Čečenci z Vedena a sousední vesnice Dyšne-Vedeno odcházeli po této silnici do roviny v noci(Citation: 27)(Citation: 988).
+    Na jaře 1996 ruští vojáci na kontrolním stanovišti u Šalaži, vesnice na jihozápad od Grozného, nepouštěli Madinu Magomadovu z Grozného k rodičům, protože byla hlášena k pobytu ve městě(Citation: 988).
+
+    Ochránci lidských práv z Memorialu píšou, že ruská vojska po celou válku znovu a znovu obkličovala vesnice a města Ičkerie, omezovala nebo úplně uzavírala vstup do nich i odchod z nich a vojáci na kontrolních stanovištích často zastavovali provoz na silnicích(Citation: 27).
+
+    10. června 1996 Rusko a Ičkerie podepsaly protokol k dohodě o zastavení palby z 27. května.
+    Ruská delegace se zavázala do 7. července zrušit kontrolní stanoviště na výjezdech z vesnic a měst(Citation: 1124).
+    7. července velení okupačních vojsk odmítlo zrušit všechna stanoviště s odkazem na to, že se situace neznormalizovala (více: „Falešné příměří“)(Citation: 27).
+    8. září 1996 začaly ruské jednotky odcházet ze svých kontrolních stanovišť a z Ičkerie(Citation: 1127)(Citation: 1163).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers surrounded the villages of Ichkeria with a ring of checkpoints and did not let people or vehicles through.
@@ -82,6 +126,63 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci zamykali wsie Iczkerii w pierścieniu posterunków kontrolnych i nie przepuszczali ludzi ani pojazdów.
+
+    9 grudnia 1994 roku, dwa dni przed otwartą inwazją, premier Rosji Czernomyrdin rozporządzeniem nr 1360 nakazał MSW zamknąć granice Republiki Czeczeńskiej, a ministerstwu obrony - na pewien czas zakazać lotów nad nią(Citation: 651).
+    1 lutego 1995 roku okupanci zamknęli posterunkami kontrolnymi granicę Iczkerii z kontrolowaną przez Rosję Inguszetią(Citation: 27).
+
+    Od końca lutego 1995 roku oddziały MSW Rosji stawiały posterunki kontrolne na drogach między wsiami na zachodzie Iczkerii(Citation: 662).
+    Pod koniec marca 1996 roku posterunki kontrolne na tych drogach stały prawie co kilometr(Citation: 988).
+
+    Rosyjscy wojskowi na posterunkach kontrolnych wpuszczali do wsi i miast tylko tych, którzy byli tam zameldowani(Citation: 27)(Citation: 1351).
+    Na posterunkach rosyjscy żołnierze bezprawnie zatrzymywali czeczeńskich mężczyzn, którzy wychodzili z okrążonych wsi, i wywozili ich do obozów filtracyjnych w Groznym oraz w Mozdoku, Piatigorsku i Stawropolu - kontrolowanych przez Rosję miastach na północny zachód od Iczkerii (więcej: „System obozów filtracyjnych”)(Citation: 27).
+
+    W lutym 1995 roku rosyjscy wojskowi z posterunków kontrolnych koło Samaszek, wsi na zachodzie Iczkerii, o zmierzchu strzelali do wszystkich samochodów, także do karetek pogotowia(Citation: 988).
+    W drugiej połowie lutego żołnierze na posterunku kontrolnym nr 13 koło wsi przestali przepuszczać do niej ciężarówki(Citation: 662).
+    Od 13 marca 1995 roku rosyjscy wojskowi zamknęli wszystkie drogi do Samaszek i przez 25 dni, do szturmu 7 kwietnia, trzymali wieś w blokadzie(Citation: 662).
+    7 kwietnia, w dniu szturmu na Samaszki, okupanci zatrzymali na posterunku kontrolnym MSW 12 samochodów z Czeczenami, którzy wyjeżdżali ze wsi, i przed początkiem ostrzału wypuścili około stu osób.
+    Część mężczyzn spośród nich rosyjscy wojskowi wywieźli śmigłowcem do obozu filtracyjnego w Mozdoku, a ci, którzy nie zdążyli wyjechać, zostali we wsi pod ostrzałem(Citation: 662).
+    8 kwietnia przy rosyjskim posterunku kontrolnym na skrzyżowaniu dróg z Samaszek i Sernowodska, wsi na zachodzie Iczkerii przy granicy z Inguszetią, zebrało się 800-1000 osób.
+    Na rozkaz dowódcy wojsk okupacyjnych Kulikowa dowódcy posterunku nie wpuścili do Samaszek obserwatorów ani Czeczenów z tej wsi.
+    11 kwietnia rosyjska ochrona posterunku kontrolnego nr 13 nie wpuściła do Samaszek czeczeńskich kobiet, które szły tam w marszu antywojennym(Citation: 1136).
+
+    30 września 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) i rosyjskie milicyjne oddziały specjalne okrążyły Sernowodsk.
+    Okupanci zażądali od Czeczenów ze wsi, by rozbroili bojowników Sił Zbrojnych Iczkerii i otworzyli drogę rosyjskiemu sprzętowi wojskowemu (więcej: „Kary zbiorowe”)(Citation: 27).
+    Według danych „Memoriału” we wsi było ponad 10 000 osób, według danych ONZ - 20 000, a jeszcze ponad 3000 uchodźców mieszkało w budynkach uzdrowiska na obrzeżach(Citation: 27)(Citation: 658).
+    26 października wojska rosyjskie zamknęły ostatnią drogę do Sernowodska i przestały przepuszczać do wsi jakiekolwiek samochody, także te z jedzeniem (więcej: „Blokada medyczna i humanitarna”)(Citation: 27).
+    Patricia Krokol, przedstawicielka brytyjskiej chrześcijańskiej wspólnoty przeciwników wojny, tego dnia przejechała do wsi przez pole i 20 kwietnia 1996 roku w Moskwie opowiedziała trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „O 11 rano dostaliśmy się do Sernowodska, a po 40 minutach i tę drogę zamknęli, stawiając 14 czołgów”(Citation: 988).
+    W listopadzie rosyjscy wojskowi zaczęli wpuszczać do wsi cztery razy dziennie autobus z ludźmi i karetkę pogotowia(Citation: 27)(Citation: 1402)(Citation: 659).
+
+    Wojska rosyjskie trzymały Sernowodsk w okrążeniu ponad pięć miesięcy, do szturmu 3 marca 1996 roku.
+    4 marca okupanci otworzyli wyjście ze wsi, ale rosyjscy żołnierze i funkcjonariusze MSW na posterunkach nie pozwalali ludziom wyjeżdżać własnymi samochodami.
+    Tego dnia z Sernowodska wyszło około 10 000 osób.
+    5 marca okupanci znów zamknęli wjazd i wyjazd, we wsi zostało około 7000 czeczeńskich cywilów (więcej: „Fałszywy korytarz”).
+    Ostrzałami wojska rosyjskie zabiły i raniły setki z nich (więcej: „Ataki bez rozróżnienia”).
+    9 marca, po zagarnięciu Sernowodska, rosyjscy wojskowi otworzyli wjazd do wsi i wyjazd z niej i dopiero wtedy Czeczeni wywieźli rannych(Citation: 27)(Citation: 1402)(Citation: 659).
+
+    10-11 grudnia 1995 roku armia rosyjska okrążyła Gudermes, drugie co do wielkości miasto Iczkerii, na wschód od Groznego, i nikogo z niego nie wypuszczała.
+    14 grudnia Siły Zbrojne Iczkerii wyzwoliły miasto, a 19-20 grudnia wojska rosyjskie je zagarnęły (więcej: „Ataki bez rozróżnienia”)(Citation: 656).
+    Od 11 do 20 grudnia 1995 roku, przed „wyborami”, które Rosja wyznaczyła w Iczkerii, dowódca wojsk okupacyjnych Szkirko zakazał wjazdu do Groznego samochodom bez przepustek (więcej: „Pozorowanie woli narodu”)(Citation: 27).
+
+    14 marca 1996 roku oddziały wojsk wewnętrznych MSW Rosji i rosyjskiej 58.
+    Armii okrążyły Samaszki i nikogo nie przepuszczały przez posterunek kontrolny na południowej drodze do wsi Nowy Szaroj(Citation: 988).
+    19 marca okupanci wypuścili Czeczenów z okrążenia(Citation: 27).
+    Na początku kwietnia 1996 roku rosyjscy lotnicy w dzień co 15-20 minut bombardowali jedyną drogę z Szali, miasta na południowy wschód od Groznego, do Wedeno, ośrodka rejonu w górach na południowym wschodzie Iczkerii (więcej: „Ataki bez rozróżnienia”).
+    Czeczeni z Wedeno i sąsiedniej wsi Dyszne-Wedeno odchodzili tą drogą na równinę nocą(Citation: 27)(Citation: 988).
+    Wiosną 1996 roku rosyjscy wojskowi na posterunku kontrolnym koło Szałaży, wsi na południowy zachód od Groznego, nie przepuszczali Madiny Magomadowej z Groznego do rodziców, bo była zameldowana w mieście(Citation: 988).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że wojska rosyjskie przez całą wojnę raz po raz okrążały wsie i miasta Iczkerii, ograniczały albo całkowicie zamykały wejście do nich i wyjście z nich, a żołnierze na posterunkach kontrolnych często wstrzymywali ruch na drogach(Citation: 27).
+
+    10 czerwca 1996 roku Rosja i Iczkeria podpisały protokół do porozumienia z 27 maja o zawieszeniu broni.
+    Delegacja rosyjska zobowiązała się do 7 lipca zlikwidować posterunki kontrolne na wyjazdach ze wsi i miast(Citation: 1124).
+    7 lipca dowództwo wojsk okupacyjnych odmówiło zlikwidowania wszystkich posterunków, powołując się na to, że sytuacja się nie unormowała (więcej: „Fałszywy rozejm”)(Citation: 27).
+    8 września 1996 roku rosyjskie oddziały zaczęły opuszczać swoje posterunki kontrolne i Iczkerię(Citation: 1127)(Citation: 1163).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти брали села Ічкерії в кільце блокпостів і не пропускали людей і транспорт.

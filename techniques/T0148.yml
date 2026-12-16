@@ -4,23 +4,20 @@ created: 2026-06-13
 modified: 2026-06-13
 version: '1.0'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-name:
-  en: Predatory Raids
-  uk: Розбійницькі набіги
-  ru: Разбойные набеги
+  TA0004: Defense Impairment
+  TA0006: Extraction of Benefits
+name: Predatory Raids
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou organizovat ozbrojené útoky na sídla původního národa, aby loupili, zabírali cennosti, odháněli dobytek a brali civilisty do zajetí.
+    Taková praxe vyčerpává demografický a hospodářský potenciál kolonizované společnosti, připravuje lidi o zdroje k přežití a vytváří kolem objektů metropole pásmo trvalého fyzického ohrožení.
   en: |-
     Aggressors may organize armed attacks on the settlements of an Indigenous people for the purpose of looting, seizing material valuables, driving off livestock, and taking civilians captive.
     This practice depletes the demographic and economic potential of the colonized society, deprives people of the resources needed for survival, and creates a zone of constant physical threat around the metropole's installations.
+  pl: |-
+    Agresorzy mogą organizować zbrojne napady na miejscowości rdzennego narodu, by grabić, zabierać dobra materialne, uprowadzać bydło i brać cywilów do niewoli.
+    Taka praktyka wyczerpuje demograficzny i gospodarczy potencjał kolonizowanego społeczeństwa, pozbawia ludzi zasobów potrzebnych do przetrwania i tworzy strefę stałego fizycznego zagrożenia wokół obiektów metropolii.
   uk: |-
     Агресори можуть організовувати збройні напади на населені пункти корінного народу з метою грабежу, вилучення матеріальних цінностей, викрадення худоби та захоплення мирних жителів у полон.
     Подібна практика виснажує демографічний та економічний потенціал колонізованого суспільства, позбавляє людей ресурсів для виживання та створює зону постійної фізичної загрози навколо об'єктів метрополії.

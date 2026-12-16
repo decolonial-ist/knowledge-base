@@ -1,34 +1,28 @@
 type: procedure
 id: C0067.T0010
 campaign:
-  C0067:
-    en: All-Russian Census and the Erasure of Identity (1897)
-    uk: Всеросійський перепис і стирання ідентичності (1897)
-    ru: Всероссийская перепись и стирание идентичности (1897)
+  C0067: All-Russian Census and the Erasure of Identity (1897)
 created: 2026-04-25
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0010:
-    en: Denial of a Distinct Identity
-    uk: Невизнання самостійної ідентичності
-    ru: Непризнание самостоятельной идентичности
-people: ukrainians
+  T0010: Denial of a Distinct Identity
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors:
-- en: Palii Svitodar
-  uk: Палій Світодар
-  ru: Палий Светодар
+- Palii Svitodar
 description:
+  cs: |-
+    Odepření statusu samostatného národa Ukrajincům na úrovni oficiální doktríny.
+    Lingvista Sergej Bulič v hesle „Maloruské nářečí“ Encyklopedického slovníku Brockhause a Jefrona (1896) formuloval: „Vztah M[aloruského] nářečí k ruskému jazyku lze přirovnat ke vztahu mezi slovenským nářečím a českým jazykem… nikoli však ke vztahu mezi jazyky polským, českým, srbským apod. na jedné straně a ruským na straně druhé“(Citation: 157) - podle této klasifikace byla ukrajinština nářečím uvnitř ruského jazyka.
+    Tuto doktrínu Ústřední statistický výbor, který prováděl sčítání lidu roku 1897, uplatnil na celé impérium: v tabulkách souhrnného svazku byl „maloruský“ veden jako podkolonka jednotného „ruského jazyka“ a jeho mluvčí se započítávali do celkového součtu „Rusů“(Citation: 491).
+    Tak mezi „Rusy“ zapsali 22 380 551 lidí - mluvčích druhého jazyka impéria po velkoruském (55 667 469)(Citation: 491).
+    Téměř každý čtvrtý z nich - 5 374 863 lidí - žil mimo devět ukrajinských gubernií: ve Voroněžské gubernii uvedlo ukrajinštinu jako mateřský jazyk 915 883 lidí, v Oblasti Vojska donského (dnes převážně Rostovská oblast Ruska) - 719 655, v Kurské gubernii - 527 778, v Besarabské (dnes Moldavsko a jih Oděské oblasti) - 379 698, v Grodenské (dnes západ Běloruska) - 362 526, ve Stavropolské - 319 817, v Lublinské a Siedlecké (Chelmsko a Podlesí, dnes východ Polska) - 304 261, na Sibiři - 223 274, z toho 54 422 - v Amurské a Přímořské oblasti, v Akmolinské oblasti (dnes sever Kazachstánu) - 51 103(Citation: 491).
+    V Kubáňské oblasti (dnes převážně Krasnodarský kraj Ruska) byla ukrajinština nejrozšířenějším mateřským jazykem: „maloruský“ (ukrajinský) mateřský jazyk uvedlo 908 818 lidí oproti 816 734 s „velkoruským“ (ruským) při počtu obyvatel oblasti 1 918 881(Citation: 491).
+    Metodika sčítání podhodnocovala počet Ukrajinců, uvádí kolektivní monografie Ústavu dějin Ukrajiny Národní akademie věd: „Sčítání roku 1897 nezaznamenávalo národnost, ale mateřský jazyk respondentů, a protože mnozí Ukrajinci za něj označovali ruštinu, bylo etnických Ukrajinců ve skutečnosti více, než uvádí sčítání“(Citation: 197).
   en: |-
     The denial to Ukrainians of the status of a separate people at the level of official doctrine.
     The linguist Sergei Bulich, in the article "Little Russian dialect" of the Brockhaus and Efron Encyclopedic Dictionary (1896), formulated: "The relation of the L[ittle] Russian dialect to the Russian language may be likened to the relation between the Slovak dialect and the Czech language… but not to the relation between the Polish, Czech, Serbian and similar languages, on the one hand, and Russian, on the other"(Citation: 157) - by this classification Ukrainian was a dialect within the Russian language.
@@ -37,6 +31,14 @@ description:
     Nearly one in four of them - 5,374,863 people - lived outside the nine Ukrainian governorates: in Voronezh governorate 915,883 people named Ukrainian as their native language, in the Don Host region (now mostly Rostov oblast of Russia) - 719,655, in Kursk governorate - 527,778, in Bessarabia (now Moldova and the south of Odesa oblast) - 379,698, in Grodno governorate (now western Belarus) - 362,526, in Stavropol governorate - 319,817, in Lublin and Siedlce governorates (the Kholm region and Podlachia, now eastern Poland) - 304,261, in Siberia - 223,274, of them 54,422 in the Amur and Primorye regions, in Akmolinsk region (now northern Kazakhstan) - 51,103(Citation: 491).
     In the Kuban region (now mostly Krasnodar krai of Russia) Ukrainian was the most widespread native language: 908,818 people declared "Little Russian" (Ukrainian) as their native language against 816,734 with "Great Russian" (Russian), out of a regional population of 1,918,881(Citation: 491).
     The census methodology also undercounted Ukrainians, notes the collective monograph of the Institute of History of Ukraine of the National Academy of Sciences: "The census of 1897 recorded not nationality but the respondents' native tongue, and since many Ukrainians named Russian as such, there were in fact more ethnic Ukrainians than indicated in the census"(Citation: 197).
+  pl: |-
+    Odmowa Ukraińcom statusu odrębnego narodu na poziomie oficjalnej doktryny.
+    Językoznawca Siergiej Bulicz w haśle „Narzecze małoruskie” Słownika encyklopedycznego Brockhausa i Efrona (1896) formułował: „Stosunek M[ałoruskiego] narzecza do języka rosyjskiego można przyrównać do stosunku między narzeczem słowackim a językiem czeskim… ale nie do stosunku między językami polskim, czeskim, serbskim itp. z jednej strony a rosyjskim z drugiej”(Citation: 157) - według tej klasyfikacji ukraiński był narzeczem wewnątrz języka rosyjskiego.
+    Tę doktrynę Centralny Komitet Statystyczny, który przeprowadzał spis 1897 roku, zastosował do całego imperium: w tabelach tomu zbiorczego „małoruski” figurował jako podrubryka jednego „języka rosyjskiego”, a jego użytkownicy wchodzili do ogólnej sumy „Rosjan”(Citation: 491).
+    Tak do „Rosjan” zapisano 22 380 551 osób - użytkowników drugiego języka imperium po wielkoruskim (55 667 469)(Citation: 491).
+    Prawie co czwarty z nich - 5 374 863 osoby - mieszkał poza dziewięcioma ukraińskimi guberniami: w guberni woroneskiej ukraiński nazwały językiem ojczystym 915 883 osoby, w Obwodzie Wojska Dońskiego (dziś głównie obwód rostowski Rosji) - 719 655, w guberni kurskiej - 527 778, w besarabskiej (dziś Mołdawia i południe obwodu odeskiego) - 379 698, w grodzieńskiej (dziś zachód Białorusi) - 362 526, w stawropolskiej - 319 817, w lubelskiej i siedleckiej (Chełmszczyzna i Podlasie, dziś wschód Polski) - 304 261, na Syberii - 223 274, z czego 54 422 - w obwodach amurskim i nadmorskim, w obwodzie akmolińskim (dziś północ Kazachstanu) - 51 103(Citation: 491).
+    W obwodzie kubańskim (dziś głównie Kraj Krasnodarski Rosji) ukraiński był najbardziej rozpowszechnionym językiem ojczystym: „małoruski” (ukraiński) język ojczysty podało 908 818 osób wobec 816 734 z „wielkoruskim” (rosyjskim) przy ludności obwodu 1 918 881(Citation: 491).
+    Metodyka spisu zaniżała liczbę Ukraińców, zauważa zbiorowa monografia Instytutu Historii Ukrainy Narodowej Akademii Nauk: „Spis 1897 r. odnotowywał nie narodowość, lecz język ojczysty respondentów, a ponieważ wielu Ukraińców podawało jako taki rosyjski, etnicznych Ukraińców było faktycznie więcej, niż wskazano w spisie”(Citation: 197).
   uk: |-
     Відмова українцям у статусі окремого народу на рівні офіційної доктрини.
     Лінгвіст Сергій Булич у статті «Малоруське наріччя» Енциклопедичного словника Брокгауза і Ефрона (1896) формулював: «Відношення м[ало]руського наріччя до російської мови може бути прирівняне до відношення між словацьким наріччям і чеською мовою… але не до відношення між мовами польською, чеською, сербською тощо, з одного боку, і російською, з другого»(Citation: 157) - за цією класифікацією українська була наріччям усередині російської мови.

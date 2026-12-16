@@ -1,7 +1,8 @@
 # После merge в main: 1) проставить modified / version изменённым файлам,
-#    обновить названия кампании и техники в файлах процедур (scripts/procedure_names.py) и порядок языков
-#    en, uk, ru (scripts/lang_order.py),
-# 2) собрать три бандла STIX и слои Навигатора и положить их в релиз `stix` (постоянные адреса
+#    оставить в файлах сущностей английские имена, остальные языки имён перенести в translations.json
+#    (scripts/procedure_names.py --names), обновить английские названия под номерами в ссылках и запись народа (scripts/procedure_names.py) и порядок языков
+#    cs, en, pl, uk, ru (scripts/lang_order.py),
+# 2) собрать пять бандлов STIX и слои Навигатора и положить их в релиз `stix` (постоянные адреса
 # releases/download/stix/<файл>), откуда их скачивает сборка сайта decolonial.ist. Туда же кладётся
 # scripts/hostile_domains.py - правила, какие адреса в сносках кликабельны: сайт и архив берут их из релиза.
 # Коммитит в main от имени github-actions; свой же коммит повторно не штампует (меняются только мета-поля).
@@ -33,12 +34,14 @@ jobs:
         run: |
           # первый коммит истории сравнивать не с чем - штамп пропускается
           if git rev-parse -q --verify HEAD~1 >/dev/null; then
-            CHANGED=$(git diff --name-only HEAD~1 HEAD -- tactics techniques actors tools campaigns | grep '\.yml$' || true)
+            CHANGED=$(git diff --name-only HEAD~1 HEAD -- tactics techniques actors tools campaigns translations.json | grep -E '\.yml$|^translations\.json$' || true)
             if [ -n "$CHANGED" ]; then python scripts/stamp_meta.py $CHANGED; fi
           fi
-      - name: names of campaign, technique, actors and tools in procedures
+      - name: entity names, English in the file, other languages in translations.json
+        run: python scripts/procedure_names.py --names
+      - name: English names next to identifiers in references, people name
         run: python scripts/procedure_names.py
-      - name: language order en, uk, ru in entity files
+      - name: language order cs, en, pl, uk, ru in entity files and translations.json
         run: python scripts/lang_order.py
       - name: materials index from the archive registry
         run: python scripts/materials_index.py
@@ -46,7 +49,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A tactics techniques actors tools campaigns unpublished MATERIALS.md
+          git add -A tactics techniques actors tools campaigns unpublished translations.json MATERIALS.md
           git diff --cached --quiet || git commit -m "meta: modified/version для изменённых файлов"
           git push
 
@@ -65,11 +68,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r scripts/requirements.txt
-      - name: export STIX bundles (en, uk, ru)
-        run: python scripts/export_stix.py
+      - name: export STIX bundles (cs, en, pl, uk, ru)
+        # cs и pl необязательны в файлах базы (kbformat.DRAFT_LANGS): их бандлы собирает ключ --langs,
+        # у текста без перевода в них стоит русский
+        run: python scripts/export_stix.py --langs cs,pl
       - name: navigator layers
         run: |
+          python scripts/generate_layer.py dist/russia-colonialism-cs.json dist/colonial_full_layer-cs.json "DECOLONIAL.IST: všechny techniky"
           python scripts/generate_layer.py dist/russia-colonialism-en.json dist/colonial_full_layer-en.json "DECOLONIAL.IST: all techniques"
+          python scripts/generate_layer.py dist/russia-colonialism-pl.json dist/colonial_full_layer-pl.json "DECOLONIAL.IST: wszystkie techniki"
           python scripts/generate_layer.py dist/russia-colonialism-uk.json dist/colonial_full_layer-uk.json "DECOLONIAL.IST: усі техніки"
           python scripts/generate_layer.py dist/russia-colonialism.json    dist/colonial_full_layer.json    "DECOLONIAL.IST: все техники"
           python scripts/redirects.py --export dist/redirects.json
@@ -77,7 +84,8 @@ jobs:
         run: |
           python - <<'EOF'
           import json, stix2
-          for f in ("dist/russia-colonialism-en.json", "dist/russia-colonialism-uk.json", "dist/russia-colonialism.json"):
+          for f in ("dist/russia-colonialism-cs.json", "dist/russia-colonialism-en.json", "dist/russia-colonialism-pl.json",
+                    "dist/russia-colonialism-uk.json", "dist/russia-colonialism.json"):
               n = len(json.load(open(f, encoding="utf-8"))["objects"])
               stix2.MemoryStore().load_from_file(f)
               print(f, "объектов:", n)
@@ -98,6 +106,6 @@ jobs:
         run: |
           git tag -f stix && git push -f origin stix
           gh release view stix >/dev/null 2>&1 || gh release create stix --title "STIX bundles (latest main)" \
-            --notes "Бандлы STIX 2.1 базы знаний DECOLONIAL.IST (en, uk, ru), слои ATT&CK Navigator, реестр переносов адресов redirects.json и правила кликабельности адресов hostile_domains.py. Пересобираются при каждом merge в main; адреса файлов постоянные."
-          gh release edit stix --target main --notes "Бандлы STIX 2.1 базы знаний DECOLONIAL.IST (en, uk, ru), слои ATT&CK Navigator, реестр переносов адресов redirects.json и правила кликабельности адресов hostile_domains.py. Пересобираются при каждом merge в main; адреса файлов постоянные. Коммит: ${GITHUB_SHA}" >/dev/null
+            --notes "Бандлы STIX 2.1 базы знаний DECOLONIAL.IST (cs, en, pl, uk, ru), слои ATT&CK Navigator, реестр переносов адресов redirects.json и правила кликабельности адресов hostile_domains.py. Пересобираются при каждом merge в main; адреса файлов постоянные."
+          gh release edit stix --target main --notes "Бандлы STIX 2.1 базы знаний DECOLONIAL.IST (cs, en, pl, uk, ru), слои ATT&CK Navigator, реестр переносов адресов redirects.json и правила кликабельности адресов hostile_domains.py. Пересобираются при каждом merge в main; адреса файлов постоянные. Коммит: ${GITHUB_SHA}" >/dev/null
           gh release upload stix dist/*.json scripts/hostile_domains.py --clobber

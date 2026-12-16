@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Neutralization of the Opposition
-  uk: Нейтралізація опозиції
-  ru: Нейтрализация оппозиции
+  TA0004: Defense Impairment
+name: Neutralization of the Opposition
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou systematicky fyzicky nebo politicky odstraňovat vůdce, inteligenci a představitele místních elit, kteří vystupují proti kolonizaci.
+    Masovým zatýkáním, mimosoudními popravami, posíláním do vyhnanství a vykonstruovanými trestními případy kolonizátor likviduje politické vedení původního národa a ochromuje jeho schopnost koordinace, organizovaného boje a systematického odporu.
   en: |-
     Aggressors may carry out the systematic physical or political elimination of leaders, intelligentsia, and members of local elites who oppose colonization.
     Through mass arrests, extrajudicial executions, exile, and fabricated criminal cases, the colonizer liquidates the political leadership of an Indigenous people, paralyzing its capacity for coordination, organized struggle, and systemic resistance.
+  pl: |-
+    Agresorzy mogą prowadzić systemową fizyczną lub polityczną eliminację przywódców, inteligencji i przedstawicieli miejscowych elit, którzy sprzeciwiają się kolonizacji.
+    Przez masowe aresztowania, egzekucje pozasądowe, zsyłki i fabrykowanie spraw karnych kolonizator likwiduje polityczne przywództwo rdzennego narodu, paraliżując jego zdolność do koordynacji, zorganizowanej walki i systemowego oporu.
   uk: |-
     Агресори можуть здійснювати системне фізичне чи політичне усунення лідерів, інтелігенції та представників місцевих еліт, які виступають проти колонізації.
     Через масові арешти, позасудові страти, заслання та фабрикацію кримінальних справ колонізатор ліквідує політичне керівництво корінного народу, паралізуючи його здатність до координації, організованої боротьби та системного опору.

@@ -1,31 +1,25 @@
 type: procedure
 id: C1182.T0117.001
 campaign:
-  C1182:
-    en: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
-    uk: '«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)'
-    ru: '«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)'
+  C1182: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
 created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 technique:
-  T0117.001:
-    en: Migratory Replacement
-    uk: Міграційне заміщення
-    ru: Миграционное замещение
-people: nokhchi
+  T0117.001: Migratory Replacement
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    V letech 1965-1989 kolonizátor přivážel do továren v Grozném dělníky z Ruska a dával jim bydlení, zatímco Čečence vytlačoval z republiky za výdělkem a k trvalému pobytu do jiných oblastí.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „za 30 let, která uplynula od návratu Čečenců a Ingušů do Vlasti, bylo jen 16 % pracovníků ropných rafinerií a petrochemických podniků Čečensko-Ingušska Čečenci nebo Inguši“, v radiotechnickém průmyslu - 14 %, ve výrobě přístrojů - 6 %, a chybějící dělníci a inženýři „byli přiváženi z ruských regionů organizovaným náborem. Někteří odborníci přitom dostávali klíče od bytů přímo na nádraží“(Citation: 125).
+    Historici píší: „Každý rok více než 100 tisíc lidí sdružených do stavebních brigád vyjíždělo za hranice Čečensko-Ingušska na stavební práce“(Citation: 125); historici D. B. Abdurachmanov a J. Z. Achmadov píší, že pěti- až šestičlenné rodině při platu pracovníka sovchozu 60-80 rublů zbývala „buď ‚šabaška‘ – těžká 14 – 16hodinová práce na stavbách ve venkovských okresech země, nebo odjezd k trvalému pobytu do Kalmycka, Rostovské, Astrachaňské, Volgogradské oblasti na živočišné farmy“(Citation: 631).
+    Od druhé poloviny 80. let okupační správa regionu podle dohod s Kalininskou, Novgorodskou a Omskou oblastí posílala vesničany natrvalo do nečernozemní zóny(Citation: 125).
+    Sčítání lidu v roce 1989 napočítalo v SSSR 956 879 Čečenců, z toho v Čečensko-Ingušsku - 734 501: skoro každý čtvrtý žil mimo republiku(Citation: 636); historici píší: „hlavní příčinou migrace byla nezaměstnanost“(Citation: 125).
   en: |-
     In 1965-1989 the coloniser brought workers from Russia to the factories of Grozny and gave them housing, while pushing the Chechens out of the republic to seek work and permanent residence in other regions.
     Historians Ya.
@@ -35,6 +29,12 @@ description:
     Z. Akhmadov write that a family of five or six, on a state-farm worker's wage of 60-80 roubles, was left with "either 'shabashka' - hard 14-16-hour labour on construction sites in rural districts of the country, or departure for permanent residence in Kalmykia, the Rostov, Astrakhan and Volgograd regions to work on livestock farms"(Citation: 631).
     From the second half of the 1980s the region's occupation administration, under agreements with the Kalinin, Novgorod and Omsk regions, sent villagers to settle in the Non-Black-Earth zone(Citation: 125).
     The census of 1989 counted 956,879 Chechens in the USSR, of whom 734,501 lived in Chechen-Ingushetia: almost every fourth lived outside the republic(Citation: 636); the historians write: "the main cause of migration was unemployment"(Citation: 125).
+  pl: |-
+    W latach 1965-1989 kolonizator zwoził do fabryk Groznego robotników z Rosji i dawał im mieszkania, a Czeczenów wypychał z republiki na zarobek i na stałe zamieszkanie do innych obwodów.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „przez 30 lat, które minęły od powrotu Czeczenów i Inguszów do Ojczyzny, tylko 16% pracowników zakładów rafineryjnych i petrochemicznych Czeczeno-Inguszetii było Czeczenami lub Inguszami”, w przemyśle radiotechnicznym - 14 %, w produkcji przyrządów - 6 %, a brakujących robotników i inżynierów „zwożono z rosyjskich regionów w drodze zorganizowanego naboru. Przy czym niektórzy specjaliści dostawali klucze do mieszkań prosto na dworcu”(Citation: 125).
+    Historycy piszą: „Co roku ponad 100 tysięcy ludzi, zorganizowanych w brygady budowlane, wyjeżdżało poza Czeczeno-Inguszetię do prac budowlanych”(Citation: 125); historycy D. B. Abdurachmanow i J. Z. Achmadow piszą, że rodzinie złożonej z pięciu-sześciu osób przy pensji pracownika sowchozu wynoszącej 60-80 rubli pozostawała „albo «szabaszka» – ciężka 14 – 16-godzinna praca na budowach w wiejskich rejonach kraju, albo wyjazd na stałe do Kałmucji, obwodów rostowskiego, astrachańskiego, wołgogradzkiego na fermy hodowlane”(Citation: 631).
+    Od drugiej połowy lat 80. okupacyjna administracja regionu na mocy umów z obwodami kalinińskim, nowogrodzkim i omskim wysyłała mieszkańców wsi na osiedlenie do Nieczarnoziemia(Citation: 125).
+    Spis z 1989 roku wykazał w ZSRR 956 879 Czeczenów, z czego w Czeczeno-Inguszetii - 734 501: prawie co czwarty mieszkał poza republiką(Citation: 636); historycy piszą: „główną przyczyną migracji było bezrobocie”(Citation: 125).
   uk: |-
     У 1965-1989 роках колонізатор завозив на заводи Грозного робітників із Росії і давав їм житло, а чеченців виштовхував із республіки на заробітки та на постійне проживання в інші області.
     Історики Я. З. Ахмадов та Е. Х. Хасмагомадов пишуть: «за 30 років, що минули після повернення чеченців та інгушів на Батьківщину, лише 16% працівників нафтопереробних і нафтохімічних підприємств Чечено-Інгушетії були чеченцями чи інгушами», у радіотехнічній промисловості - 14 %, у приладобудуванні - 6 %, а робітників та інженерів, яких бракувало, «завозили з російських регіонів шляхом організованого набору. Причому окремі спеціалісти отримували ключі від квартир просто на вокзалі»(Citation: 125).

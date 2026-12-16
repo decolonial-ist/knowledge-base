@@ -3,18 +3,21 @@ id: C0068
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1905-01-01
 last_seen: 1907-12-31
 contributors: []
-name:
-  en: Black Hundred Terror and Pogroms (1905–1907)
-  uk: Чорносотенний терор і погроми (1905–1907)
-  ru: Черносотенный террор и погромы (1905–1907)
+name: Black Hundred Terror and Pogroms (1905–1907)
 description:
+  cs: |-
+    Imperiální moc financuje a kryje radikální ruské nacionalistické organizace k potlačení revoluce a k teroru.
+    „Svaz ruského lidu“ – „černosotněnská organizace… Organizace dostávala finanční podporu od státu a protežoval ji ruský císař Mikuláš II.… Došlo k masovým židovským pogromům vyprovokovaným ‚Svazem‘, zejména v Ukrajině, v ‚pásmu osídlení‘“(Citation: 196); ze 400 tisíc jejích členů připadala téměř polovina na ukrajinská města(Citation: 196).
   en: |-
     The imperial authorities sponsor and cover for radical Russian nationalist organizations for the suppression of the revolution and for terror.
     The "Union of the Russian People" was "a Black-Hundred organization… The organization received financial support from the state and was patronized by Russian emperor Nicholas II… Mass Jewish pogroms provoked by the 'Union' took place, particularly in Ukraine, in the 'Pale of Settlement'"(Citation: 196); of its 400 thousand members, nearly half were in Ukrainian cities(Citation: 196).
+  pl: |-
+    Władza imperialna sponsoruje i kryje radykalne rosyjskie organizacje nacjonalistyczne do tłumienia rewolucji i do terroru.
+    „Związek Narodu Rosyjskiego” - „organizacja czarnosecinna… Organizacja dostawała wsparcie finansowe od państwa, protegował ją rosyjski cesarz Mikołaj II… Doszło do sprowokowanych przez «Związek» masowych pogromów Żydów, w szczególności w Ukrainie, w «strefie osiedlenia»”(Citation: 196); z 400 tysięcy jej członków prawie połowa przypadała na miasta ukraińskie(Citation: 196).
   uk: |-
     Імперська влада спонсорує та покриває радикальні російські націоналістичні організації для придушення революції та терору.
     «Союз російського народу» – «чорносотенна орг-ція… Орг-ція одержувала фінансову підтримку від д-ви, їй протегував рос. імп. Микола II… Відбулися спровоковані «Союзом» масові погроми єврейські, зокрема в Україні, у «смузі осілості»»(Citation: 196); із 400 тисяч її членів майже половина припадала на українські міста(Citation: 196).

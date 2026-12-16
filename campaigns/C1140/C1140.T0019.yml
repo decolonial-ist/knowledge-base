@@ -1,37 +1,37 @@
 type: procedure
 id: C1140.T0019
 campaign:
-  C1140:
-    en: 'Bulgakov''s Punitive Expedition: Devastation of Chechen Villages and Coercion into Allegiance (1807)'
-    uk: 'Каральний похід Булгакова: розорення чеченських селищ і примус до підданства (1807)'
-    ru: 'Карательный поход Булгакова: разорение чеченских селений и принуждение к подданству (1807)'
+  C1140: 'Bulgakov''s Punitive Expedition: Devastation of Chechen Villages and Coercion into Allegiance (1807)'
 created: 2026-06-26
 modified: 2026-06-26
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium posílalo vojska na území Nochčiů, aby silou proniklo do nitra Velkého Čečenska a zlomilo odpor jeho společenství.
+    Historik D. A. Chožajev popisuje vojska generála Bulgakova jako ty, kdo „přišli s ohněm a mečem na čečenskou zem“, a chankalskou bitvu z roku 1807 - jako krvavou(Citation: 95).
+    V únoru 1807 se tři oddíly pod společným velením velitele Kavkazské linie generála Bulgakova přepravily za Těrek; 13. února vojska útokem prorazila Chankalskou soutěsku, kterou obyvatelé opevnili zátarasy, příkopy a záseky.
+    Velitel Kavkazské linie generál Bulgakov hlásil, že vstoupil „k exemplárnímu potrestání“ společenství Nochčiů, že obyvatelé, kteří se shromáždili v počtu asi 10 000, byli „odhodláni raději zahynout než pustit ruské vojsko soutěskou“; při útoku na soutěsku bylo podle jeho hlášení z bránících se Čečenců „kolem 1 000 zabitých na místě“(Citation: 99).
+    Imperiální historik Potto přiznává, že po Bulgakovově útoku na Chankalskou soutěsku se pokusy Rusů proniknout do nitra Čečenska „už víckrát neopakovaly“(Citation: 75).
   en: |-
     The Russian Empire sent troops into the lands of the Nokhchi in order to force its way deep into Greater Chechnya and break the resistance of its communities.
     The historian D. A. Khozhaev describes General Bulgakov's troops as having “come with fire and sword to the Chechen land,” and the Khankala battle of 1807 as bloody(Citation: 95).
     In February 1807, three detachments under the overall command of the commander of the Caucasus Line, General Bulgakov, crossed the Terek; on February 13, the troops broke through the Khankala Gorge by storm, which the inhabitants had fortified with barricades, ditches, and abatis.
     The commander of the Caucasus Line, General Bulgakov, reported that he had entered “for the exemplary punishment” of the Nokhchi communities, that the inhabitants, having gathered in number about 10,000, “resolved to perish rather than let the Russian troops pass through the gorge”; during the storming of the gorge, of the defending Chechens, according to his report, there were “about 1,000 killed on the spot”(Citation: 99).
     The imperial historian Potto admits that after Bulgakov's storming of the Khankala Gorge, Russian attempts to penetrate deep into Chechnya “were never renewed”(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie wprowadzało wojska na ziemie Nochczi, żeby siłą wedrzeć się w głąb Wielkiej Czeczenii i złamać opór jej społeczności.
+    Historyk D. A. Chożajew opisuje wojska generała Bułgakowa jako „przybyłe z ogniem i mieczem na czeczeńską ziemię”, a bitwę chankalską 1807 roku - jako krwawą(Citation: 95).
+    W lutym 1807 roku trzy oddziały pod ogólną komendą dowódcy Linii Kaukaskiej generała Bułgakowa przeprawiły się za Terek; 13 lutego wojska szturmem przebiły się przez wąwóz Chankalski, który mieszkańcy umocnili zawałami, rowami i zasiekami.
+    Dowódca Linii Kaukaskiej generał Bułgakow donosił, że wkroczył „dla przykładnego ukarania” społeczności Nochczi, że mieszkańcy, zebrawszy się w liczbie około 10,000, „postanowili raczej zginąć, niż przepuścić przez wąwóz wojsko rosyjskie”; przy szturmie wąwozu spośród broniących się Czeczenów, według jego raportu, było „około 1,000 zabitych na miejscu”(Citation: 99).
+    Imperialny historyk Potto przyznaje, że po szturmie Bułgakowa na wąwóz Chankalski próby wdarcia się Rosjan w głąb Czeczenii „już więcej nie były ponawiane”(Citation: 75).
   uk: |-
     Російська імперія вводила війська на землі Нохчі, щоб силою проникнути вглиб Великої Чечні та зламати опір її громад.
     Історик Д. А. Хожаєв описує війська генерала Булгакова як таких, що «прийшли з вогнем і мечем на чеченську землю», а Ханкальську битву 1807 року — як кровопролитну(Citation: 95).

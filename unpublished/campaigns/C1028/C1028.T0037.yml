@@ -1,29 +1,17 @@
 type: procedure
 id: C1028.T0037
 campaign:
-  C1028:
-    en: Proxy war and political destabilization (1993–1994)
-    uk: Проксі-війна та політична дестабілізація (1993–1994)
-    ru: Прокси-война и политическая дестабилизация (1993–1994)
+  C1028: Proxy war and political destabilization (1993–1994)
 created: 2026-04-20
 modified: 2026-04-20
 version: '1.0'
 technique:
-  T0037:
-    en: Puppet Government
-    uk: Маріонетковий уряд
-    ru: Марионеточное правительство
-people: nokhchi
+  T0037: Puppet Government
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
   en: 'Creation of a Provisional Council beyond the control of the authorities, headed by Umar Avturkhanov, and of a puppet "Government of National Revival"(Citation: 26).'

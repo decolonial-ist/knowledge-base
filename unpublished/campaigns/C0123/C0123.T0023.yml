@@ -1,29 +1,17 @@
 type: procedure
 id: C0123.T0023
 campaign:
-  C0123:
-    en: The Filtration System (from 2022)
-    uk: Система фільтрації (з 2022)
-    ru: Система фильтрации (с 2022)
+  C0123: The Filtration System (from 2022)
 created: 2026-08-16
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0023:
-    en: Filtration Camp System
-    uk: Система фільтраційних таборів
-    ru: Система фильтрационных лагерей
-people: ukrainians
+  T0023: Filtration Camp System
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: ''

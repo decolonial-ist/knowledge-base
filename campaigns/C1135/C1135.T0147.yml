@@ -1,33 +1,23 @@
 type: procedure
 id: C1135.T0147
 campaign:
-  C1135:
-    en: Expansion of the Bribery System and Coercion of Highland Societies into Subjecthood (1741–1748)
-    uk: Розширення системи підкупу та примус гірських суспільств до підданства (1741–1748)
-    ru: Расширение системы подкупа и принуждение горных обществ к подданству (1741–1748)
+  C1135: Expansion of the Bribery System and Coercion of Highland Societies into Subjecthood (1741–1748)
 created: 2026-06-22
 modified: 2026-06-22
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: 'Okupační správa Ruského impéria vnucovala původnímu obyvatelstvu právní stvrzení podřízeného postavení, přičemž využívala jeho hospodářskou nouzi a přísahu stavěla jako tvrdé ultimátum: historik J. Z. Achmadov konstatuje, že v roce 1747 na žádosti horalů o přesídlení „byl dán oficiální souhlas císařského dvora (‚připustit a určit‘) s podmínkou, že horalé složí přísahu ruského poddanství“(Citation: 94), a k nepřítomným „byli vysláni důstojníci ‚k vykonání přísahy‘“(Citation: 94); podobně v roce 1748, když horská společenství žádala o poddanství, aby „se s kupeckým zbožím do města Kizljaru... dalo svobodně jezdit pod ochranou“(Citation: 94), správa „souhlasila s tímto návrhem s podmínkou, že se ‚Čebutlinci‘ povinně přesídlí z hor na dolní tok Sunži“(Citation: 94).'
   en: |-
     The occupation administration of the Russian Empire imposed on the Indigenous population the legal codification of subordinate status, exploiting their economic need and presenting the oath as a rigid ultimatum: historian Ya.
     Z. Akhmadov states that in 1747, in response to the highlanders' requests for resettlement, «official consent of the imperial court was given («to admit and assign») on the condition that the highlanders take an oath of Russian subjecthood»(Citation: 94), while to those absent «officers were sent «to administer the oath»»(Citation: 94); similarly in 1748, when the mountain communities petitioned for subjecthood so that «traveling with merchandise to the town of Kizlyar... under protection would be free»(Citation: 94), the administration «agreed to this proposal on the condition of the mandatory resettlement of the «Chebutlins» from the mountains to the lower reaches of the Sunzha»(Citation: 94).
+  pl: 'Administracja okupacyjna Imperium Rosyjskiego narzucała ludności rdzennej prawne utrwalenie podporządkowanego statusu, wykorzystując jej gospodarcze potrzeby i stawiając przysięgę jako twarde ultimatum: historyk J. Z. Achmadow stwierdza, że w 1747 roku na prośby górali o przesiedlenie „dwór cesarski dał oficjalną zgodę («dopuścić i wyznaczyć») pod warunkiem, że górale złożą przysięgę rosyjskiego poddaństwa”(Citation: 94), a do nieobecnych „wysłano oficerów «dla odebrania przysięgi»”(Citation: 94); podobnie w 1748 roku, gdy górskie społeczności prosiły o poddaństwo, aby „na handel do miasta Kizlar... można było swobodnie jeździć pod ochroną”(Citation: 94), administracja „zgodziła się na tę propozycję pod warunkiem bezwzględnego przesiedlenia «Czebutlińców» z gór w dolny bieg Sunży”(Citation: 94).'
   uk: 'Окупаційна адміністрація Російської імперії нав''язувала корінному населенню юридичне закріплення підлеглого статусу, використовуючи їхню економічну скруту та виставляючи присягу жорстким ультиматумом: історик Я. З. Ахмадов констатує, що 1747 року на прохання горців про переселення «було надано офіційну згоду імператорського двору («допустити і визначити») за умови складення горцями присяги російського підданства»(Citation: 94), а до відсутніх «було послано офіцерів «для учинення присяги»»(Citation: 94); аналогічно 1748 року, коли гірські громади просили про підданство, щоб «з купецтвом до міста Кізляр... їздити під захистом було вільно»(Citation: 94), адміністрація «погодилася з цією пропозицією за умови неодмінного переселення «чебутлінців» з гір у пониззя Сунжі»(Citation: 94).'
   ru: 'Оккупационная администрация Российской империи навязывала коренному населению юридическое закрепление подчиненного статуса, используя их экономическую нужду и выставляя присягу жестким ультиматумом: историк Я. З. Ахмадов констатирует, что в 1747 году на просьбы горцев о переселении «было дано официальное согласие императорского двора («допустить и определить») с условием принятия горцами присяги российского подданства»(Citation: 94), а к отсутствующим «были посланы офицеры «для учинения присяги»»(Citation: 94); аналогично в 1748 году, когда горные общества просили о подданстве, чтобы «с купечеством в город Кизляр... ездить под защищением было свободно»(Citation: 94), администрация «согласилась с этим предложением с условием непременного переселения «чебутлинцев» с гор в низовья Сунжи»(Citation: 94).'

@@ -3,15 +3,19 @@ id: C1166
 created: 2026-07-31
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1847-01-05
 last_seen: 1851-11-16
 contributors: []
-name:
-  en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-  uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-  ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+name: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 description:
+  cs: |-
+    V letech 1847-1851 impérium ničilo auly Malého Čečenska (rovinné a podhorské západní části Čečenska) a vytlačovalo jeho obyvatelstvo: prosekávalo v lesích průseky, stavělo pevnosti, bilo do aulů krátkými údery s vyvražďováním obyvatel.
+    Jméno této politice dal její účastník, imperiální důstojník Poltorackij, který o zimní výpravě let 1847-1848 zapsal: zřízením Sunženské linie „jsme Malé Čečensko velmi sevřeli“ a stavbou pevností „jsme definitivně vykonávali jeho rozsudek smrti“ - rozsudek nad Malým Čečenskem(Citation: 122).
+    6. března 1847 imperiální oddíl vyvraždil chutor naíba Duby (místodržícího imáma Šamila, vůdce odporu horalů proti ruskému dobývání) - Poltorackij zapsal: „staří i mladí, ženy, děti i kojenci utonuli ve vlastní krvi pod ostře nabroušenými bajonety, které nikoho neomilostnily, nikoho neušetřily“(Citation: 122); historik N. I. Pokrovskij dodává rámec: „ruské velení se nezříkalo ani jednotlivých krátkých úderů, které měly Čečence zastrašit... Došlo k regulérnímu masakru“(Citation: 129).
+    Výsledek shrnul generál Slepcov v hlášení ze 4. října 1850: „bohaté pozemky mezi Sunžou a Ruskou cestou připadly do neomezeného držení vlády, takže celá rovina Malého Čečenska je nyní zcela vyčištěna od nepřátelského obyvatelstva“(Citation: 107).
+    Imperiální historik Volkonskij o Slepcovovi zpětně zapsal: ten „vyhladil veškeré nepřátelské obyvatelstvo, které hnízdilo v soutěskách od Bumutu... po Rošňu“(Citation: 119).
+    Na místě vypálených aulů impérium zakládalo kozácké stanice - sedm stanic v letech 1847 a 1851(Citation: 125).
   en: |-
     In 1847-1851 the empire destroyed the auls of Lesser Chechnya (the lowland-piedmont western part of Chechnya) and forced out its population: it cut forest clearings (prosekas) through the woods, built fortresses, struck the auls with short blows annihilating their inhabitants.
     The policy was named by its participant, imperial officer Poltoratsky, who wrote of the winter expedition of 1847-1848: by the building of the Sunzha Line "we greatly constricted Lesser Chechnya," and by the construction of fortresses "we were finally carrying out her death sentence" - the sentence on Lesser Chechnya(Citation: 122).
@@ -19,6 +23,13 @@ description:
     General Sleptsov summed up the result in a report of 4 October 1850: "the rich lands between the Sunzha and the Russian road have passed into the unaccountable possession of the government, so that the entire plain of Lesser Chechnya is now completely cleared of the hostile population"(Citation: 107).
     Imperial historian Volkonsky wrote of Sleptsov in retrospect: he "annihilated the entire enemy population nesting in the gorges from Bumut... to Roshnya"(Citation: 119).
     On the sites of the burned auls the empire planted Cossack stanitsas - seven stanitsas in 1847 and 1851(Citation: 125).
+  pl: |-
+    W latach 1847-1851 imperium niszczyło auły Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii) i wypierało jej ludność: wyrąbywało w lasach przesieki, stawiało twierdze, uderzało w auły krótkimi ciosami i mordowało mieszkańców.
+    Nazwę tej polityce nadał jej uczestnik, imperialny oficer Połtoracki, który zapisał o zimowej ekspedycji 1847-1848: urządzeniem Linii Sunżeńskiej „bardzo ścieśniliśmy Małą Czeczenię”, a budową twierdz „ostatecznie wykonywaliśmy wydany na nią wyrok śmierci” - wyrok na Małą Czeczenię(Citation: 122).
+    6 marca 1847 roku imperialny oddział wyrżnął chutor naiba Duby (namiestnika imama Szamila, przywódcy oporu górali przeciw rosyjskiemu podbojowi) - Połtoracki zapisał: „starzy i młodzi, kobiety, dzieci i niemowlęta przy piersi utonęli we własnej krwi od ostro naostrzonych bagnetów, które nikogo nie ułaskawiły, nikogo nie oszczędziły”(Citation: 122); historyk N. I. Pokrowski podaje szersze tło: „rosyjskie dowództwo nie rezygnowało też z pojedynczych krótkich uderzeń, żeby zastraszyć Czeczenów... Doszło do prawdziwej rzezi”(Citation: 129).
+    Podsumował to generał Slepcow w raporcie z 4 października 1850 roku: „bogate ziemie między Sunżą a Rosyjską drogą przeszły w nieograniczone władanie rządu, tak że cała równina Małej Czeczenii jest teraz całkowicie oczyszczona z wrogiej ludności”(Citation: 107).
+    Imperialny historyk Wołkonski po latach zapisał o Slepcowie: ten „wytępił całą nieprzyjacielską ludność, która gnieździła się w wąwozach od Bumutu... do Roszni”(Citation: 119).
+    Na miejscu spalonych aułów imperium stawiało kozackie stanice - siedem stanic w latach 1847 i 1851(Citation: 125).
   uk: |-
     У 1847-1851 роках імперія знищувала аули Малої Чечні (рівнинно-передгірної західної частини Чечні) і витісняла її населення: прорубувала в лісах просіки, ставила фортеці, била по аулах короткими ударами з винищенням жителів.
     Ім'я політиці дав її учасник, імперський офіцер Полторацький, який записав про зимову експедицію 1847-1848 років: улаштуванням Сунженської лінії «ми дуже стиснули Малу Чечню», а побудовою фортець «остаточно виконували її смертний вирок» - вирок Малій Чечні(Citation: 122).

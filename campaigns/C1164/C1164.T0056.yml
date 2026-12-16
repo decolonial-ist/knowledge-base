@@ -1,35 +1,31 @@
 type: procedure
 id: C1164.T0056
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0056:
-    en: Taxation
-    uk: Оподаткування
-    ru: Налогообложение
-people: nokhchi
+  T0056: Taxation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Zimní výpravy generála Pulla, který velel levému křídlu Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), vybíraly od čečenských aulů peníze pod názvem daní.
+    Imperiální historik Jurov sečetl výsledek prosincového tažení roku 1839: „Celkem bylo během této nekrvavé vojenské procházky vybráno 3779 rublů, 455 pušek a vydáno 97 abreků, 7 zajatců a dva utečenci“ (abrek - imperiální nálepka pro horala postaveného mimo zákon)(Citation: 134), a lednového tažení roku 1840 podél řeky Mičik: auly „poslušně odevzdaly 2463 rublů, 545 pušek, dobytek na zásobování oddílu a vydaly 30 abreků“(Citation: 134).
+    Po potlačení povstání zdanění upevnili pokutou: bod 10 „Podmínek předepisovaných podrobujícím se horalům“, které 15. června 1840 vydal generál Grabbe, velitel vojsk Kavkazské linie, předepsal „Jako trest za účast na Šamilově povstání zaplatit pokutu dva berany z každé sakle“ (sakle - dům horala; Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání)(Citation: 126).
   en: |-
     The winter expeditions of general Pullo, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), collected money from the Chechen auls under the name of tribute.
     The imperial historian Yurov tallied the December 1839 march: "In all, during this bloodless military promenade, 3779 rubles and 455 rifles were collected, and 97 abreks, 7 captives and two fugitives were handed over" (abrek - the empire's label for an outlawed highlander)(Citation: 134), and the January 1840 march along the Michik river: the auls "obediently presented 2463 rubles, 545 rifles, cattle for the detachment's provisioning, and handed over 30 abreks"(Citation: 134).
     After the suppression of the uprising the levy was fixed as a fine: point 10 of the "Conditions prescribed to submitting highlanders", issued by general Grabbe, commander of the troops of the Caucasus Line, on 15 June 1840, prescribed "As punishment for participation in Shamil's uprising, to pay a fine of two rams from every saklia" (saklia - a highlander's house; Shamil - the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest)(Citation: 126).
+  pl: |-
+    Zimowe ekspedycje generała Pułły, który dowodził lewym skrzydłem Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), ściągały z czeczeńskich aułów pieniądze pod nazwą podatków.
+    Imperialny historyk Jurow podsumował grudniową wyprawę 1839 roku: „Ogółem w czasie tego bezkrwawego wojskowego spaceru zebrano 3779 rubli, 455 strzelb, a wydano 97 abreków, 7 jeńców i dwóch zbiegów” (abrek - imperialna etykieta górala wyjętego spod prawa)(Citation: 134), a styczniową 1840 roku nad rzeką Miczik: auły „posłusznie dostarczyły 2463 ruble, 545 strzelb, bydło na wyżywienie oddziału i wydały 30 abreków”(Citation: 134).
+    Po stłumieniu powstania opodatkowanie utrwalono grzywną: punkt 10 „Warunków nakazanych poddającym się góralom”, wydanych przez generała Grabbego, dowódcę wojsk Linii Kaukaskiej, 15 czerwca 1840 roku, nakazywał „Jako karę za udział w powstaniu Szamila zapłacić grzywnę po dwa barany od każdej sakli” (sakla - dom górala; Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi)(Citation: 126).
   uk: |-
     Зимові експедиції генерала Пулло, який командував лівим флангом Кавказької лінії (ланцюга імперських укріплень на землі нохчі), збирали з чеченських аулів гроші під іменем податей.
     Імперський історик Юров підбив рахунок грудневого походу 1839 року: «Усього, за час цієї безкровної воєнної прогулянки, було зібрано 3779 рублів, 455 рушниць, і видано 97 абреків, 7 полонених і два втікачі» (абрек - імперський ярлик горця, оголошеного поза законом)(Citation: 134), а січневого 1840 року по річці Мічик: аули «слухняно представили 2463 рублі, 545 рушниць, худобу для постачання загону і видали 30-ть абреків»(Citation: 134).

@@ -1,36 +1,36 @@
 type: procedure
 id: C0101.T0018
 campaign:
-  C0101:
-    en: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
-    uk: 'Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)'
-    ru: 'Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)'
+  C0101: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
 created: 2026-04-27
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0018:
-    en: Proxy War
-    uk: Проксі-війна
-    ru: Прокси-война
-people: ukrainians
+  T0018: Proxy War
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Vedení války cizíma rukama: přechod hranice ozbrojenou skupinou, zabrání Slovjansku a vytvoření „DLR“/„LLR“ s vedením vyslaným z Moskvy.
+    Velitel oddílu přiznal: „setrvačník války, která trvá dodnes, prakticky roztočil náš oddíl“, a „spoušť války jsem přece jen stiskl já“(Citation: 247).
+    Úřad OSN pro lidská práva zaznamenával, že „skupiny ozbrojených mužů se nezákonně, dobře organizovaně a koordinovaně zmocnily veřejných budov a služeben policie a bezpečnostních služeb“(Citation: 236).
+    Vedení „republiky“ bylo od samého začátku moskevské: „Alexandr Borodaj - první premiér DLR, který v roce 2014 předal pravomoci Alexandru Zacharčenkovi“, Moskvan, který vyrostl „v moskevské inteligentské rodině“(Citation: 324).
+    S týmiž formacemi se na jaře a v létě 2014 pokoušeli zmocnit Mariupolu: „na Mariupol útočili hlavně ‚dovolenkáři‘“, tedy ruští vojáci, a o výsledku říká on sám: po jejich odchodu „zůstala vratká jak frontová linie, tak možnosti“(Citation: 247); 13. června bylo město ukrajinskými vojsky dobyto zpět.
   en: |-
     The seizure of Sloviansk by an armed group that had crossed the border, and the formation of the separatist "DNR"/"LNR": the detachment's commander openly admitted that "in practice it was our detachment that set in motion the flywheel of the war that is still going on," and that "it was I, after all, who pulled the trigger of the war"(Citation: 247).
     In parallel, "groups of armed men unlawfully carried out a well-organized and coordinated seizure of public buildings and police and security service offices"(Citation: 236).
     The "republic's" leadership was from the outset dispatched from Moscow: "Alexander Boroday - the first prime minister of the DNR, who in 2014 handed over his powers to Alexander Zakharchenko," a Muscovite raised "in an intelligentsia Moscow family"(Citation: 324).
     In the spring and summer of 2014 the same formations tried to take Mariupol: "those advancing on Mariupol were mainly 'vacationers'," that is, Russian soldiers, and about the outcome the same commander says that after their departure "both the front line and the opportunities remained shaky"(Citation: 247); on 13 June Ukrainian troops retook the city.
+  pl: |-
+    Prowadzenie wojny cudzymi rękami: przejście granicy przez grupę zbrojną, zagarnięcie Słowiańska i tworzenie „DRL”/„ŁRL” z kierownictwem przysłanym z Moskwy.
+    Dowódca oddziału przyznał: „praktycznie koło zamachowe wojny, która trwa do dziś, uruchomił nasz oddział”, i „spust wojny nacisnąłem jednak ja”(Citation: 247).
+    Biuro ONZ do spraw praw człowieka odnotowywało, że „grupy uzbrojonych ludzi bezprawnie dokonały dobrze zorganizowanego i skoordynowanego opanowania budynków publicznych oraz posterunków milicji i placówek służb bezpieczeństwa”(Citation: 236).
+    Kierownictwo „republiki” od samego początku było moskiewskie: „Aleksandr Borodaj - pierwszy premier DRL, który w 2014 roku przekazał pełnomocnictwa Aleksandrowi Zacharczence”, moskwianin, który wyrósł „w inteligenckiej moskiewskiej rodzinie”(Citation: 324).
+    Tymi samymi formacjami wiosną i latem 2014 roku próbowano zdobyć Mariupol: „na Mariupol nacierali głównie «urlopowicze»”, czyli rosyjscy wojskowi, a o wyniku mówi ten sam dowódca: po ich odejściu „chwiejna pozostała i linia frontu, i możliwości”(Citation: 247); 13 czerwca miasto odbiły wojska ukraińskie.
   uk: |-
     Захоплення Слов'янська збройною групою, що перейшла кордон, і формування сепаратистських «ДНР»/«ЛНР»: командир загону прямо визнав, що «практично маховик війни, яка досі йде, запустив наш загін», і що «спусковий гачок війни все-таки натиснув я»(Citation: 247).
     Паралельно «групи озброєних людей незаконно здійснили добре організоване і скоординоване захоплення громадських будівель та відділень міліції і служб безпеки»(Citation: 236).

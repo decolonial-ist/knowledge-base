@@ -1,37 +1,37 @@
 type: procedure
 id: C1021.T0139
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0139:
-    en: Construction of Fortresses
-    uk: Зведення фортець
-    ru: Возведение крепостей
-people: nokhchi
+  T0139: Construction of Fortresses
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria stavěla na obsazeném území pevnost jako opěrný bod, aby držela pod palbou přístupy k čečenskému území a odřízla obyvatele od jejich půdy.
+    Historik D. A. Chožajev zaznamenává, že pevnost se stavěla „na čečenské zemi“(Citation: 95).
+    Imperiální generál Jermolov ve svých „Zápiscích“ dosvědčuje, že pevnost, „která omezuje obyvatele v držení nejlepší půdy… nedaleko vstupu přes soutěsku Chan-Kale, byla nazvána Groznaja“, a zemní práce byly dokončeny do poloviny října 1818(Citation: 96).
+    Imperiální historik Potto potvrzuje založení 10. června 1818: „za hřmění děl byla založena silná pevnost o šesti bastionech, kterou Jermolov nazval Groznaja“(Citation: 75).
+    Už v nejponíženějším hlášení z listopadu 1817 Jermolov přímo pojmenoval účel sunženských pevností: „Je třeba obsadit řeku Sunžu a podél jejího toku zřídit pevnosti: pak budou Čečenci sevřeni ve svých horách, přijdou o půdu vhodnou k obdělávání a o pastviny, na nichž po celou zimu ukrývají svá stáda před krutým horským podnebím“(Citation: 103).
   en: |-
     The Regular Army of the Russian Empire built a fortress on the occupied territory as a stronghold, in order to keep the approaches to the Chechen lands under fire and cut the inhabitants off from their lands.
     Historian D. A. Khozhaev records that the fortress was built «on Chechen land»(Citation: 95).
     The imperial general Yermolov attests in his «Notes» that the fortress, «constraining the inhabitants in their possession of the best lands… not far from the entrance through the Khan-Kale gorge, was named Groznaya», and that the earthworks were completed by mid-October 1818(Citation: 96).
     The imperial historian Potto confirms the founding on June 10, 1818: «to the thunder of cannon, a strong fortress of six bastions was laid, which Yermolov named Groznaya»(Citation: 75).
     As early as his most humble report of November 1817, Yermolov directly named the purpose of the Sunzha fortresses: «We must occupy the Sunzha River and build fortresses along its course: then the Chechens will be confined in their mountains, deprived of land suitable for cultivation and of the pasture grounds where throughout the winter they shelter their herds from the harsh mountain climate»(Citation: 103).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego wznosiła na zajętym terytorium twierdzę jako punkt oparcia, żeby trzymać pod ogniem podejścia do ziem czeczeńskich i odciąć mieszkańców od ich ziem.
+    Historyk D. A. Chożajew odnotowuje, że twierdzę budowano „na czeczeńskiej ziemi”(Citation: 95).
+    Imperialny generał Jermołow w swoich „Zapiskach” zaświadcza, że twierdzę, „która ogranicza mieszkańców w posiadaniu najlepszych ziem… niedaleko wejścia przez uroczysko Chan-Kale, nazwano Groznaja”, a roboty ziemne ukończono do połowy października 1818 roku(Citation: 96).
+    Imperialny historyk Potto potwierdza założenie twierdzy 10 czerwca 1818 roku: „przy huku armat założono silną twierdzę o sześciu bastionach, którą Jermołow nazwał Groznaja”(Citation: 75).
+    Już w raporcie do cesarza z listopada 1817 roku Jermołow wprost nazywał cel twierdz nad Sunżą: „Trzeba zająć rz. Sunżę i wzdłuż jej biegu zbudować twierdze: wtedy Czeczeni będą ściśnięci w swoich górach, stracą ziemię zdatną pod uprawę i pastwiska, na których przez całą zimę chronią swoje stada przed surowym górskim klimatem”(Citation: 103).
   uk: |-
     Регулярна армія Російської імперії зводила на зайнятій території фортецю як опорний пункт, щоб тримати під вогнем підступи до чеченських земель і відрізати жителів від їхніх земель.
     Історик Д. А. Хожаєв фіксує, що фортеця будувалася «на чеченській землі»(Citation: 95).

@@ -1,31 +1,24 @@
 type: procedure
 id: C1180.T0045.002
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0045.002:
-    en: Burning of Books and Archives
-    uk: Спалення книг та архівів
-    ru: Сожжение книг и архивов
-people: nokhchi
+  T0045.002: Burning of Books and Archives
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Poté, co v únoru 1944 deportoval čečenský národ, pálil kolonizátor jeho knihy a rukopisy.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Na náměstích a ulicích Grozného vzplály ohně z knih. Pálila se veškerá literatura a učebnice v arabštině, čečenštině a inguštině“(Citation: 125).
+    Historik D. A. Chožajev píše o rodových kronikách - ťaptarech: „Tři dny a tři noci hořel v centru Grozného oheň, v jehož plamenech byly zničeny téměř všechny čečenské ťaptary a také veškerá rukopisná i tištěná literatura věnovaná dějinám a kultuře Čečenců“(Citation: 95).
+    Z aulů, píše D. A. Chožajev, vozili na otevřených nákladních autech „starobylé rukopisy, nábožensko-filozofické traktáty, arabsky psané knihy o matematice, astronomii, medicíně, historické hadísy, dávné pověsti Čečenců a Ingušů v arabštině a v čečenštině (psané arabským písmem), světskou krásnou literaturu. Všechny tyto knihy a rukopisy byly v Grozném vysypány přímo na sníh u záchodu v parčíku, který sousedí s Palácem pionýrů“(Citation: 553).
   en: |-
     Having deported the Chechen people in February 1944, the colonizer burned its books and manuscripts.
     Historians Ya.
@@ -33,6 +26,11 @@ description:
     Khasmagomadov write: "On the squares and streets of Grozny bonfires of books blazed up. All literature and textbooks in Arabic, Chechen and Ingush were burned"(Citation: 125).
     Historian D. A. Khozhaev writes about the clan chronicles - the tyaptars: "For three days and three nights a bonfire burned in the center of Grozny, in whose flames were destroyed nearly all the Chechen tyaptars, as well as all the manuscript and printed literature devoted to the history and culture of the Chechens"(Citation: 95).
     From the auls, writes D. A. Khozhaev, open trucks carried "ancient manuscripts, religious-philosophical treatises, Arabic-language books on mathematics, astronomy, medicine, historical hadiths, ancient legends of the Chechens and Ingush in Arabic and in Chechen (in Arabic script), secular belles-lettres. All these books and manuscripts were dumped in Grozny straight onto the snow by the public toilet in the square adjoining the Palace of Pioneers"(Citation: 553).
+  pl: |-
+    Po tym, jak w lutym 1944 roku deportował naród czeczeński, kolonizator palił jego książki i rękopisy.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Na placach i ulicach Groznego zapłonęły stosy książek. Palono całą literaturę i podręczniki w językach arabskim, czeczeńskim i inguskim”(Citation: 125).
+    Historyk D. A. Chożajew pisze o kronikach rodowych - tiaptarach: „Trzy dni i trzy noce płonął w centrum Groznego stos, w którego płomieniach zniszczono prawie wszystkie czeczeńskie tiaptary, a także całą rękopiśmienną i drukowaną literaturę poświęconą historii i kulturze Czeczenów”(Citation: 95).
+    Z aułów, pisze D. A. Chożajew, na otwartych ciężarówkach wieziono „dawne rękopisy, traktaty religijno-filozoficzne, arabskojęzyczne książki o matematyce, astronomii, medycynie, historyczne hadisy, dawne podania Czeczenów i Inguszów w językach arabskim i czeczeńskim (pismem arabskim), świecką literaturę piękną. Wszystkie te książki i rękopisy zrzucono w Groznym prosto na śnieg koło toalety w skwerze przylegającym do Pałacu Pionierów”(Citation: 553).
   uk: |-
     Депортувавши чеченський народ у лютому 1944 року, колонізатор спалював його книги й рукописи.
     Історики Я. З. Ахмадов та Е. Х. Хасмагомадов пишуть: «На майданах і вулицях Грозного запалали вогнища з книг. Спалювалася вся література та підручники арабською, чеченською та інгушською мовами»(Citation: 125).

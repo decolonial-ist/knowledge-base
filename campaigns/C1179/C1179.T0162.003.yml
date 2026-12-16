@@ -1,31 +1,28 @@
 type: procedure
 id: C1179.T0162.003
 campaign:
-  C1179:
-    en: The Great Terror in Chechen-Ingushetia (1937-1940)
-    uk: Великий терор у Чечено-Інгушетії (1937-1940)
-    ru: Большой террор в Чечено-Ингушетии (1937-1940)
+  C1179: The Great Terror in Chechen-Ingushetia (1937-1940)
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.003:
-    en: Killing of Prisoners and Detainees
-    uk: Вбивство полонених і затриманих
-    ru: Убийство пленных и задержанных
-people: nokhchi
+  T0162.003: Killing of Prisoners and Detainees
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    11. července 1937 okupační úřady schválily počet lidí „určených k zastřelení“ v Čečensku: 862 „kulaků“ (rolníci, které kolonizátor označil za „zámožné“) a 555 „kriminálníků“ - celkem 1417 lidí(Citation: 544); v operačním rozkazu lidového komisaře (ministra) vnitra SSSR Ježova č. 00447 z 30. července je k ČIASSR zapsáno: 500 lidí - zastřelit („první kategorie“ rozkazu)(Citation: 545).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší o zastřelených spisovatelích: „z 12 členů Čečensko-ingušského Svazu spisovatelů bylo 9 zatčeno, 7 odsouzeno, z toho čtyři - S. Badujev, A. Dudajev, Š. Ajschanov, S. Ozijev - byli odsouzeni k zastřelení“(Citation: 125).
+    NKVD (předchůdce dnešní FSB) zatkl jednoho z těchto čtyř - spisovatele Abdiho Dudajeva - 24. listopadu 1937 „bez souhlasu prokurátora“, se standardním obviněním z „protisovětské agitace“, a 2. prosince ho čekisté podle rozhodnutí „trojky při NKVD ČIASSR“ zastřelili - osm dní od zatčení do zabití; v závěru k případu z 13. května 1958 se uvádí: „Vyšetřování případu Dudajeva bylo vedeno v rozporu se zákonem, konfrontace se svědky se nekonaly“(Citation: 544).
+    Moskva osobně schvalovala seznamy zadržených určených k zastřelení: Stalin, Molotov a Ždanov podepsali seznam ze 7. prosince 1937 a 28. prosince Vojenské kolegium Nejvyššího soudu SSSR podle něj vyneslo 32 rozsudků smrti(Citation: 544); 12. září 1938 politbyro schválilo nový seznam lidí, které mělo toto kolegium soudit: z 61 vyšetřovaných jich 50 patřilo do případu „buržoazně nacionalistického centra“ a 55 z nich bylo zapsáno „v položce k zastřelení“(Citation: 544).
+    29. června 1938 Vojenské kolegium odsoudilo k různě dlouhým trestům velkou skupinu technické inteligence republiky a 30 lidí odsoudilo k zastřelení - čekisté je zastřelili týž den(Citation: 544).
+    V obžalobě v případu Porubaje - zástupce lidového komisaře (ministra) vnitra republiky, kterého soudili po změně kurzu, - se uvádí: „Zfalšoval vyšetřovací spisy na Chamzatchanova, Alijeva, Chasijeva, Kadilova, Uchujeva, Mutuševa, všechny tyto osoby byly rozhodnutím trojky odsouzeny k VMN“ - „VMN“ znamenalo zastřelení(Citation: 544).
+    Čekisté házeli těla zabitých do dvou příkopových jam na ústředním hřbitově v Grozném - historička T. U. Elbuzdukajevová píše: tam „v říjnu, listopadu a prosinci 1937“ házeli „těla zastřelených“(Citation: 544).
+    A. Božedomov toto pohřebiště odkryl v létě 1990 - při vykopávkách za účasti členů čečensko-ingušského „Memorialu“ a pracovníků vlastivědného muzea(Citation: 544).
   en: |-
     On 11 July 1937 the occupation authorities approved the number of people "subject to shooting" in Chechnya: 862 "kulaks" (peasants whom the colonizer deemed "well-off") and 555 "criminals" - 1,417 people in all(Citation: 544); operational order No. 00447 of Yezhov, the People's Commissar (minister) of Internal Affairs of the USSR, of 30 July records for the ChIASSR: 500 people - to be shot (the order's "first category")(Citation: 545).
     Historians Ya.
@@ -37,6 +34,15 @@ description:
     The indictment in the case of Porubay - deputy People's Commissar (minister) of Internal Affairs of the republic, put on trial after the change of course - states: "Falsified the investigative cases of Khamzatkhanov, Aliev, Khasiev, Kadilov, Ukhuev, Mutushev; all these persons were sentenced by decision of the troika to VMN" - "VMN" meant execution by shooting(Citation: 544).
     The Chekists dumped the bodies of the killed into two trench-pits at the central cemetery of Grozny - the historian T. U. Elbuzdukayeva writes: there, "in October, November and December 1937", they dumped "the bodies of the shot"(Citation: 544).
     A. Bozhedomov opened the burial in the summer of 1990 - by excavations with the participation of members of the Chechen-Ingush "Memorial" and staff of the museum of local history(Citation: 544).
+  pl: |-
+    11 lipca 1937 roku władze okupacyjne zatwierdziły liczbę ludzi „podlegających rozstrzelaniu” w Czeczenii: 862 „kułaków” (chłopi, których kolonizator uznał za „zamożnych”) i 555 „kryminalistów” - razem 1417 osób(Citation: 544); w rozkazie operacyjnym ludowego komisarza (ministra) spraw wewnętrznych ZSRR Jeżowa nr 00447 z 30 lipca dla Czeczeno-Inguskiej ASRR zapisano: 500 osób - rozstrzelać („pierwsza kategoria” rozkazu)(Citation: 545).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą o rozstrzelanych pisarzach: „z 12 członków Czeczeno-Inguskiego Związku Pisarzy aresztowano 9, skazano 7, w tym czterech - S. Badujewa, A. Dudajewa, Sz. Ajschanowa, S. Ozijewa - skazano na rozstrzelanie”(Citation: 125).
+    NKWD (poprzednik dzisiejszej FSB) aresztowało jednego z tych czterech - pisarza Abdiego Dudajewa - 24 listopada 1937 roku „bez sankcji prokuratora”, ze standardowym zarzutem „agitacji antysowieckiej”, a 2 grudnia na mocy decyzji „trójki przy NKWD CzIASRR” czekiści go rozstrzelali - osiem dni od aresztowania do zabójstwa; w orzeczeniu w tej sprawie z 13 maja 1958 roku napisano: „Śledztwo w sprawie Dudajewa prowadzono z naruszeniem prawa, konfrontacji ze świadkami nie przeprowadzono”(Citation: 544).
+    Moskwa osobiście zatwierdzała listy zatrzymanych do rozstrzelania: Stalin, Mołotow i Żdanow podpisali listę z 7 grudnia 1937 roku, a 28 grudnia Kolegium Wojskowe Sądu Najwyższego ZSRR wydało na jej podstawie 32 wyroki śmierci(Citation: 544); 12 września 1938 roku Politbiuro zatwierdziło nową listę osób, które miało sądzić to kolegium: z 61 osób objętych śledztwem 50 występowało w sprawie „centrum burżuazyjno-nacjonalistycznego”, a 55 z nich figurowało „w rubryce rozstrzelań”(Citation: 544).
+    29 czerwca 1938 roku Kolegium Wojskowe skazało na różne wyroki dużą grupę inteligencji technicznej republiki, a 30 osób skazało na rozstrzelanie - czekiści rozstrzelali je tego samego dnia(Citation: 544).
+    W oskarżeniu w sprawie Porubaja - zastępcy ludowego komisarza (ministra) spraw wewnętrznych republiki, którego sądzono po zmianie kursu - napisano: „Sfałszował sprawy śledcze Chamzatchanowa, Alijewa, Chasijewa, Kadiłowa, Uchujewa, Mutuszewa, wszystkie te osoby decyzją trójki skazano na WMN” - „WMN” oznaczało rozstrzelanie(Citation: 544).
+    Czekiści wrzucali ciała zabitych do dwóch dołów-rowów na centralnym cmentarzu Groznego - historyczka T. U. Elbuzdukajewa pisze: tam „w październiku, listopadzie i grudniu 1937 r.” wrzucano „ciała rozstrzelanych”(Citation: 544).
+    A. Bożedomow otworzył to miejsce pochówku latem 1990 roku - podczas wykopalisk z udziałem członków czeczeno-inguskiego „Memoriału” i pracowników muzeum krajoznawczego(Citation: 544).
   uk: |-
     11 липня 1937 року окупаційна влада затвердила число «що підлягають розстрілу» людей у Чечні: 862 «куркулі» (селяни, яких колонізатор вважав «заможними») і 555 «кримінальників» - разом 1417 людей(Citation: 544); в оперативному наказі народного комісара (міністра) внутрішніх справ СРСР Єжова № 00447 від 30 липня по ЧІАСРР записано: 500 людей - розстріляти («перша категорія» наказу)(Citation: 545).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть про розстріляних письменників: «з 12 членів Чечено-Інгуської Спілки письменників були заарештовані 9, засуджені 7, зокрема четверо - С. Бадуєв, А. Дудаєв, Ш. Айсханов, С. Озієв - засуджені до розстрілу»(Citation: 125).

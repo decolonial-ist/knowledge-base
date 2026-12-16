@@ -1,36 +1,32 @@
 type: procedure
 id: C1171.T0032
 campaign:
-  C1171:
-    en: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
-    uk: 'Земельне пограбування: колоніальний переділ землі, малоземелля та козача колонізація Терської області (1860-1917)'
-    ru: 'Земельное ограбление: колониальный передел земли, малоземелье и казачья колонизация Терской области (1860-1917)'
+  C1171: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: nokhchi
+  T0032: Legal Segregation of the Population
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Norma přídělu byla rozepsána podle stavu a původu: „kozákům se přiděluje po 30 děsjatinách (děsjatina - o něco víc než hektar) na duši a domorodcům nejvýše 2-5 děsjatin“(Citation: 251); rozdíl upevňovala i obecná pravidla přidělování: podle výpočtu novin „Kazačij vestnik“ za rok 1884, o který se opírá historička Z. Ch. Ibragimovová, dostávali ruští obyvatelé Kavkazského kraje „po 24–30 děsjatinách půdního přídělu na duši, kdežto domorodci po 12–18 děsjatinách na dým, který čítal průměrně 5 mužů“ (dým - dvůr, domácnost)(Citation: 251).
+    V roce 1886 v Grozněnském okruhu „na čečenskou rodinu s mnoha dětmi... připadalo průměrně 11 děsjatin půdy, zatímco průměrná kozácká rodina vlastnila více než 92 děsjatin“(Citation: 125).
+    Rozkazem místodržitele č. 418 z roku 1863 „právo kupovat od místního obyvatelstva pozemky dostali ruští důstojníci a úředníci oblastní správy“(Citation: 251) - řadový Čečenec kupcem téže kategorie půdy být nemohl; pravidla z 1. března 1902 zavedla skupování soukromých pozemků „pro potřeby Kavkazských kozáckých vojsk, z prostředků jejich kapitálů“(Citation: 251).
   en: |-
     The allotment norm was written out by estate and origin: "Cossacks are allotted 30 desiatinas (a desiatina is a little over a hectare) per soul, while natives get no more than 2-5 desiatinas"(Citation: 251); the gap was also entrenched by the general rules of allotment: by the count of the newspaper Kazachy Vestnik for 1884, on which historian Z. Kh.
     Ibragimova relies, Russian residents of the Caucasus krai received "24–30 desiatinas of land allotment per soul, whereas natives got 12–18 desiatinas per dym, which on average numbered 5 men" (a dym is a hearth, a household)(Citation: 251).
     In 1886 in the Grozny okrug "an average Chechen family with many children... had 11 desiatinas of land, while the average Cossack family owned more than 92 desiatinas"(Citation: 125).
     By Order No. 418 of the viceroy of 1863, "the right to buy land plots from the local population was received by Russian officers and officials of the oblast administration"(Citation: 251) - an ordinary Chechen could not be a buyer of that same category of land; the rules of 1 March 1902 instituted the buying-up of privately owned lands "for the needs of the Caucasus Cossack hosts, at the expense of their capital funds"(Citation: 251).
+  pl: |-
+    Norma nadziału była rozpisana według stanu i pochodzenia: „Kozakom przydziela się po 30 dziesięcin (dziesięcina - nieco ponad hektar) na duszę, a tubylcom nie więcej niż 2-5 dziesięcin”(Citation: 251); różnicę utrwalały też ogólne zasady nadziału: według wyliczenia gazety „Kazaczij wiestnik” z 1884 roku, na którym opiera się historyczka Z. Ch. Ibragimowa, rosyjscy mieszkańcy Kraju Kaukaskiego dostawali „po 24–30 dziesięcin nadziału ziemi na duszę, podczas gdy tubylcy po 12–18 dziesięcin na dym, liczący średnio 5 mężczyzn” (dym - zagroda, gospodarstwo domowe)(Citation: 251).
+    W 1886 roku w okręgu grozneńskim „na wielodzietną czeczeńską rodzinę... przypadało średnio 11 dziesięcin ziemi, podczas gdy przeciętna rodzina kozacka miała ponad 92 dziesięciny”(Citation: 125).
+    Rozkazem namiestnika nr 418 z 1863 roku „prawo kupowania działek ziemi od miejscowej ludności dostali rosyjscy oficerowie i urzędnicy administracji obwodu”(Citation: 251) - zwykły Czeczen nabywcą ziemi tej samej kategorii być nie mógł; przepisy z 1 marca 1902 roku wprowadziły skup ziem prywatnych „na potrzeby kaukaskich wojsk kozackich, ze środków ich kapitałów”(Citation: 251).
   uk: |-
     Норма наділу була розписана за станом і походженням: «козакам відводиться по 30 десятин (десятина - трохи більше гектара) на душу, а тубільцям не більше 2-5 десятин»(Citation: 251); розрив закріплювали і загальні правила наділення: за рахунком газети «Казачий вестник» за 1884 рік, на який спирається історик З. Х. Ібрагімова, російські жителі Кавказького краю отримували «по 24–30 десятин на душу земельного наділу, тоді як тубільці по 12–18 десятин на дим, що в середньому налічував 5 чоловіків» (дим - двір, домогосподарство)(Citation: 251).
     У 1886 році в Грозненському окрузі «на багатодітну чеченську сім'ю... в середньому припадало 11 десятин землі, тоді як середньостатистична козача сім'я володіла понад 92 десятинами»(Citation: 125).

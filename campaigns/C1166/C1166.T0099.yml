@@ -1,35 +1,31 @@
 type: procedure
 id: C1166.T0099
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Lidi přesídlené k opevněním drželi v poslušnosti pomocí rukojmí.
+    Generál Slepcov v hlášení ze 4. října 1850 oznámil, že v kozácké stanici Sunženskaja, postavené na místě čečenského aulu Dibir-Jurt, drží rukojmí (amanáty) - lidi, které impérium bralo z rodin přesídlených, aby pod hrozbou, že vzaté lidi zabije, udržovalo obce v poslušnosti: „Amanáty pak, které jsem vzal jako záruku bezpodmínečného podrobení přesídlených, držím ve stanici Sunženskaja“(Citation: 107).
+    Rukojmí zajišťoval i masakr chutoru náiba Duby (místodržícího imáma Šamila, vůdce odporu horalů proti ruskému dobývání) 6. března 1847: důstojník impéria Poltorackij si o dvou podplacených náibových synovcích zapsal - „zatímco jeden z těch dvou byl jako amanát (rukojmí) zavřený na strážnici ve Vozdviženském, druhý... vedl nepřátelský oddíl do svého rodného hnízda“(Citation: 122).
   en: |-
     Those resettled down to the fortifications were held by hostages.
     General Sleptsov, in a report of 4 October 1850, stated that he was holding in the Cossack stanitsa Sunzhenskaya, planted on the site of the Chechen aul Dibir-Yurt, hostages (amanats) - people the empire took from the families of the resettled in order to hold their communities in obedience under the threat of reprisal against those taken: "The amanats, taken by me in assurance of the unconditional submission of the resettled, I keep in the stanitsa Sunzhenskaya"(Citation: 107).
     A hostage also secured the massacre of the hamlet of naib Duba (a deputy of Imam Shamil, leader of the highlanders' resistance to the Russian conquest) on 6 March 1847: imperial officer Poltoratsky wrote of the naib's two bribed nephews - "while one of the two was, as an amanat (hostage), held under arrest in the guardhouse at Vozdvizhenskoye, the other... was leading the enemy detachment into his own native nest"(Citation: 122).
+  pl: |-
+    Przesiedlonych pod umocnienia trzymano w ryzach zakładnikami.
+    Generał Slepcow w raporcie z 4 października 1850 roku doniósł, że trzyma w kozackiej stanicy Sunżenskaja, postawionej na miejscu czeczeńskiego aułu Dibir-Jurt, zakładników (amanatów) - ludzi, których imperium zabierało z rodzin przesiedlonych, żeby trzymać wspólnoty w posłuszeństwie pod groźbą rozprawienia się z zabranymi: „Amanatów zaś, których wziąłem na potwierdzenie bezwarunkowej uległości przesiedlonych, trzymam w stanicy Sunżenskaja”(Citation: 107).
+    Zakładnik zabezpieczał też rzeź w chutorze naiba Duby (namiestnika imama Szamila, przywódcy oporu górali przeciw rosyjskiemu podbojowi) 6 marca 1847 roku: imperialny oficer Połtoracki zapisał o dwóch przekupionych bratankach naiba - „podczas gdy jeden z dwóch siedział jako amanat (zakładnik) w areszcie na odwachu w Wozdwiżenskoje, drugi... prowadził nieprzyjacielski oddział do swojego rodzinnego gniazda”(Citation: 122).
   uk: |-
     Переселених до укріплень тримали заручниками.
     Генерал Слєпцов рапортом від 4 жовтня 1850 року доповів, що утримує в козачій станиці Сунженській, поставленій на місці чеченського аулу Дібір-Юрт, заручників (аманатів) - людей, яких імперія забирала з родин переселених, щоб тримати громади в підпорядкуванні під загрозою розправи над узятими: «Аманатів же, взятих мною на засвідчення безумовної покірності переселених, я утримую в ст. Сунженській»(Citation: 107).

@@ -1,31 +1,27 @@
 type: procedure
 id: C1190.T0104
 campaign:
-  C1190:
-    en: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
-    uk: '«Бомби обрушилися на аули»: репресії та повітряні удари по гірській Чечні напередодні депортації (1941-1942)'
-    ru: '«Бомбы обрушились на аулы»: репрессии и воздушные удары по горной Чечне накануне депортации (1941-1942)'
+  C1190: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    SSSR na začátku listopadu 1941 při vojskové operaci proti „povstání“, které sám vyhlásil, bombardoval bojovým letectvem horské auly Čečenska, v nichž nebylo ani toto vymyšlené „povstání“, ani skutečný protest.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: k potlačení protestu „byly kromě operačních skupin a vnitřních vojsk nasazeny tři roje bojového letectva“ a „operace se ukázala být po vojenské stránce špatně připravená a provázely ji velké ztráty mezi civilním obyvatelstvem. Bomby se snesly na auly, jejichž obyvatelé o žádném ‚povstání‘ neměli ani tušení“(Citation: 125).
+    Historik S. P. Arenin, který psal podle dokumentů Oddělení pro boj s banditismem NKVD (předchůdce dnešní FSB), píše o operacích ve dnech 28. října - 3. listopadu 1941: byly provedeny „čekisticko-vojskovými skupinami, jimž byly přiděleny tři roje letectva“(Citation: 548).
+    Na jaře 1942 sovětské letectvo podle pamětí údery zopakovalo ve větším rozsahu - čečenský historik A. G. Avtorchanov, který o těchto událostech psal v emigraci, dosvědčuje: „na jaře roku 1942 sovětské letectvo dvakrát bombardovalo celé horské Čečensko-Ingušsko“ a „v aulech Šatoje, Itum-Kale a Galančože bylo obyvatel zabitých leteckým bombardováním a dělostřeleckým ostřelováním bolševiků více než těch, kdo zůstali naživu“(Citation: 369).
+    Avtorchanov dodává: „V těch dnech, kdy Stalin chystal toto peklo vlastnímu národu, nevkročil ještě na Kavkaz jediný Němec“(Citation: 369).
+    V hlášení 141. pluku o vojskové operaci ve dnech 30. října - 15. listopadu 1941 jsou spočítáni jen vlastní a „bandité“ - „zabito: banditů — 36... Ztráty pluku: zabito — 6, raněno — 7“(Citation: 533), o zabitých a raněných obyvatelích v něm není ani řádek.
+    U Galančožského okresu se svědectví a dokumenty rozcházejí: historici uvádějí údaje získané od lidí, kteří byli v horách, že tam „panoval naprostý klid a bombardování pokojných aulů sovětským letectvem bylo šokem i pro okresní vedení“(Citation: 125), kdežto Chaluchajevovo hlášení jmenuje Galančožský okres mezi těmi, které zachvátilo povstání(Citation: 533).
   en: |-
     In early November 1941, waging a military operation against the "uprising" it had itself declared, the USSR bombed with combat aircraft mountain auls of Chechnya in which there was neither this invented "uprising" nor the real protest.
     The historians Ya.
@@ -36,6 +32,14 @@ description:
     Avtorkhanov adds: "In those days, when Stalin was arranging this hell over his own people, not a single German had yet set foot in the Caucasus"(Citation: 369).
     The report of the 141st Regiment on the military operation of 30 October - 15 November 1941 counts only its own men and "bandits" - "killed: bandits — 36... Regiment losses: killed — 6, wounded — 7"(Citation: 533); there is not a line in it about killed or wounded villagers.
     On the Galanchozh district the testimonies and the documents diverge: the historians cite data gathered from those who were in the mountains - that "absolute calm was observed" there, "and the bombing of peaceful auls by Soviet aviation came as a shock even to the district leadership"(Citation: 125), while Khalukhaev's report names the Galanchozh district among those engulfed by the uprising(Citation: 533).
+  pl: |-
+    Na początku listopada 1941 roku ZSRR, prowadząc operację wojskową przeciw ogłoszonemu przez siebie „powstaniu”, bombardował lotnictwem bojowym górskie auły Czeczenii, w których nie było ani tego zmyślonego „powstania”, ani prawdziwego protestu.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: do stłumienia protestu „oprócz grup operacyjnych i wojsk wewnętrznych ściągnięto trzy klucze lotnictwa bojowego”, a „operacja okazała się źle przygotowana pod względem wojskowym i towarzyszyły jej duże straty wśród ludności cywilnej. Bomby spadły na auły, których ludność nawet nie podejrzewała żadnego «powstania»”(Citation: 125).
+    Historyk S. P. Arienin, który pisał na podstawie dokumentów Wydziału do Walki z Bandytyzmem NKWD (poprzednika dzisiejszej FSB), pisze o operacjach z 28 października - 3 listopada 1941 roku: przeprowadziły je „grupy czekistowsko-wojskowe, którym przydzielono trzy klucze lotnictwa”(Citation: 548).
+    Wiosną 1942 roku, według wspomnień, sowieckie lotnictwo powtórzyło uderzenia na większą skalę - czeczeński historyk A. G. Awtorchanow, który pisał o tych wydarzeniach na emigracji, zaświadcza: „w 1942 roku wiosną sowieckie lotnictwo dwukrotnie zbombardowało całą górską Czeczeno-Inguszetię”, i „w aułach Szatoja, Itum-Kale i Gałanczoża mieszkańców zabitych przez bombardowania z powietrza i ostrzał artyleryjski bolszewików było więcej niż tych, którzy pozostali przy życiu”(Citation: 369).
+    Awtorchanow dodaje: „W tych dniach, gdy Stalin urządzał to piekło własnemu narodowi, na Kaukazie nie stanęła jeszcze noga żadnego Niemca”(Citation: 369).
+    W raporcie 141 pułku z operacji wojskowej z 30 października - 15 listopada 1941 roku policzono tylko swoich i „bandytów” - „zabito: bandytów — 36... Straty pułku: zabitych — 6, rannych — 7”(Citation: 533), o zabitych i rannych mieszkańcach nie ma w nim ani linijki.
+    Co do rejonu gałanczoskiego świadectwa i dokumenty się różnią: historycy przytaczają dane zebrane od ludzi, którzy byli w górach, że tam „panował absolutny spokój, a bombardowania spokojnych aułów przez sowieckie lotnictwo były szokiem także dla kierownictwa rejonu”(Citation: 125), natomiast raport Chałuchajewa wymienia rejon gałanczoski wśród ogarniętych powstaniem(Citation: 533).
   uk: |-
     СРСР на початку листопада 1941 року, ведучи військову операцію проти оголошеного ним «повстання», бомбив бойовою авіацією гірські аули Чечні, в яких не було ні цього вигаданого «повстання», ні справжнього протесту.
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: до придушення протесту, «крім оперативних груп і внутрішніх військ, були залучені три ланки бойової авіації», і «операція виявилася погано підготовленою у військовому відношенні й супроводжувалася великими втратами серед мирного населення. Бомби обрушилися на аули, населення яких і не підозрювало ні про яке «повстання»»(Citation: 125).

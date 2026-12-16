@@ -3,19 +3,24 @@ id: C0098
 created: 2026-04-27
 modified: 2026-09-18
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 2008-04-01
 last_seen: 2008-12-31
 contributors: []
-name:
-  en: Diplomatic Attack Against NATO Enlargement (2008)
-  uk: Дипломатична атака проти розширення НАТО (2008)
-  ru: Дипломатическая атака против расширения НАТО (2008)
+name: Diplomatic Attack Against NATO Enlargement (2008)
 description:
+  cs: |-
+    Diplomatické vydírání ze strany V. Putina kolem summitu NATO v Bukurešti s cílem zablokovat udělení Akčního plánu členství (MAP) Ukrajině.
+    Dva dny po summitu, na setkání s G. Bushem v Soči, ruský lídr popíral ukrajinskou státnost - Ukrajina podle něj „není národ, který vznikl přirozenou cestou“, ale „umělá země vytvořená ještě za sovětských časů“(Citation: 220) - a přímo hrozil jejím rozkolem: „země se může prostě rozpadnout“, a dodal, že s oporou v silách namířených proti NATO „Rusko tam bude neustále vytvářet problémy“(Citation: 220).
+    Už na samotném summitu, jak to převyprávěl zdroj deníku „Kommersant“, řekl Putin Bushovi: „Ty přece chápeš, Georgi, že Ukrajina — to ani není stát!“ - a fakticky pohrozil, „že Rusko může začít odtrhávat Krym a východní Ukrajinu“(Citation: 318).
   en: |-
     Diplomatic blackmail by V. Putin around the NATO summit in Bucharest aimed at blocking the granting of a Membership Action Plan (MAP) to Ukraine.
     Two days after the summit, at a meeting with G. Bush in Sochi, the Russian leader denied Ukrainian statehood - Ukraine, in his words, "is not a nation built in a natural manner" but "an artificial country created back in Soviet times"(Citation: 220) - and directly threatened its rupture: "the country could just split apart," adding that, relying on anti-NATO forces, "Russia would be creating problems there all the time"(Citation: 220).
     At the summit itself, as retold by Kommersant's source, Putin told Bush: "You understand, George, that Ukraine is not even a state!" - in effect threatening "that Russia could begin the severance of Crimea and Eastern Ukraine"(Citation: 318).
+  pl: |-
+    Szantaż dyplomatyczny W. Putina wokół szczytu NATO w Bukareszcie, którego celem było zablokować przyznanie Ukrainie Planu Działań na rzecz Członkostwa (MAP).
+    Dwa dni po szczycie, na spotkaniu z G. Bushem w Soczi, rosyjski przywódca negował ukraińską państwowość - Ukraina, według jego słów, „nie jest narodem, który ukształtował się w sposób naturalny”, lecz jest „sztucznym krajem stworzonym jeszcze w czasach sowieckich”(Citation: 220) - i otwarcie groził jej rozłamem: „kraj może się po prostu rozpaść”, i dodał, że opierając się na siłach przeciwnych NATO, „Rosja będzie tam stale stwarzać problemy”(Citation: 220).
+    Jeszcze na samym szczycie, według relacji źródła „Kommiersanta”, Putin oświadczył Bushowi: „Przecież rozumiesz, George, że Ukraina — to nawet nie jest państwo!” - i faktycznie zagroził, „że Rosja może zacząć odrywać Krym i Wschodnią Ukrainę”(Citation: 318).
   uk: |-
     Дипломатичний шантаж з боку В. Путіна навколо саміту НАТО в Бухаресті з метою заблокувати надання Україні Плану дій щодо членства (ПДЧ).
     Через два дні після саміту, на зустрічі з Дж.

@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Sham Expression of Popular Will
-  uk: Імітація народного волевиявлення
-  ru: Имитация народного волеизъявления
+  TA0005: Persistence
+name: Sham Expression of Popular Will
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou v podmínkách okupace, absence svobody slova a vojenského nátlaku pořádat fiktivní volební procedury (referenda, volby).
+    Imitace demokratických procesů umožňuje kolonizátorovi formálně legalizovat režim nebo proces anexe a zajistit právní a politické upevnění kontroly nad územím v očích vlastního i světového společenství.
   en: |-
     Aggressors may organize sham electoral procedures (referendums, elections) under conditions of occupation, absence of freedom of speech, and military pressure.
     The imitation of democratic processes allows the colonizer to formally legalize the regime or the annexation process, ensuring the legal and political consolidation of control over the territory in the eyes of its own society and the world community.
+  pl: |-
+    Agresorzy mogą organizować fikcyjne procedury wyborcze (referenda, wybory) w warunkach okupacji, braku wolności słowa i presji wojskowej.
+    Pozorowanie procesów demokratycznych pozwala kolonizatorowi formalnie zalegalizować reżim lub proces aneksji, zapewniając prawne i polityczne utrwalenie kontroli nad terytorium w oczach własnego społeczeństwa i społeczności międzynarodowej.
   uk: |-
     Агресори можуть організовувати фіктивні електоральні процедури (референдуми, вибори) в умовах окупації, відсутності свободи слова та військового тиску.
     Імітація демократичних процесів дозволяє колонізатору формально легалізувати режим або процес анексії, забезпечуючи юридичне та політичне закріплення контролю над територією в очах власного та світового співтовариства.

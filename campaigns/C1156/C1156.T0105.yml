@@ -1,35 +1,31 @@
 type: procedure
 id: C1156.T0105
 campaign:
-  C1156:
-    en: 'Covert reconnaissance of Chechnya by Rosen''s topographers and the devastation of Zandak by Pullo''s detachment: capture of 31 inhabitants and seizure of livestock (1835-1836)'
-    uk: 'Таємна розвідка Чечні топографами Розена та розорення Зандака загоном Пулло: полон 31 жителя і викрадення худоби (1835-1836)'
-    ru: 'Тайная разведка Чечни топографами Розена и разорение Зандака отрядом Пулло: пленение 31 жителя и угон скота (1835-1836)'
+  C1156: 'Covert reconnaissance of Chechnya by Rosen''s topographers and the devastation of Zandak by Pullo''s detachment: capture of 31 inhabitants and seizure of livestock (1835-1836)'
 created: 2026-07-03
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    23. srpna 1836 oddíl plukovníka Pulla, velitele Sunženské opevněné linie, zpustošil aul Zandak na řece Jaman-su.
+    Velitel sboru Rozen hlásil ministru války, že v aulu byly zničeny domy múridů a „dalších nejpřednějších stoupenců Tašev-Chadžiho“(Citation: 105).
+    Čečenský spisovatel Abuzar Ajdamirov v „Chronologii dějin Čečensko-Ingušska“ zaznamenal: „Trestná výprava plukovníka Pulla do aulů na ř. Jaman-Su. Zničení aulu Zandak“(Citation: 127).
   en: |-
     On August 23, 1836, the detachment of Colonel Pullo, chief of the Sunzha fortified line, ravaged the aul of Zandak on the Yaman-su River.
     Corps commander Rosen reported to the Minister of War on the destruction in the aul of the houses of murids and of “other principal adherents of Tashev-Hajji”(Citation: 105).
     The Chechen writer Abuzar Aydamirov, in his “Chronology of the History of Checheno-Ingushetia,” recorded: “Punitive expedition of Colonel Pullo to the auls on the Yaman-Su River. Destruction of the aul of Zandak”(Citation: 127).
+  pl: |-
+    23 sierpnia 1836 roku oddział pułkownika Pułły, dowódcy umocnionej Linii Sunżeńskiej, spustoszył auł Zandak nad rzeką Jaman-su.
+    Dowódca korpusu Rosen donosił ministrowi wojny o zniszczeniu w aule domów muridów i „innych najważniejszych stronników Taszew-Hadżi”(Citation: 105).
+    Czeczeński pisarz Abuzar Ajdamirow w „Chronologii historii Czeczeno-Inguszetii” odnotował: „Ekspedycja karna pułkownika Pułły na auły nad rzeką Jaman-Su. Zniszczenie aułu Zandak”(Citation: 127).
   uk: |-
     23 серпня 1836 року загін полковника Пулло, начальника Сунженської укріпленої лінії, розорив аул Зандак на річці Яман-су.
     Корпусний командир Розен доносив військовому міністрові про знищення в аулі будинків мюридів та «інших найголовніших прихильників Ташев-Хаджі»(Citation: 105).

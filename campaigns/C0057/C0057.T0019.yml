@@ -1,31 +1,21 @@
 type: procedure
 id: C0057.T0019
 campaign:
-  C0057:
-    en: Suppression of the November Uprising (1830–1831)
-    uk: Придушення Листопадового повстання (1830–1831)
-    ru: Подавление Ноябрьского восстания (1830–1831)
+  C0057: Suppression of the November Uprising (1830–1831)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: ukrainians
+  T0019: Military Intervention
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Vyslání vojsk k násilnému potlačení osvobozeneckého hnutí: oddíly vytvořené povstalci „byly v dubnu—květnu 1831 rozdrceny carskými vojsky“(Citation: 195).'
   en: 'The deployment of troops to forcibly suppress the liberation movement: the detachments created by the insurgents "were routed by the tsarist troops in April–May 1831"(Citation: 195).'
+  pl: 'Wprowadzenie wojsk, by siłą stłumić ruch wyzwoleńczy: utworzone przez powstańców oddziały „zostały w kwietniu—maju 1831 rozbite przez wojska carskie”(Citation: 195).'
   uk: 'Введення військ для силового придушення визвольного руху: створені повстанцями загони «були в квітні—травні 1831 розгромлені царськими військами»(Citation: 195).'
   ru: 'Ввод войск для силового подавления освободительного движения: созданные повстанцами отряды «были в апреле—мае 1831 разгромлены царскими войсками»(Citation: 195).'

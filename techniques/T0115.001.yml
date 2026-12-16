@@ -4,24 +4,21 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 parent:
-  T0115:
-    en: Cultural Assimilation
-    uk: Культурна асиміляція
-    ru: Культурная ассимиляция
+  T0115: Cultural Assimilation
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Replacement of the Native Language's Alphabet
-  uk: Зміна абетки рідної мови
-  ru: Смена алфавита родного языка
+  TA0005: Persistence
+name: Replacement of the Native Language's Alphabet
 contributors: []
 description:
+  cs: |-
+    V rámci kulturní asimilace mohou agresoři nuceně měnit grafický základ (abecedu) jazyka místního obyvatelstva.
+    Převedení písma původního národa na abecedu metropole uměle odřezává nové generace od veškeré dříve vydané národní literatury, historických dokumentů a kulturního dědictví a zároveň usnadňuje jazykovou unifikaci a vytváření falešného dojmu, že před příchodem kolonizátorů byl národ negramotný a neměl vlastní písmo.
   en: |-
     As part of cultural assimilation, aggressors may forcibly change the graphic basis (alphabet) of the local population's language.
     Converting the script of the Indigenous people to the metropole's alphabet artificially cuts new generations off from the body of previously published national literature, historical documents, and cultural heritage, while simultaneously facilitating linguistic unification and creating the false impression of illiteracy and the absence of a written tradition before the arrival of the colonizers.
+  pl: |-
+    W ramach asymilacji kulturowej agresorzy mogą przymusowo zmieniać podstawę graficzną (alfabet) języka miejscowej ludności.
+    Przestawienie pisma rdzennego narodu na alfabet metropolii sztucznie odcina nowe pokolenia od zasobu wydanej wcześniej literatury narodowej, dokumentów historycznych i dziedzictwa kulturowego, jednocześnie ułatwiając ujednolicanie języka i tworzenie fałszywego wrażenia analfabetyzmu i braku pisma przed przyjściem kolonizatorów.
   uk: |-
     У межах культурної асиміляції агресори можуть примусово змінювати графічну основу (абетку) мови місцевого населення.
     Переведення писемності корінного народу на абетку метрополії штучно відтинає нові покоління від масиву раніше виданої національної літератури, історичних документів і культурної спадщини, водночас полегшуючи процес мовної уніфікації та створюючи хибне враження неписьменності й безписемності до приходу колонізаторів.

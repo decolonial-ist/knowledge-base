@@ -4,23 +4,20 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Artificial Famine
-  uk: Штучний голод
-  ru: Искусственный голод
+  TA0004: Defense Impairment
+  TA0005: Persistence
+name: Artificial Famine
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou uměle vytvářet podmínky masového hladomoru nuceným zabavováním potravin, ničením zemědělské infrastruktury a blokováním cest k záchraně.
+    Tato forma nerozlišujícího teroru fyzicky vyhlazuje obyvatelstvo, čímž potlačuje probíhající vzpoury, a zároveň čistí demografickou krajinu kolonizovaných území.
   en: |-
     Aggressors may artificially create conditions of mass famine through the forcible seizure of food, the destruction of agricultural infrastructure, and the blocking of escape routes.
     This form of indiscriminate terror physically exterminates the population, suppressing ongoing revolts, while simultaneously clearing the demographic landscape of the colonized territories.
+  pl: |-
+    Agresorzy mogą sztucznie tworzyć warunki masowego głodu przez przymusowy zabór żywności, niszczenie infrastruktury rolnej i blokowanie dróg ratunku.
+    Ta forma terroru wymierzonego we wszystkich bez rozróżnienia fizycznie eksterminuje ludność, tłumiąc trwające bunty, a jednocześnie oczyszcza krajobraz demograficzny kolonizowanych terytoriów.
   uk: |-
     Агресори можуть штучно створювати умови масового голоду шляхом примусового вилучення продовольства, знищення аграрної інфраструктури та блокування шляхів порятунку.
     Ця форма невибіркового терору фізично винищує населення, придушуючи поточні повстання, і водночас зачищає демографічний ландшафт колонізованих територій.

@@ -1,37 +1,37 @@
 type: procedure
 id: C1168.T0105
 campaign:
-  C1168:
-    en: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
-    uk: 'Просіки і голод: завоювання Чечні Євдокимовим (1857-1859)'
-    ru: 'Просеки и голод: завоевание Чечни Евдокимовым (1857-1859)'
+  C1168: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Generál Jevdokimov, který velel vojskům levého křídla Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), zapsal do deníku vojenských operací ze zimy 1857: poslal generála Miščenka dolů podél Chizy-Šavdonu a „uložil mu... vyhlazovat auly, aby Čečencům vzal i samotnou myšlenku na to, že by mohli zůstat na místě svého dřívějšího bydliště“(Citation: 109).
+    Provedení je zapsáno tamtéž: „Generálmajor Miščenko spálil všechny auly a chutory na území, které mu bylo určeno; vyšlo k němu množství těch, kdo se podrobili... až 400 domácností, pod krytím části vojsk... posláno do Umachan-jurtu“(Citation: 109).
+    Na hlášení o tomto tažení odpověděl císař Alexandr II. pochvalou „za zcela úspěšné ukončení 1. období zimního tažení“(Citation: 109).
+    V listopadu 1857 týž deník shrnul výsledek výpravy proti Salatavii sousedící s Čečenskem: „Salatavie je zpustošena a spálena, takže se její obyvatelé budou muset usadit na místech bývalých salatavských aulů podél Sulaku“(Citation: 109).
+    Když impérium dobylo Veděno, hlavní město imamátu - Šamilova státu, - pevnost zničilo: „Pevnost Veděno, obsazená 1. dubna 1859 carskými vojsky, byla během pěti dnů úplně zničena“(Citation: 95).
   en: |-
     General Yevdokimov, who commanded the troops of the left wing of the Caucasus Line (the chain of imperial fortifications on Nokhchi land), recorded in the journal of military operations of the winter of 1857 that he sent General Mishchenko down the Khizy-Shavdon, "instructing him... to annihilate auls, so as to take away from the Chechens the very thought of the possibility of remaining at the site of their former dwelling"(Citation: 109).
     The execution is recorded there as well: "Major-general Mishchenko burned all the auls and hamlets in the area assigned to him; a multitude of those who had submitted came out to him... up to 400 households, under the cover of part of the troops... sent to Umakhan-yurt"(Citation: 109).
     To the report on this campaign Emperor Alexander II replied with approval "for the completely successful conclusion of the 1st period of the winter campaign"(Citation: 109).
     In November 1857 the same journal summed up the expedition against Salatavia, bordering on Chechnya: "Salatavia has been devastated and burned, so that its inhabitants will now have to settle at the sites of the former Salatavian auls along the Sulak"(Citation: 109).
     Having taken Vedeno, the capital of the Imamate - Shamil's state - the empire destroyed the fortress: "Occupied on 1 April 1859 by the tsarist troops, the Vedeno fortress was completely destroyed within five days"(Citation: 95).
+  pl: |-
+    Generał Jewdokimow, który dowodził wojskami lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), zapisał w dzienniku działań wojennych zimy 1857 roku: wysłał generała Miszczenkę w dół Chizy-Szawdonu, „polecając mu... unicestwiać auły, by odebrać Czeczenom samą myśl o tym, że mogliby zostać w miejscu, gdzie dotąd mieszkali”(Citation: 109).
+    Wykonanie zapisano tamże: „Gen. mjr Miszczenko spalił wszystkie auły i chutory na wyznaczonym mu obszarze; wyszło do niego mnóstwo tych, którzy się ukorzyli... do 400 zagród, pod osłoną części wojsk... skierowano do Umachan-Jurtu”(Citation: 109).
+    Na raport o tej kampanii cesarz Aleksander II odpowiedział pochwałą „za całkowicie pomyślne zakończenie 1. okresu kampanii zimowej”(Citation: 109).
+    W listopadzie 1857 roku ten sam dziennik podsumował wyprawę na graniczącą z Czeczenią Sałatawię: „Sałatawia jest spustoszona i spalona, tak że jej mieszkańcy będą już musieli osiedlać się w miejscach dawnych sałatawskich aułów nad Sułakiem”(Citation: 109).
+    Zdobywszy Wedeno, stolicę imamatu - państwa Szamila, - imperium zniszczyło twierdzę: „Zajęta 1 kwietnia 1859 roku przez wojska carskie twierdza Wedeno została całkowicie zniszczona w ciągu pięciu dni”(Citation: 95).
   uk: |-
     Генерал Євдокимов, який командував військами лівого крила Кавказької лінії (ланцюга імперських укріплень на землі нохчі), записав у журналі воєнних дій зими 1857 року: він направив генерала Міщенка вниз по Хізи-Шавдону, «доручивши йому... винищувати аули, щоб відняти в чеченців саму думку про можливість залишатися на місці колишнього проживання»(Citation: 109).
     Виконання записано там само: «Ген.-м. Міщенко спалив усі аули й хутори на призначеному йому просторі; до нього вийшло безліч покірних... до 400 двор., під прикриттям частини військ... відправлена в Умахан-юрт»(Citation: 109).

@@ -1,36 +1,34 @@
 type: procedure
 id: C1167.T0104
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při pogromu Čečenska v roce 1852 šly oběti mezi obyvateli do stovek.
+    18. ledna 1852 působil na řece Gojtě oddíl Barjatinského, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů): imperiální historik Volkonskij, účastník výpravy, shrnul výsledek dne - „toho dne jsme... zničili až dva tisíce usedlostí“; počet lidí zapsal takto: „Zajatců bylo vzato pouhých deset - a i ty se sotva podařilo násilím vyrvat zpod dýk kozáků. Kromě horalů padlých přímo v bitvě dosahuje počet obětí, které zahynuly v aulech na Gojtě, dvou set lidí“(Citation: 119).
+    O nájezdu na aul Gurdali 11. srpna 1852 se prameny rozcházejí: historik N. I. Pokrovskij podává Barjatinského hlášení z 21. srpna 1852 - „vyvraždil veškeré jeho obyvatelstvo kromě 52 lidí vzatých do zajetí“(Citation: 129); Volkonskij, který popsal týž den, naopak tvrdí, že aul nepadl, oddíl ustoupil s těžkými ztrátami, a lituje: „Kdybychom Gurdali skutečně zpustošili, spálili, pobili veškeré jeho obyvatelstvo... věc by dopadla významněji i užitečněji“(Citation: 119) - Barjatinského hlášení a Volkonského vyprávění popisují jeden a týž den způsobem, který se navzájem vylučuje.
+    Vyvraždění lidí bylo i vyhlášeným plánem: Voroncov, místodržitel a vrchní velitel na Kavkaze, v dopise císaři z 1.-20. března 1854 formuloval úkol uplynulé zimy - „konečné podrobení a vyvraždění zbývajících nepokojných v okolí na rovině“(Citation: 107) („nepokojní“ - v imperiálním slovníku ti, kdo se impériu nepodřídili).
   en: |-
     In the pogrom of Chechnya of 1852 the victims among the inhabitants ran into the hundreds.
     On 18 January 1852 on the Goyta river operated the detachment of Baryatinsky, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi): imperial historian Volkonsky, a participant in the march, summed up the day - "on that day we... destroyed up to two thousand households"; the count in people he recorded thus: "Only ten prisoners were taken - and even those were barely torn by force from under the daggers of the Cossacks. Apart from the highlanders who fell in the battle proper, the number of victims who perished in the auls on the Goyta reaches two hundred people"(Citation: 119).
     On the raid against the aul Gurdali of 11 August 1852 the sources diverge: historian N. I. Pokrovsky conveys Baryatinsky's report of 21 August 1852 - he "slaughtered its entire population, except for 52 people taken prisoner"(Citation: 129); Volkonsky, who described the same day, asserts that the aul did not fall, the detachment withdrew with heavy losses, and regrets: "If we had really devastated and burned Gurdali, slaughtered its entire population... the affair would have come out both more substantial and more useful"(Citation: 119) - Baryatinsky's report and Volkonsky's account describe one and the same day in mutually exclusive ways.
     The annihilation of people was also a declared plan: Vorontsov, viceroy and commander-in-chief in the Caucasus, in a letter to the Emperor of 1-20 March 1854, formulated the task of the past winter - "the final subjugation and annihilation of the remaining unpacified in the environs on the plain"(Citation: 107) ("unpacified" in the imperial lexicon means those who had not submitted to the empire).
+  pl: |-
+    W pogromie Czeczenii 1852 roku ofiary wśród mieszkańców szły w setki.
+    18 stycznia 1852 roku nad rzeką Gojtą działał oddział Bariatinskiego, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi): imperialny historyk Wołkonski, uczestnik wyprawy, podsumował dzień - „tego dnia... zniszczyliśmy do dwóch tysięcy zagród”; rachunek w ludziach zapisał tak: „Jeńców wzięto zaledwie dziesięciu - i tych ledwie zdążono wyrwać siłą spod kindżałów kozaków. Niezależnie od górali, którzy polegli w samej bitwie, liczba ofiar, które zginęły w aułach nad Gojtą, sięga dwustu osób”(Citation: 119).
+    O napadzie na auł Gurdali 11 sierpnia 1852 roku źródła mówią różnie: historyk N. I. Pokrowski przytacza raport Bariatinskiego z 21 sierpnia 1852 roku - „wyrżnął całą jego ludność, oprócz 52 osób wziętych do niewoli”(Citation: 129); Wołkonski zaś, który opisał ten sam dzień, twierdzi, że auł nie padł, oddział wycofał się z ciężkimi stratami, i żałuje: „Gdybyśmy naprawdę spustoszyli, spalili Gurdali, wybili całą jego ludność... sprawa wyszłaby i poważniej, i pożyteczniej”(Citation: 119) - raport Bariatinskiego i relacja Wołkonskiego opisują ten sam dzień tak, że jedno wyklucza drugie.
+    Eksterminacja ludzi była też ogłoszonym planem: Woroncow, namiestnik i głównodowodzący na Kaukazie, w liście do cesarza z 1-20 marca 1854 roku sformułował zadanie minionej zimy - „ostateczne ujarzmienie i eksterminacja pozostałych niepokojowych w okolicach na równinie”(Citation: 107) („niepokojowi” - w imperialnym słowniku ci, którzy nie podporządkowali się imperium).
   uk: |-
     У погромі Чечні 1852 року жертви серед жителів ішли на сотні.
     18 січня 1852 року на річці Гойті діяв загін Барятинського, що командував на лівому фланзі Кавказької лінії (ланцюга імперських укріплень на землі нохчі): імперський історик Волконський, учасник походу, підбив підсумок дня - «ми в цей день... знищили до двох тисяч дворів»; рахунок по людях він записав так: «Полонених захоплено всього лише десять людей - і тих ледве встигли вирвати силою з-під кинджалів козаків. Незалежно від горців, що полягли власне в битві, число жертв, які загинули в аулах на Гойті, сягає двохсот людей»(Citation: 119).

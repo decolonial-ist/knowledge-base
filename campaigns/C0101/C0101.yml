@@ -3,21 +3,30 @@ id: C0101
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 2014-04-12
 last_seen: 2015-02-28
 contributors: []
-name:
-  en: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
-  uk: 'Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)'
-  ru: 'Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)'
+name: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
 description:
+  cs: |-
+    Rozšíření ruské agrese zabráním správních budov na východě Ukrajiny ozbrojenými oddíly: „skupiny ozbrojených mužů nezákonně provedly dobře organizované a koordinované zabrání veřejných budov a služeben policie a bezpečnostních služeb ve městech a obcích Doněcké a Luhanské oblasti“(Citation: 236).
+    Velitel oddílu, který překročil hranici, I. Girkin („Strelkov“) později sám přiznal svou roli: „Spoušť války jsem přece jen stiskl já. Kdyby náš oddíl nepřekročil hranici, nakonec by všechno skončilo jako v Charkově, jako v Oděse“(Citation: 247).
+    Kampaň provázel teror proti místnímu obyvatelstvu, zničení letu MH17 a masivní dezinformace(Citation: 227).
+    V létě 2014 Ruská federace vyslala pravidelná vojska, což vedlo k bojům u Ilovajsku a Debalceve.
+    Monitorovací mise OSN od samého začátku zaznamenávala navezené účastníky protestů: „lidi přiváželi autobusy a platili jim za to, aby se účastnili protestů a vedli je podle určitých scénářů, včetně vyvolávání násilných incidentů“, přičemž „někteří protestující údajně přijeli z Ruské federace“(Citation: 325).
   en: |-
     The expansion of Russian aggression through the seizure of administrative buildings in eastern Ukraine by armed detachments: "groups of armed men unlawfully carried out a well-organized and coordinated seizure of public buildings and police and security service offices in towns and villages of the Donetsk and Luhansk regions"(Citation: 236).
     The commander of the detachment that crossed the border, I. Girkin ("Strelkov"), later admitted his own role: "It was I, after all, who pulled the trigger of the war. Had our detachment not crossed the border, it would all have ended as in Kharkiv, as in Odesa"(Citation: 247).
     The campaign was accompanied by terror against the local population, the downing of flight MH17, and massive disinformation(Citation: 227).
     In the summer of 2014, the Russian Federation brought in regular troops, which led to the battles near Ilovaisk and Debaltseve.
     The UN monitoring mission recorded bussed-in crowds from the outset: "people were brought in buses and paid to take part in protests and conduct them according to specific scenarios, including causing violent incidents," while "some protesters allegedly come from the Russian Federation"(Citation: 325).
+  pl: |-
+    Rozszerzenie rosyjskiej agresji przez zagarnięcie budynków administracyjnych na wschodzie Ukrainy przez uzbrojone oddziały: „grupy uzbrojonych ludzi bezprawnie przeprowadziły dobrze zorganizowane i skoordynowane zagarnięcie budynków publicznych oraz siedzib milicji i służb bezpieczeństwa w miastach i miasteczkach obwodów donieckiego i ługańskiego”(Citation: 236).
+    Dowódca oddziału, który przekroczył granicę, I. Girkin („Striełkow”), później sam przyznał swoją rolę: „Spust wojny nacisnąłem jednak ja. Gdyby nasz oddział nie przekroczył granicy, wszystko skończyłoby się w końcu tak jak w Charkowie, jak w Odessie”(Citation: 247).
+    Kampanii towarzyszyły terror wobec miejscowej ludności, zestrzelenie samolotu lotu MH17 i zmasowana dezinformacja(Citation: 227).
+    Latem 2014 roku Federacja Rosyjska wprowadziła wojska regularne, co doprowadziło do walk pod Iłowajskiem i Debalcewem.
+    Misja obserwacyjna ONZ od samego początku odnotowywała, że tłum na protesty zwożono: „ludzi przywożono autobusami i płacono im za udział w protestach i za prowadzenie ich według określonych scenariuszy, w tym za wywoływanie incydentów z użyciem przemocy”, przy czym „niektórzy protestujący, jak się twierdzi, pochodzą z Federacji Rosyjskiej”(Citation: 325).
   uk: |-
     Розширення російської агресії через захоплення адміністративних будівель на сході України збройними загонами: «групи озброєних людей незаконно здійснили добре організоване і скоординоване захоплення громадських будівель та відділень міліції і служб безпеки в містах і селищах Донецької та Луганської областей»(Citation: 236).
     Командир загону, що перейшов кордон, І. Гіркін («Стрєлков») згодом сам визнав свою роль: «Спусковий гачок війни все-таки натиснув я. Якби наш загін не перейшов кордон, у підсумку все б скінчилося, як у Харкові, як в Одесі»(Citation: 247).

@@ -4,23 +4,20 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Deportation
-  uk: Депортація
-  ru: Депортация
+  TA0005: Persistence
+  TA0004: Defense Impairment
+name: Deportation
 contributors: []
 description:
+  cs: |-
+    Agresoři se mohou uchylovat k násilnému masovému vysídlování původních národů z jejich historických území do odlehlých regionů.
+    Tato praxe fyzicky neutralizuje potenciál partyzánského nebo politického boje přímo na místě a také rozbíjí společenskou strukturu národa, čímž uvolňuje půdu pro následné zalidnění osadníky loajálními ke kolonizátorovi.
   en: |-
     Aggressors may resort to the forcible mass expulsion of Indigenous peoples from their historical territories to remote regions.
     This practice physically neutralizes the potential for local guerrilla or political struggle and destroys the social structure of the people, freeing up lands for subsequent settlement by settlers loyal to the colonizer.
+  pl: |-
+    Agresorzy mogą uciekać się do przymusowego masowego wysiedlania rdzennych narodów z ich historycznych terytoriów do odległych regionów.
+    Ta praktyka fizycznie neutralizuje potencjał walki partyzanckiej lub politycznej na miejscu, a także niszczy strukturę społeczną narodu, zwalniając ziemie pod późniejsze zasiedlenie przez osadników lojalnych wobec kolonizatora.
   uk: |-
     Агресори можуть вдаватися до насильницького масового виселення корінних народів з їхніх історичних територій у віддалені регіони.
     Ця практика фізично нейтралізує потенціал для партизанської чи політичної боротьби на місцях, а також руйнує соціальну структуру народу, вивільняючи землі для подальшого заселення лояльними до колонізатора переселенцями.

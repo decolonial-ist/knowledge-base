@@ -1,35 +1,31 @@
 type: procedure
 id: C1148.T0077
 campaign:
-  C1148:
-    en: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
-    uk: Розорення рівнинних сіл Нохчі в каральному поході Єрмолова (1826)
-    ru: Разорение равнинных сёл нохчи в карательном походе Ермолова (1826)
+  C1148: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium posílalo vojska pustošit rovinné vesnice Nochčiů a k úderu si vybíralo dobu, kdy byli obyvatelé nejzranitelnější.
+    Historik D. A. Chožajev píše, že „v lednu 1826, když se dočkal období nepříznivého pro obyvatele Čečenska, kdy bylo kvůli mrazům těžké ukrývat rodiny, zahajuje Jermolov velkou trestnou výpravu do Čečenska“, přičemž 26. ledna obsadil aul Bolšaja Ataga(Citation: 95).
+    Sám generál Jermolov v hlášení císaři Mikuláši I. z 28. května 1826 oznamoval, že vojska metodicky prosekávala cesty a obsazovala osady: 12. dubna „obsazena bez výstřelu osada Kurčali“, 16. dubna „vojska přešla k osadě Gechi“, 24. dubna „přešel k osadě Malaja Rošni, která byla nalezena prázdná“(Citation: 103).
   en: |-
     The Russian Empire sent troops to ravage the lowland villages of the Nokhchi, choosing the moment most vulnerable for the inhabitants to strike.
     Historian D. A. Khozhaev writes that «in January 1826, having waited for a period inconvenient for the inhabitants of Chechnya, when the frosts made it difficult to shelter families, Yermolov launches a large punitive campaign into Chechnya», occupying the aul of Bolshaya Ataga on January 26(Citation: 95).
     General Yermolov himself, in a report to Emperor Nicholas I dated May 28, 1826, reported that the troops were methodically cutting roads and occupying villages: on April 12 «the village of Kurchali was occupied without a shot», on the 16th «the troops moved to the village of Gekhi», and on the 24th he «moved to the village of Malaya Roshni, which was found empty»(Citation: 103).
+  pl: |-
+    Imperium Rosyjskie posyłało wojska, żeby pustoszyły równinne wsie Nochczi, wybierając na uderzenie porę, w której mieszkańcy byli najbardziej narażeni.
+    Historyk D. A. Chożajew pisze, że „w styczniu 1826 roku, doczekawszy się niedogodnego dla mieszkańców Czeczenii okresu, kiedy z powodu mrozów trudno było ukrywać rodziny, Jermołow rozpoczyna wielką wyprawę karną do Czeczenii”, zajmując 26 stycznia auł Wielka Ataga(Citation: 95).
+    Sam generał Jermołow w raporcie dla cesarza Mikołaja I z 28 maja 1826 roku donosił, że wojska metodycznie wyrąbywały drogi i zajmowały wsie: 12 kwietnia „bez wystrzału zajęto wieś Kurczali”, 16 kwietnia „wojska przeszły do wsi Gechi”, 24 kwietnia „przeszedł do wsi Mała Roszni, którą zastano pustą”(Citation: 103).
   uk: |-
     Російська імперія посилала війська розоряти рівнинні села Нохчі, обираючи для удару найуразливіший для мешканців час.
     Історик Д. А. Хожаєв пише, що «в січні 1826 року, дочекавшись незручного для жителів Чечні періоду, коли через морози стало важко переховувати сім'ї, Єрмолов починає великий каральний похід у Чечню», зайнявши 26 січня аул Велика Атага(Citation: 95).

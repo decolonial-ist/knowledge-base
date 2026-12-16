@@ -1,34 +1,28 @@
 type: procedure
 id: C1175.T0077
 campaign:
-  C1175:
-    en: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
-    uk: 'Колективні покарання епохи абрецтва: штрафи, постій військ і висилки за Зелімхана (1905-1913)'
-    ru: 'Коллективные наказания эпохи абречества: штрафы, постой войск и высылки за Зелимхана (1905-1913)'
+  C1175: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
 created: 2026-08-06
 modified: 2026-08-06
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Koncem roku 1906 trestný oddíl Ruského impéria s dělostřelectvem a kozáky obnovoval moc ve Vedenském okruhu: „vesnice Nižaloj, Nochč-Keloj, Choj a Makažoj, jejichž obyvatelé se tvrdošíjně odmítali podřídit, byly vystaveny dělostřelecké palbě“; uvádělo se, že v důsledku trestné výpravy „...větší část obyvatelstva Vedenského okruhu, zachvácená panikou, uprchla do hor, kde trpí hladem a zimou“; zatčeno bylo několik set lidí, většina byla odsouzena a poslána do vyhnanství(Citation: 125).
+    V srpnu 1908 byla „exekuci“ s hromadnými prohlídkami vystavena vesnice Cacan-Jurt(Citation: 125).
   en: |-
     At the end of 1906 a punitive detachment of the Russian Empire, with artillery and Cossacks, was restoring imperial power in the Vedeno okrug: "the villages of Nizhaloy, Nokhch-Keloy, Khoy and Makazhoy, whose residents stubbornly refused to submit, were subjected to artillery bombardment"; it was noted that as a result of the punitive expedition "...the greater part of the population of the Vedeno okrug, seized by panic, fled to the mountains, where it suffers hunger and cold"; several hundred people were arrested, most of them convicted and exiled(Citation: 125).
     In August 1908 the village of Tsatsan-Yurt was subjected to an "execution" with mass searches(Citation: 125).
+  pl: |-
+    Pod koniec 1906 roku oddział karny Imperium Rosyjskiego z artylerią i Kozakami przywracał władzę w okręgu wiedieńskim: „wsie Niżałoj, Nochcz-Kiełoj, Choj i Makażoj, których mieszkańcy uparcie odmawiali podporządkowania się, ostrzelała artyleria”; odnotowano, że na skutek ekspedycji karnej „...większa część ludności okręgu wiedieńskiego, ogarnięta paniką, uciekła w góry, gdzie cierpi głód i chłód”; aresztowano kilkuset ludzi, większość skazano i zesłano(Citation: 125).
+    W sierpniu 1908 roku „egzekucji” z masowymi rewizjami poddano wieś Cacan-Jurt(Citation: 125).
   uk: |-
     Наприкінці 1906 року каральний загін Російської імперії з артилерією і козаками відновлював владу у Веденському окрузі: «селища Ніжалой, Нохч-Келой, Хой і Макажой, жителі яких уперто відмовлялися підкорятися, були піддані артилерійському обстрілу»; зазначалося, що в результаті каральної експедиції «...більша частина населення Веденського округу, охоплена панікою, втекла в гори, де терпить голод і холод»; заарештовано кілька сотень людей, більшість засуджено і заслано(Citation: 125).
     У серпні 1908 року «екзекуції» з масовими обшуками зазнало селище Цацан-Юрт(Citation: 125).

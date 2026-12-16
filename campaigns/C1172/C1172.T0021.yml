@@ -1,31 +1,24 @@
 type: procedure
 id: C1172.T0021
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Vojenský polní soud zasedal v Grozném 4.-6. března 1878: „Ze 17 souzených osob bylo 11 odsouzeno k trestu smrti, mezi nimi Alibek-hadži, Uma Dujev, jeden z jeho synů a Dada Zalmajev“(Citation: 125); historička Z. Ch. Ibragimova počítá 18 souzených a 13 odsouzených k smrti, ostatní - k 20 letům katorgy(Citation: 251).
+    Historik D. A. Chožajev píše: „9. března 1878 v 6 hodin ráno byli ve městě Grozném na jarmarečním náměstí oběšeni a zahrabáni do společné jámy“ - a uvádí jmenný seznam jedenácti(Citation: 95); Achmadov a Chasmagomadov dodávají: poprava proběhla „za hrobového ticha a zjevného soucitu shromážděných obyvatel města s popravovanými“(Citation: 125).
+    Účastník potlačení povstání, který byl popravě přítomen, přiznal: „Ohromil mě klid, s nímž ti lidé umírali“(Citation: 251).
+    Těla, která úřady zahrabaly do společné jámy, Čečenci v noci tajně znovu pohřbili podle muslimského obřadu - historik D. A. Chožajev uvádí ústní podání o hřbitově u Samašek, historička Z. Ch. Ibragimova - o Tyrtovově háji u Grozného(Citation: 95)(Citation: 251).
   en: |-
     The field court-martial sat in Grozny on 4-6 March 1878: "Of the 17 persons tried, 11 were sentenced to death, among them Alibek-Haji, Uma Duev, one of his sons, and Dada Zalmaev"(Citation: 125); historian Z. Kh.
     Ibragimova counts 18 tried and 13 sentenced to death, the rest - to 20 years of katorga (penal labor)(Citation: 251).
@@ -33,6 +26,11 @@ description:
     A participant in the suppression who was present at the execution admitted: "I was struck by the calm with which these people died"(Citation: 251).
     The bodies, buried by the authorities in a common pit, were secretly reburied by Chechens at night according to Muslim rites - historian D. A. Khozhaev relays the tradition of a cemetery near Samashki, historian Z. Kh.
     Ibragimova - of the Tyrtov grove near Grozny(Citation: 95)(Citation: 251).
+  pl: |-
+    Wojskowy sąd polowy obradował w Groznym 4-6 marca 1878 roku: „Z 17 sądzonych osób 11 skazano na karę śmierci, w tym Alibeka-Hadżiego, Umę Dujewa, jednego z jego synów i Dadę Załmajewa”(Citation: 125); historyczka Z. Ch. Ibragimowa liczy 18 sądzonych i 13 skazanych na śmierć, a pozostałych - na 20 lat katorgi(Citation: 251).
+    Historyk D. A. Chożajew pisze: „9 marca 1878 roku o 6 rano w mieście Grozny na placu jarmarcznym zostali powieszeni i zakopani we wspólnym dole” - i podaje imienną listę jedenastu(Citation: 95); Achmadow i Chasmagomadow dodają: egzekucja odbyła się „przy grobowym milczeniu zebranych mieszkańców miasta i ich wyraźnym współczuciu dla traconych”(Citation: 125).
+    Uczestnik tłumienia powstania, obecny przy egzekucji, przyznał: „Uderzył mnie spokój, z jakim ci ludzie umierali”(Citation: 251).
+    Ciała, które władza zakopała we wspólnym dole, Czeczeni nocą potajemnie pochowali na nowo według obrządku muzułmańskiego - historyk D. A. Chożajew przytacza podanie o cmentarzu koło Samaszek, historyczka Z. Ch. Ibragimowa - o gaju Tyrtowa pod Groznym(Citation: 95)(Citation: 251).
   uk: |-
     Військово-польовий суд засідав у Грозному 4-6 березня 1878 року: «Із 17 підсудних 11 було засуджено до смертної кари, зокрема Алібек-Хаджі, Ума Дуєв, один із його синів і Дада Залмаєв»(Citation: 125); історик З. Х. Ібрагімова рахує 18 підсудних і 13 засуджених, решту - до 20 років каторги(Citation: 251).
     Історик Д. А. Хожаєв пише: «9 березня 1878 року о 6 годині ранку в місті Грозному на ярмарковій площі їх було повішено й зарито в спільній ямі» - і подає поіменний список одинадцятьох(Citation: 95); Ахмадов і Хасмагомадов додають: страта пройшла «при гробовому мовчанні та явному співчутті зібраних городян до страчуваних»(Citation: 125).

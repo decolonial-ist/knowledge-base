@@ -3,15 +3,18 @@ id: C0033
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1775-05-04
 last_seen: 1775-08-14
 contributors: []
-name:
-  en: Military Liquidation of the Zaporozhian Sich (1775)
-  uk: Військова ліквідація Запорозької Січі (1775)
-  ru: Военная ликвидация Запорожской Сечи (1775)
+name: Military Liquidation of the Zaporozhian Sich (1775)
 description:
+  cs: |-
+    Vojenské obklíčení a zničení Záporožské Siče hned po společné válce.
+    Manifest Kateřiny II. z 3. srpna 1775 (PSZRI, 1. sbírka, sv. XX, č. 14.354) oznámil: „Záporožská Sič je již zcela zničena a do budoucna se vyhlazuje i samo jméno záporožských kozáků“(Citation: 147)(Citation: 390).
+    Poslední košový ataman Kalnyševskyj „byl zatčen a poslán do vězení Soloveckého kláštera“(Citation: 192), kde strávil přes 25 let.
+    Hruševskyj popisuje mechaniku proradnosti: vláda „vedla věc pozvolna, potají, aby zastihla Záporožce zcela nepřipravené“, a generál Tekeli „vstoupil do záporožských zemí jako dobrý přítel“ - a náhle Sič oblehl.
+    Záporožcům se kladlo za vinu dokonce i vlastní hospodářství: „zakládali si vlastní polní hospodářství, a tím přetrhávali svou závislost na ruském státu“(Citation: 250).
   en: |-
     The military encirclement and destruction of the Zaporozhian Sich immediately after a joint war.
     Catherine II's manifesto of 3 August 1775 (PSZRI, coll.
@@ -20,6 +23,14 @@ description:
     The last kish otaman, Kalnyshevsky, "was arrested and sent to the prison of the Solovetsky monastery"(Citation: 192), where he spent more than 25 years.
     Hrushevsky describes the mechanics of the treachery: the government "went about the affair slowly, in secret, to catch the Zaporozhians entirely unprepared," and general Tekeli "entered the Zaporozhian lands as a good friend" - then suddenly laid siege to the Sich.
     The Zaporozhians were even faulted for their own husbandry: they "were establishing their own tillage and thereby severing their dependence on the Russian state"(Citation: 250).
+  pl: |-
+    Wojskowe okrążenie i zburzenie Siczy Zaporoskiej zaraz po wspólnej wojnie.
+    Manifest Katarzyny II z 3 sierpnia 1775 roku (PSZRI, zb.
+    1, t.
+    XX, nr 14.354) ogłosił: „Sicz Zaporoska jest już do końca zburzona, z wytępieniem na przyszłość także samej nazwy Kozaków zaporoskich”(Citation: 147)(Citation: 390).
+    Ostatni ataman koszowy Kalnyszewski „został aresztowany i wysłany do więzienia w Monasterze Sołowieckim”(Citation: 192), gdzie spędził ponad 25 lat.
+    Hruszewski opisuje mechanikę wiarołomstwa: rząd „poprowadził sprawę powoli, po kryjomu, żeby zaskoczyć Zaporożców zupełnie nieprzygotowanych”, a generał Tekeli „wszedł na ziemie zaporoskie jak dobry przyjaciel” - i nagle obległ Sicz.
+    Zaporożcom poczytywano za winę nawet własne gospodarstwo: „zakładali własną uprawę roli i tym samym zrywali swoją zależność od państwa rosyjskiego”(Citation: 250).
   uk: |-
     Військове оточення та зруйнування Запорозької Січі одразу після спільної війни.
     Маніфест Катерини II від 3 серпня 1775 року (ПСЗРІ, зібр.

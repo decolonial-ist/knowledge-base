@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Erasure and Renaming of Place Names
-  uk: Стирання та перейменування топонімів
-  ru: Стирание и переименование топонимов
+  TA0005: Persistence
+name: Erasure and Renaming of Place Names
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou cíleně nahrazovat historické zeměpisné názvy, názvy ulic, měst a regionů původního národa toponymy spojenými s kulturou, ideologií a dějinami metropole.
+    Vymazání původních názvů umožňuje kolonizátorovi vizuálně i mentálně začlenit zabraná území do svého státního prostoru a také zbavit kolonizovanou společnost fyzických znaků její národní identity a historické paměti.
   en: |-
     Aggressors may carry out the deliberate replacement of the historical geographic names, street names, city names, and region names of the Indigenous people with toponyms tied to the culture, ideology, and history of the metropole.
     Erasing the original names allows the colonizer to visually and mentally integrate the seized lands into its state space, and to deprive the colonized society of the physical markers of its national identity and historical memory.
+  pl: |-
+    Agresorzy mogą celowo zastępować historyczne nazwy geograficzne, nazwy ulic, miast i regionów rdzennego narodu nazwami miejscowymi związanymi z kulturą, ideologią i historią metropolii.
+    Wymazywanie pierwotnych nazw pozwala kolonizatorowi wizualnie i mentalnie włączyć zagarnięte ziemie do swojej przestrzeni państwowej, a także pozbawić kolonizowane społeczeństwo fizycznych wyznaczników jego tożsamości narodowej i pamięci historycznej.
   uk: |-
     Агресори можуть здійснювати цілеспрямовану заміну історичних географічних назв, найменувань вулиць, міст і регіонів корінного народу на топоніми, пов'язані з культурою, ідеологією та історією метрополії.
     Стирання оригінальних назв дає колонізаторові змогу візуально й ментально інтегрувати захоплені землі у свій державний простір, а також позбавити колонізоване суспільство фізичних маркерів його національної ідентичності та історичної пам'яті.

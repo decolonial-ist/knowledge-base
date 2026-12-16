@@ -4,25 +4,24 @@ created: 2026-08-06
 modified: 2026-08-09
 version: '1.1'
 parent:
-  T0045:
-    en: Destruction of Historical Memory
-    uk: Знищення історичної пам'яті
-    ru: Уничтожение исторической памяти
+  T0045: Destruction of Historical Memory
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Destruction of Shrines and Necropolises
-  uk: Знищення святинь і некрополів
-  ru: Уничтожение святынь и некрополей
+  TA0005: Persistence
+name: Destruction of Shrines and Necropolises
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou ničit svatyně a nekropole: pálit a bourat chrámy a mešity, bořit svatá místa, používat náhrobky jako stavební materiál.
+    Úder na místa modlitby a paměti zasahuje schopnost komunity zůstat sama sebou.
+    Zakazují to Haagský řád (článek 27), Haagská úmluva na ochranu kulturních statků (1954) a Římský statut (článek 8(2)(b)(ix)) - právě podle této skutkové podstaty vynesl Mezinárodní trestní soud první rozsudek za ničení kulturních objektů (případ Al Mahdi o Timbuktu, 2016).
   en: |-
     Aggressors may destroy shrines and necropolises: burn and demolish churches and mosques, raze holy places, turn gravestones into building material.
     A blow at the places of prayer and memory strikes at the community's very ability to remain itself.
     This is prohibited by the Hague Regulations (Article 27), the 1954 Hague Convention for the Protection of Cultural Property and the Rome Statute (Article 8(2)(b)(ix)) - the very charge on which the International Criminal Court delivered its first conviction for the destruction of cultural objects (the Al Mahdi case on Timbuktu, 2016).
+  pl: |-
+    Agresorzy mogą niszczyć miejsca święte i nekropolie: palić i burzyć świątynie i meczety, rujnować święte miejsca, przerabiać nagrobki na materiał budowlany.
+    Cios w miejsca modlitwy i pamięci uderza w zdolność wspólnoty do pozostania sobą.
+    Zakazują tego Regulamin haski (artykuł 27), Konwencja haska o ochronie dóbr kulturalnych (1954) i Statut rzymski (artykuł 8(2)(b)(ix)) - to właśnie tej zbrodni dotyczył pierwszy wyrok Międzynarodowego Trybunału Karnego za niszczenie obiektów kultury (sprawa al-Mahdiego dotycząca Timbuktu, 2016).
   uk: |-
     Агресори можуть знищувати святині та некрополі: палити і зносити храми й мечеті, руйнувати святі місця, пускати надгробки на будматеріал.
     Удар по місцях молитви і пам'яті б'є по здатності громади залишатися собою.

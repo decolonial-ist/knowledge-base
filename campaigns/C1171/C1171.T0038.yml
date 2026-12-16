@@ -1,31 +1,24 @@
 type: procedure
 id: C1171.T0038
 campaign:
-  C1171:
-    en: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
-    uk: 'Земельне пограбування: колоніальний переділ землі, малоземелля та козача колонізація Терської області (1860-1917)'
-    ru: 'Земельное ограбление: колониальный передел земли, малоземелье и казачья колонизация Терской области (1860-1917)'
+  C1171: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0038:
-    en: Economic Control
-    uk: Економічний контроль
-    ru: Экономический контроль
-people: nokhchi
+  T0038: Economic Control
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    V roce 1895 kozáci pronajali 420 tisíc děsjatin (děsjatina - o něco víc než hektar) „jurtových“ pozemků, oficiální nájemné za ně činilo přes 140 tisíc rublů ročně; navíc se pronajímaly „rezervní“ pozemky - až 65 tisíc děsjatin každý rok(Citation: 125).
+    K roku 1913 stanice pronajímaly 424 tisíc děsjatin pozemků kozáckého vojska a dostávaly 806,5 tisíce rublů nájemného a hlavními nájemci byli Čečenci - až 77 procent rolnických hospodářství(Citation: 125).
+    Pronájem se rozšířil natolik, že to správu Těrské oblasti znepokojilo: historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že se úřady „vážně obávaly, že horalé, kteří si mnoho let pronajímají tytéž pozemky, na ně nakonec mohou vznést nárok“, a kromě toho usilovaly o to, aby se v oblasti usadilo co nejvíc „přespolních“ rolníků, „a proto na konci 19. století vyšlo nařízení, které kozákům zakazovalo pronajímat svou půdu přímo horalům“(Citation: 125).
+    Užívání půdy odebrané Čečencům bylo podmíněno povolením úřadů a samo toto povolení se odvolávalo, jakmile hrozilo, že se užívání změní v právo.
   en: |-
     In 1895 the Cossacks leased out 420 thousand desiatinas (a desiatina is a little over a hectare) of "yurt" (stanitsa allotment) lands, the official rent for which came to over 140 thousand rubles a year; on top of that, "reserve" lands went out on lease - up to 65 thousand desiatinas annually(Citation: 125).
     By 1913 the stanitsas were leasing out 424 thousand desiatinas of host lands and collecting 806.5 thousand rubles in rent, and the main tenants were Chechens - up to 77 percent of peasant households(Citation: 125).
@@ -33,6 +26,11 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that the authorities "seriously feared that, by renting the same plots for many years, the highlanders might in the end lay claim to them", and, besides, sought to attach to the oblast as many "out-of-town" peasants as possible, "and therefore at the end of the 19th century an ordinance came out forbidding Cossacks to lease their land directly to the highlanders"(Citation: 125).
     The use of land taken from the Chechens was made conditional on the authorities' permission, and that permission was revoked as soon as use threatened to turn into right.
+  pl: |-
+    W 1895 roku Kozacy oddali w dzierżawę 420 tysięcy dziesięcin (dziesięcina - nieco ponad hektar) ziem „jurtowych”, za które oficjalny czynsz dzierżawny wyniósł ponad 140 tysięcy rubli rocznie; poza tym w dzierżawę szły ziemie „zapasowe” - do 65 tysięcy dziesięcin rocznie(Citation: 125).
+    Do 1913 roku stanice oddawały w dzierżawę 424 tysiące dziesięcin ziem wojska kozackiego i dostawały 806,5 tysiąca rubli czynszu, a głównymi dzierżawcami byli Czeczeni - do 77 procent gospodarstw chłopskich(Citation: 125).
+    Dzierżawa stała się tak masowa, że administracja obwodu terskiego się zaniepokoiła: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że władze „poważnie obawiały się, że dzierżawiąc te same działki przez wiele lat, górale mogą w końcu zgłosić do nich roszczenia”, a poza tym starały się osadzić w obwodzie jak najwięcej „zamiejscowych” chłopów, „i dlatego pod koniec XIX w. wyszło zarządzenie, które zakazywało Kozakom oddawać swoją ziemię w dzierżawę bezpośrednio góralom”(Citation: 125).
+    Korzystanie z ziemi odebranej Czeczenom uzależniono od zgody władz, a samą tę zgodę cofano, gdy tylko korzystanie groziło, że zamieni się w prawo.
   uk: |-
     У 1895 році козаки здали в оренду 420 тисяч десятин (десятина - трохи більше гектара) «юртових» земель, офіційна орендна плата за які склала понад 140 тисяч рублів на рік; окрім того, в оренду йшли «запасні» землі - до 65 тисяч десятин щорічно(Citation: 125).
     До 1913 року станиці здавали 424 тисячі десятин військових земель і отримували 806,5 тисячі рублів орендної плати, а основними орендарями були чеченці - до 77 відсотків селянських господарств(Citation: 125).

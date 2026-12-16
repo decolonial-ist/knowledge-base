@@ -1,31 +1,29 @@
 type: procedure
 id: C1183.T0019
 campaign:
-  C1183:
-    en: 'Non-Recognition and the Attempted Military Invasion: Moscow''s Response to the Independence of the Chechen Republic (September-November 1991)'
-    uk: 'Невизнання і спроба воєнного вторгнення: відповідь Москви на незалежність Чеченської Республіки (вересень-листопад 1991)'
-    ru: 'Непризнание и попытка военного вторжения: ответ Москвы на независимость Чеченской Республики (сентябрь-ноябрь 1991)'
+  C1183: 'Non-Recognition and the Attempted Military Invasion: Moscow''s Response to the Independence of the Chechen Republic (September-November 1991)'
 created: 2026-09-07
 modified: 2026-09-07
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    7. listopadu 1991 prezident RSFSR Jelcin podepsal dekret č. 178, bod 1: „Vyhlásit od 5 hodin 00 minut 9. listopadu 1991 do 5 hodin 00 minut 9. prosince 1991 výjimečný stav na celém území Čečensko-ingušské republiky“.
+    Týmž dekretem zavedl zákaz vycházení, zakázal mítinky a stávky, nařídil „dočasné odebrání střelných a chladných zbraní občanům, podnikům a organizacím“, prohlídky vozidel a obydlí a „vykázání narušitelů veřejného pořádku, kteří nejsou obyvateli dané lokality, do místa jejich trvalého bydliště nebo za hranice území Čečensko-ingušské republiky na jejich náklady“ a ministrovi vnitra a předsedovi KGB (předchůdce dnešní FSB) RSFSR uložil předložit „návrhy na nasazení dalších sil“(Citation: 274).
+    8. listopadu parlament Čečenské republiky, kterému předsedal Chusejn Achmadov, požadoval po Jelcinovi, aby „do 24 hodin stáhl všechny ozbrojené formace z území suverénní Čečenské republiky“, a rozhodl „informovat parlamenty a národy světa o ozbrojeném vměšování vedení Ruska do vnitřních záležitostí suverénní Čečenské republiky“(Citation: 627).
+    Novinář Cyganok v článku „Deset dní, které zrušily mír“ uvádí hlášení ministerstva vnitra RSFSR k ránu 10. listopadu: „K zajištění režimu výjimečného stavu byly do regionu Severního Kavkazu vyslány útvary ministerstva vnitra RSFSR o celkovém počtu asi 1,2 tis. osob“(Citation: 276).
+    Podle kroniky událostí 8.-9. listopadu „na vojenském letišti Chankala u Grozného přistály dva vojenské dopravní letouny s oddíly speciálních jednotek na palubě, ale bez zbraní… letiště je blokováno gardisty Dž. Dudajeva, vystoupit z letadel není možné, proto ráno 9. listopadu letadla odlétají“(Citation: 707).
+    Národní garda Čečenska a neozbrojení obyvatelé města obklíčili budovu ministerstva vnitra v Grozném; 9. listopadu první náměstek ministra vnitra RSFSR Komissarov hlásil do Moskvy: „Jsme zablokováni v budově ministerstva vnitra ČIR [Čečensko-ingušské republiky]. Jsme obklíčeni davem asi 4000 lidí, naproti stojí cisterny s benzinem“(Citation: 276).
+    9. listopadu moskevské vedení zapsalo, že „vedoucí výkonných orgánů (Barannikov [ministr vnitra SSSR], Bakatin [předseda KGB SSSR], Komissarov [první náměstek ministra vnitra RSFSR]) ve složité kritické situaci nedokázali splnit své přímé služební povinnosti“(Citation: 623).
+    Formální hlava SSSR Gorbačov odmítl dát RSFSR svazová vojska a 10. listopadu v 10:45 vnitřní vojska (předchůdci dnešní Rosgvardie) zahájila ústup z Grozného(Citation: 276).
+    11. listopadu se poslanci v Moskvě usnesli „uznat schválení Dekretu za nemožné“, zavedli „zvláštní režim vjezdu do Čečensko-ingušské republiky a výjezdu z ní, který vylučuje dovoz a vývoz zbraní“, a nařídili „parlamentní a služební (po linii ministerstva vnitra RSFSR a KGB RSFSR) vyšetřování s cílem určit osoby odpovědné za přijetí nedostatečně připravených politických a vojensko-technických rozhodnutí o vyhlášení výjimečného stavu“(Citation: 275).
   en: |-
     On 7 November 1991 the RSFSR president Yeltsin signed decree No. 178, point 1: "To introduce, from 05:00 on 9 November 1991 until 05:00 on 9 December 1991, a state of emergency on the whole territory of the Chechen-Ingush Republic".
     By the same decree he imposed a curfew, banned rallies and strikes, ordered "the temporary seizure of firearms and cold weapons from citizens, enterprises and organisations", searches of vehicles and dwellings, and "the expulsion of violators of public order who are not residents of the given locality to their place of permanent residence or beyond the territory of the Chechen-Ingush Republic at their own expense", and instructed the minister of internal affairs and the chairman of the KGB (predecessor of today's FSB) of the RSFSR to submit "proposals on bringing in additional forces"(Citation: 274).
@@ -36,6 +34,16 @@ description:
     On 9 November the Moscow leadership recorded that "the heads of the executive bodies (Barannikov [minister of internal affairs of the USSR], Bakatin [chairman of the KGB of the USSR], Komissarov [first deputy minister of internal affairs of the RSFSR]) in a difficult critical situation failed to carry out their direct official duties"(Citation: 623).
     The nominal head of the USSR, Gorbachev, refused the RSFSR the use of union troops, and on 10 November at 10:45 the internal troops (predecessors of today's Rosgvardiya) began their withdrawal from Grozny(Citation: 276).
     On 11 November the deputies in Moscow resolved "to recognise the approval of the Decree as impossible", established "a special regime of entry into and exit from the Chechen-Ingush Republic, excluding the import and export of weapons" and ordered "a parliamentary and an internal (through the MVD of the RSFSR and the KGB of the RSFSR) investigation to establish the persons responsible for taking insufficiently prepared political and military-technical decisions on the introduction of the state of emergency"(Citation: 275).
+  pl: |-
+    7 listopada 1991 roku prezydent RFSRR Jelcyn podpisał dekret nr 178, punkt 1: „Wprowadzić od godziny 5:00 9 listopada 1991 r. do godziny 5:00 9 grudnia 1991 r. stan wyjątkowy na całym terytorium Republiki Czeczeńsko-Inguskiej”.
+    Tym samym dekretem wprowadził godzinę policyjną, zakazał wieców i strajków, nakazał „czasowe odebranie obywatelom, przedsiębiorstwom i organizacjom broni palnej i białej”, przeszukiwanie pojazdów i mieszkań oraz „wydalanie osób naruszających porządek publiczny, które nie są mieszkańcami danej miejscowości, do miejsca ich stałego zamieszkania albo poza terytorium Republiki Czeczeńsko-Inguskiej na ich koszt”, a ministrowi spraw wewnętrznych i przewodniczącemu KGB (poprzednika dzisiejszej FSB) RFSRR polecił przedstawić „propozycje ściągnięcia dodatkowych sił”(Citation: 274).
+    8 listopada parlament Republiki Czeczeńskiej pod przewodnictwem Chusejna Achmadowa zażądał, by Jelcyn „w ciągu 24 godzin wycofał wszystkie formacje zbrojne z terytorium suwerennej Republiki Czeczeńskiej”, i postanowił „powiadomić parlamenty i narody świata o zbrojnej ingerencji kierownictwa Rosji w sprawy wewnętrzne suwerennej Republiki Czeczeńskiej”(Citation: 627).
+    Dziennikarz Cyganok w artykule „Dziesięć dni, które odwołały pokój” przytacza raport ministerstwa spraw wewnętrznych RFSRR z rana 10 listopada: „Dla zapewnienia reżimu stanu wyjątkowego do regionu Kaukazu Północnego skierowano pododdziały MSW RFSRR o łącznej liczebności około 1,2 tys. ludzi”(Citation: 276).
+    Według kroniki wydarzeń 8-9 listopada „na lotnisku wojskowym Chankała pod Groznym wylądowały dwa wojskowe samoloty transportowe z oddziałami specnazu na pokładzie, ale bez broni… lotnisko blokują gwardziści Dż.Dudajewa, wyjście z samolotów jest niemożliwe, dlatego rano 9 listopada samoloty odlatują”(Citation: 707).
+    Gwardia Narodowa Czeczenii i nieuzbrojeni mieszkańcy miasta otoczyli gmach ministerstwa spraw wewnętrznych w Groznym; 9 listopada pierwszy zastępca ministra spraw wewnętrznych RFSRR Komissarow meldował do Moskwy: „Jesteśmy zablokowani w gmachu MSW CzIR [Republiki Czeczeńsko-Inguskiej]. Otacza nas tłum liczący około 4000 osób, naprzeciwko stoją cysterny z benzyną”(Citation: 276).
+    9 listopada moskiewskie kierownictwo zapisało, że „szefowie organów wykonawczych (Barannikow [minister spraw wewnętrznych ZSRR], Bakatin [przewodniczący KGB ZSRR], Komissarow [pierwszy zastępca ministra spraw wewnętrznych RFSRR]) w trudnej, krytycznej sytuacji nie zdołali wypełnić swoich bezpośrednich obowiązków służbowych”(Citation: 623).
+    Formalny przywódca ZSRR Gorbaczow odmówił RFSRR wojsk związkowych i 10 listopada o 10:45 wojska wewnętrzne (poprzednicy dzisiejszej Rosgwardii) zaczęły wycofywać się z Groznego(Citation: 276).
+    11 listopada deputowani w Moskwie postanowili „uznać zatwierdzenie Dekretu za niemożliwe”, ustanowili „szczególny tryb wjazdu do Republiki Czeczeńsko-Inguskiej i wyjazdu z niej, wykluczający wwóz i wywóz broni” i zarządzili „parlamentarne i służbowe (po linii MSW RFSRR i KGB RFSRR) dochodzenie w celu ustalenia osób odpowiedzialnych za podjęcie niedostatecznie przygotowanych decyzji politycznych i wojskowo-technicznych o wprowadzeniu stanu wyjątkowego”(Citation: 275).
   uk: |-
     7 листопада 1991 року президент РРФСР Єльцин підписав указ № 178, пункт 1: «Запровадити з 5 години 00 хвилин 9 листопада 1991 р. до 5 години 00 хвилин 9 грудня 1991 р. надзвичайний стан на всій території Чечено-Інгушської Республіки».
     Тим самим указом він запровадив комендантську годину, заборонив мітинги і страйки, наказав «тимчасове вилучення у громадян, підприємств та організацій вогнепальної і холодної зброї», огляд транспорту і житла та «видворення порушників громадського порядку, які не є жителями даної місцевості, до місця їхнього постійного проживання або за межі території Чечено-Інгушської Республіки за їхній рахунок», а міністрові внутрішніх справ і голові КДБ (попередника сучасної ФСБ) РРФСР доручив подати «пропозиції щодо залучення додаткових сил»(Citation: 274).

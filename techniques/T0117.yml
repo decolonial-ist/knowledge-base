@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Demographic Assimilation
-  uk: Демографічна асиміляція
-  ru: Демографическая ассимиляция
+  TA0005: Persistence
+name: Demographic Assimilation
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou cíleně měnit demografické a etnické složení zabraného regionu, aby původní národ rozpustili v mase osadníků.
+    Umělá přeměna struktury obyvatelstva umožňuje kolonizátorovi marginalizovat kolonizovanou společnost na její vlastní zemi, zbavit ji postavení demografické většiny a potlačit potenciál k národnímu obrození v budoucích generacích.
   en: |-
     Aggressors may deliberately alter the demographic and ethnic composition of a seized region in order to dissolve the indigenous people in a mass of settlers.
     Artificial transformation of the population structure allows the colonizer to marginalize the colonized society on its own land, strip it of its status as the demographic majority, and suppress its potential for national revival in future generations.
+  pl: |-
+    Agresorzy mogą celowo zmieniać skład demograficzny i etniczny zagarniętego regionu, aby roztopić rdzenny naród w masie osadników.
+    Sztuczne przekształcenie struktury ludności pozwala kolonizatorowi zmarginalizować kolonizowane społeczeństwo na jego własnej ziemi, pozbawić je statusu większości demograficznej i stłumić potencjał odrodzenia narodowego w przyszłych pokoleniach.
   uk: |-
     Агресори можуть цілеспрямовано змінювати демографічний та етнічний склад захопленого регіону для розчинення корінного народу в масі переселенців.
     Штучна трансформація структури населення дозволяє колонізатору маргіналізувати колонізоване суспільство на його власній землі, позбавити його статусу демографічної більшості та придушити потенціал до національного відродження в майбутніх поколіннях.

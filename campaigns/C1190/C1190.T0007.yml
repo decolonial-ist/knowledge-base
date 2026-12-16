@@ -1,31 +1,33 @@
 type: procedure
 id: C1190.T0007
 campaign:
-  C1190:
-    en: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
-    uk: '«Бомби обрушилися на аули»: репресії та повітряні удари по гірській Чечні напередодні депортації (1941-1942)'
-    ru: '«Бомбы обрушились на аулы»: репрессии и воздушные удары по горной Чечне накануне депортации (1941-1942)'
+  C1190: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0007:
-    en: Imposition of Its Own Picture of Reality
-    uk: Нав'язування власної картини реальності
-    ru: Навязывание своей картины реальности
-people: nokhchi
+  T0007: Imposition of Its Own Picture of Reality
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR prohlásil hospodářský protest Čečenců za „povstání“ organizované „fašistickými agenty“.
+    Stranické orgány sovětské koloniální správy Čečensko-Ingušska daly „na popud NKVD-NKGB“ protestu z konce října 1941 jméno, které historici uvádějí takto: „otevřené protisovětské ‚kulacko-banditské povstání‘“; samotné události, jak píší historici J. Z. Achmadov a E. Ch. Chasmagomadov, nesly „rysy sociálního protestu“(Citation: 125).
+    Tato verze se uchytila v dokumentech: v hlášení velitele 141. pluku vnitřních vojsk NKVD (předchůdců dnešní Rosgvardie) podplukovníka Chaluchajeva z 26. června 1943 je říjen 1941 popsán takto: „německo-fašistickými agenty bylo vyvoláno ozbrojené kontrarevoluční povstání“(Citation: 533).
+    Počty tajných služeb odporovaly obrazu, který tyto služby vnucovaly: za celý rok 1941 orgány NKVD zlikvidovaly 12 „band“ o celkovém počtu do 100 lidí a zaznamenaly čtyři „projevy banditismu“, při nichž zahynulo devět lidí(Citation: 125).
+    Za těmito čísly žádné povstání není: ve všech „bandách“, které NKVD za rok napočítala a zlikvidovala, bylo do sta lidí na celé Čečensko a ve střetech zahynulo devět.
+    Dezerce, kterou kolonizátor přičetl čečenskému národu, byla dezercí nováčků, a ne frontových vojáků - ve zprávě náčelníka správy ministerstva vnitra Grozněnské oblasti Děmenťjeva z roku 1956 stojí: při první mobilizaci „cestou na místo odeslání dezertovalo 450 lidí, odvodu se vyhnulo 269 lidí“(Citation: 533), a historici potvrzují: zadržení dezertéři byli „vůbec ne z fronty, ale z útvarů, které se formovaly v Grozném nebo jím projížděly“(Citation: 125).
+    O dezerci z fronty J. Z. Achmadov a E. Ch. Chasmagomadov píší: „za prvních šest měsíců války jsou známy případy dezerce 38 lidí z první linie“; přitom, jak píší, k „dezertérům“ v Čečensko-Ingušsku „začali počítat i ty, kdo utekli před smrtí z ‚pracovní armády‘ nebo se vyhnuli mobilizaci do ní“, a oni také píší o evidenci: „Za toho, kdo se ‚vyhnul‘, ne-li rovnou za dezertéra, byli považováni i ti, kdo se na první výzvu nedostavili k odvodu, třeba kvůli invaliditě nebo vlastní smrti“(Citation: 125).
+    Historici poznamenávají, že odhady se opíraly „výhradně o údaje ústředního aparátu NKVD Čečensko-ingušské ASSR“ a „skutečné tu bylo jen bombardování čečenských aulů a chutorů sovětským letectvem. Všechno ostatní je s otazníkem“(Citation: 125).
+    Vojenské komisariáty provedly tři odvody: 29. srpna - 2. září 1941 (odvodu podléhalo 8 tisíc lidí), v říjnu 1941 (4733 lidí) a 17.-25. března 1942: „Odvodu podléhalo 14 577 osob, z nichž bylo odvedeno jen 4395“(Citation: 533) - lidé se odvodu hromadně vyhýbali.
+    V dubnu 1942 SSSR odvody Čečenců a Ingušů zrušil úplně - v Děmenťjevově zprávě stojí: „V souvislosti s tím následoval v dubnu 1942 rozkaz NKO SSSR o zrušení odvodů Čečenců a Ingušů do armády“(Citation: 533) (NKO - ministerstvo obrany SSSR).
+    Čečenský historik A. G. Avtorchanov, který psal v emigraci, datuje osvobození od služby únorem 1942 a zdůvodnění rozkazu uvádí slovy „Čečenci a Inguši z náboženského přesvědčení odmítají jíst vepřové“(Citation: 369).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že zastavení odvodů v březnu 1942 dosáhly orgány NKVD, a oficiální zdůvodnění uvádějí takto: „zastavení odvodů se zdůvodňovalo div ne péčí o Čečence a Inguše, dokonce i tím, že jim nelze zajistit masitou stravu (horalé nejedli vepřové a skopového a hovězího v konzervách nebylo připraveno prakticky nic)“(Citation: 125).
+    O dva roky později SSSR obvinil národ, který sám z odvodů vyřadil, z vyhýbání se službě a z přecházení k nepříteli; na tomto obvinění kolonizátor postavil dekret o deportaci národa z jeho země v roce 1944, známé jako operace „Čečevica“ (kampaň C1180) a později uznané za genocidu čečenského národa: Ruskem v roce 1991(Citation: 550), Evropským parlamentem v roce 2004(Citation: 551) a Ukrajinou v roce 2022(Citation: 552).
   en: |-
     The USSR declared the economic protest of the Chechens an "uprising" organized by "fascist agents".
     The party organs of the Soviet colonial administration of Checheno-Ingushetia, "at the prompting of the NKVD-NKGB", gave the protest of late October 1941 a name the historians render as: "an open anti-Soviet 'kulak-bandit uprising'"; the events themselves, as the historians Ya.
@@ -46,6 +48,20 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that it was the NKVD organs (a predecessor of today's FSB) that obtained the halt of the call-up in March 1942, and render the official motivation thus: "the halt of the call-up was motivated all but by care for the Chechens and Ingush, even by the impossibility of providing their nourishment with meat (the highlanders did not eat pork, and there was practically no mutton or beef laid in as canned food)"(Citation: 125).
     Two years later the USSR accused the people it had itself removed from the call-up of evading service and going over to the enemy; on this accusation the colonizer built the decree deporting the people from its own lands in 1944, known as Operation "Chechevitsa" ("Lentil") (campaign C1180) and later recognized as genocide of the Chechen people: by Russia in 1991(Citation: 550), by the European Parliament in 2004(Citation: 551) and by Ukraine in 2022(Citation: 552).
+  pl: |-
+    ZSRR ogłosił gospodarczy protest Czeczenów „powstaniem”, zorganizowanym przez „faszystowskich agentów”.
+    Organy partyjne sowieckiej administracji kolonialnej Czeczeno-Inguszetii, „za podpowiedzią NKWD-NKGB”, nadały protestowi z końca października 1941 roku nazwę, którą historycy przytaczają tak: „otwarte antysowieckie «kułacko-bandyckie powstanie»”; same wydarzenia, jak piszą historycy J. Z. Achmadow i E. Ch. Chasmagomadow, nosiły „cechy protestu społecznego”(Citation: 125).
+    Ta wersja utrwaliła się w dokumentach: w raporcie dowódcy 141 pułku wojsk wewnętrznych NKWD (poprzedników dzisiejszej Rosgwardii) podpułkownika Chałuchajewa z 26 czerwca 1943 roku październik 1941 roku opisano tak: „niemiecko-faszystowscy agenci wzniecili zbrojne kontrrewolucyjne powstanie”(Citation: 533).
+    Rachunek służb specjalnych przeczył obrazowi, który narzucały: przez cały 1941 rok organy NKWD zlikwidowały 12 „band” liczących łącznie do 100 osób i odnotowały cztery „przejawy bandytyzmu”, w których zginęło dziewięć osób(Citation: 125).
+    Za tymi liczbami nie ma powstania: we wszystkich „bandach”, które NKWD naliczyło i zlikwidowało w ciągu roku, było do stu osób na całą Czeczenię, a w starciach zginęło dziewięć.
+    Dezercja, którą kolonizator zarzucił narodowi czeczeńskiemu, była dezercją rekrutów, a nie żołnierzy z frontu - w notatce naczelnika zarządu Ministerstwa Spraw Wewnętrznych obwodu grozneńskiego Diemientjewa z 1956 roku napisano: podczas pierwszej mobilizacji „zdezerterowało w drodze do miejsca odprawy 450 osób, uchyliło się od poboru 269 osób”(Citation: 533), a historycy potwierdzają: zatrzymani dezerterzy byli „bynajmniej nie z frontu, lecz z jednostek, które formowano w Groznym albo które przez niego przejeżdżały”(Citation: 125).
+    O dezercji z frontu J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „z pierwszych sześciu miesięcy wojny znane są przypadki dezercji z pierwszej linii 38 osób”; przy tym, jak piszą, do „dezerterów” w Czeczeno-Inguszetii „zaczęto zaliczać także tych, którzy uciekli przed śmiercią z «armii pracy» albo uchylili się od mobilizacji do niej”, i oni też piszą o ewidencji: „Za «uchylających się», a nawet za dezerterów uważano także tych, którzy na pierwsze wezwanie nie stawili się w punktach poborowych, choćby z powodu inwalidztwa albo własnej śmierci”(Citation: 125).
+    Historycy zaznaczają, że oceny opierały się „wyłącznie na danych centralnego aparatu NKWD CzIASRR”, a „realne były tu tylko bombardowania czeczeńskich aułów i chutorów przez sowieckie lotnictwo. Cała reszta stoi pod znakiem zapytania”(Citation: 125).
+    Komisariaty wojskowe przeprowadziły trzy pobory: 29 sierpnia - 2 września 1941 roku (poborowi podlegało 8 tysięcy osób), w październiku 1941 roku (4733 osoby) i 17-25 marca 1942 roku: „Poborowi podlegało 14 577 os., z których powołano tylko 4395”(Citation: 533) - ludzie masowo uchylali się od poboru.
+    W kwietniu 1942 roku ZSRR w ogóle zniósł pobór Czeczenów i Inguszów - w notatce Diemientjewa napisano: „W związku z tym w kwietniu 1942 r. wydano rozkaz NKO ZSRR o zniesieniu poboru Czeczenów i Inguszów do armii”(Citation: 533) (NKO - ministerstwo obrony ZSRR).
+    Czeczeński historyk A. G. Awtorchanow, który pisał na emigracji, datuje zwolnienie ze służby na luty 1942 roku i przytacza uzasadnienie rozkazu słowami „Czeczeni i Ingusze z powodu przekonań religijnych odmawiają jedzenia wieprzowiny”(Citation: 369).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że wstrzymanie poboru w marcu 1942 roku wywalczyły organy NKWD, a oficjalne uzasadnienie przytaczają tak: „wstrzymanie poboru uzasadniano niemal troską o Czeczenów i Inguszów, a nawet tym, że nie da się zapewnić im mięsa do jedzenia (górale nie jedli wieprzowiny, a baraniny i wołowiny w konserwach praktycznie nie przygotowano)”(Citation: 125).
+    Dwa lata później ZSRR oskarżył naród, który sam odsunął od poboru, o uchylanie się od służby i przechodzenie na stronę przeciwnika; na tym oskarżeniu kolonizator oparł dekret o deportacji narodu z jego ziem w 1944 roku, znanej jako operacja „Czeczewica” (kampania C1180) i później uznanej za ludobójstwo narodu czeczeńskiego: przez Rosję w 1991 roku(Citation: 550), przez Parlament Europejski w 2004 roku(Citation: 551) i przez Ukrainę w 2022 roku(Citation: 552).
   uk: |-
     СРСР оголосив господарський протест чеченців «повстанням», організованим «фашистськими агентами».
     Партійні органи радянської колоніальної адміністрації Чечено-Інгушетії, «за підказкою НКВД-НКГБ», дали протестові кінця жовтня 1941 року ім'я, яке історики наводять так: «відкрите антирадянське «куркульсько-бандитське повстання»»; самі події, як пишуть історики Я. З. Ахмадов і Е. Х. Хасмагомадов, мали «риси соціального протесту»(Citation: 125).

@@ -3,15 +3,21 @@ id: C1109
 created: 2026-06-12
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1571-01-01
 last_seen: 1653-01-01
 contributors: []
-name:
-  en: Cyclical Rebuilding and Elimination of Fortifications on the Sunzha River (1571–1653)
-  uk: Циклічна перебудова та ліквідація укріплень на річці Сунжа (1571–1653)
-  ru: Циклическая перестройка и ликвидация укреплений на реке Сунжа (1571–1653)
+name: Cyclical Rebuilding and Elimination of Fortifications on the Sunzha River (1571–1653)
 description:
+  cs: |-
+    Pravidelná armáda Moskevského carství cyklicky likvidovala a obnovovala svou vojenskou přítomnost na území Nochčiů při ústí řeky Sunži.
+    První vojenská základna, postavená v roce 1567, byla brzy zničena: historička J. N. Kuševová uvádí, že „město z roku 1567 bylo kolem roku 1571 strženo“(Citation: 83).
+    Důvod likvidace základny uvádí vojenský historik V. A. Potto: byla „brzy zničena, aby se vyhovělo tureckému sultánovi“(Citation: 74).
+    Později vojenskou přítomnost na území Nochčiů obnovili: historička J. N. Kuševová píše, že „v letech 1577 - 1578... bylo ruské město obnoveno na řece Těreku při ústí Sunži“(Citation: 83).
+    Také druhá vojenská základna však byla zlikvidována: historička J. N. Kuševová uvádí, že toto „ruské město bylo rovněž brzy zpustošeno na chánův požadavek“(Citation: 83).
+    Další opevnění bylo mnohokrát přestavováno: editorka sborníku dokumentů J. N. Kuševová uvádí, že vojenské síly Moskevského carství „ostroh znovu stavěly v letech 1590 a 1635“(Citation: 82), a také poznamenává, že mezitím „byla pevnost z politických důvodů v roce 1605 opuštěna“(Citation: 82).
+    Pokus uchytit se na území Nochčiů přišel později: editorka sborníku dokumentů J. N. Kuševová zaznamenává, že „v roce 1651 byl na levém břehu Sunži znovu postaven ruský ostroh“(Citation: 82).
+    Brzy však byl definitivně zlikvidován: editorka sborníku J. N. Kuševová uvádí, že „v roce 1653 byl ostroh spálen perskými vojsky a už se neobnovoval“(Citation: 82).
   en: |-
     The Regular Army of the Tsardom of Muscovy carried out the cyclical elimination and renewal of its military presence on the lands of the Nokhchi at the mouth of the Sunzha River.
     The first military base, built in 1567, was soon destroyed: historian E. N. Kusheva notes that "the town of 1567 was demolished around 1571"(Citation: 83).
@@ -21,6 +27,15 @@ description:
     The subsequent fortification was rebuilt many times: E. N. Kusheva, compiler of a collection of documents, indicates that the military forces of the Tsardom of Muscovy "rebuilt the ostrog in 1590 and 1635"(Citation: 82), and also notes that in the intervals "the fortress was abandoned for political reasons in 1605"(Citation: 82).
     Another attempt to gain a foothold on the lands of the Nokhchi took place later: E. N. Kusheva, compiler of the collection of documents, records that "in 1651 a Russian ostrog was built anew on the left bank of the Sunzha"(Citation: 82).
     However, it was soon eliminated for good: compiler E. N. Kusheva indicates that "in 1653 the ostrog was burned by Persian troops and was never rebuilt"(Citation: 82).
+  pl: |-
+    Armia regularna Carstwa Moskiewskiego cyklicznie likwidowała i wznawiała obecność wojskową na ziemiach Nochczi u ujścia rzeki Sunży.
+    Pierwszą bazę wojskową, zbudowaną w 1567 roku, wkrótce zniszczono: historyczka J. N. Kuszewa zaznacza, że „gród z 1567 r. został około 1571 r. zburzony”(Citation: 83).
+    Przyczynę likwidacji bazy podaje historyk wojskowości W. A. Potto: została ona „wkrótce zniszczona, by dogodzić tureckiemu sułtanowi”(Citation: 74).
+    Później obecność wojskową na ziemiach Nochczi wznowiono: historyczka J. N. Kuszewa pisze, że „w latach 1577 - 1578... rosyjski gród odbudowano nad rzeką Terek, u ujścia Sunży”(Citation: 83).
+    Jednak drugą bazę wojskową także zlikwidowano: historyczka J. N. Kuszewa wskazuje, że ten „rosyjski gród również wkrótce zniszczono na żądanie chana”(Citation: 83).
+    Kolejne umocnienie wielokrotnie przebudowywano: redaktorka zbioru dokumentów J. N. Kuszewa wskazuje, że siły zbrojne Carstwa Moskiewskiego „ostróg odbudowywały w latach 1590, 1635”(Citation: 82), a także zaznacza, że w przerwach „twierdzę z przyczyn politycznych opuszczono w 1605 r.”(Citation: 82).
+    Próbę umocnienia się na ziemiach Nochczi podjęto później: redaktorka zbioru dokumentów J. N. Kuszewa odnotowuje, że „w 1651 r. na lewym brzegu Sunży znów zbudowano rosyjski ostróg”(Citation: 82).
+    Jednak wkrótce zlikwidowano go ostatecznie: redaktorka zbioru J. N. Kuszewa wskazuje, że „w 1653 r. ostróg spaliły wojska perskie i więcej go nie odbudowano”(Citation: 82).
   uk: |-
     Регулярна армія Московського царства здійснювала циклічну ліквідацію та відновлення військової присутності на землях Нохчі в гирлі річки Сунжі.
     Зведена 1567 року перша військова база була невдовзі знищена: історик Е. Н. Кушева зазначає, що «місто 1567 р. було близько 1571 р. знесене»(Citation: 83).

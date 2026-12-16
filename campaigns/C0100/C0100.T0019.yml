@@ -1,35 +1,31 @@
 type: procedure
 id: C0100.T0019
 campaign:
-  C0100:
-    en: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
-    uk: 'Початок російсько-української війни: Збройне вторгнення та окупація Криму (2014)'
-    ru: 'Начало российско-украинской войны: Вооруженное вторжение и оккупация Крыма (2014)'
+  C0100: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
 created: 2026-04-27
 modified: 2026-08-08
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: ukrainians
+  T0019: Military Intervention
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Použití pravidelných vojsk bez rozlišovacích znaků k získání kontroly nad poloostrovem.
+    O rok později to V. Putin přiznal na „přímé lince“ 17. dubna 2014: „za zády sil sebeobrany Krymu se samozřejmě postavili naši vojáci. Jednali velmi korektně, ale… rozhodně a profesionálně“(Citation: 203).
+    Ukrajinské posádky na poloostrově byly zablokovány a odzbrojeny, což Putin přiznal sám: „a to, jak byly odzbrojeny ukrajinské jednotky - to všechno bylo provedeno tak rychle, až vznikal dojem, že se to neuvěřitelně dlouho připravovalo“(Citation: 203).
   en: |-
     The use of regular troops without insignia to establish control over the peninsula.
     A year later V. Putin admitted it on his call-in show of 17 April 2014: "behind the backs of Crimea's self-defense forces, our servicemen, of course, stood. They acted very correctly, but… decisively and professionally"(Citation: 203).
     Ukrainian garrisons on the peninsula were blockaded and disarmed, as Putin himself admitted: "and the way the Ukrainian units were disarmed - all of this was done so swiftly that it seemed it had been prepared for an incredibly long time"(Citation: 203).
+  pl: |-
+    Użycie regularnych wojsk bez oznak rozpoznawczych do ustanowienia kontroli nad półwyspem.
+    Rok później przyznał to W. Putin na „bezpośredniej linii” 17 kwietnia 2014 roku: „za plecami sił samoobrony Krymu oczywiście stanęli nasi żołnierze. Działali bardzo poprawnie, ale… zdecydowanie i profesjonalnie”(Citation: 203).
+    Ukraińskie garnizony na półwyspie zostały zablokowane i rozbrojone, co Putin sam przyznał: „i to, jak rozbrojono ukraińskie jednostki - wszystko to zrobiono tak błyskawicznie, że powstawało wrażenie, iż przygotowywano to niewiarygodnie długo”(Citation: 203).
   uk: |-
     Використання регулярних військ без розпізнавальних знаків для встановлення контролю над півостровом.
     Через рік це визнав В. Путін на «прямій лінії» 17 квітня 2014 року: «за спиною сил самооборони Криму, звичайно, стали наші військовослужбовці. Вони діяли дуже коректно, але… рішуче і професійно»(Citation: 203).

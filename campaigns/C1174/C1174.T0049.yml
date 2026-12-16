@@ -1,35 +1,31 @@
 type: procedure
 id: C1174.T0049
 campaign:
-  C1174:
-    en: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
-    uk: 'Денікінський терор у Чечні: зруйновані аули і 15 тисяч загиблих (1919)'
-    ru: 'Деникинский террор в Чечне: разрушенные аулы и 15 тысяч погибших (1919)'
+  C1174: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: nokhchi
+  T0049: Forced Mobilization
+people: Nokhchi
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V únoru 1919 Dobrovolnická armáda vyhlásila na sjezdu v Aldách mobilizaci horalů - na náklady samotných vesnic: „vesnice byly povinny mobilizované vystrojit a vydržovat na vlastní náklady“(Citation: 125).
+    Generál Alijev, jmenovaný vládcem Čečenska, mobilizaci provedl: „Takto shromážděných 200-300 jezdců (spolu s Kabardinci a Inguši) se účastnilo potlačování rolnických nepokojů na Stavropolsku“(Citation: 125).
+    Historička J. F. Župikova uvádí závěr badatele P. Aptěkara o příčinách povstání Čečenců proti Děnikinovi: „násilné mobilizace a rekvizice potravin pro Děnikinovu armádu“(Citation: 256).
   en: |-
     In February 1919 the Volunteer Army announced at the congress in Aldy a mobilization of the highlanders - at the villages' own expense: "the villages were obliged to equip and maintain the mobilized at their own cost"(Citation: 125).
     General Aliev, the appointed ruler of Chechnya, carried out the mobilization: "The 200-300 horsemen assembled in this way (together with Kabardians and Ingush) took part in the suppression of peasant unrest in the Stavropol region"(Citation: 125).
     Historian E. F. Zhupikova conveys the conclusion of the researcher P. Aptekar on the causes of the Chechens' uprising against Denikin: "the forcible mobilizations and requisitions of provisions for Denikin's army"(Citation: 256).
+  pl: |-
+    W lutym 1919 roku Armia Ochotnicza ogłosiła na zjeździe w Ałdach mobilizację górali - na koszt samych wsi: „wsie były zobowiązane wyposażyć i utrzymywać zmobilizowanych na własny koszt”(Citation: 125).
+    Mianowany rządcą Czeczenii generał Alijew przeprowadził mobilizację: „Zebranych w ten sposób 200-300 jeźdźców (razem z Kabardyjczykami i Inguszami) brało udział w tłumieniu chłopskich rozruchów na Stawropolszczyźnie”(Citation: 125).
+    Historyczka J. F. Żupikowa przytacza wniosek badacza P. Aptiekara o przyczynach powstania Czeczenów przeciw Denikinowi: „przymusowe mobilizacje i rekwizycje żywności dla armii Denikina”(Citation: 256).
   uk: |-
     У лютому 1919 року Добровольча армія оголосила на з'їзді в Алдах мобілізацію горців - коштом самих сіл: «селища зобов'язані були споряджати й утримувати мобілізованих за свій рахунок»(Citation: 125).
     Призначений правителем Чечні генерал Алієв провів мобілізацію: «Зібрані в такий спосіб 200-300 вершників (разом з кабардинцями та інгушами) брали участь у придушенні селянських заворушень на Ставропіллі»(Citation: 125).

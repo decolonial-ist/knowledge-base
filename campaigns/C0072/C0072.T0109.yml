@@ -1,34 +1,43 @@
 type: procedure
 id: C0072.T0109
 campaign:
-  C0072:
-    en: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
-    uk: 'Радянсько-Українська війна: перше вторгнення і маріонетковий уряд (грудень 1917 - квітень 1918)'
-    ru: 'Советско-Украинская война: первое вторжение и марионеточное правительство (декабрь 1917 - апрель 1918)'
+  C0072: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
 created: 2026-08-12
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0109:
-    en: Sham Expression of Popular Will
-    uk: Імітація народного волевиявлення
-    ru: Имитация народного волеизъявления
-people: ukrainians
+  T0109: Sham Expression of Popular Will
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0020:
-    en: Controlled Opposition
-    uk: Підконтрольна опозиція
-    ru: Подконтрольная оппозиция
+  S0020: Controlled Opposition
 contributors:
-- en: Palii Svitodar
-  uk: Палій Світодар
-  ru: Палий Светодар
+- Palii Svitodar
 description:
+  cs: |-
+    V prosinci 1917 uspořádali bolševici v Charkově fiktivní „všeukrajinský“ sjezd, aby uchvácení moci v Ukrajině dodali zdání projevu vůle lidu.
+    Volená shromáždění dělníků a vojáků, jejichž prostřednictvím se bolševici pokoušeli uchvátit moc, se sjela na skutečný Všeukrajinský sjezd sovětů v Kyjevě 4.–6. (17.–19.) prosince 1917.
+    Na skutečném sjezdu si Ukrajinci bolševiků téměř nevšimli: z více než 2500 delegátů „bolševiky zastupovalo jen 150“ a sjezd podpořil Centrální radu(Citation: 185).
+    Komunisté se rozhodli nevzdat.
+    Zatonskyj (jeden z nich, později člen loutkové vlády v Charkově) vzpomínal: „delegáti sjezdu, samí bolševici kromě dvou nebo tří levých eserů, se ilegálně sešli v místnostech odborů a usnesli se prohlásit se za plnomocný Sjezd sovětů země, zvolit Ústřední výkonný výbor a vládu sovětské Ukrajiny a po přesunu do Charkova se pustit do otevřeného boje s Centrální radou“(Citation: 492).
+    Nový „sjezd“ se sešel ve městě, které už zabrala ruská vojska.
+    Historik Stanislav Kulčyckyj píše: „den před zahájením sjezdu sovětů byla posádka Centrální rady v Charkově odzbrojena vojsky V. Antonova-Ovsejenka, kterého Rada lidových komisařů pověřila obsadit Ukrajinu silou zbraní“(Citation: 494).
+    9. (22.) prosince byl v Charkově zahájen oblastní sjezd sovětů Donbasu a Kryvorižska.
+    Při ověřování mandátů delegátů napočítali 77 lidí s hlasovacím právem a dalších 6 bez hlasovacího práva.
+    Na Donbasu a v Kryvorižsku bylo 140 volených shromáždění dělníků a vojáků, ale delegáty vyslalo jen 46 z nich.
+    Podle pravidla předchozího oblastního sjezdu bylo možné zasedat jen za přítomnosti delegátů od poloviny těchto shromáždění.
+    Ti, kdo se sešli v Charkově, toto pravidlo zrušili hlasováním, 46 proti 18, přičemž 5 se zdrželo, a prohlásili se za oprávněné zasedat.
+    Poté se na shromážděné obrátili delegáti, kteří odešli z Kyjeva.
+    Většinou 43 proti 11 se shromáždění usneslo „sloučit se se zástupci Krajového sjezdu a nazvat sjezd ‚sjezdem sovětů dělnických a vojenských zástupců Ukrajiny za účasti části rolnických zástupců‘“(Citation: 600).
+    Tak shromáždění jedné oblasti promluvilo jménem celé Ukrajiny.
+    Právo zasedat si udělilo samo, když zrušilo vlastní pravidlo, že zasedat lze jen za přítomnosti delegátů alespoň od poloviny shromáždění oblasti.
+    Nové jméno dalo hlasování 43 proti 11 v charkovském sále, a ne volby: mimo sál pro tento sjezd nikdo nehlasoval.
+    Historik Vladyslav Versťuk jej nazývá „narychlo zinscenovaným alternativním sjezdem sovětů“: „200 delegátů na něm zastupovalo 89 sovětů a vojenských revolučních výborů“, kdežto „jen sovětů bylo v té době v Ukrajině více než 300“(Citation: 493).
+    Historička Larysa Jakubova uvádí: delegáti od rolníků „téměř nebyli“ a výhradu „za účasti rolnických zástupců“ sovětská historiografie později z názvu sjezdu vymazala(Citation: 25).
+    V usnesení z 9. (22.) prosince tato výhrada stojí(Citation: 600).
+    Většina obyvatel Ukrajiny zůstala za dveřmi sálu.
+    Shromáždění se prohlásilo za Všeukrajinský sjezd sovětů a vyhlásilo vytvoření sovětské - „prý skutečně lidové“ - Ukrajinské lidové republiky(Citation: 25).
   en: |-
     In December 1917 the Bolsheviks held a sham "all-Ukrainian" congress in Kharkiv to give the seizure of power in Ukraine the appearance of an expression of the people's will.
     The elected assemblies of workers and soldiers, through which the Bolsheviks were trying to seize power, gathered at the real All-Ukrainian Congress of Soviets in Kyiv on 4–6 (17–19) December 1917.
@@ -52,6 +61,29 @@ description:
     In the resolution of 9 (22) December that qualifier stands(Citation: 600).
     The majority of Ukraine's population remained outside the doors of the hall.
     The assembly declared itself the All-Ukrainian Congress of Soviets and proclaimed the creation of a Soviet - "supposedly truly people's" - Ukrainian People's Republic(Citation: 25).
+  pl: |-
+    W grudniu 1917 roku bolszewicy przeprowadzili w Charkowie fikcyjny „wszechukraiński” zjazd, żeby nadać zagarnięciu władzy w Ukrainie pozór woli narodu.
+    Wybieralne zgromadzenia robotników i żołnierzy, przez które bolszewicy próbowali zagarnąć władzę, zjechały na prawdziwy Wszechukraiński Zjazd Rad w Kijowie 4–6 (17–19) grudnia 1917 roku.
+    Na prawdziwym zjeździe Ukraińcy bolszewików prawie nie zauważyli: z ponad 2500 delegatów „bolszewików reprezentowało tylko 150”, a zjazd poparł Centralną Radę(Citation: 185).
+    Komuniści postanowili się nie poddawać.
+    Zatonski (jeden z nich, później członek marionetkowego rządu w Charkowie) wspominał: „zebrawszy się nielegalnie w lokalu związków zawodowych, delegaci zjazdu, sami bolszewicy, poza dwoma czy trzema lewicowymi eserowcami, postanowili ogłosić się pełnoprawnym Zjazdem Rad Kraju, wybrać Centralny Komitet Wykonawczy i rząd Sowieckiej Ukrainy oraz, po przeniesieniu się do Charkowa, stanąć do otwartej walki z Centralną Radą”(Citation: 492).
+    Nowy „zjazd” zebrał się w mieście już zagarniętym przez wojska rosyjskie.
+    Historyk Stanisław Kulczycki pisze: „dzień przed rozpoczęciem zjazdu rad garnizon Centralnej Rady w Charkowie został rozbrojony przez wojska W. Antonowa-Owsiejenki, któremu Rada Komisarzy Ludowych poleciła zająć Ukrainę siłą oręża”(Citation: 494).
+    9(22) grudnia w Charkowie rozpoczął się obwodowy zjazd rad Donbasu i Krzyworoża.
+    Przy sprawdzaniu pełnomocnictw delegatów naliczono 77 osób z prawem głosu i jeszcze 6 bez prawa głosu.
+    W Donbasie i Krzyworożu było 140 wybieralnych zgromadzeń robotników i żołnierzy, a delegatów przysłało tylko 46 z nich.
+    Według reguły poprzedniego zjazdu obwodowego obradować można było tylko przy delegatach z połowy tych zgromadzeń.
+    Zebrani w Charkowie znieśli tę regułę w głosowaniu, 46 przeciw 18 przy 5 wstrzymujących się, i uznali, że mają prawo obradować.
+    Potem do zebranych zwrócili się delegaci, którzy odeszli z Kijowa.
+    Większością 43 przeciw 11 zgromadzenie postanowiło „połączyć się z przedstawicielami Zjazdu Krajowego i nazwać zjazd «zjazdem Rad Delegatów Robotniczych i Żołnierskich Ukrainy z udziałem części delegatów chłopskich»”(Citation: 600).
+    Tak zgromadzenie jednego obwodu zaczęło mówić w imieniu całej Ukrainy.
+    Prawo do obrad przyznało sobie samo, znosząc własną regułę, że obradować można tylko przy delegatach z co najmniej połowy zgromadzeń obwodu.
+    Nową nazwę dało głosowanie 43 przeciw 11 w charkowskiej sali, a nie wybory: poza salą na ten zjazd nikt nie głosował.
+    Historyk Władysław Werstiuk nazywa go „naprędce zainscenizowanym alternatywnym zjazdem Rad”: „200 delegatów reprezentowało na nim 89 rad i komitetów wojskowo-rewolucyjnych”, podczas gdy „samych tylko rad było w tym momencie w Ukrainie ponad 300”(Citation: 493).
+    Historyczka Łarysa Jakubowa zauważa: delegatów chłopskich „prawie nie było”, a zastrzeżenie „z udziałem delegatów chłopskich” sowiecka historiografia później wyczyściła z nazwy zjazdu(Citation: 25).
+    W uchwale z 9(22) grudnia to zastrzeżenie jest(Citation: 600).
+    Większość ludności Ukrainy została za drzwiami sali.
+    Zgromadzenie ogłosiło się Wszechukraińskim Zjazdem Rad i proklamowało utworzenie sowieckiej - „niby to naprawdę ludowej” - Ukraińskiej Republiki Ludowej(Citation: 25).
   uk: |-
     У грудні 1917 року більшовики провели в Харкові фіктивний «всеукраїнський» з'їзд, щоб надати захопленню влади в Україні вигляду народного волевиявлення.
     Виборні збори робітників і солдатів, через які більшовики намагалися захопити владу, з'їхалися на справжній Всеукраїнський з'їзд Рад у Києві 4–6 (17–19) грудня 1917 року.

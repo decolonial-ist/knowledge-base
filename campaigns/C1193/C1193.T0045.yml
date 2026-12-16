@@ -1,31 +1,46 @@
 type: procedure
 id: C1193.T0045
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0045:
-    en: Destruction of Historical Memory
-    uk: Знищення історичної пам'яті
-    ru: Уничтожение исторической памяти
-people: nokhchi
+  T0045: Destruction of Historical Memory
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti ničili muzea, vědecké ústavy a starobylé památky Čečenců.
+
+    Při útoku na Groznyj ruští dělostřelci ostřelovali a letci bombardovali střed města, kde stála muzea a vědecké ústavy Ičkerie(Citation: 27)(Citation: 988).
+    Ruští letci ostřelovali raketami starobylé věže a sídla v horách na jihu Ičkerie(Citation: 988).
+    Okupanti obsazovali trosky muzeí a rabovali, co se zachovalo (více: „Krádež kulturních statků“)(Citation: 988).
+    Ruská vojska spálila v Grozném téměř celý Ústřední státní archiv Čečenské republiky a republikové knihovny (více: „Pálení knih a archivů“)(Citation: 27).
+    Vojáci okupačních vojsk ničili mešity a srovnávali se zemí starobylé pohřební mohyly (více: „Ničení svatyní a nekropolí“)(Citation: 988).
+
+    V lednu 1995 ruská vojska zničila Čečenské národní muzeum v Grozném.
+    Muzeum uchovávalo asi 320 tisíc exponátů, mezi nimi archeologické nálezy ze starověkého a středověkého Kavkazu, tradiční čečenské oděvy a staré rukopisy(Citation: 27)(Citation: 988).
+    Ředitel muzea Isa Adajev v květnu 1996 řekl veřejnému tribunálu ruské nadace „Glasnosť“ v Praze: „Od 1. do 4. ledna 1995 byla budova muzea dosti cíleně ostřelována z několika stran“.
+    Když se ředitel 7. ledna dostal do muzea, „už to nebylo muzeum — nic z něj nezbylo — jen trosky“.
+    18. ledna se ruské speciální jednotky zmocnily trosek(Citation: 988).
+    Zástupce ředitele muzejního centra ruského ministerstva kultury Chotin, který koncem března 1995 prohlížel trosky muzea, v únoru 1996 řekl veřejnému tribunálu nadace „Glasnosť“ v Moskvě: „Povaha zkázy svědčí o tom, že tam byla použita hustá palba. Vedle muzea je malý park, který tvoří asi 50 dost starých stromů. A všechny ty stromy jsou v půli přeseknuté. Všechny!“(Citation: 986).
+
+    Počátkem roku 1995 okupanti zničili v Grozném Výzkumný ústav humanitních věd Čečenské republiky, založený v roce 1907(Citation: 27).
+    V roce 1995 ruští letci ostřelovali raketami a bombardovali Kogo-Majstu, staré sídlo v horách na jihu Ičkerie, daleko od bojů.
+    Při ostřelování okupanti zničili šest věží, které stály třináct století, zabili čečenského chlapce Deniho Murtazova a zranili ženu z jeho rodiny tak, že zůstala invalidní(Citation: 988).
+
+    Ochránci lidských práv z Memorialu píší, že ruská vojska v Grozném zničila nebo nenapravitelně poškodila univerzitu, pedagogický a ropný institut, geologické muzeum.
+    Podle hodnocení Memorialu ruská vojska nebrala ohled na záchranu kulturních statků a způsobila kultuře čečenského národa nenapravitelnou škodu(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers destroyed the museums, research institutes and ancient monuments of the Chechens.
@@ -53,6 +68,33 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci burzyli muzea, instytuty naukowe i starodawne zabytki Czeczenów.
+
+    Podczas szturmu Groznego rosyjscy artylerzyści ostrzeliwali, a lotnicy bombardowali centrum miasta, gdzie stały muzea i instytuty naukowe Iczkerii(Citation: 27)(Citation: 988).
+    Rosyjscy lotnicy ostrzeliwali rakietami starodawne wieże i osady w górach na południu Iczkerii(Citation: 988).
+    Okupanci zajmowali ruiny muzeów i grabili to, co ocalało (więcej: „Kradzież dóbr kultury”)(Citation: 988).
+    Wojska rosyjskie spaliły w Groznym prawie całe Centralne Archiwum Państwowe Republiki Czeczeńskiej i biblioteki republikańskie (więcej: „Palenie książek i archiwów”)(Citation: 27).
+    Żołnierze wojsk okupacyjnych burzyli meczety i zrównywali z ziemią starożytne kurhany grobowe (więcej: „Niszczenie miejsc świętych i nekropolii”)(Citation: 988).
+
+    W styczniu 1995 roku wojska rosyjskie zniszczyły Czeczeńskie Muzeum Narodowe w Groznym.
+    Muzeum przechowywało około 320 tysięcy eksponatów, wśród nich znaleziska archeologiczne ze starożytnego i średniowiecznego Kaukazu, tradycyjne czeczeńskie stroje i dawne rękopisy(Citation: 27)(Citation: 988).
+    Dyrektor muzeum Isa Adajew w maju 1996 roku opowiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Pradze: „Od 1 do 4 stycznia 1995 roku prowadzono dość celowy ostrzał budynku muzeum z kilku stron”.
+    Kiedy 7 stycznia dyrektor dotarł do muzeum, „to już nie było muzeum — nic z niego nie zostało — tylko ruiny”.
+    18 stycznia rosyjski specnaz zagarnął ruiny(Citation: 988).
+    Zastępca dyrektora centrum muzealnego ministerstwa kultury Rosji Chotin, który pod koniec marca 1995 roku oglądał ruiny muzeum, w lutym 1996 roku opowiedział trybunałowi społecznemu fundacji „Głasnost” w Moskwie: „Charakter zniszczeń świadczy o tym, że stosowano tam ogień huraganowy. Obok muzeum znajduje się nieduży park, złożony z mniej więcej 50 dość starych drzew. Otóż wszystkie te drzewa są ścięte w połowie. Wszystkie!”(Citation: 986).
+
+    Na początku 1995 roku okupanci zniszczyli w Groznym Instytut Naukowo-Badawczy Nauk Humanistycznych Republiki Czeczeńskiej, założony w 1907 roku(Citation: 27).
+    W 1995 roku rosyjscy lotnicy ostrzeliwali rakietami i bombardowali Kogo-Majstę, starą osadę w górach na południu Iczkerii, z dala od walk.
+    Podczas ostrzału okupanci zburzyli sześć wież, które przetrwały trzynaście wieków, zabili czeczeńskiego chłopca Deniego Murtazowa i zranili kobietę z jego rodziny tak, że została inwalidką(Citation: 988).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że wojska rosyjskie zburzyły lub nieodwracalnie uszkodziły w Groznym uniwersytet, instytuty pedagogiczny i naftowy, muzeum geologiczne.
+    Według oceny „Memoriału” wojska rosyjskie nie brały pod uwagę ratowania dóbr kultury i wyrządziły kulturze narodu czeczeńskiego nieodwracalną szkodę(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти руйнували музеї, наукові інститути та давні пам'ятки чеченців.

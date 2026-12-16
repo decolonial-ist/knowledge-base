@@ -1,35 +1,31 @@
 type: procedure
 id: C1176.T0160
 campaign:
-  C1176:
-    en: 'Sovietization of Chechnya: revkoms in place of Soviets, punitive operations and Cheka executions (1920-1924)'
-    uk: 'Радянізація Чечні: ревкоми замість Рад, каральні операції та розстріли ЧК (1920-1924)'
-    ru: 'Советизация Чечни: ревкомы вместо Советов, карательные операции и расстрелы ЧК (1920-1924)'
+  C1176: 'Sovietization of Chechnya: revkoms in place of Soviets, punitive operations and Cheka executions (1920-1924)'
 created: 2026-08-08
 modified: 2026-08-08
 version: '1.0'
 technique:
-  T0160:
-    en: Sham Trials
-    uk: Фіктивні суди
-    ru: Фиктивные суды
-people: nokhchi
+  T0160: Sham Trials
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Sovětský svaz 9. května 1924 tajným usnesením prezidia Ústředního výkonného výboru dal OGPU „právo mimosoudního postihu banditů a jejich pomahačů, a to: vyhoštění z dané oblasti, uvěznění v koncentračním táboře až na 3 roky a použití nejvyššího trestu - zastřelení“, a republikám nařídil vyhlašovat oblasti „postiženými banditismem“, kde orgány GPU „mají právo rozhodovat podle svého uvážení jakýkoli případ banditismu“(Citation: 474).
+    Čečenské úřady už v témže květnu telegrafovaly do centra: „Schvalte vytvoření tribunálu nebo politické trojky“(Citation: 259).
+    Trojky, které začaly pracovat, „ve složení pracovník prokuratury, GPU a první stranický vedoucí, — zpravidla vynášely rozsudky v nepřítomnosti — podle předložených dokumentů, často aniž obviněného vůbec vyslechly. O účasti obhajoby v procesu nemohlo být ani řeči“(Citation: 125).
   en: |-
     On 9 May 1924 the Soviet Union, by a secret resolution of the Presidium of the Central Executive Committee (TsIK), gave the OGPU "the right of extrajudicial reprisal against bandits and their accomplices, namely: expulsion from the given locality, confinement in a concentration camp for a term of up to 3 years, and the application of the supreme measure of punishment - shooting", and prescribed that the republics declare localities "unfavorable in respect of banditry", where the GPU organs "are entitled to decide at their own discretion any case of banditry"(Citation: 474).
     The Chechen authorities already in that same May telegraphed the center: "Sanction the creation of a tribunal or a political troika"(Citation: 259).
     The troikas that went to work, "composed of an official of the procuracy, the GPU and the first party leader, — as a rule, passed sentences in absentia — on the basis of the submitted documents, often without even questioning the accused. Of any participation of a defense in the proceedings there could be no talk"(Citation: 125).
+  pl: |-
+    Związek Sowiecki 9 maja 1924 roku tajną uchwałą Prezydium Centralnego Komitetu Wykonawczego dał OGPU „prawo pozasądowego rozprawiania się z bandytami i ich pomocnikami, a mianowicie: wydalenie z danej miejscowości, osadzenie w obozie koncentracyjnym na okres do 3 lat i zastosowanie najwyższego wymiaru kary - rozstrzelanie”, a republikom nakazał ogłaszać tereny „zagrożonymi bandytyzmem”, na których organy GPU „mają prawo rozstrzygać według własnego uznania każdą sprawę o bandytyzm”(Citation: 474).
+    Czeczeńskie władze już w tym samym maju telegrafowały do centrum: „Zatwierdźcie utworzenie trybunału albo trójki politycznej”(Citation: 259).
+    Trójki, które zaczęły działać, „złożone z pracownika prokuratury, GPU i pierwszego kierownika partyjnego, — z reguły wydawały wyroki zaocznie — na podstawie przedstawionych dokumentów, często nawet nie przesłuchując oskarżonego. O udziale obrony w procesie nie mogło być mowy”(Citation: 125).
   uk: |-
     Радянський Союз 9 травня 1924 року таємною постановою Президії ЦВК дав ОГПУ «право позасудової розправи щодо бандитів та їхніх посібників, а саме: висилка з даної місцевості, ув'язнення в концентраційний табір на строк до 3-х років і застосування вищої міри покарання - розстріл», а республікам приписав оголошувати місцевості «неблагополучними щодо бандитизму», де органи ГПУ «мають право вирішувати на свій розсуд будь-яку справу про бандитизм»(Citation: 474).
     Чеченська влада вже в тому ж травні телеграфувала в центр: «Санкціонуйте створення трибуналу або політичної трійки»(Citation: 259).

@@ -4,10 +4,7 @@ created: 2026-05-18
 modified: 2026-08-09
 version: '1.1'
 kind: tool
-name:
-  en: Restriction of Internal Migration - Propiska
-  uk: Обмеження внутрішньої міграції - Прописка
-  ru: Ограничение внутренней миграции - Прописка
+name: Restriction of Internal Migration - Propiska
 contributors: []
 description:
   en: |-

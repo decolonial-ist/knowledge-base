@@ -4,24 +4,21 @@ created: 2026-09-27
 modified: 2026-10-18
 version: '1.0'
 parent:
-  T0167:
-    en: Perfidy
-    uk: Віроломство
-    ru: Вероломство
+  T0167: Perfidy
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: False Guarantees of Safety
-  uk: Фальшиві гарантії безпеки
-  ru: Ложные гарантии безопасности
+  TA0004: Defense Impairment
+name: False Guarantees of Safety
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou slibovat, že zachovají život, svobodu nebo majetek těm, kdo složí zbraně, vzdají se, sami se přijdou udat nebo se vrátí domů.
+    Pak kolonizátor ty, kdo uvěřili, zatýká, posílá do vyhnanství nebo zabíjí.
   en: |-
     Aggressors may promise that those who lay down their arms, surrender, turn themselves in or return home will keep their lives, freedom or property.
     The colonizer then arrests, deports or kills those who believed it.
+  pl: |-
+    Agresorzy mogą obiecywać zachowanie życia, wolności lub majątku tym, którzy złożą broń, poddadzą się, przyjdą przyznać się do winy albo wrócą do domu.
+    Potem kolonizator aresztuje, zsyła lub zabija tych, którzy uwierzyli.
   uk: |-
     Агресори можуть обіцяти зберегти життя, свободу або майно тим, хто складе зброю, здасться, прийде з повинною або повернеться додому.
     Потім колонізатор заарештовує, висилає або вбиває тих, хто повірив.

@@ -1,31 +1,31 @@
 type: procedure
 id: C1179.T0162.004
 campaign:
-  C1179:
-    en: The Great Terror in Chechen-Ingushetia (1937-1940)
-    uk: Великий терор у Чечено-Інгушетії (1937-1940)
-    ru: Большой террор в Чечено-Ингушетии (1937-1940)
+  C1179: The Great Terror in Chechen-Ingushetia (1937-1940)
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.004:
-    en: Torture and Abuse
-    uk: Катування та знущання
-    ru: Пытки и истязания
-people: nokhchi
+  T0162.004: Torture and Abuse
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Mučení zatčených bylo oficiálně povoleno Ústředním výborem bolševické strany (ÚV VKS(b)).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „...proti všem zatčeným podle politických článků se ve velké míře používalo mučení, oficiálně povolené jako opatření ‚fyzického působení‘“; ve Stalinově dopise rozeslaném stranickým orgánům v lednu 1939 stálo: „ÚV VKS(b) vysvětluje, že používání fyzického působení v praxi NKVD bylo povoleno od roku 1937 se svolením ÚV VKS(b)“(Citation: 125).
+    Jeden z pachatelů v republice - Porubaj, ve zprávě oblastního výboru strany z roku 1938 označený za zástupce lidového komisaře (ministra) vnitra republiky.
+    Po změně kurzu ho soudili - obvinění: „používal zvrácené metody vedení vyšetřování a nutil zatčené k vědomě nepravdivým výpovědím“ a podle případů, které zfalšoval, vynášela trojka rozsudky smrti zastřelením(Citation: 544).
+    Čečenský historik A. G. Avtorchanov, který v těch letech pracoval v Čečensku a psal o tom v emigraci, píše, že vyšetřování případu „buržoazně nacionalistického centra“ trvalo tři roky, a popisuje jeho metody: „Vyšetřování se vedlo za použití metod fyzického mučení běžných v celém SSSR, s jistým přídavkem pro specifický ‚národní charakter‘“(Citation: 369).
+    Avtorchanov jmenuje ty, které čekisté umučili k smrti: „Během tohoto vyšetřování byli umučeni k smrti: bývalý předseda oblastního výkonného výboru D.Mačukajev, bývalý vedoucí oddělení kultury a propagandy oblastního výboru M.Gisajev, bývalý tajemník Ingušského oblastního výboru VKS(b) Idris Zjazikov a další“(Citation: 369).
+    Píše i o těch, které mučení dohnalo k sebevraždě: „Režim mučení nevydrželi a spáchali sebevraždu: předseda plánovací komise republiky M.Islamov, tajemník okresního výboru strany M.Bektěmirov“(Citation: 369).
+    Avtorchanov píše o výsledku: „Touto neslýchanou inkvizicí, nazvanou ‚předběžné vyšetřování‘, čekisté donutili až 90 procent členů ‚buržoazně nacionalistického centra‘ podepisovat a dokonce i sepisovat ‚upřímná doznání‘ ke zločinům, které samozřejmě nespáchali“(Citation: 369).
+    Místopředseda vlády republiky Abdul-Chalim Salamov při mučení podepsal „upřímnou vlastnoruční výpověď“ o tom, že do republiky bylo z Anglie přes Turecko dopraveno 50 horských děl, 1000 kulometů, 200 tisíc pušek, 5 milionů nábojů a 10 tisíc dělostřeleckých a ručních granátů pro ozbrojené povstání; tamtéž napsal, že Anglie slíbila toto povstání podpořit ze vzduchu.
+    Uvedl i přesné místo, kde jsou tyto zbraně v horách zakopány; Avtorchanov píše: „čekisté překopali všechny uvedené horské soutěsky. Přitom samozřejmě nic nenašli, ale bití pokračovalo s požadavkem, aby ukázal skutečné místo, kde jsou tyto zbraně zakopány“(Citation: 369).
+    Obžalovaní ukázali tribunálu stopy mučení; Avtorchanov píše: „Obžalovaní ukazovali na jizvy po ranách, na vyražené zuby, na zmrzačené části těla (jeden byl při výslechu dokonce vykastrován) a prohlásili, že své lživé výpovědi podepsali pod vlivem tohoto fyzického mučení a v naději, že se tak uspíší den soudu, nebo smrti“(Citation: 369).
   en: |-
     Torture of the arrested was officially sanctioned by the Central Committee of the Bolshevik party (the TsK VKP(b)).
     Historians Ya.
@@ -40,6 +40,18 @@ description:
     Abdul-Khalim Salamov, deputy chairman of the government of the republic, under torture signed "sincere handwritten testimony" about the delivery into the republic from England through Turkey of 50 mountain guns, 1,000 machine guns, 200 thousand rifles, 5 million cartridges, 10 thousand shells and grenades for an armed uprising; there too he wrote that England had promised to support that uprising from the air.
     He also named the exact place where the weapons were buried in the mountains; Avtorkhanov writes: "the Chekists dug up all the indicated mountain gorges. Naturally they found nothing, but the beatings continued, with demands to point out the true place where the weapons were buried"(Citation: 369).
     The defendants showed the tribunal the marks of torture; Avtorkhanov writes: "The defendants, pointing to the scars of inflicted wounds, to knocked-out teeth, to mutilated parts of the organism (one had even been castrated during interrogation), declared that they had signed their false testimony under the influence of these physical tortures and in the hope that the day of trial, or of death, would thus be brought nearer"(Citation: 369).
+  pl: |-
+    Torturowanie aresztowanych oficjalnie dozwolił Komitet Centralny partii bolszewickiej (KC WKP(b)).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „...wobec wszystkich aresztowanych z artykułów politycznych szeroko stosowano tortury, oficjalnie dozwolone jako środki «nacisku fizycznego»”; w liście Stalina, rozesłanym do organów partyjnych w styczniu 1939 roku, napisano: „KC WKP(b) wyjaśnia, że stosowanie nacisku fizycznego w praktyce NKWD zostało dopuszczone od 1937 r. za zgodą KC WKP(b)”(Citation: 125).
+    Jeden z wykonawców w republice to Porubaj, w notatce komitetu obwodowego partii z 1938 roku nazwany zastępcą ludowego komisarza (ministra) spraw wewnętrznych republiki.
+    Po zmianie kursu był sądzony - zarzut: „stosował wypaczone metody prowadzenia śledztwa i zmuszał aresztowanych do składania świadomie fałszywych zeznań”, a w sfałszowanych przez niego sprawach trójka wydawała wyroki rozstrzelania(Citation: 544).
+    Czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii i pisał o tym na emigracji, pisze, że śledztwo w sprawie „centrum burżuazyjno-nacjonalistycznego” trwało trzy lata, i opisuje jego metody: „Śledztwo prowadzono z użyciem zwykłych dla całego ZSRR metod tortur fizycznych z pewnym dodatkiem dla specyficznego «charakteru narodowego»”(Citation: 369).
+    Awtorchanow wymienia tych, których czekiści zamęczyli na śmierć: „Podczas tego śledztwa zamęczeni na śmierć zostali: były przewodniczący obwodowego komitetu wykonawczego D.Maczukajew, były kierownik wydziału kultury i propagandy obkomu M.Gisajew, były sekretarz inguskiego obkomu WKP(b) Idris Ziazikow i inni”(Citation: 369).
+    Pisze też o tych, których tortury doprowadziły do samobójstwa: „Nie wytrzymawszy reżimu tortur, popełnili samobójstwo: przewodniczący komisji planowania republiki M.Isłamow, sekretarz rajkomu partii M.Bektemirow”(Citation: 369).
+    Awtorchanow pisze o wyniku: „Drogą tej niesłychanej inkwizycji, nazwanej «śledztwem wstępnym», czekiści zmusili do 90 procent członków «centrum burżuazyjno-nacjonalistycznego», by podpisywali, a nawet sami układali «szczere przyznania się» do przestępstw, których oczywiście nie popełnili”(Citation: 369).
+    Zastępca przewodniczącego rządu republiki Abduł-Chalim Sałamow na torturach podpisał „szczere własnoręczne zeznania” o dostarczeniu do republiki z Anglii przez Turcję 50 dział górskich, 1000 karabinów maszynowych, 200 tysięcy karabinów, 5 milionów nabojów, 10 tysięcy pocisków i granatów na zbrojne powstanie; napisał tam też, że Anglia obiecała wesprzeć to powstanie z powietrza.
+    Podał też dokładne miejsce, gdzie ta broń jest zakopana w górach; Awtorchanow pisze: „czekiści przekopali wszystkie wskazane górskie wąwozy. Niczego przy tym oczywiście nie znaleźli, ale bicie trwało dalej, z żądaniami, by wskazał prawdziwe miejsce, gdzie zakopano tę broń”(Citation: 369).
+    Oskarżeni pokazali trybunałowi ślady tortur; Awtorchanow pisze: „Oskarżeni, wskazując na blizny po zadanych ranach, na wybite zęby, okaleczone części ciała (jeden został nawet wykastrowany podczas przesłuchania), oświadczyli, że swoje fałszywe zeznania podpisali pod wpływem tych fizycznych tortur i w nadziei, że w ten sposób przyspieszą dzień sądu albo śmierci”(Citation: 369).
   uk: |-
     Тортури заарештованих були офіційно дозволені Центральним комітетом більшовицької партії (ЦК ВКП(б)).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «...проти всіх заарештованих за політичними статтями широко застосовувалися тортури, офіційно дозволені як заходи «фізичного впливу»»; у листі Сталіна, розісланому в партійні органи в січні 1939 року, говорилося: «ЦК ВКП(б) роз'яснює, що застосування фізичного впливу в практиці НКВД було допущено з 1937 р. з дозволу ЦК ВКП(б)»(Citation: 125).

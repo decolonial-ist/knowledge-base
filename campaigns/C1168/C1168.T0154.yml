@@ -1,37 +1,37 @@
 type: procedure
 id: C1168.T0154
 campaign:
-  C1168:
-    en: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
-    uk: 'Просіки і голод: завоювання Чечні Євдокимовим (1857-1859)'
-    ru: 'Просеки и голод: завоевание Чечни Евдокимовым (1857-1859)'
+  C1168: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0154:
-    en: Manufacturing a Collaborating Elite
-    uk: Вирощування колабораціоністської еліти
-    ru: Выращивание коллаборационистской элиты
-people: nokhchi
+  T0154: Manufacturing a Collaborating Elite
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V listopadu 1858 generál Jevdokimov podle vlastního deníku „shledal výhodnějším použít pokojné domorodé obyvatelstvo“: naíb (imámův správce okruhu) Saib-Dulla s více než dvěma tisíci ozbrojených Čečenců donutil ke kapitulaci auly na horním toku Fortangy a Assy, které „vydaly Saib-Dullovi 27 ruských zajatců a amanáty z nejlepších rodin“ (amanát - člověk, kterého si impérium bralo z obce jako rukojmí)(Citation: 109).
+    Bývalé naíby imamátu si úřady šetřily pro budoucí službu: plukovník Belik podle Jevdokimovova hlášení z 8. září 1858, které cituje historik N. I. Pokrovskij, „zaváděl pořádek a kladl první základy správy v nově se podrobujících společenstvích; oběti pronásledované lidem u něj hledaly útočiště“(Citation: 129).
+    4. července 1859 přišli podle historika D. A. Chožajeva čečenští staršinové k vrchnímu veliteli Kavkazské armády Barjatinskému: „čečenská deputace vážených osob, mezi nimiž byli bývalí naíbové Talchig, Eski, Edil, Duba, Umalat, se dostavila do pevnosti Groznaja ke knížeti Barjatinskému“ - jde o Talchiga Šalinského, naíba Velkého Čečenska a velitele dělostřelectva imamátu, a Dubu Vašendarojevského, naíba Malého Čečenska; naíbové, kteří přešli, „dostali carské hodnosti, vyznamenání a byli jmenováni naíby týchž úseků, kde kdysi sloužili Šamilovi“(Citation: 95).
+    19. srpna 1859 dal vrchní velitel Barjatinskij „předběžný souhlas s přidělením pozemků v Čečensku a na Kumycké rovině“ podporučíku Aschanovovi, podplukovníku Čermojevovi a Penzulajevovi(Citation: 126).
+    Výsledek shrnul historik N. I. Pokrovskij: „v čele carské správy v Čečensku a Dagestánu stojí po roce 1859 osoby, které dobře známe jako Šamilovy naíby“(Citation: 129).
   en: |-
     In November 1858 General Yevdokimov, by his own journal, "found it more advantageous to put the peaceful native population to use": naib (district governor under the imam) Saib-Dulla with more than two thousand armed Chechens forced into surrender the auls of the upper Fortanga and Assa, which "handed over to Saib-Dulla 27 Russian captives and amanats from the best families" (an amanat - a person the empire took from a community as a hostage)(Citation: 109).
     Former naibs of the Imamate the authorities preserved for future service: Colonel Belik, according to Yevdokimov's report of 8 September 1858 cited by historian N. I. Pokrovsky, "was instilling order and establishing the first principles of administration in the newly submitting societies; victims persecuted by the people sought refuge with him"(Citation: 129).
     On 4 July 1859, according to historian D. A. Khozhayev, Chechen elders came to Baryatinsky, commander-in-chief of the Caucasus Army: "a Chechen deputation of honored men, among whom were the former naibs Talkhig, Eski, Edil, Duba, Umalat, appeared at the Groznaya fortress before Prince Baryatinsky" - that is Talkhig Shalinsky, naib of Greater Chechnya and chief of the Imamate's artillery, and Duba Vashendaroyevsky, naib of Lesser Chechnya; the naibs who went over "received tsarist ranks, awards, and were appointed naibs of the same districts where they had once served Shamil"(Citation: 95).
     On 19 August 1859 commander-in-chief Baryatinsky gave "preliminary consent to the allotment of lands in Chechnya and on the Kumyk plain" to Sub-lieutenant Askhanov, Lieutenant colonel Chermoyev and Penzulayev(Citation: 126).
     Historian N. I. Pokrovsky summed up the outcome: "the heads of the tsarist administration in Chechnya and Dagestan after 1859 are persons well known to us as Shamil's naibs"(Citation: 129).
+  pl: |-
+    W listopadzie 1858 roku generał Jewdokimow, według własnego dziennika, „uznał, że korzystniej będzie użyć do dzieła pokojowej ludności tubylczej”: naib (zarządca okręgu przy imamie) Saib-Dułła z ponad dwoma tysiącami uzbrojonych Czeczenów zmusił do poddania się auły w górnym biegu Fortangi i Assy, które „wydały Saib-Dulle 27 os. rosyjskich jeńców i amanatów z najlepszych rodów” (amanat - człowiek, którego imperium zabierało ze wspólnoty jako zakładnika)(Citation: 109).
+    Byłych naibów imamatu władza zachowywała na przyszłą służbę: pułkownik Bielik, według raportu Jewdokimowa z 8 września 1858 roku, który cytuje historyk N. I. Pokrowski, „zaprowadzał porządek i ustanawiał pierwsze podstawy zarządzania w społecznościach, które właśnie się korzyły; ofiary, ścigane przez lud, szukały u niego schronienia”(Citation: 129).
+    4 lipca 1859 roku, według historyka D. A. Chożajewa, czeczeńska starszyzna przyszła do głównodowodzącego Armią Kaukaską Bariatinskiego: „czeczeńska delegacja szanowanych osób, wśród których byli dawni naibowie Tałchig, Eski, Edil, Duba, Umałat, stawiła się w twierdzy Groznaja u księcia Bariatinskiego” - to Tałchig Szalinski, naib Wielkiej Czeczenii i dowódca artylerii imamatu, oraz Duba Waszendarojewski, naib Małej Czeczenii; naibowie, którzy zmienili stronę, „dostali carskie rangi, nagrody i zostali mianowani naibami tych samych rejonów, w których kiedyś służyli Szamilowi”(Citation: 95).
+    19 sierpnia 1859 roku głównodowodzący Bariatinski dał „wstępną zgodę na przydział ziem w Czeczenii i na Równinie Kumyckiej” podporucznikowi Aschanowowi, podpułkownikowi Czermojewowi i Pienzułajewowi(Citation: 126).
+    Podsumował to historyk N. I. Pokrowski: „na czele carskiej administracji w Czeczenii i Dagestanie po 1859 r. stają osoby dobrze nam znane jako naibowie Szamila”(Citation: 129).
   uk: |-
     У листопаді 1858 року генерал Євдокимов, за власним журналом, «знайшов вигіднішим ужити в діло мирне тубільне населення»: наїб (управитель округу при імамі) Саїб-Дулла з понад двома тисячами озброєних чеченців примусив до здачі аули верхів'їв Фортанги й Асси, які «видали Саїб-Дуллі 27 чол. російських полонених і аманатів із найкращих фамілій» (аманат - людина, яку імперія забирала з громади як заручника)(Citation: 109).
     Колишніх наїбів імамату влада берегла для майбутньої служби: полковник Бєлік, за рапортом Євдокимова від 8 вересня 1858 року, який цитує історик М. І. Покровський, «наводив порядок і встановлював перші начала управління в товариствах, що знову покоряються; жертви, переслідувані народом, шукали в нього притулку»(Citation: 129).

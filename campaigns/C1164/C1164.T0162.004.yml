@@ -1,34 +1,28 @@
 type: procedure
 id: C1164.T0162.004
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.004:
-    en: Torture and Abuse
-    uk: Катування та знущання
-    ru: Пытки и истязания
-people: nokhchi
+  T0162.004: Torture and Abuse
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při květnové invazi do Ičkerie (horského jihovýchodního Čečenska) roku 1839 imperiální vojska týrala zajaté.
+    Imperiální důstojník Miljutin, účastník tažení, zapsal, že pět Auchovců (Auchovci - čečenské společenství na severovýchodě, u kumycké hranice), zajatých se zbraní po boji, 15. května 1839 u vesnice Jaryksu-Auch prohnali uličkou (poprava týráním: člověka vedli mezi řadami vojáků a každý ho bil prutem, špicrutenem): byli „vystaveni krutému týrání hnaním uličkou. Vojáci si na těch nešťastnících vylili svou zlobu; z pěti zůstal naživu jen jeden“(Citation: 137).
   en: |-
     During the May 1839 invasion of Ichkeria (mountainous south-eastern Chechnya) the imperial troops tortured their captives.
     The imperial officer Milyutin, a participant of the march, recorded that five Aukhovites (the Aukhovites - a Chechen community in the north-east, by the Kumyk border) captured with weapons after a fight were made to run the gauntlet on 15 May 1839 near the village of Yaryksu-Aukh (an execution-torture: a man was led between two ranks of soldiers, each of whom struck him with a shpitsruten rod): they "were subjected to cruel torture by being driven through the gauntlet. The soldiers vented their spite on these unfortunates; of the five only one remained alive"(Citation: 137).
+  pl: |-
+    Podczas majowej inwazji 1839 roku na Iczkerię (górską południowo-wschodnią Czeczenię) wojska imperialne katowały schwytanych.
+    Imperialny oficer Milutin, uczestnik wyprawy, zapisał, że pięciu Auchowców (Auchowcy - czeczeńska społeczność na północnym wschodzie, przy granicy kumyckiej), schwytanych z bronią po walce, 15 maja 1839 roku pod wsią Jaryksu-Auch przepędzono przez rózgi (kaźń-katowanie: człowieka prowadzono między szeregami żołnierzy, a każdy bił go prętem-szpicrutą): oni „zostali poddani okrutnemu katowaniu przepędzeniem przez rózgi. Żołnierze wyładowali na tych nieszczęśnikach swoją złość; z pięciu przy życiu został tylko jeden”(Citation: 137).
   uk: |-
     У травневому вторгненні 1839 року в Ічкерію (гірську південно-східну Чечню) імперські війська катували захоплених.
     Імперський офіцер Мілютін, учасник походу, записав, що п'ятьох ауховців (ауховці - чеченська громада на північному сході, біля кумицького кордону), захоплених зі зброєю після бою, 15 травня 1839 року біля селища Яриксу-Аух прогнали крізь стрій (кара-катування: людину проводили між шеренгами солдатів, і кожен бив її прутом-шпіцрутеном): вони «зазнали жорстокого катування прогоном крізь стрій. Солдати зігнали на цих нещасних свою злобу; з п'ятьох залишився живим тільки один»(Citation: 137).

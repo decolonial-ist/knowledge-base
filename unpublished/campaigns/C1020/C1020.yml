@@ -3,14 +3,11 @@ id: C1020
 created: 2026-05-12
 modified: 2026-08-01
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1809-01-01
 last_seen: 1825-12-31
 contributors: []
-name:
-  en: Economic Squeezing-Out and Demographic Pumping of the Caucasus (1809–1825)
-  uk: Економічне видавлювання та демографічне накачування Кавказу (1809–1825)
-  ru: Экономическое выдавливание и демографическая накачка Кавказа (1809–1825)
+name: Economic Squeezing-Out and Demographic Pumping of the Caucasus (1809–1825)
 description:
   en: |-
     A systematic campaign by the empire to create a demographic preponderance in the Caucasus at the expense of Ukrainian resources.

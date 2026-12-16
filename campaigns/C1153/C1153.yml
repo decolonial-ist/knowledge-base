@@ -3,20 +3,27 @@ id: C1153
 created: 2026-07-03
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1831-07-14
 last_seen: 1831-07-14
 contributors: []
-name:
-  en: Assassination of Chechen resistance leader Beibulat Taimiev, prepared by the imperial command (1831)
-  uk: Вбивство лідера чеченського опору Бейбулата Таймієва, підготовлене імперським командуванням (1831)
-  ru: Убийство лидера чеченского сопротивления Бейбулата Таймиева, подготовленное имперским командованием (1831)
+name: Assassination of Chechen resistance leader Beibulat Taimiev, prepared by the imperial command (1831)
 description:
+  cs: |-
+    Po útěku z dohledu na podzim 1830 se vůdce čečenského odporu Bejbulat Tajmijev, svázaný přísahou Paskevičovi, zlomeninou obou nohou a nemocí, neúčastnil bojů, ale už svým jménem povzbuzoval povstalce.
+    Historik D. A. Chožajev psal: „Carské velení mělo několikrát v úmyslu s Bejbulatem skoncovat, ale bálo se otevřeně ho perzekvovat, protože to mohlo vyvolat nežádoucí ohlas po celém Čečensku. A přece se další pobyt takového člověka, jako byl Bejbulat, v povstalém Čečensku stával pro carské velení nebezpečným. Začala příprava Bejbulatovy vraždy, která byla zakrátko také spáchána“(Citation: 95).
+    14. července 1831 byl Bejbulat nedaleko opevnění Taškiču zabit ze zálohy knížetem Sali, který byl v imperiálních službách.
+    D. A. Chožajev zaznamenal oficiální verzi - vražda byla vydávána za krevní mstu - a její odhalení: „kníže Sali, který byl v carských službách, potrestán nebyl, kdežto ostatní případy krevní msty byly carským velením krutě stíhány. Paskevič o zabitém Bejbulatovi odepsal, že byl až do konce zrádcem, a proto ani není třeba vraha trestat“(Citation: 95).
   en: |-
     After his escape from surveillance in the fall of 1830, the leader of the Chechen resistance Beibulat Taimiev — bound by his oath to Paskevich, by fractures of both legs, and by illness — took no part in hostilities, but his name alone inspired the insurgents.
     The historian D. A. Khozhaev wrote: “The tsarist command several times intended to do away with Beibulat, but feared to repress him openly, since this could provoke an undesirable resonance throughout Chechnya. And yet the continued presence of a man like Beibulat in insurgent Chechnya was becoming dangerous for the tsarist command. Preparations began for the murder of Beibulat, which was soon carried out”(Citation: 95).
     On July 14, 1831, not far from the fortification of Tashkichu, Beibulat was killed from ambush by Prince Sali, who was in imperial service.
     D. A. Khozhaev recorded the official version — the murder was presented as a blood feud — and its exposure: “Prince Sali, who was in tsarist service, was not punished, whereas the other cases of blood vengeance were cruelly prosecuted by the tsarist command. Paskevich wrote of the slain Beibulat that he had been a traitor to the end, and that therefore the killer should not be punished”(Citation: 95).
+  pl: |-
+    Po ucieczce spod nadzoru jesienią 1830 roku przywódca czeczeńskiego oporu Bejbułat Tajmijew, którego wiązały przysięga złożona Paskiewiczowi, złamanie obu nóg i choroba, nie brał udziału w walkach, ale samym swoim imieniem dodawał ducha powstańcom.
+    Historyk D. A. Chożajew pisał: „Carskie dowództwo kilka razy zamierzało rozprawić się z Bejbułatem, ale bało się otwarcie go represjonować, bo mogło to wywołać niepożądany oddźwięk w całej Czeczenii. A jednak dalsze przebywanie takiego człowieka jak Bejbułat w ogarniętej powstaniem Czeczenii stawało się dla carskiego dowództwa niebezpieczne. Zaczęto przygotowywać zabójstwo Bejbułata, którego wkrótce dokonano”(Citation: 95).
+    14 lipca 1831 roku niedaleko umocnienia Taszkiczu Bejbułata zabił z zasadzki książę Sali, który był na służbie imperium.
+    D. A. Chożajew odnotował oficjalną wersję - zabójstwo przedstawiano jako krwawą zemstę - i jej zdemaskowanie: „książę Sali, który był na carskiej służbie, nie został ukarany, podczas gdy pozostałe przypadki krwawej zemsty carskie dowództwo okrutnie ścigało. Paskiewicz o zabitym Bejbułacie odpisał, że ten do końca był zdrajcą, dlatego zabójcy karać nie należy”(Citation: 95).
   uk: |-
     Після втечі з-під нагляду восени 1830 року лідер чеченського опору Бейбулат Таймієв, зв'язаний клятвою Паскевичу, переломом обох ніг і хворобою, не брав участі в бойових діях, але самим своїм ім'ям надихав повстанців.
     Історик Д. А. Хожаєв писав: «Царське командування кілька разів мало намір розправитися з Бейбулатом, але боялося відкрито репресувати його, оскільки це могло викликати небажаний резонанс по всій Чечні. І все ж подальше перебування такої людини, як Бейбулат, у повсталій Чечні ставало для царського командування небезпечним. Почалася підготовка вбивства Бейбулата, яке невдовзі й було скоєно»(Citation: 95).

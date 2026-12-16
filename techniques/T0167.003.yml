@@ -4,21 +4,14 @@ created: 2026-09-27
 modified: 2026-10-18
 version: '1.0'
 parent:
-  T0167:
-    en: Perfidy
-    uk: Віроломство
-    ru: Вероломство
+  T0167: Perfidy
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Sham Corridor
-  uk: Фальшивий коридор
-  ru: Ложный коридор
+  TA0004: Defense Impairment
+name: Sham Corridor
 contributors: []
 description:
+  cs: Agresoři mohou vyhlašovat „humanitární koridor“ nebo lhůtu k odchodu z obklíčeného místa a pak nedat čas, ostřelovat a zadržovat odcházející nebo koridorem ospravedlňovat úder na ty, kdo zůstali.
   en: Aggressors may announce a "humanitarian corridor" or a deadline for leaving an encircled place, and then give no time, fire on and detain those who are leaving, or present the corridor as a justification for striking those who stayed.
+  pl: Agresorzy mogą ogłaszać „korytarz humanitarny” albo termin wyjścia z okrążonego miejsca, a potem nie dawać czasu, ostrzeliwać i zatrzymywać wychodzących albo przedstawiać korytarz jako usprawiedliwienie uderzenia w tych, którzy zostali.
   uk: Агресори можуть оголошувати «гуманітарний коридор» або строк виходу з оточеного місця, а потім не давати часу, обстрілювати й затримувати тих, хто виходить, або видавати коридор за виправдання удару по тих, хто залишився.
   ru: Агрессоры могут объявлять «гуманитарный коридор» или срок выхода из окружённого места, а затем не давать времени, обстреливать и задерживать выходящих или выдавать коридор за оправдание удара по тем, кто остался.

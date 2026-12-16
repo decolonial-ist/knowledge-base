@@ -3,19 +3,24 @@ id: C0010
 created: 2026-04-24
 modified: 2026-09-05
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1695-01-01
 last_seen: 1700-12-31
 contributors: []
-name:
-  en: Azov Campaigns and Fortress Construction (1695–1700)
-  uk: Азовські походи та будівництво фортець (1695–1700)
-  ru: Азовские походы и строительство крепостей (1695–1700)
+name: Azov Campaigns and Fortress Construction (1695–1700)
 description:
+  cs: |-
+    Využití autonomie jako bezplatné zásobárny zdrojů a pracovních sil pro ambice Petra I. na jihu.
+    Obyvatelstvo neslo nesmírně těžké zásobovací povinnosti: „Stravu najatým vojskům dodával prostý lid a ten také chystal na zimu seno pro vojskové dělostřelectvo“.
+    Kromě toho Moskva zaváděla vojenskou kontrolu a rozmístila u Záporožské Siče síť základen: „Záporožci... si jako podmínku jakékoli přísahy kladli zboření Kamjaného Zatonu... Mazepa zuřil“(Citation: 4).
   en: |-
     The use of the autonomy as a free resource and labor base for Peter I's ambitions in the south.
     The population bore extremely heavy logistical obligations: "Provisions for the volunteer troops were supplied by the commoners, who also stocked hay for the winter for the army's artillery."
     In addition, Moscow established military control by deploying a network of bases near the Zaporizhian Sich: "The Zaporozhians... put forward the demolition of Kamianyi Zaton as a condition for any oath... Mazepa was furious"(Citation: 4).
+  pl: |-
+    Wykorzystanie autonomii jako darmowego zaplecza zasobów i siły roboczej dla ambicji Piotra I na południu.
+    Ludność dźwigała bardzo ciężkie powinności logistyczne: „Prowiant wojskom ochotniczym dostarczało pospólstwo, ono też przygotowywało na zimę siano dla artylerii wojskowej”.
+    Ponadto Moskwa ustanawiała kontrolę wojskową i rozmieściła sieć baz koło Siczy Zaporoskiej: „Zaporożcy... jako warunek jakiejkolwiek przysięgi stawiali zburzenie Kamiennego Zatonu... Mazepa był wściekły”(Citation: 4).
   uk: |-
     Використання автономії як безоплатної ресурсної та робочої бази для амбіцій Петра I на півдні.
     Населення несло найтяжчі логістичні повинності: «Харч охочим військам постачали посполиті, вони ж заготовляли на зиму сіно для військової артилерії».

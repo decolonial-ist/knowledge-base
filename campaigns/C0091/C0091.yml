@@ -3,19 +3,24 @@ id: C0091
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1989-09-01
 last_seen: 1990-12-31
 contributors: []
-name:
-  en: Stalling Democratic Reforms and Countering the People's Movement (Rukh) (1989–1990)
-  uk: Гальмування демократичних реформ і протидія Народному Руху (1989–1990)
-  ru: Торможение демократических реформ и противодействие Народному Руху (1989–1990)
+name: Stalling Democratic Reforms and Countering the People's Movement (Rukh) (1989–1990)
 description:
+  cs: |-
+    Konzervativní stranický aparát pod vedením V. Ščerbyckého se snažil zadržet růst národně osvobozeneckého hnutí.
+    Kvůli tlaku KGB a hrozbě okamžitého zákazu museli zakladatelé ukrajinského hnutí za nezávislost zpočátku maskovat své cíle a organizaci nazvali „Lidové hnutí Ukrajiny za perestrojku“: „zpočátku podporovala oficiální kurz perestrojky a formálně nevznášela požadavek nezávislosti Ukrajiny“ a v programu „chyběl požadavek nové svazové smlouvy a bylo v něm formální ustanovení o uznání ‚vedoucí úlohy‘ komunistické strany“(Citation: 24).
+    Teprve v roce 1990 hnutí prohlásilo, že „není nutná perestrojka, ale úplná demontáž totalitního systému“, a slova o perestrojce z názvu odstranilo(Citation: 24).
   en: |-
     The conservative party apparatus under the leadership of V. Shcherbytsky attempted to contain the growth of the national liberation movement.
     Because of KGB pressure and the threat of an immediate ban, the founders of the Ukrainian independence movement were initially forced to disguise their goals, naming the organization the "People's Movement of Ukraine for Perestroika": "at first it supported the official course of perestroika, without formally raising the demand of Ukraine's independence," and its program "lacked the demand for a new union treaty and contained a formal provision recognizing the 'guiding role' of the communist party"(Citation: 24).
     Only in 1990, having proclaimed that "what is needed is not perestroika but the complete dismantling of the totalitarian system," did Rukh remove the words "for perestroika" from its name(Citation: 24).
+  pl: |-
+    Konserwatywny aparat partyjny pod kierownictwem W. Szczerbyckiego próbował powstrzymać rozwój ruchu narodowowyzwoleńczego.
+    Z powodu nacisków KGB i groźby natychmiastowego zakazu założyciele ukraińskiego ruchu na rzecz niepodległości byli początkowo zmuszeni maskować swoje cele i nazwali organizację „Ludowy Ruch Ukrainy na rzecz Pierestrojki”: „najpierw popierała ona oficjalny kurs na pierestrojkę i formalnie nie wysuwała żądania niepodległości Ukrainy”, a w programie „nie było żądania nowego traktatu związkowego i znalazł się formalny zapis o uznaniu «kierowniczej roli» partii komunistycznej”(Citation: 24).
+    Dopiero w 1990 roku, gdy ogłosił, że „potrzebna jest nie pierestrojka, lecz pełny demontaż systemu totalitarnego”, Ruch usunął z nazwy słowa o pierestrojce(Citation: 24).
   uk: |-
     Консервативний партійний апарат під керівництвом В. Щербицького намагався стримати зростання національно-визвольного руху.
     Через тиск КДБ і загрозу негайної заборони засновники українського руху за незалежність спочатку були змушені маскувати свої цілі, назвавши організацію «Народний рух України за перебудову»: «спочатку вона підтримувала офіц. курс на перебудову, не ставлячи формально вимогу незалежності України», а в програмі «була відсутня вимога про новий союзний договір і містилося формальне положення про визнання „керуючої ролі“ компартії»(Citation: 24).

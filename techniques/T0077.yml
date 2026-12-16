@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Punitive Expeditions
-  uk: Каральні експедиції
-  ru: Карательные экспедиции
+  TA0004: Defense Impairment
+name: Punitive Expeditions
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou podnikat cílené ozbrojené nájezdy proti místnímu obyvatelstvu sídel, která kladou odpor.
+    Při trestných výpravách se provádí masové zatýkání, ničení obytné infrastruktury a exemplární teror, což slouží okamžité neutralizaci obrany, protože to fyzicky potlačuje ohniska odporu a zastrašuje společnost.
   en: |-
     Aggressors may conduct targeted armed raids against the local population of settlements that offer resistance.
     During punitive expeditions, mass arrests, destruction of residential infrastructure, and demonstrative terror are carried out, which serves the immediate neutralization of defenses by physically suppressing pockets of resistance and intimidating the society.
+  pl: |-
+    Agresorzy mogą celowo prowadzić zbrojne rajdy przeciwko miejscowej ludności w miejscowościach, które stawiają opór.
+    W trakcie ekspedycji karnych dokonuje się masowych aresztowań, niszczy się infrastrukturę mieszkalną i stosuje pokazowy terror, co służy natychmiastowej neutralizacji obrony, fizycznie tłumiąc ogniska oporu i zastraszając społeczeństwo.
   uk: |-
     Агресори можуть проводити цілеспрямовані збройні рейди проти місцевого населення населених пунктів, які чинять опір.
     Під час каральних експедицій здійснюються масові арешти, руйнування житлової інфраструктури та показовий терор, що слугує негайній нейтралізації захисту, фізично придушуючи осередки опору та залякуючи суспільство.

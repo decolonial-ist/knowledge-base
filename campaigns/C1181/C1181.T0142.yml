@@ -1,31 +1,31 @@
 type: procedure
 id: C1181.T0142
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0142:
-    en: Restriction of Settlement Geography
-    uk: Обмеження географії розселення
-    ru: Ограничение географии расселения
-people: nokhchi
+  T0142: Restriction of Settlement Geography
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR zakazoval čečenským a ingušským vyhnancům opouštět obvod osídlení, který někdy tvořilo jen několik ulic.
+    Komise ústředního výboru strany to v roce 1953 přiznávala ve zprávě pro předsedu vlády Malenkova: „vzdálení zvláštního osídlence bez příslušného povolení za hranice obvodu, který spravuje zvláštní komandatura... se posuzuje jako útěk a má za následek trestní odpovědnost“(Citation: 267).
+    Ingušská vyhnankyně Aza Bazorkinová, která v šestnácti letech dostala pas s razítkem „zvláštní osídlenec“, svědčí o tom, jak velitel komandatury nepustil přítele jejího otce vyprovodit zemřelou ženu: „Muslimský hřbitov ležel za hranicí města a vyprovodit ženu za tuto hranici mu nedovolil“(Citation: 553).
+    Teprve usnesením z 5. července 1954 Rada ministrů SSSR režim zmírnila: těm, kdo vykonávali společensky prospěšnou práci, dala „právo pobytu v rámci dané oblasti, kraje, republiky“(Citation: 606), ale útěk zůstal trestným činem: za odjezd z osídlení bez povolení soudili podle článku 82 trestního zákoníku RSFSR (útěk z místa povinného osídlení)(Citation: 267) a v roce 1956 „bylo z 328 tisíc Čečenců v evidenci zvláštních komandatur o něco více než 191,4 tisíce“(Citation: 125).
+    Zákaz návratu přežil i dekret z 9. ledna 1957: ministr vnitra SSSR Dudorov žádal vedení bolševické strany („ÚV KSSS“), aby dovolilo „osoby čečenské a ingušské národnosti, které se vracejí do dřívějšího bydliště bez povolení Organizačního výboru, zadržovat, vysazovat z vlaků, parníků a jiných dopravních prostředků a vracet do míst bývalého osídlení“, a 9. dubna 1957 hlásil: za tři dny ve vlacích „bylo odhaleno a zadrženo 2139 osob“(Citation: 533).
+    Organizační výbor návrat roztáhl na čtyři roky a zpoplatnil ho: navrátilci si stěžovali formální hlavě státu Vorošilovovi, že jim zástupcem Organizačního výboru Němuchinem „byl oznámen postup našeho návratu během let 1957-1960, přičemž veškeré výdaje spojené s přestěhováním šly na účet nás, samotných stěhujících se“(Citation: 533); 26. ledna 1957 Organizační výbor a byro oblastního výboru strany („Grozněnský obkom KSSS“) stanovily, že „příjezd k trvalému pobytu na území republiky se může uskutečnit jen s povolením Organizačního výboru ČIASSR [Čečensko-ingušské republiky]“, a nařídily policii okupanta přihlašovat příchozí k pobytu jen na základě těchto povolení(Citation: 533); Rada ministrů RSFSR 5. září 1960 prodloužila lhůtu pro návrat „do roku 1963“(Citation: 533).
+    Horské Čečensko zůstalo zavřené: pět horských okresů - Galančožský, Čeberlojevský, Šarojevský, Itum-Kalinský a Šatojský - dekret z 9. ledna 1957 neobnovil(Citation: 533).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že tam „horalům bylo zakázáno bydlet“ a repatrianty „usazovali v nových sovchozech, dělnických osadách, farmách... zvláště v kozáckých okresech za Těrekem, a to v suchých, nezdravých místech vzdálených od okresních středisek a měst“(Citation: 125).
+    Titíž historici píší, že ve stanicích se přitom „vytvářely podmínky pro jejich rychlou kulturní a jazykovou asimilaci“: „Ve stanicích se vyučovalo jen rusky, vedoucími staničních sovětů, okresů a hospodářství zůstávali výhradně Rusové“(Citation: 125).
+    Pogrom ze srpna 1958 v Grozném, s požadavkem z rezoluce pogromistů „Čečensko-ingušskému obyvatelstvu povolit pobyt v Grozněnské oblasti v počtu nejvýše 10 % z celkového počtu obyvatelstva“(Citation: 533), obrátil SSSR proti samotným Čečencům.
+    Historici píší: „V listopadu 1958 byl v Grozném a v Grozněnském (venkovském) okrese zaveden zvláštní pasový režim, podle něhož se zde zaváděla vážná omezení přihlašování k pobytu... skutečným cílem této akce bylo vytvořit administrativní překážky v cestě migraci čečenského obyvatelstva do Grozného“, a „Iniciátorem zavedení zákazu... byly stranické a sovětské orgány Čečensko-Ingušska“(Citation: 125).
   en: |-
     The USSR forbade the exiled Chechens and Ingush to leave the district of settlement, which at times consisted of a few streets.
     A commission of the Central Committee of the party admitted this in 1953 in a memorandum to the head of government Malenkov: "the absence of a special settler without the appropriate permission beyond the limits of the district served by the special commandant's office... is regarded as escape and entails liability under criminal law"(Citation: 267).
@@ -40,6 +40,18 @@ description:
     The same historians write that in the stanitsas, along the way, "conditions were created for their rapid cultural and linguistic assimilation": "In the stanitsas teaching was conducted only in Russian; the heads of stanitsa soviets, districts and farms remained exclusively Russians"(Citation: 125).
     The pogrom of August 1958 in Grozny, with the demand from the pogromists' resolution "to allow the Chechen-Ingush population to reside in Grozny oblast at no more than 10% of the total population"(Citation: 533), the USSR turned against the Chechens themselves.
     The historians write: "In November 1958 a special passport regime was established in Grozny and in the Grozny (rural) district, under which serious restrictions on residence registration were introduced here... the true purpose of this action was to create administrative obstacles in the way of the migration of the Chechen population into Grozny," and "The initiators of the introduction of the ban, under the pretext of tightening the fight against a rise in offenses, were the party and soviet organs of Chechen-Ingushetia"(Citation: 125).
+  pl: |-
+    ZSRR zakazywał zesłanym Czeczenom i Inguszom opuszczać rejon osiedlenia, który czasem składał się z kilku ulic.
+    Komisja Komitetu Centralnego partii przyznawała to w 1953 roku w notatce do szefa rządu Malenkowa: „oddalenie się specjalnego osiedleńca bez odpowiedniego zezwolenia poza granice rejonu obsługiwanego przez komendanturę specjalną... jest traktowane jako ucieczka i pociąga za sobą odpowiedzialność karną”(Citation: 267).
+    Zesłana Inguszka Aza Bazorkina, która w wieku szesnastu lat dostała paszport ze stemplem „specjalny osiedleniec”, zaświadcza, jak komendant nie wypuścił przyjaciela jej ojca, by odprowadził zmarłą żonę: „Cmentarz muzułmański leżał za granicą miasta i odprowadzić żony za tę granicę nie pozwolił”(Citation: 553).
+    Dopiero uchwałą z 5 lipca 1954 roku Rada Ministrów ZSRR złagodziła reżim: zatrudnionym przy pracy społecznie użytecznej dała „prawo zamieszkania w granicach danego obwodu, kraju, republiki”(Citation: 606), ale ucieczka pozostała przestępstwem: za wyjazd z osiedlenia bez zezwolenia sądzono z artykułu 82 Kodeksu karnego RFSRR (ucieczka z miejsca przymusowego osiedlenia)(Citation: 267), i w 1956 roku „z 328 tysięcy Czeczenów w ewidencji komendantur specjalnych pozostawało niewiele ponad 191,4 tysiąca”(Citation: 125).
+    Zakaz powrotu przetrwał nawet dekret z 9 stycznia 1957 roku: minister spraw wewnętrznych ZSRR Dudorow prosił kierownictwo partii bolszewickiej („KC KPZR”), by pozwoliło „osoby narodowości czeczeńskiej i inguskiej, które wracają do dawnego miejsca zamieszkania bez zezwolenia Komitetu Organizacyjnego, zatrzymywać, zdejmować z pociągów, statków, innych środków transportu i odsyłać do miejsc dawnego osiedlenia”, a 9 kwietnia 1957 roku meldował: w ciągu trzech dni w pociągach „wykryto i zatrzymano 2139 osób”(Citation: 533).
+    Komitet Organizacyjny rozciągnął powrót na cztery lata i uczynił go płatnym: wracający skarżyli się formalnej głowie państwa Woroszyłowowi, że przez przedstawiciela Komitetu Organizacyjnego Niemuchina „został zakomunikowany tryb naszego powrotu w ciągu lat 1957-1960, przy czym wszystkie wydatki związane z przeprowadzką obciążały nas, samych przeprowadzających się”(Citation: 533); 26 stycznia 1957 roku Komitet Organizacyjny i biuro obwodowego komitetu partii („Groznieński obkom KPZR”) ustaliły, że „przyjazd na stałe zamieszkanie na terytorium republiki może się odbywać tylko za zezwoleniem Komitetu Organizacyjnego CzIASRR [Republiki Czeczeńsko-Inguskiej]”, i nakazały policji okupanta meldować przyjezdnych tylko na podstawie tych zezwoleń(Citation: 533); Rada Ministrów RFSRR 5 września 1960 roku przedłużyła termin powrotu „do 1963 r.”(Citation: 533).
+    Górska Czeczenia pozostała zamknięta: pięciu górskich rejonów - gałanczożskiego, czeberłojewskiego, szarojewskiego, itum-kalińskiego i szatojskiego - dekret z 9 stycznia 1957 roku nie odtworzył(Citation: 533).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że „góralom zakazano zamieszkiwania” tam, a repatriantów „osiedlano w nowych sowchozach, osiedlach robotniczych, fermach... zwłaszcza w kozackich rejonach za Terekiem, i to w miejscach suchych, niezdrowych, oddalonych od ośrodków rejonowych i miast”(Citation: 125).
+    Ci sami historycy piszą, że w stanicach przy okazji „tworzono warunki do ich szybkiej asymilacji kulturowej i językowej”: „W stanicach nauczanie prowadzono tylko po rosyjsku, kierownikami rad stanicznych, rejonów i gospodarstw pozostawali wyłącznie Rosjanie”(Citation: 125).
+    Pogrom z sierpnia 1958 roku w Groznym, z żądaniem z rezolucji pogromszczyków „Ludności czeczeńsko-inguskiej zezwolić na zamieszkanie w obwodzie groznieńskim w liczbie nie większej niż 10 % ogólnej liczby ludności”(Citation: 533), ZSRR obrócił przeciw samym Czeczenom.
+    Historycy piszą: „W listopadzie 1958 r. w Groznym i w rejonie groznieńskim (wiejskim) ustanowiono szczególny reżim paszportowy, zgodnie z którym wprowadzano tu poważne ograniczenia meldunkowe... prawdziwym celem tej akcji było stworzenie przeszkód administracyjnych na drodze migracji ludności czeczeńskiej do Groznego”, a „Inicjatorem wprowadzenia zakazu... były organy partyjne i sowieckie Czeczeno-Inguszetii”(Citation: 125).
   uk: |-
     СРСР забороняв засланим чеченцям та інгушам залишати район поселення, який часом складався з кількох вулиць.
     Комісія Центрального комітету партії визнавала це 1953 року в записці главі уряду Маленкову: «відлучка спецпоселенця без відповідного дозволу за межі району, який обслуговує спецкомендатура... розглядається як втеча і тягне за собою відповідальність у кримінальному порядку»(Citation: 267).

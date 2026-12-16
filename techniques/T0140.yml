@@ -4,23 +4,20 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Destruction of the Natural Landscape
-  uk: Руйнування природного ландшафту
-  ru: Разрушение природного ландшафта
+  TA0005: Persistence
+  TA0004: Defense Impairment
+name: Destruction of the Natural Landscape
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou cíleně měnit nebo ničit přírodní krajinu cílového regionu (například rozsáhlým kácením staletých lesů nebo ničením přírodních bariér).
+    Cílem je zbavit původní národ přirozených úkrytů, znemožnit manévrovou partyzánskou válku, zabrat zdroje potřebné k přežití (palivové dřevo, stavební materiál) a zcela zničit tradiční fyzický prostor.
   en: |-
     Aggressors may deliberately alter or destroy the natural landscape of the target region (for example, by carrying out large-scale felling of centuries-old forests or destroying natural barriers).
     This is done to deprive the Indigenous people of natural cover, to prevent mobile guerrilla warfare, to seize resources needed for survival (firewood, building materials), and to completely destroy the traditional physical space.
+  pl: |-
+    Agresorzy mogą celowo zmieniać lub niszczyć krajobraz naturalny regionu obranego za cel (na przykład wycinając na wielką skalę wielowiekowe lasy lub niszcząc naturalne bariery).
+    Robi się to po to, by pozbawić rdzenny naród naturalnych kryjówek, uniemożliwić manewrową wojnę partyzancką, a także dokonać zaboru zasobów potrzebnych do przetrwania (drewno opałowe, materiały budowlane) i całkowicie zniszczyć tradycyjną przestrzeń fizyczną.
   uk: |-
     Агресори можуть цілеспрямовано змінювати або знищувати природний ландшафт цільового регіону (наприклад, здійснюючи масштабну вирубку багатовікових лісів чи знищення природних бар'єрів).
     Це робиться для позбавлення корінного народу природних укриттів, запобігання маневреній партизанській війні, а також вилучення ресурсів для виживання (дров, будівельних матеріалів) і повного руйнування традиційного фізичного простору.

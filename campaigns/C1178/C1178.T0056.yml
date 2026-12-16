@@ -1,31 +1,27 @@
 type: procedure
 id: C1178.T0056
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0056:
-    en: Taxation
-    uk: Оподаткування
-    ru: Налогообложение
-people: nokhchi
+  T0056: Taxation
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    SSSR ruinoval čečenské rolníky daněmi a nucenými dodávkami obilí a masa.
+    Úředníci uvalovali na ty, které zapsali mezi „kulaky“, zvýšenou daň podle zvláštního seznamu („individuální zdanění“), a předseda Severokavkazské krajské kontrolní komise Larin v únoru 1930 soudil, že se do seznamů dostává příliš málo hospodářství: ve Vedenském okruhu „z 8.513 hospodářství bylo individuálně zdaněno jen 80 hospodářství“, v Centoroji „ze 464 hospodářství je 406 osvobozeno od jednotné zeměd. daně“, v Belgatoji z 335 - 295, v Dargu z 501 - 439.
+    Daň dopadala nazdařbůh, až do absurdna - o vesnici Daj Larin říkal: „kulak v Daji byl zdaněn 4 kopějkami, kdežto komsomolec tamtéž - 4 rubly 39 kopějkami“(Citation: 537).
+    Kolonizátor ukládal horským aulům „obilní úkoly“ - normy odevzdání obilí, - přestože tam obilí skoro nebylo.
+    Larin hlásil: oblastní výbor strany dal Nožaj-Jurtovskému okruhu úkol 15 000 pudů - asi 240 tun obilí; dále u Larina: „a na místě ho zvyšují na 25.000 a na jediný aul Benoj, kde se sotva vůbec najde 5 tisíc pudů, připadá 5 tisíc pudů“; za neodevzdání kolonizátoři sepisovali majetek k zabavení a ukládali pokuty - v Šali, hlásil Larin, „bylo vydáno rozhodnutí pokutovat 60 hospodářství“(Citation: 537).
+    V roce 1932, píší historici J. Z. Achmadov a E. Ch. Chasmagomadov, byl navrch k odebranému dobytku „ještě shora uložen plán výkupu masa, což v podstatě znamenalo konfiskaci značné části stavů dobytka“(Citation: 125).
+    Kolonizátor zdaňoval i duchovenstvo: historik K. G. Dendijev považuje zdanění mullů daní z příjmu za první krok jejich vytlačování ze života Čečenska(Citation: 544).
   en: |-
     The USSR ruined the Chechen peasants with taxes and forced deliveries of grain and meat.
     Officials taxed those entered as "kulaks" at a higher rate by a special list ("individual taxation"), and Larin, chairman of the North Caucasus krai control commission, held in February 1930 that too few households made the lists: in the Vedeno okrug, "of 8,513 households only 80 households were taxed on the individual basis"; in Tsentoroy "of 464 households, 406 are exempted from the unified agricultural tax", in Belgatoy 295 of 335, in Dargo 439 of 501.
@@ -36,6 +32,14 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov, on top of the confiscated livestock "a meat procurement plan was also handed down, which meant, in essence, the confiscation of a significant part of the livestock"(Citation: 125).
     The colonizer taxed the clergy as well: historian K. G. Dendiev places the imposition of income tax on the mullahs as the first step of their displacement from the life of Chechnya(Citation: 544).
+  pl: |-
+    ZSRR rujnował czeczeńskich chłopów podatkami i przymusowymi dostawami zboża i mięsa.
+    Urzędnicy obkładali tych, których zapisali jako „kułaków”, podwyższonym podatkiem według osobnej listy („opodatkowanie indywidualne”), a przewodniczący Północnokaukaskiej Krajowej Komisji Kontroli Łarin w lutym 1930 roku uważał, że na listy trafia za mało gospodarstw: w okręgu wedeńskim „na 8.513 gospodarstw w trybie indywidualnym opodatkowano tylko 80 gospodarstw”, w Centoroju „z 464 gospodarstw 406 zwolniono z jednolitego podatku rolnego”, w Belgatoju z 335 - 295, w Dargo z 501 - 439.
+    Podatek uderzał na oślep, aż do absurdu - o wsi Daj Łarin mówił: „kułakowi w Daju wymierzono 4 kop., a komsomolcowi tamże - 4 rub. 39 kop.”(Citation: 537).
+    Kolonizator nakładał na górskie auły „zadania zbożowe” - normy dostaw zboża - choć zboża prawie tam nie było.
+    Łarin meldował: obwodowy komitet partii dał okręgowi nożaj-jurtowskiemu zadanie 15 000 pudów - około 240 ton zboża; dalej u Łarina: „a na miejscu podnoszą je do 25.000 i na jeden tylko auł Benoj, gdzie w ogóle wątpliwe, czy jest 5 tysięcy pudów, przypada 5 tysięcy pudów”; za niedostarczenie zboża kolonizatorzy spisywali majątek do odebrania i nakładali grzywny - w Szali, meldował Łarin, „wydano decyzję o ukaraniu grzywną 60 gospodarstw”(Citation: 537).
+    W 1932 roku, piszą historycy J. Z. Achmadow i E. Ch. Chasmagomadow, oprócz odebranych już zwierząt „narzucono jeszcze z góry plan skupu mięsa, co w istocie oznaczało konfiskatę znacznej części pogłowia zwierząt gospodarskich”(Citation: 125).
+    Kolonizator opodatkowywał też duchowieństwo: historyk K. G. Dendijew uznaje obłożenie mułłów podatkiem dochodowym za pierwszy krok do wyparcia ich z życia Czeczenii(Citation: 544).
   uk: |-
     СРСР розоряв чеченських селян податками і примусовими здачами зерна та м'яса.
     Чиновники обкладали тих, кого записали в «куркулі», підвищеним податком за особливим списком («індивідуальне оподаткування»), і голова Північно-Кавказької крайової контрольної комісії Ларін у лютому 1930 року вважав, що до списків потрапляло замало господарств: у Веденському окрузі «на 8.513 господарств в індивідуальному порядку було обкладено лише 80 господарств», у Центорої «з 464 господарств 406 звільнені від єдиного сільгоспподатку», у Белгатої з 335 - 295, у Дарго з 501 - 439.

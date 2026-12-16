@@ -1,31 +1,82 @@
 type: procedure
 id: C1193.T0164
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0164:
-    en: Pillage
-    uk: Мародерство
-    ru: Мародерство
-people: nokhchi
+  T0164: Pillage
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti plenili čečenské domy a věci odváželi vojenskými auty(Citation: 27).
+
+    Příslušníci ruského ministerstva vnitra a vojáci ruských vnitřních vojsk (předchůdci dnešní Rosgvardie) během „začistek“ (tak Rusové nazývali domovní prohlídky a zadržování Čečenců) v Grozném obcházeli domy se zbraněmi.
+    Okupanti brali majitelům peníze, zlato a cennosti.
+    Na ně podaly čečenské rodiny nejvíc stížností kvůli plenění(Citation: 27).
+
+    Od prosince 1994 ruští milicionáři a příslušníci ruského ministerstva vnitra olupovali čečenské rodiny ve stanici Assinovskaja na západě Ičkerie(Citation: 662).
+    V polovině ledna 1995 stařešinové vpustili do stanice ruská vojska, která slíbila, že nikomu neublíží (více: „Falešné záruky bezpečnosti“), a okupanti plenili domy Čečenců(Citation: 654).
+    28. a 29. ledna ruští vojáci obklíčili obrněnými transportéry blok domů v osadě Butěnko na okraji Grozného, obcházeli dvory se zbraněmi, vzali Lejle Bapajevové tisíc dolarů a její sousedce, matce jedenácti dětí, medaili „Matka-hrdinka“(Citation: 986)(Citation: 27).
+    Na konci ledna okupanti nakládali do obrněných transportérů spotřebiče z opuštěných domů v Grozném a ruský kapitán řídil městem krytý nákladní vůz plný nábytku(Citation: 27)(Citation: 662).
+    V únoru kvůli plenění v Assinovské hlava Ačchoj-Martanovského okresu na západě Ičkerie a zástupce Ozbrojených sil Ičkerie odmítli vpustit vnitřní vojska ruského ministerstva vnitra do vesnic okresu(Citation: 662).
+
+    V zimě 1995, po zabrání Grozného, ruští vojáci vozili věci Čečenců armádními vozidly přes Ingušsko do Severní Osetie, republik ovládaných Ruskem na západ od Ičkerie.
+    Ruští dopravní milicionáři zaznamenali na svých stanovištích v Ingušsku množství takových případů(Citation: 27).
+
+    V únoru 1995 ministr spravedlnosti Ruska Kovaljov a generál Babičev, který velel jednomu z uskupení okupantů, ve vysílání prohlásili, že vojáci, kteří berou potraviny z opuštěných domů nebo to, co se kde povaluje, nepáchají zločin(Citation: 27).
+
+    1. března 1995 náměstek ředitele FSK (předchůdkyně dnešní FSB) Sobolev přiznal v pořadu „Vremja“ televizního kanálu ORT, že ruští vojáci v Ičkerii plenili.
+    Ruští vojáci, kteří se 30. března 1995 zmocnili Gudermesu, druhého největšího města Ičkerie, si na trhu brali všechno, co chtěli, a neplatili(Citation: 27)(Citation: 656).
+    Do prosince 1995 se ruští vojáci, kteří sloužili v Gudermesu na smlouvu ve směnách po 45 dnech, před odjezdem domů opíjeli, chodili do domů Čečenců a brali slepice, husy, koberce a nádobí(Citation: 656).
+
+    7.-8. dubna 1995 vnitřní vojska a milicejní speciální jednotky ruského ministerstva vnitra zaútočily na Samašky, vesnici na západě Ičkerie, a zabily 103 čečenských civilistů (více: „Masové vraždění civilistů“).
+    Spolu s obrněnou technikou přijeli okupanti do vesnice i s vojenskými nákladními auty.
+    Vojáci do nich a do obrněných transportérů nakládali videotechniku, magnetofony, televizory, koberce a nábytek a ženám hledali zlato na krku(Citation: 662)(Citation: 1136).
+    13. dubna Sadulla Jusupov ze Samašek vyprávěl Olegu Orlovovi, pracovníkovi Memorialu, jak se dostal ze sklepa, kde ho ruský voják zranil granátem, a uviděl na dvoře tři okupanty: „Vytáhli tenhle malý sejf, takovýhle. Měli jsme v něm penízky, nějaké papíry. Dva ho něčím otevírají, snaží se ho otevřít, a třetí je hlídá a střílí slepice, do domu“.
+    Vojáci sejf otevřeli a odešli.
+    Ochránci lidských práv z Pozorovatelské mise našli dům Sadully Jusupova vyhořelý, ale stopy boje na jeho zdech nebyly(Citation: 662)(Citation: 27).
+
+    Albast Madajev ze Samašek v dubnu 1995 napsal Govoruchinovi, předsedovi komise ruského parlamentu pro vyšetření příčin války v Ičkerii: „Můj dům spálili výstřelem z plamenometu, zabili 3 krávy, 12 beranů. Z domácích věcí odvezli, co mohli, a zbytek zapálili“(Citation: 1136).
+    Komise dostala od Čečenců z této vesnice 221 podání.
+    V 60 z nich se píše, že ruští vojáci brali z domů cennosti, potraviny a zastřelený dobytek a zbytek často pálili (více: „Totální ničení infrastruktury“).
+    6. června předseda komise Govoruchin řekl listu ruského ministerstva obrany „Krasnaja zvezda“, že v plenění v Samaškách nevěří.
+    Žádný z pisatelů odpověď nedostal(Citation: 662).
+
+    V dubnu 1995 důstojník ruské FSB v Ičkerii potvrdil poslancům ruského parlamentu Viktoru Kuročkinovi a Viktoru Šejnisovi, že vojáci okupačních vojsk masově plení zabrané vesnice.
+    Důstojník o tom podal hlášení nadřízeným a odpověď nedostal(Citation: 27).
+    V noci na 7. července 1995 přišli ruští vojáci Korovin, Šulin a Petrov ze svého útvaru do osady Rodina vymáhat od Čečenců peníze a zlato, dva z nich zabili, tři zranili.
+    O rok později dal vojenský soud Korovinovi 14 let, Šulinovi a Petrovovi - šest let a tři roky(Citation: 1367)(Citation: 27).
+    Od 30. září 1995 do března 1996 milicionáři a vojáci ruského ministerstva vnitra, kteří drželi v obklíčení Sernovodsk, vesnici na západě Ičkerie, olupovali čečenské rodiny a odháněli jim dobytek (více: „Dopravní blokáda“)(Citation: 988).
+    14. prosince 1995 Ozbrojené síly Ičkerie osvobodily Gudermes a 19.-20. prosince se ruská vojska města znovu zmocnila.
+    Ruští vojáci bydleli na chatách za městem, každý den chodili do domů Čečenců a brali koberce, nádobí, jídlo a léky Červeného kříže(Citation: 656).
+
+    V únoru 1996 ruští vojáci plenili domy, které přečkaly útoky, v osadě Novogrozněnskij na východě Ičkerie(Citation: 27)(Citation: 988).
+    9. a 10. března ruští vojáci odváželi ze Sernovodsku matrace, ledničky a další věci čečenských rodin na třech desítkách nákladních aut, která spočítali lékaři mezinárodní organizace Lékaři bez hranic.
+    V lázních severně od vesnice ruští vojáci plenili a zapalovali byty, ve kterých žili uprchlíci(Citation: 988).
+    V březnu 1996 ruští vojáci plenili v Samaškách domy, které zůstaly stát(Citation: 988)(Citation: 27).
+    Ruští strážní ve věznici v Pjatigorsku, městě na jihu Ruska, vzali kožešinové čepice, kožené bundy, boty, peníze a zlato 91 Čečencům, které okupanti nezákonně zadrželi 15. března 1996 u Samašek (více: „Systém filtračních táborů“).
+    19. dubna je ministerstvo vnitra propustilo bez obvinění(Citation: 657)(Citation: 27).
+    V srpnu 1996, když Ozbrojené síly Ičkerie osvobozovaly Groznyj, průzkumný prapor 205. brigády ruské armády vyhnal obyvatele města z 16podlažních domů v Altajské ulici u starého letiště, kde se nebojovalo, a nakládal jejich věci do aut.
+    Když boje skončily a vojáci odešli, našli obyvatelé města téměř všechny byty vypleněné(Citation: 27).
+    17. srpna 1996 vojáci 101. brigády vnitřních vojsk ruského ministerstva vnitra prohledávali domy kolem „15. městečka“, své základny v Grozném, brali, co chtěli, a zbytek rozstřelovali ze samopalů(Citation: 921).
+
+    20.-22. srpna 1996 chodil Alexej Karmajev, 67letý invalida z Grozného, do štábu 276. pluku ruské armády žádat, aby ruští vojáci přestali plenit a vrátili mu jeho věci.
+    24. srpna ho osm vojáků pluku odvedlo ze dvora domu v Komunistické ulici a poté zůstal invalida nezvěstný (více: „Únosy lidí“)(Citation: 657)(Citation: 1152).
+
+    Ochránci lidských práv z Memorialu píšou, že brzy po začátku války začali okupanti masově plenit a ničit majetek Čečenců a že ruští velitelé a vojenští prokurátoři proti plenění vážně nezasahovali.
+    Podle závěru Memorialu vojáci plenili i poté, co v únoru 1995 vedení vnitřních vojsk ruského ministerstva vnitra ve výzvě k vojskům přiznalo plenění, vydírání a násilí na čečenských civilistech(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers looted Chechen homes and carried the belongings away in military vehicles(Citation: 27).
@@ -89,6 +140,69 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci grabili czeczeńskie domy i wywozili rzeczy wojskowymi samochodami(Citation: 27).
+
+    Funkcjonariusze MSW Rosji i żołnierze rosyjskich wojsk wewnętrznych (poprzednicy dzisiejszej Rosgwardii) podczas „zaczystek” (tak Rosjanie nazywali przeszukania domów i zatrzymania Czeczenów) w Groznym chodzili po domach z bronią.
+    Okupanci zabierali gospodarzom pieniądze, złoto i cenne rzeczy.
+    Na nich czeczeńskie rodziny złożyły najwięcej skarg o grabieże(Citation: 27).
+
+    Od grudnia 1994 roku rosyjscy milicjanci i żołnierze MSW Rosji grabili czeczeńskie rodziny w stanicy Assinowskaja na zachodzie Iczkerii(Citation: 662).
+    W połowie stycznia 1995 roku starszyzna wpuściła do stanicy wojska rosyjskie, które obiecały nie wyrządzać krzywdy (więcej: „Fałszywe gwarancje bezpieczeństwa”), i okupanci grabili domy Czeczenów(Citation: 654).
+    28 i 29 stycznia rosyjscy wojskowi otoczyli transporterami opancerzonymi kwartał w osiedlu Butenko na obrzeżach Groznego, chodzili po podwórzach z bronią, zabrali Lejli Bapajewej tysiąc dolarów, a jej sąsiadce, matce jedenaściorga dzieci, medal „Matka-bohaterka”(Citation: 986)(Citation: 27).
+    Pod koniec stycznia okupanci ładowali do transporterów opancerzonych sprzęt domowy z opuszczonych domów Groznego, a rosyjski kapitan prowadził przez miasto krytą ciężarówkę pełną mebli(Citation: 27)(Citation: 662).
+    W lutym z powodu grabieży w Assinowskiej naczelnik rejonu aczchoj-martanowskiego na zachodzie Iczkerii i przedstawiciel Sił Zbrojnych Iczkerii odmówili wpuszczenia wojsk wewnętrznych MSW Rosji do wsi rejonu(Citation: 662).
+
+    Zimą 1995 roku, po zagarnięciu Groznego, rosyjscy wojskowi wieźli rzeczy Czeczenów wojskowymi pojazdami przez Inguszetię do Osetii Północnej, kontrolowanych przez Rosję republik na zachód od Iczkerii.
+    Rosyjscy milicjanci drogowi zapisali na swoich posterunkach w Inguszetii mnóstwo takich przypadków(Citation: 27).
+
+    W lutym 1995 roku minister sprawiedliwości Rosji Kowalow i generał Babiczew, dowodzący jednym ze zgrupowań okupantów, oświadczyli na antenie, że żołnierze, którzy zabierają żywność z porzuconych domów albo to, co leży bez dozoru, nie popełniają przestępstwa(Citation: 27).
+
+    1 marca 1995 roku zastępca dyrektora FSK (poprzedniczki dzisiejszej FSB) Sobolew przyznał w programie „Wriemia” telewizji ORT, że rosyjscy wojskowi w Iczkerii grabili.
+    Rosyjscy żołnierze, którzy 30 marca 1995 roku zagarnęli Gudermes, drugie co do wielkości miasto Iczkerii, zabierali na targu wszystko, co chcieli, i nie płacili(Citation: 27)(Citation: 656).
+    Do grudnia 1995 roku rosyjscy wojskowi, którzy służyli w Gudermesie na kontrakcie, zmianami po 45 dni, przed wyjazdem do domu upijali się, wchodzili do domów Czeczenów i zabierali kury, gęsi, dywany i naczynia(Citation: 656).
+
+    7-8 kwietnia 1995 roku wojska wewnętrzne i milicyjne oddziały specjalne MSW Rosji szturmowały Samaszki, wieś na zachodzie Iczkerii, i zabiły 103 czeczeńskich cywilów (więcej: „Masowe zabójstwa cywilów”).
+    Razem z pojazdami pancernymi okupanci sprowadzili do wsi wojskowe ciężarówki.
+    Żołnierze ładowali do nich i do transporterów opancerzonych sprzęt wideo, magnetofony, telewizory, dywany i meble, a u kobiet szukali złota na szyi(Citation: 662)(Citation: 1136).
+    13 kwietnia Sadułła Jusupow z Samaszek opowiedział Olegowi Orłowowi, pracownikowi „Memoriału”, jak wydostał się z piwnicy, gdzie rosyjski wojskowy ranił go granatem, i zobaczył na podwórzu trzech okupantów: „Wyciągnęli ten sejf, mały, o taki. Pieniążki w nim, papiery tam trzymaliśmy. Dwóch go czymś otwiera, próbuje otworzyć, a trzeci ich pilnuje i strzela do kur, w dom”.
+    Żołnierze otworzyli sejf i odeszli.
+    Obrońcy praw człowieka z Misji Obserwacyjnej zastali dom Sadułły Jusupowa spalony, ale śladów walki na jego ścianach nie było(Citation: 662)(Citation: 27).
+
+    Ałbast Madajew z Samaszek w kwietniu 1995 roku napisał do Goworuchina, przewodniczącego komisji rosyjskiego parlamentu do zbadania przyczyn wojny w Iczkerii: „Mój dom spalili strzałem z miotacza ognia, zabili 3 krowy, 12 baranów. Z domowych rzeczy wywieźli, co mogli, a resztę podpalili”(Citation: 1136).
+    Komisja dostała od Czeczenów z tej wsi 221 zgłoszeń.
+    W 60 z nich napisano, że rosyjscy wojskowi zabierali z domów cenne rzeczy, żywność i zastrzelone bydło, a resztę często palili (więcej: „Totalne niszczenie infrastruktury”).
+    6 czerwca przewodniczący komisji Goworuchin powiedział gazecie ministerstwa obrony Rosji „Krasnaja Zwiezda”, że nie wierzy w grabieże w Samaszkach.
+    Żaden ze zgłaszających nie dostał odpowiedzi(Citation: 662).
+
+    W kwietniu 1995 roku oficer FSB Rosji potwierdził w Iczkerii deputowanym rosyjskiego parlamentu Wiktorowi Kuroczkinowi i Wiktorowi Szejnisowi, że żołnierze wojsk okupacyjnych masowo grabią zagarnięte wsie.
+    Oficer złożył o tym raport przełożonym i nie dostał odpowiedzi(Citation: 27).
+    W nocy z 6 na 7 lipca 1995 roku rosyjscy żołnierze Korowin, Szulin i Pietrow przyszli ze swojej jednostki do osiedla Rodina żądać od Czeczenów pieniędzy i złota, zabili dwoje z nich, a troje ranili.
+    Rok później sąd wojskowy dał Korowinowi 14 lat, Szulinowi i Pietrowowi - sześć i trzy lata(Citation: 1367)(Citation: 27).
+    Od 30 września 1995 roku do marca 1996 roku milicjanci i żołnierze MSW Rosji, którzy trzymali w okrążeniu Sernowodsk, wieś na zachodzie Iczkerii, grabili czeczeńskie rodziny i uprowadzali ich bydło (więcej: „Blokada transportowa”)(Citation: 988).
+    14 grudnia 1995 roku Siły Zbrojne Iczkerii wyzwoliły Gudermes, a 19-20 grudnia wojska rosyjskie znowu zagarnęły miasto.
+    Rosyjscy żołnierze mieszkali w daczach za miastem, codziennie przychodzili do domów Czeczenów i zabierali dywany, naczynia, jedzenie i leki Czerwonego Krzyża(Citation: 656).
+
+    W lutym 1996 roku rosyjscy wojskowi grabili ocalałe po szturmach domy w osiedlu Nowogroznienskij na wschodzie Iczkerii(Citation: 27)(Citation: 988).
+    9 i 10 marca rosyjscy wojskowi wywozili z Sernowodska materace, lodówki i inne rzeczy czeczeńskich rodzin około trzydziestoma ciężarówkami, które naliczyli lekarze międzynarodowej organizacji „Lekarze bez Granic”.
+    W uzdrowisku na północ od wsi rosyjscy żołnierze grabili i podpalali mieszkania, w których mieszkali uchodźcy(Citation: 988).
+    W marcu 1996 roku rosyjscy żołnierze grabili ocalałe domy w Samaszkach(Citation: 988)(Citation: 27).
+    Rosyjscy strażnicy w więzieniu w Piatigorsku, mieście na południu Rosji, odebrali futrzane czapki, skórzane kurtki, buty, pieniądze i złoto 91 Czeczenom, których okupanci bezprawnie zatrzymali 15 marca 1996 roku koło Samaszek (więcej: „System obozów filtracyjnych”).
+    19 kwietnia MSW wypuściło ich bez zarzutów(Citation: 657)(Citation: 27).
+    W sierpniu 1996 roku, kiedy Siły Zbrojne Iczkerii wyzwalały Grozny, batalion rozpoznawczy 205. brygady armii rosyjskiej wypędził mieszkańców miasta z 16-piętrowych bloków przy ulicy Ałtajskiej koło starego lotniska, gdzie nie było walk, i ładował ich rzeczy do samochodów.
+    Kiedy walki się skończyły i żołnierze odeszli, mieszkańcy miasta zastali prawie wszystkie mieszkania ograbione(Citation: 27).
+    17 sierpnia 1996 roku żołnierze 101. brygady wojsk wewnętrznych MSW Rosji przeszukiwali domy wokół „15. miasteczka”, swojej bazy w Groznym, zabierali, co chcieli, a resztę rozstrzeliwali z karabinów automatycznych(Citation: 921).
+
+    20-22 sierpnia 1996 roku Aleksiej Karmajew, 67-letni inwalida z Groznego, chodził do sztabu 276. pułku armii rosyjskiej żądać, żeby rosyjscy żołnierze przestali grabić i zwrócili jego rzeczy.
+    24 sierpnia ośmiu żołnierzy pułku wyprowadziło go z podwórza domu przy ulicy Komunistycznej, po czym inwalida zaginął bez wieści (więcej: „Porwania ludzi”)(Citation: 657)(Citation: 1152).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że wkrótce po początku wojny okupanci zaczęli masowo grabić i niszczyć mienie Czeczenów, a rosyjscy dowódcy i prokuratorzy wojskowi nie walczyli z grabieżami na poważnie.
+    Według wniosków „Memoriału” żołnierze grabili także po tym, jak w lutym 1995 roku dowództwo wojsk wewnętrznych MSW Rosji w odezwie do wojsk przyznało, że dochodziło do grabieży, wymuszeń i przemocy wobec czeczeńskich cywilów(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти грабували чеченські домівки й вивозили речі на військових машинах(Citation: 27).

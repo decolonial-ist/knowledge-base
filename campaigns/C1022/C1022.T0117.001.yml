@@ -1,31 +1,26 @@
 type: procedure
 id: C1022.T0117.001
 campaign:
-  C1022:
-    en: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
-    uk: 'Мухаджирство: виселення чеченців до Османської імперії, заборона повернення та заміщення населення (1858-1872)'
-    ru: 'Мухаджирство: выселение чеченцев в Османскую империю, запрет возвращения и замещение населения (1858-1872)'
+  C1022: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
 created: 2026-05-12
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0117.001:
-    en: Migratory Replacement
-    uk: Міграційне заміщення
-    ru: Миграционное замещение
-people: nokhchi
+  T0117.001: Migratory Replacement
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Náčelník Těrské oblasti generál Loris-Melikov vyložil plán: „...čečenské obyvatelstvo bylo nutné sehnat na jedno místo... Toto obyvatelstvo, z jedné strany odříznuté od hor novými stanicemi... by se už neodvážilo hrozit nám povstáním a neuniklo by tomu nejbdělejšímu dozoru“(Citation: 125).
+    Půdu těch, kdo odešli, zabírala státní pokladna: „mnohé auly úplně zpustly, neobdělaná půda zarostla plevelem. Tato půda byla konfiskována ve prospěch státní pokladny“(Citation: 251), a přidělovala se „ruským důstojníkům, místní šlechtě a hlavně kozáckým vojskům“(Citation: 251).
+    Nahrazování šlo stanici po stanici: jen v letech 1861-1865 bylo na uvolněné půdě Severního Kavkazu založeno 81 kozáckých stanic(Citation: 255).
+    V Čečensku je to vidět krok za krokem: v roce 1868 usídlení Čečenců přímo podřídili rozmístění Sunženských kozáckých pluků - existovala možnost nechat obyvatele na pravém břehu Sunži, „ale na tuto půdu si dělalo nárok kozácké vojsko, proto Čečence přesídlili na levý břeh Těreku a Sunži a jejich půdu obsadily 1. a 2. sunženský pluk“(Citation: 251).
+    Od roku 1863 do roku 1885 bylo v Těrské oblasti založeno 112 vesnic, převážně z ruských osadníků, a Těrské kozácké vojsko zabíralo třetinu rozlohy oblasti, přičemž tvořilo pětinu jejích obyvatel(Citation: 251).
+    Rozdíl je vidět na přídělech: kozácká rodina dostávala v průměru od 57 do 90 děsjatin (děsjatina - o něco víc než hektar)(Citation: 252), kdežto v čečenských aulech připadalo na rodinu „0,5 – 10 děsjatin... tedy nejvýše 2 děsjatiny na hlavu“(Citation: 255).
   en: |-
     The head of the Terek oblast, General Loris-Melikov, set out the plan: "...the Chechen population had to be herded into one place... This population, cut off on one side from the mountains by the new stanitsas... would no longer dare to threaten us with an uprising and would not escape the most vigilant surveillance"(Citation: 125).
     The land of those who left was taken by the treasury: "many auls emptied completely; the untended lands became overgrown with weeds. These lands were confiscated for the benefit of the treasury"(Citation: 251), and it was allotted "to Russian officers, the local nobility and, chiefly, to the Cossack hosts"(Citation: 251).
@@ -33,6 +28,13 @@ description:
     In Chechnya this can be seen step by step: in 1868 the resettlement of the Chechens was directly subordinated to the stationing of the Sunzha Cossack regiments - there was an option of leaving the inhabitants on the right bank of the Sunzha, "but the Cossack host laid claim to these lands, so the Chechens were moved to the left bank of the Terek and the Sunzha, and their lands were taken by the 1st and 2nd Sunzha regiments"(Citation: 251).
     From 1863 to 1885, 112 settlements were founded in the Terek oblast, mostly of Russian settlers, while the Terek Cossack Host occupied a third of the oblast's area while making up a fifth of its inhabitants(Citation: 251).
     The difference shows in the allotments: a Cossack family received on average from 57 to 90 desiatinas (a desiatina is slightly more than a hectare)(Citation: 252), whereas in the Chechen auls a family had "0.5 – 10 desiatinas... that is, no more than 2 desiatinas per head"(Citation: 255).
+  pl: |-
+    Naczelnik obwodu terskiego generał Loris-Mielikow przedstawił plan: „...ludność czeczeńską trzeba było spędzić w jedno miejsce... Ludność ta, z jednej strony odcięta od gór nowymi stanicami... nie śmiałaby już grozić nam powstaniem i nie wymykałaby się najczujniejszemu nadzorowi”(Citation: 125).
+    Ziemię tych, którzy odeszli, zabierał skarb: „wiele aułów zupełnie opustoszało, zaniedbane ziemie zarosły chwastami. Ziemie te konfiskowano na rzecz skarbu”(Citation: 251), a przydzielano je „rosyjskim oficerom, miejscowej arystokracji i, głównie, wojskom kozackim”(Citation: 251).
+    Zastępowanie ludności szło stanicami: tylko w latach 1861-1865 na opróżnionych ziemiach Kaukazu Północnego założono 81 stanic kozackich(Citation: 255).
+    W Czeczenii widać to krok po kroku: w 1868 roku rozmieszczenie Czeczenów wprost podporządkowano rozlokowaniu sunżeńskich pułków kozackich - był wariant, żeby zostawić mieszkańców na prawym brzegu Sunży, „ale do tych ziem rościło sobie prawo wojsko kozackie, dlatego Czeczenów przesiedlono na lewy brzeg Tereku i Sunży, a ich ziemie zajęły 1 i 2 pułk sunżeński”(Citation: 251).
+    Od 1863 do 1885 roku w obwodzie terskim założono 112 wsi, głównie zasiedlonych przez rosyjskich osadników, a Terskie Wojsko Kozackie zajmowało jedną trzecią powierzchni obwodu, stanowiąc jedną piątą jego mieszkańców(Citation: 251).
+    Różnicę widać po nadziałach: rodzina kozacka dostawała średnio od 57 do 90 dziesięcin (dziesięcina - nieco ponad hektar)(Citation: 252), podczas gdy w czeczeńskich aułach na rodzinę przypadało „0,5 – 10 dziesięcin... czyli nie więcej niż 2 dziesięciny na głowę”(Citation: 255).
   uk: |-
     Начальник Терської області генерал Лорис-Меліков виклав план: «...чеченське населення необхідно було збити в одне місце... Населення це, з одного боку відрізане від гір новими станицями... не насмілилося б більше загрожувати нам повстанням і не уникало найпильнішого нагляду»(Citation: 125).
     Землю тих, хто пішов, забирала скарбниця: «багато аулів зовсім спорожніли, недоглянуті землі заросли бур'яном. Ці землі конфісковувалися на користь скарбниці»(Citation: 251), і відводилися вони «російським офіцерам, місцевій знаті і, головним чином, козачим військам»(Citation: 251).

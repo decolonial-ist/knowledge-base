@@ -4,21 +4,25 @@ created: 2026-09-27
 modified: 2026-11-01
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Perfidy
-  uk: Віроломство
-  ru: Вероломство
+  TA0004: Defense Impairment
+name: Perfidy
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou zneužívat důvěru původního národa: slibovat mír, bezpečí, odpuštění nebo svobodu rozvíjet vlastní kulturu, krýt se červeným křížem, bílou vlajkou, znaky mezinárodních misí, cizí uniformou nebo civilním oblečením.
+    Lidé skládají zbraně, vycházejí z úkrytů, pouštějí útočníky k sobě, vracejí se z emigrace nebo o sobě otevřeně dávají vědět a kolonizátor ty, kdo uvěřili, zatýká, posílá do vyhnanství nebo zabíjí.
+    Tak kolonizátor bere lidem ochranu válečného práva: věřit bílé vlajce a červenému kříži začíná být životu nebezpečné.
+    Za války mezinárodní právo zakazuje takový klam jako proradnost (článek 37 Dodatkového protokolu I k Ženevským úmluvám) a zneužití červeného kříže, bílé vlajky a znaků OSN zvlášť (článek 38).
   en: |-
     Aggressors may betray the trust of the Indigenous people: promise peace, safety, pardon or the freedom to develop their culture, hide behind the red cross, the white flag, the emblems of international missions, the other side's uniform or civilian clothing.
     People lay down their arms, come out of hiding, let the attackers come close, return from emigration or make themselves known openly, and the colonizer arrests, deports or kills those who believed.
     This is how the colonizer strips people of the protection of the law of war: trusting the white flag and the red cross becomes a risk to life.
     In war, international law prohibits such deception as perfidy (Article 37 of Additional Protocol I to the Geneva Conventions), and separately prohibits the misuse of the red cross, the white flag and the UN emblems (Article 38).
+  pl: |-
+    Agresorzy mogą nadużywać zaufania rdzennego narodu: obiecywać pokój, bezpieczeństwo, przebaczenie lub swobodę rozwijania własnej kultury, zasłaniać się czerwonym krzyżem, białą flagą, znakami misji międzynarodowych, cudzym mundurem lub cywilnym ubraniem.
+    Ludzie składają broń, wychodzą z ukrycia, dopuszczają napastników blisko, wracają z emigracji lub otwarcie się ujawniają, a kolonizator aresztuje, zsyła lub zabija tych, którzy uwierzyli.
+    W ten sposób kolonizator odbiera ludziom ochronę prawa wojennego: wiara w białą flagę i czerwony krzyż staje się groźna dla życia.
+    Na wojnie prawo międzynarodowe zabrania takiego oszustwa jako wiarołomstwa (artykuł 37 Protokołu dodatkowego I do konwencji genewskich), a nadużywania czerwonego krzyża, białej flagi i znaków ONZ - osobno (artykuł 38).
   uk: |-
     Агресори можуть обманювати довіру корінного народу: обіцяти мир, безпеку, прощення або свободу розвивати свою культуру, прикриватися червоним хрестом, білим прапором, знаками міжнародних місій, чужою формою чи цивільним одягом.
     Люди складають зброю, виходять зі сховків, підпускають нападників, повертаються з еміграції або відкрито заявляють про себе, а колонізатор заарештовує, висилає або вбиває тих, хто повірив.

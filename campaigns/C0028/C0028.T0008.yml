@@ -1,34 +1,28 @@
 type: procedure
 id: C0028.T0008
 campaign:
-  C0028:
-    en: The Decisive Points (1728)
-    uk: Рішительні пункти (1728)
-    ru: Решительные пункты (1728)
+  C0028: The Decisive Points (1728)
 created: 2026-04-24
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: ukrainians
+  T0008: Deprivation of Agency
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Opuštění smluvního formátu: místo dvoustranné dohody – carské „rozhodné“ rezoluce k hetmanovým žádostem, vydané formou ukazu.
+    Autonomie přestala být smluvní stranou a pravidla své existence dostávala shora.
   en: |-
     Rejection of the treaty format: instead of a bilateral agreement – the tsar's "decisive" resolutions upon the hetman's requests, issued in the form of a decree.
     The autonomy ceased to be a party to a treaty and received its rules of existence from above.
+  pl: |-
+    Odrzucenie formuły umowy: zamiast dwustronnego porozumienia - carskie „decydujące” rezolucje na prośby hetmana, wydane w formie ukazu.
+    Autonomia przestała być stroną umowy i dostawała reguły istnienia z góry.
   uk: |-
     Відмова від договірного формату: замість двосторонньої угоди – царські «рішительні» резолюції на прохання гетьмана, видані у формі указу.
     Автономія перестала бути стороною договору й отримувала правила існування згори.

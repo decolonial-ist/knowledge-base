@@ -1,31 +1,57 @@
 type: procedure
 id: C1193.T0006
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0006:
-    en: Dehumanization
-    uk: Дегуманізація
-    ru: Дегуманизация
-people: nokhchi
+  T0006: Dehumanization
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko po celou válku nazývalo armádu a státní moc Ičkerie „bandity“, „banditskými formacemi“ a „teroristy“ a Čečence - „ozbrojenci“.
+
+    2. listopadu 1993 prezident Ruska Jelcin dekretem č. 1833 schválil vojenskou doktrínu, podle níž bylo možné armádu použít proti „nezákonným ozbrojeným formacím“(Citation: 1327)(Citation: 652).
+    Těmito slovy ruští úředníci označovali Ozbrojené síly Ičkerie(Citation: 27).
+
+    27. prosince 1994 prezident Ruska Jelcin v televizním projevu k občanům Ruska nazval část obránců Ičkerie profesionálními „teroristy“ a žoldnéři z jiných států.
+    Prezident uložil ruským vojákům a milicionářům úkol odzbrojit „banditské formace“.
+    Jelcin varoval Rusy, že oběťmi „řádění banditismu“ v Ičkerii se mohou stát jejich blízcí(Citation: 747).
+    Velitelé okupačních vojsk nazývali „banditskými formacemi“ a „ozbrojenci“ lidi v Grozném a ve vesnicích, na které ruská armáda vedla údery(Citation: 27).
+
+    Voják ruských pohraničních vojsk, který bojoval v Ičkerii, vyprávěl listu „Rossijskije vesti“ o přeškolení ve Stavropolu, městě na jihu Ruska.
+    Tam vojákům říkali, ať kladou nástražné miny a nepřemýšlejí o tom, kdo na nich vyletí do povětří: z dítěte vyroste „mudžáhid“ a žena porodí nového „ozbrojence“(Citation: 27).
+
+    7. dubna 1995 vnitřní vojska ministerstva vnitra Ruska (předchůdci dnešní Rosgvardie) zahájila zteč na Samašky, vesnici na západě Ičkerie(Citation: 662).
+    8. dubna ruský voják vyháněl ženy a děti ze sklepa v ulici Vygonnaja.
+    Mariet T., Čečenka z této ulice, vyprávěla pozorovatelům Memorialu, že okupant na ně křičel: „To nejsou ženské, to jsou čubky, kurvy, taky zabíjejí naše, a my máme ty jejich šetřit?!“
+    Potom ruští vojáci zahnali jedny ženy do místnosti, druhé - do sklepa a stříleli do nich (více: „Masové vraždění civilistů“).
+    Ruslan N. ze Samašek vzpomínal, jak ho toho dne vojáci ministerstva vnitra zadrželi: „Vzali pas a hned přede mnou ho roztrhali… ‚Půjdeš jako ozbrojenec. Ksicht máš ozbrojenecký‘“.
+    Ve vojenském útvaru severně od vesnice ho vojáci zbili do bezvědomí.
+    Ruslan N. přežil(Citation: 1136).
+
+    Ruští úředníci a vojáci, od předsedy vlády po vojáka při domovní prohlídce, nazývali státní moc Ičkerie „bandity“(Citation: 1323)(Citation: 1410), její armádu - „banditskými formacemi“(Citation: 27) a „teroristy“(Citation: 1294)(Citation: 1357) a čečenské civilisty - „bandity“(Citation: 986) a „ozbrojenci“(Citation: 988).
+    4. ledna 1996 velitel okupačních vojsk Tichomirov v rozhovoru pro ruskou agenturu Interfax mluvil o Aslanu Maschadovovi, náčelníkovi Hlavního štábu Ozbrojených sil Ičkerie, jako o „banditovi“(Citation: 27).
+
+    11. a 12. července 1996 neznámí lidé vyhodili v Moskvě do povětří dva trolejbusy(Citation: 27).
+    Podle Amnesty International řekl starosta Moskvy Lužkov na místě druhého výbuchu ruskému generálovi milice, že z města je třeba vysídlit všechny Čečence.
+    Generál odpověděl, že pokud mu to dovolí, zavede v ulicích teror.
+    Ruský televizní kanál NTV tento rozhovor odvysílal v den výbuchu(Citation: 1162)(Citation: 27).
+    Na tiskové konferenci na radnici Lužkov novinářům řekl, že ve výbuších je vidět „čečenská stopa“(Citation: 1160)(Citation: 1310)(Citation: 27).
+    Alexandr Litviněnko, bývalý důstojník FSB, a historik Jurij Felštinskij píší, že ty, kdo trolejbusy vyhodili do povětří, „nechytili a… nezjistili, jestli to jsou Čečenci, nebo ne“(Citation: 1087).
+    Obránci lidských práv z Human Rights Watch napsali ve zprávě za rok 1996, že Lužkovova televizní prohlášení „udala tón“ raziím na tržištích a v ubytovnách.
+    Během dvou dnů po výbuších moskevská milice, která kontrolovala doklady „v drtivé většině u lidí tmavé pleti“, zadržela za porušení pravidel registrace pobytu 5770 lidí(Citation: 1253).
+    Ve zprávě z roku 1999 Amnesty International napsala, že Lužkovova prohlášení byla pro milici několik let nevysloveným pokynem pronásledovat a zastrašovat Čečence jen proto, že jsou Čečenci(Citation: 694).
+
+    Na slyšení v Kongresu USA ruská novinářka Jevgenija Albac řekla, že ti, které Rusko nazývalo „bandity“, jsou obyčejní občané, kteří se postavili na obranu své země, domů a rodin(Citation: 1038).
+    Obránci lidských práv z Memorialu píší, že do června 1995 a znovu od konce ledna 1996 Rusko vedlo válku, aniž ji nazývalo válkou a protivníka - protivníkem(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Throughout the war, Russia called the army and the authorities of Ichkeria "bandits", "bandit formations" and "terrorists", and Chechens "militants".
@@ -64,6 +90,44 @@ description:
 
     At a hearing in the US Congress, the Russian journalist Yevgenia Albats said that those whom Russia called "bandits" were ordinary citizens who had stood up for their land, their houses and their families(Citation: 1038).
     Human rights defenders of Memorial write that until June 1995, and again from late January 1996, Russia waged the war without calling it a war or the enemy an enemy(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Przez całą wojnę Rosja nazywała armię i władze Iczkerii „bandytami”, „formacjami bandyckimi” i „terrorystami”, a Czeczenów - „bojówkarzami”.
+
+    2 listopada 1993 roku prezydent Rosji Jelcyn dekretem nr 1833 zatwierdził doktrynę wojskową, według której armii można było użyć przeciw „nielegalnym formacjom zbrojnym”(Citation: 1327)(Citation: 652).
+    Tymi słowami rosyjscy urzędnicy określali Siły Zbrojne Iczkerii(Citation: 27).
+
+    27 grudnia 1994 roku prezydent Rosji Jelcyn w telewizyjnym orędziu do obywateli Rosji nazwał część obrońców Iczkerii zawodowymi „terrorystami” i najemnikami z innych państw.
+    Prezydent postawił rosyjskim żołnierzom i milicjantom zadanie rozbrojenia „formacji bandyckich”.
+    Jelcyn ostrzegł Rosjan, że ofiarami „rozpasanego bandytyzmu” w Iczkerii mogą paść ich bliscy(Citation: 747).
+    Dowódcy wojsk okupacyjnych nazywali „formacjami bandyckimi” i „bojówkarzami” ludzi w Groznym i we wsiach, w które uderzała armia rosyjska(Citation: 27).
+
+    Żołnierz rosyjskich wojsk pogranicznych, który walczył w Iczkerii, opowiedział gazecie „Rossijskije wiesti” o przeszkoleniu w Stawropolu, mieście na południu Rosji.
+    Tam żołnierzom mówiono, by stawiali miny-pułapki, nie myśląc, kto wyleci na nich w powietrze: dziecko wyrośnie na „mudżahedina”, a kobieta urodzi nowego „bojówkarza”(Citation: 27).
+
+    7 kwietnia 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) rozpoczęły szturm Samaszek, wsi na zachodzie Iczkerii(Citation: 662).
+    8 kwietnia rosyjski żołnierz wypędzał kobiety i dzieci z piwnicy przy ulicy Wygonnej.
+    Mariet T., Czeczenka z tej ulicy, opowiedziała obserwatorom „Memoriału”, że okupant krzyczał do nich: „To nie kobiety, to suki, kurwy, one też naszych zabijają, a my mamy ich żałować?!”
+    Potem rosyjscy wojskowi zapędzili jedne kobiety do pokoju, inne - do piwnicy i strzelali do nich (więcej: „Masowe zabójstwa cywilów”).
+    Rusłan N. z Samaszek wspominał, jak tego dnia żołnierze MSW go zatrzymali: „Wzięli paszport i od razu, przy mnie, podarli… «Pójdziesz za bojówkarza. Mordę masz bojówkarską»”.
+    W jednostce wojskowej na północ od wsi wojskowi pobili go do nieprzytomności.
+    Rusłan N. przeżył(Citation: 1136).
+
+    Rosyjscy urzędnicy i wojskowi, od premiera po żołnierza podczas przeszukania, nazywali władze Iczkerii „bandytami”(Citation: 1323)(Citation: 1410), jej armię - „formacjami bandyckimi”(Citation: 27) i „terrorystami”(Citation: 1294)(Citation: 1357), a czeczeńskich cywilów - „bandytami”(Citation: 986) i „bojówkarzami”(Citation: 988).
+    4 stycznia 1996 roku dowódca wojsk okupacyjnych Tichomirow w wywiadzie dla rosyjskiej agencji „Interfax” mówił o Asłanie Maschadowie, szefie Sztabu Głównego Sił Zbrojnych Iczkerii, jako o „bandycie”(Citation: 27).
+
+    11 i 12 lipca 1996 roku nieznani sprawcy wysadzili w Moskwie dwa trolejbusy(Citation: 27).
+    Według Amnesty International na miejscu drugiego wybuchu mer Moskwy Łużkow powiedział rosyjskiemu generałowi milicji, że z miasta trzeba wysiedlić wszystkich Czeczenów.
+    Generał odpowiedział, że jeśli mu pozwolą, wprowadzi na ulicach terror.
+    Rosyjski kanał telewizyjny NTW pokazał tę rozmowę w dniu wybuchu(Citation: 1162)(Citation: 27).
+    Na konferencji prasowej w merostwie Łużkow powiedział dziennikarzom, że w wybuchach widać „czeczeński ślad”(Citation: 1160)(Citation: 1310)(Citation: 27).
+    Aleksandr Litwinienko, były oficer FSB, i historyk Jurij Felsztinski piszą, że tych, którzy wysadzili trolejbusy, „nie złapano i… nie ustalono, czy to Czeczeni, czy nie”(Citation: 1087).
+    Obrońcy praw człowieka z Human Rights Watch pisali w raporcie za 1996 rok, że telewizyjne oświadczenia Łużkowa „nadały ton” obławom na targowiskach i w hotelach robotniczych.
+    W ciągu dwóch dni po wybuchach moskiewska milicja, która sprawdzała dokumenty „w przeważającej większości u ludzi o ciemnej karnacji”, zatrzymała za naruszenie przepisów meldunkowych 5770 osób(Citation: 1253).
+    W raporcie z 1999 roku Amnesty International pisała, że oświadczenia Łużkowa przez kilka lat były dla milicji niepisanym poleceniem, by prześladować i zastraszać Czeczenów tylko za to, że są Czeczenami(Citation: 694).
+
+    Na wysłuchaniu w Kongresie USA rosyjska dziennikarka Jewgienija Albac opowiedziała, że ci, których Rosja nazywała „bandytami”, - to zwykli obywatele, którzy stanęli w obronie swojej ziemi, domów i rodzin(Citation: 1038).
+    Obrońcy praw człowieka z „Memoriału” piszą, że do czerwca 1995 roku i znów od końca stycznia 1996 roku Rosja prowadziła wojnę, nie nazywając jej wojną, a przeciwnika - przeciwnikiem(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія всю війну називала армію і владу Ічкерії «бандитами», «бандформуваннями» і «терористами», а чеченців - «бойовиками».

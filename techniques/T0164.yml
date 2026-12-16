@@ -4,24 +4,23 @@ created: 2026-08-06
 modified: 2026-08-10
 version: '1.2'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Pillage
-  uk: Мародерство
-  ru: Мародерство
+  TA0006: Extraction of Benefits
+  TA0004: Defense Impairment
+name: Pillage
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou plenit: přivlastňovat si majetek obyvatel při útocích, „začistkách“ a prohlídkách, dělit „kořist“ mezi vojáky a velitele, odvážet dobytek, domácí náčiní a cennosti.
+    Plenění se neomezuje na boj: na obsazeném území je jím jakékoli přivlastnění majetku obyvatel - vojáky nebo zástupci správy agresora - k osobnímu prospěchu nebo ve prospěch vlastního úřadu bez souhlasu vlastníka.
+    Haagský řád zakazuje vydat sídlo k plenění, „i když bylo vzato útokem“ (článek 28), a plenění na obsazeném území „výslovně zakazuje“ (článek 47); vyplenění města nebo místa je válečný zločin (Římský statut, článek 8(2)(b)(xvi)), přičemž za plenění se považuje jak organizované zabírání majetku, tak činy jednotlivců pro osobní zisk (Mezinárodní trestní tribunál pro bývalou Jugoslávii, případ Čelebići, 1998).
   en: |-
     Aggressors may loot: appropriate residents' property during assaults, sweep operations and searches, divide the "spoils" between soldiers and commanders, carry off livestock, household goods and valuables.
     Pillage is not limited to combat: on occupied territory it is any appropriation of residents' property - by soldiers or by representatives of the aggressor's administration - for private or institutional benefit without the owner's consent.
     The Hague Regulations forbid giving up a locality to pillage "even when taken by assault" (Article 28) and "formally forbid" pillage on occupied territory (Article 47); pillaging a town or place is a war crime (Rome Statute, Article 8(2)(b)(xvi)), and both organized seizure of property and acts of individuals for private gain qualify as pillage (ICTY, Celebici case, 1998).
+  pl: |-
+    Agresorzy mogą grabić: przywłaszczać sobie mienie mieszkańców podczas szturmów, obław („zaczystek”) i rewizji, dzielić „łup” między żołnierzy i dowódców, wywozić bydło, sprzęty domowe i kosztowności.
+    Grabież nie ogranicza się do walki: na okupowanym terytorium jest nią każde przywłaszczenie mienia mieszkańców - przez żołnierzy lub przedstawicieli administracji agresora - na korzyść własną lub swojej instytucji, bez zgody właściciela.
+    Regulamin haski zabrania wydawania na łup miast lub miejsc „nawet zdobytych szturmem” (artykuł 28) i stanowi, że rabunek na okupowanym terytorium jest „formalnie zakazany” (artykuł 47); wydawanie na łup miast lub miejsc to zbrodnia wojenna (Statut rzymski, artykuł 8(2)(b)(xvi)), przy czym za grabież uznaje się zarówno zorganizowane zagarnianie mienia, jak i czyny pojedynczych osób dla osobistej korzyści (MTKJ, sprawa Čelebići, 1998).
   uk: |-
     Агресори можуть грабувати: привласнювати майно жителів під час штурмів, зачисток і обшуків, ділити «здобич» між солдатами і командирами, вивозити худобу, начиння і цінності.
     Грабіж не обмежений боєм: на зайнятій території ним є будь-яке привласнення майна жителів - солдатами або представниками адміністрації агресора - на особисту чи відомчу користь без згоди власника.

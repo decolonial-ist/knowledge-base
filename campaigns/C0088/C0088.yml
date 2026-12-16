@@ -3,19 +3,24 @@ id: C0088
 created: 2026-04-27
 modified: 2026-08-09
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1965-08-01
 last_seen: 1968-12-31
 contributors: []
-name:
-  en: The First Wave of Repressions Against the "Sixtiers" (1965–1968)
-  uk: Перша хвиля репресій проти «шістдесятників» (1965–1968)
-  ru: Первая волна репрессий против «шестидесятников» (1965–1968)
+name: The First Wave of Repressions Against the "Sixtiers" (1965–1968)
 description:
+  cs: |-
+    Odpověď KGB na zrod hnutí odporu mezi novou ukrajinskou inteligencí.
+    Zahrnuje potlačení protestů roku 1965 (vystoupení Stuse, Dzjuby a Čornovila na premiéře „Stínů zapomenutých předků“) a nátlak na signatáře „Dopisu 139“ v roce 1968, v němž významné osobnosti kultury vystoupily proti nezákonným politickým procesům(Citation: 30).
+    Patří sem i rozbití podzemní Ukrajinské národní fronty: „1967 byla UNF odhalena orgány státní bezpečnosti“, osm účastníků dostalo dlouhé tresty vězení(Citation: 190).
   en: |-
     The KGB's response to the emergence of a resistance movement among the new Ukrainian intelligentsia.
     It includes the suppression of the 1965 protests (the public statement by Stus, Dziuba, and Chornovil at the premiere of "Shadows of Forgotten Ancestors") and the pressure on the signatories of the "Letter of 139" in 1968, in which prominent cultural figures spoke out against unlawful political trials(Citation: 30).
     This also includes the crushing of the underground Ukrainian National Front: "in 1967 the UNF was uncovered by the state security organs," and eight of its members received long prison terms(Citation: 190).
+  pl: |-
+    Odpowiedź KGB na narodziny ruchu oporu wśród nowej ukraińskiej inteligencji.
+    Obejmuje stłumienie protestów 1965 roku (wystąpienie Stusa, Dziuby i Czornowoła na premierze „Cieni zapomnianych przodków”) oraz naciski na sygnatariuszy „Listu 139” w 1968 roku, w którym wybitni ludzie kultury wystąpili przeciwko bezprawnym procesom politycznym(Citation: 30).
+    Należy tu też rozbicie podziemnego Ukraińskiego Frontu Narodowego: „w 1967 UFN został wykryty przez organy bezpieczeństwa państwowego”, ośmiu uczestników dostało długie wyroki więzienia(Citation: 190).
   uk: |-
     Відповідь КДБ на зародження руху опору серед нової української інтелігенції.
     Охоплює придушення протестів 1965 року (виступ Стуса, Дзюби та Чорновола на прем'єрі «Тіней забутих предків») і тиск на підписантів «Листа 139» 1968 року, в якому визначні діячі культури виступили проти незаконних політичних судів(Citation: 30).

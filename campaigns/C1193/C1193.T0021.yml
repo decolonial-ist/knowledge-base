@@ -1,31 +1,54 @@
 type: procedure
 id: C1193.T0021
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko zabíjelo vedoucí představitele Ičkerie, vyhlašovalo po nich pátrání a zatýkalo zástupce republiky v Moskvě.
+
+    Ruský prezident Jelcin dekretem č. 1226 ze 14. června 1994 povolil držet bez obvinění až 30 dní kohokoli, kdo byl podezřelý ze styků se zločineckými skupinami(Citation: 1293).
+    Podle tohoto dekretu FSB a ruská milice zadržovaly zástupce Ičkerie v Moskvě(Citation: 1432)(Citation: 651).
+
+    1. února 1995 Generální prokuratura Ruska vyhlásila pátrání po Džocharu Dudajevovi, zvoleném prezidentu Ičkerie, aby ho zatkla a postavila před soud (více: „Fabrikování zločinců“)(Citation: 27).
+
+    17. června 1995 příslušníci FSB a moskevské milice zatkli Chamada Kurbanova, zástupce prezidenta Ičkerie v Rusku, a o dva dny později Ramzana Muzajeva, tajemníka čečenské zpravodajské agentury „Čečen-press“(Citation: 1432).
+    Příslušníci FSB a milice drželi oba bez obvinění, tajemníka agentury propustili do 26. července a zástupce prezidenta měsíc po zatčení(Citation: 1293)(Citation: 1433)(Citation: 988).
+    8. října 1995, během „příměří“, ruští piloti bombardovali Rošni-Ču, vesnici jihozápadně od Grozného, a zabili 28 lidí, mezi nimi Magomeda Chačujeva, velitele ochranky delegace Ičkerie na jednáních.
+    Ochránci lidských práv z Memorialu píší, že cílem úderu byl Džochar Dudajev, prezident Ičkerie, který ve vesnici občas bydlel a nebyl zraněn(Citation: 27).
+
+    21. dubna 1996 vyjel Džochar Dudajev s manželkou Allou Dudajevou, spolubojovníky a ochrankou z Gechi-Ču, vesnice jihozápadně od Grozného, na mýtinu v horách.
+    Prezident položil satelitní telefon na kapotu auta a zavolal poslanci ruského parlamentu Konstantinu Borovému, prostředníkovi v mírových jednáních.
+    Ruští vojáci udeřili na mýtinu raketami(Citation: 1609).
+    Okupanti zabili prezidenta Ičkerie, generálního prokurátora Magometa Žanijeva a Chamada Kurbanova, bývalého zástupce republiky v Moskvě.
+    Alla Dudajeva stála dvacet metrů od auta.
+    Ve vzpomínkách prezidentova manželka psala: „Nečekaně se zleva ozval ostrý hvizd letící rakety. Výbuch za mými zády a žlutý plamen, který vyšlehl, mě donutily seskočit do rokle... ale najednou se hvizd ozval znovu“(Citation: 712).
+
+    21. a 22. dubna 1996 ruská vojska útočila raketami a bombami na šest nebo sedm štábů vedení Ičkerie v horách(Citation: 27).
+    Alexandr Litviněnko, bývalý příslušník FSB, v roce 2002 psal, že vraždu prezidenta připravovala skupina FSB pod velením Chocholkova, vytvořená „k odstranění Dudajeva“, v Chankale, hlavní základně okupačních vojsk na východním okraji Grozného.
+    Podle jeho slov letadla ruské vojenské rozvědky navedla raketu podle majáku v podstrčeném prezidentově telefonu(Citation: 1087).
+
+    7. května 1996 ruští milicionáři tajně zadrželi Vagapa Tutakova, zástupce Ičkerie v Moskvě, když vyjížděl z Kalugy, města jihozápadně od Moskvy(Citation: 27).
+    Milicionáři prohlásili, že v jeho autě našli zbraně(Citation: 1361), a 8. června zástupce Ičkerie propustili z vazby(Citation: 27).
+    10. července 1996 velitel okupačních vojsk Tichomirov nařídil hledat a zadržet Zelimchana Jandarbijeva, zastupujícího prezidenta Ičkerie(Citation: 27)(Citation: 1127).
+    Téhož dne ruští piloti a dělostřelci útočili na štáb Zelimchana Jandarbijeva v Machketech, horské vesnici na jihovýchodě Ičkerie(Citation: 27).
+    15. července se okupanti zmocnili Machket, ale zastupujícího prezidenta tam nenašli(Citation: 1127).
+    Ten den posádky sedmi ruských vrtulníků zničily raketami dům jeho matky ve vesnici Staryje Atagi jižně od Grozného; matka a sousedé přežili (více: „Kolektivní tresty“)(Citation: 1127)(Citation: 1364).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia killed the leaders of Ichkeria, put them on wanted lists and arrested the republic's representatives in Moscow.
@@ -61,6 +84,41 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja zabijała przywódców Iczkerii, ścigała ich listami gończymi i aresztowała przedstawicieli republiki w Moskwie.
+
+    Prezydent Rosji Jelcyn dekretem nr 1226 z 14 czerwca 1994 roku pozwolił trzymać bez zarzutów do 30 dni każdego, kogo podejrzewano o związki z grupami przestępczymi(Citation: 1293).
+    Na podstawie tego dekretu FSB i rosyjska milicja zatrzymywały przedstawicieli Iczkerii w Moskwie(Citation: 1432)(Citation: 651).
+
+    1 lutego 1995 roku Prokuratura Generalna Rosji wydała list gończy za Dżocharem Dudajewem, wybranym prezydentem Iczkerii, żeby go aresztować i sądzić (więcej: „Fabrykowanie przestępców”)(Citation: 27).
+
+    17 czerwca 1995 roku funkcjonariusze FSB i moskiewskiej milicji aresztowali Chamada Kurbanowa, przedstawiciela prezydenta Iczkerii w Rosji, a dwa dni później - Ramzana Muzajewa, sekretarza czeczeńskiej agencji informacyjnej „Czeczen-press”(Citation: 1432).
+    Funkcjonariusze FSB i milicji trzymali obu bez zarzutów, sekretarza agencji wypuścili do 26 lipca, a przedstawiciela prezydenta - miesiąc po aresztowaniu(Citation: 1293)(Citation: 1433)(Citation: 988).
+    8 października 1995 roku, w czasie „rozejmu”, rosyjscy piloci bombardowali Roszni-Czu, wieś na południowy zachód od Groznego, i zabili 28 osób, wśród nich Magomieda Chaczujewa, szefa ochrony delegacji Iczkerii na rokowaniach.
+    Obrońcy praw człowieka z „Memoriału” piszą, że celem uderzenia był Dżochar Dudajew, prezydent Iczkerii, który czasami mieszkał we wsi i nie ucierpiał(Citation: 27).
+
+    21 kwietnia 1996 roku Dżochar Dudajew z żoną Ałłą Dudajewą, towarzyszami broni i ochroną wyjechał z Giechi-Czu, wsi na południowy zachód od Groznego, na polanę w górach.
+    Prezydent postawił telefon satelitarny na masce samochodu i zadzwonił do deputowanego rosyjskiego parlamentu Konstantina Borowoja, pośrednika w rokowaniach pokojowych.
+    Rosyjscy wojskowi uderzyli rakietami w polanę(Citation: 1609).
+    Okupanci zabili prezydenta Iczkerii, prokuratora generalnego Magomieta Żanijewa i Chamada Kurbanowa, byłego przedstawiciela republiki w Moskwie.
+    Ałła Dudajewa stała dwadzieścia metrów od samochodu.
+    We wspomnieniach żona prezydenta pisała: „Nagle z lewej strony rozległ się ostry świst lecącej rakiety. Wybuch za moimi plecami i żółty płomień, który buchnął, kazały mi zeskoczyć do wąwozu... ale nagle znów dał się słyszeć świst”(Citation: 712).
+
+    21 i 22 kwietnia 1996 roku wojska rosyjskie uderzały rakietami i bombami w sześć albo siedem sztabów kierownictwa Iczkerii w górach(Citation: 27).
+    Aleksandr Litwinienko, były funkcjonariusz FSB, w 2002 roku pisał, że zabójstwo prezydenta przygotowywała grupa FSB pod dowództwem Chocholkowa, utworzona „dla wyeliminowania Dudajewa”, w Chankale, głównej bazie wojsk okupacyjnych na wschodnim skraju Groznego.
+    Według niego samoloty rosyjskiego wywiadu wojskowego naprowadziły rakietę na nadajnik w podmienionym telefonie prezydenta(Citation: 1087).
+
+    7 maja 1996 roku rosyjscy milicjanci potajemnie zatrzymali Wagapa Tutakowa, przedstawiciela Iczkerii w Moskwie, kiedy ten wyjeżdżał z Kaługi, miasta na południowy zachód od Moskwy(Citation: 27).
+    Milicjanci oświadczyli, że znaleźli w jego samochodzie broń(Citation: 1361), i 8 czerwca wypuścili przedstawiciela Iczkerii z aresztu(Citation: 27).
+    10 lipca 1996 roku dowódca wojsk okupacyjnych Tichomirow rozkazał szukać i zatrzymać Zelimchana Jandarbijewa, pełniącego obowiązki prezydenta Iczkerii(Citation: 27)(Citation: 1127).
+    Tego samego dnia rosyjscy piloci i artylerzyści uderzali w sztab Zelimchana Jandarbijewa w Machkietach, górskiej wsi na południowym wschodzie Iczkerii(Citation: 27).
+    15 lipca okupanci zagarnęli Machkiety, ale pełniącego obowiązki prezydenta tam nie znaleźli(Citation: 1127).
+    Tego dnia załogi siedmiu rosyjskich śmigłowców zburzyły rakietami dom jego matki w Starych Atagach, wsi na południe od Groznego; matka i sąsiedzi przeżyli (więcej: „Kary zbiorowe”)(Citation: 1127)(Citation: 1364).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія вбивала керівників Ічкерії, оголошувала їх у розшук і заарештовувала представників республіки в Москві.

@@ -3,18 +3,21 @@ id: C0042
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1718-01-01
 last_seen: 1718-12-31
 contributors: []
-name:
-  en: Destruction of the Archives of the Kyiv-Pechersk Lavra (1718)
-  uk: Знищення архівів Києво-Печерської лаври (1718)
-  ru: Уничтожение архивов Киево-Печерской лавры (1718)
+name: Destruction of the Archives of the Kyiv-Pechersk Lavra (1718)
 description:
+  cs: |-
+    Tajná operace (diverze) moskevských vyslanců převlečených za mnichy, jejímž cílem bylo fyzicky zničit historické archivy.
+    Podle svědectví, která uchoval znalec dějin Kyjeva Lebedyncev, „Lávru zapálili vyslanci z Moskvy oblečení jako mniši. Shořel obrovský archiv a knihovna, zanikly listiny a privilegia… knížat, feudálů a hetmanů“; historik Hyryč shrnuje: „Oheň zničil písemnou paměť o nezávislém ukrajinském politickém a duchovním životě Lávry“(Citation: 210).
   en: |-
     A covert operation (sabotage) by Muscovite emissaries disguised as monks, aimed at the physical destruction of historical archives.
     According to testimonies preserved by the Kyiv scholar Lebedyntsev, "the Lavra was set on fire by emissaries from Moscow dressed as monks. The enormous archive and library burned down; the charters and grants… of princes, magnates, and hetmans perished"; historian Hyrych sums up: "The fire destroyed the written memory of the Lavra's independent Ukrainian political and spiritual life"(Citation: 210).
+  pl: |-
+    Tajna operacja (dywersja) moskiewskich wysłanników przebranych za mnichów, której celem było fizyczne zniszczenie historycznych archiwów.
+    Według świadectw, które zachował badacz dziejów Kijowa Łebedyncew, „Ławrę podpalili wysłannicy z Moskwy, ubrani jak mnisi. Spłonęły ogromne archiwum i biblioteka, przepadły dokumenty i nadania… książąt, feudałów i hetmanów”; historyk Hyrycz podsumowuje: „Ogień zniszczył pisaną pamięć o niezależnym ukraińskim życiu politycznym i duchowym Ławry”(Citation: 210).
   uk: |-
     Таємна операція (диверсія) московських посланців, переодягнених ченцями, спрямована на фізичне знищення історичних архівів.
     За свідченнями, збереженими києвознавцем Лебединцевим, «Лавру підпалили посланці з Москви, які були одягнені як ченці. Згоріли величезний архів і бібліотека, загинули грамоти і пожалування… князів, феодалів і гетьманів»; історик Гирич підсумовує: «Вогонь знищив письмову пам'ять про незалежне українське політичне і духовне життя Лаври»(Citation: 210).

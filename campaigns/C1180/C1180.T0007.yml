@@ -1,31 +1,26 @@
 type: procedure
 id: C1180.T0007
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0007:
-    en: Imposition of Its Own Picture of Reality
-    uk: Нав'язування власної картини реальності
-    ru: Навязывание своей картины реальности
-people: nokhchi
+  T0007: Imposition of Its Own Picture of Reality
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR stavěl obvinění Čečenců z „banditismu“ na zfalšované statistice: kontrola, kterou v létě 1943 provedl ústřední aparát sovětského NKVD (předchůdce dnešní FSB), ukázala, že z 213 „banditů“ prohlášených za zabité bylo v evidenci jen 22 lidí; ke konci srpna 1943 bylo v evidenci 359 členů „banditských skupin“ na celé Čečensko-Ingušsko(Citation: 125).
+    9. listopadu 1943 podal zástupce lidového komisaře (ministra) vnitra Kobulov lidovému komisaři (ministru) vnitra Berijovi hlášení „O situaci v okresech Čečensko-ingušské ASSR“ „s vědomě falešnými čísly o údajně masovém počtu aktivních banditů a dezertérů. ‚Kobulove! Velmi dobrá zpráva,‘ - napsal Berija na hlášení a spustil přípravu operace ‚Čečevica‘“(Citation: 125).
+    Berija lhal i v závěrečném hlášení - hlásil vedení SSSR, že vysídlení proběhlo „bez vážných případů odporu a incidentů“; historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Ve svém hlášení vedení země lidový komisař vnitra otevřeně lhal: vysídlení Čečenců provázelo množství incidentů a masové vraždění civilních obyvatel“(Citation: 125).
+    Čečenský historik A. G. Avtorchanov, který o tom psal v emigraci v roce 1952, rozebral oficiální verzi bod po bodu.
+    Důvod vyhlášený dekretem z 25. června 1946 cituje doslova - „Mnozí Čečenci a Inguši se na popud německých agentů dobrovolně připojili k formacím organizovaným Němci a spolu s německými ozbrojenými silami vystupovali se zbraní v ruce proti Rudé armádě... Proto se Čečensko-ingušská republika ruší a její obyvatelstvo se vysídluje“ - a říká o něm, že počítá „s nevědomostí sovětského lidu a s neinformovaností Západu“(Citation: 369).
+    Proti této verzi staví dvě fakta: „za druhé světové války na území Čečensko-ingušské republiky ani jednou nevkročila noha německého vojáka, nepočítáme-li krátké obsazení pohraničního městečka Malgobek, obývaného Rusy“, a „připojovat se k německým formacím Čečenci a Inguši ani fyzicky nemohli, protože v Čečensko-Ingušsku nebyla povinná mobilizace“(Citation: 369).
   en: |-
     The USSR built its accusations of Chechen "banditry" on falsified statistics: an inspection by the central apparatus of the Soviet NKVD (predecessor of today's FSB) in the summer of 1943 showed that of 213 "bandits" reported killed, only 22 people had ever been on file; at the end of August 1943 the files listed 359 members of "bandit groups" for the entire Checheno-Ingushetia(Citation: 125).
     On 9 November 1943 Deputy People's Commissar (Minister) of Internal Affairs Kobulov submitted to People's Commissar (Minister) of Internal Affairs Beria a report "On the Situation in the Districts of the Checheno-Ingush ASSR" "with deliberately false figures alleging a mass presence of active bandits and deserters. 'Kobulov! A very good memorandum,' Beria noted on the report, and set in motion the preparation of Operation 'Chechevitsa'"(Citation: 125).
@@ -35,6 +30,13 @@ description:
     The Chechen historian A. G. Avtorkhanov, writing about this in emigration in 1952, took the official version apart point by point.
     The motive announced by the decree of 25 June 1946 he quotes verbatim - "Many Chechens and Ingush, incited by German agents, voluntarily joined formations organized by the Germans and, together with the German armed forces, took up arms against the Red Army... Therefore the Checheno-Ingush Republic is to be liquidated and its population deported" - and calls it calculated "for the ignorance of the Soviet people and the unawareness of the West"(Citation: 369).
     Against this version he sets two facts: "during the Second World War not once did a German soldier set foot on the territory of the Checheno-Ingush Republic, save for the brief occupation of the border settlement of Malgobek, populated by Russians," and "the Chechens and Ingush were physically unable to join German formations, since there was no compulsory conscription in Checheno-Ingushetia"(Citation: 369).
+  pl: |-
+    ZSRR budował oskarżenia Czeczenów o „bandytyzm” na sfałszowanych statystykach: kontrola przeprowadzona przez centralny aparat sowieckiego NKWD (poprzednika dzisiejszej FSB) latem 1943 roku wykazała, że z 213 „bandytów” ogłoszonych zabitymi w ewidencji figurowały tylko 22 osoby; pod koniec sierpnia 1943 roku w ewidencji było 359 członków „bandyckich grup” na całą Czeczeno-Inguszetię(Citation: 125).
+    9 listopada 1943 roku zastępca ludowego komisarza (ministra) spraw wewnętrznych Kobułow złożył ludowemu komisarzowi (ministrowi) spraw wewnętrznych Berii notatkę służbową „O sytuacji w rejonach Czeczeno-Inguskiej ASRR” „ze świadomie fałszywymi liczbami, o rzekomo masowej liczbie aktywnych bandytów i dezerterów. «Kobułow! Bardzo dobra notatka» - zaznaczył Beria na raporcie i nadał bieg przygotowaniom do operacji «Czeczewica»”(Citation: 125).
+    Beria kłamał też w raporcie końcowym - meldował kierownictwu ZSRR, że wysiedlenie przebiegło „bez poważnych przypadków oporu i incydentów”; historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „W swoim meldunku dla kierownictwa kraju ludowy komisarz spraw wewnętrznych otwarcie kłamał: wysiedleniu Czeczenów towarzyszyło mnóstwo incydentów i masowe zabójstwa cywilów”(Citation: 125).
+    Czeczeński historyk A. G. Awtorchanow, który pisał o tym na emigracji w 1952 roku, rozebrał oficjalną wersję punkt po punkcie.
+    Motyw ogłoszony dekretem z 25 czerwca 1946 roku przytacza dosłownie - „Wielu Czeczenów i Inguszów, podjudzanych przez niemieckich agentów, dobrowolnie przyłączyło się do formacji zorganizowanych przez Niemców i razem z niemieckimi siłami zbrojnymi występowało z bronią w ręku przeciw Armii Czerwonej... Dlatego republika czeczeno-inguska zostaje zlikwidowana, a jej ludność wysiedlona” - i nazywa go obliczonym „na niewiedzę narodu sowieckiego i na niezorientowanie Zachodu”(Citation: 369).
+    Tej wersji przeciwstawia dwa fakty: „podczas drugiej wojny światowej noga niemieckiego żołnierza ani razu nie stanęła na terytorium republiki czeczeno-inguskiej, jeśli nie liczyć krótkotrwałego zajęcia przygranicznego miasteczka Małgobek, zamieszkanego przez Rosjan”, i „przyłączać się do niemieckich formacji Czeczeni i Ingusze nie mogli nawet fizycznie, bo w Czeczeno-Inguszetii nie było obowiązkowej mobilizacji”(Citation: 369).
   uk: |-
     СРСР будував звинувачення чеченців у «бандитизмі» на сфальсифікованій статистиці: перевірка центрального апарату радянського НКВД (попередника сучасної ФСБ) влітку 1943 року показала, що з 213 оголошених убитими «бандитів» на обліку стояли лише 22 людини; на кінець серпня 1943 року на обліку значилося 359 учасників «бандгруп» на всю Чечено-Інгушетію(Citation: 125).
     9 листопада 1943 року заступник народного комісара (міністра) внутрішніх справ Кобулов подав народному комісарові (міністру) внутрішніх справ Берії доповідну «Про становище в районах Чечено-Інгушської АРСР» «із завідомо фальшивими цифрами про нібито масову кількість активних бандитів і дезертирів. «Кобулов! Дуже хороша записка», - зазначив Берія на доповіді й дав хід підготовці операції «Чечевица»»(Citation: 125).

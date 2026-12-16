@@ -4,20 +4,22 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Aggressor Claiming Victim Status
-  uk: Привласнення статусу жертви агресором
-  ru: Присвоение статуса жертвы агрессором
+  TA0001: Legitimization of Domination
+name: Aggressor Claiming Victim Status
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou pomocí propagandistických nástrojů obracet role a vydávat vlastní útočné akce za vynucené opatření sebeobrany.
+    Tvrzeními o smyšlených hrozbách ze strany místního obyvatelstva nebo vnějších sil agresor vytváří lživý narativ, v němž vystupuje výhradně jako obránce vlastních zájmů nebo bezpečnosti.
+    To umožňuje morálně ospravedlnit invazi a přenést vinu za eskalaci násilí na kolonizovanou společnost.
   en: |-
     Aggressors may use propaganda instruments to invert roles, presenting their own offensive actions as a forced measure of self-defense.
     By claiming fictitious threats from the local population or external forces, the aggressor constructs a false narrative in which it acts solely as a defender of its own interests or security.
     This makes it possible to morally justify the invasion and shift the blame for the escalation of violence onto the colonized society.
+  pl: |-
+    Agresorzy mogą używać narzędzi propagandy do odwrócenia ról, przedstawiając własne działania ofensywne jako wymuszony środek samoobrony.
+    Ogłaszając fikcyjne zagrożenia ze strony miejscowej ludności lub sił zewnętrznych, agresor konstruuje fałszywą narrację, w której występuje wyłącznie jako obrońca własnych interesów lub bezpieczeństwa.
+    Pozwala to moralnie usprawiedliwić inwazję i przerzucić winę za eskalację przemocy na kolonizowane społeczeństwo.
   uk: |-
     Агресори можуть використовувати пропагандистські інструменти для інверсії ролей, подаючи власні наступальні дії як вимушений захід самооборони.
     Заявляючи про фіктивні загрози з боку місцевого населення чи зовнішніх сил, агресор конструює хибний наратив, у якому він виступає виключно захисником власних інтересів чи безпеки.

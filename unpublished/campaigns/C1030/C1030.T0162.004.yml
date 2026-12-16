@@ -1,29 +1,17 @@
 type: procedure
 id: C1030.T0162.004
 campaign:
-  C1030:
-    en: Institutional terror and filtration camps (1994–1996)
-    uk: Інституційний терор і фільтраційні табори (1994–1996)
-    ru: Институциональный террор и фильтрационные лагеря (1994–1996)
+  C1030: Institutional terror and filtration camps (1994–1996)
 created: 2026-04-20
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.004:
-    en: Torture and Abuse
-    uk: Катування та знущання
-    ru: Пытки и истязания
-people: nokhchi
+  T0162.004: Torture and Abuse
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
   en: 'Systematic use of electric shock torture and brutal beatings during interrogations, as well as torturous conditions of transport, with people stacked in piles, as a result of which they suffocated and died(Citation: 27).'

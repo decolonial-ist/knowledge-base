@@ -1,35 +1,31 @@
 type: procedure
 id: C1177.T0007
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0007:
-    en: Imposition of Its Own Picture of Reality
-    uk: Нав'язування власної картини реальності
-    ru: Навязывание своей картины реальности
-people: nokhchi
+  T0007: Imposition of Its Own Picture of Reality
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Vojenskou operaci s dělostřeleckým ostřelováním popsaly dokumenty jejího štábu jako přinesení míru: „Hlavní úkoly Zvláštních operativních skupin OGPU při operaci v Čečenské autonomní oblasti“, které schválili zplnomocněný představitel OGPU (politické policie, předchůdkyně dnešní FSB) pro kraj Jevdokimov, velitel Severokavkazského vojenského okruhu Uborevič a člen Revoluční vojenské rady okruhu Volodin, začínají slovy, že masová operace „ve svém konečném výsledku má přinést Čečensku všeobecné upokojení a vytvořit příslušné podmínky pro mírovou sovětsko-hospodářskou výstavbu oblasti“(Citation: 479).
+    Stejný rámec se měl nahlas pronášet v každém aulu: podle instrukce o odzbrojení ze 4. srpna 1925 představitelé moci po vstupu do vesnice obklíčené vojsky oznamovali vesnickému shromáždění účel příchodu - „odebrání zbraní, aby čečenská moc mohla zajistit pracujícímu obyvatelstvu normální pracovní život“, a dělostřelecké ostřelování dostalo v tomto rámci jméno: „výstražná palba jako prostředek působení“(Citation: 479).
+    Organizátor operace, tajemník Severokavkazského krajského výboru strany Mikojan, dovedl tento obraz ve svých pamětech ke konečné formulaci: „Byla to skvělá operace bez jakéhokoli krveprolití“(Citation: 483) - v téže kapitole sám popisuje čečenské starce, které čekisté vzali jako rukojmí, a ostřelování čečenské vesnice vojsky SSSR.
   en: |-
     The documents of its staff described a military operation with artillery shelling as the bringing of peace: the "Main Tasks of the Special Operational Groups of the OGPU in the Operation in the Chechen Autonomous Oblast", approved by Yevdokimov, plenipotentiary representative of the OGPU (the political police, a predecessor of today's FSB) for the krai, Uborevich, commander of the North Caucasus Military District, and Volodin, member of the district's Revolutionary Military Council, open with the words that the mass operation "in its final result must bring general pacification to Chechnya and create the appropriate conditions for the peaceful Soviet-economic construction of the oblast"(Citation: 479).
     The same frame was prescribed to be spoken aloud in every aul: under the disarmament instruction of 4 August 1925 the representatives of the authorities, having entered a village surrounded by troops, announced to the assembly the purpose of their coming - "the removal of weapons with a view to the Chechen authorities securing a normal working life for the toiling population", and the artillery shelling was given a name within this frame: "warning fire as a measure of influence"(Citation: 479).
     The organizer of the operation, Mikoyan, secretary of the North Caucasus krai committee of the party, brought this picture to its final formula in his memoirs: "It was a brilliant operation without any bloodshed"(Citation: 483) - in the same chapter he himself describes the Chechen old men taken hostage by the Chekists and the shelling of a Chechen village by the troops of the USSR.
+  pl: |-
+    Operację wojskową z ostrzałem artyleryjskim dokumenty jej sztabu opisały jako niesienie pokoju: „Główne zadania Specjalnych Grup Operacyjnych OGPU podczas operacji w Czeczeńskim Obwodzie Autonomicznym”, zatwierdzone przez pełnomocnego przedstawiciela OGPU (policji politycznej, poprzedniczki dzisiejszej FSB) w Kraju Północnokaukaskim Jewdokimowa, dowódcę Północnokaukaskiego Okręgu Wojskowego Uborewicza i członka Rewolucyjnej Rady Wojennej okręgu Wołodina, zaczynają się od słów, że masowa operacja „w swoim końcowym wyniku powinna przynieść Czeczenii ogólne uspokojenie i stworzyć odpowiednie warunki do pokojowego sowiecko-gospodarczego budownictwa obwodu”(Citation: 479).
+    Tę samą ramę kazano wypowiadać na głos w każdym aule: według instrukcji o rozbrojeniu z 4 sierpnia 1925 roku przedstawiciele władzy po wejściu do wsi otoczonej przez wojska ogłaszali na zebraniu mieszkańców cel przyjścia - „zabranie broni w celu zapewnienia przez władzę czeczeńską normalnego, wypełnionego pracą życia ludności pracującej”, a ostrzałowi artyleryjskiemu w tej ramie nadano nazwę: „ogień ostrzegawczy, jako środek oddziaływania”(Citation: 479).
+    Organizator operacji, sekretarz Północnokaukaskiego Komitetu Krajowego partii Mikojan, doprowadził ten obraz do końcowej formuły we wspomnieniach: „Była to świetna operacja bez żadnego rozlewu krwi”(Citation: 483) - w tym samym rozdziale sam opisuje czeczeńskich starców, których czekiści wzięli jako zakładników, i ostrzał czeczeńskiej wsi przez wojska ZSRR.
   uk: |-
     Військову операцію з артобстрілами документи її штабу описали як принесення миру: «Основні завдання Особливих оперативних груп ОГПУ при операції в Чеченській Автономній області», затверджені повноважним представником ОГПУ (політичної поліції, попередниці сучасної ФСБ) по краю Євдокимовим, командувачем Північно-Кавказького військового округу Уборевичем і членом Реввійськради округу Володіним, відкриваються словами про те, що масова операція «у кінцевому своєму результаті має принести загальне умиротворення Чечні і створити відповідну обстановку для мирного радянсько-господарського будівництва області»(Citation: 479).
     Ту саму рамку належало промовляти вголос у кожному аулі: за інструкцією про роззброєння від 4 серпня 1925 року представники влади, увійшовши в оточене військами село, оголошували сходу мету приходу - «вилучення зброї з метою забезпечення чеченською владою нормального трудового життя трудящого населення», а артобстрілу в цій рамці дано ім'я: «попереджувальний вогонь, як захід впливу»(Citation: 479).

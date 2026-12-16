@@ -1,35 +1,31 @@
 type: procedure
 id: C1164.T0099
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při potlačování povstání roku 1840 imperiální vojska dál brala rukojmí (amanát - člověk, kterého impérium bralo z rodiny nebo obce jako rukojmí; hrozba odvety na odvedeném držela příbuzné i celý aul v podřízenosti).
+    15. března 1840 generál Pullo, který velel levému křídlu Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), vzal rukojmí v aulu Aldy u pevnosti Groznaja - kapitán Puškin hlásil náčelníkovi štábu vojsk Kavkazské linie Traskinovi: „gen. Pullo... tam vstoupil sám a vzal pět nových amanátů“(Citation: 126).
+    „Podmínky předepisované podrobujícím se horalům“, které 15. června 1840 vydal generál Grabbe, velitel vojsk Kavkazské linie, začínají požadavkem rukojmí: „Okamžitě vydat amanáty z těchto aulů. Velitel vojsk si vyhrazuje určit, kolik těchto amanátů a z kterých rodů má být vydáno“ - a končí hrozbou: „amanáti nepodrobených aulů se posílají do vyhnanství na Sibiř“(Citation: 126).
   en: |-
     While suppressing the uprising of 1840, the imperial troops kept taking hostages (amanat - a person whom the empire took from a family or community as a hostage; the threat of reprisal against the taken kept the relatives and the whole aul in subjection).
     On 15 March 1840 general Pullo, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), took hostages in the aul of Aldy by the Groznaya fortress - captain Pushkin reported to Traskin, chief of staff of the troops of the Caucasus Line: "gen. Pullo... entered there himself and took five new amanats"(Citation: 126).
     The "Conditions prescribed to submitting highlanders", issued by general Grabbe, commander of the troops of the Caucasus Line, on 15 June 1840, open with a demand for hostages: "Immediately hand over amanats from these auls. The commander of the troops reserves to himself to designate how many and from which families the said amanats must be handed over" - and close with a threat: "the amanats of unsubmissive auls are exiled to Siberia"(Citation: 126).
+  pl: |-
+    Tłumiąc powstanie 1840 roku, wojska imperialne dalej brały zakładników (amanat - człowiek, którego imperium zabierało z rodziny lub wspólnoty jako zakładnika; groźba rozprawienia się z zabranym trzymała krewnych i cały auł w podporządkowaniu).
+    15 marca 1840 roku generał Pułło, który dowodził lewym skrzydłem Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), wziął zakładników w aule Ałdy przy twierdzy Groznaja - kapitan Puszkin donosił szefowi sztabu wojsk Linii Kaukaskiej Traskinowi: „gen. Pułło... wszedł tam sam i wziął nowych pięciu amanatów”(Citation: 126).
+    „Warunki nakazane poddającym się góralom”, wydane przez generała Grabbego, dowódcę wojsk Linii Kaukaskiej, 15 czerwca 1840 roku, zaczynają się od żądania zakładników: „Natychmiast wydać amanatów z tych aułów. Dowódca wojsk zastrzega sobie wyznaczenie, ilu i z jakich rodów wspomniani amanaci mają zostać wydani” - a kończą się groźbą: „amanatów nieuległych aułów zsyła się na Syberię”(Citation: 126).
   uk: |-
     Придушуючи повстання 1840 року, імперські війська продовжували забирати заручників (аманат - людина, яку імперія забирала з сім'ї чи громади як заручника; загроза розправи над взятим тримала рідних і весь аул у підкоренні).
     15 березня 1840 року генерал Пулло, який командував лівим флангом Кавказької лінії (ланцюга імперських укріплень на землі нохчі), взяв заручників в аулі Алди біля фортеці Грозної - капітан Пушкін доносив начальнику штабу військ Кавказької лінії Траскіну: «ген. Пулло... увійшов туди сам і взяв нових п'ять аманатів»(Citation: 126).

@@ -1,36 +1,34 @@
 type: procedure
 id: C1167.T0141
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0141:
-    en: Creation of Economic Hopelessness
-    uk: Створення економічної безвиході
-    ru: Создание экономической безысходности
-people: nokhchi
+  T0141: Creation of Economic Hopelessness
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium vypudilo obyvatele Chankalské soutěsky hladem podle otevřeně formulovaného plánu.
+    Imperiální historik Volkonskij zapsal záměr z léta 1852: Barjatinskij, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), „se rozhodl... vykouřit obyvatele ze soutěsky, právě tak - vykouřit, protože bylo třeba ohněm zničit všechno, co jim dávalo obživu“; kalkul zapsal Volkonskij takto - „Hledat pak obživu u nás - znamená smířit se, podřídit se a chtě nechtě se přesídlit“(Citation: 119).
+    Stejný kalkul stál za srovnáním Chan-Kaly se zemí - počítalo se s tím, že obyvatele odtrhnou od imáma Šamila, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání: „obyvatelé zbavení přístřeší a obživy by místo přeběhnutí k Šamilovi začali hledat útočiště u nás“(Citation: 119).
+    Při obléhání Chan-Kaly oddíl odřízl aul i od vody: „nepříteli byla odňata možnost krytého přístupu k řece a přicházel o vodu“(Citation: 119).
   en: |-
     The empire starved the inhabitants of the Khankala gorge out by an openly formulated plan.
     Imperial historian Volkonsky recorded the design of the summer of 1852: Baryatinsky, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), "resolved... to smoke the inhabitants out of the gorge, precisely - to smoke them out, because it was necessary to annihilate with fire everything that gave them subsistence"; the calculation Volkonsky recorded thus - "And to seek food from us means to humble oneself, submit, and willy-nilly resettle"(Citation: 119).
     The same calculation stood behind the razing of Khan-Kala - the inhabitants were to be torn away from Imam Shamil, leader of the highlanders' resistance of Dagestan and Chechnya to the Russian conquest: "the inhabitants, deprived of shelter and sustenance, instead of running over to Shamil, would seek refuge with us"(Citation: 119).
     During the siege of Khan-Kala the detachment cut the aul off from water as well: "the enemy was deprived of the possibility of covered access to the river, and he was left without water"(Citation: 119).
+  pl: |-
+    Imperium głodem wyparło mieszkańców Wąwozu Chankalskiego według otwarcie sformułowanego planu.
+    Imperialny historyk Wołkonski zapisał zamysł z lata 1852 roku: Bariatinski, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), „postanowił... wykurzyć mieszkańców z wąwozu, właśnie - wykurzyć, bo trzeba było ogniem unicestwić wszystko, co dawało im żywność”; kalkulację Wołkonski zapisał tak - „Szukać zaś u nas pożywienia - znaczy pogodzić się, podporządkować i chcąc nie chcąc przesiedlić”(Citation: 119).
+    Ta sama kalkulacja stała za zburzeniem Chan-Kały - liczono, że mieszkańców uda się oderwać od imama Szamila, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi: „mieszkańcy, pozbawieni dachu nad głową i pożywienia, zamiast uciekać do Szamila, zaczęliby szukać u nas schronienia”(Citation: 119).
+    Przy oblężeniu Chan-Kały oddział odciął auł także od wody: „nieprzyjacielowi odebrano możliwość osłoniętego dostępu do rzeki i tracił on wodę”(Citation: 119).
   uk: |-
     Імперія вижила жителів Ханкальської ущелини голодом за відкрито сформульованим планом.
     Імперський історик Волконський записав задум літа 1852 року: Барятинський, що командував на лівому фланзі Кавказької лінії (ланцюга імперських укріплень на землі нохчі), «зважився... викурити жителів з ущелини, саме - викурити, бо треба було вогнем винищити все, що давало їм продовольство»; розрахунок Волконський записав так - «Шукати ж у нас прожитку - значить змиритися, підкоритися і волею-неволею переселитися»(Citation: 119).

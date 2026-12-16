@@ -3,19 +3,24 @@ id: C0081
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1939-09-17
 last_seen: 1941-06-22
 contributors: []
-name:
-  en: Annexation and Sovietization of Western Ukraine (1939–1941)
-  uk: Анексія та радянізація Західної України (1939–1941)
-  ru: Аннексия и советизация Западной Украины (1939–1941)
+name: Annexation and Sovietization of Western Ukraine (1939–1941)
 description:
+  cs: |-
+    Spolčení dvou totalitních režimů (pakt Molotov-Ribbentrop), které vedlo k invazi SSSR do Polska a k zabrání západní Ukrajiny.
+    K legitimizaci okupace bylo zorganizováno „Lidové shromáždění Západní Ukrajiny 1939“, které „27. října ve Lvově… přijalo Deklaraci o znovusjednocení Západní Ukrajiny s Ukrajinskou SSR“(Citation: 185).
+    Poté začaly masové deportace: „V období září 1939 — červen 1941 bylo z těchto území a ze západního Běloruska… odvezeno do odlehlých regionů SSSR až 1 mil. 250 tis. lidí (asi 10 % obyvatelstva)“(Citation: 191).
   en: |-
     The collusion of two totalitarian regimes (the Molotov–Ribbentrop Pact), which led to the USSR's invasion of Poland and the seizure of Western Ukraine.
     To legitimize the occupation, the "People's Assembly of Western Ukraine 1939" was staged, which "on October 27 in Lviv… adopted the Declaration on the reunification of Western Ukraine with the Ukrainian SSR"(Citation: 185).
     Then came the mass deportations: "Between September 1939 and June 1941, up to 1,250,000 people (about 10% of the population) were removed from these lands and Western Belarus… to remote regions of the USSR"(Citation: 191).
+  pl: |-
+    Zmowa dwóch reżimów totalitarnych (pakt Ribbentrop-Mołotow), która doprowadziła do inwazji ZSRR na Polskę i zagarnięcia Zachodniej Ukrainy.
+    Aby uprawomocnić okupację, zorganizowano „Zgromadzenie Ludowe Zachodniej Ukrainy 1939”, które „27 października we Lwowie… przyjęło Deklarację o ponownym zjednoczeniu Zachodniej Ukrainy z Ukraińską SRR”(Citation: 185).
+    Potem zaczęły się masowe deportacje: „W okresie wrzesień 1939 — czerwiec 1941 z tych ziem i z Zachodniej Białorusi… wywieziono do odległych regionów ZSRR do 1 mln 250 tys. osób (około 10 % ludności)”(Citation: 191).
   uk: |-
     Змова двох тоталітарних режимів (пакт Молотова – Ріббентропа), що призвела до вторгнення СРСР у Польщу й захоплення Західної України.
     Для легітимізації окупації організовано «Народні збори Західної України 1939», які «27 жовт. у Львові… ухвалили Декларацію про возз'єднання Зх. України з Укр. РСР»(Citation: 185).

@@ -1,35 +1,31 @@
 type: procedure
 id: C1161.T0121
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-07-21
 version: '1.0'
 technique:
-  T0121:
-    en: Artificial Famine
-    uk: Штучний голод
-    ru: Искусственный голод
-people: nokhchi
+  T0121: Artificial Famine
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Když Fezeho vojska v březnu 1837 ničila kutany (zimní přístřešky pro dobytek) podél Džalky a u Šali, cíleně pálila potraviny.
+    Rozenovo hlášení ministru války Černyšovovi z 12. dubna 1837 zaznamenává: v kutanech „spálili značné množství obilí, které v nich našli“, u Šali se vojska „zmocnila hlídačů, kteří u nich byli, a množství potravin“ a Birzulova kolona spálila „několik set četvertí obilí, které v nich našla“ (četverť - stará míra obilí, asi 210 litrů)(Citation: 105).
+    Spálení stovek četvertí obilí na konci zimy připravovalo rodiny, které odešly do lesů a hor, o prostředky, jak dožít do sklizně.
   en: |-
     Destroying the kutans (winter shelters for livestock) along the Dzhalka and near Shali in March 1837, Feze's troops deliberately burned food.
     Rozen's report to Minister of War Chernyshev of 12 April 1837 records: in the kutans they "burned a considerable quantity of the grain found in them"; near Shali the troops "seized the watchmen present at them and a multitude of food supplies"; and Birzul's column burned "several hundred chetverts of the grain found in them" (chetvert - an old grain measure of about 210 liters)(Citation: 105).
     Burning hundreds of chetverts of grain at the end of winter left the families who had fled to the forests and mountains without means to survive until the harvest.
+  pl: |-
+    Niszcząc w marcu 1837 roku kutany (zimowe schronienia dla bydła) nad Dżałką i pod Szali, wojska Fezego celowo paliły żywność.
+    Raport Rozena dla ministra wojny Czernyszowa z 12 kwietnia 1837 odnotowuje: w kutanach „spalono znaczną ilość znalezionego w nich zboża”, pod Szali wojska „zagarnęły pilnujących ich wartowników i mnóstwo zapasów żywności”, a kolumna Birzula spaliła „kilkaset czetwierci znalezionego w nich zboża” (czetwierć - dawna miara zboża, około 210 litrów)(Citation: 105).
+    Spalenie setek czetwierci zboża pod koniec zimy pozbawiało rodziny, które uszły w lasy i góry, środków, by dożyć do zbiorów.
   uk: |-
     Знищуючи в березні 1837 року кутани (зимові споруди для худоби) по Джалці та біля Шалі, війська Фезе цілеспрямовано палили продовольство.
     Рапорт Розена військовому міністру Чернишову від 12 квітня 1837 фіксує: у кутанах «спалили значну кількість знайденого в них хліба», біля Шалі війська «захопили вартових, що перебували при них, і безліч їстівних припасів», а колона Бірзуля спалила «кілька сот четвертей знайденого в них хліба» (четверть - старовинна міра зерна, близько 210 літрів)(Citation: 105).

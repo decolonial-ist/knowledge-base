@@ -1,34 +1,28 @@
 type: procedure
 id: C0089.T0021
 campaign:
-  C0089:
-    en: The "General Pogrom" of Human Rights Defenders and Punitive Psychiatry (1972–1985)
-    uk: «Генеральний погром» правозахисників і каральна психіатрія (1972–1985)
-    ru: «Генеральный погром» правозащитников и карательная психиатрия (1972–1985)
+  C0089: The "General Pogrom" of Human Rights Defenders and Punitive Psychiatry (1972–1985)
 created: 2026-04-27
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: ukrainians
+  T0021: Neutralization of the Opposition
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Masové zatýkání členů Ukrajinské helsinské skupiny a vykonstruovaná trestní stíhání: Vasyl Stus byl „12. ledna 1972 zatčen spolu s dalšími ukrajinskými literáty a obránci lidských práv: I. Svitlyčným, J. Sverstjukem, Ihorem a Irynou Kalyncovými“ a po vstupu do Helsinské skupiny v říjnu 1979 byl „14. května 1980 zatčen podruhé“ a odsouzen k 10 letům vězení a 5 letům vyhnanství(Citation: 196).
+    On „zemřel v karceru tábora zvláštního režimu VS-389/36“ a byl pohřben „v bezejmenném hrobě č. 9 na táborovém hřbitově“(Citation: 196).
   en: |-
     Mass arrests of members of the Ukrainian Helsinki Group and the fabrication of criminal cases: Vasyl Stus was "arrested on January 12, 1972 together with other Ukrainian writer-human rights defenders: I. Svitlychny, Ye. Sverstiuk, Ihor and Iryna Kalynets," and after joining the Helsinki Group in October 1979 he was "arrested a second time on May 14, 1980" and sentenced to 10 years of imprisonment and 5 years of exile(Citation: 196).
     He "died in the punishment cell of special-regime camp VS-389/36" and was buried "in a nameless grave under No. 9 in the camp cemetery"(Citation: 196).
+  pl: |-
+    Masowe aresztowania członków Ukraińskiej Grupy Helsińskiej i fabrykowanie spraw karnych: Wasyl Stus „12 stycznia 1972 aresztowany razem z innymi ukraińskimi literatami-obrońcami praw człowieka: I. Switłycznym, J. Swerstiukiem, Ihorem i Iryną Kałyńcami”, a po wstąpieniu do Grupy Helsińskiej w październiku 1979 roku został „14 maja 1980 aresztowany powtórnie” i skazany na 10 lat uwięzienia i 5 lat zesłania(Citation: 196).
+    On „zmarł w karcerze obozu o szczególnym rygorze WS-389/36” i został pochowany „w bezimiennym grobie pod nr 9 na cmentarzu obozowym”(Citation: 196).
   uk: |-
     Масові арешти членів Української Гельсінської групи та фабрикація кримінальних справ: Василь Стус «12 січня 1972 заарештований разом з ін. укр. літераторами-правозахисниками: І.Світличним, Є.Сверстюком, Ігорем та Іриною Калинцями», а після вступу до Гельсінської групи в жовтні 1979 року був «14 травня 1980 заарештований вдруге» і засуджений на 10 років ув'язнення та 5 років заслання(Citation: 196).
     Він «помер у карцері табору особливого режиму ВС-389/36» і був похований «в безіменній могилі під № 9 на табірному кладовищі»(Citation: 196).

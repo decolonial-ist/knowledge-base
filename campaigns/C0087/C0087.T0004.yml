@@ -1,31 +1,21 @@
 type: procedure
 id: C0087.T0004
 campaign:
-  C0087:
-    en: The Ideological Campaign of the "300th Anniversary of Reunification" and the Transfer of Crimea (1954)
-    uk: Ідеологічна кампанія «300-річчя возз'єднання» та передача Криму (1954)
-    ru: Идеологическая кампания «300-летие воссоединения» и передача Крыма (1954)
+  C0087: The Ideological Campaign of the "300th Anniversary of Reunification" and the Transfer of Crimea (1954)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0004:
-    en: Rewriting of History
-    uk: Переписування історії
-    ru: Переписывание истории
-people: ukrainians
+  T0004: Rewriting of History
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0021:
-    en: Propaganda
-    uk: Пропаганда
-    ru: Пропаганда
+  S0021: Propaganda
 contributors: []
 description:
+  cs: 'Státní kampaň ke konstruování historického mýtu: „Teze o 300. výročí znovusjednocení Ukrajiny s Ruskem“, schválené ÚV KSSS, prohlašovaly, že „Tímto historickým aktem byl završen dlouhý boj svobodymilovného ukrajinského národa proti cizím zotročovatelům za znovusjednocení s ruským národem v jednotném ruském státě“(Citation: 171) - anexe z roku 1654 se zpětně přepisovala jako cíl a výsledek národního boje.'
   en: 'A state campaign to construct a historical myth: the "Theses on the 300th Anniversary of the Reunification of Ukraine with Russia," approved by the CPSU Central Committee, declared that "by this historic act was completed the long struggle of the freedom-loving Ukrainian people against foreign enslavers for reunification with the Russian people in a single Russian state"(Citation: 171) – the annexation of 1654 was retroactively rewritten as the goal and outcome of a national struggle.'
+  pl: 'Państwowa kampania konstruowania mitu historycznego: „Tezy o 300-leciu ponownego zjednoczenia Ukrainy z Rosją”, zatwierdzone przez KC KPZR, ogłaszały, że „Tym historycznym aktem zakończyła się długa walka miłującego wolność narodu ukraińskiego przeciw obcym ciemiężcom o ponowne zjednoczenie z narodem rosyjskim w jednym Państwie Rosyjskim”(Citation: 171) - aneksję z 1654 roku wstecznie przepisywano na cel i wynik walki narodowej.'
   uk: 'Державна кампанія з конструювання історичного міфу: «Тези до 300-річчя возз''єднання України з Росією», схвалені ЦК КПРС, проголошували, що «Цим історичним актом була завершена тривала боротьба волелюбного українського народу проти іноземних поневолювачів за возз''єднання з російським народом в єдиній Російській державі»(Citation: 171) – анексію 1654 року заднім числом переписували як мету та підсумок національної боротьби.'
   ru: 'Государственная кампания по конструированию исторического мифа: «Тезисы о 300-летии воссоединения Украины с Россией», одобренные ЦК КПСС, объявляли, что «Этим историческим актом была завершена длительная борьба свободолюбивого украинского народа против иноземных поработителей за воссоединение с русским народом в едином Российском государстве»(Citation: 171) – аннексия 1654 года задним числом переписывалась как цель и итог национальной борьбы.'

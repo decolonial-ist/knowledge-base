@@ -43,58 +43,16 @@
       "pattern": "^\\d+\\.\\d+$"
     },
     "name": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "en",
-        "uk",
-        "ru"
-      ],
-      "properties": {
-        "en": {
-          "type": "string",
-          "minLength": 0
-        },
-        "uk": {
-          "type": "string",
-          "minLength": 0
-        },
-        "ru": {
-          "type": "string",
-          "minLength": 1
-        }
-      }
+      "description": "Имя по-английски. Остальные языки - в translations.json в корне базы, ключ - номер сущности. scripts/validate.py принимает и словарь по языкам, пока сущность готовится; после merge scripts/procedure_names.py --names приводит его к этому виду.",
+      "type": "string",
+      "minLength": 1
     },
     "contributors": {
+      "description": "Имена контрибьюторов по-английски. Остальные языки - в translations.json, ключ - английское имя.",
       "type": "array",
       "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "en",
-          "uk",
-          "ru"
-        ],
-        "properties": {
-          "en": {
-            "type": "string",
-            "minLength": 0
-          },
-          "uk": {
-            "type": "string",
-            "minLength": 0
-          },
-          "ru": {
-            "type": "string",
-            "minLength": 1
-          }
-        }
-      }
-    },
-    "associated_groups": {
-      "type": "array",
-      "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       }
     },
     "description": {
@@ -106,7 +64,15 @@
         "ru"
       ],
       "properties": {
+        "cs": {
+          "type": "string",
+          "minLength": 0
+        },
         "en": {
+          "type": "string",
+          "minLength": 0
+        },
+        "pl": {
           "type": "string",
           "minLength": 0
         },

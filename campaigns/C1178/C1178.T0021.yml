@@ -1,31 +1,35 @@
 type: procedure
 id: C1178.T0021
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR zatýkal, posílal do vyhnanství, zbavoval práv a štval autority čečenského národa - šejchy, mully, ctěné starce.
+    Národnostní komise Severokavkazského krajského výboru strany se 28. června 1927 usnesla: „Šejchové jsou ve většině případů sami kulaci a obchodníci... nejenže hospodářsky zotročují chudinu a střední rolníky, ale s využitím náboženských předsudků mas také uplatňují svůj politický vliv jako kulacké vrstvy na značnou část pracujících mas“(Citation: 541) - tak strana určila duchovní učitele národa za „kulaky“, třídní nepřátele.
+    V létě 1927 SSSR přerušil vztahy s Velkou Británií a čekal válku - a OGPU (politická policie, předchůdkyně dnešní FSB) zatklo v Čečensku šestnáct náboženských autorit.
+    Zplnomocněný představitel OGPU na Severním Kavkaze Jevdokimov spojil v tajné zprávě za rok 1927 zatýkání s válečným poplachem: „Dny válečného nebezpečí letního období neobyčejně povzbudily čečenský musduch [muslimské duchovenstvo] ke smělé a otevřené agitaci za pomoc vnějším silám, za přípravu povstání“, - a operaci vysvětlil takto: „K/r [kontrarevoluční] propaganda duchovenstva, která vytvářela panicky poraženeckou náladu čečenského rolnictva, přiměla náš orgán k preventivní masové operaci proti nejaktivnější náboženské špičce. Zřídka vystavovaný represím a jistý si silou svého vlivu na širokou veřejnost – čečenský mulla byl zaskočen. Odebrání 16 reakčních představitelů čečenského náboženského světa na něj proto udělalo obrovský dojem a zpočátku ochromilo jeho činnost“(Citation: 535); „odebráním“ impérium nazývalo zatčení člověka.
+    Jevdokimov měřil úspěch rozpadem duchovní vrstvy: „celá řada mullů se začala vzdávat duchovní hodnosti (až 30 případů) a řada náboženských autorit, zkompromitovaných v minulosti a/s [antisovětskou] sabotáží, se začala skrývat před mocí“(Citation: 535).
+    Čečenci odpovídali přímluvami a zpráva přiznává: „kampaň za organizování veřejných žádostí ve prospěch zatčených měla značný úspěch“(Citation: 535).
+    Ve vazbě seděl i šejch Gajsumov ze Šali - jeden z nejctěnějších lidí Čečenska; Jevdokimov psal: „Výjimkou byla sekta šejcha Gajsumova, jejíž aktiv v souvislosti s jeho zatčením velmi energicky působil při mobilizaci veřejných sympatií“(Citation: 535).
+    Shromáždění vesnice Šali - 800 lidí - se za zatčeného zaručilo: „potvrdit, že občan Gopsumov Sungant [tak je v dokumentu zapsán Gajsumov], starý 107 let, byl v této vesnici váženým starcem a nikdy nebyl přistižen při ničem nekalém, ani kriminálním, ani politickém“(Citation: 533); inspektor Severokavkazského krajského výkonného výboru Nagajev připojil toto shromáždění ke zprávě jako důkaz - „v podobě těchto ‚shromáždění‘, řízených kulactvem a duchovenstvem, začínají krystalizovat obrysy skutečné organizace, která stojí proti naší straně“(Citation: 533).
+    Impérium si přímluvu za starce zapsalo jako usvědčující materiál.
+    Na podzim 1927 otiskl pražský časopis „Volnyje gorcy“ dopis z Kavkazu o téže vlně: „Bolševici, kteří zaujímají pózu zachránců naší národní svobody, ve skutečnosti kousek po kousku zabíjejí v zemi všechny živé síly a vytrhávají z našich řad ty nejschopnější — naše vzdělané síly“; „Takový výbuch nového teroru u nás nastal po anglo-sovětské roztržce. Četná zatčení inteligence, duchovenstva, a dokonce celých rodin proběhla téměř všude na území horalů. GPU pracuje naplno“(Citation: 534).
+    OGPU v téže zprávě jmenovalo i další terč: „národně demokratické hnutí se nám jeví jako ten nový druh horalské k/r [kontrarevoluce], se kterým budeme muset v nejbližších letech a měsících bojovat“(Citation: 535).
+    Impérium zbavovalo autority i práv: při volbách 1928/29 v Čečenské autonomní oblasti zbavilo volebního práva 11 279 lidí a v rozpisu lidí zbavených volebního práva stojí řádky: „Služebníků náboženského kultu 1569“ a „Členové rodin osob zbavených volebního práva 5658“(Citation: 533).
+    Do roku 1930 kolonizátor spočítal celou vrstvu hlavu po hlavě - ve zprávě o prověrce stranické organizace oblasti, odeslané v březnu 1931 Všeruskému ústřednímu výkonnému výboru - nejvyššímu orgánu okupační moci RSFSR, stojí: „Síla mullů v čečenském aulu je stále obrovská. K 1. květnu 1930 bylo v Čečensku... obecních mullů — 450, kubových mullů — 800, šejchů — 34... potomků Mohameda a jiných náboženských autorit — 250, léčitelů — 150“; závěr tamtéž: „K tomu, abychom mohli bojovat s tak obrovskou armádou mullů, šejchů apod., je nutné mít připravené kádry“(Citation: 533).
+    Na podzim 1931, poté co čekisté zavraždili Šitu Istamulova - vůdce povstání roku 1929 v Šali, - se zatýkání autorit stalo masovým; čečenský historik A. G. Avtorchanov, který v těch letech v Čečensku pracoval a psal o tom v emigraci, píše: vražda „byla začátkem velké operace GPU v Čečensku k likvidaci ‚kulacko-kontrarevolučních živlů a mullovsko-nacionalistických ideologů‘“(Citation: 369).
+    Grozenská a rostovská krajská GPU, píše Avtorchanov, stanovovala normy zatčení a vláda SSSR tyto normy schvalovala(Citation: 369).
   en: |-
     The USSR arrested, exiled, disenfranchised and hounded the authorities of the Chechen people - the sheikhs, the mullahs, the revered elders.
     The national commission of the North Caucasus krai committee of the party resolved on 28 June 1927: "The sheikhs in most cases are themselves kulaks and traders... they not only economically enserf the poor and middle peasants but, using the religious prejudices of the masses, exercise their political influence as a kulak stratum over a significant part of the toiling masses"(Citation: 541) - thus the party designated the people's spiritual mentors "kulaks", class enemies.
@@ -42,6 +46,22 @@ description:
     By 1930 the colonizer had counted the whole stratum head by head - the report on the inspection of the oblast party organization, sent in March 1931 to the All-Russian Central Executive Committee - the supreme organ of the occupation power of the RSFSR, states: "The strength of the mullahs in the Chechen aul is still enormous. On 1 May 1930 there were in Chechnya... communal mullahs - 450, kub mullahs - 800, sheikhs - 34... descendants of Muhammad and other religious authorities - 250, folk healers - 150"; the conclusion, in the same place: "In order to wage a struggle against such a huge army of mullahs, sheikhs and the like, it is necessary to have trained cadres"(Citation: 533).
     In the autumn of 1931, after the killing by the Chekists of Shita Istamulov - leader of the 1929 uprising in Shali, - the arrests of the authorities became mass; the Chechen historian A. G. Avtorkhanov, who worked in Chechnya in those years and later wrote about it in emigration, writes: the killing "was the beginning of a large GPU operation in Chechnya for the liquidation of 'kulak-counter-revolutionary elements and mullah-nationalist ideologues'"(Citation: 369).
     The Grozny and Rostov krai GPU, Avtorkhanov writes, set the arrest quotas, and the government of the USSR confirmed those quotas(Citation: 369).
+  pl: |-
+    ZSRR aresztował, zsyłał, pozbawiał praw i zaszczuwał autorytety narodu czeczeńskiego - szejków, mułłów, poważanych starców.
+    Komisja narodowościowa Północnokaukaskiego Komitetu Krajowego partii postanowiła 28 czerwca 1927 roku: „Szejkowie w większości przypadków sami są kułakami i handlarzami... nie tylko ekonomicznie zniewalają biedotę i średniaków, ale też, wykorzystując przesądy religijne mas, wywierają swój wpływ polityczny jako warstwy kułackiej na znaczną część mas pracujących”(Citation: 541) - tak partia mianowała duchowych przewodników narodu „kułakami”, wrogami klasowymi.
+    Latem 1927 roku ZSRR zerwał stosunki z Wielką Brytanią i czekał na wojnę - i OGPU (policja polityczna, poprzedniczka dzisiejszej FSB) aresztowało w całej Czeczenii szesnaście autorytetów religijnych.
+    Pełnomocny przedstawiciel OGPU na Kaukazie Północnym Jewdokimow w tajnym raporcie za 1927 rok powiązał aresztowania z alarmem wojennym: „Dni niebezpieczeństwa wojennego w okresie letnim niezwykle natchnęły czeczeńskie musduch [duchowieństwo muzułmańskie] do śmiałej i otwartej agitacji na rzecz pomocy siłom zewnętrznym, na rzecz przygotowania powstania”, - a operację wyjaśnił tak: „K/r [kontrrewolucyjna] propaganda duchowieństwa, która budowała paniczno-defetystyczny nastrój czeczeńskiego chłopstwa, zobowiązała nasz organ do uprzedzającej masowej operacji wobec najbardziej aktywnej wierchuszki religijnej. Rzadko poddawany represjom i pewny siły swoich wpływów na szerokie kręgi społeczeństwa – czeczeński mułła dał się zaskoczyć. Zabranie 16 osób, reakcyjnych przedstawicieli czeczeńskiego świata religijnego, zrobiło więc na nim ogromne wrażenie i na pewien czas sparaliżowało jego działalność”(Citation: 535); „zabraniem” imperium nazywało aresztowanie człowieka.
+    Jewdokimow mierzył sukces rozpadem warstwy duchownej: „cały szereg mułłów zaczął zrzekać się godności duchownej (do 30 przypadków), a szereg autorytetów religijnych, skompromitowanych a/s [antysowieckim] sabotażem w przeszłości, ukrywać się przed władzą”(Citation: 535).
+    Czeczeni odpowiadali wstawiennictwem, a raport przyznaje: „kampania organizowania społecznych petycji w obronie aresztowanych odniosła znaczny sukces”(Citation: 535).
+    W areszcie siedział też szejk Gajsumow z Szali - jeden z najbardziej poważanych ludzi Czeczenii; Jewdokimow pisał: „Wyjątkiem była sekta szejka Gajsumowa, której aktyw w związku z aresztowaniem tegoż bardzo energicznie działał na polu mobilizowania społecznego współczucia”(Citation: 535).
+    Zebranie wsi Szali - 800 osób - poręczyło za aresztowanego: „potwierdzić, że obywatel Gopsumow Sungant [tak w dokumencie zapisano Gajsumowa], liczący 107 lat, był szanowanym starcem w niniejszej wsi, nigdy w niczym występnym, ani kryminalnym, ani politycznym, nie został zauważony”(Citation: 533); inspektor Północnokaukaskiego Krajowego Komitetu Wykonawczego Nagajew dołączył to zebranie do raportu jako dowód winy - „w postaci tych «zebrań», kierowanych przez kułactwo i duchowieństwo, zaczynają krystalizować się zarysy prawdziwej organizacji przeciwstawiającej się naszej partii”(Citation: 533).
+    Imperium wpisało wstawienie się za starcem do własnego materiału oskarżycielskiego.
+    Jesienią 1927 roku praskie czasopismo „Wolnyje Gorcy” wydrukowało list z Kaukazu o tej samej fali: „Bolszewicy, przybierając pozę zbawców naszej wolności narodowej, w rzeczywistości po trochu zabijają w kraju wszystkie żywe siły, wyrywając z naszych szeregów najzdolniejszych — nasze siły inteligenckie”; „Taki wybuch nowego terroru nastąpił u nas po zerwaniu angielsko-sowieckim. Liczne aresztowania inteligencji, duchowieństwa, a nawet całych rodzin nastąpiły prawie we wszystkich miejscowościach na terytorium górali. GPU pracuje na całego”(Citation: 534).
+    OGPU w tym samym raporcie wskazało też następny cel: „ruch narodowo-demokratyczny wydaje się nam tym nowym rodzajem góralskiej k/r [kontrrewolucji], z którym w najbliższych latach i miesiącach przyjdzie nam prowadzić walkę”(Citation: 535).
+    Imperium odbierało autorytetom także prawa: w wyborach 1928/29 roku w Czeczeńskim Obwodzie Autonomicznym pozbawiło praw wyborczych 11 279 osób, a w wykazie liszeńców są pozycje: „Sług kultu religijnego 1569” i „Członkowie rodzin liszeńców 5658”(Citation: 533).
+    Do 1930 roku kolonizator policzył całą warstwę głowa po głowie - w raporcie z inspekcji organizacji partyjnej obwodu, wysłanym w marcu 1931 roku do Wszechrosyjskiego Centralnego Komitetu Wykonawczego - najwyższego organu władzy okupacyjnej RFSRR, napisano: „Siła mułłów w czeczeńskim aule jest wciąż ogromna. Na 1 maja 1930 r. w Czeczenii było... mułłów gminnych — 450, mułłów kubowych — 800, szejków — 34... potomków Mahometa i innych autorytetów religijnych — 250, znachorów — 150”; wniosek tamże: „Żeby prowadzić walkę z tak ogromną armią mułłów, szejków itp., trzeba mieć przygotowane kadry”(Citation: 533).
+    Jesienią 1931 roku, po zabiciu przez czekistów Szyty Istamułowa - przywódcy powstania 1929 roku w Szali - aresztowania autorytetów stały się masowe; czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii i pisał o tym na emigracji, pisze: zabójstwo „było początkiem przeprowadzania w Czeczenii wielkiej operacji GPU w celu likwidacji «kułacko-kontrrewolucyjnych elementów i mułłowsko-nacjonalistycznych ideologów»”(Citation: 369).
+    Grozneńskie i rostowskie krajowe GPU, pisze Awtorchanow, ustalały normy aresztowań, a rząd ZSRR te normy zatwierdzał(Citation: 369).
   uk: |-
     СРСР заарештовував, засилав, позбавляв прав і цькував авторитетів чеченського народу - шейхів, мулл, шанованих старих.
     Національна комісія Північно-Кавказького крайового комітету партії постановила 28 червня 1927 року: «Шейхи здебільшого самі куркулі й торговці... не лише економічно закріпачують бідноту і середняків, а й, використовуючи релігійні забобони мас, здійснюють свій політичний вплив як куркульського прошарку на значну частину трудящих мас»(Citation: 541) - так партія призначила духовних наставників народу «куркулями», класовими ворогами.

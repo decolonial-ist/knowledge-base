@@ -1,36 +1,32 @@
 type: procedure
 id: C1173.T0052
 campaign:
-  C1173:
-    en: 'Colonial oil: the seizure of the Grozny subsoil and the rent of the Cossack host (1845-1917)'
-    uk: 'Колоніальна нафта: вилучення грозненських надр і рента козацького війська (1845-1917)'
-    ru: 'Колониальная нефть: изъятие грозненских недр и рента казачьего войска (1845-1917)'
+  C1173: 'Colonial oil: the seizure of the Grozny subsoil and the rent of the Cossack host (1845-1917)'
 created: 2026-08-05
 modified: 2026-08-05
 version: '1.0'
 technique:
-  T0052:
-    en: Expropriation of Resources
-    uk: Вилучення ресурсів
-    ru: Изъятие ресурсов
-people: nokhchi
+  T0052: Expropriation of Resources
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Ruské impérium vzalo Čečencům ropné studny u pevnosti Groznaja a 16. února 1845 zábor stvrdilo zákonem: paragraf 154 „Statutu Kavkazského liniového vojska“, který schválil císař Mikuláš I., zněl: „na znamení zvláštní přízně…se ve prospěch vojska poskytuje nejmilostivěji mu darovaný příjem z ropných pramenů poblíž pevnosti Groznaja“(Citation: 251).
+    Před záborem ropa živila samotné Čečence - historička Z. Ch. Ibragimova píše podle dokumentů: roku 1788 čečenský vládce Kazbulat „obchodoval a měl určitý příjem z ropných studní, které ležely v jeho državách“; mozdočtí kozáci v žádosti z roku 1811 vzpomínali, jak se ropa „vozila na prodej... a prodávala se za volnou cenu“; „Později byla ropa Čečencům zabrána a stala se majetkem Kavkazského liniového pluku, který ji dával do pachtu“(Citation: 251).
+    Za 57 let pachtovního systému, od roku 1833 do roku 1890, vojsko získalo 152 500 rublů ve stříbře čistého příjmu(Citation: 251)(Citation: 125).
   en: |-
     The Russian Empire took the oil wells near the Groznaya fortress away from the Chechens and on 16 February 1845 sealed the seizure by law: paragraph 154 of the "Regulations on the Caucasus Line Host", confirmed by Emperor Nicholas I, read: "as a mark of special favor…the host is granted the income most graciously bestowed upon it from the oil springs near the Groznaya fortress"(Citation: 251).
     Before the seizure the oil fed the Chechens themselves - historian Z. Kh.
     Ibragimova writes from the documents: in 1788 the Chechen ruler Kazbulat "traded and had a certain income from the oil wells located in his domains"; the Mozdok Cossacks recalled in a petition of 1811 how oil "was brought for sale... and sold at a free price"; "Later, the oil was taken away from the Chechens and became the property of the Caucasus Line regiment, which farmed it out"(Citation: 251).
     Over the 57 years of the tax-farming system, from 1833 to 1890, the host received 152,500 rubles in silver of net income(Citation: 251)(Citation: 125).
+  pl: |-
+    Imperium Rosyjskie odebrało Czeczenom studnie ropne koło twierdzy Groznaja i 16 lutego 1845 roku utrwaliło zabór prawem: paragraf 154 „Ustawy o Kaukaskim Wojsku Liniowym”, zatwierdzonej przez cesarza Mikołaja I, głosił: „na znak szczególnej łaskawości…na rzecz wojska przyznaje się najmiłościwiej nadany mu dochód ze źródeł ropy w pobliżu twierdzy Groznaja”(Citation: 251).
+    Przed zaborem ropa żywiła samych Czeczenów - historyczka Z. Ch. Ibragimowa pisze na podstawie dokumentów: w 1788 roku czeczeński władca Kazbułat „handlował i miał pewien dochód ze studni ropnych położonych w jego posiadłościach”; Kozacy mozdoccy w prośbie z 1811 roku wspominali, jak ropę „przywożono na sprzedaż... i sprzedawano po wolnej cenie”; „Później ropę odebrano Czeczenom i stała się własnością Kaukaskiego Pułku Liniowego, który oddawał ją w dzierżawę”(Citation: 251).
+    Przez 57 lat systemu dzierżaw, od 1833 do 1890 roku, wojsko otrzymało 152 500 rubli srebrem czystego dochodu(Citation: 251)(Citation: 125).
   uk: |-
     Російська імперія відібрала в чеченців нафтові колодязі біля фортеці Грозної і 16 лютого 1845 року закріпила вилучення законом: параграф 154 «Положення про Кавказьке лінійне військо», затвердженого імператором Миколою I, гласив: «на знак особливого благовоління…на користь війська надається всемилостивіше пожалуваний йому дохід від нафтових джерел поблизу фортеці Грозної»(Citation: 251).
     До вилучення нафта годувала самих чеченців - історик З. Х. Ібрагімова пише за документами: у 1788 році чеченський володар Казбулат «торгував і мав певний дохід з нафтових колодязів, розташованих у його володіннях»; моздокські козаки у проханні 1811 року згадували, як нафта «привозилася на продаж... і продавалася вільною ціною»; «Пізніше, нафта була вилучена в чеченців і стала власністю Кавказького лінійного полку, який здавав її у відкуп»(Citation: 251).

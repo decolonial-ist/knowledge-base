@@ -1,31 +1,27 @@
 type: procedure
 id: C1180.T0167.001
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0167.001:
-    en: False Guarantees of Safety
-    uk: Фальшиві гарантії безпеки
-    ru: Ложные гарантии безопасности
-people: nokhchi
+  T0167.001: False Guarantees of Safety
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR lstí vylákával Čečence, kteří se v horách skrývali před okupačním režimem, a sliboval jim svobodu - v papírech NKVD (předchůdce dnešní FSB) se tomu říkalo „legalizace“.
+    Ty, kdo slibům uvěřili, zatýkali nebo spolu s jejich krajany vysídlovali do Kazachstánu a Kirgizie (dnešního Kyrgyzstánu) během genocidní operace „Čečevica“.
+    Ve zprávě náčelníka správy vnitra Grozněnské oblasti Děmenťjeva (1956) stojí: jen za září-říjen 1943 „bylo legalizováno 30 band, ke kterým patřilo 183 osob, a 60 banditů-jednotlivců“(Citation: 533).
+    Historik P. M. Poljan píše: v evidenci NKVD „bylo 1300 takzvaných legalizovaných banditů, tj. těch, kdo se po vzájemné dohodě přišli přiznat a byli za to ušetřeni represí. Všechny nebo téměř všechny zatkli krátce před vysídlením nebo během něj“(Citation: 533).
+    Ve dnech vysídlení vojska vyhlašovala odpuštění těm, kdo odešli do hor - a ty, kdo vyšli, vysídlovala.
+    Ruský student, očitý svědek z Grozného, jehož svědectví otiskl v roce 1949 emigrantský časopis „Prometheus“ a uvádí je čečenský historik A. G. Avtorchanov, píše: „Zároveň byla vyhlášena amnestie [slib netrestat] pro ty, kdo odešli do hor, pokud se dobrovolně přihlásí. Někteří z nich se skutečně přihlásili, ale byli také vysídleni…“(Citation: 369).
+    V létě 1944 kolonizátor podvod zopakoval: historik P. M. Poljan píše, že v červnu přivezli z Kazachstánu do Grozného „osvědčené“ náboženské autority vysídlené v únoru a ty přemlouvaly stovky ukrytých Čečenců „k legalizaci, a tedy k vysídlení“(Citation: 533).
   en: |-
     The USSR lured out by deception the Chechens who were hiding in the mountains from the occupation regime, promising freedom - in the NKVD's (predecessor of today's FSB) papers this was called "legalization."
     Those who believed the promises were arrested or deported together with their compatriots to Kazakhstan and Kirghizia (today's Kyrgyzstan) in the course of the genocidal Operation "Chechevitsa."
@@ -34,6 +30,14 @@ description:
     In the days of the deportation the troops announced clemency for those who had gone into the mountains - and deported those who came out.
     A Russian student eyewitness from Grozny, whose testimony was printed in the émigré journal Prometheus in 1949 and is cited by the Chechen historian A. G. Avtorkhanov, writes: "At the same time an amnesty [a promise not to punish] was announced for those who had gone into the mountains, if they came forward voluntarily. Some of them did in fact come forward, but were deported all the same…"(Citation: 369).
     In the summer of 1944 the colonizer repeated the deception: historian P. M. Polian writes that in June "tried and tested" religious authorities, deported in February, were brought from Kazakhstan to Grozny, and they induced hundreds of Chechens in hiding "toward legalization and, hence, deportation"(Citation: 533).
+  pl: |-
+    ZSRR podstępem wywabiał Czeczenów, którzy ukrywali się w górach przed reżimem okupacyjnym, obiecując wolność - w papierach NKWD (poprzednika dzisiejszej FSB) nazywano to „legalizacją”.
+    Tych, którzy uwierzyli obietnicom, aresztowano albo wywożono razem z rodakami do Kazachstanu i Kirgizji (dzisiejszy Kirgistan) w toku ludobójczej operacji „Czeczewica”.
+    W notatce naczelnika zarządu spraw wewnętrznych obwodu groznieńskiego Diemientjewa (1956) napisano: tylko we wrześniu-październiku 1943 roku „zalegalizowano 30 band, w których skład wchodziły 183 osoby, i 60 bandytów działających w pojedynkę”(Citation: 533).
+    Historyk P. M. Polan pisze: w ewidencji NKWD „figurowało 1300 tak zwanych zalegalizowanych bandytów, tj. takich, którzy na mocy wzajemnej umowy zgłosili się z przyznaniem do winy i zostali za to zwolnieni od represji. Wszystkich albo prawie wszystkich aresztowano krótko przed wysiedleniem albo w jego trakcie”(Citation: 533).
+    W dniach wysiedlenia wojska ogłaszały przebaczenie tym, którzy odeszli w góry - i wywoziły tych, którzy wyszli.
+    Rosyjski student z Groznego, naoczny świadek, którego relację wydrukowało emigracyjne czasopismo „Prometeus” w 1949 roku i przytacza czeczeński historyk A. G. Awtorchanow, pisze: „Jednocześnie ogłoszono amnestię [obietnicę, że nie będzie kary] dla tych, którzy odeszli w góry, jeśli zgłoszą się dobrowolnie. Rzeczywiście niektórzy z nich się zgłosili, ale też zostali wysiedleni…”(Citation: 369).
+    Latem 1944 roku kolonizator powtórzył oszustwo: historyk P. M. Polan pisze, że w czerwcu z Kazachstanu do Groznego przywieziono zesłanych w lutym „wypróbowanych” przywódców religijnych, a ci nakłaniali setki ukrywających się Czeczenów „do legalizacji, a tym samym do wysiedlenia”(Citation: 533).
   uk: |-
     СРСР обманом виманював чеченців, які переховувалися в горах від окупаційного режиму, обіцяючи свободу, - в паперах НКВД (попередника сучасної ФСБ) це називалося «легалізацією».
     Тих, хто повірив обіцянкам, заарештовували або висилали разом зі співвітчизниками до Казахстану й Киргизії (нинішній Киргизстан) у ході геноцидної операції «Сочевиця».

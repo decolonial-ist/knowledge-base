@@ -3,15 +3,28 @@ id: C1178
 created: 2026-08-27
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1927-01-01
 last_seen: 1936-12-31
 contributors: []
-name:
-  en: Collectivization of Chechnya (1927-1936)
-  uk: Колективізація Чечні (1927-1936)
-  ru: Коллективизация Чечни (1927-1936)
+name: Collectivization of Chechnya (1927-1936)
 description:
+  cs: |-
+    V roce 1927, po odebrání zbraní čečenskému národu (kampaň C1177), začal SSSR násilně slučovat rolnická hospodářství Čečenska do kolchozů ovládaných ruským státem („kolektivizace“).
+    Téhož jara SSSR přerušil vztahy s Velkou Británií a čekal válku - a ze všeho nejdřív se pustil do čištění čečenského „týlu“: v létě 1927 OGPU (politická policie, předchůdkyně dnešní FSB) zatkla po Čečensku šestnáct náboženských autorit.
+    Zplnomocněný zástupce OGPU na Severním Kavkaze Jevdokimov zapsal v tajné zprávě: „Dny válečného nebezpečí letního období neobyčejně povzbudily čečenské musduch [muslimské duchovenstvo] ve smyslu smělé a otevřené agitace za pomoc vnějším silám, za přípravu povstání“(Citation: 535).
+    Tak impérium připsalo Čečencům povstání, které nebylo; skutečná povstání o dva roky později vyvolalo samo - kolchozy, pustošením a zavíráním mešit.
+    30. ledna 1930 přijal nejvyšší orgán okupační moci („Politbyro ÚV VKS(b)“) tajné usnesení „O opatřeních k likvidaci kulackých hospodářství v oblastech úplné kolektivizace“; „kulaky“ nazývali kolonizátoři rolníky, které označili za „zámožné“.
+    Politbyro rozhodlo zpustošit v průměru tři až pět procent rolnických hospodářství v celém SSSR a jejich hospodáře rozdělilo do tří kategorií: první - do koncentračního tábora, až po zastřelení, druhé - k vysídlení do odlehlých míst, třetí - k vysídlení na horší pozemky ve vlastním okrese; v celé zemi nařídilo poslat 60 tisíc lidí do táborů a 150 tisíc vysídlit z jejich půdy, Severnímu Kavkazu s Dagestánem - 6-8 tisíc a 20 tisíc.
+    Politbyro pověřilo OGPU zúčtováním s první a druhou kategorií a 2. února 1930 podepsal místopředseda OGPU Jagoda rozkaz č. 44/21 „O opatřeních k likvidaci kulactva jako třídy“(Citation: 543).
+    Tisícům čečenských rodin, které kolonizátor označil za zámožné, bral volební právo, dobytek a půdu a je samotné vysídloval za hranice rodného kraje.
+    SSSR útočil i na náboženský život Čečenců: vytlačoval šaríatské soudy - ty rozhodovaly spory Čečenců podle islámského práva, - bral těmto soudům peníze ze státní pokladny a zavíral mešity.
+    Nochčiové se nesmířili a třikrát se zvedli se zbraní v ruce: v prosinci 1929 povstaly Šali, Gojty a Benoj, na jaře 1930 - horské okruhy včetně Galančože, v březnu 1932 - Nožaj-Jurtovský okres.
+    Ve všech třech případech poslal SSSR proti povstalcům vojska s dělostřelectvem a letectvem; bilance samotného roku 1932 podle historiků J. Z. Achmadova a E. Ch. Chasmagomadova: „počet zabitých dosáhl 333, raněných — 150. Jednotky Rudé armády a operační skupiny GPU ztratily celkem 27 mužů zabitých...“(Citation: 125).
+    Po povstání roku 1932 OGPU vykonstruovala „Čečenské nacionalistické centrum“ - podzemní organizaci, která neexistovala: tak impérium vydalo povstání za plod tajného spiknutí(Citation: 369).
+    V případu „centra“ OGPU zatkla až 3 tisíce Čečenců(Citation: 125), zastřelila pět zajatých vůdců povstání a „členy centra“, které čečenský historik A. G. Avtorchanov uvádí jmenovitě; počet zastřelených řadových účastníků není znám(Citation: 369).
+    Velitel okupačních vojsk Severokavkazského vojenského okruhu (SKVO) Bělov v tajné zprávě velení okruhu krajskému výboru strany („Severokavkazský krajský výbor VKS(b)“) o výsledcích vojenské operace z jara 1930 psal: „Příčinami vystoupení jsou... Nejhrubší chyby starého stranického vedení oblasti, které prosazovalo naprosto nesprávnou linii úplné kolektivizace, bez ohledu na zvláštnosti a úroveň rozvoje národnostní oblasti“, a dále vypočítával: „Administrativní zavádění kolchozů, pokusy o kolektivizaci v horských okresech, nesprávné odnímání volebního práva středním rolníkům a v řadě případů i chudým rolníkům... pokus o administrativní zavření mešit“(Citation: 533).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov tuto politiku pojmenovali nadpisem svého oddílu: „Kolektivizace zemědělství. Znevolnění rolnictva státem“(Citation: 125).
   en: |-
     In 1927, after stripping the Chechen people of their weapons (campaign C1177), the USSR began forcibly merging the peasant households of Chechnya into kolkhozes - collective farms controlled by the Russian state ("collectivization").
     That same spring the USSR broke off relations with Great Britain and expected war - and its first move was to purge the Chechen "rear": in the summer of 1927 the OGPU (the political police, a predecessor of today's FSB) arrested sixteen religious authorities across Chechnya.
@@ -32,6 +45,22 @@ description:
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov named this policy in the title of their chapter: "The collectivization of agriculture. The enserfment of the peasantry by the state"(Citation: 125).
+  pl: |-
+    W 1927 roku, po odebraniu broni narodowi czeczeńskiemu (kampania C1177), ZSRR zaczął przymusowo łączyć chłopskie gospodarstwa Czeczenii w kołchozy kontrolowane przez państwo rosyjskie („kolektywizacja”).
+    Tej samej wiosny ZSRR zerwał stosunki z Wielką Brytanią i czekał na wojnę - i w pierwszej kolejności zabrał się do czyszczenia czeczeńskich „tyłów”: latem 1927 roku OGPU (policja polityczna, poprzedniczka dzisiejszej FSB) aresztowało w Czeczenii szesnaście autorytetów religijnych.
+    Pełnomocny przedstawiciel OGPU na Kaukazie Północnym Jewdokimow zapisał w tajnym raporcie: „Dni zagrożenia wojennego w okresie letnim niezwykle natchnęły czeczeńskie musduch [duchowieństwo muzułmańskie] do śmiałej i otwartej agitacji na rzecz pomocy siłom zewnętrznym, na rzecz przygotowania powstania”(Citation: 535).
+    Tak imperium przypisało Czeczenom powstanie, którego nie było; prawdziwe powstania po dwóch latach wywołało samo - kołchozami, rujnowaniem gospodarstw i zamykaniem meczetów.
+    30 stycznia 1930 roku najwyższy organ władzy okupacyjnej („Politbiuro KC WKP(b)”) przyjął tajną uchwałę „O działaniach na rzecz likwidacji gospodarstw kułackich w rejonach powszechnej kolektywizacji”; „kułakami” kolonizatorzy nazywali chłopów, których uznali za „zamożnych”.
+    Politbiuro postanowiło zrujnować średnio trzy-pięć procent chłopskich gospodarstw w całym ZSRR i podzieliło ich gospodarzy na trzy grupy: pierwszych - do obozu koncentracyjnego, aż po rozstrzelanie, drugich - na zsyłkę w odległe miejsca, trzecich - na zsyłkę na gorsze działki we własnym rejonie; w całym kraju kazało wysłać 60 tysięcy ludzi do obozów i 150 tysięcy wysiedlić z własnej ziemi, Kaukazowi Północnemu z Dagestanem - 6-8 tysięcy i 20 tysięcy.
+    Politbiuro zleciło OGPU rozprawienie się z pierwszą i drugą grupą, i 2 lutego 1930 roku zastępca przewodniczącego OGPU Jagoda podpisał rozkaz nr 44/21 „O działaniach na rzecz likwidacji kułactwa jako klasy”(Citation: 543).
+    Tysiącom czeczeńskich rodzin, które kolonizator uznał za zamożne, odbierał prawa wyborcze, bydło i ziemię, a je same wysiedlał poza granice ojczystej ziemi.
+    ZSRR uderzał też w życie religijne Czeczenów: wypierał sądy szariackie - rozstrzygały one sprawy Czeczenów według prawa islamskiego, - pozbawiał te sądy pieniędzy ze skarbu państwa i zamykał meczety.
+    Nochczi nie pogodzili się z tym i trzy razy powstawali z bronią: w grudniu 1929 roku powstały Szali, Gojty i Benoj, wiosną 1930 roku - górskie okręgi, w tym Gałanczoż, w marcu 1932 roku - rejon nożaj-jurtowski.
+    Za każdym z trzech razy ZSRR wysyłał przeciw powstańcom wojska z artylerią i lotnictwem; bilans samego tylko 1932 roku u historyków J. Z. Achmadowa i E. Ch. Chasmagomadowa: „liczba zabitych sięgnęła 333, rannych — 150. Jednostki Armii Czerwonej i grupy operacyjne GPU straciły zaledwie 27 zabitych...”(Citation: 125).
+    Po powstaniu 1932 roku OGPU sfabrykowało „Czeczeńskie centrum nacjonalistyczne” - podziemną organizację, która nie istniała: tak imperium przedstawiło powstania jako owoc tajnego spisku(Citation: 369).
+    W sprawie „centrum” OGPU aresztowało do 3 tysięcy Czeczenów(Citation: 125), rozstrzelało pięciu schwytanych przywódców powstania i „członków centrum”, których czeczeński historyk A. G. Awtorchanow wymienia z imienia i nazwiska; liczba rozstrzelanych szeregowych uczestników jest nieznana(Citation: 369).
+    Dowódca wojsk okupacyjnych Północnokaukaskiego Okręgu Wojskowego (SKWO) Biełow w tajnym raporcie dowództwa okręgu dla krajowego komitetu partii („Północnokaukaski krajkom WKP(b)”) o wynikach operacji wojskowej z wiosny 1930 roku pisał: „Przyczynami wystąpienia są... Największe błędy starego kierownictwa partyjnego obwodu, które prowadziło całkowicie niesłuszną linię na powszechną kolektywizację, bez uwzględnienia specyfiki i poziomu rozwoju obwodu narodowego”, i dalej wyliczał: „Administracyjne narzucanie kołchozów, próby kolektywizacji w rejonach górskich, niesłuszne pozbawianie praw wyborczych średniaków, a w szeregu przypadków i biedniaków... próba administracyjnego zamykania meczetów”(Citation: 533).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow nazwali tę politykę tytułem swojego rozdziału: „Kolektywizacja rolnictwa. Zniewolenie chłopstwa przez państwo”(Citation: 125).
   uk: |-
     У 1927 році, після позбавлення чеченського народу зброї (кампанія C1177), СРСР почав примусово зводити селянські господарства Чечні в підконтрольні російській державі колгоспи («колективізація»).
     Тієї ж весни СРСР розірвав відносини з Великою Британією і чекав війни - і найперше пішов зачищати чеченський «тил»: улітку 1927 року ОГПУ (політична поліція, попередниця сучасної ФСБ) заарештувало по Чечні шістнадцять релігійних авторитетів.

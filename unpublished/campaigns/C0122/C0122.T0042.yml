@@ -1,29 +1,17 @@
 type: procedure
 id: C0122.T0042
 campaign:
-  C0122:
-    en: Deportation of Ukrainian Children (from 2022)
-    uk: Депортація українських дітей (з 2022)
-    ru: Депортация украинских детей (с 2022)
+  C0122: Deportation of Ukrainian Children (from 2022)
 created: 2026-08-16
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0042:
-    en: Rewriting of School Curricula
-    uk: Переписування шкільних програм
-    ru: Переписывание школьных программ
-people: ukrainians
+  T0042: Rewriting of School Curricula
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: ''

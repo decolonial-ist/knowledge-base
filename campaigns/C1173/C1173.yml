@@ -3,15 +3,20 @@ id: C1173
 created: 2026-08-05
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1845-02-16
 last_seen: 1917-03-01
 contributors: []
-name:
-  en: 'Colonial oil: the seizure of the Grozny subsoil and the rent of the Cossack host (1845-1917)'
-  uk: 'Колоніальна нафта: вилучення грозненських надр і рента козацького війська (1845-1917)'
-  ru: 'Колониальная нефть: изъятие грозненских недр и рента казачьего войска (1845-1917)'
+name: 'Colonial oil: the seizure of the Grozny subsoil and the rent of the Cossack host (1845-1917)'
 description:
+  cs: |-
+    Ruské impérium v letech 1845-1917 sebralo Čečencům grozněnskou ropu: příjem z nerostného bohatství zákonem přiřklo kozáckému vojsku a čečenské obce k těžbě nepustilo - ani jako vlastníky, ani jako příjemce renty.
+    16. února 1845 paragraf 154 „Řádu Kavkazského liniového vojska“ přiřkl kozáckému vojsku příjem z ropných pramenů u pevnosti Groznaja: „na znamení zvláštní přízně…se ve prospěch vojska ponechává příjem z ropných pramenů poblíž pevnosti Groznaja, který mu byl nejmilostivěji udělen“(Citation: 251).
+    Studny, ze kterých čečenští majitelé dříve prodávali ropu, se staly položkou rozpočtu vojska, a když 6. října 1893 z vrtu společnosti ropného průmyslníka Achverdova vytryskl první průmyslový gejzír - „jen za první dva týdny dal 150 tisíc pudů ropy“(Citation: 125), - ukázalo se, že nejbohatší naleziště leží pod půdou sebranou čečenským aulům.
+    Právní rámec formuloval v roce 1894 náčelník Těrské oblasti generál Kachanov (stál v čele oblasti od roku 1889 do roku 1900(Citation: 251)), když odmítl rozšířit na čečenské pozemky pravidla o rolnickém pronájmu nerostného bohatství: „...státní pozemky obývané horskými obyvateli jim byly dány nikoli do držení s vlastnickým právem, ale pouze do užívání...“(Citation: 125).
+    Historička Z. Ch. Ibragimovová shrnuje rozdělení: „Vezmeme-li celkový příjem z ropného průmyslu jako 100 %, pak průmyslníci dostávali 35 %, státní pokladna 32 %, vlastníci půdy 24 % a zprostředkovatelé 9 %“ - za vlastníka půdy se považovalo kozácké vojsko, čečenská obec podíl neměla(Citation: 251).
+    Jen dvěma vesnicím - Aldy a Novyje Aldy - se podařilo dohodnout s průmyslníky přímo a na těchto obchodech je vidět skutečná cena nerostného bohatství: 18. dubna 1915 shromáždění obce Novyje Aldy - vesnice o 520 usedlostech - pronajalo ropnému průmyslníkovi Stěpanu Lianozovovi 20 děsjatin na 24 let za 5 tisíc rublů za děsjatinu a k tomu 2 kopějky z každého pudu vytěžené ropy ve prospěch obce(Citation: 251) a ropný průmyslník Tapa Čermojev zaplatil obci za pozemky u vesnice Aldy jednorázově 30 tisíc rublů a smlouvou jí zaručil čtvrtinu příjmů z vytěžené ropy(Citation: 251).
+    Všem ostatním čečenským obcím zákon nenechal nic - jejich podíl vybíralo kozácké vojsko.
   en: |-
     In 1845-1917 the Russian Empire took Grozny's oil away from the Chechens: it assigned the income from the subsoil to the Cossack host by law and barred the Chechen communities from the industry - neither as owners nor as recipients of rent.
     On 16 February 1845 paragraph 154 of the "Regulations on the Caucasus Line Host" gave the Cossack host the income from the oil springs near the Groznaya fortress: "as a mark of special favor…the host is granted the income most graciously bestowed upon it from the oil springs near the Groznaya fortress"(Citation: 251).
@@ -21,6 +26,14 @@ description:
     Ibragimova sums up the distribution: "If the total income from the oil industry is taken as 100%, the industrialists received 35%, the treasury 32%, the owners of the land 24% and the middlemen 9%" - the owner of the land was deemed to be the Cossack host, and the Chechen community had no share(Citation: 251).
     Only two villages - Aldy and Novye Aldy - managed to strike deals with the industrialists directly, and these deals show the real price of the subsoil: on 18 April 1915 the assembly of Novye Aldy - a village of 520 households - leased 20 desiatinas to the oil industrialist Stepan Lianozov for 24 years at 5 thousand rubles per desiatina plus 2 kopecks to the community for every pud of oil extracted(Citation: 251), while the oil industrialist Tapa Chermoyev paid the community 30 thousand rubles up front for the plots near Aldy and by contract guaranteed it a quarter of the income from the extracted oil(Citation: 251).
     To all the other Chechen communities the law left nothing - their share was collected by the Cossack host.
+  pl: |-
+    Imperium Rosyjskie w latach 1845-1917 odebrało Czeczenom grozneńską ropę: dochód ze złóż przypisało ustawą wojsku kozackiemu, a czeczeńskich wspólnot nie dopuściło do wydobycia - ani jako właścicieli, ani jako odbiorców renty.
+    16 lutego 1845 roku paragraf 154 „Przepisów o Kaukaskim Wojsku Liniowym” oddał wojsku kozackiemu dochód ze źródeł naftowych koło twierdzy Groznaja: „na znak szczególnej łaski…na rzecz wojska przekazuje się najmiłościwiej nadany mu dochód ze źródeł naftowych w pobliżu twierdzy Groznaja”(Citation: 251).
+    Studnie, z których czeczeńscy właściciele wcześniej sprzedawali ropę, stały się pozycją w budżecie wojska, a kiedy 6 października 1893 roku z odwiertu spółki przemysłowca naftowego Achwierdowa trysnęła pierwsza przemysłowa fontanna - „tylko w ciągu pierwszych dwóch tygodni dała 150 tysięcy pudów ropy”(Citation: 125), - okazało się, że najbogatsze pole naftowe leży pod ziemią odebraną czeczeńskim aułom.
+    Ramy prawne sformułował w 1894 roku naczelnik obwodu terskiego generał Kachanow (stał na czele obwodu od 1889 do 1900 roku(Citation: 251)), kiedy odmówił rozciągnięcia na czeczeńskie ziemie przepisów o chłopskiej dzierżawie złóż: „...ziemie skarbowe, zamieszkane przez górali, oddano im nie we władanie na prawie własności, lecz jedynie w użytkowanie...”(Citation: 125).
+    Historyczka Z. Ch. Ibragimowa podsumowuje podział: „Jeśli całkowity dochód z przemysłu naftowego przyjąć za 100%, to przemysłowcy dostawali 35%, skarb państwa 32%, właściciele ziemi 24%, a pośrednicy 9%” - za właściciela ziemi uważano wojsko kozackie, dla czeczeńskiej wspólnoty udziału nie było(Citation: 251).
+    Tylko dwóm wsiom - Ałdom i Nowym Ałdom - udało się porozumieć z przemysłowcami bezpośrednio, i po tych umowach widać prawdziwą cenę złóż: 18 kwietnia 1915 roku zebranie wiejskie Nowych Ałdów - wsi liczącej 520 zagród - wydzierżawiło przemysłowcowi naftowemu Stiepanowi Lianozowowi 20 dziesięcin na 24 lata po 5 tysięcy rubli za dziesięcinę i jeszcze po 2 kopiejki od każdego puda wydobytej ropy na rzecz wspólnoty(Citation: 251), a przemysłowiec naftowy Tapa Czermojew za działki koło Ałdów zapłacił wspólnocie 30 tysięcy rubli jednorazowo i umową zagwarantował jej czwartą część dochodów z wydobytej ropy(Citation: 251).
+    Wszystkim pozostałym czeczeńskim wspólnotom prawo nie zostawiło nic - ich udział zbierało wojsko kozackie.
   uk: |-
     Російська імперія у 1845-1917 роках відібрала в чеченців грозненську нафту: дохід з надр вона законом закріпила за козацьким військом, а чеченські громади до промислу не допустила - ні як власників, ні як отримувачів ренти.
     16 лютого 1845 року параграф 154 «Положення про Кавказьке лінійне військо» віддав козацькому війську дохід з нафтових джерел біля фортеці Грозної: «на знак особливого благовоління…на користь війська надається всемилостивіше пожалуваний йому дохід від нафтових джерел поблизу фортеці Грозної»(Citation: 251).

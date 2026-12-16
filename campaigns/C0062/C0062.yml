@@ -3,18 +3,21 @@ id: C0062
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1863-01-01
 last_seen: 1864-12-31
 contributors: []
-name:
-  en: Suppression of the January Uprising (1863–1864)
-  uk: Придушення Січневого повстання (1863–1864)
-  ru: Подавление Январского восстания (1863–1864)
+name: Suppression of the January Uprising (1863–1864)
 description:
+  cs: |-
+    Ozbrojené potlačení osvobozeneckého povstání na Pravobřeží: „Ruská vláda s účastníky povstání krutě zúčtovala: stovky Poláků byly popraveny, tisíce poslány na Sibiř nebo odvedeny do armády a jejich majetek byl zkonfiskován“(Citation: 195).
+    Téhož léta 1863 následoval úder proti ukrajinské osvětě – Valujevův oběžník pozastavil tisk ukrajinských knih pro lid(Citation: 151) a Hromady byly dohnány k samorozpuštění(Citation: 197).
   en: |-
     The armed suppression of the liberation uprising on the Right Bank: "The Russian government dealt brutally with the participants of the uprising: hundreds of Poles were executed, thousands exiled to Siberia or given over to the army, and their property confiscated"(Citation: 195).
     That same summer of 1863 came the blow against Ukrainian enlightenment – the Valuev circular suspended the printing of Ukrainian books for the people(Citation: 151), and the hromadas were driven to self-dissolution(Citation: 197).
+  pl: |-
+    Zbrojne stłumienie powstania wyzwoleńczego na Prawobrzeżu: „Rząd rosyjski okrutnie rozprawił się z uczestnikami powstania: setki Polaków stracono, tysiące zesłano na Syberię lub oddano do wojska, a ich majątek skonfiskowano”(Citation: 195).
+    Tego samego lata 1863 roku przyszedł cios w ukraińską oświatę - cyrkularz wałujewski wstrzymał druk ukraińskich książek dla ludu(Citation: 151), a hromady doprowadzono do samorozwiązania(Citation: 197).
   uk: |-
     Збройне придушення визвольного повстання на Правобережжі: «Рос. уряд жорстоко розправився з учасниками повстання: сотні поляків були страчені, тисячі вислані в Сибір або віддані в армію, а їхнє майно конфісковане»(Citation: 195).
     Того ж літа 1863 року стався удар по українській просвіті – Валуєвський циркуляр призупинив друк українських книжок для народу(Citation: 151), а громади було доведено до саморозпуску(Citation: 197).

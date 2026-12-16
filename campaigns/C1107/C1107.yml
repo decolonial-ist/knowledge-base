@@ -3,15 +3,19 @@ id: C1107
 created: 2026-06-14
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1645-01-01
 last_seen: 1658-12-31
 contributors: []
-name:
-  en: Bribery of Elites, Coercion into Subjecthood, and the Taking of Amanats (1645–1658)
-  uk: Підкуп еліт, примус до підданства та взяття аманатів (1645–1658)
-  ru: Подкуп элит, принуждение к подданству и взятие аманатов (1645–1658)
+name: Bribery of Elites, Coercion into Subjecthood, and the Taking of Amanats (1645–1658)
 description:
+  cs: |-
+    Okupační správa Moskevského carství rozšiřovala právní kontrolu nad společenstvími Nochčiů, uplácela loajální elity a nutila horská společenství k vazalství.
+    Metropole oficiálně odměňovala předáky, kteří jí sloužili, a rozdávala jim výsady a moc nad závislými lidmi: v soupisu spisů Vyslaneckého prikazu za rok 1645 je zaznamenán prosebný list okockého murzy v carských službách Čepana Kochostrova caru Michailu Fjodoroviči a zpráva ústředního aparátu „o tom, aby mu byl udělen příplatek k platu a vláda nad uzdeni a ‚lidmi‘ jeho bratra murzy Albira Kochostrova“(Citation: 82).
+    Souběžně správa nutila horská společenství Nochčiů (Šibuťany a Mičkizany) k právnímu podřízení.
+    V roce 1647 se Šibuťané pod tlakem těrských vojevodů „odevzdali pod tvou vysokou panovnickou ruku do přímého nevolnictví... a složili přísahu na Korán“(Citation: 82) a mičkizští lidé „se s celou Mičkizskou zemí odevzdali pod tvou vysokou panovnickou ruku do nevolnictví... a přísahali na Korán“(Citation: 82).
+    Aby zaručili plnění vnucených závazků, požadovali představitelé metropole rukojmí: v hlášení těrského vojevody knížete Venědikta Andrejeviče Obolenského a jeho spolupracovníků Vyslaneckému prikazu z roku 1647 se suše konstatuje „odevzdání amanáta do Těrského města“(Citation: 82).
+    V dokumentech je zaznamenáno, že metropole vojevodům nařídila „přikázat, aby si od nich vzali jako amanáty příbuzné, významné lidi... přikázat je držet a dávat jim stravu a pití stejně jako jiným takovým amanátům“(Citation: 82), načež horalé „dali do Těrského města dobrého amanáta, Kasu“(Citation: 82)(Citation: 83).
   en: |-
     The occupation administration of the Tsardom of Muscovy expanded legal control over the societies of the Nokhchi, bribed loyal elites, and coerced the mountain societies into vassalage.
     The metropole officially rewarded the leaders who served it, granting them privileges and power over dependent people: the register of files of the Ambassadorial Prikaz for 1645 records a petition from the serving Okotsk murza Chepan Kokhostrov to Tsar Mikhail Fedorovich and a report memorandum of the central apparatus «on granting him an increase to his salary and ownership of the uzdens and «people» of his brother, murza Albir Kokhostrov»(Citation: 82).
@@ -19,6 +23,13 @@ description:
     In 1647, under pressure from the Terek voivodes, the Shibutians «placed themselves under your lofty sovereign hand in direct servitude... and swore the shert on the Quran»(Citation: 82), while the Michkiz people «together with the entire Michkiz land placed themselves in servitude under your lofty sovereign hand... and swore the shert on the Quran»(Citation: 82).
     To guarantee the fulfillment of the imposed obligations, the representatives of the metropole demanded hostages: a dispatch from the Terek voivode Prince Venedikt Andreevich Obolensky and his associates to the Ambassadorial Prikaz of 1647 dryly records the fact of «the giving of an amanat to the Terek town»(Citation: 82).
     The documents record that the metropole instructed the voivodes «to order that amanats be taken from among their kin, men of note... to order that they be kept and given food and drink in the same way as other such amanats»(Citation: 82), as a result of which the mountaineers «gave a good amanat to the Terek town, Kasa»(Citation: 82)(Citation: 83).
+  pl: |-
+    Administracja okupacyjna Carstwa Moskiewskiego rozszerzała kontrolę prawną nad społecznościami Nochczi, przekupywała lojalne elity i zmuszała górskie społeczności do wasalstwa.
+    Metropolia oficjalnie nagradzała służących jej przywódców i rozdawała im przywileje oraz władzę nad zależnymi ludźmi: w spisie spraw Prikazu Poselskiego za 1645 rok zapisano prośbę pozostającego na służbie okockiego murzy Czepana Kochostrowa do cara Michała Fiodorowicza i notatkę centralnego aparatu „o nadaniu mu dodatku do żołdu oraz władania uzdeniami i «ludźmi» jego brata murzy Ałbira Kochostrowa”(Citation: 82).
+    Równolegle administracja zmuszała górskie społeczności Nochczi (Szybutian i Miczkizian) do prawnego podporządkowania się.
+    W 1647 roku pod naciskiem wojewodów terskich Szybutianie „stanęli pod twoją wysoką monarszą ręką w prawdziwej niewoli... na Koranie złożyli szert” (szert - przysięga wierności)(Citation: 82), a ludzie miczkiscy „z całą ziemią miczkiską stanęli pod twoją wysoką monarszą ręką w niewoli... i na Koranie złożyli szert”(Citation: 82).
+    Aby zagwarantować wykonanie narzuconych zobowiązań, przedstawiciele metropolii żądali zakładników: w piśmie wojewody terskiego kniazia Wieniedikta Andriejewicza Oboleńskiego z towarzyszami do Prikazu Poselskiego z 1647 roku sucho stwierdza się fakt „dania amanata do Terskiego grodu”(Citation: 82).
+    W dokumentach zapisano, że metropolia nakazała wojewodom „kazać wziąć od nich amanatów - krewnych znacznych ludzi... kazać ich trzymać oraz dawać im jedzenie i picie tak samo jak innym takim amanatom”(Citation: 82), w wyniku czego górale „dali do Terskiego grodu dobrego amanata, Kasę”(Citation: 82)(Citation: 83).
   uk: |-
     Окупаційна адміністрація Московського царства розширювала юридичний контроль над суспільствами Нохчі, здійснювала підкуп лояльних еліт і примушувала гірські суспільства до васалітету.
     Метрополія офіційно заохочувала очільників, які їй служили, роздаючи їм привілеї та владу над залежними людьми: у переліку справ Посольського приказу за 1645 рік зафіксовано чолобитну служилого окоцького мурзи Чепана Кохострова цареві Михайлу Федоровичу та доповідну виписку центрального апарату «про пожалування йому надбавки до жалування та володіння узденями і «людьми» його брата мурзи Албіра Кохострова»(Citation: 82).

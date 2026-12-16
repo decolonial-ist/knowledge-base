@@ -1,29 +1,17 @@
 type: procedure
 id: C1027.T0108
 campaign:
-  C1027:
-    en: Economic and transport blockade of Ichkeria (1992–1994)
-    uk: Економічна та транспортна блокада Ічкерії (1992–1994)
-    ru: Экономическая и транспортная блокада Ичкерии (1992–1994)
+  C1027: Economic and transport blockade of Ichkeria (1992–1994)
 created: 2026-04-20
 modified: 2026-04-20
 version: '1.0'
 technique:
-  T0108:
-    en: Economic Blockade
-    uk: Економічна блокада
-    ru: Экономическая блокада
-people: nokhchi
+  T0108: Economic Blockade
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
   en: 'In April 1992, the Russian government imposed harsh economic and financial sanctions, including blocking the transfer of funds to enterprises and private individuals(Citation: 26).'

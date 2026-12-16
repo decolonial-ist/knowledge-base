@@ -4,24 +4,21 @@ created: 2026-08-06
 modified: 2026-08-29
 version: '1.1'
 parent:
-  T0162:
-    en: Reprisals against Prisoners and Detainees
-    uk: Розправи над полоненими й затриманими
-    ru: Расправы над пленными и задержанными
+  T0162: Reprisals against Prisoners and Detainees
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Killing of Prisoners and Detainees
-  uk: Вбивство полонених і затриманих
-  ru: Убийство пленных и задержанных
+  TA0004: Defense Impairment
+name: Killing of Prisoners and Detainees
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou zabíjet zajatce a zadržené - lidi, kteří už jsou v jejich moci: bez soudu, podle seznamů, „při pokusu o útěk“.
+    Úmyslné zabití válečného zajatce je „vážné porušení“ třetí Ženevské úmluvy (článek 130), zabití civilisty v rukou strany konfliktu - čtvrté úmluvy (článek 147); zabití jakéhokoli zadrženého mimo boj je zakázáno společným článkem 3 Ženevských úmluv.
   en: |-
     Aggressors may kill prisoners and detainees - people already in their power: without trial, by lists, «while attempting to escape».
     The wilful killing of a prisoner of war is a «grave breach» of the Third Geneva Convention (Article 130), of a civilian in a party's hands - of the Fourth Convention (Article 147); the killing of any detainee outside combat is prohibited by Common Article 3 of the Geneva Conventions.
+  pl: |-
+    Agresorzy mogą zabijać jeńców i zatrzymanych - ludzi, którzy są już w ich władzy: bez sądu, według list, „przy próbie ucieczki”.
+    Umyślne zabójstwo jeńca wojennego to „ciężkie naruszenie” III konwencji genewskiej (artykuł 130), osoby cywilnej w rękach strony - IV konwencji (artykuł 147); zabójstwa każdego zatrzymanego poza walką zabrania wspólny artykuł 3 konwencji genewskich.
   uk: |-
     Агресори можуть вбивати полонених і затриманих - людей, які вже перебувають у їхній владі: без суду, за списками, «при спробі втечі».
     Умисне вбивство військовополоненого - «серйозне порушення» III Женевської конвенції (стаття 130), цивільної особи в руках сторони - IV конвенції (стаття 147); вбивство будь-якого затриманого поза боєм заборонено спільною статтею 3 Женевських конвенцій.

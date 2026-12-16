@@ -1,34 +1,28 @@
 type: procedure
 id: C0005.T0030
 campaign:
-  C0005:
-    en: Truce of Andrusovo (1667)
-    uk: Андрусівське перемир'я (1667)
-    ru: Андрусовское перемирие (1667)
+  C0005: Truce of Andrusovo (1667)
 created: 2026-04-24
 modified: 2026-04-24
 version: '1.0'
 technique:
-  T0030:
-    en: Administrative-Territorial Division
-    uk: Адміністративно-територіальний поділ
-    ru: Административно-территориальное деление
-people: ukrainians
+  T0030: Administrative-Territorial Division
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Právní stvrzení rozdělení území.
+    Moskva cíleně rozdrobila kdysi jednotnou zemi a tak důležité regiony, jako je Záporoží, proměnila v bezprávná nárazníková pásma pod společnou správou: „...Záporoží (které bylo podle smlouvy z roku 1667 pod společnou vládou Moskvy a Varšavy)“(Citation: 4).
   en: |-
     The legal codification of the territory's division.
     Moscow deliberately fragmented a once unified country, turning such important regions as Zaporizhzhia into rightless buffer zones under joint administration: "...Zaporizhzhia (which under the treaty of 1667 was under the joint rule of Moscow and Warsaw)"(Citation: 4).
+  pl: |-
+    Prawne utrwalenie rozłamu terytorium.
+    Moskwa celowo rozdrobniła niegdyś jednolity kraj, zamieniając tak ważne regiony jak Zaporoże w pozbawione praw strefy buforowe pod wspólnymi rządami: „...Zaporoże (które na mocy traktatu z 1667 roku było we wspólnym władaniu Moskwy i Warszawy)”(Citation: 4).
   uk: |-
     Юридична фіксація розколу території.
     Москва цілеспрямовано роздробила колись єдину країну, перетворивши такі важливі регіони, як Запорожжя, на безправні буферні зони під спільним управлінням: «...Запорожжя (яке за договором 1667 року перебувало у спільному правлінні Москви та Варшави)»(Citation: 4).

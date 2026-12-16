@@ -1,34 +1,28 @@
 type: procedure
 id: C1160.T0053
 campaign:
-  C1160:
-    en: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
-    uk: 'Винищення Малої Чечні експедицією Фезе: 92 полонених, понад тисяча спалених сакель (січень 1837)'
-    ru: 'Истребление Малой Чечни экспедицией Фезе: 92 пленных, более тысячи сожжённых саклей (январь 1837)'
+  C1160: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
 created: 2026-07-18
 modified: 2026-07-18
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: nokhchi
+  T0053: Abduction of People
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při vyhlazování Malého Čečenska Fezeho výpravou ve dnech 23.-29. ledna 1837 odvedla vojska do zajetí 92 obyvatel.
+    Deník výpravy, který Rozen předložil ministru války Černyšovovi 11. února 1837, je počítá po jednotlivých epizodách: při zabrání Šalaž-jurtu „do zajetí vzato 67 duší“, u Urus-Martanu „zajato 13 duší“, u Chancharik-Rošni a Birzulu oddíl „vzal do zajetí 12 duší“(Citation: 105).
   en: |-
     During the annihilation of Lesser Chechnya by Feze's expedition on 23-29 January 1837, the troops led 92 inhabitants away into captivity.
     The expedition journal, presented by Rozen to Minister of War Chernyshev on 11 February 1837, counts by episode: at the taking of Shalazh-yurt "67 souls were taken captive", at Urus-Martan "13 souls were captured", at Khankharik-Roshnya and Birzul the detachment "took 12 souls captive"(Citation: 105).
+  pl: |-
+    Podczas zagłady Małej Czeczenii z rąk ekspedycji Fezego 23-29 stycznia 1837 roku wojska uprowadziły do niewoli 92 mieszkańców.
+    Dziennik ekspedycji, przedstawiony przez Rozena ministrowi wojny Czernyszowowi 11 lutego 1837, wylicza epizod po epizodzie: przy wzięciu Szałaż-jurtu „do niewoli wzięto 67 dusz”, pod Urus-Martanem „zagarnięto w niewolę 13 dusz”, pod Chancharik-Roszni i Birzulem oddział „wziął do niewoli 12 dusz”(Citation: 105).
   uk: |-
     Під час винищення Малої Чечні експедицією Фезе 23-29 січня 1837 року війська увели в полон 92 жителів.
     Журнал експедиції, представлений Розеном військовому міністру Чернишову 11 лютого 1837, рахує за епізодами: при взятті Шалаж-юрта «в полон узято 67 душ», біля Урус-Мартана «захоплено в полон 13 душ», біля Ханхарик-Рошні та Бірзуля загін «узяв у полон 12 душ»(Citation: 105).

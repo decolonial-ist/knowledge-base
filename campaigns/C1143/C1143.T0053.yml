@@ -1,35 +1,31 @@
 type: procedure
 id: C1143.T0053
 campaign:
-  C1143:
-    en: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
-    uk: Показове знищення аулу Даді-юрт і зведення фортеці Внезапної для витіснення Нохчі з кумицької рівнини (1819)
-    ru: Показательное уничтожение аула Дади-юрт и возведение крепости Внезапной для вытеснения нохчи с кумыкской плоскости (1819)
+  C1143: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: nokhchi
+  T0053: Abduction of People
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium odvádělo Nochčie, kteří přežili zničení aulu, jako zajatce na své území.
+    Sám generál Jermolov ve svých „Zápiscích“ píše, že žen a dětí „bylo zajato až sto čtyřicet“(Citation: 96), a imperiální historik Potto to potvrzuje(Citation: 75).
+    Historik D. A. Chožajev píše, že při převozu zajatců přes Těrek 46 zajatých dívek, které „nechtěly snášet zneuctění v zajetí“, zahynulo, když „strhávaly s sebou do rozbouřené řeky své strážce“(Citation: 95).
   en: |-
     The Russian Empire led the Nokhchi who survived the destruction of an aul away as captives into its own territory.
     General Yermolov himself writes in his “Notes” that women and children “were taken prisoner numbering up to one hundred and forty”(Citation: 96), and the imperial historian Potto confirms this(Citation: 75).
     Historian D. A. Khozhaev writes that during the crossing of the captives over the Terek, 46 captured girls, “not wishing to endure abuse in captivity,” perished, “dragging their guards with them into the turbulent river”(Citation: 95).
+  pl: |-
+    Imperium Rosyjskie uprowadzało Nochczi, którzy przeżyli zniszczenie aułu, jako jeńców w swoje granice.
+    Sam generał Jermołow w swoich „Zapiskach” pisze, że kobiet i dzieci „wzięto do niewoli do stu czterdziestu”(Citation: 96), i imperialny historyk Potto to potwierdza(Citation: 75).
+    Historyk D. A. Chożajew pisze, że podczas przeprawy jeńców przez Terek 46 pojmanych dziewcząt, „nie chcąc znosić pohańbienia w niewoli”, zginęło, „pociągając ze sobą konwojentów do wzburzonej rzeki”(Citation: 95).
   uk: |-
     Російська імперія забирала вцілілих після знищення аулу Нохчі полоненими у свої межі.
     Сам генерал Єрмолов у своїх «Записках» пише, що жінок і дітей «взято в полон до ста сорока»(Citation: 96), а імперський історик Потто це підтверджує(Citation: 75).

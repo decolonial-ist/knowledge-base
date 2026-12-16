@@ -1,34 +1,28 @@
 type: procedure
 id: C0017.T0036
 campaign:
-  C0017:
-    en: 'Forced Labor on Imperial Construction: The Ladoga Canal (1704–1725)'
-    uk: 'Примусова праця на імперських будовах: Ладозький канал (1704–1725)'
-    ru: 'Принудительный труд на имперских стройках: Ладожский канал (1704–1725)'
+  C0017: 'Forced Labor on Imperial Construction: The Ladoga Canal (1704–1725)'
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0036:
-    en: Installation of a New System of Governance
-    uk: Встановлення нової системи управління
-    ru: Установка новой системы управления
-people: ukrainians
+  T0036: Installation of a New System of Governance
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Vyvedení kozáckých pluků z kozácké hierarchie pod přímé velení imperiálních úředníků: Petr I. předal vedení prací na Ladožském kanálu B.-Ch.
+    Münnichovi, který „převzal od knížete A. Menšikova vedení stavby (kopání) Ladožského kanálu“(Citation: 194); kozácké sbory byly na tyto práce posílány „na rozkaz cara Petra I.“(Citation: 195).
   en: |-
     Removing Cossack regiments from the Cossack hierarchy and placing them under the direct command of imperial officials: Peter I handed the direction of the Ladoga Canal works to B.-C.
     Münnich, who "took over from Prince A. Menshikov the direction of the construction (digging) of the Ladoga Canal"(Citation: 194); Cossack corps were dispatched to these works "by order of Tsar Peter I"(Citation: 195).
+  pl: |-
+    Przeniesienie pułków kozackich z kozackiej hierarchii pod bezpośrednie dowództwo imperialnych urzędników: kierowanie robotami na Kanale Ładoskim Piotr I przekazał B.-K.
+    Minichowi, który „przejął od księcia A. Mienszykowa kierowanie budową (kopaniem) Kanału Ładoskiego”(Citation: 194); korpusy kozackie wysyłano na te roboty „z rozkazu cara Piotra I”(Citation: 195).
   uk: |-
     Виведення козацьких полків із козацької ієрархії під пряме командування імперських посадовців: керівництво роботами на Ладозькому каналі Петро I передав Б.-К.
     Мініху, який «перебрав у кн. О.Меншикова кер-во спорудженням (копанням) Ладозького каналу»(Citation: 194); козацькі корпуси відправлялися на ці роботи «за наказом царя Петра I»(Citation: 195).

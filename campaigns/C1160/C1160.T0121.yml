@@ -1,34 +1,28 @@
 type: procedure
 id: C1160.T0121
 campaign:
-  C1160:
-    en: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
-    uk: 'Винищення Малої Чечні експедицією Фезе: 92 полонених, понад тисяча спалених сакель (січень 1837)'
-    ru: 'Истребление Малой Чечни экспедицией Фезе: 92 пленных, более тысячи сожжённых саклей (январь 1837)'
+  C1160: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
 created: 2026-07-18
 modified: 2026-07-18
 version: '1.0'
 technique:
-  T0121:
-    en: Artificial Famine
-    uk: Штучний голод
-    ru: Искусственный голод
-people: nokhchi
+  T0121: Artificial Famine
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na závěr vyhlazování Malého Čečenska zničila Fezeho vojska i jídlo přeživších: 29. ledna 1837 podle deníku výpravy přiloženého k Rozenovu hlášení ministru války Černyšovovi z 11. února 1837 „oddíl do poledne dokončil zničení obydlí a zásob obilí a sena v Martanské soutěsce“(Citation: 105).
+    Zničení potravin a krmiva uprostřed zimy nechávalo přeživší bez prostředků, jak ji přežít.
   en: |-
     Completing the annihilation of Lesser Chechnya, Feze's troops destroyed the survivors' food as well: on 29 January 1837, according to the expedition journal appended to Rozen's report to Minister of War Chernyshev of 11 February 1837, "by noon the detachment completed the destruction of the dwellings and of the stores of grain and hay along the Martan gorge"(Citation: 105).
     The destruction of food and fodder in the middle of winter left the survivors without means to live through it.
+  pl: |-
+    Kończąc zagładę Małej Czeczenii, wojska Fezego zniszczyły też jedzenie ocalałych: 29 stycznia 1837 roku, według dziennika ekspedycji dołączonego do raportu Rozena dla ministra wojny Czernyszowa z 11 lutego 1837, „oddział do południa dokończył unicestwiania domostw oraz zapasów zboża i siana w wąwozie martańskim”(Citation: 105).
+    Zniszczenie żywności i paszy w środku zimy zostawiało ocalałych bez środków, by ją przetrwać.
   uk: |-
     Завершуючи винищення Малої Чечні, війська Фезе знищили і їжу вцілілих: 29 січня 1837 року, за журналом експедиції при рапорті Розена військовому міністру Чернишову від 11 лютого 1837, «загін до полудня довершив винищення жител і запасів хліба та сіна по Мартанському ущелині»(Citation: 105).
     Знищення продовольства і корму посеред зими залишало тих, хто вижив, без засобів пережити її.

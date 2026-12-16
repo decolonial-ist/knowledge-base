@@ -1,37 +1,37 @@
 type: procedure
 id: C1177.T0155
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0155:
-    en: Forced Disarmament
-    uk: Примусове роззброєння
-    ru: Принудительное разоружение
-people: nokhchi
+  T0155: Forced Disarmament
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Za tři týdny operace, od 25. srpna do 12. září 1925, sebrala vojska SSSR obyvatelům Čečenska 25 299 pušek, 4319 revolverů a pistolí, kulomet a kolem 80 tisíc nábojů(Citation: 125); OGPU (politická policie, předchůdkyně dnešní FSB) hlásilo Stalinovi zaokrouhleně: „V Čečensku bylo během operace odebráno 24 000 pušek, 4000 revolverů, kolem 70 000 nábojů, 2 kulomety“(Citation: 476), a tajemník Severokavkazského krajského výboru strany Mikojan, jeden z organizátorů operace, napočítal v pamětech „více než 30 tis. pušek, více než 10 kulometů“(Citation: 483).
+    Podle odhadu historičky J. F. Župikovové tvořily odebrané zbraně „přibližně 75 % toho, co obyvatelstvo mělo před začátkem operace, a přibližně polovinu zbraní odebraných ve všech horalských oblastech“(Citation: 257).
+    Podle instrukce o odzbrojení ze 4. srpna 1925 oznamovali obyvatelům „přesné číslo palných zbraní a střeliva k nim, které podléhají odebrání“, převzaté z dotazníků OGPU, a na odevzdání jim dávali nejvýše dvě hodiny(Citation: 479); Mikojan popisuje tentýž rozpis slovy „každé vesnici předloží požadavek odevzdat všechny zbraně v tom množství, které bylo známo z agenturních údajů“(Citation: 483).
+    Zabavovat zbraně začali ještě před vysláním vojsk, když obyvatele rozdělili podle seznamů: těm, kdo byli zapsáni do seznamů „zkaženého živlu“, a jejich příbuzným „místní revkomy zbraně zabavovaly a ostatním obyvatelům je registrovaly“(Citation: 257).
+    O to, aby směli odevzdat zbraně bez ostřelování, žádali sami obyvatelé: začátkem září 1925 se delegáti gojtinského společenství Jeski Karlagov, Chatu Dobrijev a Džabi Otgajev obrátili na Revoluční vojenskou radu okruhu s prosbou: „Nyní při odzbrojení, které považujeme za správné, prosíme, aby to bylo vzato v úvahu, a žádáme o výjimku, aby bylo povoleno dobrovolné odevzdání zbraní bez represivních opatření“; odpověď přišla „velmi naléhavým“ telegramem s podpisy velitele Severokavkazského vojenského okruhu Uboreviče, člena Revoluční vojenské rady okruhu Volodina a zplnomocněného představitele OGPU pro kraj Jevdokimova: „Revoluční zásluhy obce Gojty Rudá armáda dobře zná. Odevzdání zbraní musí proběhnout dobrovolně 9. září s dopravením zbraní do Grozného. Zbraně nezbytné k sebeobraně budou aulu Gojty ponechány“(Citation: 480).
   en: |-
     Over the three weeks of the operation, from 25 August to 12 September 1925, the troops of the USSR took from the inhabitants of Chechnya 25299 rifles, 4319 revolvers and pistols, a machine gun and about 80 thousand cartridges(Citation: 125); the OGPU (the political police, a predecessor of today's FSB) reported to Stalin in rounded numbers: "In Chechnya during the operation 24000 rifles, 4000 revolvers, about 70000 cartridges, 2 machine guns were removed"(Citation: 476), while Mikoyan, secretary of the North Caucasus krai committee of the party and one of the operation's organizers, counted in his memoirs "more than 30 thousand rifles, more than 10 machine guns"(Citation: 483).
     By the assessment of historian E. F. Zhupikova, what was removed amounted to "approximately 75% of what the population had before the start of the operation and approximately half of the weapons removed in all the highland oblasts"(Citation: 257).
     Under the disarmament instruction of 4 August 1925 the inhabitants were announced "the exact figure of the firearms and ammunition subject to removal", taken from the OGPU questionnaires, and given no more than two hours to surrender them(Citation: 479); Mikoyan describes the same quota with the words "they would present each village with the demand to surrender all weapons in the quantity known from agent intelligence"(Citation: 483).
     The taking of weapons began even before the troops went in, with the inhabitants divided up by lists: from those entered in the lists of the "vicious element" and their relatives "the local revkoms took the weapons away, while registering those of the remaining inhabitants"(Citation: 257).
     The inhabitants themselves asked to give up their weapons without shelling: in early September 1925 the delegates of the Goity society Eski Karlagov, Khatu Dobriyev and Dzhabi Otgayev appealed to the district's Revolutionary Military Council with a request: "Now, at the disarmament, which we consider right, we ask that this be taken into account and petition that an exception be made by allowing the voluntary surrender of weapons without the taking of repressive measures"; the answer came by telegram, "most urgent", over the signatures of Uborevich, commander of the North Caucasus Military District, Volodin, member of the district's Revolutionary Military Council, and Yevdokimov, plenipotentiary representative of the OGPU for the krai: "The Red Army knows well the revolutionary services of the village of Goity. The surrender of weapons must be carried out voluntarily on 9 September with delivery of the weapons to Grozny. The weapons necessary for self-defense will be left to the aul of Goity"(Citation: 480).
+  pl: |-
+    W ciągu trzech tygodni operacji, od 25 sierpnia do 12 września 1925 roku, wojska ZSRR zabrały mieszkańcom Czeczenii 25299 karabinów, 4319 rewolwerów i pistoletów, karabin maszynowy i około 80 tysięcy nabojów(Citation: 125); OGPU (policja polityczna, poprzedniczka dzisiejszej FSB) zameldowało Stalinowi w zaokrągleniu: „W Czeczenii podczas operacji zabrano 24000 karabinów, 4000 rewolwerów, około 70000 nabojów, 2 karabiny maszynowe”(Citation: 476), a sekretarz Północnokaukaskiego Komitetu Krajowego partii Mikojan, jeden z organizatorów operacji, we wspomnieniach doliczył się „ponad 30 tys. karabinów, ponad 10 karabinów maszynowych”(Citation: 483).
+    Według oceny historyczki J. F. Żupikowej zabrana broń stanowiła „około 75% tego, co ludność miała przed rozpoczęciem operacji, i około połowy broni zabranej we wszystkich obwodach górskich”(Citation: 257).
+    Według instrukcji o rozbrojeniu z 4 sierpnia 1925 roku mieszkańcom ogłaszano „dokładną liczbę podlegającej zabraniu broni palnej i zapasów do niej”, wziętą z ankiet OGPU, i dawano na jej zdanie nie więcej niż dwie godziny(Citation: 479); Mikojan opisuje te same odgórne normy słowami „przedstawią każdej wsi żądanie zdania całej broni w takiej ilości, jaka była znana z danych agenturalnych”(Citation: 483).
+    Broń zaczęto odbierać jeszcze przed wprowadzeniem wojsk, dzieląc mieszkańców za pomocą list: wpisanym na listy „elementu występnego” i ich krewnym „miejscowe rewkomy broń odbierały, a u pozostałych mieszkańców ją rejestrowały”(Citation: 257).
+    O to, by oddać broń bez ostrzału, prosili sami mieszkańcy: na początku września 1925 roku delegaci wspólnoty gojtyńskiej Jeski Karłagow, Chatu Dobrijew i Dżabi Otgajew zwrócili się do Rewolucyjnej Rady Wojennej okręgu z prośbą: „Teraz przy rozbrojeniu, które uważamy za słuszne, prosimy wziąć to pod uwagę i wnosimy o zrobienie wyjątku przez dopuszczenie dobrowolnego zdania broni bez stosowania środków represyjnych”; odpowiedź przyszła telegramem „bardzo pilnym” z podpisami dowódcy Północnokaukaskiego Okręgu Wojskowego Uborewicza, członka Rewolucyjnej Rady Wojennej okręgu Wołodina i pełnomocnego przedstawiciela OGPU w Kraju Północnokaukaskim Jewdokimowa: „Rewolucyjne zasługi wsi Gojty Armia Czerwona dobrze zna. Zdanie broni ma się odbyć dobrowolnie 9 września z dostarczeniem broni do Groznego. Broń niezbędna do samoobrony zostanie aułowi Gojty pozostawiona”(Citation: 480).
   uk: |-
     За три тижні операції, з 25 серпня по 12 вересня 1925 року, війська СРСР забрали в жителів Чечні 25299 гвинтівок, 4319 револьверів і пістолетів, кулемет і близько 80 тисяч набоїв(Citation: 125); ОГПУ (політична поліція, попередниця сучасної ФСБ) доповіло Сталіну округлено: «У Чечні під час операції вилучено 24000 гвинтівок, 4000 револьверів, близько 70000 набоїв, 2 кулемети»(Citation: 476), а секретар Північно-Кавказького крайкому партії Мікоян, один з організаторів операції, у мемуарах нарахував «понад 30 тис. гвинтівок, понад 10 кулеметів»(Citation: 483).
     За оцінкою історика Є. Ф. Жупікової, вилучене становило «приблизно 75% наявного в населення до початку операції і приблизно половину зброї, вилученої в усіх горських областях»(Citation: 257).

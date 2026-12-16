@@ -1,31 +1,21 @@
 type: procedure
 id: C0082.T0049
 campaign:
-  C0082:
-    en: Scorched Earth Tactics and Criminal Mobilization (1941–1945)
-    uk: Тактика «випаленої землі» та злочинна мобілізація (1941–1945)
-    ru: Тактика «выжженной земли» и преступная мобилизация (1941–1945)
+  C0082: Scorched Earth Tactics and Criminal Mobilization (1941–1945)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: ukrainians
+  T0049: Forced Mobilization
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Masové odvody obyvatel právě osvobozených území polními vojenskými komisariáty: „‚Čornosvytnyky‘ neboli ‚černá pěchota‘ – takový neoficiální název dostali muži a mladíci mobilizovaní polními vojenskými komisariáty, a fakticky veliteli svazů, svazků a útvarů v letech 1943–1944 poté, co Rudá armáda osvobodila území okupovaná nepřítelem“(Citation: 211).'
   en: 'The mass conscription by field draft offices of the population of just-liberated territories: "''Chornosvytnyky'' or ''black infantry'' – such was the unofficial name given to men and youths mobilized by field military commissariats, and in fact by the commanders of formations, units, and detachments in 1943–1944 after the Red Army''s liberation of enemy-occupied territories"(Citation: 211).'
+  pl: 'Masowy pobór ludności dopiero co wyzwolonych terytoriów przez polowe komisariaty wojskowe: „«Czornoswytnycy» albo «czarna piechota» – taką nieoficjalną nazwę otrzymali mężczyźni i chłopcy zmobilizowani przez polowe komisariaty wojskowe, a faktycznie przez dowódców związków operacyjnych, związków taktycznych i jednostek w latach 1943–1944 po wyzwoleniu przez Armię Czerwoną terytoriów okupowanych przez wroga”(Citation: 211).'
   uk: 'Масовий призов польовими військкоматами населення щойно звільнених територій: «„Чорносвитники“ або „чорна піхота“ – таку неофіційну назву отримали чоловіки і юнаки, мобілізовані польовими військовими комісаріатами, а фактично командирами об''єднань, з''єднань і частин у 1943–1944 рр. після звільнення Червоною армією окупованих ворогом територій»(Citation: 211).'
   ru: 'Массовый призыв полевыми военкоматами населения только что освобожденных территорий: «„Черносвитники“ или „чёрная пехота“ – такое неофициальное название получили мужчины и юноши, мобилизованные полевыми военными комиссариатами, а фактически командирами объединений, соединений и частей в 1943–1944 гг. после освобождения Красной армией оккупированных врагом территорий»(Citation: 211).'

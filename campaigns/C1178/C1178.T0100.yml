@@ -1,31 +1,25 @@
 type: procedure
 id: C1178.T0100
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0100:
-    en: Seizure of Religious Institutions
-    uk: Захоплення релігійних інститутів
-    ru: Захват религиозных институтов
-people: nokhchi
+  T0100: Seizure of Religious Institutions
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Kolonizátor odebíral čečenským duchovním dary věřících a zavíral jejich chrámy.
+    Na podzim 1929 v Gojtách kolonizátoři brali mešitu za nesplněný „obilní úkol“ - normu odevzdání obilí impériu; mluvil o tom vůdce povstání v Šali Šita Istamulov: „Podívejte se, jakou ohavnost páchají v Gojtách; oznámili, že dokud nesplníte obilí, vezmeme vám na tu dobu mešitu. Co je tohle za pořádky, když čečenskému národu berou jeho poslední víru…“(Citation: 544).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že v roce 1929 v Nadtěrečném okrese „začíná experiment s odstavením mullů od rozdělování dobrovolných darů muslimů ve prospěch chudých a duchovenstva — zakátu“ - impérium předalo rozdělování svým výborům rolnické vzájemné pomoci(Citation: 125).
+    Kolonizátor zničil většinu mešit Čečenska - počty před a po uvádí historik K. G. Dendijev: před ruskou revolucí bylo v Čečensku „2675 mešit, 60 tis. muridů [žáků šejchů], členů různých náboženských organizací, 38 šejchů, 850 mullů a 140 duchovních škol“, - a počet z poloviny roku 1937: „401 mešita, když nepočítáme kubové [malé čtvrťové]“, při nichž „pracovalo 406 mullů“(Citation: 544).
+    Velitel okupačních vojsk Severokavkazského vojenského okruhu Belov v hlášení velení okruhu krajskému výboru strany („Severokavkazský krajkom VKS(b)“) o výsledcích vojenské operace z jara 1930 uvedl zavírání mešit na rozkaz kolonizátorů mezi důvody, proč čečenské auly povstaly se zbraní v ruce(Citation: 533).
   en: |-
     The colonizer took from the Chechen clergy the donations of their congregations and closed their houses of worship.
     In the autumn of 1929 in Goity the colonizers were confiscating a mosque over an unfulfilled "grain assignment" - a quota of grain owed to the empire; Shita Istamulov, leader of the uprising in Shali, spoke of it: "Look what an outrage they are committing in Goity; they have announced: until you deliver the grain, we will take away the mosque for that time. What good is this, when the Chechen people is being robbed of its last faith..."(Citation: 544).
@@ -34,6 +28,12 @@ description:
     Khasmagomadov write that in 1929 in the Nadterechny district "an experiment begins in removing the mullahs from the distribution of the voluntary donations of Muslims for the benefit of the poor and the clergy - the zakat" - the empire handed the distribution over to its own peasant mutual-aid committees(Citation: 125).
     The colonizer destroyed the greater part of the mosques of Chechnya - the before-and-after count is given by historian K. G. Dendiev: before the Russian revolution Chechnya had "2,675 mosques, 60 thousand murids [disciples of sheikhs], members of various religious organizations, 38 sheikhs, 850 mullahs and 140 religious schools", - and the count of mid-1937: "401 mosques, not counting the kub ones [small neighborhood mosques]", at which "406 mullahs worked"(Citation: 544).
     Belov, commander of the occupation troops of the North Caucasus Military District, in the district command's report to the krai committee of the party (the "North Caucasus kraikom VKP(b)") on the results of the military operation of spring 1930, named the closing of mosques on the colonizers' orders among the causes for which the Chechen auls had risen in arms(Citation: 533).
+  pl: |-
+    Kolonizator odbierał czeczeńskim duchownym datki wiernych i zamykał ich świątynie.
+    Jesienią 1929 roku w Gojtach kolonizatorzy odbierali meczet za niewykonane „zadanie zbożowe” - normę dostaw zboża dla imperium; mówił o tym przywódca powstania w Szali Szita Istamułow: „Patrzcie, co za draństwo wyprawiają w Gojtach; ogłosili: dopóki nie oddacie zboża, na ten czas odbierzemy meczet. Do czego to podobne, kiedy narodowi czeczeńskiemu odbierają jego ostatnią wiarę…”(Citation: 544).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że w 1929 roku w rejonie nadterecznym „zaczyna się eksperyment z odsuwaniem mułłów od rozdziału dobrowolnych datków muzułmanów na rzecz biednych i duchowieństwa — zakatu” - imperium przekazało rozdawanie swoim komitetom chłopskiej pomocy wzajemnej(Citation: 125).
+    Kolonizator zniszczył większą część meczetów Czeczenii - liczby sprzed i po podaje historyk K. G. Dendijew: przed rewolucją rosyjską w Czeczenii było „2675 meczetów, 60 tys. murydów [uczniów szejchów], członków różnych organizacji religijnych, 38 szejchów, 850 mułłów i 140 szkół duchownych” - a liczby z połowy 1937 roku: „401 meczetów, nie licząc kubowych [małych, dzielnicowych]”, przy których „pracowało 406 mułłów”(Citation: 544).
+    Dowódca wojsk okupacyjnych Północnokaukaskiego Okręgu Wojskowego Biełow w raporcie dowództwa okręgu dla komitetu krajowego partii („Północnokaukaski krajkom WKP(b)”) o wynikach operacji wojskowej z wiosny 1930 roku wymienił zamykanie meczetów na rozkaz kolonizatorów wśród przyczyn, dla których czeczeńskie auły chwyciły za broń(Citation: 533).
   uk: |-
     Колонізатор відбирав у чеченських священнослужителів пожертви парафіян і закривав їхні храми.
     Восени 1929 року в Гойтах колонізатори відбирали мечеть за невиконане «хлібне завдання» - норму здачі зерна імперії; про це говорив предводитель повстання в Шалі Шита Істамулов: «Дивіться, яке неподобство коять у Гойтах; оголосили: поки хліб не виконаєте, на цей час відберемо мечеть. Куди ж це годиться, коли в чеченського народу відбирають його останню віру…»(Citation: 544).

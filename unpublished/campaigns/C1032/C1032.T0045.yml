@@ -1,29 +1,17 @@
 type: procedure
 id: C1032.T0045
 campaign:
-  C1032:
-    en: Destruction of historical memory and culture (1994–1995)
-    uk: Знищення історичної пам'яті та культури (1994–1995)
-    ru: Уничтожение исторической памяти и культуры (1994–1995)
+  C1032: Destruction of historical memory and culture (1994–1995)
 created: 2026-04-20
 modified: 2026-04-20
 version: '1.0'
 technique:
-  T0045:
-    en: Destruction of Historical Memory
-    uk: Знищення історичної пам'яті
-    ru: Уничтожение исторической памяти
-people: nokhchi
+  T0045: Destruction of Historical Memory
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: 'Destruction of the National Archive of the Chechen Republic (87% of its holdings perished), the Chechen National Ethnographic Museum, and the Research Institute of the Humanities as a result of hostilities(Citation: 27).'

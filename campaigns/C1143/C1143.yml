@@ -3,15 +3,23 @@ id: C1143
 created: 2026-06-27
 modified: 2026-09-05
 version: '1.3'
-people: nokhchi
+people: Nokhchi
 first_seen: 1819-07-18
 last_seen: 1819-09-15
 contributors: []
-name:
-  en: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
-  uk: Показове знищення аулу Даді-юрт і зведення фортеці Внезапної для витіснення Нохчі з кумицької рівнини (1819)
-  ru: Показательное уничтожение аула Дади-юрт и возведение крепости Внезапной для вытеснения нохчи с кумыкской плоскости (1819)
+name: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
 description:
+  cs: |-
+    Po vybudování pevnosti Groznaja na Sunže v roce 1818 generál Jermolov i nadále, jak píše historik D. A. Chožajev, „svíral nepokořené Čečensko novými pevnostmi a opevněními“, a mezi nimi se v roce 1819 objevila pevnost Vnezapnaja(Citation: 95).
+    Imperiální historik Potto říká její účel přímo: byla založena osmnáctého července 1819, „oddělila Čečence od Kumyků“ a „zahrazovala [Čečencům] cestu k Dagestáncům přes Salatavské hory“(Citation: 75).
+    Potto píše, že se Jermolov „rozhodl vyčistit celou Kumyckou rovinu… a donutit Čečence, aby odtud odešli za horský Kačkalykovský hřbet“, a dosáhnout toho, aby sami odvedli rodiny, „bylo možné jen příkladem hrůzy“(Citation: 75).
+    Jako exemplární oběť vybrali nochčijský aul Dadi-Jurt.
+    Historik D. A. Chožajev píše, že aul o 200 usedlostech byl „jedním z nejbohatších v Čečensku“ a „proslul svými statečnými a pracovitými obyvateli, krásou a ušlechtilostí dívek“(Citation: 95).
+    Jermolov nařídil generálmajoru Sysojevovi aul obklíčit a, „budou-li klást odpor, potrestat je zbraní a nikomu nedat pardon“(Citation: 96).
+    Patnáctého září 1819 aul obklíčilo šest kabardských rot a sedm set kozáků a zmocňovali se ho tak, že za dělostřelecké palby brali útokem každou usedlost(Citation: 75)(Citation: 95).
+    Jermolov sám ve svých „Zápiscích“ výsledek přiznává: „všichni, kdo měli zbraň, byli vyvražděni a nemohlo jich být méně než čtyři sta“, žen a dětí „bylo zajato až sto čtyřicet… ale mnohem víc jich bylo povražděno nebo zahynulo v domech působením dělostřelectva a požáru“, a vesnice „měla 200 domů“ a byla „zpustošena do základů“(Citation: 96).
+    Ženy a děti, které přežily, odvedli jako zajatce za Těrek; historik D. A. Chožajev píše, že při přepravě přes řeku 46 zajatých dívek, „které nechtěly snášet zneuctění v zajetí“, zahynulo, „když s sebou do rozbouřené řeky strhávaly strážné“(Citation: 95).
+    Po zničení aulu dorážel Jermolov kačkalykovské vesnice už téměř bez odporu; sám přiznává: „příklad Dadan-Jurtu rozšířil všude hrůzu“(Citation: 96).
   en: |-
     After the construction of the Groznaya fortress on the Sunzha in 1818, General Yermolov continued, as historian D. A. Khozhaev writes, to "squeeze unsubdued Chechnya with new fortresses and fortifications," and among these, in 1819, appeared the fortress of Vnezapnaya(Citation: 95).
     Imperial historian Potto names its purpose outright: founded on the eighteenth of July 1819, it "separated the Chechens from the Kumyks" and "blocked [the Chechens'] path to the Dagestanis through the Salatau mountains"(Citation: 75).
@@ -23,6 +31,17 @@ description:
     Yermolov himself admits the outcome in his "Notes": "all who bore arms were exterminated, and their number could not have been fewer than four hundred men"; of women and children "up to one hundred and forty were taken prisoner… but a far greater number were slaughtered or perished in the houses from the effects of artillery and fire," while the village "consisted of 200 houses" and was "razed to its foundations"(Citation: 96).
     The surviving women and children were led away as prisoners beyond the Terek; historian D. A. Khozhaev writes that during the river crossing 46 captured girls, "unwilling to endure abuse in captivity," perished, "dragging their guards with them into the turbulent river"(Citation: 95).
     After the destruction of the aul, Yermolov finished off the Kachkalyk villages with almost no resistance left; he himself admits: "the example of Dadan-Yurt spread terror everywhere"(Citation: 96).
+  pl: |-
+    Po wzniesieniu twierdzy Groznaja nad Sunżą w 1818 roku generał Jermołow, jak pisze historyk D. A. Chożajew, dalej „ściskał niepokorną Czeczenię nowymi twierdzami i umocnieniami”, i wśród nich w 1819 roku pojawiła się twierdza Wniezapnaja(Citation: 95).
+    Imperialny historyk Potto wprost nazywa jej przeznaczenie: założona osiemnastego lipca 1819 roku, „oddzieliła Czeczenów od Kumyków” i „zagradzała [Czeczenom] drogę do Dagestańczyków przez Góry Sałatawskie”(Citation: 75).
+    Potto pisze, że Jermołow „postanowił oczyścić całą równinę kumycką… zmuszając Czeczenów, by odeszli stąd za górski grzbiet Kaczkałycki”, a sprawić, żeby sami wyprowadzili rodziny, „można było tylko przykładem grozy”(Citation: 75).
+    Na pokazową ofiarę wybrano Dadi-Jurt, auł Nochczi.
+    Historyk D. A. Chożajew pisze, że auł liczący 200 zagród był „jednym z najbogatszych w Czeczenii” i „słynął z odważnych i pracowitych mieszkańców, z urody i szlachetności dziewcząt”(Citation: 95).
+    Jermołow rozkazał generałowi majorowi Sysojewowi otoczyć auł i, „jeśli będą się opierać, ukarać bronią, nikomu nie dając pardonu”(Citation: 96).
+    Piętnastego września 1819 roku auł otoczyło sześć kompanii kabardyńskich i siedem sotni Kozaków, które zdobywały go, szturmując każdą zagrodę przy ogniu artylerii(Citation: 75)(Citation: 95).
+    Sam Jermołow w swoich „Zapiskach” przyznaje, czym się to skończyło: „wszyscy, którzy byli z bronią, zostali wytępieni, a ich liczba nie mogła być mniejsza niż czterysta osób”, kobiet i dzieci „wzięto do niewoli do stu czterdziestu… ale znacznie większą liczbę wyrżnięto albo zginęła ona w domach od działania artylerii i pożaru”, a wieś „składała się z 200 domów” i została „doszczętnie spustoszona”(Citation: 96).
+    Ocalałe kobiety i dzieci uprowadzono jako jeńców za Terek; historyk D. A. Chożajew pisze, że podczas przeprawy 46 pojmanych dziewcząt, „nie chcąc znosić pohańbienia w niewoli”, zginęło, „pociągając ze sobą konwojentów do wzburzonej rzeki”(Citation: 95).
+    Po zniszczeniu aułu Jermołow dobijał kaczkałyckie wsie już prawie bez oporu; sam przyznaje: „przykład Dadan-Jurtu wszędzie rozsiał grozę”(Citation: 96).
   uk: |-
     Після зведення фортеці Грозної на Сунжі 1818 року генерал Єрмолов продовжив, як пише історик Д. А. Хожаєв, «стискати непокірну Чечню новими фортецями та укріпленнями», і в їхньому ряду 1819 року з'явилася фортеця Внезапна(Citation: 95).
     Імперський історик Потто прямо називає її призначення: закладена вісімнадцятого липня 1819 року, вона «відокремила Чеченців від Кумиків» і «перегороджувала [Чеченцям] шлях до дагестанців через Салатавські гори»(Citation: 75).

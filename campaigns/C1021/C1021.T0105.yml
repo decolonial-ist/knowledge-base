@@ -1,34 +1,28 @@
 type: procedure
 id: C1021.T0105
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria bourala čečenské vesnice, aby uvolnila místo pro pevnost.
+    Historik D. A. Chožajev zaznamenává zničení osmi vesnic: kvůli Grozné „bylo zničeno osm kvetoucích čečenských vesnic (Bugun-Jurt, Amirchan-Kiču, Kuli-Jurt, Soročan-Jurt, Sunža, N. Čečen, Topli, Alkchanču)“(Citation: 95).
   en: |-
     The Regular Army of the Russian Empire demolished Chechen villages to clear ground for a fortress.
     Historian D. A. Khozhayev records the destruction of eight villages: to make way for Groznaya, “eight flourishing Chechen villages (Bugun-Yurt, Amirkhan-Kichu, Kuli-Yurt, Sorochan-Yurt, Sunzha, N. Chechen, Topli, Alkhanchu) were destroyed”(Citation: 95).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego burzyła czeczeńskie wsie, żeby oczyścić miejsce pod twierdzę.
+    Historyk D. A. Chożajew odnotowuje zniszczenie ośmiu wsi: pod twierdzę Groznaja „osiem kwitnących czeczeńskich wsi (Bugun-Jurt, Amirchan-Kiczu, Kuli-Jurt, Soroczan-Jurt, Sunża, N. Czeczen, Topli, Ałkchanczu) zostało zniszczonych”(Citation: 95).
   uk: |-
     Регулярна армія Російської імперії зносила чеченські селища, щоб розчистити місце під фортецю.
     Історик Д. А. Хожаєв фіксує знищення восьми селищ: під Грозну «вісім квітучих чеченських селищ (Бугун-юрт, Амірхан-кічу, Кулі-юрт, Сорочан-юрт, Сунжа, Н. Чечен, Топлі, Алханчу) були знищені»(Citation: 95).

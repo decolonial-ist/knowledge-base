@@ -1,36 +1,32 @@
 type: procedure
 id: C1171.T0146
 campaign:
-  C1171:
-    en: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
-    uk: 'Земельне пограбування: колоніальний переділ землі, малоземелля та козача колонізація Терської області (1860-1917)'
-    ru: 'Земельное ограбление: колониальный передел земли, малоземелье и казачья колонизация Терской области (1860-1917)'
+  C1171: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0146:
-    en: Administrative Corruption and Extortion
-    uk: Адміністративна корупція та здирництво
-    ru: Административная коррупция и вымогательство
-people: nokhchi
+  T0146: Administrative Corruption and Extortion
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Zákaz pronajímat půdu horalům přímo, zavedený na konci 19. století, přivedl prostředníky: „Výsledkem tohoto rozhodnutí bylo, že se objevilo velké množství prostředníků, přes které se půda k horalům přece jen dostávala, ale už za vyšší cenu“(Citation: 125).
+    Kdo na tom vydělával, jmenuje historička Z. Ch. Ibragimovová: „Spekulativní pacht se značně rozšířil, zabývali se jím jak úředníci vlády a správy, tak důstojníci, kteří si pronajímali velké plochy po 10-15 kopejkách za děsjatinu a dávali je do podnájmu horskému obyvatelstvu za cenu několikanásobně vyšší, než byla původní“(Citation: 251).
+    Rozdíl v ceně si strkali do kapsy úředníci a důstojníci téže správy, která půdu odebrala.
   en: |-
     The ban on leasing land directly to the highlanders, introduced at the end of the 19th century, produced middlemen: "The result of this decision was the appearance of a large number of intermediaries through whom the land still reached the highlanders, but at a higher price"(Citation: 125).
     Who profited from it is named by historian Z. Kh.
     Ibragimova: "Speculative leasing became widespread; it was practiced by officials of the government and administration and by officers, who rented large areas at 10-15 kopecks per desiatina and sublet them to the highland population at a price several times the original"(Citation: 251).
     The difference in price was pocketed by officials and officers of the very administration that had taken the land away.
+  pl: |-
+    Zakaz bezpośredniego oddawania ziemi w dzierżawę góralom, wprowadzony pod koniec XIX wieku, zrodził pośredników: „Skutkiem tej decyzji było pojawienie się wielkiej liczby pośredników, przez których ziemia mimo wszystko trafiała do górali, ale już po wyższej cenie”(Citation: 125).
+    Kto na tym zarabiał, wskazuje historyczka Z. Ch. Ibragimowa: „Spekulacyjna dzierżawa szeroko się rozpowszechniła, zajmowali się nią i urzędnicy rządu i administracji, i oficerowie, którzy brali w dzierżawę wielkie obszary po 10-15 kopiejek za dziesięcinę i oddawali je w poddzierżawę ludności górskiej po cenie kilka razy wyższej od początkowej”(Citation: 251).
+    Różnicę w cenie chowali do kieszeni urzędnicy i oficerowie tej samej administracji, która tę ziemię odebrała.
   uk: |-
     Заборона прямої здачі землі горцям, запроваджена наприкінці XIX століття, дала посередників: «Результатом цього рішення стала поява великої кількості посередників, через яких земля все ж потрапляла до горців, але вже за вищою ціною»(Citation: 125).
     Хто на цьому заробляв, називає історик З. Х. Ібрагімова: «Спекулятивна оренда набула широкого поширення, нею займалися і чини уряду та адміністрації, і офіцери, що брали в оренду великі площі по 10-15 копійок за десятину і здавали їх у суборенду гірському населенню за ціною, що в кілька разів перевищувала первісну»(Citation: 251).

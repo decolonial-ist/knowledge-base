@@ -1,35 +1,31 @@
 type: procedure
 id: C1150.T0021
 campaign:
-  C1150:
-    en: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
-    uk: Обман і силове утримання Бейбулата Таймієва Паскевичем, розкол Чечні на партії та примус до присяги (1828-1829)
-    ru: Обман и силовое удержание Бейбулата Таймиева Паскевичем, раскол Чечни на партии и принуждение к присяге (1828-1829)
+  C1150: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
 created: 2026-07-02
 modified: 2026-07-02
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na jaře 1829 vrchní velitel Paskevič zneškodnil vedoucí vrstvu čečenského odporu tím, že vylákal Bejbulata Tajmijeva a 60 staršinů jeho strany do Tiflisu pod záminkou jednání a násilím je tam zadržel.
+    Historik D. A. Chožajev napsal: „Po příjezdu do Tiflisu se Bejbulat dozvídá, že Paskevič je u vojsk v poli. Pochopí, že byl oklamán, a pokouší se okamžitě vrátit do Čečenska, ale v Tiflisu ho násilím zadrží“(Citation: 95).
+    Paskevič přiznal podvod vlastním perem v pokynu Emanuelovi z 2. srpna 1829: „okamžitě jsem se rozhodl povolat k sobě pod záminkou vysvětlení jejich staršiny a vám známého stařešinu Bej-Bulata, abych je sem odlákal a zbavil tak tento kmen možnosti podniknout v případě nespokojenosti cokoli nepřátelského“(Citation: 104).
   en: |-
     In the spring of 1829, Commander-in-Chief Paskevich neutralized the leading stratum of the Chechen resistance by luring Beibulat Taimiev and 60 elders of his party to Tiflis under the pretext of negotiations and holding them there by force.
     The historian D. A. Khozhaev wrote: "On arriving in Tiflis, Beibulat learns that Paskevich is with the army in the field. Realizing that he has been deceived, he tries to return to Chechnya immediately, but he is forcibly detained in Tiflis"(Citation: 95).
     Paskevich admitted the deception in his own hand in his instruction to Emanuel of August 2, 1829: "I at once resolved to summon to myself, under the guise of explanations, their elders and the elder Bei-Bulat known to you, so that, having drawn them away here, I might deprive this tribe of the possibility, in case of discontent, of undertaking anything hostile"(Citation: 104).
+  pl: |-
+    Wiosną 1829 roku głównodowodzący Paskiewicz unieszkodliwił warstwę przywódczą czeczeńskiego oporu, zwabiwszy Bejbułata Tajmijewa i 60 członków starszyzny jego stronnictwa do Tyflisu pod pretekstem rokowań i przetrzymując ich siłą.
+    Historyk D. A. Chożajew pisał: „Po przyjeździe do Tyflisu Bejbułat dowiaduje się, że Paskiewicz jest przy wojskach w polu. Zrozumiawszy, że go oszukano, próbuje natychmiast wrócić do Czeczenii, ale siłą zatrzymują go w Tyflisie”(Citation: 95).
+    Paskiewicz przyznał się do oszustwa własnym piórem w rozkazie do Emanuela z 2 sierpnia 1829 roku: „natychmiast postanowiłem wezwać do siebie pod pozorem wyjaśnień ich starszyznę i znanego wam starszego Bej-Bułata, żeby, odciągnąwszy ich tutaj, pozbawić to plemię możliwości podjęcia w razie niezadowolenia czegokolwiek wrogiego”(Citation: 104).
   uk: |-
     Навесні 1829 року головнокомандувач Паскевич знешкодив керівний прошарок чеченського опору, виманивши Бейбулата Таймієва та 60 старшин його партії до Тифліса під приводом переговорів і утримавши їх силою.
     Історик Д. А. Хожаєв писав: «Приїхавши до Тифліса, Бейбулат дізнається, що Паскевич перебуває в діючих військах. Зрозумівши, що його обдурили, він намагається негайно повернутися до Чечні, але його силою затримують у Тифлісі»(Citation: 95).

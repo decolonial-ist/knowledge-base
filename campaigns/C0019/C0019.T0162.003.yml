@@ -1,31 +1,26 @@
 type: procedure
 id: C0019.T0162.003
 campaign:
-  C0019:
-    en: The Battle of Kruty and the Killing of Prisoners (January 1918)
-    uk: Бій під Крутами і розстріл полонених (січень 1918)
-    ru: Бой под Крутами и расстрел пленных (январь 1918)
+  C0019: The Battle of Kruty and the Killing of Prisoners (January 1918)
 created: 2026-08-14
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.003:
-    en: Killing of Prisoners and Detainees
-    uk: Вбивство полонених і затриманих
-    ru: Убийство пленных и задержанных
-people: ukrainians
+  T0162.003: Killing of Prisoners and Detainees
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Rudogvardějci postříleli zajatce u Krut (stanice na Černihivsku) se svolením velitele První revoluční armády Jegorova.
+    Komisař 1. moskevského rudogvardějského oddílu Lapidus, který byl u zajatců na stanici a den předtím spolu s velitelem obrněného vlaku Zombartem rozmluvil rudogvardějcům okamžitý masakr, ve své výpovědi při vyšetřování v případu vrchního velitele Muravjova uvedl: „Druhý den, když jsme odjížděli ze stanice Kruty, vlak cestou na Jegorovův rozkaz zastavil, z vagonu byli vyvedeni všichni zadržení a 300 kroků od vlaku je postříleli výbušnými střelami. Přišel jsem k zabitým, potom jsem přišel k Jegorovovi a zeptal se, proč je zastřelili. Jegorov, který pokuřoval cigaretu a usmíval se, odpověděl, že to rudogvardějcům dovolil, protože na tom trvali“(Citation: 496).
+    Člen výboru První revoluční armády Mojsejev ve výpovědi popsal, koho zastřelili: „Na stanici Kruty bylo zajato asi 20 hajdamáků, mezi nimiž bylo mnoho gymnazistů ve věku kolem 17 let. Odvezli je za stanici a začali je střílet tím nejbezostyšnějším způsobem. Došlo k pobuřujícímu případu, kdy jeden mladík z toho místa utekl, ale dohonili ho, přivedli zpátky na stejné místo jen ve spodním prádle a zastřelili“, - a upřesnil: „stalo se to ve vlaku, kterému velel Jegorov“(Citation: 496).
+    Velitel Moskevského oddílu Babenko se zajatců zmocnil a Muravjov jmenoval Jegorova velitelem První armády - obě tyto vazby jsou zaznamenány v materiálech vyšetřování(Citation: 496).
+    Vyšetřování upřesnilo počet zastřelených: tajemnice armádního výboru Cvanger opravila svou výpověď a uvedla 24 lidí místo dřívějších 150 a člen vyšetřovací komise opravu stvrdil(Citation: 497).
+    Prameny se rozcházejí v popisu způsobu popravy: setník Averkij Hončarenko, který velel ukrajinskému oddílu u Krut, ve vzpomínkách psal, že zajatce nestříleli, ale bodali bajonety, kdežto v dokumentech sovětského vyšetřování je uvedeno zastřelení výbušnými střelami(Citation: 497).
   en: |-
     The Red Guards shot the prisoners taken at Kruty (a station in the Chernihiv region) with the authorization of Yegorov, commander of the First Revolutionary Army.
     Lapidus, commissar of the 1st Moscow Red Guard detachment, who was with the prisoners at the station and the day before, together with Zombart, commander of the armored train, had talked the Red Guards out of an immediate reprisal, recounted in his testimony to the investigation in the case of commander-in-chief Muravyov: "The next day, as we were pulling out of Kruty station, the train stopped on the way at Yegorov's order; all the detainees were led out of the carriage, and 300 paces from the train they were shot with explosive bullets. I went up to the dead, then went up to Yegorov and asked why they had been shot. Yegorov, puffing on a cigarette and smiling, replied that he had given the Red Guards permission because they insisted on it"(Citation: 496).
@@ -33,6 +28,13 @@ description:
     Babenko, commander of the Moscow detachment, captured the prisoners, and Muravyov had appointed Yegorov commander of the First Army - both links are recorded in the investigation materials(Citation: 496).
     The investigation clarified the number of those shot: Tsvanger, secretary of the army committee, corrected her testimony, naming 24 people instead of the earlier 150, and a member of the investigative commission certified the correction(Citation: 497).
     The sources differ in describing the manner of the killing: Sotnyk Averkii Honcharenko, who commanded the Ukrainian detachment at Kruty, wrote in his memoirs that the prisoners were not shot but bayoneted, whereas the documents of the Soviet investigation record shooting with explosive bullets(Citation: 497).
+  pl: |-
+    Czerwonogwardziści rozstrzelali jeńców pod Krutami (stacja na Czernihowszczyźnie) za pozwoleniem dowódcy Pierwszej Armii Rewolucyjnej Jegorowa.
+    Komisarz 1 Moskiewskiego Oddziału Czerwonej Gwardii Łapidus, który był przy jeńcach na stacji i dzień wcześniej razem z dowódcą pociągu pancernego Zombartem odwiódł czerwonogwardzistów od natychmiastowego rozprawienia się z nimi, w swoich zeznaniach dla śledztwa w sprawie głównodowodzącego Murawjowa opowiedział: „Następnego dnia, kiedy odjeżdżaliśmy ze stacji Kruty, pociąg zatrzymał się po drodze na rozkaz Jegorowa, z wagonu wyprowadzono wszystkich zatrzymanych i 300 kroków od pociągu rozstrzelano ich kulami rozrywającymi. Podszedłem do zabitych, potem podszedłem do Jegorowa i zapytałem, dlaczego ich rozstrzelano. Jegorow, popalając papierosa i uśmiechając się, odpowiedział, że pozwolił czerwonogwardzistom, bo na to nalegali”(Citation: 496).
+    Członek komitetu Pierwszej Armii Rewolucyjnej Mojsiejew opisał w zeznaniach, kogo rozstrzelano: „Na stacji Kruty wzięto do niewoli około 20 hajdamaków, wśród których było wielu gimnazjalistów w wieku około 17 lat. Wywieziono ich za stację i zaczęto rozstrzeliwać w najbardziej bezpardonowy sposób. Był oburzający przypadek, kiedy jeden młodzieniec uciekł z tego miejsca, ale go dogoniono, przyprowadzono na poprzednie miejsce w samej bieliźnie i rozstrzelano”, - i uściślił: „zrobiono to w pociągu, którym dowodził Jegorow”(Citation: 496).
+    Dowódca Oddziału Moskiewskiego Babienko pojmał jeńców, a Murawjow mianował Jegorowa dowódcą Pierwszej Armii - oba powiązania są zapisane w materiałach śledztwa(Citation: 496).
+    Śledztwo uściśliło liczbę rozstrzelanych: sekretarz komitetu armijnego Cwanger poprawiła swoje zeznanie, podając 24 osoby zamiast wcześniejszych 150, a członek komisji śledczej poświadczył poprawkę(Citation: 497).
+    Źródła różnią się w opisie sposobu egzekucji: sotnik Awerkij Honczarenko, który dowodził ukraińskim oddziałem pod Krutami, pisał we wspomnieniach, że jeńców nie rozstrzeliwano, tylko kłuto bagnetami, natomiast w dokumentach sowieckiego śledztwa figuruje rozstrzelanie kulami rozrywającymi(Citation: 497).
   uk: |-
     Червоногвардійці розстріляли полонених під Крутами (станція на Чернігівщині) з дозволу командувача Першої революційної армії Єгорова.
     Комісар 1-го Московського червоногвардійського загону Лапідус, який був при полонених на станції і напередодні разом з начальником панцирного потяга Зомбартом відмовив червоногвардійців від негайної розправи, у своїх свідченнях слідству у справі головнокомандувача Муравйова розповів: «Наступного дня, коли ми від'їжджали від ст. Крути, потяг дорогою зупинився за наказом Єгорова, з вагона вивели всіх затриманих і за 300 кроків від потяга їх розстріляли розривними кулями. Я підійшов до вбитих, потім підійшов до Єгорова і спитав, чому їх розстріляли. Єгоров, покурюючи цигарку й усміхаючись, відповів, що дозволив він червоногвардійцям тому, що вони на цьому наполягали»(Citation: 496).

@@ -1,31 +1,26 @@
 type: procedure
 id: C1022.T0015
 campaign:
-  C1022:
-    en: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
-    uk: 'Мухаджирство: виселення чеченців до Османської імперії, заборона повернення та заміщення населення (1858-1872)'
-    ru: 'Мухаджирство: выселение чеченцев в Османскую империю, запрет возвращения и замещение населения (1858-1872)'
+  C1022: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0015:
-    en: Bribery of Elites
-    uk: Підкуп еліт
-    ru: Подкуп элит
-people: nokhchi
+  T0015: Bribery of Elites
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Generál Kunduchov, předtím sám náčelník Čečenského okruhu, dostal od místodržitele „velmi delikátní úkol – vést neoficiální jednání s tureckou vládou o uskutečnění masového přesídlení Čečenců“ a písemný pokyn „začít mezi čečenským obyvatelstvem probouzet touhu odejít do Turecka“(Citation: 125).
+    Na agitaci dostal ze státní pokladny 5 tisíc rublů(Citation: 125); historička Z. Ch. Ibragimova píše o 10 tisících „na ‚neveřejnou odměnu‘ tří nebo čtyř osobností, které byly mezi obyvatelstvem nejoblíbenější, tj. na podplacení vlivných osob“(Citation: 251); osobně Kunduchovovi bylo vyplaceno 45 tisíc rublů „údajně za majetek zanechaný v Rusku“ při celkových výdajích státní pokladny přes 130 tisíc(Citation: 125).
+    Sám Kunduchov popsal ve vzpomínkách verbování čečenské špičky v únoru 1865: pozval náiba (úřady dosazeného správce okruhu) Malého Čečenska Sadullu Osmanova (v jiných pramenech - Saadula Osmajev) a stařešinu karabulackého společenství Cugova a dosáhl toho, že „Všichni bez sebemenší námitky souhlasili, že se přesídlí... a přísahali, že se budou na přesídlení připravovat“(Citation: 95).
+    Osmanov nebyl dosazencem zvenčí: v souhrnném seznamu náibů imámátu je uveden jako „Saadulla Osmanov z Nichaloje (náib Malého Čečenska)“(Citation: 125) - člověk, který bojoval po boku Šamila, pohnal za imperiální plat a půdu svůj národ do Turecka.
+    Cena koupě je vidět právě na něm: náibství spravoval osm let, za službu dostal 550 děsjatin půdy, přísahal na Korán, že bude přesídlení napomáhat „až do konce“, a zavázal se vést druhou vlnu odcházejících - jít před prvními bylo podmínkou vyplacení odměny(Citation: 251).
+    Pracoval tak, že i náčelník Těrské oblasti generál Loris-Melikov přiznával: náib „to přehání“, když šíří zkreslené zvěsti, a chtěl se příliš horlivého agitátora co nejdřív zbavit(Citation: 251).
   en: |-
     General Kundukhov, until then himself head of the Chechen okrug, received from the Viceroy "a most delicate assignment – to conduct unofficial negotiations with the Turkish government on carrying out a mass resettlement of the Chechens" and a written instruction "to proceed to arouse among the Chechen population a striving to leave for Turkey"(Citation: 125).
     For the agitation he received 5 thousand rubles from the treasury(Citation: 125); the historian Z. Kh.
@@ -34,6 +29,13 @@ description:
     Osmanov was no outside appointee: in the consolidated list of the Imamate's naibs he stands as "Saadulla Osmanov of Nikhaloy (naib of Lesser Chechnya)"(Citation: 125) - a man who had fought alongside Shamil, and who for an imperial salary and land drove his own people to Turkey.
     The price of the purchase is visible on him too: he governed his naibstvo for eight years, received 550 desiatinas of land for his service, swore on the Quran to assist the resettlement "to the end" and undertook to lead the second wave of those departing - going ahead of the first was a condition of payment of the reward(Citation: 251).
     He worked in such a way that even the head of the Terek oblast, General Loris-Melikov, admitted the naib was "overdoing it," spreading distorted rumours, and wanted to rid himself as soon as possible of the too-hotheaded agitator(Citation: 251).
+  pl: |-
+    Generał Kunduchow, wcześniej sam naczelnik okręgu czeczeńskiego, dostał od namiestnika „bardzo delikatne zadanie – przeprowadzić nieoficjalne rozmowy z rządem tureckim o masowym przesiedleniu Czeczenów” oraz pisemne polecenie, by „przystąpić do wzbudzania wśród ludności czeczeńskiej dążenia do odejścia do Turcji”(Citation: 125).
+    Na agitację dostał ze skarbu 5 tysięcy rubli(Citation: 125); historyczka Z. Ch. Ibragimowa pisze o 10 tysiącach „na «niejawne wynagrodzenie» trzech lub czterech osób najpopularniejszych wśród ludności, tj. na przekupienie wpływowych osób”(Citation: 251); samemu Kunduchowowi wypłacono 45 tysięcy rubli „rzekomo za majątek pozostawiony w Rosji”, przy łącznych wydatkach skarbu ponad 130 tysięcy(Citation: 125).
+    Sam Kunduchow opisał we wspomnieniach werbowanie czeczeńskiej elity w lutym 1865 roku: zaprosił naiba (postawionego przez władze zarządcę okręgu) Małej Czeczenii Sadułłę Osmanowa (w innych źródłach - Saaduła Osmajew) i starszego społeczności karabułackiej Cugowa i doprowadził do tego, że „Oni wszyscy bez najmniejszego sprzeciwu zgodzili się przesiedlić... i przysięgli szykować się do przesiedlenia”(Citation: 95).
+    Osmanow nie był nominatem z zewnątrz: w zbiorczym spisie naibów imamatu figuruje jako „Saadułła Osmanow z Nichałoja (naib Małej Czeczenii)”(Citation: 125) - człowiek, który walczył razem z Szamilem, za imperialną pensję i ziemię pognał swój naród do Turcji.
+    Cenę zakupu widać na nim samym: naibstwem zarządzał osiem lat, za służbę dostał 550 dziesięcin ziemi, przysiągł na Koran, że będzie wspierał przesiedlenie „do końca”, i zobowiązał się prowadzić drugą falę odchodzących - iść przed pierwszymi było warunkiem wypłaty wynagrodzenia(Citation: 251).
+    Pracował tak, że nawet naczelnik obwodu terskiego generał Loris-Mielikow przyznawał: naib „przeciąga strunę”, rozpuszczając fałszywe pogłoski, i chciał jak najszybciej pozbyć się zbyt zapalczywego agitatora(Citation: 251).
   uk: |-
     Генерал Кундухов, до того сам начальник Чеченського округу, отримав від намісника «вельми делікатне завдання – провести неофіційні переговори з турецьким урядом про здійснення масового переселення чеченців» і письмовий припис «розпочати збудження серед чеченського населення прагнення до відходу в Туреччину»(Citation: 125).
     На агітацію він отримав зі скарбниці 5 тисяч рублів(Citation: 125); історик З. Х. Ібрагімова пише про 10 тисяч «для «негласної винагороди» трьох чи чотирьох осіб, найпопулярніших серед населення, тобто для підкупу впливових осіб»(Citation: 251); особисто Кундухову виплачено 45 тисяч рублів «нібито за залишене в Росії майно» за загальних витрат скарбниці понад 130 тисяч(Citation: 125).

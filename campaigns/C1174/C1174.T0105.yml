@@ -1,35 +1,31 @@
 type: procedure
 id: C1174.T0105
 campaign:
-  C1174:
-    en: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
-    uk: 'Денікінський терор у Чечні: зруйновані аули і 15 тисяч загиблих (1919)'
-    ru: 'Деникинский террор в Чечне: разрушенные аулы и 15 тысяч погибших (1919)'
+  C1174: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Dobrovolnická armáda při březnové ofenzivě podél železnice zničila vesnice do základů: „několik dní probíhaly urputné boje, při nichž byly úplně zničeny vesnice Berdykel a Ustar-Gordoj a zabrána řada dalších vesnic“(Citation: 125).
+    Počty za celý rok uvádí sovětské šetření, které cituje historička J. F. Župikova: 21 zničených aulů (v jiné publikaci téhož pramene - 27) při 15 tisících mrtvých(Citation: 256).
+    Čečenský historik A. G. Avtorchanov, který o těchto událostech psal v emigraci, uvádí motiv i jmenný seznam: přání horalů „uspořádat si svůj státní život podle vlastního uvážení“ si Děnikin vyložil jako „národní bolševismus“, „odtud politika vypalování aulů a vyhlazování nepokorných horalů“, a „aby zlomil odpor Čečenců a Ingušů, spálil Děnikin na popel desítky největších center Čečensko-Ingušska - Ekaževo, Dolakovo, Alchan-Jurt, Čečen-aul, Ustar-Gardoj, Gudermes, Gerzel-aul, Staryj-Jurt a další“ (Ekaževo a Dolakovo - ingušské vesnice)(Citation: 369).
   en: |-
     In its March offensive along the railway the Volunteer Army destroyed villages to the ground: "for several days stubborn battles went on, in the course of which the villages of Berdykel and Ustar-Gordoy ended up completely destroyed, and a number of other villages were captured"(Citation: 125).
     The year's count is kept by the Soviet survey cited by historian E. F. Zhupikova: 21 destroyed auls (27 in another publication of the same source) with 15 thousand dead(Citation: 256).
     The Chechen historian A. G. Avtorkhanov, who wrote of these events in emigration, gives both the motive and a list by name: the highlanders' desire "to arrange their state life at their own discretion" Denikin construed as "national Bolshevism", "hence the policy of burning auls and the extermination of the unsubmissive highlanders", and "to break the resistance of the Chechens and the Ingush, Denikin burned to the ground dozens of the largest centers of Chechnya-Ingushetia - Ekazhevo, Dolakovo, Alkhan-Yurt, Chechen-Aul, Ustar-Gardoy, Gudermes, Gerzel-Aul, Stary-Yurt and others" (Ekazhevo and Dolakovo are Ingush villages)(Citation: 369).
+  pl: |-
+    Armia Ochotnicza w marcowym natarciu wzdłuż linii kolejowej doszczętnie zburzyła wsie: „przez kilka dni trwały zacięte walki, w których całkowicie zburzono wsie Berdykel i Ustar-Gordoj, zagarnięto szereg innych wsi”(Citation: 125).
+    Bilans roku podaje sowieckie badanie, które przytacza historyczka J. F. Żupikowa: 21 zburzonych aułów (w innej publikacji tego samego źródła - 27) i 15 tysięcy zabitych(Citation: 256).
+    Czeczeński historyk A. G. Awtorchanow, który pisał o tych wydarzeniach na emigracji, podaje i motyw, i listę nazw: pragnienie górali, by „urządzać swoje życie państwowe według własnego uznania”, Denikin zinterpretował jako „narodowy bolszewizm”, „stąd polityka palenia aułów i eksterminacja niepokornych górali”, i „żeby złamać opór Czeczenów i Inguszy, Denikin doszczętnie spalił dziesiątki największych ośrodków Czeczeno-Inguszetii - Ekażewo, Dołakowo, Ałchan-Jurt, Czeczen-auł, Ustar-Gardoj, Gudermes, Gerzel-auł, Staryj-Jurt i in.” (Ekażewo i Dołakowo - wsie inguskie)(Citation: 369).
   uk: |-
     Добровольча армія в березневому наступі вздовж залізниці зруйнувала села вщент: «протягом кількох днів йшли запеклі бої, в ході яких виявилися повністю зруйнованими селища Бердикель і Устар-Гордой, захоплено низку інших селищ»(Citation: 125).
     Рахунок за рік веде радянське обстеження, яке наводить історик Є. Ф. Жупікова: 21 зруйнований аул (в іншій публікації того ж джерела - 27) при 15 тисячах загиблих(Citation: 256).

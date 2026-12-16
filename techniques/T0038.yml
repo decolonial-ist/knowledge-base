@@ -4,24 +4,23 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-name:
-  en: Economic Control
-  uk: Економічний контроль
-  ru: Экономический контроль
+  TA0005: Persistence
+  TA0006: Extraction of Benefits
+name: Economic Control
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou na zabraných územích zavádět úplný monopol na finanční toky, daně a obchodní operace.
+    Převedení ekonomiky regionu pod ruční řízení kolonizátora mu umožňuje přesměrovat všechny vybrané prostředky do vlastní pokladny, zbavit původní národ ekonomické samostatnosti a pevně připoutat jeho živobytí k metropoli.
+    Nejvýrazněji se tento jev projevil v SSSR, kde byly všechny stránky ekonomiky podřízeny státu a veškerou legální hospodářskou činnost až do posledních několika let sovětské moci plánoval a reguloval z Moskvy Gosplan SSSR.
   en: |-
     Aggressors may establish a complete monopoly over financial flows, taxes, and trade operations in the seized territories.
     Placing the region's economy under the colonizer's manual control allows it to redirect all collected funds into its own treasury, deprive the Indigenous people of economic independence, and rigidly tie their livelihood to the metropole.
     This phenomenon manifested most vividly in the USSR, where all aspects of the economy were subordinated to the state, and all legal economic activity, up until the last few years of Soviet rule, was planned and regulated by the USSR's Gosplan from Moscow.
+  pl: |-
+    Agresorzy mogą ustanawiać pełny monopol na przepływy finansowe, podatki i operacje handlowe na zagarniętych terytoriach.
+    Poddanie gospodarki regionu ręcznemu sterowaniu kolonizatora pozwala mu przekierować wszystkie zbierane środki do własnego skarbu, pozbawić rdzenny naród samodzielności gospodarczej i ściśle uzależnić jego utrzymanie od metropolii.
+    Najjaskrawiej zjawisko to przejawiło się w ZSRR, gdzie wszystkie aspekty gospodarki podporządkowano państwu, a całą legalną działalność gospodarczą aż do kilku ostatnich lat władzy sowieckiej planował i regulował z Moskwy Gospłan ZSRR.
   uk: |-
     Агресори можуть встановлювати повну монополію над фінансовими потоками, податками й торговельними операціями на захоплених територіях.
     Переведення економіки регіону під ручне управління колонізатора дає йому змогу перенаправити всі зібрані кошти до своєї скарбниці, позбавити корінний народ економічної самостійності та жорстко прив'язати його життєзабезпечення до метрополії.

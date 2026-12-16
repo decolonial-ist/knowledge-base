@@ -1,39 +1,35 @@
 type: procedure
 id: C0080.T0114.003
 campaign:
-  C0080:
-    en: NKVD National Operations and Institutional Russification (1937–1939)
-    uk: Національні операції НКВС та інституційна русифікація (1937–1939)
-    ru: Национальные операции НКВД и институциональная русификация (1937–1939)
+  C0080: NKVD National Operations and Institutional Russification (1937–1939)
 created: 2026-04-27
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0114.003:
-    en: Conversion of Schools to the Metropole's Language
-    uk: Переведення шкіл на мову метрополії
-    ru: Перевод школ на язык метрополии
-people: ukrainians
+  T0114.003: Conversion of Schools to the Metropole's Language
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors:
-- en: Palii Svitodar
-  uk: Палій Світодар
-  ru: Палий Светодар
+- Palii Svitodar
 description:
+  cs: |-
+    24. ledna 1938 organizační byro ÚV VKS(b) usnesením „O likvidaci národnostních škol a národnostních oddělení ve školách“ zavřelo neruské školy v celém Svazu a téhož dne zlikvidovalo národnostní okresy a vesnické sověty(Citation: 421)(Citation: 422); 13. března usnesení ÚV VKS(b) a Rady lidových komisařů SSSR č. 324 „O povinné výuce ruského jazyka ve školách národních republik a oblastí“ udělalo z jazyka metropole povinný předmět ve všech školách republik(Citation: 423).
+    Kyjev to vykonal 10. dubna 1938: politbyro ÚV KS(b)U, „vycházejíc z rozhodnutí ÚV VKS(b)“, prohlásilo „další existenci zvláštních národnostních škol za neúčelnou a škodlivou“ a rozhodlo reorganizovat německé, polské, české, švédské a další školy a střední odborné školy „na sovětské školy běžného typu“, zlikvidovat národnostní oddělení a třídy při běžných školách, středních odborných školách a vysokých školách, a tam, kde není kam žáky převést, převést na osnovy běžných škol samotné ústavy - „s výukou v ukrajinském nebo ruském jazyce“; Oděský německý pedagogický institut byl přeměněn na institut cizích jazyků, veškerou práci bylo nařízeno dokončit do 1. srpna 1938(Citation: 420).
+    Zdůvodnění zapsalo politbyro přímo do usnesení: „nepřátelé lidu - trockisté, bucharinovci a buržoazní nacionalisté, kteří řádili v lidovém komisariátu školství Ukrajinské SSR, prosazovali zvláštní národnostní německé, polské, české, švédské, řecké a další školy a dělali z nich ohniska buržoazně nacionalistického, protisovětského vlivu na děti“(Citation: 420).
+    Tomuto rozhodnutí dala podobu státního aktu Rada lidových komisařů Ukrajinské SSR usnesením z 29. června 1938 o reorganizaci zvláštních národnostních škol, středních odborných škol a Oděského německého pedagogického institutu: už do 1. srpna 1938 mělo být 766 národnostních základních, neúplných středních a středních škol reorganizováno na běžné školy s ruským (převážně) a ukrajinským vyučovacím jazykem, dalších 122 se slučovalo s ruskými a ukrajinskými podle územního principu - výpočet historičky Ljudmyly Jakubové(Citation: 16).
   en: |-
     On 24 January 1938 the Orgburo of the Central Committee of the VKP(b), by its resolution "On the Liquidation of National Schools and National Sections in Schools," closed non-Russian schools throughout the Union, liquidating the national districts and village soviets on the same day(Citation: 421)(Citation: 422); on 13 March the resolution of the Central Committee of the VKP(b) and the USSR Council of People's Commissars No. 324 "On the Compulsory Study of the Russian Language in the Schools of the National Republics and Regions" made the metropole's language a compulsory subject in all schools of the republics(Citation: 423).
     Kyiv executed the decision on 10 April 1938: the Politburo of the Central Committee of the KP(b)U, "proceeding from the decision of the Central Committee of the VKP(b)," declared "the further existence of special national schools inexpedient and harmful" and resolved to reorganize the German, Polish, Czech, Swedish and other schools and technical colleges "into Soviet schools of the ordinary type," to liquidate national sections and classes at ordinary schools, colleges and universities, and, where there was nowhere to transfer the pupils, to transfer the institutions themselves to ordinary school curricula - "with instruction in Ukrainian or Russian"; the Odesa German Pedagogical Institute was turned into an institute of foreign languages, and all the work was ordered finished by 1 August 1938(Citation: 420).
     The Politburo wrote its justification into the resolution itself: "enemies of the people - Trotskyites, Bukharinites and bourgeois nationalists operating in the People's Commissariat of Education of the Ukrainian SSR - implanted special national German, Polish, Czech, Swedish, Greek and other schools, turning them into hotbeds of bourgeois-nationalist, anti-Soviet influence on children"(Citation: 420).
     The decision was given the form of a state act by the Council of People's Commissars of the Ukrainian SSR in its resolution of 29 June 1938 on the reorganization of special national schools, colleges and the Odesa German Pedagogical Institute: by 1 August 1938, 766 national primary, incomplete secondary and secondary schools were subject to reorganization into ordinary schools with (predominantly) Russian and Ukrainian as the language of instruction, and another 122 were merged with Russian and Ukrainian ones on the territorial principle - the count of the historian Liudmyla Yakubova(Citation: 16).
+  pl: |-
+    24 stycznia 1938 roku Biuro Organizacyjne KC WKP(b) uchwałą „O likwidacji szkół narodowościowych i oddziałów narodowościowych w szkołach” zamknęło nierosyjskie szkoły w całym Związku, tego samego dnia likwidując narodowościowe rejony i rady wiejskie(Citation: 421)(Citation: 422); 13 marca uchwała KC WKP(b) i Rady Komisarzy Ludowych ZSRR nr 324 „O obowiązkowej nauce języka rosyjskiego w szkołach republik i obwodów narodowych” uczyniła język metropolii przedmiotem obowiązkowym we wszystkich szkołach republik(Citation: 423).
+    Kijów wykonał to 10 kwietnia 1938 roku: Biuro Polityczne KC KP(b)U, „wychodząc z decyzji KC WKP(b)”, uznało „za niecelowe i szkodliwe dalsze istnienie odrębnych szkół narodowościowych” i postanowiło zreorganizować niemieckie, polskie, czeskie, szwedzkie i inne szkoły oraz technika „w sowieckie szkoły zwykłego typu”, zlikwidować narodowościowe oddziały i klasy przy zwykłych szkołach, technikach i uczelniach, a tam, gdzie uczniów nie ma dokąd przenieść, przestawić na programy zwykłych szkół same placówki - „z nauczaniem w języku ukraińskim lub rosyjskim”; Odeski Niemiecki Instytut Pedagogiczny przekształcono w instytut języków obcych, całą pracę nakazano zakończyć do 1 sierpnia 1938 roku(Citation: 420).
+    Uzasadnienie Biuro Polityczne zapisało w samej uchwale: „wrogowie ludu - trockiści, bucharinowcy i burżuazyjni nacjonaliści, grasujący w Ludowym Komisariacie Oświaty USRR, narzucali odrębne narodowościowe szkoły niemieckie, polskie, czeskie, szwedzkie, greckie i inne, zamieniając je w ogniska burżuazyjno-nacjonalistycznego, antysowieckiego wpływu na dzieci”(Citation: 420).
+    Formę aktu państwowego nadała decyzji Rada Komisarzy Ludowych USRR uchwałą z 29 czerwca 1938 roku o reorganizacji odrębnych szkół narodowościowych, techników i Odeskiego Niemieckiego Instytutu Pedagogicznego: już do 1 sierpnia 1938 roku reorganizacji w zwykłe szkoły z rosyjskim (przeważnie) i ukraińskim językiem nauczania podlegało 766 narodowościowych szkół początkowych, niepełnych średnich i średnich, kolejne 122 łączono z rosyjskimi i ukraińskimi według zasady terytorialnej - to wyliczenie historyczki Ludmyły Jakubowej(Citation: 16).
   uk: |-
     24 січня 1938 року Оргбюро ЦК ВКП(б) постановою «Про ліквідацію національних шкіл і національних відділень у школах» закрило неросійські школи по всьому Союзу, тим самим числом ліквідувавши національні райони та сільради(Citation: 421)(Citation: 422); 13 березня постанова ЦК ВКП(б) і РНК СРСР № 324 «Про обов'язкове вивчення російської мови в школах національних республік і областей» зробила мову метрополії обов'язковим предметом у всіх школах республік(Citation: 423).
     Київ виконав 10 квітня 1938 року: Політбюро ЦК КП(б)У, «виходячи з рішення ЦК ВКП(б)», визнало «недоцільним і шкідливим дальніше існування особих національних шкіл» і постановило реорганізувати німецькі, польські, чеські, шведські та інші школи й технікуми «в радянські школи звичайного типу», ліквідувати національні відділи та класи при звичайних школах, технікумах і вишах, а там, де учнів нікуди перевести, перевести на програми звичайних шкіл самі заклади - з викладанням українською або російською мовою; Одеський німецький педагогічний інститут перетворено на інститут іноземних мов, усю роботу наказано закінчити до 1 серпня 1938 року(Citation: 420).

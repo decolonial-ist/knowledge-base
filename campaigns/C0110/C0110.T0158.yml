@@ -1,31 +1,28 @@
 type: procedure
 id: C0110.T0158
 campaign:
-  C0110:
-    en: The Alexander II Monument in Kyiv (1911)
-    uk: Пам'ятник Олександрові II у Києві (1911)
-    ru: Памятник Александру II в Киеве (1911)
+  C0110: The Alexander II Monument in Kyiv (1911)
 created: 2026-08-06
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0158:
-    en: Territorial Marking with Imperial Symbols
-    uk: Маркування території імперськими символами
-    ru: Маркировка территории имперскими символами
-people: ukrainians
+  T0158: Territorial Marking with Imperial Symbols
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Ruské impérium postavilo v Kyjevě největší pomník Alexandru II. v celém impériu.
+    Vděčnost na podstavci nevyjadřovala Ukrajina ani Kyjev, ale „Jihozápadní kraj“ - tak impérium oficiálně nazývalo ukrajinské země na západ od Dněpru(Citation: 408).
+    Pomník od italského sochaře Ximenese odhalili 30. srpna 1911 na Carském náměstí, mezi vchodem do Kupecké zahrady a budovou Kupeckého shromáždění; odhalení načasovali na padesáté výročí zrušení nevolnictví a uspořádali je za přítomnosti císaře Mikuláše II., bulharského cara Ferdinanda a premiéra Stolypina, kterého o dva dny později, večer 1. září, smrtelně zranili v kyjevském divadle(Citation: 411).
+    Peníze na pomník vybírali celoruskou sbírkou, 200 tisíc rublů(Citation: 407).
+    Ústřední podstavec nesl znak impéria, dvouhlavého orla, a nápis „Caru Osvoboditeli vděčný Jihozápadní kraj. Rok 1911“, na dolním podstavci byl basreliéf s rolníky, kteří děkují za zrušení nevolnictví(Citation: 407).
+    Kraj tvořily Kyjevská, Volyňská a Podolská gubernie(Citation: 408), které po potlačení polského povstání z let 1830-1831 sloučili do Kyjevského generálního gubernátorství (1832-1914), a jeho úkol podle Encyklopedie dějin Ukrajiny spočíval „v likvidaci politických, socioetnických a kulturních odlišností kraje a v posílení rusifikace jeho elity - šlechty“(Citation: 194).
+    Pomník se zařadil do řady: kyjevský Mikuláš I. (1896), Alexandr III. (1909), Alexandr II. (1911), Stolypin (1912) - historik Ihor Hyryč to nazývá předrevolučním pomníkovým boomem a dodává, že stavbou pomníku kněžně Olze a dalšími plánovanými monumenty se zabývala kyjevská pobočka Imperátorské ruské vojensko-historické společnosti, kterou z devíti desetin tvořili důstojníci Kyjevského vojenského okruhu, a její tajemník plukovník Stěleckij v memorandu generálnímu gubernátorovi ze 7. dubna 1910 rozepisoval pořadí budoucích soch - od Olgy a Olega po letopisce Nestora(Citation: 409).
+    Výsledek týchž let shrnuje Hyryč takto: Ukrajinci za tu dobu ohlásili jediný pomník, Ševčenkovi, a postavit jim ho nedovolili, zatímco jejich odpůrci stihli postavit „přinejmenším půl desítky monumentů, které stvrzovaly ruskost a popíraly ukrajinskou národní ideu“(Citation: 409).
   en: |-
     The Russian Empire put up in Kyiv the largest monument to Alexander II in the entire empire.
     The gratitude on the pedestal was voiced not by Ukraine and not by Kyiv but by the "Southwestern Krai" - the empire's official name for the Ukrainian lands west of the Dnipro(Citation: 408).
@@ -35,6 +32,15 @@ description:
     The krai comprised the Kyiv, Volyn and Podillia governorates(Citation: 408), which after the suppression of the Polish uprising of 1830-1831 were merged into the Kyiv governorate-general (1832-1914), whose task, according to the Encyclopedia of the History of Ukraine, "consisted in the liquidation of the political, socio-ethnic and cultural distinctions of the krai and the intensification of the russification of its elite - the szlachta"(Citation: 194).
     The monument joined a row: the Kyiv Nicholas I (1896), Alexander III (1909), Alexander II (1911), Stolypin (1912) - the historian Ihor Hyrych calls this the pre-revolutionary monument boom and adds that the construction of the monument to princess Olha and the planned subsequent monuments were handled by the Kyiv section of the Imperial Russian Military-Historical Society, nine-tenths of which consisted of officers of the Kyiv military district, and its secretary, colonel Steletsky, in a memorandum to the governor-general of 7 April 1910, laid out the queue of future sculptures - from Olha and Oleh to Nestor the chronicler(Citation: 409).
     Hyrych sums up the outcome of those same years thus: in that time the Ukrainians put forward one monument, to Shevchenko, and were not allowed to build it, while their opponents managed to put up "at least half a dozen monuments asserting Russianness and negating the Ukrainian national idea"(Citation: 409).
+  pl: |-
+    Imperium Rosyjskie postawiło w Kijowie największy w całym imperium pomnik Aleksandra II.
+    Wdzięczność na piedestale wyrażała nie Ukraina i nie Kijów, lecz „Kraj Południowo-Zachodni” - tak imperium oficjalnie nazywało ukraińskie ziemie na zachód od Dniepru(Citation: 408).
+    Pomnik dłuta włoskiego rzeźbiarza Ximenesa odsłonięto 30 sierpnia 1911 roku na placu Carskim, między wejściem do Ogrodu Kupieckiego a gmachem Zgromadzenia Kupieckiego; odsłonięcie zgrano z pięćdziesiątą rocznicą zniesienia poddaństwa chłopów i przeprowadzono w obecności cesarza Mikołaja II, bułgarskiego cara Ferdynanda i premiera Stołypina, którego dwa dni później, wieczorem 1 września, śmiertelnie raniono w kijowskim teatrze(Citation: 411).
+    Pieniądze na pomnik zbierano w ogólnorosyjskiej zbiórce, 200 tysięcy rubli(Citation: 407).
+    Na środkowym piedestale widniał herb imperium, dwugłowy orzeł, i napis „Carowi-Wyzwolicielowi wdzięczny Kraj Południowo-Zachodni. 1911 rok”, na dolnym piedestale umieszczono płaskorzeźbę z chłopami, którzy dziękują za zniesienie poddaństwa(Citation: 407).
+    Kraj tworzyły gubernie kijowska, wołyńska i podolska(Citation: 408), które po stłumieniu polskiego powstania z lat 1830-1831 połączono w generał-gubernatorstwo kijowskie (1832-1914), a jego zadanie, według Encyklopedii historii Ukrainy, polegało „na likwidacji politycznych, socjoetnicznych i kulturowych odrębności kraju i nasileniu rusyfikacji jego elity - szlachty”(Citation: 194).
+    Pomnik stanął w szeregu: kijowski Mikołaj I (1896), Aleksander III (1909), Aleksander II (1911), Stołypin (1912) - historyk Ihor Hyrycz nazywa to przedrewolucyjnym boomem pomnikowym i dodaje, że budową pomnika księżnej Olgi i planowanymi kolejnymi monumentami zajmował się kijowski oddział Cesarskiego Rosyjskiego Towarzystwa Wojskowo-Historycznego, w dziewięciu dziesiątych złożony z oficerów Kijowskiego Okręgu Wojskowego, a jego sekretarz pułkownik Stielecki w notatce dla generał-gubernatora z 7 kwietnia 1910 roku rozpisywał kolejkę przyszłych rzeźb - od Olgi i Olega po Nestora kronikarza(Citation: 409).
+    Bilans tych samych lat Hyrycz podsumowuje tak: Ukraińcy zgłosili w tym czasie jeden pomnik, Szewczenki, i nie pozwolono im go postawić, a ich przeciwnicy zdążyli postawić „co najmniej pół dziesiątki monumentów, które utwierdzały rosyjskość i zaprzeczały ukraińskiej idei narodowej”(Citation: 409).
   uk: |-
     Російська імперія поставила в Києві найбільший в усій імперії пам'ятник Олександрові II.
     Вдячність на п'єдесталі висловлювала не Україна і не Київ, а «Південно-Західний край» - так імперія офіційно називала українські землі на захід від Дніпра(Citation: 408).

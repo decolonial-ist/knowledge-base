@@ -1,40 +1,38 @@
 type: procedure
 id: C0074.T0162.002
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0162.002:
-    en: Killing of Those Who Surrender
-    uk: Вбивство тих, хто здається
-    ru: Убийство сдающихся
-people: ukrainians
+  T0162.002: Killing of Those Who Surrender
+people: Ukrainians
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors:
-- en: Palii Svitodar
-  uk: Палій Світодар
-  ru: Палий Светодар
+- Palii Svitodar
 description:
+  cs: |-
+    Donští kozáci bílé armády generála Děnikina zabíjeli zajaté ukrajinské haličské střelce - velení Haličské armády vzneslo u velení bílých formální protest a vojenský soud samotné Haličské armády potvrdil, že vraždy zajatců byly skutečností.
+    25. října 1919 Vrchní velitelství - štáb Haličské armády (UHA) - vyslalo, jak je zapsáno v jeho válečném deníku, k velení bílých misi - otaman Lysňak, setníci Levyckyj a Kurycja, - „kteří měli vznést formální protest proti vraždám našich zajatců donskými kozáky“(Citation: 495).
+    V písemném pověření delegace je úkol zapsán takto: „za prvé, protestovat proti vraždění našich zajatců Děnikinovými vojsky, jak k tomu došlo v Hajsynu, za druhé, projednat věc výměny zajatců“.
+    Otaman Lysňak u soudu vypověděl: „Ve Vinnycji jsem dostal pověření jet do štábu Dobrovolnické armády [Děnikinovy, ‚bílých‘], předat zmíněný protest a jednat o výměně zajatců“; delegaci přijal generál Slaščov, který slíbil „zavolat Děnikinovi“(Citation: 495).
+    V listopadu 1919 se u vojenského soudu s velitelem UHA generálem Tarnavským setník Kurďak zeptal: „byly vraždy páchané donskými kozáky skutečností, nebo výmyslem“; Tarnavskyj odpověděl: „Je to skutečnost. Svědkem je otaman Bukšovanyj, ostatně i 5. brigáda“(Citation: 495).
   en: |-
     Don Cossacks of the White army of General Denikin killed Ukrainian Galician riflemen taken prisoner - the command of the Galician Army lodged a formal protest with the Whites' command, and the Galician Army's own military court confirmed that the killings of prisoners were fact.
     On 25 October 1919 the Supreme Command - the staff of the Galician Army (UHA) - sent, as recorded in its war diary, a mission to the Whites' command - otaman Lysniak, sotnyks Levytsky and Kurytsia - "who were to lodge a formal protest against the killings of our prisoners by the Don Cossacks"(Citation: 495).
     In the delegation's written commission the task was recorded thus: "first, to protest against the killing of our prisoners by Denikin's troops, as took place in Haisyn, and second, to discuss the matter of an exchange of prisoners."
     Otaman Lysniak testified in court: "In Vinnytsia I received the commission to go to the Staff of the Volunteer Army [Denikin's, the 'Whites'], hand over the said protest and negotiate an exchange of prisoners"; the delegation was received by general Slashchov, who promised "to telephone Denikin"(Citation: 495).
     In November 1919, at the military trial of UHA commander general Tarnavsky, sotnyk Kurdiak asked "whether the killings by the Don Cossacks were fact or fiction"; Tarnavsky replied: "It is fact. Witness - otaman Bukshovany, and indeed the 5th Brigade"(Citation: 495).
+  pl: |-
+    Kozacy dońscy białej armii generała Denikina zabijali ukraińskich strzelców halickich wziętych do niewoli - dowództwo Armii Halickiej składało dowództwu białych formalny protest, a sąd wojskowy samej Armii Halickiej potwierdził, że zabójstwa jeńców były faktem.
+    25 października 1919 roku Naczelna Komenda - sztab Armii Halickiej (UHA) - wysłała, jak zapisano w jej dzienniku działań bojowych, do dowództwa białych misję - otaman Łysniak, sotnicy Łewycki i Kurycia - „którzy mieli złożyć formalny protest przeciw zabójstwom naszych jeńców przez kozaków dońskich”(Citation: 495).
+    W pisemnym poleceniu dla delegacji zadanie zapisano tak: „po pierwsze, zaprotestować przeciw zabijaniu naszych jeńców przez wojska Denikina, jak to miało miejsce w Hajsynie, po drugie, omówić sprawę wymiany jeńców”.
+    Otaman Łysniak zeznał przed sądem: „W Winnicy otrzymałem polecenie jechać do Sztabu Armii Ochotniczej [Denikina, «białych»], przekazać wspomniany protest i prowadzić rokowania o wymianie jeńców”; delegację przyjął generał Słaszczow, który obiecał „zadzwonić do Denikina”(Citation: 495).
+    W listopadzie 1919 roku podczas sądu wojskowego nad dowódcą UHA generałem Tarnawskim sotnik Kurdiak zapytał: „czy zabójstwa ze strony kozaków dońskich były faktem, czy zmyśleniem”; Tarnawski odpowiedział: „To fakt. Świadkiem otaman Bukszowany, zresztą i 5 Brygada”(Citation: 495).
   uk: |-
     Донські козаки білої армії генерала Денікіна вбивали українських галицьких стрільців, узятих у полон, - командування Галицької армії заявляло командуванню білих формальний протест, а військовий суд самої Галицької армії підтвердив, що вбивства полонених були фактом.
     25 жовтня 1919 року Начальна команда - штаб Галицької армії (УГА) - вислала, як записано в її деннику, до командування білих місію - отаман Лисняк, сотники Левицький і Куриця, - «які мали заложити формальний протест проти убійств наших полонених донськими козаками»(Citation: 495).

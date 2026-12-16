@@ -1,31 +1,32 @@
 type: procedure
 id: C1183.T0031
 campaign:
-  C1183:
-    en: 'Non-Recognition and the Attempted Military Invasion: Moscow''s Response to the Independence of the Chechen Republic (September-November 1991)'
-    uk: 'Невизнання і спроба воєнного вторгнення: відповідь Москви на незалежність Чеченської Республіки (вересень-листопад 1991)'
-    ru: 'Непризнание и попытка военного вторжения: ответ Москвы на независимость Чеченской Республики (сентябрь-ноябрь 1991)'
+  C1183: 'Non-Recognition and the Attempted Military Invasion: Moscow''s Response to the Independence of the Chechen Republic (September-November 1991)'
 created: 2026-09-07
 modified: 2026-09-07
 version: '1.0'
 technique:
-  T0031:
-    en: Restriction of Sovereignty
-    uk: Обмеження суверенітету
-    ru: Ограничение суверенитета
-people: nokhchi
+  T0031: Restriction of Sovereignty
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    10. září 1991 prezident RSFSR Jelcin poslal do Čečensko-Ingušska delegaci v čele se státním tajemníkem Burbulisem a uložil jí „vysvětlit politiku Ruské federace a Prezidenta RSFSR v dané etapě“(Citation: 704); delegace se vrátila s prázdnou(Citation: 707).
+    8. října se moskevské vedení s podpisem Chasbulatova usneslo „až do zvolení nového složení Nejvyššího sovětu Čečensko-ingušské republiky považovat za jediný zákonný orgán státní moci na území Čečensko-ingušské republiky Prozatímní nejvyšší radu republiky“ a nařídilo „nezákonným ozbrojeným formacím [tak kolonizátor nazval bojovníky za nezávislost na Rusku] odevzdat do 24 hodin 10. října 1991 zbraně orgánům vnitra“(Citation: 624).
+    Čečenci zbraně neodevzdali: 9. října vedení Celonárodního kongresu čečenského národa odpovědělo, že usnesení bylo přijato „s jediným cílem zachovat koloniální nadvládu nad čečenským národem, nad národy Kavkazu a jejich přírodním bohatstvím“, vyhlásilo mobilizaci mužů od 15 do 55 let a uvedlo národní gardu do bojové pohotovosti(Citation: 706).
+    10. října Moskva uložila viceprezidentovi Ruckému a vládě RSFSR „zajistit nezbytné podmínky pro obnovení zákonnosti a právního pořádku v Čečensko-ingušské republice“(Citation: 705).
+    15. října předseda KGB RSFSR (předchůdce dnešní FSB) Ivaněnko pozastavil činnost KGB Čečensko-Ingušska „do 27. října 1991“ a svým rozkazem mu jmenoval úřadujícího předsedu(Citation: 707).
+    19. října se Jelcin obrátil na vedení kongresu s ultimátem: „požaduji od vůdců Výkonného výboru Celonárodního kongresu čečenského národa a skupin, které je podporují, ukončení protiprávního jednání a bezvýhradné podřízení se zákonu… budou přijata všechna opatření stanovená zákony RSFSR“(Citation: 626).
+    24. října se Moskva usnesla, že volby vyhlášené na 27. října „nemají právní základ a jejich výsledky nemohou být uznány za zákonné“, a přípravou jiných voleb pověřila Prozatímní nejvyšší radu a poslance RSFSR za republiku(Citation: 625).
+    Čečenci hlasovali i tak: 27. října podle údajů volební komise Čečenské republiky přišlo 72 % voličů, pro Džochara Dudajeva - 90,1 %(Citation: 707).
+    1. listopadu Džochar Dudajev podepsal dekret: „Na základě Deklarace o státní suverenitě republiky a vůle občanů Čečenské republiky vyjádřené přímými a všeobecnými volbami vyhlásit státní suverenitu Čečenské republiky od 1. listopadu 1991“(Citation: 630).
+    2. listopadu Moskva odpověděla usnesením: „Uznat volby do nejvyššího orgánu státní moci (Nejvyššího sovětu) a volby Prezidenta republiky, které se konaly v Čečensko-ingušské republice 27. října 1991, za nezákonné a akty jimi přijaté za nevykonatelné“(Citation: 622).
+    7. listopadu Jelcin v dekretu č. 178 označil za důvod výjimečného stavu vyhrocení situace, „vyvolané nezákonným jednáním výkonného výboru Celonárodního kongresu čečenského národa a jeho vůdců, kteří se organizováním masových nepokojů a s použitím násilí snaží odstavit od moci zákonně působící státní orgány“, a bodem 6 zakázal jakékoli volby: „volby orgánů státní moci a místní samosprávy se po celou dobu výjimečného stavu nekonají“(Citation: 274).
+    Žádný z těchto zákazů nezabral: volby proběhly, prezident a parlament Čečenska pracovali a 11. listopadu poslanci v Moskvě odmítli schválit i samotný dekret(Citation: 275).
   en: |-
     On 10 September 1991 the RSFSR president Yeltsin sent to Chechen-Ingushetia a delegation headed by state secretary Burbulis and instructed it "to explain the policy of the Russian Federation and of the President of the RSFSR at the present stage"(Citation: 704); the delegation came back with nothing(Citation: 707).
     On 8 October the Moscow leadership, over Khasbulatov's signature, resolved "until the election of a new composition of the Supreme Soviet of the Chechen-Ingush Republic, to regard the Provisional Supreme Council of the Republic as the only lawful body of state power on the territory of the Chechen-Ingush Republic" and ordered "the illegal armed formations [this is what the coloniser called the fighters for independence from Russia] to surrender their weapons to the bodies of internal affairs by 24:00 on 10 October 1991"(Citation: 624).
@@ -39,6 +40,19 @@ description:
     On 2 November Moscow answered with a resolution: "To recognise the elections to the supreme body of state power (the Supreme Soviet) and of the President of the republic held in the Chechen-Ingush Republic on 27 October 1991 as unlawful, and the acts adopted by them as not subject to execution"(Citation: 622).
     On 7 November Yeltsin, in decree No. 178, named as the reason for the state of emergency an aggravation "caused by the unlawful actions of the executive committee of the National Congress of the Chechen People and its leaders, who seek, by organising mass disorders, with the use of violence, to remove the lawfully acting state bodies from power", and in point 6 banned any elections: "elections of bodies of state power and of local self-government shall not be held during the whole period of the state of emergency"(Citation: 274).
     None of these bans worked: the elections took place, the president and the parliament of Chechnya were at work, and on 11 November the deputies in Moscow refused to approve the decree itself(Citation: 275).
+  pl: |-
+    10 września 1991 roku prezydent RFSRR Jelcyn wysłał do Czeczeno-Inguszetii delegację na czele z sekretarzem stanu Burbulisem i polecił jej „wyjaśnić politykę Federacji Rosyjskiej i Prezydenta RFSRR na obecnym etapie”(Citation: 704); delegacja wróciła z niczym(Citation: 707).
+    8 października moskiewskie kierownictwo z podpisem Chasbułatowa postanowiło „do czasu wyboru nowego składu Rady Najwyższej Republiki Czeczeńsko-Inguskiej uważać za jedyny legalny organ władzy państwowej na terytorium Republiki Czeczeńsko-Inguskiej Tymczasową Radę Najwyższą Republiki” i nakazało „nielegalnym formacjom zbrojnym [tak kolonizator nazwał bojowników o niepodległość od Rosji] do godziny 24 dnia 10 października 1991 roku zdać broń organom spraw wewnętrznych”(Citation: 624).
+    Czeczeni broni nie zdali: 9 października kierownictwo Ogólnonarodowego Kongresu Narodu Czeczeńskiego odpowiedziało, że uchwałę przyjęto „wyłącznie w celu zachowania kolonialnego panowania nad narodem czeczeńskim, nad narodami Kaukazu i ich bogactwami naturalnymi”, ogłosiło mobilizację mężczyzn w wieku od 15 do 55 lat i postawiło gwardię narodową w stan gotowości bojowej(Citation: 706).
+    10 października Moskwa poleciła wiceprezydentowi Ruckojowi i rządowi RFSRR „zapewnić niezbędne warunki do przywrócenia praworządności i porządku prawnego w Republice Czeczeńsko-Inguskiej”(Citation: 705).
+    15 października przewodniczący KGB RFSRR (poprzednika dzisiejszej FSB) Iwanienko zawiesił pracę KGB Czeczeno-Inguszetii „do 27 października 1991 roku” i swoim rozkazem wyznaczył mu pełniącego obowiązki przewodniczącego(Citation: 707).
+    19 października Jelcyn zwrócił się do kierownictwa kongresu z ultimatum: „żądam od liderów Komitetu Wykonawczego Ogólnonarodowego Kongresu Narodu Czeczeńskiego i od popierających ich ugrupowań zaprzestania bezprawnych działań i bezwarunkowego podporządkowania się prawu… zostaną podjęte wszystkie środki przewidziane w ustawach RFSRR”(Citation: 626).
+    24 października Moskwa postanowiła, że wybory wyznaczone na 27 października „nie mają podstawy prawnej i ich wyniki nie mogą zostać uznane za legalne”, a przygotowanie innych wyborów powierzyła Tymczasowej Radzie Najwyższej i deputowanym RFSRR z republiki(Citation: 625).
+    Czeczeni i tak zagłosowali: 27 października, według danych komisji wyborczej Republiki Czeczeńskiej, przyszło 72 % wyborców, na Dżochara Dudajewa - 90,1 %(Citation: 707).
+    1 listopada Dżochar Dudajew podpisał dekret: „Kierując się Deklaracją o suwerenności państwowej republiki i wolą obywateli Republiki Czeczeńskiej, wyrażoną w bezpośrednich i powszechnych wyborach, ogłosić suwerenność państwową Republiki Czeczeńskiej od 1 listopada 1991 roku”(Citation: 630).
+    2 listopada Moskwa odpowiedziała uchwałą: „Uznać przeprowadzone w Republice Czeczeńsko-Inguskiej 27 października 1991 roku wybory do najwyższego organu władzy państwowej (Rady Najwyższej) i wybory Prezydenta republiki za nielegalne, a przyjęte przez nich akty za niepodlegające wykonaniu”(Citation: 622).
+    7 listopada Jelcyn w dekrecie nr 178 podał jako przyczynę stanu wyjątkowego zaostrzenie sytuacji, „wywołane nielegalnymi działaniami komitetu wykonawczego Ogólnonarodowego Kongresu Narodu Czeczeńskiego i jego liderów, którzy dążą do tego, by przez organizowanie masowych zamieszek, z użyciem przemocy, odsunąć od władzy legalnie działające organy państwowe”, a punktem 6 zakazał wszelkich wyborów: „wyborów organów władzy państwowej i samorządu lokalnego przez cały okres stanu wyjątkowego się nie przeprowadza”(Citation: 274).
+    Żaden z tych zakazów nie zadziałał: wybory się odbyły, prezydent i parlament Czeczenii pracowali, a 11 listopada deputowani w Moskwie odmówili zatwierdzenia nawet samego dekretu(Citation: 275).
   uk: |-
     10 вересня 1991 року президент РРФСР Єльцин направив до Чечено-Інгушетії делегацію на чолі з державним секретарем Бурбулісом і доручив їй «роз'яснити політику Російської Федерації і Президента РРФСР на даному етапі»(Citation: 704); делегація повернулася ні з чим(Citation: 707).
     8 жовтня московське керівництво за підписом Хасбулатова постановило «надалі до обрання нового складу Верховної Ради Чечено-Інгушської Республіки вважати єдиним законним органом державної влади на території Чечено-Інгушської Республіки Тимчасову Вищу Раду Республіки» і наказало «незаконним збройним формуванням [так колонізатор назвав борців за незалежність від Росії] до 24 години 10 жовтня 1991 року здати зброю органам внутрішніх справ»(Citation: 624).

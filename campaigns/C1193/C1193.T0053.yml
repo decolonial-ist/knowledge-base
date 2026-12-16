@@ -1,31 +1,71 @@
 type: procedure
 id: C1193.T0053
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: nokhchi
+  T0053: Abduction of People
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti unášeli Čečence a před jejich blízkými tajili informace o jejich osudu, místě pobytu nebo stavu.
+
+    Ruští vojáci, příslušníci OMONu (milicejních speciálních jednotek) a vnitřních vojsk ruského ministerstva vnitra (předchůdců dnešní Rosgvardie) zadržovali Čečence na kontrolních stanovištích a odváděli je z domů, někdy v noci(Citation: 922)(Citation: 27)(Citation: 986).
+    Ruští vojáci kontrolovali pasy podle seznamů osob k zatčení, které dostávali z ruského ministerstva vnitra, zadržovali podle nich Čečence i s doklady a propustkami a potom je předávali štábu ruského ministerstva vnitra v Ičkerii.
+    Na tyto seznamy se dostávaly i ženy a staří lidé(Citation: 988).
+
+    Ruští vojáci a milicionáři nedovolovali zadrženým Čečencům dát o sobě vědět rodině a blízcí je považovali za nezvěstné.
+    Okupanti zavírali unesené do jam u vojenských útvarů a zatčení neevidovali (více: „Systém filtračních táborů“)(Citation: 27)(Citation: 986).
+
+    Ruští vojáci vozili zadržené Čečence z komandatur do filtračních táborů a cestou se lidé často beze stopy ztráceli.
+    Když blízcí zjistili, kde člověka drží, ruská stráž ho odtamtud hned odvážela(Citation: 988).
+
+    Na dotazy ohledně nezvěstných, kteří byli vedeni na seznamech filtračních táborů, ruské úřady odpovídaly, že tyto lidi propustili(Citation: 27).
+    Čečenský spolek „Oběti války“ pátral po Čečencích, které okupanti zadrželi v Grozném a na kontrolních stanovištích od 11. prosince 1994 do května 1995, a nenašel ani jednoho z nich na ruském seznamu 252 propuštěných.
+    Na adresách z ruských seznamů ženy ze spolku lidi s takovými příjmeními nenacházely(Citation: 988).
+
+    Blízcí nezvěstných podávali oznámení spolku „Oběti války“.
+    K 8. srpnu 1995 bylo jako nezvěstných vedeno 1308 civilistů, občanů Ičkerie(Citation: 27).
+    Do poloviny října 1996 bylo na seznamu spolku 1432 nezvěstných Čečenců(Citation: 657).
+    Na jaře 1997 Ičkerie předala Rusku seznam 1563 nezvěstných(Citation: 27).
+
+    Ruští vojáci část unesených mučili a zabíjeli a blízcí potom nacházeli jejich těla tam, kde stály ruské útvary (více: „Vraždění zajatců a zadržených“)(Citation: 27).
+
+    9. ledna 1995 okupanti zadrželi v Grozném Šamsu Magomadova a stráž filtračního tábora v Mozdoku, městě v Severní Osetii ovládané Ruskem, zapsala, že ho 2. února propustila(Citation: 988).
+    Šamsa Magomadov se domů nevrátil a v zimě 1995-1996 ruské ministerstvo vnitra slíbilo jeho sestře, že bratra vymění za zajatého ruského vojáka (více: „Braní rukojmí“)(Citation: 988)(Citation: 27).
+    21. května 1995 na kontrolním stanovišti č. 13 u Samašek, vesnice na západě Ičkerie, ruští vojáci zadrželi Ruslana Paršojeva z této vesnice a ruský major Morozov ho odvezl ke svému útvaru u Assinovské, stanice na západě Ičkerie.
+    Následujícího dne náčelník štábu vnitřních vojsk ruského ministerstva vnitra v Ičkerii Lvov nařídil poslat zadrženého do Chankaly, hlavní základny okupačních vojsk na východním okraji Grozného, kde si ho převzali příslušníci speciální jednotky „Rus“, a Ruslan Paršojev zůstal nezvěstný(Citation: 27).
+    V létě 1995 okupanti unesli na kontrolním stanovišti na cestě do Grozného Chamada Kurbanova, zástupce prezidenta Ičkerie v Rusku, který právě vyšel na svobodu po měsíci bez obvinění v moskevském vězení(Citation: 1293).
+    Ruská stráž držela Chamada Kurbanova v jámě u Assinovské a ve filtračním táboře v Grozném, dokud komise při mezinárodní misi OBSE nedosáhla jeho propuštění na jednáních Ruska a Ičkerie(Citation: 988).
+    23. prosince 1995 ruští vojáci podle seznamů sebrali na kontrolním stanovišti u vjezdu do Grozného Ruslana Soslambekova, předsedu hnutí „Lidová diplomacie za mír a jednotu“, 28 dní ho nepouštěli z filtračního tábora na okraji města a potom ho propustili(Citation: 986).
+
+    V únoru 1996 ruští vojáci zastavili na kontrolních stanovištích 26 známých Madiny Magomadovové ze spolku „Oběti války“ a všichni zůstali nezvěstní(Citation: 988).
+
+    1. srpna 1996 za svítání příslušníci OMONu ruského ministerstva vnitra na vrtulnících, džípech a obrněných transportérech napadli osadu Dolinskij severozápadně od Grozného(Citation: 1275).
+    Movla Idrisov z Dolinského v den přepadu řekl zpravodaji agentury Reuters, že omonovci vešli do prvního a druhého podlaží, odvedli všechny muže, které našli, a nechali jednoho: 65letého, s jednou nohou, o berlích(Citation: 1428).
+    V naléhavé výzvě Amnesty International ze 6. srpna 1996 se říká, že omonovci odvedli 18 Čečenců, mezi nimi Aslanbeka Gassajeva a Umacha Mogamedova: „Muži byli s pytli přes hlavu odvedeni k čekajícímu autobusu a odvezeni. Od té doby je nikdo neviděl“(Citation: 1275).
+    V roce 1996 Pracovní skupina OSN pro nucená zmizení požádala Rusko o informace o osudu dvou z nich a v roce 1997 Rusko odpovědělo, že jejich případy vyšetřují generální prokuratura, ministerstvo vnitra a FSB(Citation: 1429)(Citation: 1430).
+
+    24. srpna 1996 osm ruských vojáků odvedlo ze dvora v Grozném 67letého invalidu Alexeje Karmajeva, který si ve štábu 276. pluku ruské armády stěžoval na rabování, a invalida poté zůstal nezvěstný(Citation: 657)(Citation: 1152).
+
+    Do konce října 1996 vězeňský úřad ruského ministerstva vnitra odpověděl na seznam více než 1300 nezvěstných, předaný po zastavení palby v červnu 1996, že čtyřicet lidí ze seznamu bylo ve vazbě a vyšlo na svobodu, ale všech čtyřicet vyšlo před rokem 1993, ještě před válkou.
+    O ostatních úřad nesdělil nic.
+    22. ledna 1997 důstojník ruské pátrací skupiny Izmajlov řekl ve vysílání televizního kanálu ORT, že nezvěstní Čečenci s největší pravděpodobností nejsou naživu, a neupřesnil, zda je ruští vojáci zabili v boji, nebo zastřelili při zadržení, nebo zda zemřeli ve vazbě(Citation: 657).
+    V lednu 1998 Pracovní skupina OSN pro nucená zmizení oznámila, že Rusko neobjasnilo osud ani jednoho nezvěstného, na kterého se ho dotazovali(Citation: 1430).
+
+    10. června 1996 se pracovní skupiny Ruska a Ičkerie pro pátrání po nezvěstných dohodly, že skončí se zadržováním podle seznamů a jiných papírů bez právní síly(Citation: 1300).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers abducted Chechens and concealed information about their fate, whereabouts or condition from their relatives.
@@ -78,6 +118,58 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci porywali Czeczenów i ukrywali przed ich bliskimi informacje o ich losie, miejscu pobytu lub stanie.
+
+    Rosyjscy wojskowi, funkcjonariusze OMON-u (milicyjnego specnazu) i żołnierze wojsk wewnętrznych MSW Rosji (poprzedników dzisiejszej Rosgwardii) zatrzymywali Czeczenów na posterunkach kontrolnych i wyprowadzali z domów, czasem nocą(Citation: 922)(Citation: 27)(Citation: 986).
+    Rosyjscy żołnierze sprawdzali paszporty według list osób do aresztowania, które dostawali z MSW Rosji, zatrzymywali według nich Czeczenów, nawet mających dokumenty i przepustki, a potem przekazywali ich do sztabu MSW Rosji w Iczkerii.
+    Na te listy trafiały także kobiety i starcy(Citation: 988).
+
+    Rosyjscy wojskowi i milicjanci nie pozwalali zatrzymanym Czeczenom dać znać o sobie rodzinie i bliscy uważali ich za zaginionych bez wieści.
+    Okupanci wsadzali porwanych do dołów przy jednostkach wojskowych i nie rejestrowali aresztowania (więcej: „System obozów filtracyjnych”)(Citation: 27)(Citation: 986).
+
+    Rosyjscy wojskowi wieźli zatrzymanych Czeczenów z komendantur do obozów filtracyjnych i po drodze ludzie często przepadali bez śladu.
+    Kiedy bliscy dowiadywali się, gdzie trzymają człowieka, rosyjska straż od razu go stamtąd wywoziła(Citation: 988).
+
+    Na zapytania o zaginionych, którzy figurowali na listach obozów filtracyjnych, rosyjskie urzędy odpowiadały, że tych ludzi wypuszczono(Citation: 27).
+    Czeczeńskie stowarzyszenie „Ofiary wojny” poszukiwało Czeczenów, których okupanci zatrzymali w Groznym i na posterunkach kontrolnych od 11 grudnia 1994 roku do maja 1995 roku, i nie znalazło ani jednego z nich na rosyjskiej liście 252 wypuszczonych.
+    Pod adresami z rosyjskich list kobiety ze stowarzyszenia nie znajdowały ludzi o takich nazwiskach(Citation: 988).
+
+    Bliscy zaginionych składali zgłoszenia w stowarzyszeniu „Ofiary wojny”.
+    Według stanu na 8 sierpnia 1995 roku jako zaginieni bez wieści figurowało 1308 cywilnych obywateli Iczkerii(Citation: 27).
+    Do połowy października 1996 roku na liście stowarzyszenia było 1432 zaginionych Czeczenów(Citation: 657).
+    Wiosną 1997 roku Iczkeria przekazała Rosji listę 1563 zaginionych(Citation: 27).
+
+    Rosyjscy wojskowi torturowali i zabijali część porwanych, a bliscy znajdowali potem ich ciała tam, gdzie stały rosyjskie jednostki (więcej: „Zabijanie jeńców i zatrzymanych”)(Citation: 27).
+
+    9 stycznia 1995 roku okupanci zatrzymali w Groznym Szamsę Magomadowa, a straż obozu filtracyjnego w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej, zapisała, że wypuściła go 2 lutego(Citation: 988).
+    Szamsa Magomadow nie wrócił do domu, a zimą 1995-1996 roku MSW Rosji obiecało jego siostrze, że wymieni brata na wziętego do niewoli rosyjskiego żołnierza (więcej: „Branie zakładników”)(Citation: 988)(Citation: 27).
+    21 maja 1995 roku na posterunku kontrolnym nr 13 koło Samaszek, wsi na zachodzie Iczkerii, rosyjscy wojskowi zatrzymali Rusłana Parszojewa z tej wsi, a rosyjski major Morozow wywiózł go do swojej jednostki koło Assinowskiej, stanicy na zachodzie Iczkerii.
+    Następnego dnia szef sztabu wojsk wewnętrznych MSW Rosji w Iczkerii Lwow rozkazał wysłać zatrzymanego do Chankały, głównej bazy wojsk okupacyjnych na wschodnim skraju Groznego, gdzie zabrali go żołnierze oddziału specnazu „Ruś”, i Rusłan Parszojew zaginął bez wieści(Citation: 27).
+    Latem 1995 roku okupanci porwali na posterunku kontrolnym na drodze do Groznego Chamada Kurbanowa, przedstawiciela prezydenta Iczkerii w Rosji, który dopiero co wyszedł na wolność po miesiącu bez zarzutów w moskiewskim więzieniu(Citation: 1293).
+    Rosyjska straż trzymała Chamada Kurbanowa w dole koło Assinowskiej i w obozie filtracyjnym w Groznym, dopóki komisja przy międzynarodowej misji OBWE nie wywalczyła jego uwolnienia na rokowaniach Rosji i Iczkerii(Citation: 988).
+    23 grudnia 1995 roku rosyjscy wojskowi według list zabrali na posterunku kontrolnym przy wjeździe do Groznego Rusłana Sosłambekowa, przewodniczącego ruchu „Dyplomacja ludowa na rzecz pokoju i jedności”, przez 28 dni nie wypuszczali go z obozu filtracyjnego na skraju miasta, potem wypuścili(Citation: 986).
+
+    W lutym 1996 roku rosyjscy wojskowi zatrzymali na posterunkach kontrolnych 26 znajomych Madiny Magomadowej ze stowarzyszenia „Ofiary wojny” i wszyscy oni zaginęli(Citation: 988).
+
+    1 sierpnia 1996 roku o świcie funkcjonariusze OMON-u MSW Rosji w śmigłowcach, jeepach i transporterach opancerzonych napadli na osiedle Dolinskij na północny zachód od Groznego(Citation: 1275).
+    Mowła Idrisow z Dolinskiego w dniu napadu opowiedział korespondentowi agencji Reuters, że omonowcy weszli na parter i pierwsze piętro, zabrali wszystkich mężczyzn, których znaleźli, i zostawili jednego: 65-letniego, z jedną nogą, o kulach(Citation: 1428).
+    W pilnym apelu Amnesty International z 6 sierpnia 1996 roku napisano, że omonowcy zabrali 18 Czeczenów, wśród nich Asłanbeka Gassajewa i Umacha Mogamedowa: „Mężczyzn z workami na głowach poprowadzono do czekającego autobusu i wywieziono. Od tamtej pory nikt ich nie widział”(Citation: 1275).
+    W 1996 roku Grupa Robocza ONZ do spraw Wymuszonych Zaginięć zwróciła się do Rosji o informacje o losie dwóch z nich, a w 1997 roku Rosja odpowiedziała, że ich sprawy badają Prokuratura Generalna, MSW i FSB(Citation: 1429)(Citation: 1430).
+
+    24 sierpnia 1996 roku ośmiu rosyjskich żołnierzy zabrało z podwórka w Groznym 67-letniego inwalidę Aleksieja Karmajewa, który skarżył się w sztabie 276. pułku armii rosyjskiej na grabieże, po czym inwalida zaginął bez wieści(Citation: 657)(Citation: 1152).
+
+    Do końca października 1996 roku służba więzienna MSW Rosji odpowiedziała na listę ponad 1300 zaginionych, przekazaną po zawieszeniu broni w czerwcu 1996 roku, że czterdzieści osób z listy siedziało w areszcie i wyszło na wolność, ale wszystkie czterdzieści wyszły przed 1993 rokiem, jeszcze przed wojną.
+    O pozostałych służba nie poinformowała.
+    22 stycznia 1997 roku oficer rosyjskiej grupy poszukiwawczej Izmajłow powiedział na antenie kanału telewizyjnego ORT, że zaginieni Czeczeni najprawdopodobniej nie żyją, i nie sprecyzował, czy rosyjscy wojskowi zabili ich w walce, czy rozstrzelali przy zatrzymaniu, czy też zmarli oni w areszcie(Citation: 657).
+    W styczniu 1998 roku Grupa Robocza ONZ do spraw Wymuszonych Zaginięć poinformowała, że Rosja nie wyjaśniła losu ani jednego zaginionego, o którego ją pytano(Citation: 1430).
+
+    10 czerwca 1996 roku grupy robocze Rosji i Iczkerii do spraw poszukiwania zaginionych uzgodniły, że zakończą zatrzymania na podstawie list i innych papierów bez mocy prawnej(Citation: 1300).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти викрадали чеченців і приховували від їхніх рідних інформацію про долю, місцеперебування чи стан.

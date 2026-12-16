@@ -3,20 +3,27 @@ id: C0013
 created: 2026-04-24
 modified: 2026-09-05
 version: '1.3'
-people: ukrainians
+people: Ukrainians
 first_seen: 1708-11-01
 last_seen: 1709-01-01
 contributors: []
-name:
-  en: The Lebedyn Executions (1708–1709)
-  uk: Лебединські страти (1708–1709)
-  ru: Лебединские казни (1708–1709)
+name: The Lebedyn Executions (1708–1709)
 description:
+  cs: |-
+    Trestné tažení proti Mazepovým stoupencům poté, co hetman přešel ke Švédům.
+    Hlavní stan cara a Menšikova byl v lednu 1709 v Lebedynu a Sumách, odkud se vedlo vyšetřování kozáckých staršinů(Citation: 4).
+    Vzorem zastrašování se stalo zničení hetmanského hlavního města: 2. listopadu 1708 byl Baturyn dobyt Menšikovovými vojsky, „město bylo srovnáno se zemí a obyvatelé vyhlazeni“, a když car v červenci 1709 dovolil město znovu osídlit, uložil obyvatelům platit „za zradu“ do státní pokladny zvláštní daň(Citation: 185).
+    Trest dopadal na všechny: „v krvavé řeži a požáru zahynulo množství obránců a obyvatel města“(Citation: 4).
   en: |-
     A punitive campaign against Mazepa's supporters after the hetman went over to the Swedes.
     In January 1709 the headquarters of the tsar and Menshikov were at Lebedyn and Sumy, from where the investigation of the Cossack officers was conducted(Citation: 4).
     The model of intimidation was the destruction of the hetman capital: on 2 November 1708 Baturyn was taken by Menshikov's troops, "the town was razed to the ground and its inhabitants annihilated," and when in July 1709 the tsar permitted it to be resettled, he obliged the inhabitants to pay a special tax to the treasury "for treason"(Citation: 185).
     The punishment fell on everyone: "in the bloody massacre and fire a multitude of the town's defenders and inhabitants perished"(Citation: 4).
+  pl: |-
+    Kampania karna przeciw zwolennikom Mazepy po przejściu hetmana do Szwedów.
+    Kwatera główna cara i Mienszykowa w styczniu 1709 roku mieściła się w Łebedynie i Sumach, skąd prowadzono śledztwo przeciw kozackiej starszyźnie(Citation: 4).
+    Wzorem zastraszania stało się zniszczenie hetmańskiej stolicy: 2 listopada 1708 roku Baturyn zdobyły wojska Mienszykowa, „miasto zostało zburzone doszczętnie, a mieszkańcy wybici”, a kiedy w lipcu 1709 roku car pozwolił zasiedlić je na nowo, to „za zdradę” kazał mieszkańcom płacić do skarbu specjalny podatek(Citation: 185).
+    Kara obejmowała wszystkich: „w krwawej rzezi i pożarze zginęło mnóstwo obrońców i mieszkańców miasta”(Citation: 4).
   uk: |-
     Каральна кампанія проти прихильників Мазепи після переходу гетьмана до шведів.
     Ставка царя і Меншикова в січні 1709 року була в Лебедині та Сумах, звідки велося слідство над козацькою старшиною(Citation: 4).

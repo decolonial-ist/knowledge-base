@@ -3,15 +3,24 @@ id: C1190
 created: 2026-08-29
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1941-09-01
 last_seen: 1942-08-04
 contributors: []
-name:
-  en: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
-  uk: '«Бомби обрушилися на аули»: репресії та повітряні удари по гірській Чечні напередодні депортації (1941-1942)'
-  ru: '«Бомбы обрушились на аулы»: репрессии и воздушные удары по горной Чечне накануне депортации (1941-1942)'
+name: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
 description:
+  cs: |-
+    Na podzim 1941 probíhala druhá světová válka: Německo útočilo na SSSR a fronta se posouvala ke Kavkazu.
+    SSSR bral Čečence do války: při první masové mobilizaci, od 29. srpna do 2. září 1941, sebraly vojenské komisariáty téměř 8 tisíc lidí - 269 se dokázalo vyhnout, dalších 450 uteklo cestou na místo odjezdu(Citation: 533).
+    V říjnu sebraly dalších 4,4 tisíce lidí - 362 se na odvodní místa nedostavilo(Citation: 533).
+    Dalších až 13 tisíc mužů neschopných bojové služby poslaly vojenské komisariáty do „pracovní armády“ - stavebních praporů(Citation: 125).
+    Už v září 1941 se transporty mužů z pracovní armády ocitly ve frontovém pásmu, kde jich přes 10 tisíc zahynulo(Citation: 125).
+    Mezi „dezertéry“ kolonizátor zapisoval ty, kdo před smrtí utekli z „pracovní armády“, ty, kdo se vyhnuli mobilizaci do ní, a dokonce i ty, kdo se nedostavili na odvodní místo kvůli invaliditě nebo vlastní smrti; čečenští historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Nešťastní občané byli nuceni buď se skrývat před zatčením, nebo platit úplatky pracovníkům vojenských komisariátů a NKVD“ - a dodávají: „Hromadné úplatky od horalů se staly běžnou praxí vojenských komisariátů“(Citation: 125).
+    Na začátku října 1941 se horské vesnice Čečenska zvedly proti kolchozům a mobilizaci - podle hlášení velitele 141. pluku vnitřních vojsk NKVD (předchůdců dnešní Rosgvardie) podplukovníka Chaluchajeva z 26. června 1943 protest zasáhl Šatojevský (Šatojský), Itum-Kalinský, Galančožský, Čeberlojevský a Šarojevský okres(Citation: 533).
+    I podle údajů tajných služeb to byl hospodářský protest: obyvatelstvo horských vesnic „přistoupilo k živelnému dělení kolchozního majetku“ - majetku, který kolonizátor při kolektivizaci sehnal do kolchozů (kampaň C1178); tytéž údaje lidem připsaly hromadné neplacení daní a vyhýbání se mobilizaci; „rysy sociálního protestu“ vidí v událostech i J. Z. Achmadov a E. Ch. Chasmagomadov(Citation: 125).
+    Odpovědí SSSR byla vojenská operace v horských okresech, prohlášení tohoto protestu za „kulacko-banditské povstání“ a operační skupiny a vojska NKVD ponechané v horách.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že k potlačení „byly kromě operačních skupin a vnitřních vojsk povolány tři roje bojového letectva“ a „Bomby se snesly na auly, jejichž obyvatelstvo o žádném ‚povstání‘ nemělo ani tušení“(Citation: 125).
+    „V období od 30. října do 15. listopadu 1941 rozdrtil 141. střelecký pluk společně s dalšími útvary v těžkých mnohadenních bojích k[ontra]r[evoluční] povstání,“ hlásil Chaluchajev náčelníkovi vnitřních vojsk NKVD SSSR Šereděgovi(Citation: 533).
   en: |-
     In the autumn of 1941 the Second World War was underway: Germany was advancing on the USSR, and the front was moving toward the Caucasus.
     The USSR was taking Chechens to its war: during the first mass mobilization, from 29 August to 2 September 1941, the military commissariats took almost 8 thousand men - 269 managed to evade, and another 450 fled on the way to the dispatch point(Citation: 533).
@@ -30,6 +39,18 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that, "besides the operational groups and internal troops, three flights of combat aircraft were brought in" for the suppression, and "Bombs rained down on auls whose population did not even suspect any 'uprising'"(Citation: 125).
     "In the period from 30 October to 15 November 1941 the 141st rifle regiment, together with other units, crushed the c[ounter]-r[evolutionary] uprising in heavy multi-day fighting," Khalukhaev reported to Sheredega, head of the NKVD Internal Troops of the USSR(Citation: 533).
+  pl: |-
+    Jesienią 1941 roku trwała II wojna światowa: Niemcy nacierały na ZSRR, a front przesuwał się w stronę Kaukazu.
+    ZSRR zabierał Czeczenów na wojnę: podczas pierwszej masowej mobilizacji, od 29 sierpnia do 2 września 1941 roku, komisariaty wojskowe zabrały prawie 8 tysięcy ludzi - uchylić się zdołało 269, kolejnych 450 uciekło po drodze do miejsca wysyłki(Citation: 533).
+    W październiku zabrano kolejne 4,4 tysiąca ludzi - 362 nie stawiło się w punktach poborowych(Citation: 533).
+    Jeszcze do 13 tysięcy mężczyzn niezdolnych do służby liniowej komisariaty wojskowe wysłały do „armii pracy” - batalionów budowlanych(Citation: 125).
+    Już we wrześniu 1941 roku transporty ludzi z armii pracy znalazły się w strefie przyfrontowej, gdzie ponad 10 tysięcy z nich zginęło(Citation: 125).
+    Jako „dezerterów” kolonizator zapisywał tych, którzy uciekli przed śmiercią z „armii pracy”, tych, którzy uchylili się od mobilizacji do niej, a nawet tych, którzy nie stawili się w punkcie poborowym z powodu inwalidztwa albo własnej śmierci; czeczeńscy historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Nieszczęśni obywatele byli zmuszeni albo ukrywać się przed aresztowaniem, albo płacić łapówki pracownikom komisariatów wojskowych i NKWD” - i dodają: „Masowe łapówki brane od górali stały się codzienną praktyką komisariatów wojskowych”(Citation: 125).
+    Na początku października 1941 roku górskie wsie Czeczenii powstały przeciw kołchozom i mobilizacji - według meldunku dowódcy 141. pułku wojsk wewnętrznych NKWD (poprzedników dzisiejszej Rosgwardii) podpułkownika Chałuchajewa z 26 czerwca 1943 roku protest objął rejony szatojewski (szatojski), itum-kaliński, gałanczoski, czeberłojewski i szarojewski(Citation: 533).
+    Nawet według danych służb specjalnych był to protest gospodarczy: ludność górskich wsi „przystąpiła do żywiołowego podziału mienia kołchozowego” - mienia, które kolonizator ściągnął do kołchozów podczas kolektywizacji (kampania C1178); te same dane przypisały ludziom masowe niepłacenie podatków i uchylanie się od mobilizacji; „cechy protestu społecznego” w wydarzeniach widzą też J. Z. Achmadow i E. Ch. Chasmagomadow(Citation: 125).
+    Odpowiedzią ZSRR były operacja wojskowa w górskich rejonach, ogłoszenie tego protestu „kułacko-bandyckim powstaniem” oraz grupy operacyjne i wojska NKWD pozostawione w górach.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że do tłumienia, „oprócz grup operacyjnych i wojsk wewnętrznych, ściągnięto trzy klucze lotnictwa bojowego”, i „Bomby spadły na auły, których ludność nawet nie wiedziała o żadnym «powstaniu»”(Citation: 125).
+    „W okresie od 30 października do 15 listopada 1941 r. 141. p. s. wspólnie z innymi jednostkami w ciężkich wielodniowych walkach rozgromił k[ontr]r[ewolucyjne] powstanie” - meldował Chałuchajew naczelnikowi wojsk wewnętrznych NKWD ZSRR Szerededze(Citation: 533).
   uk: |-
     Восени 1941 року тривала Друга світова війна: Німеччина наступала на СРСР, і фронт рухався до Кавказу.
     СРСР забирав чеченців на війну: під час першої масової мобілізації, з 29 серпня по 2 вересня 1941 року, військкомати забрали майже 8 тисяч людей - ухилитися зуміли 269, ще 450 втекли дорогою до місця відправлення(Citation: 533).

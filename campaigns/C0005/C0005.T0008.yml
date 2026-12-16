@@ -1,34 +1,28 @@
 type: procedure
 id: C0005.T0008
 campaign:
-  C0005:
-    en: Truce of Andrusovo (1667)
-    uk: Андрусівське перемир'я (1667)
-    ru: Андрусовское перемирие (1667)
+  C0005: Truce of Andrusovo (1667)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: ukrainians
+  T0008: Deprivation of Agency
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Při právním dělení ukrajinských zemí byl názor samotného národa nebo jeho vůdců okázale ignorován.
+    Na Hetmanát se pohlíželo výhradně jako na objekt: „Zájmy hetmanů a Ukrajiny se přitom samozřejmě nebraly v úvahu“(Citation: 3).
   en: |-
     In the legal partition of Ukrainian lands, the opinion of the people themselves or of their leaders was demonstratively ignored.
     The Hetmanate was treated exclusively as an object: "The interests of the hetmans and of Ukraine were, of course, not taken into account"(Citation: 3).
+  pl: |-
+    Przy prawnym podziale ziem ukraińskich zdanie samego narodu czy jego przywódców ostentacyjnie zignorowano.
+    Hetmańszczyznę traktowano wyłącznie jako przedmiot: „Interesów hetmanów i Ukrainy oczywiście przy tym nie uwzględniano”(Citation: 3).
   uk: |-
     Під час юридичного поділу українських земель думку самого народу чи його лідерів було демонстративно проігноровано.
     Гетьманщину розглядали виключно як об'єкт: «Інтереси гетьманів та України при цьому, звісно, не враховувалися»(Citation: 3).
