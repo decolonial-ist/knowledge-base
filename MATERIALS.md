@@ -1,8 +1,16 @@
-# Материалы архива - номера для сносок
+# Archive materials / Materiály archivu / Materiały archiwum / Матеріали архіву / Материалы архива
+
+Built automatically from [registry.json](https://archive.decolonial.ist/registry.json) of the archive; do not edit by hand. In the text: `(Citation: <number>)`. Your source is not here - put a link, a bibliography line or a file from `sources/` into the citation, we assign the number.
+
+Sestavuje se automaticky z [registry.json](https://archive.decolonial.ist/registry.json) archivu; ručně se neupravuje. V textu: `(Citation: <číslo>)`. Váš zdroj tu není - vložte do citace odkaz, bibliografický údaj slovy nebo soubor ze `sources/`, číslo přidělíme my.
+
+Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry.json) archiwum; ręcznie się go nie poprawia. W tekście: `(Citation: <numer>)`. Nie ma tu twojego źródła - wstaw do przypisu link, opis bibliograficzny słowami albo plik z `sources/`, numer nadamy my.
+
+Збирається автоматично з [registry.json](https://archive.decolonial.ist/registry.json) архіву; руками не правиться. У тексті: `(Citation: <номер>)`. Немає вашого джерела - поставте у зноску посилання, бібліографію словами або файл із `sources/`, номер видамо ми.
 
 Собирается автоматически из [registry.json](https://archive.decolonial.ist/registry.json) архива; руками не правится. В тексте: `(Citation: <номер>)`. Нет вашего источника - поставьте в сноску ссылку, библиографию словами или файл из `sources/`, номер выдадим мы.
 
-| № | Автор | Название | Год | Карточка |
+| № | Author / Autor / Автор | Title / Název / Tytuł / Назва / Название | Year / Rok / Рік / Год | Card / Karta / Картка / Карточка |
 |---|---|---|---|---|
 | 2 | Якубова Л. Д. | Рашизм: Звір з безодні | 2023 | [2](https://archive.decolonial.ist/2) |
 | 3 | Таирова-Яковлева Т. Г. | Мазепа | 2007 | [3](https://archive.decolonial.ist/3) |

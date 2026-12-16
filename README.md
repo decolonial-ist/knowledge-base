@@ -1,6 +1,6 @@
 # DECOLONIAL.IST - a knowledge base on Russian colonialism
 
-[Українською](#українською) · [По-русски](#по-русски)
+[Česky](#česky) · [Polski](#polski) · [Українською](#українською) · [По-русски](#по-русски)
 
 A knowledge base on how Russia colonises peoples: the empire's actions described in the [MITRE ATT&CK](https://attack.mitre.org) structure, from the perspective of the colonised. Site - https://decolonial.ist. This repository holds the site's data itself: one YAML file for each tactic, technique, actor, tool, campaign and procedure, prose as Markdown inside the file.
 
@@ -36,6 +36,84 @@ On every merge into `main`, CI builds the base into five STIX 2.1 bundles, one p
 Spotted an error but do not want to edit - open an issue from a template. Details - `CONTRIBUTING.md`.
 
 License: texts CC BY-SA 4.0, code Apache-2.0 - `LICENSE.md`.
+
+---
+
+## Česky
+
+Znalostní báze o tom, jak Rusko kolonizuje národy: činy impéria jsou popsány ve struktuře [MITRE ATT&CK](https://attack.mitre.org), z pozice kolonizovaných. Web - https://decolonial.ist. Zde leží samotná data webu: jeden soubor YAML pro každou taktiku, techniku, aktéra, nástroj, kampaň a proceduru, text - Markdown uvnitř souboru.
+
+### Uspořádání
+
+| Složka | Co je uvnitř | Název souboru |
+|---|---|---|
+| `tactics/` | taktiky - cíle kolonizátora | `TA0001.yml` |
+| `techniques/` | techniky a podtechniky - jak jedná | `T0023.yml`, `T0162.004.yml` |
+| `actors/` | aktéři - kdo jedná | `G0013.yml` |
+| `tools/` | nástroje | `S0010.yml` |
+| `campaigns/` | kampaně - období nebo systém politiky proti národu; ve složce kampaně je její popis a procedury | `C1193/C1193.yml` |
+| `campaigns/<kampaň>/` | procedury - konkrétní použití techniky v kampani, hlavní text báze; vedle identifikátorů kampaně, techniky, aktéra a nástroje stojí v souboru jejich anglické názvy | `C1193/C1193.T0023.yml` |
+| `sources/` | soubory zdrojů, které čekají na přijetí do archivu; v `main` je prázdná | |
+| `unpublished/` | to, co na webu není, ve stejném uspořádání; web ani export tuto složku nečtou, kontroluje se jen forma souborů. Odebrat text z webu nebo ho vrátit - přesunout soubor jedním pull requestem | `unpublished/campaigns/C0052/C0052.T0128.yml` |
+| `translations.json` | názvy taktik, technik, aktérů, nástrojů a kampaní a jména autorů úprav v češtině, polštině, ukrajinštině a ruštině, podle identifikátoru; anglický název je v samotném souboru | |
+| `redirects.yml` | přesuny adres: identifikátor, který býval v `campaigns/` a už tam není (kampaň byla sloučena, technika rozdělena, text odebrán z webu), s novou adresou; web vede čtenáře ze staré stránky na novou. Každý zmizelý identifikátor potřebuje záznam, jinak CI skončí chybou; koncept - `scripts/redirects.py --suggest` | |
+
+Název souboru je jen identifikátor; uvnitř je anglický název (`name: Filtration Camp System`) a text v pěti jazycích (`cs`, `en`, `pl`, `uk`, `ru`). Tentýž název v ostatních jazycích je v `translations.json` pod identifikátorem; sestavení ho bere odtud. Odkaz na jiný soubor je jeho identifikátor a vedle něj anglický název (`T0023: Filtration Camp System`); národ je zapsán názvem (`people: Nokhchi`). V textu stojí každá věta na samostatném řádku, odstavce odděluje prázdný řádek: úprava v pull requestu je tak vidět po větách. Pravidla psaní textů jsou v `CONTRIBUTING.md`.
+
+Zdroje jsou v archivu https://archive.decolonial.ist: citace v textu je číslo karty, `(Citation: 1068)`; seznam čísel je v `MATERIALS.md`. Pokud tam váš zdroj není, vložte do citace odkaz, bibliografický údaj slovy nebo soubor ze `sources/`, číslo přidělíme my.
+
+### STIX
+
+Při každém sloučení do `main` sestaví CI z báze pět balíčků STIX 2.1, jeden pro každý jazyk (`scripts/export_stix.py`), a vrstvy ATT&CK Navigator a uloží je do vydání `stix` na stálých adresách: https://github.com/decolonial-ist/knowledge-base/releases/download/stix/russia-colonialism.json (ruský), `russia-colonialism-cs.json`, `russia-colonialism-en.json`, `russia-colonialism-pl.json`, `russia-colonialism-uk.json`, `colonial_full_layer.json` (`-cs`, `-en`, `-pl`, `-uk`), `redirects.json` (přesuny adres pro web) a `hostile_domains.py` (pravidla, na které adresy v citacích lze kliknout). Český a polský text není v souboru povinný: kde překlad chybí, je v balíčku ruský text. Identifikátory objektů jsou stálé: odvozují se z identifikátorů báze (T0023, C1193). Web decolonial.ist se sestavuje z týchž souborů.
+
+### Jak navrhnout úpravu
+
+1. Otevřete soubor na GitHubu a klikněte na tužku „Edit“ (nebo na tlačítko „Navrhnout úpravu na GitHubu“ na stránce webu).
+2. Opravte text a dole klikněte na „Propose changes“: GitHub sám vytvoří kopii a pull request.
+3. Kontroly formy proběhnou automaticky; obsah čteme my a odpovídáme v pull requestu.
+
+Všimli jste si chyby, ale upravovat nechcete - založte issue podle šablony. Podrobnosti - `CONTRIBUTING.md`.
+
+Licence: texty CC BY-SA 4.0, kód Apache-2.0 - `LICENSE.md`.
+
+---
+
+## Polski
+
+Baza wiedzy o tym, jak Rosja kolonizuje narody: działania imperium opisane w strukturze [MITRE ATT&CK](https://attack.mitre.org), z perspektywy skolonizowanych. Strona - https://decolonial.ist. Tutaj leżą same dane strony: jeden plik YAML na każdą taktykę, technikę, aktora, narzędzie, kampanię i procedurę, tekst - Markdown wewnątrz pliku.
+
+### Układ
+
+| Folder | Co jest w środku | Nazwa pliku |
+|---|---|---|
+| `tactics/` | taktyki - cele kolonizatora | `TA0001.yml` |
+| `techniques/` | techniki i podtechniki - jak działa | `T0023.yml`, `T0162.004.yml` |
+| `actors/` | aktorzy - kto działa | `G0013.yml` |
+| `tools/` | narzędzia | `S0010.yml` |
+| `campaigns/` | kampanie - okres albo system polityki przeciw narodowi; w folderze kampanii jest jej opis i procedury | `C1193/C1193.yml` |
+| `campaigns/<kampania>/` | procedury - konkretne zastosowanie techniki w kampanii, główny tekst bazy; obok identyfikatorów kampanii, techniki, aktora i narzędzia stoją w pliku ich angielskie nazwy | `C1193/C1193.T0023.yml` |
+| `sources/` | pliki źródeł, które czekają na przyjęcie do archiwum; w `main` jest pusty | |
+| `unpublished/` | to, czego nie ma na stronie, w tym samym układzie; strona i eksport nie czytają tego folderu, sprawdzana jest tylko forma plików. Zdjąć tekst ze strony albo przywrócić - przenieść plik jednym pull requestem | `unpublished/campaigns/C0052/C0052.T0128.yml` |
+| `translations.json` | nazwy taktyk, technik, aktorów, narzędzi i kampanii oraz nazwiska autorów poprawek po czesku, polsku, ukraińsku i rosyjsku, według identyfikatora; angielska nazwa jest w samym pliku | |
+| `redirects.yml` | przeniesienia adresów: identyfikator, który był w `campaigns/`, a już go tam nie ma (kampanię połączono z inną, technikę podzielono, tekst zdjęto ze strony), z nowym adresem; strona prowadzi czytelnika ze starego adresu na nowy. Każdy identyfikator, który zniknął, potrzebuje wpisu, inaczej CI zgłosi błąd; szkic - `scripts/redirects.py --suggest` | |
+
+Nazwa pliku to tylko identyfikator; w środku jest angielska nazwa (`name: Filtration Camp System`) i tekst w pięciu językach (`cs`, `en`, `pl`, `uk`, `ru`). Ta sama nazwa w pozostałych językach jest w `translations.json`, pod identyfikatorem; stamtąd jest pobierana przy budowaniu strony. Odwołanie do innego pliku to jego identyfikator i obok angielska nazwa (`T0023: Filtration Camp System`); naród zapisany jest nazwą (`people: Nokhchi`). W tekście każde zdanie stoi w osobnym wierszu, akapity oddziela pusty wiersz: dzięki temu poprawkę w pull requeście widać zdanie po zdaniu. Zasady pisania tekstów są w `CONTRIBUTING.md`.
+
+Źródła są w archiwum https://archive.decolonial.ist: przypis w tekście to numer karty, `(Citation: 1068)`; lista numerów - `MATERIALS.md`. Jeśli twojego źródła tam nie ma, wstaw do przypisu link, opis bibliograficzny słowami albo plik z `sources/`, numer nadamy my.
+
+### STIX
+
+Przy każdym scaleniu z `main` CI buduje z bazy pięć pakietów STIX 2.1, po jednym na język (`scripts/export_stix.py`), oraz warstwy ATT&CK Navigator i umieszcza je w wydaniu `stix` pod stałymi adresami: https://github.com/decolonial-ist/knowledge-base/releases/download/stix/russia-colonialism.json (rosyjski), `russia-colonialism-cs.json`, `russia-colonialism-en.json`, `russia-colonialism-pl.json`, `russia-colonialism-uk.json`, `colonial_full_layer.json` (`-cs`, `-en`, `-pl`, `-uk`), `redirects.json` (przeniesienia adresów dla strony) i `hostile_domains.py` (zasady, które adresy w przypisach są klikalne). Czeski i polski tekst nie jest w pliku obowiązkowy: gdzie brakuje tłumaczenia, w pakiecie jest tekst rosyjski. Identyfikatory obiektów są stałe: powstają z identyfikatorów bazy (T0023, C1193). Strona decolonial.ist budowana jest z tych samych plików.
+
+### Jak zaproponować poprawkę
+
+1. Otwórz plik na GitHubie i kliknij ołówek „Edit” (albo przycisk „Zaproponuj poprawkę na GitHubie” na stronie).
+2. Popraw tekst i na dole kliknij „Propose changes”: GitHub sam utworzy kopię i pull request.
+3. Kontrole formy przejdą automatycznie; treść czytamy my i odpowiadamy w pull requeście.
+
+Widzisz błąd, ale nie chcesz poprawiać go samodzielnie - załóż issue według szablonu. Szczegóły - `CONTRIBUTING.md`.
+
+Licencja: teksty CC BY-SA 4.0, kod Apache-2.0 - `LICENSE.md`.
 
 ---
 

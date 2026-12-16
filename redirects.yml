@@ -4,6 +4,10 @@
 # Draft entries: `python scripts/redirects.py --suggest`. Fields: from, to (list), reason
 # (merged | split | renamed | unpublished), date (YYYY-MM-DD). See scripts/redirects.py.
 #
+# Přesuny adres: identifikátor, který býval v campaigns/ a už tam není. Každý musí být zde.
+#
+# Przeniesienia adresów: identyfikator, który był w campaigns/, a już go tam nie ma. Każdy musi być tutaj.
+#
 # Переноси адрес: ідентифікатор, який лежав у campaigns/ і більше там не лежить. Кожен має бути тут.
 #
 # Переносы адресов: идентификатор, который лежал в campaigns/ и больше там не лежит. Каждый должен быть здесь.

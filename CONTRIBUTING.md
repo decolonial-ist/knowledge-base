@@ -1,6 +1,6 @@
 # How to contribute
 
-[Українською](#українською) · [По-русски](#по-русски)
+[Česky](#česky) · [Polski](#polski) · [Українською](#українською) · [По-русски](#по-русски)
 
 ## Editing in the browser
 
@@ -42,6 +42,96 @@ A factual error, a missing source, a proposal for a new procedure or material - 
 ## License
 
 By submitting a pull request you agree to `LICENSE.md`: texts CC BY-SA 4.0, code Apache-2.0.
+
+---
+
+## Česky
+
+### Úprava v prohlížeči
+
+1. Najděte soubor. Ze stránky webu - tlačítko „Navrhnout úpravu na GitHubu“; v repozitáři - podle identifikátoru: procedura „Systém filtračních táborů“ v první rusko-čečenské válce je `campaigns/C1193/C1193.T0023.yml`.
+2. Klikněte na tužku „Edit this file“. GitHub nabídne vytvoření kopie repozitáře - souhlaste.
+3. Upravte text v bloku `description:` svého jazyka (`cs`, `en`, `pl`, `uk` nebo `ru`). Jedna věta - jeden řádek, mezi odstavci prázdný řádek. Odsazení o dvě mezery před každým řádkem bloku neměňte.
+4. Dole klikněte na „Propose changes“, napište, co a proč jste změnili, a pak na „Create pull request“.
+
+Chcete-li opravit název (techniky, kampaně, aktéra, nástroje, taktiky): anglický je v poli `name` souboru, ostatní jsou v `translations.json` pod identifikátorem souboru (`"T0023"`). V novém souboru můžete název napsat rovnou ve všech jazycích, seznamem pod `name:` (`en: …`, `uk: …`, `ru: …`): automatika nechá v souboru anglický a ostatní přesune do `translations.json`.
+
+Pole `created`, `modified`, `version` a názvy zapsané vedle identifikátorů (`campaign`, `technique`, `actor`, `tool` v proceduře; `parent`, `tactics` v technice; `associated_campaigns` v kampani) neměňte: doplňuje je automatika po přijetí úpravy. Jsou to anglické názvy ze souborů kampaní, technik, aktérů, nástrojů a taktik, aby bylo vidět, co identifikátor znamená; upravují se tam. Procedura může mít několik aktérů nebo nástrojů: pak vypište identifikátory v `actor` nebo `tool`, každý na samostatném řádku (`- S0017`); automatika přepíše pole tak, aby každý název stál vedle svého identifikátoru. Národ se zapisuje názvem s velkým písmenem (`people: Nokhchi`, `people: Ukrainians`); pro skripty na velikosti písmen nezáleží.
+
+### Citace
+
+Každý fakt má citaci zdroje. Pokud je zdroj v archivu, uveďte jeho číslo: `(Citation: 1068)`; čísla jsou v `MATERIALS.md` a na https://archive.decolonial.ist. Pokud tam není, vložte do citace odkaz, bibliografický údaj slovy nebo soubor, zbytek uděláme my:
+
+```
+…drželi až 400 lidí najednou(Citation: https://memohrc.org/ru/reports/...).
+…napočítal v Pjatigorsku 120 zadržených(Citation: Zpráva MVČK o Čečensku, duben 1995).
+…(Citation: sources/zprava-mvck-1995.pdf)      # soubor vložte do složky sources/ ve stejném pull requestu
+```
+
+Takový pull request kontrola označí „zdroje čekají na přijetí“: založíme karty v archivu, přidělíme čísla a nahradíme citace ve vaší větvi. Od vás už není potřeba nic.
+
+### Co se kontroluje automaticky
+
+U každého pull requestu: forma souboru podle schématu (`schema/`), existence všeho, na co soubor odkazuje (technika, aktér, nástroj, číslo karty v archivu), stejná sada citací ve všech jazycích souboru. Je-li kontrola červená, text chyby je pod pull requestem; opravte ji a doplňte tentýž pull request.
+
+Obsah kontroluje člověk: úpravu čteme a odpovídáme v pull requestu. Dvě hlavní pravidla textu: čtenář mu rozumí bez znalosti dějin; je stručný a bez ozdob.
+
+### Co na webu není
+
+Složka `unpublished/` opakuje uspořádání báze a drží to, co na webu není, bez uvedení důvodu v souboru. Odebrat text z webu nebo ho vrátit znamená přesunout soubor mezi `campaigns/` a `unpublished/campaigns/` jedním pull requestem. Pole „publikováno“ v souborech není. Adresa stránky přesunem zaniká: přidejte řádek do `redirects.yml` (starý identifikátor, nová adresa nebo kampaň, důvod `unpublished`), jinak je kontrola červená. Totéž platí, když byla kampaň sloučena s jinou nebo technika rozdělena: `python scripts/redirects.py --suggest` připraví koncept řádků.
+
+### Bez úpravy
+
+Věcná chyba, chybějící zdroj, návrh nové procedury nebo materiálu - issue podle šablony. Čím přesněji je uvedeno místo (identifikátor souboru, věta) a zdroj, tím rychleji to půjde.
+
+### Licence
+
+Odesláním pull requestu souhlasíte s `LICENSE.md`: texty CC BY-SA 4.0, kód Apache-2.0.
+
+---
+
+## Polski
+
+### Poprawka w przeglądarce
+
+1. Znajdź plik. Ze strony - przycisk „Zaproponuj poprawkę na GitHubie”; w repozytorium - według identyfikatora: procedura „System obozów filtracyjnych” w pierwszej wojnie rosyjsko-czeczeńskiej to `campaigns/C1193/C1193.T0023.yml`.
+2. Kliknij ołówek „Edit this file”. GitHub zaproponuje utworzenie kopii repozytorium - zgódź się.
+3. Popraw tekst w bloku `description:` w swoim języku (`cs`, `en`, `pl`, `uk` albo `ru`). Jedno zdanie - jeden wiersz, między akapitami pusty wiersz. Nie ruszaj wcięcia na dwie spacje przed każdym wierszem bloku.
+4. Na dole kliknij „Propose changes”, napisz, co i dlaczego zostało zmienione, a potem „Create pull request”.
+
+Żeby poprawić nazwę (techniki, kampanii, aktora, narzędzia, taktyki): angielska jest w polu `name` pliku, pozostałe w `translations.json` pod identyfikatorem pliku (`"T0023"`). W nowym pliku można zapisać nazwę od razu we wszystkich językach, listą pod `name:` (`en: …`, `uk: …`, `ru: …`): automat zostawi w pliku angielską, a pozostałe przeniesie do `translations.json`.
+
+Nie ruszaj pól `created`, `modified`, `version` ani nazw zapisanych obok identyfikatorów (`campaign`, `technique`, `actor`, `tool` w procedurze; `parent`, `tactics` w technice; `associated_campaigns` w kampanii): wstawia je automat, kiedy poprawka zostaje przyjęta. Są to angielskie nazwy z plików kampanii, technik, aktorów, narzędzi i taktyk, żeby było widać, co oznacza identyfikator; poprawia się je tam. Procedura może mieć kilku aktorów albo kilka narzędzi: wtedy wypisz identyfikatory w `actor` albo `tool`, po jednym w wierszu (`- S0017`); automat przepisze pole tak, żeby każda nazwa stała obok swojego identyfikatora. Naród zapisuje się nazwą wielką literą (`people: Nokhchi`, `people: Ukrainians`); dla skryptów wielkość liter nie ma znaczenia.
+
+### Przypisy
+
+Każdy fakt ma przypis do źródła. Jeśli źródło jest w archiwum, podaj jego numer: `(Citation: 1068)`; numery są w `MATERIALS.md` i na https://archive.decolonial.ist. Jeśli go tam nie ma, wstaw do przypisu link, opis bibliograficzny słowami albo plik, resztę zrobimy my:
+
+```
+…trzymali do 400 osób jednocześnie(Citation: https://memohrc.org/ru/reports/...).
+…naliczył w Piatigorsku 120 zatrzymanych(Citation: Raport MKCK o Czeczenii, kwiecień 1995).
+…(Citation: sources/raport-mkck-1995.pdf)      # plik umieść w folderze sources/ w tym samym pull requeście
+```
+
+Taki pull request kontrola oznaczy jako „źródła czekają na przyjęcie”: założymy karty w archiwum, nadamy numery i zamienimy przypisy w twojej gałęzi. Z twojej strony nic więcej nie trzeba.
+
+### Co jest sprawdzane automatycznie
+
+W każdym pull requeście: forma pliku według schematu (`schema/`), istnienie wszystkiego, do czego plik się odwołuje (technika, aktor, narzędzie, numer karty w archiwum), ten sam zestaw przypisów we wszystkich językach pliku. Jeśli kontrola jest czerwona, treść błędu jest pod pull requestem; popraw go i uzupełnij ten sam pull request.
+
+Treść sprawdza człowiek: czytamy poprawkę i odpowiadamy w pull requeście. Dwie główne zasady tekstu: jest zrozumiały bez przygotowania historycznego; jest krótki i bez ozdobników.
+
+### Czego nie ma na stronie
+
+Folder `unpublished/` powtarza układ bazy i przechowuje to, czego nie ma na stronie, bez podawania przyczyny w pliku. Zdjąć tekst ze strony albo go przywrócić to przenieść plik między `campaigns/` a `unpublished/campaigns/` jednym pull requestem. Pola „opublikowano” w plikach nie ma. Adres strony po przeniesieniu przestaje działać: dodaj wiersz do `redirects.yml` (stary identyfikator, nowy adres albo kampania, przyczyna `unpublished`), inaczej kontrola będzie czerwona. Tak samo, kiedy kampanię połączono z inną albo technikę podzielono: `python scripts/redirects.py --suggest` przygotuje szkic wierszy.
+
+### Bez poprawiania
+
+Błąd w faktach, brak źródła, propozycja nowej procedury albo materiału - issue według szablonu. Im dokładniej podane jest miejsce (identyfikator pliku, zdanie) i źródło, tym szybciej pójdzie.
+
+### Licencja
+
+Wysyłając pull request, zgadzasz się z `LICENSE.md`: teksty CC BY-SA 4.0, kod Apache-2.0.
 
 ---
 
