@@ -4,17 +4,24 @@ created: 2026-04-26
 modified: 2026-08-09
 version: '1.1'
 kind: tool
-name:
-  en: Propaganda
-  uk: Пропаганда
-  ru: Пропаганда
+name: Propaganda
 contributors: []
 description:
+  cs: |-
+    Státní institucionální aparát masového ideologického působení, formování vědomí a kognitivní kontroly.
+    Zahrnoval specializované stranické struktury (zejména oddělení agitace a propagandy ústředního výboru) a také mocí zcela ovládaný tisk, systém masových akcí, kinematografii a literaturu.
+    Agresor ho používal k nahrazování skutečných dějin umělými imperiálně-komunistickými mýty, k totálnímu ideologickému zpracování obyvatelstva a k cílevědomé výchově fanatického totalitního typu osobnosti, slepě oddaného režimu a krutého k jinak smýšlejícím.
+    Propagandistická mašinerie byla základním mechanismem legitimizace státního násilí a maskování politiky nucené asimilace.
   en: |-
     A state institutional apparatus of mass ideological influence, formatting of consciousness, and cognitive control.
     It included specialized party structures (in particular, the agitation and propaganda departments of the Central Committee), as well as the press, the system of mass events, cinema, and literature, all fully controlled by the authorities.
     It was used by the aggressor to replace real history with artificial imperial-communist myths, to subject the population to total ideological indoctrination, and to deliberately cultivate a fanatical totalitarian personality type, blindly devoted to the regime and cruel toward dissenters.
     The propaganda machine served as the basic mechanism for legitimizing state violence and masking the policy of forced assimilation.
+  pl: |-
+    Państwowy, instytucjonalny aparat masowego oddziaływania ideologicznego, formatowania świadomości i kontroli poznawczej.
+    Obejmował wyspecjalizowane struktury partyjne (w szczególności wydziały agitacji i propagandy KC), a także całkowicie kontrolowane przez władzę: prasę, system imprez masowych, kinematografię i literaturę.
+    Agresor używał go do zastępowania rzeczywistej historii sztucznymi mitami imperialno-komunistycznymi, do totalnego ideologicznego urabiania ludności i do celowego wychowywania fanatycznego, totalitarnego typu osobowości - ślepo oddanego reżimowi i okrutnego wobec inaczej myślących.
+    Machina propagandowa była podstawowym mechanizmem legitymizacji przemocy państwowej i maskowania polityki przymusowej asymilacji.
   uk: |-
     Державний інституційний апарат масового ідеологічного впливу, форматування свідомості та когнітивного контролю.
     Включав спеціалізовані партійні структури (зокрема агітаційно-пропагандистські відділи ЦК), а також повністю підконтрольні владі пресу, систему масових заходів, кінематограф і літературу.

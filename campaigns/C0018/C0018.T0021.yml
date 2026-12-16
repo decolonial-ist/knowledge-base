@@ -1,35 +1,31 @@
 type: procedure
 id: C0018.T0021
 campaign:
-  C0018:
-    en: The Case of Pavlo Polubotok (1723)
-    uk: Справа Павла Полуботка (1723)
-    ru: Дело Павла Полуботка (1723)
+  C0018: The Case of Pavlo Polubotok (1723)
 created: 2026-04-29
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: ukrainians
+  T0021: Neutralization of the Opposition
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Zatčení zastupujícího hetmana a staršiny v Petrohradě za petice na obranu autonomních práv.
+    Petr připravoval exemplární zúčtování: „Petr I. plánoval uspořádat exemplární proces s P. Polubotkem a jeho stoupenci, obvinit je z ‚velezrady‘ a zlikvidovat ukrajinskou autonomii. K tomuto účelu byl zřízen zvláštní Generální soud“(Citation: 207).
+    Plán zmařila jen vězňova smrt: hetman „zemřel 21. prosince 1724 (podle starého stylu) na zápal plic“(Citation: 207).
   en: |-
     The arrest of the acting hetman and officers in St. Petersburg for petitions defending autonomous rights.
     Peter was preparing a demonstrative reprisal: "Peter I planned to hold a show trial of Polubotok and his associates, accuse them of 'high treason,' and liquidate the Ukrainian autonomy. A special General Court was created for this purpose"(Citation: 207).
     Only the prisoner's death derailed the plan: the hetman "died on December 21, 1724 (O.S.) of pneumonia"(Citation: 207).
+  pl: |-
+    Aresztowanie hetmana nakaźnego i starszyzny w Petersburgu za supliki w obronie praw autonomii.
+    Piotr szykował pokazowe rozprawienie się z nimi: „Piotr I planował przeprowadzić proces pokazowy P. Połubotka i jego stronników, oskarżyć ich o «zdradę stanu» i zlikwidować ukraińską autonomię. W tym celu utworzono specjalny Sąd Generalny”(Citation: 207).
+    Plan pokrzyżowała dopiero śmierć więźnia: hetman „zmarł 21 grudnia 1724 r. (według st. st.) na zapalenie płuc”(Citation: 207).
   uk: |-
     Арешт наказного гетьмана та старшини в Петербурзі за чолобитні на захист автономних прав.
     Петро готував показову розправу: «Петро I планував провести показовий процес над П.Полуботком і його однодумцями, звинуватити їх у „державній зраді“ та ліквідувати українську автономію. Для цієї мети було створено спеціальний Ґенеральний суд»(Citation: 207).

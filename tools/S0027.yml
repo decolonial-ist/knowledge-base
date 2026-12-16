@@ -4,16 +4,21 @@ created: 2026-11-14
 modified: 2026-11-14
 version: '1.0'
 kind: tool
-name:
-  en: Puppet Militias
-  uk: Маріонеткові ополчення
-  ru: Марионеточные ополчения
+name: Puppet Militias
 contributors: []
 description:
+  cs: |-
+    Ozbrojené oddíly, které kolonizátor vytváří, vyzbrojuje a řídí, ale vydává je za místní.
+    Kolonizátor je nazývá „sebeobranou“ nebo „domobranou“ a popírá, že tam bojují jeho vojska.
+    Tak působily oddíly loutkové opozice v Čečenské republice Ičkerii v roce 1994, „Krymská sebeobrana“ a kozácké skupiny na Krymu v roce 2014 a ozbrojené skupiny na východě Ukrajiny od roku 2014(Citation: 27)(Citation: 1086)(Citation: 2229)(Citation: 2286).
   en: |-
     Armed units that the colonizer creates, arms and directs while passing them off as local.
     The colonizer calls them "self-defense" or "militia" and denies that its own troops are fighting there.
     This is how the units of the puppet opposition acted in the Chechen Republic of Ichkeria in 1994, the "Crimean Self-Defense" and Cossack groups in Crimea in 2014, and the armed groups in eastern Ukraine from 2014 onward(Citation: 27)(Citation: 1086)(Citation: 2229)(Citation: 2286).
+  pl: |-
+    Uzbrojone oddziały, które kolonizator tworzy, uzbraja i którymi kieruje, a które przedstawia jako miejscowe.
+    Kolonizator nazywa je „samoobroną” albo „opołczeniem” i zaprzecza, że walczą w nich jego wojska.
+    Tak działały oddziały marionetkowej opozycji w Czeczeńskiej Republice Iczkerii w 1994 roku, „Samoobrona Krymu” i grupy kozackie na Krymie w 2014 roku oraz grupy zbrojne na wschodzie Ukrainy od 2014 roku(Citation: 27)(Citation: 1086)(Citation: 2229)(Citation: 2286).
   uk: |-
     Озброєні загони, які колонізатор створює, озброює та скеровує, а видає за місцевих.
     Колонізатор називає їх «самообороною» або «ополченням» і заперечує, що там воюють його війська.

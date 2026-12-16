@@ -3,15 +3,23 @@ id: C1180
 created: 2026-08-29
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1943-02-11
 last_seen: 1949-02-28
 contributors: []
-name:
-  en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-  uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-  ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+name: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 description:
+  cs: |-
+    23. února 1944 SSSR vysídlil celý čečenský národ z rodné země do Kazachstánu a Kirgizie (dnešní Kyrgyzstán).
+    Deportace se týkala všech do jednoho - je to vidět z čísel: podle sčítání lidu z roku 1939 žilo v Čečensko-Ingušsku 387,5 tisíce Čečenců(Citation: 533) a k 1. březnu 1944 sovětská NKVD (předchůdce dnešní FSB) ohlásila 387 229 deportovaných Čečenců - spolu s Inguši 478 479 lidí(Citation: 260).
+    Kolonizátor toto vysídlení nazval operací „Čečevica“: historik P. M. Poljan píše, že už v listopadu 1943 náměstek lidového komisaře (ministra) vnitra Černyšov projednával s náčelníky regionálních správ NKVD „otázky spojené s chystanou operací ‚Čečevica‘ — deportací asi 0,5 milionu Vajnachů (Čečenců a Ingušů)“(Citation: 533).
+    Nejvyšší orgán okupační moci („politbyro ÚV VKS(b)“) projednával vysídlení už rok před ohlášenou záminkou - obviněním národa z napomáhání Němcům: 11. února 1943 se už mluvilo o termínech a Stalin „se přiklonil k druhému návrhu“ - vysídlit po vyhnání Němců z Kavkazu(Citation: 260).
+    Bývalý lidový komisař (ministr) vnitra republiky Albogačijev v roce 1963 přiznal: „Opakuji ještě jednou - pro vysídlení Čečenců a Ingušů nebyly žádné důvody. Potvrdil to i sám Berija během procesu, který se s ním vedl v roce 1953“(Citation: 125).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Vše uvedené umožňuje s jistotou kvalifikovat deportaci, v tomto případě Čečenců a Ingušů, jako nejtěžší zločin - genocidu“(Citation: 125).
+    Historik D. A. Chožajev píše: „druhý pokus o zničení Čečenců byl podniknut v roce 1944, kdy byl celý národ vyhnán z rodné země a deportován do Střední Asie a Kazachstánu“(Citation: 95).
+    26. dubna 1991 kolonizátor uznal genocidu vlastním zákonem - v článku 2 zákona RSFSR „O rehabilitaci represovaných národů“ stojí: „Za represované se uznávají národy..., vůči nimž byla na základě národnostní nebo jiné příslušnosti prováděna na státní úrovni politika pomluv a genocidy, doprovázená jejich násilným přesídlením...“(Citation: 550).
+    Evropský parlament v roce 2004 v rezoluci uznal: „deportace celého čečenského národa do Střední Asie dne 23. února 1944 na Stalinův rozkaz představuje akt genocidy ve smyslu IV. haagské úmluvy z roku 1907 a Úmluvy o zabránění a trestání zločinu genocidia, kterou přijalo Valné shromáždění OSN dne 9. prosince 1948“(Citation: 551).
+    Nejvyšší rada Ukrajiny v usnesení z 18. října 2022 odsoudila „mezinárodní zločiny spáchané ruskou federací během první (1994-1996) a druhé (1999-2009) války proti Čečenské republice Ičkerii, politiku genocidy čečenského národa, navazující na zločinné činy carského režimu z let 1817-1864 a sovětské moci z roku 1944“(Citation: 552).
   en: |-
     On 23 February 1944 the USSR deported the entire Chechen people from their native land to Kazakhstan and Kirghizia (today's Kyrgyzstan).
     The deportation was total - the numbers show it: the 1939 census counted 387.5 thousand Chechens in Checheno-Ingushetia(Citation: 533), and by 1 March 1944 the Soviet NKVD (predecessor of today's FSB) reported 387,229 deported Chechens - 478,479 people together with the Ingush(Citation: 260).
@@ -25,6 +33,17 @@ description:
     On 26 April 1991 the colonizer acknowledged the genocide by its own law - Article 2 of the RSFSR law "On the Rehabilitation of Repressed Peoples" states: "Repressed peoples are recognized to be those peoples... against whom, on grounds of national or other identity, a state-level policy of slander and genocide was carried out, accompanied by their forcible resettlement..."(Citation: 550).
     In 2004 the European Parliament recognized in a resolution: "the deportation of the entire Chechen people to Central Asia on 23 February 1944 on the orders of Stalin constitutes an act of genocide within the meaning of the Fourth Hague Convention of 1907 and the Convention for the Prevention and Repression of the Crime of Genocide adopted by the UN General Assembly on 9 December 1948"(Citation: 551).
     In its resolution of 18 October 2022 the Verkhovna Rada of Ukraine condemned "the international crimes committed by the russian federation during the first (1994-1996) and second (1999-2009) wars against the Chechen Republic of Ichkeria, the policy of genocide of the Chechen people, following the criminal actions of the tsarist regime of 1817-1864 and of the soviet authorities of 1944"(Citation: 552).
+  pl: |-
+    23 lutego 1944 roku ZSRR wysiedlił cały naród czeczeński z ojczystej ziemi do Kazachstanu i Kirgizji (dzisiejszy Kirgistan).
+    Deportacja objęła wszystkich bez wyjątku - widać to po liczbach: według spisu z 1939 roku w Czeczeno-Inguszetii mieszkało 387,5 tysiąca Czeczenów(Citation: 533), a do 1 marca 1944 roku sowieckie NKWD (poprzednik dzisiejszej FSB) zameldowało o 387 229 deportowanych Czeczenach - razem z Inguszami 478 479 osób(Citation: 260).
+    Kolonizator nazwał to wysiedlenie operacją „Czeczewica”: historyk P. M. Polan pisze, że już w listopadzie 1943 roku zastępca ludowego komisarza (ministra) spraw wewnętrznych Czernyszow omawiał z naczelnikami regionalnych zarządów NKWD „kwestie związane z planowaną operacją «Czeczewica» — deportacją około 0,5 mln Wajnachów (Czeczenów i Inguszów)”(Citation: 533).
+    Najwyższy organ władzy okupacyjnej („Biuro Polityczne KC WKP(b)”) omawiał wysiedlenie jeszcze rok przed ogłoszonym pretekstem - oskarżeniem narodu o pomaganie Niemcom: 11 lutego 1943 roku mowa była już o terminach, a Stalin „skłonił się ku drugiej propozycji” - wysiedlić po wypędzeniu Niemców z Kaukazu(Citation: 260).
+    Były ludowy komisarz (minister) spraw wewnętrznych republiki Ałbogaczijew przyznał w 1963 roku: „Powtarzam raz jeszcze - nie było żadnych powodów do wysiedlenia Czeczenów i Inguszów. Potwierdził to i sam Beria podczas swojego procesu w 1953 roku”(Citation: 125).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Wszystko to pozwala z pewnością zakwalifikować deportację, w tym wypadku Czeczenów i Inguszów, jako najcięższą zbrodnię - ludobójstwo”(Citation: 125).
+    Historyk D. A. Chożajew pisze: „drugą próbę zniszczenia Czeczenów podjęto w 1944 roku, kiedy cały naród spędzono z ojczystej ziemi i deportowano do Azji Środkowej i Kazachstanu”(Citation: 95).
+    26 kwietnia 1991 roku kolonizator uznał ludobójstwo własną ustawą - w artykule 2 ustawy RFSRR „O rehabilitacji represjonowanych narodów” napisano: „Za represjonowane uznaje się narody..., wobec których ze względu na przynależność narodową lub inną prowadzono na szczeblu państwowym politykę oszczerstw i ludobójstwa, której towarzyszyło ich przymusowe przesiedlenie...”(Citation: 550).
+    Parlament Europejski w 2004 roku uznał w rezolucji: „deportacja całego narodu czeczeńskiego do Azji Środkowej 23 lutego 1944 roku na rozkaz Stalina stanowi akt ludobójstwa w rozumieniu IV konwencji haskiej z 1907 roku oraz Konwencji w sprawie zapobiegania i karania zbrodni ludobójstwa, przyjętej przez Zgromadzenie Ogólne ONZ 9 grudnia 1948 roku”(Citation: 551).
+    Rada Najwyższa Ukrainy w uchwale z 18 października 2022 roku potępiła „zbrodnie międzynarodowe popełnione przez federację rosyjską podczas pierwszej (1994-1996) i drugiej (1999-2009) wojny przeciwko Czeczeńskiej Republice Iczkerii, politykę ludobójstwa Narodu Czeczeńskiego, kontynuującą zbrodnicze działania reżimu carskiego z lat 1817-1864 i władzy sowieckiej z 1944 roku”(Citation: 552).
   uk: |-
     23 лютого 1944 року СРСР депортував увесь чеченський народ з рідної землі до Казахстану й Киргизії (нинішній Киргизстан).
     Депортація була поголовною - це видно з чисел: за переписом 1939 року в Чечено-Інгушетії жило 387,5 тисячі чеченців(Citation: 533), і до 1 березня 1944 року радянський НКВД (попередник сучасної ФСБ) відзвітував про 387 229 депортованих чеченців - разом з інгушами 478 479 людей(Citation: 260).

@@ -1,37 +1,33 @@
 type: procedure
 id: C1189.T0032
 campaign:
-  C1189:
-    en: 'First World War in Chechnya: removal of the "unreliable element" into the "Savage Division", extraordinary security and mobilization of strikers (1914-1917)'
-    uk: 'Перша світова війна в Чечні: вивіз «ненадійного елементу» в «Дику дивізію», надзвичайна охорона і мобілізація страйкарів (1914-1917)'
-    ru: 'Первая мировая война в Чечне: вывоз «ненадежного элемента» в «Дикую дивизию», чрезвычайная охрана и мобилизация бастующих (1914-1917)'
+  C1189: 'First World War in Chechnya: removal of the "unreliable element" into the "Savage Division", extraordinary security and mobilization of strikers (1914-1917)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: nokhchi
+  T0032: Legal Segregation of the Population
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Ruské impérium 13. srpna 1914 převedlo Těrskou oblast do stavu „mimořádné ochrany“ - imperiálního režimu, který obyvatele podřizoval mimosoudním pravomocem správy, - a poté správa oblasti vydala rozkaz „o ochraně klidu v podnicích“, podle něhož o osudu „narušitelů klidu“ rozhodovaly vojenské soudy(Citation: 125).
+    Jak to fungovalo, je vidět na stávce z května 1916 na grozněnských ropných polích: správa poslala na ropná pole ozbrojené kozáky, ti zatkli 13 dělníků a, jak poznamenávají historici J. Z. Achmadov a E. Ch. Chasmagomadov, „všichni zatčení se ukázali být muslimy“(Citation: 125).
+    Dalších devět dělníků zatkla policie první den stávky - za to, že spustili poplašné tovární sirény(Citation: 125).
   en: |-
     On 13 August 1914 the Russian Empire placed the Terek oblast under the regime of "extraordinary security" - an imperial regime that handed the residents over to the extrajudicial powers of the administration - and then the oblast administration issued an order "on the protection of tranquility at the enterprises", under which the fate of "violators of tranquility" was decided by military courts(Citation: 125).
     How this worked can be seen from the strike of May 1916 at the Grozny oil fields: the administration brought armed Cossacks onto the fields, they arrested 13 workers, and, as historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov remark, "all those arrested turned out to be Muslims"(Citation: 125).
     The police arrested nine more workers on the first day of the strike - for sounding the alarm whistles of the plants(Citation: 125).
+  pl: |-
+    13 sierpnia 1914 roku Imperium Rosyjskie wprowadziło w obwodzie terskim stan „ochrony nadzwyczajnej” - imperialny reżim, który oddawał mieszkańców pod pozasądowe uprawnienia administracji, - a następnie administracja obwodu wydała rozkaz „o ochronie spokoju w przedsiębiorstwach”, na mocy którego o losie „zakłócających spokój” decydowały sądy wojskowe(Citation: 125).
+    Jak to działało, widać po strajku z maja 1916 roku na grozneńskich polach naftowych: administracja wprowadziła na pola uzbrojonych Kozaków, ci aresztowali 13 robotników i, jak zauważają historycy J. Z. Achmadow i E. Ch. Chasmagomadow, „wszyscy aresztowani okazali się muzułmanami”(Citation: 125).
+    Jeszcze dziewięciu robotników policja aresztowała pierwszego dnia strajku - za to, że włączyli alarmowe syreny fabryczne(Citation: 125).
   uk: |-
     Російська імперія 13 серпня 1914 року перевела Терську область на положення «надзвичайної охорони» - імперський режим, що віддавав жителів під позасудові повноваження адміністрації, - а потім адміністрація області видала наказ «про охорону спокою на підприємствах», за яким долю «порушників спокою» вирішували військові суди(Citation: 125).
     Як це працювало, видно по страйку травня 1916 року на грозненських промислах: адміністрація ввела на промисли озброєних козаків, ті заарештували 13 робітників, і, як зауважують історики Я. З. Ахмадов і Е. Х. Хасмагомадов, «усі заарештовані виявилися мусульманами»(Citation: 125).

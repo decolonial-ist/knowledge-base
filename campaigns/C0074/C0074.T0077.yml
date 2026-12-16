@@ -1,31 +1,31 @@
 type: procedure
 id: C0074.T0077
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-04-27
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: ukrainians
+  T0077: Punitive Expeditions
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Odpor vesnic zabrané Ukrajiny vázal vojska po celý rok 1919.
+    Velitel Ukrajinského frontu RSFSR Antonov-Ovsejenko 18. dubna 1919 hlásil vrchnímu veliteli ozbrojených sil RSFSR Vacetisovi, že vojska pro Jižní front nedá: „Právě teď probíhá úporný boj u Šepetivky a Tiraspolu a úporný zápas s kulackými povstáními všude“.
+    Vacetis na hlášení napsal: „Rozkaz splnit a podat hlášení“(Citation: 571).
+    O dva týdny později, 3. května 1919, Antonov-Ovsejenko odmítnutí zopakoval a uvedl rozsah: „30 verst od Kyjeva je kulacké povstání, až tři tisíce dobře ozbrojených mužů s 8 děly“.
+    Vacetis odpověděl stejně jako předtím: „Opakuji, že rozkaz musí být splněn“(Citation: 572).
+
+    Pro velení nebyli ukrajinští rolníci, kteří povstali proti záboru, protivníkem, ale překážkou zásobování frontu: ukrajinskou vesnici považovalo za týl, který je třeba udržovat v pořádku, zatímco hlavní síly plní úkoly Moskvy.
+
+    Na vesnice, které povstaly, střílelo i lodní dělostřelectvo: 2.-5. května 1919 ozbrojené parníky Dněperské říční flotily ostřelovaly Černobyl, Pljuty a Trypillja, které drželi povstalci - lodě „Arnold“, „Věrnyj“ a „Admiral“ jsou v operačním hlášení uvedeny jmenovitě(Citation: 565).
+
+    25. května 1919, když pro armády frontu shrnoval výsledky bojů s ukrajinskými jednotkami velitele Hryhorjeva, které povstaly proti sovětské moci, rozepsal Antonov-Ovsejenko armádám postup vyčišťování: ty, kdo se vzdali, předávat vojenským tribunálům sovětské moci, „pohlaváry a velitele“ oddělovat zvlášť a vesnice v místech působení armád odzbrojovat a předtím vzít rukojmí; rozkaz spolu s ním podepsali komisař Savickij a náčelník štábu Babin(Citation: 580).
   en: |-
     The resistance of the villages of captured Ukraine tied down troops for the whole of 1919.
     On 18 April 1919 Antonov-Ovseenko, commander of the RSFSR's Ukrainian Front, reported to Vatsetis, commander-in-chief of the RSFSR armed forces, that he would give no troops for the Southern Front: "Right now there is hard fighting at Shepetivka and Tiraspol and a hard struggle with kulak uprisings everywhere."
@@ -38,6 +38,18 @@ description:
     Naval artillery was turned on the risen villages too: on 2-5 May 1919 the armed steamers of the Dnipro river flotilla shelled Chornobyl, Pliuty and Trypillia, held by the insurgents - the vessels "Arnold," "Verny" and "Admiral" are named in the operational summary one by one(Citation: 565).
 
     On 25 May 1919, summing up for the armies of the front the fighting against the Ukrainian units of commander Hryhoriv, who had risen against the Soviet authority, Antonov-Ovseenko laid down the order of the mopping-up: those who surrendered were to be handed to the military tribunals of the Soviet authority, "ringleaders and chiefs" singled out separately, and the villages in the armies' areas of operation disarmed with the taking of hostages; the order was signed with him by commissar Savitsky and chief of staff Babin(Citation: 580).
+  pl: |-
+    Opór wsi zagarniętej Ukrainy związał wojska na cały 1919 rok.
+    Dowódca Frontu Ukraińskiego RFSRR Antonow-Owsiejenko 18 kwietnia 1919 roku meldował głównodowodzącemu siłami zbrojnymi RFSRR Wacetisowi, że wojsk dla Frontu Południowego nie da: „Teraz toczy się zacięty bój pod Szepetówką i Tyraspolem oraz zacięta walka z kułackimi powstaniami wszędzie”.
+    Wacetis napisał na meldunku: „Rozkaz wykonać i zameldować”(Citation: 571).
+    Dwa tygodnie później, 3 maja 1919 roku, Antonow-Owsiejenko powtórzył odmowę i podał skalę: „30 wiorst od Kijowa kułackie powstanie, do trzech tysięcy dobrze uzbrojonych z 8 działami”.
+    Wacetis odpowiedział tak samo: „Powtarzam, że rozkaz ma być wykonany”(Citation: 572).
+
+    Dla dowództwa ukraińscy chłopi, którzy powstali przeciw zaborowi zasobów, byli nie przeciwnikiem, lecz przeszkodą w zaopatrzeniu frontu: ukraińską wieś uważało ono za tyły, które należy utrzymywać w porządku, podczas gdy główne siły wykonują zadania Moskwy.
+
+    Przeciw wsiom, które powstały, szła też artyleria okrętowa: 2-5 maja 1919 roku uzbrojone parowce Dnieprzańskiej Flotylli Rzecznej ostrzeliwały zajęte przez powstańców Czarnobyl, Pluty i Trypol - statki „Arnold”, „Wiernyj” i „Admirał” wymieniono w komunikacie operacyjnym z nazwy(Citation: 565).
+
+    25 maja 1919 roku, podsumowując armiom frontu walki z ukraińskimi oddziałami dowódcy Hryhorjewa, które powstały przeciw władzy sowieckiej, Antonow-Owsiejenko rozpisał armiom porządek czyszczenia terenu: tych, którzy się poddali, przekazywać trybunałom wojskowym władzy sowieckiej, „hersztów i naczelników” wydzielać osobno, a wsie w miejscach działań armii rozbrajać, wziąwszy zakładników; rozkaz podpisali razem z nim komisarz Sawicki i szef sztabu Babin(Citation: 580).
   uk: |-
     Опір сіл захопленої України зв'язав війська на весь 1919 рік.
     Командувач Українського фронту РСФРР Антонов-Овсєєнко 18 квітня 1919 року доповідав головнокомандувачу збройних сил РСФРР Вацетісу, що військ для Південного фронту не дасть: «Зараз іде впертий бій біля Шепетівки й Тирасполя і вперта боротьба з куркульськими повстаннями повсюдно».

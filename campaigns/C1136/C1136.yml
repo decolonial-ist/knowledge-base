@@ -3,15 +3,21 @@ id: C1136
 created: 2026-06-25
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1818-09-01
 last_seen: 1818-12-31
 contributors: []
-name:
-  en: Exploitation of the village of Solzha (Sunzhenskaya) as a resource base and its punitive devastation for the armed resistance of the Nokhchi (1818)
-  uk: Експлуатація села Сольжа (Сунженська) як ресурсної бази та його каральне розорення за збройну відсіч Нохчі (1818)
-  ru: Эксплуатация села Сольжа (Сунженская) как ресурсной базы и его карательное разорение за вооружённый отпор нохчи (1818)
+name: Exploitation of the village of Solzha (Sunzhenskaya) as a resource base and its punitive devastation for the armed resistance of the Nokhchi (1818)
 description:
+  cs: |-
+    V roce 1818, už po postavení pevnosti Groznaja na zabrané zemi, využívalo Ruské impérium blízkou vesnici Solža (Sunženskaja) jako zásobovací základnu posádky a potom ji zpustošilo, když obyvatelé odmítli vydat jednoho ze svých sousedů a chopili se zbraní.
+    Historik D. A. Chožajev zaznamenává zpustošení Solži (Sunženské), jehož následkem „většina mírných okolních aulů uprchla do hor a kvetoucí břehy od té doby nadlouho zpustly“(Citation: 95).
+    Imperiální generál Jermolov ve svých „Zápiscích“ dosvědčuje, že dříve nařizoval vojskům vesnici šetřit, aby pevnost „z ní mohla dostávat všechno potřebné“.
+    Když vojáci brali jednomu obyvateli vola, „kterého nazýval svým“, vystřelil ten muž na vojáka; obyvatelé ho odmítli vydat a prohlásili, „že toho, kdo střílel na vojáka, nevydají a budou se bránit, pokud vojska přijdou“.
+    Když náčelník štábu sboru „šel sám s několika rotami“, „byl uvítán výstřely“.
+    Rodiny a majetek byly odeslány předem, obranu drželi jen muži.
+    Vojskům bylo nařízeno odříznout ústup - „přetnout ústupovou cestu v lese“, ale obránci se stáhli dřív.
+    Teprve potom vojska vstoupila do opuštěné vesnice a několik dní z ní odvážela „obilí, píci a dřevo vhodné na stavbu“(Citation: 96).
   en: |-
     In 1818, after the fortress of Groznaya had already been built on seized land, the Russian Empire used the nearby village of Solzha (Sunzhenskaya) as a resource base for the garrison, and then devastated it when its inhabitants refused to hand over a fellow villager and took up arms.
     Historian D. A. Khozhaev records the devastation of Solzha (Sunzhenskaya), as a consequence of which "most of the peaceful surrounding auls fled to the mountains, and the flourishing riverbanks stood deserted for a long time thereafter"(Citation: 95).
@@ -21,6 +27,15 @@ description:
     The families and property had been sent away in advance; the defense was held by the men alone.
     The troops were ordered to cut off the retreat — "to intercept the withdrawal in the forest" — but the defenders had pulled back earlier.
     Only after this did the troops enter the abandoned village, spending several days carting away from it "grain, forage, and timber fit for construction"(Citation: 96).
+  pl: |-
+    W 1818 roku, już po zbudowaniu twierdzy Groznaja na odebranej ziemi, Imperium Rosyjskie wykorzystywało pobliską wieś Solża (Sunżenskaja) jako bazę zasobów garnizonu, a potem ją spustoszyło, gdy mieszkańcy odmówili wydania współmieszkańca i chwycili za broń.
+    Historyk D. A. Chożajew odnotowuje spustoszenie Solży (Sunżenskiej), w następstwie którego „większość pokojowych okolicznych aułów uciekła w góry, a kwitnące brzegi od tej pory na długo opustoszały”(Citation: 95).
+    Imperialny generał Jermołow w swoich „Zapiskach” zaświadcza, że wcześniej żądał od wojsk, by oszczędzały wieś, żeby twierdza „mogła dostawać z niej wszystko, czego potrzebuje”.
+    Gdy żołnierze odbierali mieszkańcowi wołu, „którego nazywał on swoim”, ten strzelił do żołnierza; mieszkańcy odmówili wydania go i oświadczyli, „że tego, kto strzelał do żołnierza, nie oddadzą i będą się bronić, jeśli przyjdą wojska”.
+    Gdy szef sztabu korpusu „poszedł sam z kilkoma kompaniami”, „powitano go strzałami”.
+    Rodziny i dobytek odesłano wcześniej, bronili się sami mężczyźni.
+    Wojskom kazano zamknąć drogę odwrotu - „odciąć odwrót w lesie”, ale obrońcy wycofali się wcześniej.
+    Dopiero potem wojska weszły do opuszczonej wsi i przez kilka dni wywoziły z niej „zboże, paszę i drewno zdatne na budowę”(Citation: 96).
   uk: |-
     У 1818 році, вже після зведення фортеці Грозної на відібраній землі, Російська імперія використовувала розташоване поруч село Сольжа (Сунженська) як ресурсну базу гарнізону, а потім розорила його, коли жителі відмовилися видати односельця і взялися за зброю.
     Історик Д. А. Хожаєв фіксує розорення Сольжі (Сунженської), наслідком якого стало те, що «більша частина мирних навколишніх аулів утекла в гори, і квітучі береги відтоді надовго спорожніли»(Citation: 95).

@@ -1,35 +1,31 @@
 type: procedure
 id: C1161.T0140
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-07-21
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Fezeho jarní tažení (únor-duben 1837) prosekávalo čečenské lesy pro vojenské cesty.
+    Podle Rozenových hlášení ministru války Černyšovovi: v únoru byla prosekána cesta „v lesích přes Kačalykovské hory podél Mičiku a mezi auly Kazbek a Aku-jurt“; hlášení z 12. dubna uvádí, že březnový pochod šel „průsekem, který prosekal v únoru tohoto roku“; sám Feze koncem února postupoval tak, že „upravoval soumarskou stezku na cestu sjízdnou pro jakékoli náklady“(Citation: 105).
+    Průseky a cesty v lesích připravovaly čečenská společenství o přirozenou ochranu a otevíraly vojskům trvalý přístup do nitra země.
   en: |-
     Feze's spring tour (February-April 1837) cut military roads through the Chechen forests.
     According to Rozen's reports to Minister of War Chernyshev: in February a road was cut "in the forests through the Qachqalyq mountains along the Michik and between the auls of Kazbek and Aku-yurt"; the report of 12 April notes that the March march went "by the clearing cut by him in February of this year"; Feze himself moved at the end of February "working the pack trail into a road fit for the passage of all kinds of loads"(Citation: 105).
     Clearings and roads through the forests deprived the Chechen communities of their natural protection and opened the troops permanent access into the depth of the country.
+  pl: |-
+    Wiosenny objazd Fezego (luty-kwiecień 1837) przerąbywał czeczeńskie lasy pod drogi wojskowe.
+    Według raportów Rozena dla ministra wojny Czernyszowa: w lutym wyrąbano drogę „w lasach przez góry kaczałykowskie wzdłuż Micziku i między aułami Kazbek i Aku-jurt”; raport z 12 kwietnia odnotowuje, że marcowy marsz szedł „przesieką wyrąbaną przez niego w lutym tego roku”; sam Feze pod koniec lutego posuwał się, „przerabiając ścieżkę dla zwierząt jucznych w drogę zdatną do przewozu wszelkich ciężarów”(Citation: 105).
+    Przesieki i drogi w lasach pozbawiały czeczeńskie społeczności naturalnej ochrony i otwierały wojskom stały dostęp w głąb kraju.
   uk: |-
     Весняний тур Фезе (лютий-квітень 1837) прорубував чеченські ліси під військові дороги.
     За рапортами Розена військовому міністру Чернишову: у лютому прорубано дорогу «в лісах через Качаликівські гори по Мічику і між аулами Казбеком і Аку-юртом»; рапорт від 12 квітня зазначає, що березневий марш ішов «просікою, прорубаною ним у лютому місяці цього року»; сам Фезе наприкінці лютого рухався, «розробляючи в'ючну стежку в придатну дорогу для проїзду всяких вантажів»(Citation: 105).

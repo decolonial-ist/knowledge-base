@@ -4,24 +4,21 @@ created: 2026-08-06
 modified: 2026-08-06
 version: '1.0'
 parent:
-  T0162:
-    en: Reprisals against Prisoners and Detainees
-    uk: Розправи над полоненими й затриманими
-    ru: Расправы над пленными и задержанными
+  T0162: Reprisals against Prisoners and Detainees
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Killing of Those Who Surrender
-  uk: Вбивство тих, хто здається
-  ru: Убийство сдающихся
+  TA0004: Defense Impairment
+name: Killing of Those Who Surrender
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou zabíjet ty, kdo skládají zbraně a vzdávají se.
+    Je to zakázáno článkem 23(c) Haagského řádu - „zabít nebo zranit nepřítele, který složil zbraně... a vzdal se“ - a Římským statutem (článek 8(2)(b)(vi)).
   en: |-
     Aggressors may kill those who lay down their arms and surrender.
     This is prohibited by Article 23(c) of the Hague Regulations - "to kill or wound an enemy who, having laid down his arms... has surrendered" - and by the Rome Statute (Article 8(2)(b)(vi)).
+  pl: |-
+    Agresorzy mogą zabijać tych, którzy składają broń i się poddają.
+    Zabrania tego artykuł 23(c) Regulaminu haskiego - „zabijać lub zadawać rany nieprzyjacielowi, który złożył broń... zdał się na łaskę” - oraz Statut rzymski (artykuł 8(2)(b)(vi)).
   uk: |-
     Агресори можуть вбивати тих, хто складає зброю і здається.
     Це заборонено статтею 23(в) Гаазького положення - «вбивати або ранити неприятеля, який, поклавши зброю... здався» - і Римським статутом (стаття 8(2)(b)(vi)).

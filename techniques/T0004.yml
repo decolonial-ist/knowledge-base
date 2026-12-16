@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Rewriting of History
-  uk: Переписування історії
-  ru: Переписывание истории
+  TA0001: Legitimization of Domination
+name: Rewriting of History
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou iniciovat vznik a masové šíření umělých historických koncepcí, které mají zdůvodnit jejich právo na cizí území.
+    Vytváření nového historického kánonu, v němž se fakta překrucují a chronologie událostí se upravuje podle zájmů metropole, umožňuje agresorovi zpětně legalizovat okupaci a přesvědčovat vlastní i místní obyvatelstvo o historické nevyhnutelnosti a zákonnosti pohlcení.
   en: |-
     Aggressors may initiate the creation and mass dissemination of artificial historical concepts designed to substantiate their claim to foreign territories.
     Constructing a new historical canon, in which facts are distorted and the chronology of events is tailored to the interests of the metropole, allows the aggressor to retroactively legalize the occupation, convincing both its own population and the local one of the historical inevitability and legality of the absorption.
+  pl: |-
+    Agresorzy mogą inicjować tworzenie i rozpowszechnianie na szeroką skalę sztucznych koncepcji historycznych, które mają uzasadnić ich prawo do cudzych terytoriów.
+    Konstruowanie nowego kanonu historycznego, w którym fakty się przeinacza, a chronologię wydarzeń dopasowuje do interesów metropolii, pozwala agresorowi zalegalizować okupację z mocą wsteczną, przekonując zarówno własną, jak i miejscową ludność o historycznej nieuchronności i legalności wchłonięcia.
   uk: |-
     Агресори можуть ініціювати створення та масштабне поширення штучних історичних концепцій, покликаних обґрунтувати їхнє право на чужі території.
     Конструювання нового історичного канону, в якому факти викривляються, а хронологія подій підганяється під інтереси метрополії, дозволяє агресору легалізувати окупацію заднім числом, переконуючи як власне, так і місцеве населення в історичній неминучості та законності поглинання.

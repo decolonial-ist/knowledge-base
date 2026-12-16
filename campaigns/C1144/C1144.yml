@@ -3,15 +3,23 @@ id: C1144
 created: 2026-06-27
 modified: 2026-09-05
 version: '1.3'
-people: nokhchi
+people: Nokhchi
 first_seen: 1819-09-30
 last_seen: 1819-10-05
 contributors: []
-name:
-  en: Devastation of the Kachkalyk villages of the Nokhchi and displacement of their inhabitants beyond the mountains after the Dadi-Yurt terror (1819)
-  uk: Розорення качкаликівських селищ Нохчі та витіснення жителів за гори після даді-юртівського терору (1819)
-  ru: Разорение качкалыкских селений нохчи и вытеснение жителей за горы после дади-юртского террора (1819)
+name: Devastation of the Kachkalyk villages of the Nokhchi and displacement of their inhabitants beyond the mountains after the Dadi-Yurt terror (1819)
 description:
+  cs: |-
+    Po exemplárním zničení Dadi-Jurtu vytáhl generál Jermolov pustošit ostatní nochčijské vesnice Kačkalycké roviny a vyhánět jejich obyvatele z půdy.
+    Historik D. A. Chožajev píše, že za Jermolova „se pravidlem staly kruté, ruské zbraně hanobící trestné nájezdy na pokojné kavkazské auly, s vyhlazováním obyvatelstva, ničením domů, osevů, sadů a lesů, odháněním dobytka a drancováním majetku“, a po Dadi-Jurtu byly kačkalycké vesnice Isti-Su, Nojberdy, Alleroj a další „vzaty útokem a zničeny“(Citation: 95).
+    Sám Jermolov ve svých „Zápiscích“ tažení popisuje: třicátého září 1819 „sám vytáhl se 6 prapory a 16 děly ke kačkalyckým vesnicím“, druhého října zaútočil na „vesnici Gorjačevskaja, nejsilnější z nich“ (tedy Isti-Su), a o den později zpustošil Nojen-Berdy a Allajar-Aul, „z první byli Čečenci vyhnáni silnou kanonádou, druhou sami opustili… Obě byly úplně zpustošeny“(Citation: 96).
+    Zároveň generálmajor Sysojev vtrhl z pevnosti Groznaja přes Chan-Kale do čečenské země a odváděl tak na sebe síly Čečenců z Kačkalycké roviny(Citation: 96).
+    Imperiální historik Potto to potvrzuje: vojáci Apšeronského pluku „bez výstřelu vyrazili na bodáky, vtrhli do aulu a vydali ho plamenům“ a Nojim-Berdy a Allajar-Aul „byly úplně zpustošeny“(Citation: 75).
+    Jedna vesnice obstála, protože se podřídila: Jermolov píše, že „vesnice Changeldy prosila o milost… Aksajští páni se za její obyvatele zaručili a milost jim byla dána“(Citation: 96), a Potto dodává, že „aul Choš-Geldy uvítal Jermolova chlebem a solí a byl ušetřen“(Citation: 75).
+    Ostatní vesnice našla trestná výprava prázdné, protože dadi-jurtský teror vyhnal obyvatele z roviny předem.
+    Jermolov přiznává, že „v žádné z vesnic nebyly ženy a děti, majetek byl také odvezen“, neboť „příklad Dadan-Jurtu rozšířil všude hrůzu“(Citation: 96).
+    Potto píše, že „ostatní auly byly prázdné - jejich obyvatelé uprchli za hory“ a „Kumycká rovina byla během několika dní úplně vyčištěna od dravých Čečenců“(Citation: 75).
+    Pátého října se vojska vrátila do pevnosti Vnezapnaja(Citation: 96).
   en: |-
     After the demonstrative destruction of Dadi-Yurt, General Yermolov moved on to devastate the remaining Nokhchi villages of the Kachkalyk plain and drive their inhabitants off the land.
     The historian D. A. Khozhaev writes that under Yermolov “cruel punitive raids on peaceful Caucasian auls — with the annihilation of the population, houses, crops, orchards, and forests, the driving off of livestock, and the plundering of property — which disgraced Russian arms, became the rule,” and following Dadi-Yurt the Kachkalyk villages of Isti-Su, Noiberdy, Alleroi, and others were “taken by storm and destroyed”(Citation: 95).
@@ -23,6 +31,17 @@ description:
     Yermolov admits that “in none of the villages were there wives and children; the property had likewise been carried away,” for “the example of Dadan-Yurt spread terror everywhere”(Citation: 96).
     Potto writes that “the remaining auls were empty - their inhabitants had fled beyond the mountains,” and “within a few days the Kumyk plain was completely cleared of the predatory Chechens”(Citation: 75).
     On October 5 the troops returned to Vnezapnaya(Citation: 96).
+  pl: |-
+    Po pokazowym zniszczeniu Dadi-Jurtu generał Jermołow ruszył pustoszyć pozostałe wsie Nochczi na równinie kaczkałyckiej i wypędzać ich mieszkańców z ziemi.
+    Historyk D. A. Chożajew pisze, że za Jermołowa „regułą stały się hańbiące rosyjski oręż okrutne najazdy karne na pokojowo nastawione kaukaskie auły, z niszczeniem ludności, domów, zasiewów, sadów i lasów, uprowadzaniem bydła i grabieżą mienia”, i w ślad za Dadi-Jurtem kaczkałyckie wsie Isti-su, Nojberdy, Alleroj i inne zostały „wzięte szturmem i zniszczone”(Citation: 95).
+    Sam Jermołow w swoich „Zapiskach” opisuje wyprawę: trzydziestego września 1819 roku „sam poszedł z 6 batalionami i 16 działami artylerii ku wsiom kaczkałyckim”, drugiego października zaatakował „wieś Goriaczewską, najsilniejszą z nich” (czyli Isti-su), a dzień później spustoszył Nojen-berdy i Ałłajar-auł, „z pierwszej Czeczenów wypędzono silną kanonadą, drugą sami opuścili… Obie doszczętnie spustoszono”(Citation: 96).
+    W tym samym czasie generał major Sysojew wtargnął z Groznej na czeczeńską ziemię przez Chan-Kale i ściągał na siebie siły Czeczenów z równiny kaczkałyckiej(Citation: 96).
+    Imperialny historyk Potto potwierdza: żołnierze pułku apszerońskiego „bez wystrzału poszli na bagnety, wdarli się do aułu i wydali go na pastwę płomieni”, a Noim-Berdy i Ałłajar-Auł „zostały doszczętnie spustoszone”(Citation: 75).
+    Jedna wieś ocalała, bo się podporządkowała: Jermołow pisze, że „wieś Changeldy prosiła o pardon… Aksajscy właściciele ręczyli za jej mieszkańców i dano im pardon”(Citation: 96), a Potto dodaje, że „auł Chosz-Geldy powitał Jermołowa chlebem i solą i został oszczędzony”(Citation: 75).
+    Pozostałe wsie oddziały karne zastały puste, bo terror w Dadi-Jurcie już wcześniej wypędził mieszkańców z równiny.
+    Jermołow przyznaje, że „w żadnej ze wsi nie było żon i dzieci, mienie także wywieziono”, bo „przykład Dadan-Jurtu wszędzie rozsiał grozę”(Citation: 96).
+    Potto pisze, że „pozostałe auły były puste - ich mieszkańcy uciekli za góry”, i „Równina Kumycka w kilka dni została całkowicie oczyszczona z drapieżnych Czeczenów”(Citation: 75).
+    Piątego października wojska wróciły do Wniezapnej(Citation: 96).
   uk: |-
     Після показового знищення Даді-Юрта генерал Єрмолов рушив розоряти решту сіл Нохчі качкалицької рівнини та зганяти їхніх мешканців із землі.
     Історик Д. А. Хожаєв пише, що за Єрмолова «стали правилом жорстокі каральні набіги на мирні кавказькі аули, що ганьбили російську зброю, — зі знищенням населення, будинків, посівів, садів і лісів, викраденням худоби та розграбуванням майна», і слідом за Даді-Юртом качкалицькі села Істі-Су, Нойберди, Аллерой та інші були «взяті штурмом і знищені»(Citation: 95).

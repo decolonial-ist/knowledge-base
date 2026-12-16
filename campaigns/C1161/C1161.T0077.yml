@@ -1,35 +1,31 @@
 type: procedure
 id: C1161.T0077
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-07-21
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Od února do dubna 1837 velení ruského Kavkazského sboru pokračovalo v lednovém vyhlazování Malého Čečenska (kampaň C1160) a podniklo sérii výprav generála Fezeho východním a středním Čečenskem: únorový postup přes Šali, Germenčuk a Mičik, březnový pochod proti proudu Džalky, dubnový noční nájezd na gertlinskou vesnici.
+    Pověření vyložil Rozen v hlášení ministru války Černyšovovi: výprava „za Argunem“ - „aby se v Čečencích zmenšila důvěra k buřičům a aby byli odvráceni od úmyslu spojit se se Šamilem“ (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání)(Citation: 105).
+    Gertlinský nájezd je v Rozenově hlášení Černyšovovi z 30. května 1837 prohlášen za trest: „ke zpustošení nebo konečnému vyhlazení této lupičské tlupy... a k potrestání jeho obyvatel“(Citation: 105).
   en: |-
     In February-April 1837, continuing the January annihilation of Lesser Chechnya (campaign C1160), the command of the Russian Caucasus Corps conducted a series of expeditions under General Feze across eastern and central Chechnya: the February movement through Shali, Germenchuk and the Michik, the March march up the Dzhalka, and the April night raid on the Gertli settlement.
     Rozen set out the sanction in a dispatch to Minister of War Chernyshev: a campaign "beyond the Argun" - "for diminishing the Chechens' trust in the instigators and turning them away from the intention of joining Shamil" (Shamil - imam, leader of the Dagestani and Chechen highlanders' resistance to the Russian conquest)(Citation: 105).
     The Gertli raid was declared a punishment in Rozen's report to Chernyshev of 30 May 1837: "for the devastation or final annihilation of this brigand party... and for the punishment of its inhabitants"(Citation: 105).
+  pl: |-
+    Od lutego do kwietnia 1837 roku, kontynuując styczniową zagładę Małej Czeczenii (kampania C1160), dowództwo rosyjskiego Korpusu Kaukaskiego przeprowadziło serię ekspedycji generała Fezego po wschodniej i środkowej Czeczenii: lutowy pochód przez Szali, Germenczuk i Miczik, marcowy marsz w górę Dżałki, kwietniowy nocny rajd na wieś gertlińską.
+    Uzasadnienie Rozen wyłożył w meldunku dla ministra wojny Czernyszowa: wyprawa „za Argunem” - „dla zmniejszenia w Czeczenach zaufania do podżegaczy i odwiedzenia ich od zamiaru połączenia się z Szamilem” (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi)(Citation: 105).
+    Rajd gertliński w raporcie Rozena dla Czernyszowa z 30 maja 1837 ogłoszono karą: „dla zrujnowania lub ostatecznego unicestwienia tej bandy rabusiów... i dla ukarania jego mieszkańców”(Citation: 105).
   uk: |-
     У лютому-квітні 1837 року, продовжуючи січневе винищення Малої Чечні (кампанія C1160), командування російського Кавказького корпусу провело серію експедицій генерала Фезе по східній і центральній Чечні: лютневий рух через Шалі, Герменчук і Мічик, березневий марш вгору по Джалці, квітневий нічний рейд на Гертлінське селище.
     Санкцію Розен виклав у донесенні військовому міністру Чернишову: похід «за Аргуном» - «для зменшення в чеченцях довіри до підбурювачів і відхилення їх від наміру з'єднатися з Шамілем» (Шаміль - імам, керівник опору горців Дагестану і Чечні російському завоюванню)(Citation: 105).

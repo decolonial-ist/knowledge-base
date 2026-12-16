@@ -1,35 +1,31 @@
 type: procedure
 id: C0047.T0115.001
 campaign:
-  C0047:
-    en: The Ems Ukaz and Total Censorship (1876–1887)
-    uk: Емський указ і тотальна цензура (1876–1887)
-    ru: Эмский указ и тотальная цензура (1876–1887)
+  C0047: The Ems Ukaz and Total Censorship (1876–1887)
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0115.001:
-    en: Replacement of the Native Language's Alphabet
-    uk: Зміна абетки рідної мови
-    ru: Смена алфавита родного языка
-people: ukrainians
+  T0115.001: Replacement of the Native Language's Alphabet
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Úleva, která byla ve skutečnosti volbou mezi dvěma cizími pravopisy: revize z roku 1881 dovolila tisknout slovníky, ale „pod podmínkou, že budou tištěny s dodržením všeruského pravopisu nebo pravopisu, který se v Malorusku užíval nejpozději v 18. století“(Citation: 386).
+    Připouštěl se tedy buď pravopis metropole, nebo archaický - současný ukrajinský se nepřipouštěl v žádné podobě.
+    Týmž dokumentem dovolili tisknout jevištní texty k notám jen „pod podmínkou obecně přijatého ruského pravopisu“ a představení v ukrajinštině učinili závislými na povolení správy: „dramatické hry, scény a kuplety v maloruském nářečí... mohou být uváděny na jevišti, pokaždé však se zvláštním povolením generálních gubernátorů a v místech, která generálním gubernátorům nepodléhají - s povolením gubernátorů“(Citation: 386).
   en: |-
     A concession that was in fact a choice between two alien orthographies: the 1881 revision allowed dictionaries to be printed, but "on condition of their being printed in conformity with all-Russian orthography, or with the orthography used in Little Russia no later than the 18th century"(Citation: 386).
     That is, either the metropole's orthography or an archaic one was admissible - contemporary Ukrainian orthography was not allowed in any form.
     The same document permitted stage texts to musical scores to be printed only "on condition of generally accepted Russian orthography," and made Ukrainian-language performances dependent on administrative permission: "dramatic plays, scenes and couplets in the Little Russian dialect... may be performed on stage, each time, however, with the special permission of the governors-general, and in localities not subordinate to governors-general - with the permission of the governors"(Citation: 386).
+  pl: |-
+    Złagodzenie, które w praktyce było wyborem między dwiema obcymi ortografiami: rewizja z 1881 roku pozwoliła drukować słowniki, ale „pod warunkiem drukowania ich z zachowaniem pisowni ogólnorosyjskiej albo pisowni używanej w Małorosji nie później niż w XVIII w.”(Citation: 386).
+    To znaczy dopuszczano albo ortografię metropolii, albo archaiczną - współczesnej ukraińskiej nie dopuszczano w żadnej postaci.
+    Tym samym dokumentem teksty sceniczne do nut pozwolono drukować tylko „pod warunkiem ogólnie przyjętej pisowni rosyjskiej”, a przedstawienia po ukraińsku uzależniono od zgody administracji: „sztuki dramatyczne, sceny i kuplety w narzeczu małoruskim... mogą być wykonywane na scenie, jednak każdorazowo za osobnym pozwoleniem generał-gubernatorów, a w miejscowościach niepodlegających generał-gubernatorom - za pozwoleniem gubernatorów”(Citation: 386).
   uk: |-
     Послаблення, що насправді було вибором між двома чужими орфографіями: перегляд 1881 року дозволив друкувати словники, але «за умови друкування їх з дотриманням загальноросійського правопису або правопису, що вживався в Малоросії не пізніше XVIII ст.»(Citation: 386).
     Тобто допускалися або орфографія метрополії, або архаїчна - сучасна українська не допускалася в жодному вигляді.

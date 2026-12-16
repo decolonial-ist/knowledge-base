@@ -1,35 +1,31 @@
 type: procedure
 id: C1159.T0013
 campaign:
-  C1159:
-    en: Failed Attempt at Religious Subjugation of the Highlanders to the Empire through the Hiring of the Preacher Taj ad-Din Mustafin (1836-1841)
-    uk: Невдала спроба релігійного підпорядкування горців імперії через найм проповідника Тадж ад-Діна Мустафіна (1836-1841)
-    ru: Неудачная попытка религиозного подчинения горцев империи через наём проповедника Тадж ад-Дина Мустафина (1836-1841)
+  C1159: Failed Attempt at Religious Subjugation of the Highlanders to the Empire through the Hiring of the Preacher Taj ad-Din Mustafin (1836-1841)
 created: 2026-07-17
 modified: 2026-07-17
 version: '1.0'
 technique:
-  T0013:
-    en: Creation of Agents of Influence
-    uk: Створення агентури впливу
-    ru: Создание агентуры влияния
-people: nokhchi
+  T0013: Creation of Agents of Influence
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V roce 1836 poslalo velení ruského Kavkazského sboru do pevnosti Groznaja najatého kazatele Tadž ad-Dina Mustafina, placeného ze státní pokladny, aby podkopal vliv Tašu-Hadžiho (šejch, v letech 1834-1836 imám Čečenska, duchovní a vojenský vůdce čečenského odporu) - duchovní linie souběžná s vojenskými tresty proti vesnicím, které Tašu-Hadžiho přijímaly (kampaň C1158).
+    Cíl je v prameni formulován takto: „s cílem podkopat duchovní vliv“ Tašu-Hadžiho „a snížit účinnost kázání gazavatu“ (gazavat - válka horalů za nezávislost proti ruskému dobývání)(Citation: 125).
+    Agent „už stačil vykonat cestu do rovinných společenství Dagestánu“, když mu Tašu-Hadži dopisem „pod trestem smrti zakázal objevovat se na čečenském území“(Citation: 125); odpověď uvádí historik Pokrovskij: „nařizuji vám, abyste bez našeho svolení nejezdil po těchto zemích, a nejste-li hloupý, musíte se vzdálit dřív, než vám bude ublíženo“(Citation: 129).
   en: |-
     In 1836, the command of the Russian Caucasus Corps sent the hired preacher Taj ad-Din Mustafin, paid by the treasury, to the Groznaya fortress to undermine the influence of Tashu-Hadji (sheikh, imam of Chechnya in 1834-1836, spiritual and military leader of the Chechen resistance) - a spiritual track running parallel to the punitive military actions against the villages that had harbored Tashu-Hadji (campaign C1158).
     The goal was stated in the source: "with the aim of undermining the spiritual influence" of Tashu-Hadji "and reducing the effectiveness of the preaching of ghazawat" (ghazawat - the highlanders' war for independence from the Russian conquest)(Citation: 125).
     The agent "had managed to make a trip to the lowland societies of Dagestan" when Tashu-Hadji, by letter, "under threat of death forbade him to appear on Chechen territory"(Citation: 125); the response is cited by the historian Pokrovsky: "I instruct you that you shall not travel about in these lands without our permission, and if you are not foolish, you should withdraw before harm is done to you"(Citation: 129).
+  pl: |-
+    W 1836 roku dowództwo rosyjskiego Korpusu Kaukaskiego wysłało do twierdzy Groznaja wynajętego i opłacanego ze skarbu kaznodzieję Tadż ad-Dina Mustafina, żeby podkopać wpływy Taszu-Hadżiego (szejk, w latach 1834-1836 imam Czeczenii, duchowy i wojskowy przywódca czeczeńskiego oporu) - duchowy tor działań, równoległy do wojskowych kar wymierzanych wsiom, które przyjmowały Taszu-Hadżiego (kampania C1158).
+    Cel sformułowano w źródle: „w celu podkopania duchowego wpływu” Taszu-Hadżiego „i osłabienia skuteczności głoszenia gazawatu” (gazawat - wojna górali o niepodległość, przeciw rosyjskiemu podbojowi)(Citation: 125).
+    Agent „zdążył już odbyć podróż do równinnych społeczności Dagestanu”, gdy Taszu-Hadżi listem „pod groźbą śmierci zakazał mu pojawiać się na czeczeńskim terytorium”(Citation: 125); odpowiedź przytacza historyk Pokrowski: „nakazuję wam, abyście bez naszego pozwolenia nie jeździli po tych krajach, a jeśli nie jesteście głupi, powinniście się oddalić, zanim stanie się wam krzywda”(Citation: 129).
   uk: |-
     У 1836 році командування російського Кавказького корпусу направило до фортеці Грозна найнятого й оплачуваного скарбницею проповідника Тадж ад-Діна Мустафіна для підриву впливу Ташу-Хаджі (шейх, у 1834-1836 роках імам Чечні, духовний і військовий керівник чеченського опору) - духовний трек паралельно військовим карам проти сіл, які приймали Ташу-Хаджі (кампанія C1158).
     Мета сформульована в джерелі: «з метою підірвати духовний вплив» Ташу-Хаджі «і знизити дієвість проповіді газавату» (газават - війна горців за незалежність від російського завоювання)(Citation: 125).

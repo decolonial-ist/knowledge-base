@@ -1,33 +1,23 @@
 type: procedure
 id: C1116.T0019
 campaign:
-  C1116:
-    en: Use of the Nokhchi in Military Expeditions, Intervention, and Imposition of Yasak (1626–1628)
-    uk: Використання Нохчі у воєнних експедиціях, інтервенція та обкладення ясаком (1626–1628)
-    ru: Использование нохчи в военных экспедициях, интервенция и обложение ясаком (1626–1628)
+  C1116: Use of the Nokhchi in Military Expeditions, Intervention, and Imposition of Yasak (1626–1628)
 created: 2026-06-14
 modified: 2026-06-14
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: 'Ozbrojené oddíly loajální k metropoli podnikaly invazi na území horských společenství Nochčiů, aby potlačily jejich odpor: historička I. Ch. Tchamokovová uvádí, že v roce 1628 kabardský murza Konšov-murza Bitemrjukov „táhl proti těmto ‚horským lidem‘ společně se ‚svobodnými‘ atamany a kozáky a s ‚Okočany‘“(Citation: 85).'
   en: |-
     Armed detachments loyal to the metropole carried out incursions into the territories of the Nokhchi mountain communities in order to suppress their resistance: the historian I. Kh.
     Tkhamokova notes that in 1628 the Kabardian murza Konshov-murza Bitemryukov «went against these “mountain people” together with the “free” atamans and Cossacks and with the “Okochans”»(Citation: 85).
+  pl: 'Oddziały zbrojne lojalne wobec metropolii dokonywały inwazji na terytoria górskich społeczności Nochczi, by stłumić ich opór: historyczka I. Ch. Tchamokowa wskazuje, że w 1628 roku kabardyjski murza Konszow-murza Bitemriukow „chodził na tych «górskich ludzi» razem z «wolnymi» atamanami i Kozakami oraz z «Okoczanami»”(Citation: 85).'
   uk: 'Збройні загони, лояльні метрополії, здійснювали вторгнення на території гірських громад Нохчі для придушення їхнього опору: історикиня І. Х. Тхамокова вказує, що 1628 року кабардинський мурза Коншов-мурза Бітемрюков «ходив на цих «горських людей» разом із «вольними» отаманами й козаками та з «Окочанами»»(Citation: 85).'
   ru: 'Вооруженные отряды, лояльные метрополии, осуществляли вторжение на территории горных обществ нохчи для подавления их сопротивления: историк И. Х. Тхамокова указывает, что в 1628 году кабардинский мурза Коншов-мурза Битемрюков «ходил на этих «горских людей» вместе с «вольными» атаманами и казаками и с «окочанами»»(Citation: 85).'

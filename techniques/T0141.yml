@@ -4,29 +4,27 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Creation of Economic Hopelessness
-  uk: Створення економічної безвиході
-  ru: Создание экономической безысходности
+  TA0004: Defense Impairment
+  TA0006: Extraction of Benefits
+  TA0005: Persistence
+name: Creation of Economic Hopelessness
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou na historických územích původního národa cíleně vytvářet a udržovat nesnesitelné sociálně-ekonomické podmínky (akutní nedostatek půdy, neúnosné povinnosti, bídu).
+    Cílem je donutit obyvatelstvo, aby se zachraňovalo před fyzickou a sociální zkázou.
+    V důsledku toho národ „dobrovolně nuceně“ vstupuje do polovojenských struktur kolonizátora (například do kozáctva, pravidelné armády) nebo masově migruje na nebezpečná pomezí impéria, aby je osídlil.
+    Technika umožňuje impériu plnit své vojenské a kolonizační úkoly cizíma rukama a maskovat státní donucení jako „svobodnou ekonomickou volbu“ samotných obětí.
   en: |-
     Aggressors may deliberately create and maintain unbearable socio-economic conditions (acute land shortage, crushing obligations, destitution) in the historical territories of an Indigenous people.
     This is done to force the population to flee physical and social ruin.
     As a result, the people 'voluntarily-compulsorily' join the colonizer's militarized structures (for example, the Cossack host or the regular army) or migrate en masse to dangerous imperial frontiers to settle them.
     This technique allows the empire to accomplish its military and colonization objectives by proxy, disguising state coercion as the victims' own 'free economic choice.'
+  pl: |-
+    Agresorzy mogą celowo tworzyć i utrzymywać nieznośne warunki społeczno-gospodarcze (ostry głód ziemi, powinności ponad siły, nędzę) na historycznych terytoriach rdzennego narodu.
+    Robi się to po to, by zmusić ludność do ratowania się przed fizyczną i społeczną ruiną.
+    W rezultacie naród „dobrowolnie-przymusowo” wstępuje do zmilitaryzowanych struktur kolonizatora (na przykład do kozactwa, armii regularnej) albo masowo migruje na niebezpieczne imperialne pogranicza, by je zagospodarować.
+    Technika pozwala imperium realizować swoje zadania wojskowe i kolonizacyjne cudzymi rękami, ukrywając przymus państwowy pod pozorem „wolnego wyboru ekonomicznego” samych ofiar.
   uk: |-
     Агресори можуть цілеспрямовано створювати й підтримувати нестерпні соціально-економічні умови (гостре малоземелля, непосильні повинності, злидні) на історичних територіях корінного народу.
     Це робиться для того, щоб змусити населення рятуватися від фізичного та соціального розорення.

@@ -1,34 +1,30 @@
 type: procedure
 id: C0012.T0037
 campaign:
-  C0012:
-    en: Mazepa's Defection to Sweden and the Baturyn Massacre (1708)
-    uk: Перехід Мазепи на бік Швеції та Батуринська різанина (1708)
-    ru: Переход Мазепы на сторону Швеции и Батуринская резня (1708)
+  C0012: Mazepa's Defection to Sweden and the Baturyn Massacre (1708)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0037:
-    en: Puppet Government
-    uk: Маріонетковий уряд
-    ru: Марионеточное правительство
-people: ukrainians
+  T0037: Puppet Government
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Nastolení vlády zcela podřízené Moskvě po zničení hlavního města: volba nového hetmana proběhla v Petrově přítomnosti hned po popravě baturynských staršinů.
+    Historička T. G. Tairova-Jakovleva píše: „Za daných podmínek staršina prostě potvrdila Skoropadského, kterého navrhl Petr“(Citation: 3).
+    Mechaniku závislosti zaznamenává Hruševskyj: „Hetmanovu rezidenci přenesli z Baturynu do Hluchivu, až k samé moskevské hranici, a umístili tam posádkou dva moskevské pluky, aby ti rezidenti mohli hetmana a staršinu hned zatknout“, a „každý v Ukrajině chápal, že moc nemá hetman, ale ti rezidenti“(Citation: 250).
   en: |-
     The installation of a government fully controlled by Moscow after the destruction of the capital: the election of the new hetman took place in Peter's presence immediately after the execution of the Baturyn officers – "Under the circumstances, the officers simply confirmed Skoropadsky, presented by Peter"(Citation: 3).
     Hrushevsky records the mechanics of dependence: "The hetman's residence was moved from Baturyn to Hlukhiv, right up against the Muscovite border, and two Muscovite regiments were garrisoned there so that the residents could arrest the hetman and the officers at once," and "everyone in Ukraine understood that power lay not with the hetman but with those residents"(Citation: 250).
+  pl: |-
+    Ustanowienie rządu całkowicie podporządkowanego Moskwie po zniszczeniu stolicy: wybory nowego hetmana odbyły się w obecności Piotra zaraz po egzekucji baturyńskiej starszyzny.
+    Historyczka T. G. Tairowa-Jakowlewa pisze: „W powstałych warunkach starszyzna po prostu zatwierdziła Skoropadskiego, którego przedstawił Piotr”(Citation: 3).
+    Mechanikę zależności odnotowuje Hruszewski: „Rezydencję hetmańską przeniesiono z Baturyna do Głuchowa, pod samą granicę moskiewską, i postawiono garnizonem dwa pułki moskiewskie, żeby ci rezydenci mogli od razu aresztować hetmana i starszyznę”, i „każdy w Ukrainie rozumiał, że siła nie jest w hetmanie, tylko w tych rezydentach”(Citation: 250).
   uk: |-
     Встановлення повністю підконтрольного Москві уряду після знищення столиці: вибори нового гетьмана відбулися в присутності Петра одразу після страти батуринських старшин – «За умов, що склалися, старшина просто затвердила представленого Петром Скоропадського»(Citation: 3).
     Механіку залежності фіксує Грушевський: «Гетьманську резіденцію перенесено з Батурина до Глухова, під саму московську границю і поставлено два московські полки залогою, щоб ті резіденти могли зараз арештувати гетьмана і старшину», і «кождий на Україні розумів, що сила не в гетьмані, а в тих резідентах»(Citation: 250).

@@ -1,31 +1,26 @@
 type: procedure
 id: C1175.T0022
 campaign:
-  C1175:
-    en: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
-    uk: 'Колективні покарання епохи абрецтва: штрафи, постій військ і висилки за Зелімхана (1905-1913)'
-    ru: 'Коллективные наказания эпохи абречества: штрафы, постой войск и высылки за Зелимхана (1905-1913)'
+  C1175: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
 created: 2026-08-06
 modified: 2026-08-06
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Vojenská směrnice Ruského impéria z konce roku 1907 nařizovala veliteli brigády rozmístěné v Grozněnském a Vedenském okruhu v případě povstání „...jednat s plnou energií, rozhánět bandy až do úplného zničení a rovněž stírat z povrchu země vesnice, které je ukrývaly, a mít na paměti, že takový způsob bude nejen účinnější, ale i humánnější“(Citation: 125).
+    Nařízené plnili.
+    V srpnu 1908 byla „exekuci“ s hromadnými prohlídkami vystavena vesnice Cacan-Jurt, od jejíchž obyvatel vymohli „kontribuci“ za neodevzdané zbraně - 7 tisíc rublů(Citation: 125).
+    V roce 1911 ve Vedenském a Grozněnském okruhu zbourali všechny chutory postavené „svévolně“ a od čečenského obyvatelstva obou okruhů vymohli 100 tisíc rublů ve prospěch poškozených „...při útoku Zelimchanovy tlupy“(Citation: 125).
+    Lidi z abrekova okolí zabíjeli a věšeli: oběšen byl Salambek Gorovodžijev, v březnu 1911 byl ve vsi Staryje Atagi zabit Ajub Tomajev(Citation: 125).
+    Pronásledovali i za slovo: „Co nejpřísněji byla zakázána jakákoli propaganda podkopávající autoritu vlády a místních úřadů“, tomu, kdo zákaz porušil, hrozily až tři roky vězení nebo pokuta až 3 tisíce rublů(Citation: 125).
   en: |-
     A military directive of the Russian Empire of late 1907 prescribed to the commander of the brigade stationed in the Grozny and Vedeno okrugs, in the event of an uprising, "...to act with full energy, scattering the bands to the point of total annihilation, and likewise wiping off the face of the earth the villages that sheltered them, bearing in mind that such a method will be not only more effective but also more humane"(Citation: 125).
     The prescription was carried out.
@@ -33,6 +28,13 @@ description:
     In 1911, in the Vedeno and Grozny okrugs, all hamlets built "without permission" were demolished, and 100 thousand rubles were exacted from the Chechen population of both okrugs in favor of those who had suffered "...during the attack of Zelimkhan's band"(Citation: 125).
     People from the abrek's circle were killed and hanged: Salambek Gorovodzhiev was hanged; in March 1911 Ayub Tomayev was killed in Starye Atagi(Citation: 125).
     Speech was persecuted in the same manner: "Any propaganda undermining the authority of the government and the local authorities was prohibited in the strictest way", and the offender faced up to three years of prison or a fine of up to 3 thousand rubles(Citation: 125).
+  pl: |-
+    Wojskowa dyrektywa Imperium Rosyjskiego z końca 1907 roku nakazywała dowódcy brygady, która stała w okręgach grozneńskim i wiedieńskim, w razie powstania „...działać z całą energią, rozpraszając bandy aż do całkowitego zniszczenia, a także ścierając z powierzchni ziemi wsie, które je ukrywały, pamiętając, że taki sposób będzie nie tylko skuteczniejszy, lecz także bardziej humanitarny”(Citation: 125).
+    To, co nakazano, wykonywano.
+    W sierpniu 1908 roku „egzekucji” z masowymi rewizjami poddano wieś Cacan-Jurt, a od jej mieszkańców ściągnięto „kontrybucję” za niezdaną broń - 7 tysięcy rubli(Citation: 125).
+    W 1911 roku w okręgach wiedieńskim i grozneńskim zburzono wszystkie chutory zbudowane „samowolnie”, a od czeczeńskiej ludności obu okręgów ściągnięto 100 tysięcy rubli na rzecz poszkodowanych „...podczas napadu szajki Zelimchana”(Citation: 125).
+    Ludzi z otoczenia abreka zabijano i wieszano: powieszono Sałambeka Gorowodżyjewa, w marcu 1911 roku w Starych Atagach zabito Ajuba Tomajewa(Citation: 125).
+    Prześladowano też za słowo: „Jak najsurowiej zakazano wszelkiej propagandy, która podważa autorytet rządu i miejscowych władz”, za złamanie zakazu groziło do trzech lat więzienia albo grzywna do 3 tysięcy rubli(Citation: 125).
   uk: |-
     Військова директива Російської імперії кінця 1907 року приписувала командувачу бригади, що стояла в Грозненському і Веденському округах, у разі повстання «...діяти з повною енергією, розсіюючи банди до повного знищення, а так само стираючи з лиця землі селища, що їх переховували, пам'ятаючи, що такий спосіб не тільки буде дієвішим, а й гуманнішим»(Citation: 125).
     Приписане виконували.

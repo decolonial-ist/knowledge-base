@@ -3,15 +3,21 @@ id: C0074
 created: 2026-04-27
 modified: 2026-10-27
 version: '1.4'
-people: ukrainians
+people: Ukrainians
 first_seen: 1919-01-01
 last_seen: 1919-12-31
 contributors: []
-name:
-  en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-  uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-  ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+name: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 description:
+  cs: |-
+    Po kapitulaci Německa v první světové válce německá a rakousko-uherská vojska, která měla Ukrajinu od jara 1918 obsazenou, odešla(Citation: 185) - a v lednu 1919 vojska RSFSR vtrhla do Ukrajiny podruhé: sovětsko-ukrajinská válka pokračovala(Citation: 185).
+    Zástěrka byla připravena předem: už 28. listopadu 1918 vytvořil ústřední výbor bolševické strany (ÚV RKS(b)) v ruském Kursku „Prozatímní dělnicko-rolnickou vládu Ukrajiny“, která měla invazi politicky krýt(Citation: 334).
+    Cílem byly zdroje zabrané země: předseda vlády RSFSR Lenin radil petrohradským dělníkům, aby jeli do Ukrajiny pro potraviny a palivo - „Je hloupé hladovět a hynout v Petrohradě, když si lze chléb a uhlí vybojovat“(Citation: 576).
+    Na zábor obilí odpověděly vesnice povstáními a válku proti nim považovalo ruské velení za frontovou práci(Citation: 571).
+    V létě 1919 přišla do Ukrajiny druhá ruská armáda - Ozbrojené síly jihu Ruska generála Děnikina („bílí“), které ukrajinskou státnost rovněž popíraly(Citation: 248).
+    30. srpna 1919 obsadila ukrajinská vojska Kyjev, který bolševici opustili, ale už 31. srpna je vytlačili bílí - ten den vešel do dějin jako „kyjevská katastrofa“(Citation: 192).
+    Do podzimu 1919 bílí vytlačili vojska RSFSR a na většině území Ukrajiny nastolili svou vojenskou diktaturu(Citation: 186).
+    V prosinci 1919 vtrhlo sovětské Rusko potřetí (kampaň C0104).
   en: |-
     After Germany's capitulation in World War I, the German and Austro-Hungarian troops that had occupied Ukraine since the spring of 1918 left(Citation: 185) - and in January 1919 RSFSR troops invaded Ukraine for the second time: the Soviet-Ukrainian War went on(Citation: 185).
     The cover had been prepared in advance: as early as 28 November 1918, the Central Committee of the Bolshevik party (CC RCP(b)) created a "Provisional Workers' and Peasants' Government of Ukraine" in the Russian city of Kursk to provide political cover for the invasion(Citation: 334).
@@ -21,6 +27,15 @@ description:
     On 30 August 1919 Ukrainian troops took Kyiv, abandoned by the Bolsheviks, but on 31 August the Whites pushed them out - the day went down in history as the "Kyiv Catastrophe"(Citation: 192).
     By the autumn of 1919 the Whites had driven out the RSFSR troops and established their military dictatorship over most of Ukraine(Citation: 186).
     In December 1919 Soviet Russia invaded for the third time (campaign C0104).
+  pl: |-
+    Po kapitulacji Niemiec w I wojnie światowej wojska niemieckie i austro-węgierskie, które zajmowały Ukrainę od wiosny 1918 roku, odeszły(Citation: 185) - i w styczniu 1919 roku wojska RFSRR wtargnęły do Ukrainy po raz drugi: wojna sowiecko-ukraińska trwała dalej(Citation: 185).
+    Parawan przygotowano zawczasu: już 28 listopada 1918 roku Komitet Centralny partii bolszewickiej (KC RKP(b)) utworzył w rosyjskim Kursku „Tymczasowy Robotniczo-Chłopski Rząd Ukrainy”, który miał politycznie osłaniać inwazję(Citation: 334).
+    Celem były zasoby zagarniętej ziemi: szef rządu RFSRR Lenin radził piotrogrodzkim robotnikom jechać do Ukrainy po prowiant i paliwo - „Głupio jest głodować i ginąć w Piotrogrodzie, kiedy można wywalczyć chleb i węgiel”(Citation: 576).
+    Wsie odpowiedziały na zabór zboża powstaniami, a wojnę z nimi rosyjskie dowództwo uważało za pracę frontową(Citation: 571).
+    Latem 1919 roku do Ukrainy przyszła druga rosyjska armia - Siły Zbrojne Południa Rosji generała Denikina („biali”), które też negowały ukraińską państwowość(Citation: 248).
+    30 sierpnia 1919 roku wojska ukraińskie zajęły opuszczony przez bolszewików Kijów, ale już 31 sierpnia wyparli je biali - ten dzień przeszedł do historii jako „katastrofa kijowska”(Citation: 192).
+    Do jesieni 1919 roku biali wyparli wojska RFSRR i ustanowili swoją dyktaturę wojskową na większej części Ukrainy(Citation: 186).
+    W grudniu 1919 roku sowiecka Rosja wtargnęła po raz trzeci (kampania C0104).
   uk: |-
     Після капітуляції Німеччини в Першій світовій війні німецькі й австро-угорські війська, що займали Україну з весни 1918 року, пішли(Citation: 185) - і в січні 1919 року війська РСФРР вторглися в Україну вдруге: Радянсько-Українська війна продовжилася(Citation: 185).
     Ширму було зібрано заздалегідь: ще 28 листопада 1918 року Центральний комітет більшовицької партії (ЦК РКП(б)) створив у російському Курську «Тимчасовий робітничо-селянський уряд України» для політичного прикриття вторгнення(Citation: 334).

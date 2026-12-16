@@ -1,34 +1,28 @@
 type: procedure
 id: C0012.T0077
 campaign:
-  C0012:
-    en: Mazepa's Defection to Sweden and the Baturyn Massacre (1708)
-    uk: Перехід Мазепи на бік Швеції та Батуринська різанина (1708)
-    ru: Переход Мазепы на сторону Швеции и Батуринская резня (1708)
+  C0012: Mazepa's Defection to Sweden and the Baturyn Massacre (1708)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: ukrainians
+  T0077: Punitive Expeditions
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Úder pravidelné armády pod velením Alexandra Menšikova, který měl fyzicky zničit hlavní město Hetmanátu (kozáckého hetmanského státu), jež se odmítlo podřídit: „Ráno 2. listopadu ruská vojska vtrhla do Baturynu. Po dvouhodinovém boji byly zbytky posádky pobity spolu se vším civilním obyvatelstvem“(Citation: 3)(Citation: 4).
+    Město bylo vypleněno a spáleno na přímé nařízení cara Petra I. - dopis Menšikovovi z 5. listopadu 1708: „a Baturyn na znamení zrádcům (protože se bránili) celý spálit, jiným pro výstrahu“(Citation: 394).
   en: |-
     The deployment of the regular army to physically destroy the Hetmanate's defiant capital: "On the morning of November 2, Russian troops burst into Baturyn. After a two-hour battle, the remnants of the garrison were slaughtered together with the entire civilian population"(Citation: 3)(Citation: 4).
     The town was looted and burned on Peter's direct order - his letter to Menshikov of 5 November 1708: "and Baturyn, as a mark against the traitors (for they resisted), burn entire, as an example to others"(Citation: 394).
+  pl: |-
+    Rzucenie armii regularnej pod dowództwem Aleksandra Mienszykowa do fizycznego zniszczenia stolicy Hetmańszczyzny (kozackiego państwa hetmańskiego), która odmówiła podporządkowania się: „Rankiem 2 listopada wojska rosyjskie wdarły się do Baturyna. Po dwugodzinnym boju resztki garnizonu wybito razem z całą ludnością cywilną”(Citation: 3)(Citation: 4).
+    Miasto złupiono i spalono na bezpośrednie polecenie cara Piotra I - list do Mienszykowa z 5 listopada 1708 roku: „a Baturyn na znak dla zdrajców (ponieważ się bronili) innym dla przykładu spalić cały”(Citation: 394).
   uk: |-
     Кидок регулярної армії для фізичного знищення столиці Гетьманщини, яка не скорилася: «Вранці 2 листопада російські війська увірвалися в Батурин. Після двогодинного бою рештки гарнізону були перебиті разом з усім цивільним населенням»(Citation: 3)(Citation: 4).
     Місто було розграбовано і спалено за прямим розпорядженням Петра - лист Меншикову від 5 листопада 1708 року: «а Батурин - на знак зрадникам (позаяк боронилися), іншим на приклад - спалити ввесь»(Citation: 394).

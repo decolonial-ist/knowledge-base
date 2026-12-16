@@ -1,31 +1,46 @@
 type: procedure
 id: C1178.T0077
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Nochčiové třikrát povstali se zbraní v ruce proti nucenému slučování hospodářství do kolchozů („kolektivizaci“) a ve všech třech případech poslal SSSR proti aulům vojska.
+    V prosinci 1929 povstaly Šali, Gojty a Benoj.
+    Čečenský historik A. G. Avtorchanov, který v těch letech pracoval v Čečensku a psal o tom v emigraci, jmenuje vůdce povstání: v Šali ho vedl Šita Istamulov, v Gojtách - Achmat-mulla a Kurijev, v Benoji - Jaroč a Chodžas.
+    Šita Istamulov vysvětloval, proč se chápe zbraně: „nemůžeme se dívat, jak Čečencům berou obilí, ruinují je a berou jim poslední majetek. Pokuty, prohlídky – jestli v tom všem bude moc pokračovat – donutí mě vystoupit se zbraní v ruce... Jestli se na to budeme dívat dál, vezmou všechno, do posledních kalhot, a nahého zabijí. To už je lepší umřít, aspoň budeš vědět, že tě pohřbí v kalhotách“(Citation: 544).
+    Avtorchanov píše o prvních dnech povstání: „Povstalci obsadili všechny vesnické a okresní úřady, spálili státní archivy, zatkli okresní vedení včetně šéfů GPU [politické policie, předchůdkyně dnešní FSB], v Benoji se zmocnili ještě i ropných polí a zřídili prozatímní lidovou moc“(Citation: 369).
+    Povstalci poslali své požadavky do Moskvy.
+    Jako první bod žádali „Zastavit nezákonnou konfiskaci rolnického majetku“, jako druhý - „Ukončit zatýkání rolníků bez soudu“, jako třetí - „Odvolat vedoucí GPU z Čečenska a nahradit je civilní správou“; v dalších dvou bodech - zrušit „lidové“ soudy zavedené sovětskou mocí a vrátit šaríatské soudnictví a obnovit pravomoci Čečenského sjezdu.
+    Složit zbraně byli ochotni, pokud budou tyto podmínky splněny(Citation: 544).
+    První pokusy sovětských vojsk zmocnit se aulů ztroskotaly - Šali a Gojty se ubránily; štáb Severokavkazského vojenského okruhu ve zprávě o první operaci z 30. března 1930 přiznal, že „úspěšný ozbrojený odpor místním úřadům v aulech Šali a Gojty při odebírání sepsaného majetku byl posledním podnětem“ k povolání polních jednotek(Citation: 533).
+    OGPU v přehledu politického stavu SSSR za prosinec 1929 zapsala: 7. prosince „se dva tejpy [rody] aulu Gojty pod vedením syna šejcha Chadžijeva zavřely ve svých čtvrtích a postavily ozbrojenou stráž“, a „8. prosince byla ve vsi Šali kvůli soupisu majetku kulaků [rolníků prohlášených za zámožné] odzbrojena milice“; OGPU nazývá Šitu Istamulova „bývalým ministrem války vlády Uzun-Chadžiho“ [Severokavkazského emirátu z let 1919-1920]; počet zatčených v témže přehledu: „v Šali zatčeno 220 lidí a v Gojtách — 144. Vůdci šalinského a gojtinského vystoupení Istamulov, Chadžijev a Kurijev se skryli“(Citation: 542).
+    Ruské velení vyslalo proti rolníkům, odzbrojeným o čtyři roky dřív, oddíl zformovaný v Grozném.
+    V čele oddílu stál Buričenko, bývalý náčelník Vladikavkazské pěchotní školy.
+    Po prvních nezdarech velení posílilo oddíl prapory, dělostřeleckým divizionem a „oddílem letadel“.
+    11. prosince se vojska zmocnila Šali, ráno 12. prosince - Gojt, a od 20. do 27. prosince útočila na horské auly Benoj, Centoroj a Zandak.
+    Ve zprávě štábu se píše: „operace se celkem i s jednotkami VOGPU [vojsk OGPU] zúčastnilo 1904 vojáků se 75 těžkými a lehkými kulomety“; tamtéž jsou jmenována děla a sedm letadel; výsledek tamtéž: „Za operaci zajištěno banditů 450 os. Zabito a raněno až 60 os.“; ztráty vojsk - 43 lidí, z toho 21 zabitých a zemřelých na zranění(Citation: 533).
+    O konci povstání se prameny rozcházejí: ve zprávě štábu je zabrání Šali a Gojt datováno na 11. a 12. prosince 1929, historici kladou pád obou středisek do poloviny ledna 1930; o osudu vůdců jedny prameny píší, že se skryli, jiné - že štáb povstalců v Gojtách zahynul(Citation: 369).
+    Na jaře 1930 horské okruhy povstaly znovu a sovětská vojska znovu vytáhla na auly, už s většími silami.
+    Okupační velení okruhu přiznalo rozsah vystoupení v hlášení krajskému výboru strany („krajkom VKS(b)“): „V Čečensku, stejně jako v Karačaji, jsme neměli jednotlivá banditská kontrarevoluční vystoupení, ale přímé povstání celých okresů (Galančož), v němž se ozbrojeného vystoupení účastnilo téměř všechno obyvatelstvo“(Citation: 533).
+    Podle zprávy štábu okruhu o druhé operaci v Čečensku byly do 14. března do Čečenska staženy střelecké prapory s bateriemi, jezdecké diviziony a letecký roj: „celkem bylo do operace zapojeno 3920 vojáků se 16 [dělostřeleckými] děly“(Citation: 533).
+    Podle závěrečného hlášení velitele okupačních vojsk okruhu Belova krajskému výboru strany bylo v Čečensku zajištěno 1500 kusů zbraní, zatčeno 122 lidí a zabito 19 povstalců(Citation: 533).
+    Avtorchanov popisuje konec tažení na Benoj: „Koncem března 1930 Belov, který dostal čerstvé jednotky ze Zakavkazska, rozvinul velkou horskou ofenzivu s úkolem zmocnit se posledního bodu povstalců - Benoje. Po dvouměsíčních těžkých bojích a velkých obětech, v dubnu 1930, Belov vstoupil do Benoje, ale v aulu nezastihl jediného obyvatele: všichni, včetně žen a dětí, se evakuovali dál do horské divočiny. Vítěz Belov poslal k povstalcům parlamentáře s nabídkou čestného míru: všem, kdo se dobrovolně vrátí do aulu a odevzdají zbraně, se vyhlašovala amnestie. Povstalci odpověděli, že se do svých aulů vrátí teprve tehdy, až Belov se svými vojsky odejde“(Citation: 369).
+    V březnu 1932 povstal Nožaj-Jurtovský okres; povstání vedli Mucu Šamilev (Nochčiové ho znají jako Mocu ze Šuani), Ibragim Ninachadžijev, Usman Ušchajev, Chusejn Istamulov a Dada Kebetov; 20. března zaútočilo 300-400 povstalců na úsek těžby ropy na hoře Sterč-Kertč, dalších 700-800 se opevnilo na horském hřebeni a krylo oblast povstání ze strany Chasavjurtu, města v sousedním Dagestánu(Citation: 125).
+    Velitel okupačních vojsk okruhu Kaširin ve zprávě z 31. března 1932 hlásil ministru války SSSR Vorošilovovi: „Bandu vede jistý ‚imám‘ Mucu z aulu Šuani“(Citation: 533).
+    Devět dní zůstával okres v rukou povstalců.
+    Jednotky 28. horské střelecké divize a národnostní jezdecký pluk dorazily k okresu 26.-27. března, 28. března uprostřed dne začaly boje a do 29. března se sovětská vojska okresu zmocnila.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „počet zabitých dosáhl 333, raněných — 150. Jednotky Rudé armády a operativní skupiny GPU ztratily jen 27 zabitých a 30 raněných“(Citation: 125).
   en: |-
     The Nokhchi rose in arms three times against the forced merging of households into kolkhozes ("collectivization"), and all three times the USSR sent troops against the auls.
     In December 1929 Shali, Goity and Benoy revolted.
@@ -55,6 +70,33 @@ description:
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "the number of killed reached 333, of wounded - 150. The units of the Red Army and the operational groups of the GPU lost in all 27 men killed and 30 wounded"(Citation: 125).
+  pl: |-
+    Nochczi trzy razy powstawali z bronią przeciw przymusowemu łączeniu gospodarstw w kołchozy („kolektywizacji”) i wszystkie trzy razy ZSRR wysyłał przeciw aułom wojska.
+    W grudniu 1929 roku powstanie podniosły Szali, Gojty i Benoj.
+    Czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii, a pisał o tym na emigracji, wymienia przywódców powstania: w Szali stanął na jego czele Szita Istamułow, w Gojtach - Achmat-mułła i Kurijew, w Benoju - Jarocz i Chodżas.
+    Szita Istamułow tłumaczył, dlaczego chwyta za broń: „nie możemy patrzeć, jak Czeczenom zabierają zboże, rujnują ich i odbierają ostatni dobytek. Grzywny, rewizje – jeśli władza będzie to wszystko ciągnąć – to zmusi mnie, żebym wystąpił z bronią w ręku... Jeśli dalej na to patrzeć, to zabiorą wszystko, do ostatnich portek, i gołego zabiją. Lepiej już umrzeć, przynajmniej będziesz wiedział, że pochowają cię w spodniach”(Citation: 544).
+    Awtorchanow pisze o pierwszych dniach powstania: „Powstańcy zajęli wszystkie urzędy wiejskie i rejonowe, spalili urzędowe archiwa, aresztowali rejonowe kierownictwo, w tym także szefów GPU [policji politycznej, poprzedniczki dzisiejszej FSB], w Benoju opanowali jeszcze pola naftowe i ustanowili tymczasową władzę ludową”(Citation: 369).
+    Powstańcy wysłali swoje żądania do Moskwy.
+    W pierwszym punkcie zażądali „Wstrzymać bezprawną konfiskatę własności chłopskiej”, w drugim - „Zaprzestać aresztowań chłopów bez sądu”, w trzecim - „Odwołać z Czeczenii kierowników GPU i zastąpić ich administracją cywilną”; w dwóch kolejnych punktach - znieść wprowadzone przez władzę sowiecką sądy „ludowe” i wrócić do sądownictwa szariackiego oraz przywrócić uprawnienia Zjazdu Czeczeńskiego.
+    Złożyć broń zgadzali się, jeśli te warunki zostaną spełnione(Citation: 544).
+    Pierwsze próby zagarnięcia aułów przez wojska sowieckie się nie powiodły - Szali i Gojty się obroniły; sztab Północnokaukaskiego Okręgu Wojskowego przyznał w notatce o pierwszej operacji z 30 marca 1930 roku, że „skuteczny zbrojny opór wobec władz miejscowych w aułach Szali i Gojty przy odbieraniu spisanego majątku stał się ostatnim impulsem” do wezwania oddziałów polowych(Citation: 533).
+    OGPU w przeglądzie sytuacji politycznej ZSRR za grudzień 1929 roku zapisało: 7 grudnia „dwa tejpy [rody] aułu Gojty pod przewodem syna szejcha Chadżijewa zamknęły się w swoich dzielnicach i wystawiły zbrojną straż”, a „8 grudnia we wsi Szali na tle spisu majątku kułaków [chłopów uznanych za zamożnych] rozbrojono milicję”; OGPU nazywa Szitę Istamułowa „byłym ministrem wojny rządu Uzun-Hadżiego” [Emiratu Północnokaukaskiego z lat 1919-1920]; liczba aresztowań w tym samym przeglądzie: „aresztowano w Szali 220 osób i w Gojtach — 144. Przywódcy wystąpień w Szali i Gojtach Istamułow, Chadżijew i Kurijew ukryli się”(Citation: 542).
+    Rosyjskie dowództwo rzuciło przeciw chłopom, rozbrojonym cztery lata wcześniej, oddział sformowany w Groznym.
+    Na czele oddziału stał Buriczenko, były komendant Władykaukaskiej Szkoły Piechoty.
+    Po pierwszych niepowodzeniach dowództwo wzmocniło oddział batalionami, dywizjonem artylerii i „oddziałem samolotów”.
+    11 grudnia wojska zagarnęły Szali, rano 12 grudnia - Gojty, a od 20 do 27 grudnia atakowały górskie auły Benoj, Centoroj i Zandak.
+    W notatce sztabu napisano: „w całej operacji wzięło udział łącznie z oddziałami WOGPU [wojsk OGPU] 1904 żołnierzy przy 75 ciężkich i lekkich karabinach maszynowych”; tamże wymieniono działa artyleryjskie i siedem samolotów; wynik tamże: „W czasie operacji ujęto 450 bandytów. Zabito i raniono do 60 os.”; straty wojsk - 43 ludzi, z nich 21 zabitych i zmarłych z ran(Citation: 533).
+    Co do końca powstania źródła się różnią: w notatce sztabu zagarnięcie Szali i Gojt datowano na 11 i 12 grudnia 1929 roku, u historyków upadek obu ośrodków przypada na połowę stycznia 1930 roku; o losie przywódców jedne źródła piszą, że się ukryli, inne - że sztab powstańców w Gojtach zginął(Citation: 369).
+    Wiosną 1930 roku górskie okręgi znowu chwyciły za broń i wojska sowieckie znowu ruszyły na auły, tym razem większymi siłami.
+    Okupacyjne dowództwo okręgu przyznało skalę wystąpienia w raporcie dla komitetu krajowego partii („krajkom WKP(b)”): „W Czeczenii, tak jak w Karaczaju, mieliśmy nie pojedyncze bandyckie wystąpienia kontrrewolucyjne, lecz wprost powstanie całych rejonów (Gałanczoż), w którym prawie cała ludność brała udział w wystąpieniu zbrojnym”(Citation: 533).
+    Według notatki sztabu okręgu o drugiej operacji w Czeczenii do 14 marca ściągnięto do Czeczenii bataliony strzeleckie z bateriami, dywizjony kawalerii i klucz lotniczy: „ogółem wciągnięto do operacji 3920 żołnierzy przy 16 [artyleryjskich] działach”(Citation: 533).
+    Według końcowego raportu dowódcy wojsk okupacyjnych okręgu Biełowa dla komitetu krajowego partii w Czeczenii odebrano 1500 sztuk broni, aresztowano 122 osoby, zabito 19 powstańców(Citation: 533).
+    Awtorchanow opisuje koniec wyprawy na Benoj: „Pod koniec marca 1930 roku Biełow, który dostał świeże oddziały z Zakaukazia, rozwinął wielkie natarcie w górach z zadaniem opanowania ostatniego punktu powstańców - Benoju. Po dwóch miesiącach ciężkich walk i wielkich ofiar, w kwietniu 1930 roku, Biełow wszedł do Benoju, ale nie zastał w aule ani jednego mieszkańca: wszyscy, łącznie z kobietami i dziećmi, ewakuowali się dalej, w górskie ostępy. Zwycięzca Biełow wysłał do powstańców parlamentariuszy z propozycją honorowego pokoju: wszystkim, którzy dobrowolnie wracali do aułu i oddawali broń, ogłaszano amnestię. Powstańcy odpowiedzieli, że wrócą do swoich aułów dopiero wtedy, gdy Biełow odejdzie ze swoimi wojskami”(Citation: 369).
+    W marcu 1932 roku powstanie podniósł rejon nożaj-jurtowski; powstaniem kierowali Mucu Szamilew (Nochczi znają go jako Mocu z Szuani), Ibragim Ninachadżijew, Usman Uszchajew, Chusejn Istamułow i Dada Kebetow; 20 marca 300-400 powstańców zaatakowało teren wydobycia ropy na górze Stercz-Kertcz, kolejnych 700-800 umocniło się na grzbiecie górskim i osłoniło rejon powstania od strony Chasaw-Jurtu, miasta w sąsiednim Dagestanie(Citation: 125).
+    Dowódca wojsk okupacyjnych okręgu Kaszyrin w notatce służbowej z 31 marca 1932 roku meldował ministrowi wojny ZSRR Woroszyłowowi: „Na czele kierownictwa bandy stoi niejaki «imam» Mucu z aułu Szuani”(Citation: 533).
+    Przez dziewięć dni rejon pozostawał w rękach powstańców.
+    Oddziały 28 Górskiej Dywizji Strzeleckiej i narodowy pułk kawalerii podeszły do rejonu 26-27 marca, 28 marca w środku dnia zaczęły się walki i do 29 marca wojska sowieckie zagarnęły rejon.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „liczba zabitych sięgnęła 333, rannych — 150. Oddziały Armii Czerwonej i grupy operacyjne GPU straciły tylko 27 ludzi zabitych i 30 rannych”(Citation: 125).
   uk: |-
     Нохчі тричі піднімалися зі зброєю проти примусового зведення господарств у колгоспи («колективізації»), і всі три рази СРСР посилав проти аулів війська.
     У грудні 1929 року повстали Шалі, Гойти і Беной.

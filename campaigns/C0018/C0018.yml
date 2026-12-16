@@ -3,19 +3,24 @@ id: C0018
 created: 2026-04-29
 modified: 2026-08-04
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1722-01-01
 last_seen: 1724-12-31
 contributors: []
-name:
-  en: The Case of Pavlo Polubotok (1723)
-  uk: Справа Павла Полуботка (1723)
-  ru: Дело Павла Полуботка (1723)
+name: The Case of Pavlo Polubotok (1723)
 description:
+  cs: |-
+    Zřízení Prvního maloruského kolegia Petrem I. s cílem odebrat řízení hetmanské správě: kolegium vzniklo „jako nejvyšší odvolací instance a správní a kontrolní orgán ruské státní struktury v Ukrajině“(Citation: 194).
+    Provázelo je zatčení zastupujícího hetmana Polubotka a staršinů za obranu autonomie: „staršinové podali císaři Petru I. další prosebný list o zrušení Maloruského kolegia. Poté začaly výslechy Polubotka v Tajné kanceláři a 10. listopadu 1723 ho zatkli a uvěznili v Petropavlovské pevnosti“(Citation: 195), kde hetman také zemřel.
+    Samotný rozkaz k zatčení nebyl jako zvláštní akt zveřejněn - případ vedla Tajná kancelář; okolnosti zpětně vylíčil manifest císařovny Kateřiny I. z 8. února 1725: „bylo nařízeno, aby se tito generální staršinové Polubotok, Černyš a Savyč dostavili do Petrohradu a zodpovídali se z toho“(Citation: 447).
   en: |-
     Peter I's establishment of the First Little Russian Collegium to seize governance from the hetman's administration: the collegium was created "as the highest appellate instance and the administrative-controlling organ of the Russian state structure in Ukraine"(Citation: 194).
     It was accompanied by the arrest of acting hetman Polubotok and the officers for defending the autonomy: "the officers submitted to Emperor Peter I yet another petition to close the Little Russian Collegium. After this, interrogations of Polubotok began in the Secret Chancellery, and on November 10, 1723 he was arrested and imprisoned in the Peter and Paul Fortress"(Citation: 195), where the hetman died.
     The arrest order itself was never published as a separate act - the case was run by the Secret Chancellery; the circumstances were retrospectively set out in Empress Catherine I's manifesto of 8 February 1725: "it was ordered that the General Starshyna - Polubotok, Chernysh and Savych - be in St. Petersburg to answer for it"(Citation: 447).
+  pl: |-
+    Utworzenie przez Piotra I Pierwszego Kolegium Małorosyjskiego, żeby przejąć rządy od administracji hetmańskiej: kolegium powołano „jako najwyższą instancję apelacyjną i organ administracyjno-kontrolny rosyjskiej struktury państwowej w Ukrainie”(Citation: 194).
+    Towarzyszyło temu aresztowanie hetmana nakaźnego Połubotka i starszyzny za obronę autonomii: „starszyzna złożyła do cesarza Piotra I kolejną prośbę o zamknięcie Kolegium Małorosyjskiego. Potem zaczęły się przesłuchania Połubotka w Tajnej Kancelarii, a 10 listopada 1723 aresztowano go i osadzono w Twierdzy Pietropawłowskiej”(Citation: 195), gdzie hetman zmarł.
+    Samego rozkazu aresztowania nie ogłoszono osobnym aktem - sprawę prowadziła Tajna Kancelaria; okoliczności opisano po czasie w manifeście cesarzowej Katarzyny I z 8 lutego 1725 roku: „rozkazano, żeby owa Starszyzna Generalna, Połubotok, Czernysz i Sawycz, stawiła się w Sankt Petersburgu, żeby za to odpowiedzieć”(Citation: 447).
   uk: |-
     Заснування Петром I Першої Малоросійської колегії для перехоплення управління в гетьманської адміністрації: колегію створено «як вища апеляційна інстанція та адм.-контролюючий орган рос. держ. структури в Україні»(Citation: 194).
     Супроводжувалося арештом наказного гетьмана Полуботка та старшини за захист автономії: «старшина подала на ім'я імп. Петра I чергову чолобитну про закриття Малорос. колегії. Після цього розпочалися допити П[олуботка] в Таємній канцелярії, а 10 листопада 1723 його заарештували й ув'язнили у Петропавловській фортеці»(Citation: 195), де гетьман і помер.

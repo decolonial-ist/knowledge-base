@@ -1,34 +1,28 @@
 type: procedure
 id: C1148.T0164
 campaign:
-  C1148:
-    en: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
-    uk: Розорення рівнинних сіл Нохчі в каральному поході Єрмолова (1826)
-    ru: Разорение равнинных сёл нохчи в карательном походе Ермолова (1826)
+  C1148: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
 created: 2026-06-27
 modified: 2026-08-10
 version: '1.0'
 technique:
-  T0164:
-    en: Pillage
-    uk: Мародерство
-    ru: Мародерство
-people: nokhchi
+  T0164: Pillage
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium odhánělo dobytek a obíralo zpustošené vesnice Nochčiů.
+    Historik D. A. Chožajev píše, že do 18. května 1826 byl „odehnán dobytek“ a po návratu vojsk Jermolov „poslal oddíl 500 kozáků na Daut-Martan“ a „osada byla zpustošena a vyloupena“(Citation: 95).
   en: |-
     The Russian Empire drove off livestock and plundered the ravaged villages of the Nokhchi.
     Historian D. A. Khozhaev writes that by May 18, 1826, «livestock had been driven off», and after the troops returned, Yermolov «sent a detachment of 500 Cossacks against Daut-Martan», and «the village was ravaged and plundered»(Citation: 95).
+  pl: |-
+    Imperium Rosyjskie uprowadzało bydło i ograbiało spustoszone wsie Nochczi.
+    Historyk D. A. Chożajew pisze, że do 18 maja 1826 roku „uprowadzono bydło”, a po powrocie wojsk Jermołow „posłał oddział 500 Kozaków na Daut-Martan”, i „wieś została spustoszona i ograbiona”(Citation: 95).
   uk: |-
     Російська імперія відганяла худобу й оббирала розорені села Нохчі.
     Історик Д. А. Хожаєв пише, що до 18 травня 1826 року було «відігнано худобу», а після повернення військ Єрмолов «послав загін із 500 козаків на Даут-Мартан», і «селище було розорене й пограбоване»(Citation: 95).

@@ -3,15 +3,25 @@ id: C1150
 created: 2026-07-02
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1828-01-01
 last_seen: 1829-11-21
 contributors: []
-name:
-  en: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
-  uk: Обман і силове утримання Бейбулата Таймієва Паскевичем, розкол Чечні на партії та примус до присяги (1828-1829)
-  ru: Обман и силовое удержание Бейбулата Таймиева Паскевичем, раскол Чечни на партии и принуждение к присяге (1828-1829)
+name: Deception and Forcible Detention of Beibulat Taimiev by Paskevich, Splitting Chechnya into Factions, and Coercion into an Oath of Allegiance (1828-1829)
 description:
+  cs: |-
+    Po Jermolovově trestné výpravě roku 1826 a po opadnutí povstání z let 1825-1826 impérium, které nedokázalo Čečensko dobýt zbraněmi, přešlo k podvodu, rozkolu a braní rukojmí.
+    Historik D. A. Chožajev psal: „Paskevič se snaží vylákat z Čečenska hlavního vůdce čečenských povstalců a po celý rok 1828 nabízí Bejbulatovi přes prostředníky návrat do ‚ruských služeb‘. Slibují mu hodnost kapitána, odpuštění a pocty“(Citation: 95).
+    6. března 1829 byli Bejbulat Tajmijev a 120 staršinů Čečenska donuceni přijmout v Tarkách nominální poddanství prostřednictvím tarkovského šamchala.
+    D. A. Chožajev zaznamenal motiv: staršinové „se snažili vyhnout podřízení carským pristavům a odvrátit od Čečenska hrozbu neustálých nájezdů“(Citation: 95).
+    Velitel vojsk na Kavkazské linii Emanuel si v hlášení Paskevičovi stanovil podmínku: „poslušnost Bej-Bulata a ostatních neposlušných Čečenců bude uznána za dobře míněnou teprve tehdy, až bezpodmínečně složí přísahu a vydají amanáty [rukojmí]“(Citation: 104).
+    Paskevič v příkazu Emanuelovi odhalil, že počítá s rozkolem národa: „není pro nás bez užitku mít v Čečensku dvě strany, které obě zůstanou poslušné naší vládě a kvůli vzájemným svárům se budou zdržovat nepřátelských záměrů proti Rusům“(Citation: 104).
+    Paskevič povolal Bejbulata a staršiny jeho strany do Tiflisu údajně k jednání a zadržel je u polní armády po celé turecké tažení.
+    D. A. Chožajev psal: „Když pochopí, že ho oklamali, snaží se okamžitě vrátit do Čečenska, ale v Tiflisu ho zadržují násilím“(Citation: 95).
+    Sám Paskevič tento postup přiznal v příkazu Emanuelovi z 2. srpna 1829: „ihned jsem se rozhodl povolat k sobě pod záminkou vysvětlení jejich staršiny a vám známého stařešinu Bej-Bulata, abych je sem odlákal a zbavil tak tento kmen možnosti... podniknout cokoli nepřátelského“; „Tím, že jsem je takto zdržel po celé léto, jsem Linii zajistil z jejich strany klid“(Citation: 104).
+    Týmž příkazem byl schválen řád pro Čečensko: amanáti z každého staršinského obvodu „jako záruka poslušnosti“ v pevnosti Groznaja, šamchalův syn komisařem nad Čečenci, cesty na území impéria jen s lístky (písemnými propustkami) od komisaře(Citation: 104).
+    Přísahu podepisoval národ, který přežil vlnu zatýkání, poprav a vyhnanství ze strany imperiálního velení.
+    Čečenci psali Paskevičovi v dubnu 1829: oni „zatýkali, brali do zajetí, věšeli a posílali do vyhnanství na Sibiř a na jiná místa mnohé z těch, kteří byli poslušní a sloužili velkému Panovníkovi“(Citation: 104).
   en: |-
     After Yermolov's punitive campaign of 1826 and the ebbing of the uprising of 1825-1826, the empire, having failed to subdue Chechnya by force of arms, turned to deception, division, and hostage-taking.
     The historian D. A. Khozhaev wrote: "Paskevich, trying to lure the principal leader of the Chechen insurgents out of Chechnya, throughout the whole of 1828 offers Beibulat, through intermediaries, a return to 'Russian service.' He is promised the rank of captain, pardon, and honors"(Citation: 95).
@@ -25,6 +35,19 @@ description:
     The same instruction confirmed the regulation on Chechnya: amanats from every elder's district "as a pledge of submission" in the fortress of Groznaya, the son of the Shamkhal as commissar over the Chechens, and travel into imperial territory only with tickets (written passes) from the commissar(Citation: 104).
     The oath was signed by a people that had lived through a wave of arrests, executions, and exiles at the hands of the imperial command.
     The Chechens wrote to Paskevich in April 1829: they "arrested, took captive, hanged, and exiled to Siberia and other places many of those who, being submissive, served the great Sovereign"(Citation: 104).
+  pl: |-
+    Po wyprawie karnej Jermołowa z 1826 roku i po przygaśnięciu powstania z lat 1825-1826 imperium, które nie zdołało podbić Czeczenii orężem, przeszło do oszustwa, siania rozłamu i brania zakładników.
+    Historyk D. A. Chożajew pisał: „Paskiewicz, próbując wywabić z Czeczenii głównego przywódcę czeczeńskich powstańców, w ciągu całego 1828 roku przez pośredników proponuje Bejbułatowi powrót na «rosyjską służbę». Obiecują mu stopień kapitana, przebaczenie i zaszczyty”(Citation: 95).
+    6 marca 1829 roku Bejbułat Tajmijew i 120 członków starszyzny Czeczenii zostali zmuszeni przyjąć w Tarkach nominalne poddaństwo za pośrednictwem szamchała tarkowskiego.
+    D. A. Chożajew odnotował motyw: starszyzna „próbowała uniknąć podporządkowania carskim prystawom, odsunąć od Czeczenii groźbę ciągłych najazdów”(Citation: 95).
+    Dowódca wojsk na Linii Kaukaskiej Emanuel w raporcie dla Paskiewicza postawił warunek: „uległość Bej-Bułata i pozostałych niepokornych Czeczenów zostanie uznana za lojalną dopiero wtedy, gdy bezwarunkowo złożą przysięgę i wydadzą amanatów”(Citation: 104).
+    Paskiewicz w poleceniu dla Emanuela odsłonił rachubę na rozłam w narodzie: „nie bez pożytku jest dla nas mieć w Czeczenii dwa stronnictwa, które, pozostając oba uległe naszemu rządowi, przez wzajemne waśnie będą się powstrzymywać od wrogich zamysłów przeciw Rosjanom”(Citation: 104).
+    Paskiewicz wezwał Bejbułata i starszyznę jego stronnictwa do Tyflisu rzekomo na rozmowy i zatrzymał ich przy armii czynnej na całą kampanię turecką.
+    D. A. Chożajew pisał: „Zrozumiawszy, że go oszukano, próbuje natychmiast wrócić do Czeczenii, ale siłą zatrzymują go w Tyflisie”(Citation: 95).
+    Sam Paskiewicz przyznał się do tego planu w poleceniu dla Emanuela z 2 sierpnia 1829 roku: „natychmiast postanowiłem wezwać do siebie pod pozorem wyjaśnień ich starszyznę i znanego panu członka starszyzny Bej-Bułata, żeby, odciągnąwszy ich tutaj, pozbawić to plemię możliwości... podjęcia czegokolwiek wrogiego”; „Przetrzymawszy ich w ten sposób przez całe lato, zapewniłem Linii spokój z ich strony”(Citation: 104).
+    Tym samym poleceniem zatwierdzono przepisy o Czeczenii: amanaci od każdego okręgu starszyzny „jako zastaw uległości” w twierdzy Groznaja, syn szamchała komisarzem nad Czeczenami, wyjazd na terytorium imperium tylko za biletami (pisemnymi przepustkami) od komisarza(Citation: 104).
+    Przysięgę podpisywał naród, który przeżył falę aresztowań, egzekucji i zesłań z rąk imperialnego dowództwa.
+    Czeczeni pisali do Paskiewicza w kwietniu 1829 roku: oni „aresztowali, brali w niewolę, wieszali i zsyłali na Syberię i w inne miejsca wielu z tych, którzy, będąc ulegli, służyli wielkiemu Cesarzowi”(Citation: 104).
   uk: |-
     Після карального походу Єрмолова 1826 року та спаду повстання 1825-1826 років імперія, не зумівши підкорити Чечню зброєю, перейшла до обману, розколу та заручництва.
     Історик Д. А. Хожаєв писав: «Паскевич, намагаючись виманити з Чечні головного керівника чеченських повстанців, упродовж усього 1828 року через посередників пропонує Бейбулату повернутися на „російську службу“. Йому обіцяють капітанський чин, прощення та почесті»(Citation: 95).

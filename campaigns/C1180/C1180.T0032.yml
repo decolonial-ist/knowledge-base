@@ -1,35 +1,31 @@
 type: procedure
 id: C1180.T0032
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: nokhchi
+  T0032: Legal Segregation of the Population
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Sovětský NKVD (předchůdce dnešní FSB) uložil vyhnaným Čečencům a Ingušům („zvláštním přesídlencům“ v terminologii kolonizátora) starším 12 let, aby se každý měsíc hlásili ve zvláštní komandatuře - dozorčí kanceláři tohoto resortu v místě vyhnanství; od 16 let jim komandatura zakládala osobní spisy; kolonizátor jim zakázal vstupovat do bolševické strany, jejího svazu mládeže („Komsomol“) a odborů a nebral je do armády(Citation: 260).
+    Od ledna 1945 mohl velitel komandatury bez soudu uvěznit „viníky“ až na 5 dní nebo jim uložit pokutu až 100 rublů(Citation: 125).
+    Dekretem Prezidia Nejvyššího sovětu SSSR z 26. listopadu 1948 bylo vysídlení prohlášeno za věčné: Čečenci a Inguši jsou „vyhnáni navěky“, za útěk - až 20 let nucených prací, za pomoc uprchlíkům - až 5 let vězení(Citation: 125).
   en: |-
     The Soviet NKVD (predecessor of today's FSB) obliged the exiled Chechens and Ingush ("special settlers" in the colonizer's terms) over 12 years of age to report monthly to the special commandant's office - the agency's surveillance post at the place of exile; from age 16 the commandant's office opened personal files; the colonizer forbade them to join the Bolshevik party, its youth league (the "Komsomol") and the trade unions, and did not take them into the army(Citation: 260).
     From January 1945 the commandant could, without trial, arrest "offenders" for up to 5 days or fine them up to 100 rubles(Citation: 125).
     By the decree of the Presidium of the Supreme Soviet of the USSR of 26 November 1948 the deportation was declared eternal: the Chechens and Ingush were "exiled in perpetuity," with up to 20 years of hard labor for escape and up to 5 years of prison for aiding escapees(Citation: 125).
+  pl: |-
+    Sowieckie NKWD (poprzednik dzisiejszej FSB) zobowiązało zesłanych Czeczenów i Inguszów („specjalnych przesiedleńców” w języku kolonizatora) w wieku powyżej 12 lat, by co miesiąc meldowali się w komendanturze specjalnej - biurze nadzoru tego resortu w miejscu zesłania; osobom od 16 roku życia komendantura zakładała teczki osobowe; kolonizator zakazał im wstępować do partii bolszewickiej, jej związku młodzieży („komsomołu”) i związków zawodowych i nie brał ich do wojska(Citation: 260).
+    Od stycznia 1945 roku komendant mógł bez sądu aresztować „winnych” na okres do 5 dób albo ukarać grzywną do 100 rubli(Citation: 125).
+    Dekretem Prezydium Rady Najwyższej ZSRR z 26 listopada 1948 roku wysiedlenie ogłoszono wiecznym: Czeczeni i Ingusze są „zesłani na wieczność”, za ucieczkę - do 20 lat katorgi, za pomoc uciekinierom - do 5 lat więzienia(Citation: 125).
   uk: |-
     Радянський НКВД (попередник сучасної ФСБ) зобов'язав засланих чеченців та інгушів («спецпереселенців» у термінах колонізатора) старших за 12 років щомісяця відмічатися в спецкомендатурі - наглядовій конторі відомства на місці заслання; з 16 років комендатура заводила особові справи; колонізатор заборонив їм вступати до більшовицької партії, її молодіжної спілки («комсомолу») та профспілок і не брав їх до армії(Citation: 260).
     З січня 1945 року комендант міг без суду заарештувати «винних» до 5 діб або оштрафувати до 100 рублів(Citation: 125).

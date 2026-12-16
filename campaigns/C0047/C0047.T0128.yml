@@ -1,36 +1,34 @@
 type: procedure
 id: C0047.T0128
 campaign:
-  C0047:
-    en: The Ems Ukaz and Total Censorship (1876–1887)
-    uk: Емський указ і тотальна цензура (1876–1887)
-    ru: Эмский указ и тотальная цензура (1876–1887)
+  C0047: The Ems Ukaz and Total Censorship (1876–1887)
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0128:
-    en: Liquidation of National Civic Organizations
-    uk: Ліквідація національних громадських організацій
-    ru: Ликвидация национальных общественных организаций
-people: ukrainians
+  T0128: Liquidation of National Civic Organizations
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Divadlo je zakázáno ne jako repertoár, ale jako instituce: třetím bodem revize z roku 1881 bylo nařízeno „zcela zakázat zřizování specificky maloruského divadla a sestavování souborů k uvádění her a scén výlučně v maloruském nářečí“(Citation: 386).
+    Jednotlivé hry se přitom povolovaly - s povolením správy pro každé uvedení.
+    Zákaz nemířil na text, ale na možnost, aby existoval stálý soubor: hrát občas se smí, být ukrajinským divadlem se nesmí.
+    Zprávu s tímto bodem podal ministr vnitra Ignaťjev, císařův souhlas následoval 8. října 1881(Citation: 386).
   en: |-
     The theater was banned not as repertoire but as an institution: the third point of the 1881 revision prescribed "to completely forbid the establishment of a specifically Little Russian theater and the formation of troupes for performing plays and scenes exclusively in the Little Russian dialect"(Citation: 386).
     Individual plays remained permissible - with administrative permission for each staging.
     The ban struck not at the text but at the very possibility of a permanent company existing: performing occasionally was allowed, being a Ukrainian theater was not.
     The report with this point was submitted by the minister of internal affairs Ignatiev; the emperor's assent followed on 8 October 1881(Citation: 386).
+  pl: |-
+    Teatru zakazano nie jako repertuaru, lecz jako instytucji: trzecim punktem rewizji z 1881 roku nakazano „całkowicie zakazać zakładania specjalnie małoruskiego teatru i tworzenia trup do wykonywania sztuk i scen wyłącznie w narzeczu małoruskim”(Citation: 386).
+    Poszczególne sztuki były przy tym dozwolone - za zgodą administracji na każde wystawienie.
+    Zakaz uderzał nie w tekst, lecz w możliwość istnienia stałego zespołu: grać czasem wolno, być ukraińskim teatrem nie wolno.
+    Raport z tym punktem złożył minister spraw wewnętrznych Ignatjew, zgoda cesarza nastąpiła 8 października 1881 roku(Citation: 386).
   uk: |-
     Театр заборонено не як репертуар, а як інституцію: третім пунктом перегляду 1881 року приписано «цілковито заборонити влаштування спеціально малоруського театру і формування труп для виконання п'єс і сцен виключно малоруським наріччям»(Citation: 386).
     Окремі п'єси при цьому дозволялися - з дозволу адміністрації на кожну постановку.

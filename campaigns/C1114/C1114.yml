@@ -3,15 +3,23 @@ id: C1114
 created: 2026-06-14
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1614-01-01
 last_seen: 1616-12-31
 contributors: []
-name:
-  en: Deprivation of the Nokhchi of political agency and the imposition of alien governance (1614–1616)
-  uk: Позбавлення Нохчі суб'єктності та встановлення чужорідного управління (1614–1616)
-  ru: Лишение нохчи субъектности и установление чужеродного управления (1614–1616)
+name: Deprivation of the Nokhchi of political agency and the imposition of alien governance (1614–1616)
 description:
+  cs: |-
+    Okupační správa metropole zlikvidovala samostatnost společenství Nochčiů (Okočanů) v Těrském městě, zavedla nad nimi cizí správu a začala využívat jejich zdroje.
+    Historička J. N. Kuševová konstatuje, že v roce 1614 car Michail Fjodorovič nařídil kabardskému knížeti Sunčaleji Janglyčeviči Čerkasskému, aby „byl nade všemi Okočany... knížetem, soudil je a spravoval je ve vojenském zřízení i ve všech záležitostech“(Citation: 83).
+    Jmenovaný vládce začal původní obyvatelstvo fyzicky a ekonomicky vykořisťovat.
+    Kuševová uvádí, že podřízené nutil „dělat pro něj všelijaké práce, orat pole a kosit seno“(Citation: 83).
+    Doloženy jsou případy úředního vydírání a obchodu s otroky: v prosebném listu caru Michailu Fjodorovičovi sloužící Okočané z Těrského města hlásili, že vládce „nám násilím vybral ze stáda 8 dobrých koní a poslal je do Kabardy do svých osad“(Citation: 92)(Citation: 82), „bezdůvodně prodal 4 naše druhy, Okočany“(Citation: 92)(Citation: 82) a „vzal do nevolnictví ženu a poslal ji do svých osad v Kabardě“(Citation: 92)(Citation: 82).
+    V dokumentu se dodává, že vůči Nochčiům používal tělesné tresty: „dává nás zavírat do vězení a bít knutou bez tvého vědomí, panovníku, a bez viny“(Citation: 92)(Citation: 82).
+    Sama správa metropole nutila Nochčie celé roky sloužit zadarmo: v hlášení těrského vojevody Petra Petroviče Golovina astrachaňskému vojevodovi Ivanu Nikitiči Odojevskému se uvádí, že „slouží prý panovníku carovi... všelijaké panovníkovy těrské... služby... a panovníkův peněžní ani obilný žold nedostali už desátý rok“(Citation: 92).
+    Původní obyvatelstvo také nutili válčit proti vlastním krajanům: editorka akademického sborníku J. N. Kuševová v záhlaví původního dokumentu uvádí, že se uskutečnilo „tažení těrských vojáků a těrských Okočanů... proti enderejskému vládci Saltan-Magmutovi a lidem z okockých a mičkizských osad, kteří se k němu připojili“(Citation: 82).
+    Souběžně metropole ukládala horským společenstvím Nochčiů tribut: ve výpisu z knihy Prikazní jizby Těrského města je zaznamenáno, že správa posílala lidi „do Mičkiz pro panovníkův jasak“(Citation: 82).
+    Editoři akademických sborníků suše konstatují, jak protesty Nochčiů skončily: „Prosebnému listu ‚Okočanů‘ nebylo vyhověno“(Citation: 92).
   en: |-
     The occupation administration of the metropole liquidated the autonomy of the Nokhchi communities (the Okochans) in the Terek town, establishing alien governance over them and beginning to exploit their resources.
     Historian E. N. Kusheva states that in 1614 Tsar Mikhail Fedorovich ordered the Kabardian prince Sunchaley Yanglychevich Cherkassky "to be prince over all the Okochans..., to judge them and to have charge of them in military organization and in all matters"(Citation: 83).
@@ -23,6 +31,17 @@ description:
     The indigenous population was also forced to fight against their own compatriots: E. N. Kusheva, compiler of an academic collection, indicates in the heading of a primary document that there took place "a campaign of the Terek fighting men and the Terek Okochans... against the Endirey ruler Saltan-Magmut and the people of the Okotsk and Michkiz kabaks who had joined him"(Citation: 82).
     In parallel, the metropole imposed tribute on the mountain communities of the Nokhchi: an extract from the book of the Terek town's Prikaz office records that the administration sent men "to the Michkiz lands for the sovereign's yasak"(Citation: 82).
     The compilers of the academic collections dryly state the outcome of the Nokhchi protests: "The petition of the 'Okochans' was not granted"(Citation: 92).
+  pl: |-
+    Administracja okupacyjna metropolii zlikwidowała samodzielność społeczności Nochczi (Okoczan) w Grodzie Terskim, narzuciła im obce rządy i zaczęła wykorzystywać ich zasoby.
+    Historyczka J. N. Kuszewa stwierdza, że w 1614 roku car Michał Fiodorowicz nakazał kabardyjskiemu księciu Sunczalejowi Jangłyczewiczowi Czerkasskiemu „być nad wszystkimi Okoczanami... księciem, sądzić ich i zarządzać nimi w sprawach wojskowych i we wszelkich innych”(Citation: 83).
+    Mianowany zwierzchnik przystąpił do fizycznego i gospodarczego wyzysku ludności rdzennej.
+    Kuszewa wskazuje, że zmuszał podwładnych, by „wykonywali dla niego wszelkie prace, orali pola i kosili siano”(Citation: 83).
+    Ustalono fakty wymuszeń administracyjnych i handlu niewolnikami: w petycji do cara Michała Fiodorowicza służebni Okoczanie z Grodu Terskiego informowali, że zwierzchnik „siłą wybrał z naszego stada 8 dobrych koni i odesłał do swoich osad w Kabardzie”(Citation: 92)(Citation: 82), „sprzedał bezpodstawnie 4 naszych towarzyszy, Okoczan”(Citation: 92)(Citation: 82) i „wziął żonę w niewolę i odesłał ją do swoich osad w Kabardzie”(Citation: 92)(Citation: 82).
+    W dokumencie dodano, że stosował wobec Nochczi kary cielesne: „każe nas wtrącać do więzienia i bić knutem bez twojej, władco, wiedzy i bez winy”(Citation: 92)(Citation: 82).
+    Sama administracja metropolii latami zmuszała Nochczi do darmowej służby: w piśmie wojewody terskiego Piotra Pietrowicza Gołowina do wojewody astrachańskiego Iwana Nikiticza Odojewskiego odnotowano, że „pełnią oni dla władcy, cara... wszelkie carskie terskie... służby... a carskiego żołdu w pieniądzach i zbożu nie dostają już dziesiąty rok”(Citation: 92).
+    Ludność rdzenną zmuszano też do walki przeciwko własnym rodakom: redaktorka akademickiego zbioru J. N. Kuszewa wskazuje w nagłówku dokumentu źródłowego na odbytą „wyprawę terskich żołnierzy i terskich Okoczan... przeciwko władcy Endireju Sałtan-Magmutowi i ludziom z okockich i miczkiskich osad, którzy się z nim połączyli”(Citation: 82).
+    Równolegle metropolia nakładała na górskie społeczności Nochczi daninę: w wypisie z księgi Izby Prikazowej Grodu Terskiego odnotowano, że administracja wysyłała ludzi „do Miczkizów po carski jasak”(Citation: 82).
+    Redaktorzy akademickich zbiorów sucho stwierdzają, czym skończyły się protesty Nochczi: „Petycji «Okoczan» nie uwzględniono”(Citation: 92).
   uk: |-
     Окупаційна адміністрація метрополії ліквідувала самостійність спільнот Нохчі (Окочан) у Терському місті, встановивши над ними чужорідне управління та почавши використовувати їхні ресурси.
     Історикиня Е. Н. Кушева констатує, що 1614 року цар Михайло Федорович повелів кабардинському князю Сунчалею Янгличевичу Черкаському «бути над Окочанами над усіма... князем, судити та у ратній справі й у всіляких справах відати»(Citation: 83).

@@ -3,15 +3,18 @@ id: C1134
 created: 2026-06-22
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1736-01-01
 last_seen: 1740-12-31
 contributors: []
-name:
-  en: Construction of Fortified Stanitsas, Settlement of Cossacks on the Borders, and Holding of Hostages (1736–1740)
-  uk: Зведення укріплених станиць, підселення Козаків на кордонах та утримання заручників (1736–1740)
-  ru: Возведение укрепленных станиц, подселение казаков на границах и удержание заложников (1736–1740)
+name: Construction of Fortified Stanitsas, Settlement of Cossacks on the Borders, and Holding of Hostages (1736–1740)
 description:
+  cs: |-
+    V období od roku 1736 do roku 1740 udržoval diplomatický a správní aparát Ruského impéria kontrolu nad hranicemi společenství Nochčiů budováním infrastruktury a braním rukojmí.
+    Doložené prameny dokazují, že metropole začala stavbou nových opevnění: historik J. Z. Achmadov konstatuje, že v roce 1736 byly zřízeny opevněné body, mezi nimi „tři nové kozácké stanice: Borozdinskaja, Kargalinskaja, Dubovskaja“(Citation: 94).
+    Historička I. Ch. Tchamokovová zdůrazňuje jejich ženijně-obranný status a uvádí, že každá taková stanice „byla jakoby malou pevnůstkou, která sloužila k ochraně před nepřátelskými nájezdy“(Citation: 85).
+    Po stavbě infrastruktury následovalo fyzické usazování vojenských kontingentů: první badatel uvádí, že na těchto liniích rozmístili posádky, „a od Kizljaru k moři usazují dalších 430 kozáckých rodin“(Citation: 94).
+    Souběžně okupační správa dál fyzicky držela příbuzné místní elity, kterých se zmocnila v předchozích letech: Achmadov zmiňuje v soupisu archivních dokumentů listinu z roku 1738, označenou jako „Dopis čečenského pána A. Bartychanova podplukovníku Buninovi o jeho věrné službě Rusku a s prosbou, aby byla z Kizljaru propuštěna jeho sestra“(Citation: 94).
   en: |-
     In the period from 1736 to 1740, the diplomatic and administrative apparatus of the Russian Empire maintained control over the borders of the Nokhchi societies through infrastructure construction and hostage-taking.
     The established evidence base demonstrates that the metropole began by building new fortifications: historian Ya.
@@ -20,6 +23,12 @@ description:
     Tkhamokova emphasizes their engineering-defensive status, recording that each such stanitsa «was, as it were, a small fortress serving for protection against enemy raids»(Citation: 85).
     The construction of infrastructure was followed by the physical settlement of military contingents: the first researcher indicates that garrisons were placed on these frontiers, «and from Kizlyar toward the sea another 430 Cossack families are being settled»(Citation: 94).
     In parallel, the occupation administration continued to physically hold relatives of the local elite seized in previous years: Akhmadov notes, in a list of archival documents, a paper from 1738 identified as «Letter of the Chechen lord A. Bartykhanov to Lieutenant Colonel Bunin about his faithful service to Russia and with a request to release his sister from Kizlyar»(Citation: 94).
+  pl: |-
+    W okresie od 1736 do 1740 roku aparat dyplomatyczny i administracyjny Imperium Rosyjskiego utrzymywał kontrolę nad granicami społeczności Nochczi przez budowę infrastruktury i branie zakładników.
+    Zatwierdzona baza źródeł dowodzi, że metropolia zaczęła od budowy nowych fortyfikacji: historyk J. Z. Achmadow stwierdza, że w 1736 roku założono punkty umocnione, w tym „trzy nowe stanice kozackie: Borozdinskaja, Kargalinskaja, Dubowskaja”(Citation: 94).
+    Historyczka I. Ch. Tchamokowa podkreśla ich inżynieryjno-obronny status i odnotowuje, że każda taka stanica „była jakby małą twierdzą, która służyła do obrony przed nieprzyjacielskimi najazdami”(Citation: 85).
+    Po budowie infrastruktury nastąpiło fizyczne osiedlanie kontyngentów wojskowych: pierwszy badacz wskazuje, że na tych rubieżach rozmieszczono garnizony, „a od Kizlaru do morza osiedlają jeszcze 430 rodzin kozackich”(Citation: 94).
+    Równolegle administracja okupacyjna nadal fizycznie przetrzymywała krewnych miejscowej elity, wziętych w poprzednich latach: Achmadow odnotowuje w spisie dokumentów archiwalnych pismo z 1738 roku, opisane jako „List czeczeńskiego władcy A. Bartychanowa do ppłk. Bunina o swojej wiernej służbie Rosji i z prośbą o wypuszczenie jego siostry z Kizlaru”(Citation: 94).
   uk: |-
     У період з 1736 по 1740 рік дипломатичний та адміністративний апарат Російської імперії підтримував контроль над кордонами суспільств Нохчі шляхом інфраструктурного будівництва та захоплення заручників.
     Затверджена доказова база свідчить, що метрополія почала зі зведення нових фортифікацій: історик Я. З. Ахмадов констатує заснування 1736 року укріплених пунктів, серед яких «три нові козацькі станиці: Бороздинська, Каргалинська, Дубовська»(Citation: 94).

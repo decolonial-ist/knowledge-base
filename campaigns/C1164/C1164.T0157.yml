@@ -1,35 +1,31 @@
 type: procedure
 id: C1164.T0157
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0157:
-    en: Forced Public Repentance
-    uk: Примусове публічне каяття
-    ru: Принудительное публичное покаяние
-people: nokhchi
+  T0157: Forced Public Repentance
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při potlačování povstání roku 1840 impérium vyžadovalo od Čečenců, aby se veřejně zřekli odporu.
+    Generál Grabbe, velitel vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), v provolání k povstalcům ze 14. června 1840 požadoval pokání: „Vzpamatujte se a zachraňte se nyní upřímným pokáním a okamžitým podrobením“ („podrobení“ - imperiální formule podřízení)(Citation: 126).
+    Den nato, 15. června 1840, vydal „Podmínky předepisované podrobujícím se horalům“, kde bod 8 nařídil povstaleckým aulům „zříci se jakékoli účasti na zhoubném Šamilově učení“ (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání; „zhoubné učení“ - imperiální nálepka pro muridismus, náboženské hnutí odporu)(Citation: 126).
   en: |-
     Suppressing the uprising of 1840, the empire demanded of the Chechens a public renunciation of resistance.
     General Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), in an appeal to the insurgents of 14 June 1840 demanded repentance: "Come to your senses and save yourselves now by sincere repentance and immediate submission" ("submission" - the imperial formula of subordination)(Citation: 126).
     The next day, 15 June 1840, he issued the "Conditions prescribed to submitting highlanders", whose point 8 prescribed that the insurgent auls "renounce all participation in the pernicious teaching of Shamil" (Shamil - the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest; "pernicious teaching" - the imperial label for muridism, the religious movement of the resistance)(Citation: 126).
+  pl: |-
+    Tłumiąc powstanie 1840 roku, imperium żądało od Czeczenów publicznego wyrzeczenia się oporu.
+    Generał Grabbe, dowódca wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), w odezwie do powstańców z 14 czerwca 1840 roku zażądał skruchy: „Opamiętajcie się i ratujcie siebie teraz szczerą skruchą i natychmiastową uległością” („uległość” - imperialna formuła podporządkowania)(Citation: 126).
+    Następnego dnia, 15 czerwca 1840 roku, wydał „Warunki nakazane poddającym się góralom”, gdzie punkt 8 nakazywał powstańczym aułom „wyrzec się wszelkiego udziału w zgubnej nauce Szamila” (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi; „zgubna nauka” - imperialna etykieta muridyzmu, religijnego ruchu oporu)(Citation: 126).
   uk: |-
     Придушуючи повстання 1840 року, імперія вимагала від чеченців публічної відмови від опору.
     Генерал Граббе, командувач військ Кавказької лінії (ланцюга імперських укріплень на землі нохчі), відозвою до повсталих від 14 червня 1840 року зажадав каяття: «Схаменіться і врятуйте себе нині щиросердним каяттям і негайною покірністю» («покірність» - імперська формула підпорядкування)(Citation: 126).

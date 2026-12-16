@@ -1,36 +1,34 @@
 type: procedure
 id: C0078.T0107
 campaign:
-  C0078:
-    en: 'Terror by Famine: The Holodomor (1932–1933)'
-    uk: 'Терор голодом: Голодомор (1932–1933)'
-    ru: 'Террор голодом: Голодомор (1932–1933)'
+  C0078: 'Terror by Famine: The Holodomor (1932–1933)'
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0107:
-    en: Transport Blockade
-    uk: Транспортна блокада
-    ru: Транспортная блокада
-people: ukrainians
+  T0107: Transport Blockade
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Uzavření hladovějícího regionu: rolníky, kteří se pokoušeli zachránit útěkem z blokovaných vesnic, zachytávali na silnicích a železničních uzlech.
+    Direktiva uzavírala právě Ukrajinu a Kubáň: „všichni rolníci, kteří stihli odjet z Ukrajiny a Severního Kavkazu, měli být vráceni do míst svého bydliště“, přitom se zakazovalo vydávat povolení k odjezdu dokonce i „do národnostních okresů kraje, kde hladomor vůbec nebyl“(Citation: 22).
+    Za 50 dní „bylo zadrženo 219,5 tis. rolníků, z toho v Ukrajinské SSR — 38 tis., na Severním Kavkaze — 47 tis., v Centrální černozemní oblasti — 44 tis., v Západní obl. — 5 tis., na železnicích — 65 tis.“; z nich „186,5 tis. bylo posláno domů pod eskortou, téměř 3 tis. — odsouzeny a všichni ostatní čekali na soud nebo byli vyšetřováni ve filtračních táborech“(Citation: 22).
+    Smyslem operace nebyly rozsudky, ale eskortování lidí zpět do hladovějících vesnic: šifrovaný telegram „dokumentárně svědčí o jeho záměru zorganizovat na ukrajinském venkově absolutní hladomor“(Citation: 22).
   en: |-
     Sealing off the starving region: peasants who tried to escape from the blockaded villages were intercepted on roads and at railway junctions.
     The directive sealed off precisely Ukraine and the Kuban: "all peasants who had managed to leave Ukraine and the North Caucasus were subject to return to their places of residence," while permits to leave were denied even "to the national districts of the krai, where there was no famine at all"(Citation: 22).
     Within 50 days "219.5 thousand peasants were detained, including 38 thousand in the Ukrainian SSR, 47 thousand in the North Caucasus, 44 thousand in the Central Black Earth region, 5 thousand in the Western oblast, 65 thousand on the railways"; of these, "186.5 thousand were sent home under convoy, almost 3 thousand were convicted, and all the rest awaited trial or were under investigation in filtration camps"(Citation: 22).
     The point of the operation lay not in sentences but in marching people back into the starving villages: the coded telegram "documentarily attests to his intention to organize absolute famine in the rural areas of Ukraine"(Citation: 22).
+  pl: |-
+    Zamykanie głodującego regionu: chłopów, którzy próbowali ratować się ucieczką z zablokowanych wsi, przechwytywano na drogach i węzłach kolejowych.
+    Dyrektywa zamykała właśnie Ukrainę i Kubań: „wszyscy chłopi, którzy zdążyli wyjechać z Ukrainy i Kaukazu Północnego, podlegali odesłaniu do miejsc zamieszkania”, przy czym zakazano wydawać zezwolenia na wyjazd nawet „do narodowościowych rejonów kraju, gdzie głodu w ogóle nie było”(Citation: 22).
+    W ciągu 50 dni „zatrzymano 219,5 tys. chłopów, w tym w USRR — 38 tys., na Kaukazie Północnym — 47 tys., w Centralnym Obwodzie Czarnoziemnym — 44 tys., w Obwodzie Zachodnim — 5 tys., na kolejach — 65 tys.”; z nich „186,5 tys. odesłano do domu pod konwojem, prawie 3 tys. — skazano, a wszyscy pozostali czekali na sąd albo byli pod śledztwem w obozach filtracyjnych”(Citation: 22).
+    Sens operacji nie leżał w wyrokach, lecz w konwojowaniu ludzi z powrotem do głodujących wsi: szyfrogram „dokumentalnie świadczy o jego zamiarze zorganizowania na wsi w Ukrainie absolutnego głodu”(Citation: 22).
   uk: |-
     Замикання голодуючого регіону: селян, які намагалися врятуватися втечею із заблокованих сіл, перехоплювали на дорогах і залізничних вузлах.
     Директива замикала саме Україну і Кубань: «всі селяни, які встигли виїхати з України і Північного Кавказу, підлягали поверненню в місця їх проживання», при цьому заборонялася видача дозволів на виїзд навіть «в національні райони краю, де голоду взагалі не було»(Citation: 22).

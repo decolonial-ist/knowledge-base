@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-name:
-  en: Creation of Hazardous Industries
-  uk: Створення небезпечних виробництв
-  ru: Создание опасных производств
+  TA0006: Extraction of Benefits
+name: Creation of Hazardous Industries
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou na zabraných územích umisťovat ekologicky škodlivé podniky, zařízení na těžbu surovin s toxickým odpadem nebo skládky pro ukládání nebezpečných materiálů.
+    Přenesení ničivé průmyslové zátěže na území původního národa umožňuje kolonizátorovi obohacovat metropoli a chránit vlastní životní prostředí a přitom cynicky přehlížet katastrofální následky pro zdraví místního obyvatelstva a životní prostředí kolonizovaného regionu.
   en: |-
     Aggressors may site environmentally harmful enterprises, raw-material extraction facilities producing toxic waste, or landfills for the disposal of hazardous materials on seized territories.
     Shifting destructive industrial burdens onto the lands of the Indigenous people allows the colonizer to enrich the metropole and safeguard its own environment while cynically ignoring the catastrophic consequences for the health of the local population and the environment of the colonized region.
+  pl: |-
+    Agresorzy mogą lokować na zagarniętych terytoriach zakłady szkodliwe dla środowiska, obiekty wydobycia surowców z toksycznymi odpadami lub składowiska materiałów niebezpiecznych.
+    Przenoszenie niszczących obciążeń przemysłowych na ziemie rdzennego narodu pozwala kolonizatorowi bogacić metropolię i chronić własne środowisko naturalne, cynicznie ignorując katastrofalne skutki dla zdrowia miejscowej ludności i środowiska kolonizowanego regionu.
   uk: |-
     Агресори можуть розміщувати на захоплених територіях екологічно шкідливі підприємства, об'єкти видобутку сировини з токсичними відходами або полігони для захоронення небезпечних матеріалів.
     Перенесення руйнівних промислових навантажень на землі корінного народу дає колонізаторові змогу збагачувати метрополію та оберігати власну екологію, цинічно ігноруючи катастрофічні наслідки для здоров'я місцевого населення та довкілля колонізованого регіону.

@@ -1,31 +1,21 @@
 type: procedure
 id: C0101.T0124
 campaign:
-  C0101:
-    en: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
-    uk: 'Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)'
-    ru: 'Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)'
+  C0101: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
 created: 2026-04-27
 modified: 2026-09-18
 version: '1.0'
 technique:
-  T0124:
-    en: Deprivation of Electricity and Heating
-    uk: Позбавлення електрики та опалення
-    ru: Лишение электричества и отопления
-people: ukrainians
+  T0124: Deprivation of Electricity and Heating
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: 'Cílené kybernetické útoky ruských tajných služeb na distribuční rozvodny ukrajinské energetické sítě v zimě 2015 a 2016, jejichž cílem bylo hromadně odpojit civilní obyvatelstvo od elektřiny(Citation: 32)(Citation: 33).'
   en: 'Targeted cyberattacks by Russian security services on distribution substations of the Ukrainian power grid in the winters of 2015 and 2016, aimed at causing mass power outages for the civilian population(Citation: 32)(Citation: 33).'
+  pl: 'Celowe cyberataki rosyjskich służb specjalnych na podstacje rozdzielcze ukraińskiej sieci energetycznej zimą 2015 i 2016 roku, żeby masowo odciąć prąd ludności cywilnej(Citation: 32)(Citation: 33).'
   uk: 'Цілеспрямовані кібератаки російських спецслужб на розподільчі підстанції української енергомережі взимку 2015 та 2016 років з метою масового відключення електроенергії для цивільного населення(Citation: 32)(Citation: 33).'
   ru: 'Целенаправленные кибератаки российских спецслужб на распределительные подстанции украинской энергосети зимой 2015 и 2016 годов с целью массового отключения электроэнергии для гражданского населения(Citation: 32)(Citation: 33).'

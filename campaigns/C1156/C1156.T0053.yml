@@ -1,34 +1,28 @@
 type: procedure
 id: C1156.T0053
 campaign:
-  C1156:
-    en: 'Covert reconnaissance of Chechnya by Rosen''s topographers and the devastation of Zandak by Pullo''s detachment: capture of 31 inhabitants and seizure of livestock (1835-1836)'
-    uk: 'Таємна розвідка Чечні топографами Розена та розорення Зандака загоном Пулло: полон 31 жителя і викрадення худоби (1835-1836)'
-    ru: 'Тайная разведка Чечни топографами Розена и разорение Зандака отрядом Пулло: пленение 31 жителя и угон скота (1835-1836)'
+  C1156: 'Covert reconnaissance of Chechnya by Rosen''s topographers and the devastation of Zandak by Pullo''s detachment: capture of 31 inhabitants and seizure of livestock (1835-1836)'
 created: 2026-07-03
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: nokhchi
+  T0053: Abduction of People
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    23. srpna 1836 při náhlém zabrání aulu Zandak oddíl plukovníka Pulla, velitele Sunženské opevněné linie, zajal obyvatele, kteří se nestačili zachránit útěkem přes rokle a les.
+    Velitel sboru Rozen hlásil ministru války: pěchota vytlačila obránce, „přičemž zajala 31 duší mužského a ženského pohlaví“(Citation: 105).
   en: |-
     On August 23, 1836, during the sudden seizure of the aul of Zandak, the detachment of Colonel Pullo, chief of the Sunzha fortified line, took captive residents who had not managed to escape through the ravines and the forest.
     Corps commander Rosen reported to the Minister of War: the infantry drove out the defenders, “having taken prisoner 31 souls of male and female sex”(Citation: 105).
+  pl: |-
+    23 sierpnia 1836 roku podczas nagłego zagarnięcia aułu Zandak oddział pułkownika Pułły, dowódcy umocnionej Linii Sunżeńskiej, wziął do niewoli mieszkańców, którzy nie zdążyli uratować się ucieczką przez wąwozy i las.
+    Dowódca korpusu Rosen donosił ministrowi wojny: piechota wyparła obrońców, „biorąc do niewoli 31 dusz płci męskiej i żeńskiej”(Citation: 105).
   uk: |-
     23 серпня 1836 року під час раптового захоплення аулу Зандак загін полковника Пулло, начальника Сунженської укріпленої лінії, захопив у полон жителів, які не встигли врятуватися втечею через яри та ліс.
     Корпусний командир Розен доносив військовому міністрові: піхота витіснила захисників, «захопивши в полон 31 душу чоловічої та жіночої статі»(Citation: 105).

@@ -1,35 +1,31 @@
 type: procedure
 id: C1163.T0139
 campaign:
-  C1163:
-    en: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
-    uk: Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)
-    ru: Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)
+  C1163: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
 created: 2026-07-23
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0139:
-    en: Construction of Fortresses
-    uk: Зведення фортець
-    ru: Возведение крепостей
-people: nokhchi
+  T0139: Construction of Fortresses
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Systém amanátů a daní Pulla, velitele levého křídla Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů), upevňovala nová opevnění na čečenské půdě.
+    Čečenský spisovatel Abuzar Ajdamirov zaznamenává založení opevnění Umachan-Jurt na řece Sunže v roce 1837(Citation: 127).
+    Plán generála Golovina, velitele Samostatného kavkazského sboru (hlavy imperiálních vojsk na Kavkaze), na rok 1840 nařizoval „postavit opevnění u Čerkeje a poblíž starého Aksaje (u Gerzel-aulu)“ - Gerzel-aul stojí na hranici Čečenska a Kumycké roviny; stavba trvala celou zimu: imperiální historik Jurov píše, že v březnu 1840 byl Pullo osobně „v Gerzel-aulu, aby ho uvedl do lepšího obranného stavu“, a opevnění „se podařilo jakžtakž dokončit“(Citation: 134).
   en: |-
     The amanat-and-tribute system of Pullo, commander of the left flank of the Caucasus Line (a chain of imperial fortifications on the land of the Nokhchi), was anchored by new fortifications on Chechen land.
     The Chechen writer Abuzar Aydamirov records the founding of the Umakhan-Yurt fortification on the Sunzha river in 1837(Citation: 127).
     The plan of general Golovin, commander of the Separate Caucasus Corps (the head of the empire's troops in the Caucasus), for 1840 prescribed "to build a fortification at Cherkey and near old Aksai (at Gerzel-aul)" - Gerzel-aul stands on the border of Chechnya and the Kumyk plain; the construction went on all winter: the imperial historian Yurov writes that in March 1840 Pullo was personally "at Gerzel-aul to bring it into a better defensive condition", and the fortification "was finished after a fashion"(Citation: 134).
+  pl: |-
+    System amanatów i danin Pułły, dowódcy lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), utrwalały nowe umocnienia na czeczeńskiej ziemi.
+    Czeczeński pisarz Abuzar Ajdamirow odnotowuje założenie umocnienia Umachan-Jurt nad rzeką Sunżą w 1837 roku(Citation: 127).
+    Plan generała Gołowina, dowódcy Samodzielnego Korpusu Kaukaskiego (zwierzchnika wojsk imperium na Kaukazie), na 1840 rok nakazywał „wznieść umocnienie pod Czerkiejem i w pobliżu starego Aksaju (przy Gerzel-aule)” - Gerzel-auł leży na granicy Czeczenii i Równiny Kumyckiej; budowa trwała całą zimę: imperialny historyk Jurow pisze, że w marcu 1840 roku Pułło osobiście przebywał „w Gerzel-aule, aby doprowadzić go do lepszego stanu obronnego”, a umocnienie „udało się z biedą dokończyć”(Citation: 134).
   uk: |-
     Аманатсько-податну систему Пулло, командувача лівого флангу Кавказької лінії (ланцюга імперських укріплень на землі нохчі), закріплювали нові укріплення на чеченській землі.
     Чеченський письменник Абузар Айдаміров фіксує закладення укріплення Умахан-Юрт на річці Сунжі в 1837 році(Citation: 127).

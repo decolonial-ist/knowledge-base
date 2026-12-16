@@ -1,36 +1,30 @@
 type: procedure
 id: C1172.T0104
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší o oddílech „lovců“: „milicionáři měli rozkaz zabíjet nejen skrývající se abreky, ale i každého obyvatele, který mířil ze své vesnice do lesa. Jako odměnu za každého člověka zabitého nebo chyceného v lese úřady vyplácely 25 rublů“ (abrek - imperiální nálepka pro horala mimo zákon)(Citation: 125); za vůdce byly určeny zvláštní částky - „za Alibeka-hadži - několik tisíc rublů“(Citation: 125).
+    Zajatce bylo nařízeno zabíjet při pokusu o jejich osvobození - a to se plnilo: „při útoku povstalců na oddíl, který doprovázel do Vedenské pevnosti 135 zatčených obyvatel vesnice Mechkety, bylo vojáky zabito až 20 obyvatel Mechket“(Citation: 125).
   en: |-
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write about the teams of "hunters": "the militiamen had orders to kill not only abreks in hiding, but any inhabitant heading from his village into the forest. As a reward for every person killed or caught in the forest the authorities paid 25 rubles" (abrek - the empire's label for a highlander it had outlawed)(Citation: 125); separate sums were set for the leaders - "for Alibek-Haji - several thousand rubles"(Citation: 125).
     Captives were to be killed if an attempt was made to free them - and this was carried out: "during an attack by the insurgents on the detachment escorting 135 arrested inhabitants of the village of Mekhkety to the Vedeno fortress, the soldiers killed up to 20 Mekhkety villagers"(Citation: 125).
+  pl: |-
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą o oddziałach „ochotników”: „milicjanci mieli rozkaz zabijać nie tylko ukrywających się abreków, lecz także każdego mieszkańca, który szedł ze swojej wsi do lasu. Jako nagrodę za każdego zabitego lub schwytanego w lesie człowieka władze wypłacały 25 rubli” (abrek - imperialna etykieta górala wyjętego spod prawa)(Citation: 125); za przywódców wyznaczono osobne sumy - „za Alibeka-Hadżiego - kilka tysięcy rubli”(Citation: 125).
+    Jeńców należało zabijać przy próbie ich odbicia - i to wykonywano: „podczas napadu powstańców na oddział, który konwojował do twierdzy Wiedieno 135 aresztowanych mieszkańców wsi Mechkety, żołnierze zabili do 20 ludzi z Mechketów”(Citation: 125).
   uk: |-
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть про команди «охотників»: «міліціонери мали наказ убивати не тільки абреків, що переховувалися, а й будь-якого жителя, який прямував зі свого селища до лісу. Як винагороду за кожну вбиту або спійману в лісі людину влада виплачувала 25 рублів» (абрек - імперське тавро горця поза законом)(Citation: 125); за керівників призначено окремі суми - «за Алібека-Хаджі - кілька тисяч рублів»(Citation: 125).
     Полонених належало вбивати при спробі їх відбити - і це виконувалося: «під час нападу повстанців на загін, що супроводжував до Веденської фортеці 135 заарештованих жителів селища Мехкети, солдатами було вбито до 20 мехкетинців»(Citation: 125).

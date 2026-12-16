@@ -1,34 +1,28 @@
 type: procedure
 id: C0006.T0010
 campaign:
-  C0006:
-    en: Publication of the "Synopsis" (1674)
-    uk: Видання «Синопсиса» (1674)
-    ru: Издание «Синопсиса» (1674)
+  C0006: Publication of the "Synopsis" (1674)
 created: 2026-04-24
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0010:
-    en: Denial of a Distinct Identity
-    uk: Невизнання самостійної ідентичності
-    ru: Непризнание самостоятельной идентичности
-people: ukrainians
+  T0010: Denial of a Distinct Identity
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0011:
-    en: Moscow Patriarchate
-    uk: Московський патріархат
-    ru: Московский патриархат
+  S0011: Moscow Patriarchate
 contributors: []
 description:
+  cs: |-
+    Cílené rozpouštění samostatné ukrajinské identity v konstrukci „jednotného pravoslavného národa“: „Synopsis“ podřizovala dějiny Kyjeva ideji společného „slovanoruského národa“(Citation: 196) a její politický program předpokládal boj za „osvobození… zbylé části ‚jednotného pravoslavného národa‘“(Citation: 184).
+    Hruševskyj ukazuje, co přesně bylo vymazáno: „Synopsis“ - „kratičké dějiny Rusi, sepsané v Pečerské lávře velmi mrtvě a neúplně (dějiny kozáctva, boj s Polskem a celé nejnovější dějiny Ukrajiny jsou v nich téměř úplně vynechány)“(Citation: 250).
   en: |-
     The deliberate dissolution of a distinct Ukrainian identity in the construct of a "single Orthodox people": the "Synopsis" subordinated Kyiv's history to the idea of a common "Slaveno-Rossian people"(Citation: 196), and its political program presupposed a struggle for the "liberation… of the remaining part of the 'single Orthodox people'"(Citation: 184).
     Hrushevsky points out what exactly was erased: the "Synopsis" is "a brief history of Rus composed at the Pechersk Lavra, done very lifelessly and incompletely (the history of the Cossacks, the struggle against Poland, and all of Ukraine's recent history are almost entirely omitted from it)"(Citation: 250).
+  pl: |-
+    Celowe roztopienie odrębnej tożsamości ukraińskiej w konstrukcji „jednego prawosławnego narodu”: „Synopsis” podporządkowywał historię Kijowa idei wspólnego „narodu słowianorosyjskiego”(Citation: 196), a jego program polityczny zakładał walkę o „wyzwolenie… pozostałej części «jednego prawosławnego narodu»”(Citation: 184).
+    Hruszewski wskazuje, co dokładnie wymazano: „Synopsis” - „króciutka historia Rusi, ułożona w Ławrze Peczerskiej, bardzo martwo i niepełnie (historia kozaczyzny, walka z Polską i cała najnowsza historia Ukrainy są w niej pominięte niemal całkowicie)”(Citation: 250).
   uk: |-
     Цілеспрямоване розчинення окремої української ідентичності в конструкції «єдиного православного народу»: «Синопсис» підпорядковував історію Києва ідеї спільного «славеноросійського народу»(Citation: 196), а його політична програма передбачала боротьбу за «визволення… решти „єдиного православного народу“»(Citation: 184).
     Грушевський вказує, що саме було стерто: «Синопсис» - «коротенька історія Руси, зложена в Печерській Лаврі, дуже мертво і неповно (історія козаччини, боротьба з Польщею і вся новійша історія України проминені в ній майже цілком)»(Citation: 250).

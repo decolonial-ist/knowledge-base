@@ -3,20 +3,27 @@ id: C1147
 created: 2026-06-27
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1825-07-18
 last_seen: 1825-07-18
 contributors: []
-name:
-  en: Mass Killing of Elders Summoned to a Demonstrative Execution at Gerzel-Aul (1825)
-  uk: Масове вбивство старшин, скликаних на показову екзекуцію в Герзель-аулі (1825)
-  ru: Массовое убийство старшин, созванных на показательную экзекуцию в Герзель-ауле (1825)
+name: Mass Killing of Elders Summoned to a Demonstrative Execution at Gerzel-Aul (1825)
 description:
+  cs: |-
+    V červenci 1825, uprostřed povstání Bejbulata Tajmijeva, Ruské impérium vyvraždilo staršiny svolané pod záminkou vyšetřování.
+    Historik D. A. Chožajev píše, že poté, co povstalci pět dní obléhali opevnění Gerzel-Aul, „se carští generálové rozhodli uspořádat exemplární exekuci pro zastrašení horalů“: do opevnění bylo předvoláno „318 lidí z řad vážených obyvatel aksajských (kumyckých a čečenských) vesnic“ a těm generál Lisanevič, „když shromážděné jednoho po druhém vyvolával, kumycky vyhrožoval a urážel je“(Citation: 95).
+    Když se generál Grekov pokusil „urazit skutkem“ Čečence, mullu Učar-hadžiho z vesnice Majrtup, ten Grekova zabil dýkou a Lisaneviče smrtelně zranil, načež „po Lisanevičově povelu ‚Bodat!‘ začali vojáci hromadně vyvražďovat všechny neozbrojené horaly, kteří byli v opevnění“(Citation: 95).
+    Imperiální historik Potto potvrzuje, že oba generálové „padli rukou fanatika“, načež „vzpoura znovu vzplála s dvojnásobnou silou“(Citation: 75).
   en: |-
     In July 1825, at the height of Beibulat Taimiev’s uprising, the Russian Empire exterminated elders summoned under the pretext of an inquiry.
     The historian D. A. Khozhaev writes that after the insurgents’ five-day siege of the Gerzel-Aul fortification, “the tsarist generals decided to stage a demonstrative execution to intimidate the highlanders”: summoned to the fortification were “318 respected men of the Aksai (Kumyk and Chechen) villages,” whom General Lisanevich, “calling out those assembled one by one, threatened in the Kumyk language and subjected to insults”(Citation: 95).
     When General Grekov attempted to “inflict a physical insult” on the Chechen mullah Uchar-Hadji from the village of Mairtup, the latter killed Grekov with a dagger and mortally wounded Lisanevich, after which, “upon Lisanevich’s command ‘Stab them!’, the mass extermination by the soldiers of all the unarmed highlanders present in the fortification began”(Citation: 95).
     The imperial historian Potto confirms that both generals “fell at the hand of a fanatic,” after which “the mutiny flared up again with redoubled force”(Citation: 75).
+  pl: |-
+    W lipcu 1825 roku, w szczytowym momencie powstania Bejbułata Tajmijewa, Imperium Rosyjskie wymordowało starszyznę zwołaną pod pretekstem rozpatrzenia sprawy.
+    Historyk D. A. Chożajew pisze, że po pięciodniowym oblężeniu umocnienia w Gerzel-aule przez powstańców „carscy generałowie postanowili urządzić pokazową egzekucję dla zastraszenia górali”: do umocnienia wezwano „318 osób spośród szanowanych ludzi z aksajskich (kumyckich i czeczeńskich) wsi”, a generał Lisaniewicz, „wywołując zebranych po kolei, w języku kumyckim groził im, obrzucał ich obelgami”(Citation: 95).
+    Gdy generał Griekow spróbował „czynnie znieważyć” Czeczena, mułłę Uczar-Hadżiego ze wsi Mairtup, ten zabił Griekowa kindżałem i śmiertelnie ranił Lisaniewicza, po czym „po komendzie Lisaniewicza «Kłuj!» żołnierze zaczęli masowo mordować wszystkich bezbronnych górali, którzy byli w umocnieniu”(Citation: 95).
+    Imperialny historyk Potto potwierdza, że obaj generałowie „padli z ręki fanatyka”, po czym „bunt zapłonął na nowo ze zdwojoną siłą”(Citation: 75).
   uk: |-
     У липні 1825 року, у розпал повстання Бейбулата Таймієва, Російська імперія винищила старшин, скликаних під приводом розгляду.
     Історик Д. А. Хожаєв пише, що після п’ятиденної облоги Герзель-аульського укріплення повстанцями «царські генерали вирішили влаштувати показову екзекуцію для залякування горців»: до укріплення були викликані «318 осіб із шанованих людей аксаївських (кумицьких і чеченських) селищ», яким генерал Лисаневич, «викликаючи по черзі присутніх, кумицькою мовою погрожував, піддавав образам»(Citation: 95).

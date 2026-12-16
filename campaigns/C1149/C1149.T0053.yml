@@ -1,36 +1,34 @@
 type: procedure
 id: C1149.T0053
 campaign:
-  C1149:
-    en: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
-    uk: Знищення аулу біженців Узені-Юрт, вимагання заручників із Гельдигена та захоплення мешканців Самашок під час жнив (1826-1827)
-    ru: Уничтожение аула беженцев Узени-Юрт, вымогание заложников с Гельдигена и захват жителей Самашек на жатве (1826-1827)
+  C1149: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
 created: 2026-07-02
 modified: 2026-07-02
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: nokhchi
+  T0053: Abduction of People
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při ničení Uzeni-Jurtu 10. ledna 1827 kozáci z oddílu generála Laptěva, velitele levého křídla Kavkazské linie, zajali tři ženy z řad prchajících obyvatel.
+    Imperiální historik Potto zaznamenal: kozáci „chytili... tři ženy“(Citation: 78).
+    V létě 1827 kozáci generála Engelgardta, velitele levého křídla Kavkazské linie, obklíčili ze zálohy obyvatele aulu Samašky během žní a zajali rodiny vůdců odporu: předáka Tara-Adzujeva a rodinu Bakar-Bulatova, samotnému Bulatovovi se podařilo prorazit řetězem.
+    Potto napsal: „Tara-Adzujeva a Bulatovovu rodinu odvezli s sebou“(Citation: 78).
   en: |-
     During the destruction of Uzeni-Yurt on January 10, 1827, Cossacks of the detachment of General Laptev, commander of the left flank of the Caucasian Line, took captive three women from among the fleeing inhabitants.
     The imperial historian Potto recorded: the Cossacks "seized... three women"(Citation: 78).
     In the summer of 1827, having encircled the population of the aul of Samashki in an ambush during the harvest, the Cossacks of General Engelhardt, commander of the left flank of the Caucasian Line, took captive the families of resistance leaders: the leader Tara-Adzuev and the family of Bakar-Bulatov; Bulatov himself managed to break through the cordon.
     Potto wrote: "Tara-Adzuev and Bulatov's family they carried off with them"(Citation: 78).
+  pl: |-
+    Podczas niszczenia Uzeni-Jurtu 10 stycznia 1827 roku Kozacy z oddziału generała Łaptiewa, dowódcy lewego skrzydła Linii Kaukaskiej, wzięli do niewoli trzy kobiety spośród uciekających mieszkańców.
+    Imperialny historyk Potto odnotował: Kozacy „schwytali... trzy kobiety”(Citation: 78).
+    Latem 1827 roku, otoczywszy zasadzką ludność aułu Samaszki podczas żniw, Kozacy generała Engelhardta, dowódcy lewego skrzydła Linii Kaukaskiej, wzięli do niewoli rodziny przywódców oporu: dowódcę Tara-Adzujewa i rodzinę Bakar-Bułatowa, samemu Bułatowowi udało się przebić przez kordon.
+    Potto pisał: „Tara-Adzujewa i rodzinę Bułatowa uwieźli ze sobą”(Citation: 78).
   uk: |-
     Під час знищення Узені-Юрта 10 січня 1827 року козаки загону генерала Лаптєва, начальника лівого флангу Кавказької лінії, захопили в полон трьох жінок з-поміж мешканців, що тікали.
     Імперський історик Потто фіксував: козаки «схопили... трьох жінок»(Citation: 78).

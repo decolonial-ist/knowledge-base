@@ -1,36 +1,34 @@
 type: procedure
 id: C0063.T0003
 campaign:
-  C0063:
-    en: Formation of the Ideology of Great-Power Chauvinism (1864–1876)
-    uk: Формування ідеології великодержавного шовінізму (1864–1876)
-    ru: Формирование идеологии великодержавного шовинизма (1864–1876)
+  C0063: Formation of the Ideology of Great-Power Chauvinism (1864–1876)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0003:
-    en: Cultivation of a Logic of Superiority
-    uk: Культивування логіки вищості
-    ru: Культивирование логики превосходства
-people: ukrainians
+  T0003: Cultivation of a Logic of Superiority
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Systematické vnucování logiky nadřazenosti metropole.
+    Katkovovu logiku badatelé rekonstruují takto: „národ musí být kmenem schopným vytvořit stát; jen státní národ může nastolovat pořádek na nějakém území; kmeny neschopné vytvořit stát se musí státnímu národu podřídit“(Citation: 208).
+    Sám Katkov psal: „V uznání národa se rozhoduje otázka moci, vlády, státu“(Citation: 208).
+    Hruševskyj zaznamenává jak tezi, tak její rozšíření: Valujev se odvolával na domnělou „většinu Malorusů“, kteří prý „neznají ukrajinskou národnost ani jazyk, ale jen jeden ruský národ a jazyk“, a hlásné trouby této ideologie ji dováděly až k formuli „nejsou žádní Rusíni — je jen jeden ‚ruský národ‘, od Karpat po Kamčatku“(Citation: 250).
   en: |-
     The systematic imposition of the metropole's logic of superiority.
     Researchers reconstruct Katkov's logic thus: "a nation must be a tribe capable of creating a state; only a state nation can establish order in a given territory; tribes incapable of creating a state have to submit to the state nation"(Citation: 208).
     Katkov himself wrote: "In the recognition of a nation the question of power, of government, of the state is decided"(Citation: 208).
     Hrushevsky records both the thesis and its reach: Valuev invoked an imaginary "majority of Little Russians" who allegedly "know neither a Ukrainian nationality nor language, only one Russian people and tongue," while the ideology's mouthpieces carried it to the formula "there are no Ruthenians — there is only one 'Russian people' from the Carpathians to Kamchatka"(Citation: 250).
+  pl: |-
+    Systemowe narzucanie logiki wyższości metropolii.
+    Logikę Katkowa badacze odtwarzają tak: „naród musi być plemieniem zdolnym do tworzenia państwa; tylko naród państwowy może zaprowadzać porządek na jakimkolwiek terytorium; plemiona niezdolne do tworzenia państwa muszą podporządkować się narodowi państwowemu”(Citation: 208).
+    Sam Katkow pisał: „W uznaniu narodu rozstrzyga się kwestia władzy, rządu, państwa”(Citation: 208).
+    Hruszewski odnotowuje i tezę, i jej powielanie: Wałujew powoływał się na rzekomą „większość Małorusinów”, którzy jakoby „nie znają ani ukraińskiej narodowości, ani języka, a tylko jeden rosyjski naród i język”, a tuby tej ideologii doprowadzały ją do formuły „nie ma żadnych Rusinów — jest tylko jeden «russkij narod», od Karpat po Kamczatkę”(Citation: 250).
   uk: |-
     Системне нав'язування логіки вищості метрополії.
     Логіку Каткова дослідники реконструюють так: «нація повинна бути племенем, здатним створювати державу; тільки державна нація може встановлювати порядок на якійсь території; племенам, нездатним створювати державу, доводиться підкорятися державній нації»(Citation: 208).

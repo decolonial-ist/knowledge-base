@@ -1,31 +1,24 @@
 type: procedure
 id: C1166.T0038
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0038:
-    en: Economic Control
-    uk: Економічний контроль
-    ru: Экономический контроль
-people: nokhchi
+  T0038: Economic Control
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Obchod s Čečenci impérium vedlo přes kontrolované kanály.
+    Počet státních směnných dvorů (míst výměny zboží pod dohledem úředníků) ve druhé polovině 40. let 19. století „byl zvýšen na 11“(Citation: 125).
+    V roce 1850 impérium obchod rozšířilo - pod stejnou kontrolou: historik N. I. Pokrovskij píše - „V roce 1850 vrchní velitel, který si přál sblížit nepodrobené horaly s Rusy, povolil otevřít u pevnosti Groznaja jarmark... Po výměně amanátů 15. května bylo uzavřeno příměří na tři dny... Z naší strany nebyl povolen prodej zbraní a železa“ (amanát - rukojmí, které impérium bralo z komunity jako záruku jejího podřízení)(Citation: 129); historici J. Z. Achmadov a E. Ch. Chasmagomadov píší o „prvním grozněnském obchodním jarmarku“, na který horalé přivezli „různé zboží na 500 arbách“ (arba - dvoukolový vůz)(Citation: 125).
+    Jarmark začínal výměnou rukojmí; prodej zbraní a železa impérium nepovolovalo.
   en: |-
     The empire conducted trade with the Chechens through controlled channels.
     The number of state barter yards (points of exchange of goods under the supervision of officials) in the second half of the 1840s "was increased to 11"(Citation: 125).
@@ -33,6 +26,11 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write of "the first Grozny trade fair," to which the highlanders brought "various goods on 500 arbas" (an arba is a two-wheeled cart)(Citation: 125).
     The fair opened with an exchange of hostages; the sale of weapons and iron the empire did not permit.
+  pl: |-
+    Handel z Czeczenami imperium prowadziło przez kontrolowane kanały.
+    Liczbę państwowych dworów wymiennych (punktów wymiany towarów pod nadzorem urzędników) w drugiej połowie lat czterdziestych XIX wieku „zwiększono do 11”(Citation: 125).
+    W 1850 roku imperium rozszerzyło handel - pod tą samą kontrolą: historyk N. I. Pokrowski pisze - „W 1850 r. głównodowodzący, chcąc zbliżyć niepokornych górali do Rosjan, pozwolił otworzyć koło twierdzy Groznaja jarmark... Po wymianie amanatów 15 maja zawarto rozejm na trzy dni... Z naszej strony nie zezwolono na sprzedaż broni i żelaza” (amanat - zakładnik, którego imperium zabierało ze wspólnoty jako gwarancję jej posłuszeństwa)(Citation: 129); historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą o „pierwszym groznieńskim jarmarku handlowym”, na który górale przywieźli „różne towary na 500 arbach” (arba - dwukołowy wóz)(Citation: 125).
+    Jarmark otwierała wymiana zakładników; na sprzedaż broni i żelaza imperium nie pozwalało.
   uk: |-
     Торгівлю з чеченцями імперія вела через контрольовані канали.
     Число казенних мінових дворів (пунктів обміну товарами під наглядом чиновників) у другій половині 1840-х років «було збільшено до 11»(Citation: 125).

@@ -4,21 +4,25 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0002:
-    en: Preparation for Seizure
-    uk: Підготовка до захоплення
-    ru: Подготовка к захвату
-name:
-  en: Cyber Operations
-  uk: Кібероперації
-  ru: Кибероперации
+  TA0002: Preparation for Seizure
+name: Cyber Operations
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou v digitálním prostředí provádět vícefázové útoky za účelem špionáže, krádeže dat, ničení kritické infrastruktury a ochromení státních institucí.
+    Tyto operace zahrnují široké spektrum taktik: od průzkumu, získání počátečního přístupu (například phishingem, kompromitací účtů nebo útoky na dodavatelské řetězce) a uchycení v systému až po obcházení obrany, krádež přihlašovacích údajů a exfiltraci informací.
+    Závěrečnou fází se často stává destruktivní působení (Impact), například zničení dat, vymazání disků nebo útoky typu „odepření služby“ (Denial of Service).
+    Podrobněji tyto techniky popisuje specializovaný framework [MITRE ATT&CK](https://attack.mitre.org/).
   en: |-
     Aggressors may conduct multi-stage attacks in the digital environment for espionage, data theft, destruction of critical infrastructure, and paralysis of state institutions.
     These operations span a wide range of tactics: from reconnaissance, gaining initial access (for example, through phishing, account compromise, or supply chain attacks), and establishing persistence in the system, to defense evasion, credential theft, and information exfiltration.
     The final stage is often a destructive effect (Impact), such as data destruction, disk wiping, or Denial of Service attacks.
     These techniques are covered in more detail in the specialized [MITRE ATT&CK](https://attack.mitre.org/) framework.
+  pl: |-
+    Agresorzy mogą prowadzić wieloetapowe ataki w środowisku cyfrowym w celu szpiegostwa, kradzieży danych, niszczenia infrastruktury krytycznej i paraliżowania instytucji państwowych.
+    Operacje te obejmują szeroki zakres taktyk: od rozpoznania, uzyskania początkowego dostępu (na przykład przez phishing, przejęcie kont lub ataki na łańcuchy dostaw) i utrwalenia się w systemie po omijanie zabezpieczeń, kradzież danych uwierzytelniających i eksfiltrację informacji.
+    Ostatnim etapem często jest działanie destrukcyjne (Impact), takie jak niszczenie danych, wymazywanie dysków lub ataki typu „odmowa usługi” (Denial of Service).
+    Bardziej szczegółowo techniki te opisuje wyspecjalizowany framework [MITRE ATT&CK](https://attack.mitre.org/).
   uk: |-
     Агресори можуть здійснювати багатоетапні атаки в цифровому середовищі для шпигунства, викрадення даних, руйнування критичної інфраструктури та паралічу державних інституцій.
     Ці операції охоплюють широкий спектр тактик: від розвідки, отримання первинного доступу (наприклад, через фішинг, компрометацію облікових записів чи атаки на ланцюги постачання) та закріплення в системі до обходу захисту, викрадення облікових даних та ексфільтрації інформації.

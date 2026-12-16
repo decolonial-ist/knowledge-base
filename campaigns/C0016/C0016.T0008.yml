@@ -1,34 +1,28 @@
 type: procedure
 id: C0016.T0008
 campaign:
-  C0016:
-    en: The Reshetylivka Articles (1709)
-    uk: Решетилівські статті (1709)
-    ru: Решетиловские статьи (1709)
+  C0016: The Reshetylivka Articles (1709)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: ukrainians
+  T0008: Deprivation of Agency
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Odmítnutí podepsat smlouvu: nahrazení rovnoprávné dohody jednostrannými carovými „rezolucemi“.
+    „Společný dokument, vyhotovený jako ukaz, podepsal státní kancléř hrabě G. Golovkin“(Citation: 196)(Citation: 393) – autonomie přestala být smluvní stranou.
   en: |-
     Refusal to sign a treaty: the replacement of an equal agreement with the tsar's unilateral "resolutions."
     "The joint document, drawn up as a decree, was signed by state chancellor Count G. Golovkin"(Citation: 196)(Citation: 393) – the autonomy ceased to be a party to a treaty.
+  pl: |-
+    Odmowa podpisania traktatu: zastąpienie równoprawnego porozumienia jednostronnymi „rezolucjami” cara.
+    „Wspólny dokument, sporządzony jako ukaz, podpisał kanclerz państwa hrabia G. Gołowkin”(Citation: 196)(Citation: 393) – autonomia przestała być stroną traktatu.
   uk: |-
     Відмова від підписання договору: заміна рівноправної угоди односторонніми «резолюціями» царя.
     «Спільний документ, оформлений як указ, підписав держ. канцлер граф Г.Головкін»(Citation: 196)(Citation: 393) – автономія перестала бути договірною стороною.

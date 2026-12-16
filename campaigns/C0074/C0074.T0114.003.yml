@@ -1,31 +1,27 @@
 type: procedure
 id: C0074.T0114.003
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-04-27
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0114.003:
-    en: Conversion of Schools to the Metropole's Language
-    uk: Переведення шкіл на мову метрополії
-    ru: Перевод школ на язык метрополии
-people: ukrainians
+  T0114.003: Conversion of Schools to the Metropole's Language
+people: Ukrainians
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    3. srpna 1919 generál Maj-Majevskij, náčelník správy bílých v Katerynoslavské, Charkovské, Kurské a Poltavské gubernii, vydal v Charkově rozkaz č. 22 a začal ho takto: „Vyhlašuji základní ustanovení, která přijala Zvláštní porada k otázce ‚ukrajinských škol‘“.
+    Prvním bodem byl návrat: „Všechny školy, v nichž se před příchodem ‚ukrajinských‘ úřadů vyučovalo v ruském jazyce a poté byl na příkaz ukrajinské moci vyučovacím jazykem učiněn jazyk maloruský, se musí znovu vrátit k výuce v ruském jazyce“(Citation: 582).
+
+    Dějiny a zeměpis Ukrajiny rozkaz z osnov vyškrtl: „Výuka ‚ukrajinovědy‘ (dějiny a zeměpis Ukrajiny) se ruší“(Citation: 582).
+
+    O devět dní později totéž pravidlo potvrdil vrchní velitel: v provolání „K obyvatelstvu Maloruska“ Děnikin vyhlásil ruštinu státním jazykem na celém území Ruska a ukrajinštině ponechal soukromé školy a první roky obecné školy - „aby se žákům usnadnilo osvojení prvních základů vědění“(Citation: 248).
+    V Kyjevě rozkaz č. 22 uplatňovali i na podzim: v hlášení sovětské strany o situaci ve městě je zapsáno: „ve všech školách se zavádí ruský jazyk jako státní“(Citation: 589).
   en: |-
     On 3 August 1919 general Mai-Maevsky, head of the Whites' administration in Katerynoslav, Kharkiv, Kursk and Poltava provinces, issued in Kharkiv order No. 22, opening it thus: "I announce the basic provisions adopted by the Special Council on the question of 'Ukrainian schools.'" The first point was reversal: "All schools in which, before the appearance of the 'Ukrainian' authorities, instruction was conducted in Russian, and then, by order of the Ukrainian authority, the Little Russian language was made the language of instruction, must return again to instruction in Russian"(Citation: 582).
 
@@ -33,6 +29,14 @@ description:
 
     Nine days later the commander-in-chief confirmed the same norm: in the address "To the Population of Little Russia" Denikin declared Russian the state language "over the whole expanse of Russia," leaving to Ukrainian the private schools and the first years of primary school - "to ease the pupils' assimilation of the first rudiments of knowledge"(Citation: 248).
     In Kyiv order No. 22 was applied in the autumn as well: a summary of the Soviet side on the situation in the city records that "in all schools the Russian language is being introduced as the state language"(Citation: 589).
+  pl: |-
+    3 sierpnia 1919 roku generał Maj-Majewski, szef administracji białych w guberniach jekaterynosławskiej, charkowskiej, kurskiej i połtawskiej, wydał w Charkowie rozkaz nr 22 i zaczął go tak: „Ogłaszam podstawowe postanowienia przyjęte przez Naradę Specjalną w sprawie «szkół ukraińskich»”.
+    Pierwszym punktem szedł powrót: „Wszystkie szkoły, w których przed pojawieniem się władz «ukraińskich» nauczanie prowadzono w języku rosyjskim, a następnie, na polecenie władzy ukraińskiej, językiem nauczania uczyniono język małoruski, mają wrócić ponownie do nauczania w języku rosyjskim”(Citation: 582).
+
+    Historię i geografię Ukrainy rozkaz wykreślił z programów: „Nauczanie «ukrainoznawstwa» (historia i geografia Ukrainy) zostaje zniesione”(Citation: 582).
+
+    Dziewięć dni później tę samą normę potwierdził głównodowodzący: w odezwie „Do ludności Małorosji” Denikin ogłosił język rosyjski państwowym na całym obszarze Rosji, zostawiając ukraińskiemu szkoły prywatne i pierwsze lata szkoły początkowej - „aby ułatwić uczniom przyswojenie pierwszych początków wiedzy”(Citation: 248).
+    W Kijowie rozkaz nr 22 stosowano także jesienią: w komunikacie strony sowieckiej o sytuacji w mieście zapisano: „we wszystkich szkołach wprowadza się język rosyjski jako państwowy”(Citation: 589).
   uk: |-
     3 серпня 1919 року генерал Май-Маєвський, начальник адміністрації білих у Катеринославській, Харківській, Курській і Полтавській губерніях, видав у Харкові наказ № 22 і почав його так: «Оголошую основні положення, ухвалені Особливою нарадою в питанні про „українські школи"».
     Першим пунктом ішло повернення: «Усі школи, в яких до появи „українських" властей викладання велося російською мовою, а потім, за розпорядженням української влади, мовою викладання було зроблено малоруську мову, мають повернутися знову до викладання російською мовою»(Citation: 582).

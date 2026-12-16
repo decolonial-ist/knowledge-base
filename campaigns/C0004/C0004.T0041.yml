@@ -1,34 +1,28 @@
 type: procedure
 id: C0004.T0041
 campaign:
-  C0004:
-    en: Pereiaslav Articles (1659)
-    uk: Переяславські статті (1659)
-    ru: Переяславские статьи (1659)
+  C0004: Pereiaslav Articles (1659)
 created: 2026-04-24
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0041:
-    en: Implantation of Officials and Military Personnel
-    uk: Підселення чиновників і військових
-    ru: Подселение чиновников и военных
-people: ukrainians
+  T0041: Implantation of Officials and Military Personnel
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Poté co Moskva silou vynutila podpis smlouvy, přešla k přímé okupaci životního prostoru autonomie.
+    Články zakotvily rozšíření vojenské přítomnosti: „Kromě Kyjeva byli carští vojevodové dosazováni do Perejaslavi, Černihivu, Nižynu, Braclavi a Umaně“(Citation: 195) – posádky s vojevody zajišťovaly fyzickou kontrolu nad územím zevnitř.
   en: |-
     After forcing the signing of the treaty, Moscow moved to the direct occupation of the autonomy's living space.
     The articles codified the expansion of the military presence: "besides Kyiv, tsarist voivodes were introduced into Pereiaslav, Chernihiv, Nizhyn, Bratslav, and Uman"(Citation: 195) – garrisons headed by voivodes ensured physical control over the territory from within.
+  pl: |-
+    Zmusiwszy siłą do podpisania traktatu, Moskwa przeszła do bezpośredniej okupacji przestrzeni życiowej autonomii.
+    Artykuły utrwaliły rozszerzenie obecności wojskowej: „Oprócz Kijowa carskich wojewodów wprowadzano do Perejasławia, Czernihowa, Niżyna, Bracławia i Humania”(Citation: 195) – garnizony z wojewodami zapewniały fizyczną kontrolę nad terytorium od wewnątrz.
   uk: |-
     Після силового примусу до підписання договору Москва перейшла до прямої окупації життєвого простору автономії.
     Статті закріпили розширення військової присутності: «Крім Києва, царські воєводи вводилися до Переяслава, Чернігова, Ніжина, Брацлава та Умані»(Citation: 195) – гарнізони з воєводами забезпечували фізичний контроль над територією зсередини.

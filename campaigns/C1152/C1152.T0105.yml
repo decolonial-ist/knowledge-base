@@ -1,35 +1,31 @@
 type: procedure
 id: C1152.T0105
 campaign:
-  C1152:
-    en: 'Burning of Lowland Chechnya by Velyaminov''s Expedition: Demolition of Villages from the Sunzha to Mairtup, Seizure of Astemir''s Family, Collective Penalties Imposed on Chechen Villages, the Cutting Down of Fleeing Inhabitants of Dzulgai-Yurt, and Destruction of Winter Stores (1830-1831)'
-    uk: 'Випалювання рівнинної Чечні експедицією Вельямінова: знесення сіл від Сунжі до Маїртупа, захоплення сім''ї Астемира, колективні стягнення з чеченських сіл, рубання жителів Дзулгай-Юрта, які тікали, та винищення зимових запасів (1830-1831)'
-    ru: 'Выжигание плоскостной Чечни экспедицией Вельяминова: снос сёл от Сунжи до Маиртупа, захват семьи Астемира, коллективные взыскания с чеченских сёл, рубка бегущих жителей Дзулгай-Юрта и истребление зимних запасов (1830-1831)'
+  C1152: 'Burning of Lowland Chechnya by Velyaminov''s Expedition: Demolition of Villages from the Sunzha to Mairtup, Seizure of Astemir''s Family, Collective Penalties Imposed on Chechen Villages, the Cutting Down of Fleeing Inhabitants of Dzulgai-Yurt, and Destruction of Winter Stores (1830-1831)'
 created: 2026-07-03
 modified: 2026-07-03
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V prosinci 1830 - lednu 1831 vojska generála Veljaminova srovnala se zemí a vypálila vesnice rovinného Čečenska: Kiter-Jurt, Pchan-Kiču, Jedin-Jurt, Daut-Jurt, Jengeli, Uzeken-Jurt, Besenber s chutory, Avtury, Geldigen, Mairtup s okolními auly.
+    Imperiální historik Potto napsal: Kiter-Jurt „byl ihned vydán plamenům“, „v následujících dvou dnech Butyrský a Tarutinský pluk vypálily vesnici Pchan-Kiču“, „cestou vypálili ještě dvě neposlušné vesnice: Jedin-Jurt a Daut-Jurt“, vojska „stačila vyhladit ještě jeden aul Jengeli“, pluky „vypálily neposlušnou vesnici Uzeken-Jurt“, „vyhladily v okolí aul Besenber se všemi přilehlými chutory“ a 21. ledna 1831 „stejný osud stihl i samotný Maiortup“(Citation: 78).
+    Podřízení s vydáním rukojmí, které nabídly vesnice Avtury, Geldigen a Mairtup, Veljaminov odmítl a žádal nesplnitelné - vydání všech ruských zajatců a zběhů, - aby si uchoval záminku k vyhlazení vesnic: podřízení, jak přiznává Potto, „vůbec nezapadalo do záměrů Veljaminova, který chápal nutnost tyto auly krutě potrestat“(Citation: 78).
   en: |-
     In December 1830 – January 1831, General Velyaminov's troops razed and burned the villages of lowland Chechnya: Kiter-Yurt, Pkhan-Kichu, Edin-Yurt, Daut-Yurt, Engeli, Uzeken-Yurt, Besenber with its hamlets, Avtury, Geldigen, and Mairtup with the surrounding auls.
     The imperial historian Potto wrote: Kiter-Yurt “was immediately given over to the flames,” “over the following two days the Butyrsky and Tarutinsky regiments burned the village of Pkhan-Kichu,” “along the way they burned two more unsubmissive villages: Edin-Yurt and Daut-Yurt,” the troops “managed to exterminate one more aul, Engeli,” the regiments “burned the unsubmissive village of Uzeken-Yurt,” “exterminated in the vicinity the aul of Besenber, with all the hamlets adjoining it,” and on January 21, 1831, “the same fate befell Maiortup itself”(Citation: 78).
     The submission offered by the villages of Avtury, Geldigen, and Mairtup, together with the handing over of hostages, Velyaminov rejected, demanding the impossible — the surrender of all Russian captives and fugitives — in order to preserve a pretext for exterminating the villages: submission, as Potto admits, “was not at all part of Velyaminov's designs, as he understood the necessity of punishing these auls cruelly”(Citation: 78).
+  pl: |-
+    W grudniu 1830 - styczniu 1831 roku wojska generała Wieljaminowa zburzyły i spaliły wsie równinnej Czeczenii: Kiter-Jurt, Pchan-Kiczu, Jedin-Jurt, Daut-Jurt, Jengeli, Uzeken-Jurt, Besenber z chutorami, Awtury, Geldigen, Mairtup z okolicznymi aułami.
+    Imperialny historyk Potto pisał: Kiter-Jurt „natychmiast wydano na pastwę płomieni”, „w ciągu dwóch następnych dni pułki Butyrski i Tarutiński spaliły wieś Pchan-Kiczu”, „po drodze spalili jeszcze dwie niepokorne wsie: Jedin-Jurt i Daut-Jurt”, wojska „zdążyły unicestwić jeszcze jeden auł, Jengeli”, pułki „spaliły niepokorną wieś Uzeken-Jurt”, „unicestwiły w okolicy auł Besenber ze wszystkimi przylegającymi do niego chutorami”, a 21 stycznia 1831 roku „ten sam los spotkał i sam Maiortup”(Citation: 78).
+    Podporządkowanie się z wydaniem zakładników, które zaproponowały wsie Awtury, Geldigen i Mairtup, Wieljaminow odrzucił, zażądawszy rzeczy niewykonalnej - wydania wszystkich rosyjskich jeńców i zbiegów - żeby zachować pretekst do zagłady wsi: podporządkowanie, jak przyznaje Potto, „wcale nie leżało w zamiarach Wieljaminowa, który rozumiał konieczność okrutnego ukarania tych aułów”(Citation: 78).
   uk: |-
     У грудні 1830 – січні 1831 війська генерала Вельямінова знесли та спалили села рівнинної Чечні: Кітер-Юрт, Пхан-Кічу, Едін-Юрт, Даут-Юрт, Енгелі, Узекен-Юрт, Бесенбер із хуторами, Автури, Гельдіген, Маїртуп з навколишніми аулами.
     Імперський історик Потто писав: Кітер-Юрт «одразу ж було віддано полум'ю», «наступних два дні Бутирський і Тарутінський полки палили село Пхан-Кічу», «дорогою спалили ще два непокірні села: Едін-Юрт і Даут-Юрт», війська «встигли винищити ще один аул Енгелі», полки «спалили непокірне село Узекен-Юрт», «винищили в околиці аул Бесенбер з усіма прилеглими до нього хуторами», а 21 січня 1831 «та сама доля спіткала й сам Маіортуп»(Citation: 78).

@@ -1,34 +1,28 @@
 type: procedure
 id: C1021.T0049
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: nokhchi
+  T0049: Forced Mobilization
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria nutila původní obyvatelstvo vykonávat vojenskou službu na straně dobyvatele, a to i proti vlastním soukmenovcům.
+    Imperiální generál Jermolov ve svých „Zápiscích“ dosvědčuje, že „místo tributu bylo stanoveno posílat na příkaz velitelů lidi do služby“, a přiznává: „ještě se nestalo, aby někdo dokázal přimět Čečence použít zbraň proti vlastním krajanům, ale první krok k tomu už byl učiněn a bylo jim vštípeno, že se to od nich bude vyžadovat vždy“(Citation: 96).
   en: |-
     The Regular Army of the Russian Empire compelled the Indigenous population to perform military service on the conqueror’s side, including against their own kin.
     Imperial general Yermolov testifies in his “Notes” that “instead of tribute it was ordained that men be sent out for service at the requisition of the commanders,” and admits: “there has not yet been an instance of anyone being able to force the Chechens to use arms against their own countrymen, but the first step toward this has already been taken, and it has been impressed upon them that this will always be demanded of them”(Citation: 96).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego zmuszała ludność rdzenną do służby wojskowej po stronie zdobywcy, także przeciw współplemieńcom.
+    Imperialny generał Jermołow w swoich „Zapiskach” zaświadcza, że „zamiast daniny postanowiono, by na żądanie dowódców wysyłać ludzi na służbę”, i przyznaje: „nie było jeszcze przypadku, żeby ktoś zdołał zmusić Czeczenów do użycia broni przeciw własnym rodakom, ale pierwszy krok ku temu już zrobiono i wpojono im, że zawsze będzie się tego od nich żądać”(Citation: 96).
   uk: |-
     Регулярна армія Російської імперії примушувала корінне населення нести військову службу на боці завойовника, зокрема проти одноплемінників.
     Імперський генерал Єрмолов у своїх «Записках» свідчить, що «замість данини постановлено за нарядом начальників висилати на службу людей», і визнає: «ще не було прикладу, щоб хтось міг змусити Чеченців застосовувати зброю проти своїх земляків, але вже зроблено перший крок до цього, і їм навіяно, що цього завжди від них вимагатимуть»(Citation: 96).

@@ -1,36 +1,30 @@
 type: procedure
 id: C1174.T0156
 campaign:
-  C1174:
-    en: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
-    uk: 'Денікінський терор у Чечні: зруйновані аули і 15 тисяч загиблих (1919)'
-    ru: 'Деникинский террор в Чечне: разрушенные аулы и 15 тысяч погибших (1919)'
+  C1174: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0156:
-    en: Forced Surrender of Fugitives and Rebels
-    uk: Примусова видача втікачів і повстанців
-    ru: Принудительная выдача беглых и повстанцев
-people: nokhchi
+  T0156: Forced Surrender of Fugitives and Rebels
+people: Nokhchi
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V únoru 1919 Dobrovolnická armáda prostřednictvím Horské vlády požadovala vydání všech rudoarmějců ukrytých v Čečensku: „Asi 700 lidí bylo skutečně připraveno k vydání, tato akce však narazila na rozhodný odpor Gojtinské rady a otevřenou nespokojenost lidu“, - píší historici J. Z. Achmadov a E. Ch. Chasmagomadov (Gojtinská rada - rada vesnice Gojty); generál Šatilov hlásil: „...mezi Čečenci propukají nepokoje, protože část z nich si nepřeje vydání bolševiků“(Citation: 125).
+    Požadavek vydání „všech rudoarmějců, bolševiků a abreků“ se dostal i do dubnového ultimáta(Citation: 125).
   en: |-
     In February 1919 the Volunteer Army demanded, through the Mountain government, the handing over of all Red Army men sheltering in Chechnya: "About 700 people were indeed prepared for handover, but this action met the resolute resistance of the Goity Soviet and the open discontent of the people," write historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov (the Goity Soviet - the soviet of the village of Goity); General Shatilov reported: "...unrest is taking place among the Chechens, as part of them do not want the Bolsheviks handed over"(Citation: 125).
     The demand to hand over "all Red Army men, Bolsheviks and abreks" entered the April ultimatum as well(Citation: 125).
+  pl: |-
+    W lutym 1919 roku Armia Ochotnicza zażądała za pośrednictwem Rządu Górskiego wydania wszystkich czerwonoarmistów, którzy schronili się w Czeczenii: „Około 700 ludzi rzeczywiście przygotowano do wydania, jednak akcja ta napotkała zdecydowany opór Rady Gojtyńskiej i otwarte niezadowolenie ludu” - piszą historycy J. Z. Achmadow i E. Ch. Chasmagomadow (Rada Gojtyńska - rada wsi Gojty); generał Szatiłow donosił: „...wśród Czeczenów trwają rozruchy, ponieważ część z nich nie chce wydania bolszewików”(Citation: 125).
+    Żądanie wydania „wszystkich czerwonoarmistów, bolszewików i abreków” weszło też do kwietniowego ultimatum(Citation: 125).
   uk: |-
     У лютому 1919 року Добровольча армія зажадала через Гірський уряд видати всіх червоноармійців, які переховувалися в Чечні: «Близько 700 осіб дійсно були підготовлені до видачі, однак ця акція зустріла рішучий опір Гойтинської Ради і відкрите невдоволення народу», - пишуть історики Я. З. Ахмадов і Е. Х. Хасмагомадов (Гойтинська Рада - рада села Гойти); генерал Шатилов доносив: «...серед чеченців відбуваються заворушення, оскільки частина їх не бажає видачі більшовиків»(Citation: 125).
     Вимога видачі «всіх червоноармійців, більшовиків і абреків» увійшла і до квітневого ультиматуму(Citation: 125).

@@ -3,15 +3,19 @@ id: C1151
 created: 2026-07-03
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1830-01-01
 last_seen: 1830-12-31
 contributors: []
-name:
-  en: 'Instrumentalization of a Natural Disaster by the Colonizers: Paskevich and Rosen Declare the Earthquake "God''s Punishment of the Nokhchi People for Disobedience to the Empire" (1830)'
-  uk: 'Інструменталізація стихійного лиха колонізаторами: Паскевич і Розен оголошують землетрус «Божою карою народові Нохчі за непокору імперії» (1830)'
-  ru: 'Инструментализация стихийного бедствия колонизаторами: Паскевич и Розен объявляют землетрясение «Божьей карой народу нохчи за неповиновение империи» (1830)'
+name: 'Instrumentalization of a Natural Disaster by the Colonizers: Paskevich and Rosen Declare the Earthquake "God''s Punishment of the Nokhchi People for Disobedience to the Empire" (1830)'
 description:
+  cs: |-
+    Na konci února 1830 zasáhlo Kavkaz ničivé zemětřesení, které trvalo déle než měsíc a vyvolalo mezi horskými národy paniku.
+    Impérium proměnilo pohromu ve zbraň sugesce a tuto lež doručilo národu.
+    Historik J. Z. Achmadov psal: „stoupenci ruské orientace tvrdili, že zemětřesení vyvolal Alláhův hněv za pokus o ozbrojené povstání“(Citation: 125).
+    Mechaniku sugesce přiznávají sami kolonizátoři.
+    Imperiální historik Volkonskij psal: „vrchní velitel proto nařídil generálu Rozenovi 4. šířit mezi lidem zcela opačné zvěsti, totiž že zemětřesení seslal Bůh na horské národy za jejich zlovolné činy proti ruské vládě, a doufal, že tak od Kazi-Mully odtrhne jeho stoupence“(Citation: 116).
+    Imperiální historik Potto přiznává, že rozkaz byl splněn: generál Rozen 4., který velel vojskům na levém křídle Kavkazské linie (východním úseku opevněné hranice impéria podél Těreku a Sunži), „sáhl k proklamacím, v nichž se snažil lid přesvědčit, že zemětřesení na něj bylo sesláno jako trest za jeho zradu a zlovolné činy proti ruské vládě“(Citation: 78).
   en: |-
     At the end of February 1830, the Caucasus was struck by a devastating earthquake that lasted more than a month and caused panic among the mountain peoples.
     The empire turned the disaster into a weapon of indoctrination and delivered this lie to the people.
@@ -20,6 +24,13 @@ description:
     The mechanics of the indoctrination are acknowledged by the colonizers themselves.
     The imperial historian Volkonsky wrote: "the commander-in-chief accordingly ordered General Rosen 4th to spread entirely opposite rumors among the people, namely, that the earthquake had been sent down by God upon the mountain peoples for their ill-intentioned acts against the Russian government, and hoped by this means to tear his followers away from Kazi-Mulla"(Citation: 116).
     The imperial historian Potto admits that the order was carried out: General Rosen 4th, who commanded the troops on the left flank of the Caucasus Line (the eastern section of the empire's fortified frontier along the Terek and the Sunzha), "resorted to proclamations in which he strove to assure the people that the earthquake had been sent down upon them as punishment for their treason and ill-intentioned acts against the Russian government"(Citation: 78).
+  pl: |-
+    Pod koniec lutego 1830 roku Kaukaz nawiedziło niszczycielskie trzęsienie ziemi, które trwało ponad miesiąc i wywołało panikę wśród narodów górskich.
+    Imperium obróciło tę klęskę w broń wmawiania i zaniosło to kłamstwo do ludu.
+    Historyk J. Z. Achmadow pisał: „zwolennicy orientacji rosyjskiej twierdzili, że trzęsienie ziemi wywołał gniew Allaha za próbę zbrojnego powstania”(Citation: 125).
+    Do mechaniki tego wmawiania przyznają się sami kolonizatorzy.
+    Imperialny historyk Wołkonski pisał: „głównodowodzący rozkazał więc generałowi Rosenowi 4. rozpowszechniać wśród ludu całkiem przeciwne pogłoski, a mianowicie, że trzęsienie ziemi Bóg zesłał na narody górskie za ich nielojalne postępki wobec rosyjskiego rządu, i miał nadzieję w ten sposób oderwać od Kazi-mułły jego zwolenników”(Citation: 116).
+    Imperialny historyk Potto przyznaje, że rozkaz wykonano: generał Rosen 4., który dowodził wojskami na lewym skrzydle Linii Kaukaskiej (wschodnim odcinku umocnionej granicy imperium wzdłuż Tereku i Sunży), „sięgnął po proklamacje, w których starał się przekonać lud, że trzęsienie ziemi zostało na niego zesłane za karę za jego zdradę i nielojalne postępki wobec rosyjskiego rządu”(Citation: 78).
   uk: |-
     Наприкінці лютого 1830 року Кавказ уразив руйнівний землетрус, що тривав понад місяць і викликав паніку серед гірських народів.
     Імперія обернула лихо на зброю навіювання й доставила цю брехню народові.

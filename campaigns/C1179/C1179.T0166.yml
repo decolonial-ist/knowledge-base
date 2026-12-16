@@ -1,31 +1,32 @@
 type: procedure
 id: C1179.T0166
 campaign:
-  C1179:
-    en: The Great Terror in Chechen-Ingushetia (1937-1940)
-    uk: Великий терор у Чечено-Інгушетії (1937-1940)
-    ru: Большой террор в Чечено-Ингушетии (1937-1940)
+  C1179: The Great Terror in Chechen-Ingushetia (1937-1940)
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0166:
-    en: Manufacturing Criminals
-    uk: Фабрикація злочинців
-    ru: Фабрикация преступников
-people: nokhchi
+  T0166: Manufacturing Criminals
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Od léta 1937 do listopadu 1938 NKVD (politická policie, předchůdkyně dnešní FSB) zatýkal v republice lidi podle kategorií a počtů stanovených v operačním rozkazu lidového komisaře (ministra) vnitra SSSR Ježova č. 00447 z 30. července 1937.
+    Čečenský historik A. G. Avtorchanov, který v těch letech pracoval v Čečensku a psal o tom v emigraci, popsal začátek operace: „V noci z 31. července na 1. srpna 1937 byla podle seznamů, které předem sestavil NKVD, ve všech aulech a okresech provedena takzvaná ‚generální operace k odstranění protisovětských živlů‘“; čekisté sváželi zatčené do Grozného - do ústřední garáže „Grozněfti“, do Stalinova klubu, do vazební věznice republikové milice(Citation: 369).
+    Avtorchanov uvádí „až 14 tisíc lidí“ zatčených v první vlně; ve zveřejněném hlášení o průběhu operace k polovině srpna - asi 2,4 tisíce zatčených v celé republice a jsou v něm rozděleni podle stanovených skupin: 888 „kulaků“ (rolníků, které kolonizátor označil za „zámožné“), 831 „kriminálníků“, 682 lidí z „kontrarevolučního živlu“(Citation: 544).
+    Náčelník Gudermeského okresního oddělení NKVD Gridasov odpověděl pracovníkovi, který se zeptal, jak zatknout člověka, když na něj není žádný materiál: „Materiál se vždycky najde, hlavně když má na hlavě kavkazskou čepici!“(Citation: 369).
+    Zatýkání pokračovalo do listopadu 1938: na podzim 1937 Moskva zvýšila počet stanovený pro republiku na 3200 lidí a 1. března 1938 stanovila nový - 10 108 lidí, z nichž trojka odsoudila 6767(Citation: 544).
+    8. září 1937 otiskly noviny „Pravda“ článek zvláštního zpravodaje Kuzovkina pod titulkem: „Buržoazně nacionalistické klubko v Čečensko-Ingušsku“(Citation: 544).
+    Avtorchanov shrnuje jeho obsah: autor článku „dokazoval, že v Čečensko-Ingušsku sedí ve stranickém vedení a v čele vlády ‚buržoazní nacionalisté‘, kteří vedou čečensko-ingušský lid protisovětskou cestou“, a noviny i autor vyzývali nejmenovaného soudce: „úplně rozmotat buržoazně nacionalistické klubko“(Citation: 369).
+    Avtorchanov píše o tom, co vyšetřovatelé ze zatčených vyrobili: „Tři roky čekističtí vyšetřovatelé vytvářeli případ ‚buržoazně nacionalistické, kontrarevolučně povstalecké, bucharinsko-trockistické, teroristicko-špionážní, protisovětské, škůdcovské organizace‘ – doslova tak zněla mnohopatrová formule obvinění pro špičku zatčených“(Citation: 369).
+    Do této „špičky“, kterou čekisté nazvali „buržoazně nacionalistickým centrem Čečenska a Ingušska“, zapsalo vyšetřování 137 bývalých vedoucích pracovníků republiky.
+    Mezi těchto 137 zapsalo vyšetřování i Abdurachmana Avtorchanova, který tehdy studoval v Moskvě: zapisovalo lidi do případu bez ohledu na to, kde byli a co dělali(Citation: 125).
+    Každého z nich vyšetřování obvinilo podle článku 58 - z vlastizrady, přípravy ozbrojeného povstání, škůdcovství, teroristických činů, diverze, protisovětské agitace, členství v protisovětské organizaci a sabotáže.
+    Podle obžaloby „centrum“ působilo ve spojenectví se stejnými „centry“ Dagestánu, Osetie, Kabardsko-Balkarska, Karačajska, Adygejska a Čerkeska a připravovalo, jak píše Avtorchanov, „vyhlášení ‚Severokavkazské federativní republiky‘ pod protektorátem Turecka a Anglie“ a spojení mezi nimi všemi udržovalo „Moskevské mezinárodnostní centrum“(Citation: 369).
   en: |-
     From the summer of 1937 to November 1938 the NKVD (the political police, a predecessor of today's FSB) arrested people in the republic by the categories and numbers assigned in operational order No. 00447 of Yezhov, the People's Commissar (minister) of Internal Affairs of the USSR, of 30 July 1937.
     The Chechen historian A. G. Avtorkhanov, who worked in Chechnya in those years and later wrote about it in emigration, described the beginning of the operation: "On the night of 31 July to 1 August 1937, by lists drawn up beforehand by the NKVD, the so-called 'general operation for the removal of anti-Soviet elements' was carried out across all auls and districts"; the Chekists hauled the arrested to Grozny - to the central garage of "Grozneft", to the Stalin club, to the pre-trial detention house of the republic's militia(Citation: 369).
@@ -39,6 +40,19 @@ description:
     The investigation entered among these 137 also Abdurakhman Avtorkhanov, who was then studying in Moscow: it wrote people into the case regardless of where they were and what they did(Citation: 125).
     To each of them the investigation imputed Article 58 - treason against the Motherland, preparation of an armed uprising, wrecking, terrorist acts, diversion, anti-Soviet agitation, membership in an anti-Soviet organization, and sabotage.
     According to the charge, the "center" acted in alliance with identical "centers" of Dagestan, Ossetia, Kabardino-Balkaria, Karachay, Adygea and Circassia and was preparing, as Avtorkhanov writes, "the proclamation of a 'North Caucasus federative republic' under the protectorate of Turkey and England", with the "Moscow inter-national center" holding the liaison between them all(Citation: 369).
+  pl: |-
+    Od lata 1937 do listopada 1938 roku NKWD (policja polityczna, poprzedniczka dzisiejszej FSB) aresztowało w republice ludzi według kategorii i liczb wyznaczonych w rozkazie operacyjnym ludowego komisarza (ministra) spraw wewnętrznych ZSRR Jeżowa nr 00447 z 30 lipca 1937 roku.
+    Czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii i pisał o tym na emigracji, opisał początek operacji: „W nocy z 31 lipca na 1 sierpnia 1937 roku według list sporządzonych wcześniej przez NKWD we wszystkich aułach i rejonach przeprowadzono tak zwaną «generalną operację usunięcia elementów antysowieckich»”; czekiści zwozili aresztowanych do Groznego - do centralnego garażu „Grozniefti”, do klubu imienia Stalina, do aresztu śledczego republikańskiej milicji(Citation: 369).
+    Awtorchanow podaje „do 14 tysięcy osób” aresztowanych w pierwszej fali; w opublikowanym zestawieniu o przebiegu operacji według stanu na połowę sierpnia - około 2,4 tysiąca aresztowanych w całej republice, a podzielono ich w nim według wyznaczonych grup: 888 „kułaków” (chłopów, których kolonizator uznał za „zamożnych”), 831 „kryminalistów”, 682 osoby z „elementu kontrrewolucyjnego”(Citation: 544).
+    Naczelnik gudermeskiego rejonowego wydziału NKWD Gridasow odpowiedział funkcjonariuszowi, który zapytał, jak aresztować człowieka, jeśli nie ma na niego materiału: „Materiał zawsze się znajdzie, byle miał na głowie kaukaską czapkę!”(Citation: 369).
+    Aresztowania trwały do listopada 1938 roku: jesienią 1937 roku Moskwa podniosła liczbę wyznaczoną dla republiki do 3200 osób, a 1 marca 1938 roku wyznaczyła nową - 10 108 osób, z których trójka skazała 6767(Citation: 544).
+    8 września 1937 roku gazeta „Prawda” wydrukowała artykuł specjalnego korespondenta Kuzowkina pod tytułem: „Burżuazyjno-nacjonalistyczny kłębek w Czeczeno-Inguszetii”(Citation: 544).
+    Awtorchanow streszcza jego treść: autor artykułu „dowodził, że w Czeczeno-Inguszetii w kierownictwie partyjnym i na czele rządu siedzą «burżuazyjni nacjonaliści», którzy prowadzą naród czeczeno-inguski antysowiecką drogą”, a gazeta i autor wzywali niewymienionego z nazwiska sędziego: „do końca rozplątać burżuazyjno-nacjonalistyczny kłębek”(Citation: 369).
+    Awtorchanow pisze o tym, co śledczy zrobili z aresztowanych: „Przez trzy lata czekistowscy śledczy tworzyli sprawę «burżuazyjno-nacjonalistycznej, kontrrewolucyjno-powstańczej, bucharinowsko-trockistowskiej, terrorystyczno-szpiegowskiej, antysowieckiej, szkodniczej organizacji» – dosłownie tak brzmiała wielopiętrowa formuła oskarżenia dla czołówki aresztowanych”(Citation: 369).
+    Do tej „czołówki”, którą czekiści nazwali „centrum burżuazyjno-nacjonalistycznym Czeczenii i Inguszetii”, śledztwo wpisało 137 byłych pracowników na kierowniczych stanowiskach w republice.
+    Śledztwo zaliczyło do tych 137 także Abdurachmana Awtorchanowa, który był wtedy na studiach w Moskwie: wpisywało ludzi do sprawy bez względu na to, gdzie byli i co robili(Citation: 125).
+    Każdemu z nich śledztwo zarzuciło artykuł 58 - zdradę Ojczyzny, przygotowywanie zbrojnego powstania, szkodnictwo, akty terrorystyczne, dywersję, agitację antysowiecką, członkostwo w organizacji antysowieckiej i sabotaż.
+    Według oskarżenia „centrum” działało w sojuszu z takimi samymi „centrami” Dagestanu, Osetii, Kabardo-Bałkarii, Karaczaju, Adygei i Czerkiesji i przygotowywało, jak pisze Awtorchanow, „proklamowanie «Północnokaukaskiej Republiki Federacyjnej» pod protektoratem Turcji i Anglii”, a łączność między nimi wszystkimi utrzymywało „Moskiewskie Centrum Międzynarodowościowe”(Citation: 369).
   uk: |-
     З літа 1937 до листопада 1938 року НКВД (політична поліція, попередниця сучасної ФСБ) арештовував у республіці людей за категоріями й числами, призначеними в оперативному наказі народного комісара (міністра) внутрішніх справ СРСР Єжова № 00447 від 30 липня 1937 року.
     Чеченський історик А. Г. Авторханов, який працював у ті роки в Чечні й писав про це в еміграції, описав початок операції: «У ніч з 31 липня на 1 серпня 1937 року за заздалегідь складеними НКВД списками була проведена по всіх аулах і районах так звана «генеральна операція з вилучення антирадянських елементів»»; чекісти звозили заарештованих до Грозного - в центральний гараж «Грознафти», у клуб імені Сталіна, у дім попереднього ув'язнення республіканської міліції(Citation: 369).

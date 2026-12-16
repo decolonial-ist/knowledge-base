@@ -1,34 +1,28 @@
 type: procedure
 id: C1145.T0057
 campaign:
-  C1145:
-    en: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
-    uk: Нічний напад на аул Топлі, спалення Герменчука та примушення Нохчі до вирубування власних лісів (1820)
-    ru: Ночное нападение на аул Топли, сожжение Герменчука и принуждение нохчи к рубке своих лесов (1820)
+  C1145: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0057:
-    en: Labor Exploitation
-    uk: Експлуатація праці
-    ru: Эксплуатация труда
-people: nokhchi
+  T0057: Labor Exploitation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium silou nutilo Nochčie pracovat pro dobyvatele - sekat průseky jejich vlastními lesy.
+    Imperiální historik Potto píše, že velitel levého křídla Grekov „svolal staršiny okolních vesnic a přikázal jim, aby neprodleně vyslali dělníky se sekerami na kácení“, a pod hrozbou násilí „přinutil Čečence poslouchat“, načež sehnaní obyvatelé sekali průsek vlastním lesem(Citation: 75).
   en: |-
     The Russian Empire forcibly compelled the Nokhchi to work for the conqueror — to cut clearings through their own forests.
     The imperial historian Potto writes that Grekov, commander of the left flank, “gathered the elders of the surrounding villages and ordered them to send out workers with axes for the felling at once,” and under threat of reprisal “compelled the Chechens to obey,” after which the conscripted inhabitants cut a clearing through their own forest(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie siłą zmuszało Nochczi do pracy dla najeźdźcy - do wyrąbywania przesiek przez ich własne lasy.
+    Imperialny historyk Potto pisze, że dowódca lewego skrzydła Griekow „zebrał starszyznę okolicznych wsi i kazał jej natychmiast wysłać robotników z siekierami do wyrębu”, i pod groźbą rozprawienia się z nimi „zmusił Czeczenów do posłuszeństwa”, po czym spędzeni mieszkańcy wyrąbywali przesiekę przez swój las(Citation: 75).
   uk: |-
     Російська імперія силоміць змушувала Нохчі працювати на завойовника — прорубувати просіки через їхні власні ліси.
     Імперський історик Потто пише, що начальник лівого флангу Греков «зібрав старшин навколишніх сіл і наказав їм негайно вислати робітників із сокирами для вирубки», і під загрозою розправи «змусив Чеченців коритися», після чого зігнані жителі рубали просіку через свій ліс(Citation: 75).

@@ -1,35 +1,31 @@
 type: procedure
 id: C1163.T0077
 campaign:
-  C1163:
-    en: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
-    uk: Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)
-    ru: Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)
+  C1163: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
 created: 2026-07-23
 modified: 2026-07-23
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Systém amanátů a daní Pulla, velitele levého křídla Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů), stál na trestných výpadech vojsk proti zabraným aulům Čečenska.
+    Pullo v memorandu z roku 1840 popsal praxi: „objevoval jsem se nečekaně před užaslým obyvatelstvem nejodlehlejších aulů a podle míry viny vesnice jsem ji buď vyhlazoval, nebo jsem se spokojoval s uložením penále, braním amanátů a zatýkáním nejvíce provinilých osob“ (penále - peněžitá pokuta; amanáti - rukojmí, které impérium bralo aulům; „vyhlazení“ vesnice v imperiálním slovníku - zničení staveb a majetku, ne obyvatel); auly podezřelé ze styků s odporem „byly okamžitě trestány penále, zatýkáním zle smýšlejících lidí a v krajních případech dokonce vyhlazením aulů“(Citation: 126).
+    Trest je administrativní rutina systému: zničení sídla stojí v jedné řadě s penále a zatýkáním jako stupeň trestu.
   en: |-
     The amanat-and-tribute system of Pullo, commander of the left flank of the Caucasus Line (a chain of imperial fortifications on the land of the Nokhchi), rested on punitive sorties of the troops against the seized auls of Chechnya.
     Pullo described the practice in a memorandum of 1840: "I would appear unexpectedly before the astonished population of the most remote auls and, according to the degree of the village's guilt, either annihilated it or contented myself with imposing a fine, taking amanats and arresting the most guilty persons" (a fine here is a monetary penalty; amanats - hostages whom the empire took away from the auls; the "annihilation" of a village in the imperial lexicon means the destruction of its buildings and property, not of its inhabitants); auls suspected of ties with the resistance "were immediately punished with fines, with the arrest of ill-intentioned people, and in extreme cases even with the annihilation of auls"(Citation: 126).
     Punishment is the administrative routine of the system: the destruction of a village stands in one row with fines and arrests as a grade of punishment.
+  pl: |-
+    System amanatów i danin Pułły, dowódcy lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), opierał się na karnych wypadach wojsk przeciw zagarniętym aułom Czeczenii.
+    Pułło w memoriale z 1840 roku opisał tę praktykę: „zjawiałem się niespodziewanie przed zdumioną ludnością najodleglejszych aułów i zależnie od stopnia winy wsi albo ją unicestwiałem, albo zadowalałem się nałożeniem grzywny, wzięciem amanatów i aresztowaniem najbardziej winnych osób” (grzywna - kara pieniężna; amanaci - zakładnicy, których imperium zabierało aułom; „unicestwienie” wsi w języku imperium - zniszczenie zabudowań i mienia, nie mieszkańców); auły podejrzane o związki z oporem „były natychmiast karane grzywnami, aresztowaniem ludzi o złych zamiarach, a w skrajnych przypadkach nawet unicestwieniem aułów”(Citation: 126).
+    Kara - to administracyjna rutyna systemu: zniszczenie osady stoi w jednym szeregu z grzywnami i aresztami jako stopień kary.
   uk: |-
     Аманатсько-податна система Пулло, командувача лівого флангу Кавказької лінії (ланцюга імперських укріплень на землі нохчі), трималася на каральних виходах військ проти захоплених аулів Чечні.
     Пулло в доповідній записці 1840 року описав практику: «з'являвся я несподівано перед враженим населенням найвіддаленіших аулів і за ступенем провини селища або винищував його, або задовольнявся накладенням пені, стягненням аманатів і арештом найбільш винних осіб» (пеня - грошовий штраф; аманати - заручники, яких імперія забирала в аулів; «винищення» селища в імперському лексиконі - знищення будівель і майна, не жителів); аули, запідозрені у зв'язках зі спротивом, «були негайно карані пенями, арештом неблагонамірених людей, а в крайніх випадках навіть винищенням аулів»(Citation: 126).

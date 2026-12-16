@@ -3,15 +3,21 @@ id: C1132
 created: 2026-06-21
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1732-01-01
 last_seen: 1732-12-31
 contributors: []
-name:
-  en: Armed Uprising on the Plain, General Douglas's Expedition, and the Rout of Colonel Koch's Punitive Detachment (1732)
-  uk: Збройне повстання на рівнині, експедиція генерала Дугласа та розгром карального загону полковника Коха (1732)
-  ru: Вооруженное восстание на равнине, экспедиция генерала Дугласа и разгром карательного отряда полковника Коха (1732)
+name: Armed Uprising on the Plain, General Douglas's Expedition, and the Rout of Colonel Koch's Punitive Detachment (1732)
 description:
+  cs: |-
+    V roce 1732 se rovinná část Čečenska stala centrem rozsáhlého ozbrojeného odporu.
+    Vystoupení bylo vyvoláno přímou nespokojeností původního obyvatelstva: historik Š. B. Achmadov konstatuje, že shromáždění lidé „otevřeně vyjadřovali nespokojenost s jednáním carských úřadů a začali hrozit útokem na jejich opevnění“(Citation: 66).
+    Badatel J. Z. Achmadov doplňuje, že „v roce 1732 se rovinné Čečensko znovu mění v centrum velkého povstaleckého hnutí“ a „v Čečen-Aulu se shromáždilo kolem 10 tis. horalů“, kteří hodlali vytáhnout „ke zničení carských opevnění“(Citation: 94).
+    V reakci na to použil okupační aparát vojenskou sílu: první autor uvádí, že „4. července 1732 carské úřady vypravily do Čečenska vojenský oddíl v čele s generálem Douglasem, který velel vojskům v pevnosti Svatý Kříž“(Citation: 66), a ten podle citovaného hlášení rozhodl povstalce „nenechat rozmnožit a vyslaným oddílem je odvrátit a rozbít“(Citation: 94).
+    Trestná akce byla koordinována s loajální místní elitou: Š. B. Achmadov zmiňuje účast knížete Kazbulata, „který přivedl oddíl carských vojsk v čele s Douglasem do vesnice Čečen-Aul k potlačení vystoupení horalů“(Citation: 66).
+    Povstalci se však přímému střetu s hlavními silami impéria vyhnuli: J. Z. Achmadov uvádí, že „Generál Douglas, který už vytáhl na pochod, dostal zprávu, že se horalé rozešli“(Citation: 94).
+    Poté generál poslal potrestat obyvatele dragounský oddíl plukovníka Kocha, který, jak se konstatuje v pramenech, „7. července vstoupil do vesnice Čečeň, úplně ji vypálil a začal se spěšně stahovat zpět“(Citation: 66).
+    Tato historická epizoda skončila téhož roku úplným fyzickým rozdrcením trestné výpravy: J. Z. Achmadov shrnuje, že Kochův oddíl byl při ústupu „obklíčen v hustých lesích, rozbit a zničen“ a v boji také „zahynul i hlavní čečenský kníže Kazbulat“(Citation: 94).
   en: |-
     In 1732, the lowland part of Chechnya became the center of large-scale armed resistance.
     The uprising was provoked by the direct discontent of the indigenous population: historian Sh.
@@ -26,6 +32,17 @@ description:
     After this, the general sent Colonel Koch's dragoon detachment to punish the inhabitants, which, as stated in the sources, «on July 7 entered the village of Chechen, burned it down completely, and began hastily withdrawing»(Citation: 66).
     The historical episode ended that same year with the complete physical destruction of the punitive forces: Ya.
     Z. Akhmadov summarizes that during the withdrawal Koch's detachment «was surrounded in dense forests, defeated, and annihilated», and that in the course of the battle «the senior Chechen prince Kazbulat also perished»(Citation: 94).
+  pl: |-
+    W 1732 roku równinna część Czeczenii stała się ośrodkiem zbrojnego oporu na dużą skalę.
+    Do wystąpienia doprowadziło bezpośrednie niezadowolenie ludności rdzennej: historyk Sz.
+    B. Achmadow stwierdza, że zebrani, „otwarcie wyrażając niezadowolenie z działań władz carskich, zaczęli grozić atakiem na ich umocnienia”(Citation: 66).
+    Badacz J. Z. Achmadow dodaje, że „w 1732 r. równinna Czeczenia znów staje się ośrodkiem dużego ruchu powstańczego”, a „w Czeczen-Aule zebrało się około 10 tys. górali”, którzy zamierzali wyruszyć, „by rozbić carskie umocnienia”(Citation: 94).
+    W odpowiedzi aparat okupacyjny użył siły wojskowej: pierwszy autor wskazuje, że „4 lipca 1732 r. władze carskie wysłały do Czeczenii oddział wojskowy pod dowództwem generała Douglasa, który dowodził wojskami w twierdzy Świętego Krzyża”(Citation: 66), a ten, jak wynika z cytowanego raportu, postanowił powstańców, „nie dopuszczając, by ich przybyło, odeprzeć i rozbić wysłanym oddziałem”(Citation: 94).
+    Akcję karną koordynowano z lojalną miejscową elitą: Sz.
+    B. Achmadow odnotowuje udział księcia Kazbułata, „który przyprowadził oddział wojsk carskich pod dowództwem Douglasa do wsi Czeczen-Auł, by stłumić wystąpienie górali”(Citation: 66).
+    Jednak powstańcy uniknęli bezpośredniego starcia z głównymi siłami imperium: J. Z. Achmadow odnotowuje, że „Generał Douglas, który już wyruszył na wyprawę, dostał wiadomość, że górale się rozeszli”(Citation: 94).
+    Potem generał wysłał, by ukarać mieszkańców, oddział dragonów pułkownika Kocha, który, jak stwierdzają źródła, „7 lipca wkroczył do wsi Czeczeń, doszczętnie ją spalił i zaczął pospiesznie się wycofywać”(Citation: 66).
+    Ten historyczny epizod skończył się w tym samym roku całkowitym fizycznym rozbiciem oddziału karnego: J. Z. Achmadow podsumowuje, że podczas odwrotu oddział Kocha „został otoczony w gęstych lasach, rozbity i zniszczony”, a w trakcie walki „zginął też starszy czeczeński książę Kazbułat”(Citation: 94).
   uk: |-
     У 1732 році рівнинна частина Чечні стала центром масштабного збройного опору.
     Виступ був спровокований прямим невдоволенням корінного населення: історик Ш. Б. Ахмадов констатує, що зібрані, «відкрито висловлюючи своє невдоволення діями царської влади, почали погрожувати нападом на їхні укріплення»(Citation: 66).

@@ -1,37 +1,33 @@
 type: procedure
 id: C1177.T0159
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-12
 version: '1.0'
 technique:
-  T0159:
-    en: Collective Punishment
-    uk: Колективні покарання
-    ru: Коллективные наказания
-people: nokhchi
+  T0159: Collective Punishment
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ještě před operací sestavovala vesnická shromáždění spolu s revkomy (nevolenými výbory dosazenými místo zvolených sovětů - kampaň C1176) seznamy „zkaženého živlu“ - obyvatel přistižených při loupežích; historička J. F. Župikovová píše: „Oni a jejich příbuzní nesli hmotnou odpovědnost za všechny případy krádeží na území Čečenska“(Citation: 257) - příbuzní platili za cizí krádeže na základě příbuzenství a zápisu v seznamu.
+    Ze seznamu se dalo dostat jen přísahou se závazkem donášet: „Pokud ‚zkažený živel‘ složil přísahu, že po dobu jednoho roku nebude loupit a bude donášet na zloděje, ze seznamu ho vyškrtli“(Citation: 257).
+    Když vojska došla do hor, počítali zničené podle téže kategorie: po skončení bombardování 16 aulů „vyhodili do povětří 119 domů ‚zkaženého živlu‘“(Citation: 257); historici J. Z. Achmadov a E. Ch. Chasmagomadov číslo potvrzují - „vyhozeno do povětří 119 domů“(Citation: 125): dům vyhazovali do povětří za to, že jeho majitel byl veden v seznamu.
   en: |-
     Even before the operation the village assemblies together with the revkoms (unelected committees installed in place of elected Soviets - campaign C1176) drew up lists of the "vicious element" - inhabitants noted in robberies; historian E. F. Zhupikova writes: "They and their relatives bore material responsibility for all cases of theft on the territory of Chechnya"(Citation: 257) - the relatives paid for others' thefts by the fact of kinship and an entry in the list.
     One could leave the list only by an oath with an obligation to inform: "If the 'vicious element' took an oath that for a year he would not rob and would inform on thieves, he was struck from the list"(Citation: 257).
     When the troops reached the mountains, the destroyed was counted by the same category: as the result of the bombing of 16 auls "119 houses of the 'vicious element' were blown up"(Citation: 257); historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov confirm the number - "119 houses were blown up"(Citation: 125): a house was blown up because its owner was entered in the list.
+  pl: |-
+    Jeszcze przed operacją zebrania wiejskie razem z rewkomami (komitetami niepochodzącymi z wyboru, ustanowionymi zamiast wybranych rad - kampania C1176) sporządzały listy „elementu występnego” - mieszkańców, których zauważono przy rabunkach; historyczka J. F. Żupikowa pisze: „Oni i ich krewni ponosili odpowiedzialność materialną za wszystkie przypadki kradzieży na terytorium Czeczenii”(Citation: 257) - krewni płacili za cudze kradzieże z racji samego pokrewieństwa i wpisu na liście.
+    Z listy można było wyjść tylko przez przysięgę ze zobowiązaniem do donoszenia: „Jeśli «element występny» składał przysięgę, że przez rok nie będzie rabował i będzie donosił na złodziei, skreślano go z listy”(Citation: 257).
+    Kiedy wojska doszły do gór, według tej samej kategorii liczono to, co zburzono: w wyniku bombardowań 16 aułów „wysadzono 119 domów «elementu występnego»”(Citation: 257); historycy J. Z. Achmadow i E. Ch. Chasmagomadow potwierdzają liczbę - „wysadzono 119 domów”(Citation: 125): dom wysadzano za to, że jego gospodarz figurował na liście.
   uk: |-
     Ще до операції сільські сходи разом з ревкомами (невиборними комітетами, поставленими замість обраних Рад, - кампанія C1176) складали списки «порочного елементу» - жителів, помічених у грабежах; історик Є. Ф. Жупікова пише: «Вони та їхні родичі несли матеріальну відповідальність за всі випадки розкрадань на території Чечні»(Citation: 257) - родичі платили за чужі крадіжки за фактом споріднення і запису в списку.
     Вийти зі списку можна було тільки присягою із зобов'язанням доносити: «Якщо "порочний елемент" приносив присягу в тому, що протягом року не грабуватиме і доноситиме на злодіїв, його зі списку виключали»(Citation: 257).

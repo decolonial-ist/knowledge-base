@@ -1,35 +1,31 @@
 type: procedure
 id: C0084.T0021
 campaign:
-  C0084:
-    en: Suppression of UPA Resistance and Operation "Vistula" (1944–1951)
-    uk: Придушення опору УПА та операція «Вісла» (1944–1951)
-    ru: Подавление сопротивления УПА и операция «Висла» (1944–1951)
+  C0084: Suppression of UPA Resistance and Operation "Vistula" (1944–1951)
 created: 2026-04-27
 modified: 2026-08-08
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: ukrainians
+  T0021: Neutralization of the Opposition
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Masové zatýkání bojovníků UPA, členů OUN a lidí podezřelých, že jim pomáhají, s následným odesláním do táborů Gulagu, jemuž režim jako jeden z klíčových úkolů ukládal „izolaci ‚nespolehlivých živlů‘“(Citation: 186).
+    Během akce „Visla“ se pro civilisty podezřelé z napomáhání podzemí počítalo se „zavedením vojenských polních soudů a koncentračních táborů, zejména v Jaworznu“(Citation: 185).
+    Do roku 1951 se Ukrajinci stali druhým nejpočetnějším národem Gulagu: podle resortní statistiky „Národnostní složení vězňů Gulagu (ke dni 1. ledna 1951)“ čítalo 506 221 Ukrajinců z přibližně 2,5 mil. vězňů - asi 20 %(Citation: 329).
   en: |-
     Mass arrests of UPA fighters, OUN members, and those suspected of aiding them, followed by dispatch to the GULAG camps, upon which the regime placed "the isolation of 'unreliable elements'" as one of its key tasks(Citation: 186).
     During Operation "Vistula," for civilians suspected of assisting the underground there was provision for "the introduction of courts-martial and concentration camps, in particular at Jaworzno"(Citation: 185).
     By 1951 Ukrainians had become the second-largest nation of the GULAG: according to the agency's own statistics, the "National composition of GULAG prisoners (as of January 1, 1951)" counted 506,221 Ukrainians out of some 2.5 million prisoners - about 20%(Citation: 329).
+  pl: |-
+    Masowe aresztowania bojowników UPA, członków OUN i podejrzanych o pomaganie im, a następnie wysyłanie ich do obozów Gułagu, na który reżim nakładał „izolację «elementów niepewnych»” jako jedno z kluczowych zadań(Citation: 186).
+    W toku akcji „Wisła” dla cywilów podejrzanych o wspieranie podziemia przewidywano „wprowadzenie sądów polowych i obozów koncentracyjnych, w szczególności w Jaworznie”(Citation: 185).
+    Do 1951 roku Ukraińcy stali się drugim narodem Gułagu: według statystyki resortowej „Skład narodowościowy więźniów Gułagu (stan na 1 stycznia 1951 r.)” obejmował 506 221 Ukraińców spośród około 2,5 mln więźniów - około 20%(Citation: 329).
   uk: |-
     Масові арешти бійців УПА, членів ОУН і запідозрених у допомозі їм із подальшим відправленням до таборів ГУЛАГу, на який режим покладав «ізоляція „ненадійних елементів“» як одне з ключових завдань(Citation: 186).
     Під час акції «Вісла» для цивільних, запідозрених у сприянні підпіллю, передбачалося «запровадження військ.-польових судів і концтаборів, зокрема у Явожно»(Citation: 185).

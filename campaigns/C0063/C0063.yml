@@ -3,18 +3,21 @@ id: C0063
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1864-01-01
 last_seen: 1876-12-31
 contributors: []
-name:
-  en: Formation of the Ideology of Great-Power Chauvinism (1864–1876)
-  uk: Формування ідеології великодержавного шовінізму (1864–1876)
-  ru: Формирование идеологии великодержавного шовинизма (1864–1876)
+name: Formation of the Ideology of Great-Power Chauvinism (1864–1876)
 description:
+  cs: |-
+    Na pozadí rozsáhlého zabírání území impérium pojmově zdůvodňuje svou nadřazenost nad kolonizovanými národy.
+    Ideolog Katkov formuluje: „uznat nějaký prvek za zvláštní národ neznamená poskytnout mu svobodu, nýbrž dát mu moc, propůjčit mu závaznou sílu. Uznáním národa se rozhoduje otázka moci, vlády, státu“(Citation: 208) – uznání Ukrajinců za národ bylo vyloučeno jako otázka moci.
   en: |-
     Against the backdrop of large-scale territorial conquests, the empire conceptualizes its superiority over the colonized peoples.
     The ideologue Katkov formulates: "to recognize some element as a distinct nation does not mean granting it freedom, but giving it power, endowing it with binding force. In the recognition of a nation the question of power, of government, of the state is decided"(Citation: 208) – the recognition of Ukrainians as a nation was ruled out as a question of power.
+  pl: |-
+    Na tle zagarniania terytoriów na wielką skalę imperium ujmuje w pojęcia swoją wyższość nad skolonizowanymi narodami.
+    Ideolog Katkow formułuje: „uznać jakiś element za osobny naród to nie znaczy dać mu wolność, lecz dać mu władzę, nadać mu moc obowiązującą. W uznaniu narodu rozstrzyga się kwestia władzy, rządu, państwa”(Citation: 208) - uznanie Ukraińców za naród wykluczano jako kwestię władzy.
   uk: |-
     На тлі масштабних територіальних загарбань імперія концептуалізує свою вищість над колонізованими народами.
     Ідеолог Катков формулює: «визнати якийсь елемент як особливу націю не означає надати йому свободу, але дати йому владу, надати йому обов'язкової сили. У визнанні нації вирішується питання про владу, про уряд, про державу»(Citation: 208) – визнання українців нацією виключалося як питання влади.

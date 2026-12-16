@@ -1,35 +1,31 @@
 type: procedure
 id: C1166.T0077
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Krátké náhlé údery byly pracovním režimem vojsk v Malém Čečensku (rovinné a podhorské západní části Čečenska) v letech 1847-1851.
+    Oddíl proti chutoru naiba Duby (místodržícího imáma Šamila, vůdce odporu horalů proti ruskému dobývání) vyrazil „5. března, v 10 hodin v noci“ a udeřil za úsvitu(Citation: 122); přepad 17. února 1850 trval „dvě hodiny času“(Citation: 107); v červnu, září a listopadu 1851 na auly udeřily oddíly generálů Slepcova, Barjatinského a Kozlovského(Citation: 107)(Citation: 129).
+    Rámec této praxe vymezil historik N. I. Pokrovskij: „jednotlivé krátké údery s cílem zastrašit Čečence“(Citation: 129).
   en: |-
     Short surprise strikes were the working mode of the troops in Lesser Chechnya (the lowland-piedmont western part of Chechnya) in 1847-1851.
     The detachment against the hamlet of naib Duba (a deputy of Imam Shamil, leader of the highlanders' resistance to the Russian conquest) set out "on 5 March, at 10 o'clock at night" and struck at dawn(Citation: 122); the raid of 17 February 1850 took "two hours' time"(Citation: 107); in June, September and November 1851 the auls were struck by the detachments of Generals Sleptsov, Baryatinsky and Kozlovsky(Citation: 107)(Citation: 129).
     The frame of the practice was given by historian N. I. Pokrovsky: "separate short strikes aimed at terrifying the Chechens"(Citation: 129).
+  pl: |-
+    Krótkie nagłe uderzenia były zwykłym sposobem działania wojsk w Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii) w latach 1847-1851.
+    Oddział na chutor naiba Duby (namiestnika imama Szamila, przywódcy oporu górali przeciw rosyjskiemu podbojowi) wyruszył „5 marca, o godzinie 10 w nocy” i uderzył o świcie(Citation: 122); napad 17 lutego 1850 roku zajął „dwie godziny czasu”(Citation: 107); w czerwcu, wrześniu i listopadzie 1851 roku w auły uderzały oddziały generałów Slepcowa, Bariatinskiego i Kozłowskiego(Citation: 107)(Citation: 129).
+    Tę praktykę ujął historyk N. I. Pokrowski: „pojedyncze krótkie uderzenia w celu zastraszenia Czeczenów”(Citation: 129).
   uk: |-
     Короткі раптові удари були робочим режимом військ у Малій Чечні (рівнинно-передгірній західній частині Чечні) 1847-1851 років.
     Загін на хутір наїба Дуби (намісника імама Шаміля, керівника опору горців російському завоюванню) виступив «5-го березня, о 10 годині ночі» і вдарив на світанку(Citation: 122); наліт 17 лютого 1850 року зайняв «дві години часу»(Citation: 107); у червні, вересні й листопаді 1851 року по аулах били загони генералів Слєпцова, Барятинського й Козловського(Citation: 107)(Citation: 129).

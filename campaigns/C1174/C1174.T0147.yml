@@ -1,36 +1,30 @@
 type: procedure
 id: C1174.T0147
 campaign:
-  C1174:
-    en: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
-    uk: 'Денікінський терор у Чечні: зруйновані аули і 15 тисяч загиблих (1919)'
-    ru: 'Деникинский террор в Чечне: разрушенные аулы и 15 тысяч погибших (1919)'
+  C1174: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    19. února 1919 generál Ljachov na sjezdu zástupců Čečenska v Aldách oznámil požadavky Dobrovolnické armády včetně mobilizace: „Tyto požadavky byly vzneseny formou ultimáta a nepodléhaly diskusi“, - píší historici J. Z. Achmadov a E. Ch. Chasmagomadov, - a sjezd nechal ultimátum bez odpovědi(Citation: 125).
+    V dubnu 1919 velení vzneslo nové ultimátum: „úplnou poslušnost Čečenců jmenovanému vládci Čečenska, vydání všech rudoarmějců, bolševiků a abreků, stejně jako všech cenností vyvezených do Čečenska Rudou armádou... vrácení materiálu rozkradeného ze železnice a organizace dodávek potravin a píce pro armádu“; za nesplnění samostatného požadavku - okamžitě vrátit skupinu kozáků zajatých v okolí vesnice - se armáda útokem zmocnila Cacan-Jurtu(Citation: 125).
   en: |-
     On 19 February 1919 General Lyakhov, at a congress of Chechnya's representatives in Aldy, announced the demands of the Volunteer Army, including mobilization: "These demands were put forward in the form of an ultimatum and were not subject to discussion," write historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov, and the congress left the ultimatum without an answer(Citation: 125).
     In April 1919 the command put forward a new ultimatum: "the complete submission of the Chechens to the appointed ruler of Chechnya, the handing over of all Red Army men, Bolsheviks and abreks, as well as of all the valuables carried off into Chechnya by the Red Army... the return of the pilfered materials from the railway and the organization of deliveries of provisions and fodder for the army"; for failure to fulfill a separate demand - to immediately return a group of Cossacks captured in the vicinity of the village - the army took Tsatsan-Yurt by storm(Citation: 125).
+  pl: |-
+    19 lutego 1919 roku generał Lachow na zjeździe przedstawicieli Czeczenii w Ałdach ogłosił żądania Armii Ochotniczej, w tym mobilizację: „Żądania te stawiano w formie ultimatum i nie podlegały one dyskusji” - piszą historycy J. Z. Achmadow i E. Ch. Chasmagomadow - i zjazd zostawił ultimatum bez odpowiedzi(Citation: 125).
+    W kwietniu 1919 roku dowództwo postawiło nowe ultimatum: „pełna uległość Czeczenów wobec mianowanego rządcy Czeczenii, wydanie wszystkich czerwonoarmistów, bolszewików i abreków, a także wszystkich kosztowności wywiezionych do Czeczenii przez Armię Czerwoną... zwrot rozkradzionych materiałów z kolei i zorganizowanie dostaw żywności i paszy dla armii”; za niespełnienie osobnego żądania - natychmiast zwrócić grupę Kozaków pojmanych w okolicach wsi - armia wzięła szturmem Cacan-Jurt(Citation: 125).
   uk: |-
     19 лютого 1919 року генерал Ляхов на з'їзді представників Чечні в Алдах оголосив вимоги Добровольчої армії, включно з мобілізацією: «Ці вимоги висувалися в ультимативній формі і не підлягали обговоренню», - пишуть історики Я. З. Ахмадов і Е. Х. Хасмагомадов, - і з'їзд залишив ультиматум без відповіді(Citation: 125).
     У квітні 1919 року командування висунуло новий ультиматум: «повну покірність чеченців призначеному правителю Чечні, видачу всіх червоноармійців, більшовиків і абреків, а також усіх цінностей, вивезених у Чечню Червоною Армією... повернення розкрадених матеріалів із залізниці та організацію постачання продовольства і фуражу для армії»; за невиконання окремої вимоги - негайно повернути групу козаків, захоплених в околицях села, - армія штурмом узяла Цацан-Юрт(Citation: 125).

@@ -3,19 +3,24 @@ id: C0087
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1954-01-01
 last_seen: 1954-12-31
 contributors: []
-name:
-  en: The Ideological Campaign of the "300th Anniversary of Reunification" and the Transfer of Crimea (1954)
-  uk: Ідеологічна кампанія «300-річчя возз'єднання» та передача Криму (1954)
-  ru: Идеологическая кампания «300-летие воссоединения» и передача Крыма (1954)
+name: The Ideological Campaign of the "300th Anniversary of Reunification" and the Transfer of Crimea (1954)
 description:
+  cs: |-
+    Státní propagandistická operace: aby zamaskovalo koloniální postavení Ukrajiny, oslavilo impérium s pompou výročí Perejaslavské rady a konstruovalo mýtus o „jednotném národě“.
+    V rámci téže kampaně byl Ukrajinské SSR předán Krym - dekret prezidia Nejvyššího sovětu SSSR z 19. února 1954 to zdůvodňoval takto: „S ohledem na společnou ekonomiku, územní blízkost a těsné hospodářské a kulturní vazby mezi Krymskou oblastí a Ukrajinskou SSR“(Citation: 169).
+    Skutečný kontext rozhodnutí: „Po druhé světové válce, deportaci krymskotatarského národa a masovém přesidlování z jiných regionů SSSR je poloostrov v hluboké sociálně-ekonomické krizi“ a „v Moskvě stále otevřeněji přiznávají: Krymská oblast - problémové území, o kterém svazové centrum neví, jak ho vydržovat“(Citation: 330).
   en: |-
     A state propaganda operation: to mask Ukraine's colonial status, the empire celebrated with pomp the anniversary of the Pereiaslav Council, constructing the myth of a "single people."
     As part of the same campaign, Crimea was transferred to the Ukrainian SSR – the decree of the USSR Supreme Soviet Presidium of 19 February 1954 motivated it thus: "Taking into account the commonality of the economy, territorial proximity, and close economic and cultural ties between the Crimean oblast and the Ukrainian SSR"(Citation: 169).
     The real context of the decision: "After the Second World War, the deportation of the Crimean Tatar people and mass resettlements from other regions of the USSR, the peninsula is in a deep socio-economic crisis," and "Moscow admits ever more openly: the Crimean region is a problem territory that the union center does not know how to sustain"(Citation: 330).
+  pl: |-
+    Państwowa operacja propagandowa: aby zamaskować kolonialny status Ukrainy, imperium z pompą świętowało rocznicę rady perejasławskiej i konstruowało mit o „jednym narodzie”.
+    W ramach tej samej kampanii USRR przekazano Krym - dekret Prezydium Rady Najwyższej ZSRR z 19 lutego 1954 roku uzasadniał to tak: „Biorąc pod uwagę wspólnotę gospodarki, bliskość terytorialną oraz ścisłe więzi gospodarcze i kulturalne między obwodem krymskim a Ukraińską SRR”(Citation: 169).
+    Rzeczywisty kontekst decyzji: „Po II wojnie światowej, deportacji narodu krymskotatarskiego i masowych przesiedleniach z innych regionów ZSRR półwysep jest w głębokim kryzysie społeczno-gospodarczym”, a „w Moskwie coraz otwarciej przyznają: obwód krymski - terytorium problemowe, którego centrum związkowe nie wie, jak utrzymać”(Citation: 330).
   uk: |-
     Державна пропагандистська операція: щоб замаскувати колоніальний статус України, імперія з помпою відсвяткувала річницю Переяславської ради, конструюючи міф про «єдиний народ».
     У межах тієї ж кампанії УРСР було передано Крим – указ Президії Верховної Ради СРСР від 19 лютого 1954 року мотивував це так: «Враховуючи спільність економіки, територіальну близькість і тісні господарські та культурні зв'язки між Кримською областю і Українською РСР»(Citation: 169).

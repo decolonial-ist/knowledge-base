@@ -1,31 +1,21 @@
 type: procedure
 id: C1175.T0105
 campaign:
-  C1175:
-    en: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
-    uk: 'Колективні покарання епохи абрецтва: штрафи, постій військ і висилки за Зелімхана (1905-1913)'
-    ru: 'Коллективные наказания эпохи абречества: штрафы, постой войск и высылки за Зелимхана (1905-1913)'
+  C1175: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
 created: 2026-08-06
 modified: 2026-08-06
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: 'Ruské impérium v roce 1911 zbouralo čečenské chutory dvou okruhů: „Bylo zahájeno násilné bourání všech ‚svévolně‘ postavených (a jiné tu nebyly) chutorů ve Vedenském a Grozněnském okruhu“(Citation: 125); čečenské chutory „byly opakovaně bourány, mimo jiné i pod záminkou ‚trestu‘ za ukrývání abreků“(Citation: 125).'
   en: 'In 1911 the Russian Empire demolished the Chechen hamlets of two okrugs: "A forcible demolition was begun of all the hamlets built ''without permission'' (and there were no others here) in the Vedeno and Grozny okrugs"(Citation: 125); Chechen hamlets "were repeatedly demolished, including under the pretext of ''punishment'' for sheltering abreks"(Citation: 125).'
+  pl: 'Imperium Rosyjskie w 1911 roku zburzyło czeczeńskie chutory dwóch okręgów: „Rozpoczęto przymusowe burzenie wszystkich «samowolnie» zbudowanych (a innych tu nie było) chutorów w okręgach wiedieńskim i grozneńskim”(Citation: 125); czeczeńskie chutory „burzono wielokrotnie, w tym także pod pretekstem «kary» za ukrywanie abreków”(Citation: 125).'
   uk: 'Російська імперія в 1911 році знесла чеченські хутори двох округів: «Було розпочато насильницьке знесення всіх «самовільно» побудованих (а інших тут не було) хуторів у Веденському і Грозненському округах»(Citation: 125); чеченські хутори «неодноразово зносилися, зокрема й під приводом «покарання» за переховування абреків»(Citation: 125).'
   ru: 'Российская империя в 1911 году снесла чеченские хутора двух округов: «Был начат насильственный снос всех «самовольно» построенных (а иных здесь не было) хуторов в Веденском и Грозненском округах»(Citation: 125); чеченские хутора «неоднократно сносились, в том числе и под предлогом «наказания» за укрывательство абреков»(Citation: 125).'

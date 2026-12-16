@@ -1,36 +1,32 @@
 type: procedure
 id: C1171.T0015
 campaign:
-  C1171:
-    en: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
-    uk: 'Земельне пограбування: колоніальний переділ землі, малоземелля та козача колонізація Терської області (1860-1917)'
-    ru: 'Земельное ограбление: колониальный передел земли, малоземелье и казачья колонизация Терской области (1860-1917)'
+  C1171: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
 created: 2026-08-04
 modified: 2026-09-04
 version: '1.0'
 technique:
-  T0015:
-    en: Bribery of Elites
-    uk: Підкуп еліт
-    ru: Подкуп элит
-people: nokhchi
+  T0015: Bribery of Elites
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Na základě povolení místodržitele z 6. dubna 1867, píše historička Z. Ch. Ibragimovová, „Do soukromého vlastnictví bylo za zásluhy rozdáno místním vlivným lidem Čečenska 8674 děsjatin“ (děsjatina - o něco víc než hektar); dostalo je 57 Čečenců, za iniciátora rozdávání označuje Ibragimovová místodržitele na Kavkaze Barjatinského(Citation: 251); největší příděly dostaly čečenské vladařské rody - Tajmazovové (6550 děsjatin), Bekovičové-Čerkasští (přes 6350), Turlovové, Eldarovové; půdu rozdávali i ruským důstojníkům - „plukovník Ippolitov dostal více než 1 tisíc děsjatin půdy v Argunském okruhu“(Citation: 125).
+    Hierarchie rozdávání byla stavovská: největším horalským vlastníkům - „od 1 do 5 tis. děsjatin, a to ‚podle stupně významu a služeb, které každý prokázal vládě‘“, osobám druhé kategorie (horalská šlechta, zatímco první kategorií byli ruští šlechtici) - do 1 tisíce(Citation: 251).
+    Půdou se platilo i nejnižší správě: „vesničtí staršinové dostávali po pěti podílech orné půdy a luk“(Citation: 125), auloví tajemníci - až 75 děsjatin(Citation: 252).
   en: |-
     By the viceroy's authorization of 6 April 1867, writes historian Z. Kh.
     Ibragimova, "8674 desiatinas were given out into private ownership, for services, to influential local people of Chechnya" (a desiatina is a little over a hectare); 57 Chechens received it, and Ibragimova names the viceroy in the Caucasus, Baryatinsky, as the initiator of the handouts(Citation: 251); the largest allotments went to the Chechen ruling families - the Taymazovs (6550 desiatinas), the Bekovich-Cherkasskys (over 6350), the Turlovs, the Eldarovs; land was also handed out to Russian officers - "Colonel Ippolitov received more than 1 thousand desiatinas of land in the Argun okrug"(Citation: 125).
     The hierarchy of the handouts followed estate lines: to the largest highland owners - "from 1 to 5 thousand desiatinas, depending 'on the degree of significance and the services rendered by each to the government'", to persons of the second category (the highland notability, the first being Russian nobles) - up to 1 thousand(Citation: 251).
     Land also paid the lower administration: "village elders received five shares each of arable and hay lands"(Citation: 125), aul secretaries - up to 75 desiatinas(Citation: 252).
+  pl: |-
+    Za zezwoleniem namiestnika z 6 kwietnia 1867 roku, pisze historyczka Z. Ch. Ibragimowa, „Na własność prywatną za zasługi rozdano miejscowym wpływowym ludziom Czeczenii 8674 dziesięciny” (dziesięcina - nieco ponad hektar); dostało je 57 Czeczenów, inicjatorem rozdawania Ibragimowa nazywa namiestnika na Kaukazie Bariatinskiego(Citation: 251); największe nadziały dostały czeczeńskie rody panujące - Tajmazowowie (6550 dziesięcin), Bekowiczowie-Czerkasscy (ponad 6350), Turłowowie, Eldarowowie; ziemię rozdawano też rosyjskim oficerom - „pułkownik Ippolitow dostał ponad 1 tysiąc dziesięcin ziemi w okręgu arguńskim”(Citation: 125).
+    Hierarchia rozdawania była stanowa: największym górskim właścicielom - „od 1 do 5 tys. dziesięcin, zależnie «od stopnia znaczenia i usług oddanych przez każdego rządowi»”, osobom drugiej kategorii (górska arystokracja, podczas gdy pierwszą była rosyjska szlachta) - do 1 tysiąca(Citation: 251).
+    Ziemią opłacano też administrację najniższego szczebla: „starszynowie wiejscy dostawali po pięć udziałów ziemi ornej i łąk kośnych”(Citation: 125), sekretarze aułów - do 75 dziesięcin(Citation: 252).
   uk: |-
     З дозволу намісника від 6 квітня 1867 року, пише історикиня З. Х. Ібрагімова, «У приватну власність за заслуги було роздано місцевим впливовим людям Чечні 8674 десятини» (десятина - трохи більше гектара); отримали її 57 чеченців, ініціатором роздач Ібрагімова називає намісника на Кавказі Барятинського(Citation: 251); найбільші наділи отримали чеченські владні родини - Таймазови (6550 десятин), Бековичі-Черкаські (понад 6350), Турлови, Ельдарови; роздавали землю і російським офіцерам - «полковник Іполітов отримав понад 1 тисячу десятин землі в Аргунському окрузі»(Citation: 125).
     Ієрархія роздач була становою: найбільшим гірським власникам - «від 1 до 5 тис. десятин, зважаючи «на ступінь значення і наданих кожним послуг урядові»», особам другої категорії (гірська знать при першій - російських дворянах) - до 1 тисячі(Citation: 251).

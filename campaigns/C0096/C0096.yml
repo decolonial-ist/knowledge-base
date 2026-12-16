@@ -3,20 +3,25 @@ id: C0096
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 2004-09-01
 last_seen: 2004-12-31
 contributors: []
-name:
-  en: Election Interference and Countering the "Orange Revolution" (2004)
-  uk: Втручання у вибори та протидія «Помаранчевій революції» (2004)
-  ru: Вмешательство в выборы и противодействие «Оранжевой революции» (2004)
+name: Election Interference and Countering the "Orange Revolution" (2004)
 description:
+  cs: |-
+    Přímé vměšování Ruské federace do prezidentských voleb svrchovaného státu s cílem vnutit loajálního kandidáta (V. Janukovyče): dva týdny před prvním kolem V. Putin v přímém přenosu tří ukrajinských televizních kanálů (26. října 2004) agitoval za úřadujícího premiéra a prohlašoval, že „vládě V. Janukovyče se podařilo víc: dokázali tento růst naplnit dobrou kvalitou“(Citation: 242).
+    Proti lídrovi demokratických sil V. Juščenkovi byla použita chemická otrava: koncentrace dioxinu v jeho krvi „více než 50 000krát převyšovala hodnoty u běžné populace“(Citation: 225).
+    V reakci na protesty Moskva inspirovala hrozbu rozkolu země - na sjezdu v Severodoněcku (28. listopadu 2004) šéfka frakce „Regionů“ R. Bohatyrjovová za potlesku slibovala „budeme pořádat referendum o vytvoření Jihovýchodního státu“ a jako čestný host seděl v předsednictvu starosta Moskvy J. Lužkov(Citation: 246).
   en: |-
     Direct interference by the Russian Federation in the presidential election of a sovereign state in order to impose a loyal candidate (V. Yanukovych): two weeks before the first round, the head of the Russian state, live on three Ukrainian television channels, campaigned for the incumbent prime minister, declaring that "V. Yanukovych's government achieved more: they managed to fill this growth with good quality"(Citation: 242).
     Chemical poisoning was used against the leader of the democratic forces, V. Yushchenko: the dioxin levels in his blood "were more than 50,000-fold greater than those in the general population"(Citation: 225).
     In response to the protests, Moscow instigated the threat of splitting the country apart - at the Sievierodonetsk congress (28 November 2004) Regions faction leader R. Bohatyriova's words "we will hold a referendum on the creation of a South-Eastern state" were met with applause, while the mayor of Moscow Yu.
     Luzhkov sat as an honored guest in the presidium(Citation: 246).
+  pl: |-
+    Bezpośrednia ingerencja Federacji Rosyjskiej w wybory prezydenckie suwerennego państwa, by narzucić lojalnego kandydata (W. Janukowycza): dwa tygodnie przed pierwszą turą W. Putin na żywo w trzech ukraińskich kanałach telewizyjnych (26 października 2004) agitował za urzędującym premierem i oświadczał, że „rządowi W. Janukowycza udało się więcej: zdołali wypełnić ten wzrost dobrą jakością”(Citation: 242).
+    Wobec lidera sił demokratycznych W. Juszczenki zastosowano otrucie chemiczne: stężenie dioksyny w jego krwi „było ponad 50 000 razy wyższe niż w populacji ogólnej”(Citation: 225).
+    W odpowiedzi na protesty Moskwa zainspirowała groźbę rozłamu kraju - na zjeździe w Siewierodoniecku (28 listopada 2004) szefowa frakcji „Regionów” R. Bohatyriowa przy oklaskach obiecywała „przeprowadzimy referendum w sprawie utworzenia państwa południowo-wschodniego”, a jako gość honorowy w prezydium siedział mer Moskwy J. Łużkow(Citation: 246).
   uk: |-
     Пряме втручання РФ у президентські вибори суверенної держави для нав'язування лояльного кандидата (В. Януковича): за два тижні до першого туру В. Путін у прямому ефірі трьох українських телеканалів (26 жовтня 2004) агітував за чинного прем'єра, заявляючи, що «уряду В.Януковича вдалося більше: вони змогли наповнити це зростання гарною якістю»(Citation: 242).
     Проти лідера демократичних сил В. Ющенка було застосовано хімічне отруєння: концентрація діоксину в його крові «більш ніж у 50 000 разів перевищувала показники звичайного населення»(Citation: 225).

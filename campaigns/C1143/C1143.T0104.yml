@@ -1,36 +1,34 @@
 type: procedure
 id: C1143.T0104
 campaign:
-  C1143:
-    en: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
-    uk: Показове знищення аулу Даді-юрт і зведення фортеці Внезапної для витіснення Нохчі з кумицької рівнини (1819)
-    ru: Показательное уничтожение аула Дади-юрт и возведение крепости Внезапной для вытеснения нохчи с кумыкской плоскости (1819)
+  C1143: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium při útoku na aul Nochčiů vyvražďovalo jeho obyvatele bez rozdílu pohlaví a věku.
+    Historik D. A. Chožajev píše, že „zdivočelí členové trestné výpravy nešetřili ženy ani děti“, a když vtrhli do domů, „povraždili všechny bez pardonu“(Citation: 95).
+    Sám organizátor, generál Jermolov, ve svých „Zápiscích“ počet přiznává: „všichni, kdo měli zbraň, byli vyhlazeni a nemohlo jich být méně než čtyři sta“, a „mnohem větší počet byl povražděn nebo zahynul v domech účinkem dělostřelectva a požáru“(Citation: 96).
+    Imperiální historik Potto potvrzuje, že aul vzali, teprve když „byli do jednoho vyhlazeni všichni jeho obránci“, a že povražděných a těch, kdo zahynuli v požáru, bylo dvakrát víc než oněch sto čtyřicet přeživších(Citation: 75).
   en: |-
     During the storming of a Nokhchi aul, the Russian Empire exterminated its inhabitants without distinction of sex or age.
     Historian D. A. Khozhayev writes that “the brutalized punitive forces spared neither women nor children,” and, breaking into the houses, “slaughtered everyone without mercy”(Citation: 95).
     The organizer himself, general Yermolov, admits the toll in his “Notes”: “all who bore arms were exterminated, and their number could not have been fewer than four hundred,” while “a far greater number were slaughtered or perished in the houses from the effect of artillery and fire”(Citation: 96).
     Imperial historian Potto confirms that the aul was taken only when “every one of its defenders had been exterminated to a man,” and those slaughtered or killed in the fire numbered twice as many as the one hundred forty who survived(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie przy szturmie aułu Nochczi wybijało jego mieszkańców bez różnicy płci i wieku.
+    Historyk D. A. Chożajew pisze, że „rozbestwieni oprawcy nie oszczędzali ani kobiet, ani dzieci”, a wdzierając się do domów, „wyrzynali wszystkich bez litości”(Citation: 95).
+    Sam organizator, generał Jermołow, w swoich „Zapiskach” przyznaje rachunek: „wszyscy, którzy mieli broń, zostali wybici, a ich liczba nie mogła być mniejsza niż czterysta osób”, a „o wiele większa liczba została wyrżnięta albo zginęła w domach od działania artylerii i pożaru”(Citation: 96).
+    Imperialny historyk Potto potwierdza, że auł zdobyto dopiero wtedy, gdy „wybici zostali co do jednego wszyscy jego obrońcy”, a wyrżniętych i tych, którzy zginęli w pożarze, było dwa razy więcej niż stu czterdziestu ocalałych(Citation: 75).
   uk: |-
     Російська імперія під час штурму нохчійського аулу винищувала його мешканців без різниці статі та віку.
     Історик Д. А. Хожаєв пише, що «озвірілі карателі не щадили ні жінок, ні дітей», а вриваючись у доми, «вирізали всіх без пощади»(Citation: 95).

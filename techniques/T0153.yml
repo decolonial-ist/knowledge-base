@@ -4,24 +4,23 @@ created: 2026-07-17
 modified: 2026-07-17
 version: '1.0'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Creation of Puppet Religious Institutions
-  uk: Створення маріонеткових релігійних інститутів
-  ru: Создание марионеточных религиозных институтов
+  TA0003: Seizure of Governance
+  TA0005: Persistence
+name: Creation of Puppet Religious Institutions
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou pro kolonizovanou společnost zřizovat vlastní, plně ovládané náboženské úřady a struktury a dosazovat do nich najaté nebo naverbované duchovní.
+    Místo uchvácení existujících institucí vzniká paralelní náboženská autorita loajální impériu, jejímž prostřednictvím se kolonizátor snaží přebrat vůdcům odporu duchovní legitimitu a zaměřit kázání na podrobení národa.
+    Na rozdíl od uchvácení náboženských institucí (T0100) se existující instituce nepodřizují, ale nahrazují dosazencem; na rozdíl od náboženské asimilace (T0116) se pracuje uvnitř náboženství kolonizovaného národa, a ne jeho převáděním na vyznání metropole.
   en: |-
     Aggressors may establish their own fully controlled religious posts and structures for the colonized society and appoint hired or recruited clergy to them.
     Instead of capturing existing institutions, a parallel religious authority loyal to the empire is created, through which the colonizer attempts to seize spiritual legitimacy from resistance leaders and direct preaching toward the people's subjugation.
     Unlike Seizure of Religious Institutions (T0100), existing institutions are not subordinated but replaced by an appointee; unlike Religious Assimilation (T0116), the work is carried out within the colonized people's own religion, rather than by converting it to the metropole's confession.
+  pl: |-
+    Agresorzy mogą ustanawiać dla kolonizowanego społeczeństwa własne, w pełni kontrolowane urzędy i struktury religijne oraz obsadzać je wynajętymi lub zwerbowanymi duchownymi.
+    Zamiast przejmowania istniejących instytucji tworzy się równoległy, lojalny wobec imperium autorytet religijny, przez który kolonizator próbuje odebrać przywódcom oporu duchową legitymację i skierować kazania na podporządkowanie narodu.
+    W odróżnieniu od przejmowania instytucji religijnych (T0100) istniejących instytucji się nie podporządkowuje, lecz zastępuje nominatem; w odróżnieniu od asymilacji religijnej (T0116) praca toczy się wewnątrz religii kolonizowanego narodu, a nie przez nawracanie go na wyznanie metropolii.
   uk: |-
     Агресори можуть засновувати власні, повністю підконтрольні релігійні посади і структури для колонізованого суспільства та призначати на них найнятих або завербованих духовних осіб.
     Замість захоплення наявних інститутів створюється паралельний, лояльний імперії релігійний авторитет, через який колонізатор намагається перехопити духовну легітимність у лідерів опору і спрямувати проповідь на підпорядкування народу.

@@ -1,31 +1,21 @@
 type: procedure
 id: C0100.T0017
 campaign:
-  C0100:
-    en: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
-    uk: 'Початок російсько-української війни: Збройне вторгнення та окупація Криму (2014)'
-    ru: 'Начало российско-украинской войны: Вооруженное вторжение и оккупация Крыма (2014)'
+  C0100: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0017:
-    en: Annexation of Territories
-    uk: Анексія територій
-    ru: Аннексия территорий
-people: ukrainians
+  T0017: Annexation of Territories
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Právní stvrzení odtržení území: smlouva o „přijetí“ byla podepsána 18. března 2014 a zákon o její ratifikaci byl „Přijat Státní dumou 20. března 2014 Schválen Radou federace 21. března 2014“(Citation: 204).'
   en: 'The legal formalization of the territory''s severance: the treaty on "accession" was signed on March 18, 2014, and the law ratifying it was "Adopted by the State Duma on March 20, 2014, approved by the Federation Council on March 21, 2014"(Citation: 204).'
+  pl: 'Prawne sformalizowanie oderwania terytorium: traktat o „przyjęciu” podpisano 18 marca 2014 roku, a ustawa o jego ratyfikacji została „Uchwalona przez Dumę Państwową 20 marca 2014 roku Zatwierdzona przez Radę Federacji 21 marca 2014 roku”(Citation: 204).'
   uk: 'Юридичне оформлення відторгнення території: договір про «прийняття» підписано 18 березня 2014 року, а закон про його ратифікацію «Прийнятий Державною Думою 20 березня 2014 року. Схвалений Радою Федерації 21 березня 2014 року»(Citation: 204).'
   ru: 'Юридическое оформление отторжения территории: договор о «принятии» подписан 18 марта 2014 года, а закон о его ратификации «Принят Государственной Думой 20 марта 2014 года Одобрен Советом Федерации 21 марта 2014 года»(Citation: 204).'

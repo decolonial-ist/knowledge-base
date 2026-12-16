@@ -1,29 +1,17 @@
 type: procedure
 id: C0113.T0104
 campaign:
-  C0113:
-    en: Strikes on Lviv (from 2022)
-    uk: Удари по Львову (з 2022)
-    ru: Удары по Львову (с 2022)
+  C0113: Strikes on Lviv (from 2022)
 created: 2026-08-16
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: ukrainians
+  T0104: Mass Killings of Civilians
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: ''

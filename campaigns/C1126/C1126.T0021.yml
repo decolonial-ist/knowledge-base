@@ -1,33 +1,23 @@
 type: procedure
 id: C1126.T0021
 campaign:
-  C1126:
-    en: Suppression of the Uprising of Murat Kuchukov and Terror against the Indigenous Population (1708)
-    uk: Придушення повстання Мурата Кучукова і терор проти корінного населення (1708)
-    ru: Подавление восстания Мурата Кучукова и террор против коренного населения (1708)
+  C1126: Suppression of the Uprising of Murat Kuchukov and Terror against the Indigenous Population (1708)
 created: 2026-06-18
 modified: 2026-06-18
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Vláda Moskevského carství zajala a fyzicky odstranila vůdce odporu: historik J. Z. Achmadov konstatuje, že car „osobně rozhodoval o osudu vůdců povstalců“(Citation: 94), v důsledku čehož předák Murat Kučukov, „který se raněný dostal do zajetí, byl pověšen“(Citation: 94).'
   en: |-
     The government of the Tsardom of Muscovy captured and physically eliminated a resistance leader: historian Ya.
     Z. Akhmadov states that the tsar "personally decided the fate of the insurgent leaders"(Citation: 94), as a result of which the leader Murat Kuchukov, "taken prisoner while wounded, was hanged"(Citation: 94).
+  pl: 'Rząd Carstwa Moskiewskiego pojmał i fizycznie usunął lidera oporu: historyk J. Z. Achmadow stwierdza, że car „osobiście decydował o losie przywódców powstańców”(Citation: 94), w wyniku czego przywódca Murat Kuczukow, „który ranny trafił do niewoli, został powieszony”(Citation: 94).'
   uk: 'Уряд Московського царства полонив і фізично знищив лідера опору: історик Я. З. Ахмадов констатує, що цар «особисто вирішував долю керівників повстанців»(Citation: 94), внаслідок чого ватажок Мурат Кучуков, «який пораненим потрапив у полон, був повішений»(Citation: 94).'
   ru: 'Правительство Московского Царства пленило и физически устранило лидера сопротивления: историк Я. З. Ахмадов констатирует, что царь «лично решал судьбу руководителей повстанцев»(Citation: 94), в результате чего предводитель Мурат Кучуков, «попавший раненым в плен, был повешен»(Citation: 94).'

@@ -3,19 +3,24 @@ id: C0076
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
-people: ukrainians
+people: Ukrainians
 first_seen: 1922-12-30
 last_seen: 1924-01-31
 contributors: []
-name:
-  en: Legal Absorption through the Creation of the USSR (1922–1924)
-  uk: Юридичне поглинання через створення СРСР (1922–1924)
-  ru: Юридическое поглощение через создание СССР (1922–1924)
+name: Legal Absorption through the Creation of the USSR (1922–1924)
 description:
+  cs: |-
+    Formální stvrzení zabrání Ukrajiny jejím vtažením do takzvaného Svazu SSR.
+    Deklarovalo se sjednocení rovnoprávných republik s právem svobodně vystoupit, ale ve skutečnosti se svazová smlouva (prosinec 1922) a ústava SSSR (1924) staly nástroji tvrdé centralizace.
+    Ukrajinská SSR definitivně přišla o kontrolu nad zahraniční politikou, armádou, zahraničním obchodem, dopravou a spoji - všechny tyto oblasti přešly pod svazové lidové komisariáty v Moskvě(Citation: 22)(Citation: 25).
   en: |-
     Formal consolidation of the seizure of Ukraine by dragging it into the so-called Union of SSRs.
     The unification of equal republics with the right of free secession was declared, but in practice the union treaty (December 1922) and the Constitution of the USSR (1924) became instruments of rigid centralization.
     The Ukrainian SSR was definitively stripped of control over foreign policy, the army, foreign trade, transport, and communications — all these spheres passed to the jurisdiction of union-level people's commissariats in Moscow(Citation: 22)(Citation: 25).
+  pl: |-
+    Formalne utrwalenie zagarnięcia Ukrainy przez wciągnięcie jej do tak zwanego Związku SRR.
+    Deklarowano zjednoczenie równoprawnych republik z prawem swobodnego wystąpienia, ale w praktyce traktat związkowy (grudzień 1922 r.) i Konstytucja ZSRR (1924 r.) stały się narzędziami twardej centralizacji.
+    USRR ostatecznie straciła kontrolę nad polityką zagraniczną, armią, handlem zagranicznym, transportem i łącznością - wszystkie te dziedziny przeszły pod zarząd związkowych komisariatów ludowych w Moskwie(Citation: 22)(Citation: 25).
   uk: |-
     Формальне закріплення захоплення України шляхом втягування її до так званого Союзу РСР.
     Декларувалося об'єднання рівноправних республік із правом вільного виходу, але насправді союзний договір (грудень 1922 р.) та Конституція СРСР (1924 р.) стали інструментами жорсткої централізації.

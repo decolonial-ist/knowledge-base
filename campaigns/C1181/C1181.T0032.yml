@@ -1,31 +1,38 @@
 type: procedure
 id: C1181.T0032
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: nokhchi
+  T0032: Legal Segregation of the Population
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Prezidium Nejvyššího sovětu SSSR dekretem z 11. března 1952 nařídilo nepouštět na svobodu ani ty, kdo si trest odpykali: Čečence, Inguše a příslušníky dalších vysídlených národů, „kteří si odpykali trest za různé trestné činy v nápravně pracovních táborech, koloniích a věznicích“ - „po uplynutí trestu posílat eskortou do zvláštního osídlení, pod dohled orgánů Ministerstva státní bezpečnosti SSSR, do místa bydliště jejich rodin“(Citation: 620).
+    Celostátní amnestie z 27. března 1953 se týkala trestných činů a na vyhnance se vůbec nevztahovala.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „otázka obnovení Čečensko-ingušské ASSR se nekladla ani k diskusi. Na všechny početné dopisy a žádosti horalů do Moskvy přicházela krutá a jednoznačná odpověď, že Čečenci a Inguši musí zůstat v místech svého pobytu navěky“(Citation: 125).
+    Impérium odřízlo vyhnance i od vzdělání.
+    Na děti se formálně vztahovala všeobecná školní docházka, ale v roce 1945 v některých oblastech Kazachstánu nechodilo do školy až 70 % dětí zvláštních přesídlenců: rodiny oloupené při vysídlení neměly děti do čeho obléct - v dokumentech je to zapsáno „z důvodu nedostatku teplého oblečení a obuvi“(Citation: 125), a v roce 1946 se z 89 tisíc dětí zvláštních přesídlenců ze severního Kavkazu, které se podle zákona o všeobecném vzdělávání musely učit, ve skutečnosti učilo jen 22 tisíc(Citation: 125).
+    Do roku 1949 bylo nejméně 60 % severokavkazských zvláštních přesídlenců úplně negramotných, úplné střední vzdělání mělo 2,1 %, vysokoškolské - 0,2 %(Citation: 125).
+    Impérium zavřelo i cestu na vysokou školu: absolvent školy potřeboval zvláštní povolení republikových orgánů vnitra, studovat směli jen v Kazachstánu, Kirgizii a Uzbekistánu a ani po diplomu nemohli Čečenci a Inguši místa vysídlení opustit - a podle údajů orgánů vnitra značná část zvláštních přesídlenců s vysokoškolským vzděláním, právníci, literáti a pedagogové, nemohla najít práci v oboru(Citation: 125).
+    Vzdělaných ubývalo dokonce i v absolutních číslech: v roce 1946 bylo v Kazachstánu mezi vysídlenými ze severního Kavkazu 1248 lidí s vysokoškolským a středním odborným vzděláním, do začátku roku 1948 jich zbylo 1127(Citation: 125).
+    Prezidium Nejvyššího sovětu SSSR dekretem ze 16. července 1956 zrušilo evidenci zvláštního osídlení - a týmž druhým článkem zbavilo lidi majetku a práva na vlast(Citation: 262).
+    Segregaci neospravedlňovaly ani vlastní počty impéria.
+    V únoru 1953 inspektoři ústředního výboru bolševické strany Ganěnko a Alatorcev objeli zvláštní osídlení v Kazachstánu a Uzbekistánu a komise, která jejich zprávu projednávala, ji převyprávěla takto: „Mnohé místní stranické a sovětské orgány připouštějí přezíravý postoj k práci mezi zvláštními osídlenci, přecházejí četné případy zvůle vůči této části obyvatelstva, omezování zákonných práv zvláštních osídlenců a paušální politické nedůvěry k nim, což mezi zvláštními osídlenci uměle vyvolává nálady nespokojenosti“(Citation: 533).
+    Ministerstvo vnitra v roce 1954 označilo za neodpovídající skutečnosti stížnosti na Čečence a Inguše, kteří prý terorizují místní obyvatelstvo: v evidenci zvláštního osídlení bylo v roce 1954 506 043 lidí vysídlených ze severního Kavkazu a odsouzeno a ve vězení z nich bylo jen 5418 - asi jedno procento(Citation: 533).
+    Totéž ministerstvo napočítalo k 10. listopadu 1955 mezi Čečenci vysídlenými „za zradu“ 2280 účastníků války, 4455 lidí vyznamenaných řády a medailemi a 2553 rodin padlých na frontě, mezi Inguši - dalších 1085, 1869 a 871(Citation: 620).
+    Impérium amnestovalo dokonce i skutečné pomahače německých okupantů: dekret ze 17. září 1955 se přímo tak jmenoval - „O amnestii sovětských občanů, kteří spolupracovali s okupanty v období Velké vlastenecké války 1941-1945“.
+    Ale historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že horských národů, které byly vystaveny represím „údajně za ‚spolupráci s Němci‘“, „se tento dekret nedotkl“(Citation: 125).
+    V srpnu 1956 inspekce, která objela Kazachstán a Kirgizii, hlásila Prezidiu Nejvyššího sovětu zpětně: „Od roku 1948 do roku 1953 byly životní podmínky zvláštních osídlenců ztíženy různými omezeními, k nimž z hlediska chování samotných zvláštních osídlenců nebyly vážné důvody. Mnoho Čečenců propustili z práce, vyloučili ze strany, zatýkali a potom odsuzovali k dlouhým trestům vězení“(Citation: 533).
+    Prezidium Nejvyššího sovětu SSSR dekretem z 9. ledna 1957 uznalo „za nutné obnovit národní autonomii čečenského a ingušského národa“, samotné obnovení doporučilo Prezidiu Nejvyššího sovětu RSFSR a zrušilo jen zákaz návratu: „článek 2 Dekretu ze 16. července 1956 v části, která Čečencům a Ingušům zakazuje vracet se do dřívějšího bydliště“(Citation: 263).
+    Dekret Prezidia Nejvyššího sovětu RSFSR téhož dne republiku obnovil(Citation: 533), ale vrátit zkonfiskovaný majetek nenařizoval žádný z těchto aktů.
   en: |-
     By its decree of 11 March 1952 the Presidium of the Supreme Soviet of the USSR ordered that even those who had served out their sentences not be released into freedom: Chechens, Ingush and the other deported peoples "having served punishment for various crimes in corrective-labor camps, colonies and prisons" were, "upon expiry of the term of punishment, to be sent by convoy to special settlement, under the surveillance of the organs of the Ministry of State Security of the USSR, at the place of residence of their families"(Citation: 620).
     The nationwide amnesty of 27 March 1953 was a criminal-law amnesty and did not touch the exiles at all.
@@ -49,6 +56,25 @@ description:
     In August 1956 an inspection that had toured Kazakhstan and Kirghizia reported to the Presidium of the Supreme Soviet after the fact: "From 1948 to 1953 the living conditions of the special settlers were burdened with restrictions of various kinds which were not warranted by serious causes from the point of view of the special settlers' own conduct. Many Chechens were dismissed from work, expelled from the party, arrested and then sentenced to long terms of imprisonment"(Citation: 533).
     By its decree of 9 January 1957 the Presidium of the Supreme Soviet of the USSR recognized "as necessary the restoration of the national autonomy of the Chechen and Ingush peoples," recommended the restoration itself to the Presidium of the Supreme Soviet of the RSFSR and repealed only the ban on returning: "Article 2 of the Decree of 16 July 1956 in the part prohibiting the Chechens and Ingush from returning to their former place of residence"(Citation: 263).
     A decree of the Presidium of the Supreme Soviet of the RSFSR restored the republic that same day(Citation: 533), but neither of these acts ordered the return of the confiscated property.
+  pl: |-
+    Prezydium Rady Najwyższej ZSRR dekretem z 11 marca 1952 roku kazało nie wypuszczać na wolność nawet tych, którzy odsiedzieli wyrok: „Tych, którzy odbyli karę za różne przestępstwa w poprawczych obozach pracy, koloniach i więzieniach”, Czeczenów, Inguszów i ludzi z innych wysiedlonych narodów - „po upływie terminu kary kierować etapem na specjalne osiedlenie, pod nadzór organów Ministerstwa Bezpieczeństwa Państwowego ZSRR, w miejscu zamieszkania ich rodzin”(Citation: 620).
+    Ogólnopaństwowa amnestia z 27 marca 1953 roku obejmowała sprawy karne i zesłańców nie dotyczyła wcale.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „sprawy przywrócenia Czeczeńsko-Inguskiej ASRR nie stawiano nawet pod dyskusję. Na wszystkie liczne listy i apele górali do Moskwy przychodziła okrutna, jednoznaczna odpowiedź, że Czeczeni i Ingusze mają pozostać w miejscach swojego zamieszkania na zawsze”(Citation: 125).
+    Imperium odcięło zesłańców także od edukacji.
+    Dzieci formalnie podlegały powszechnemu obowiązkowi nauki, ale w 1945 roku w niektórych obwodach Kazachstanu do 70% dzieci specjalnych przesiedleńców nie chodziło do szkoły: rodziny, ograbione przy wysiedleniu, nie miały w co ubrać dzieci - w dokumentach zapisano to „z powodu braku ciepłej odzieży i obuwia”(Citation: 125), a w 1946 roku z 89 tysięcy dzieci specjalnych przesiedleńców z Kaukazu Północnego, zobowiązanych do nauki ustawą o powszechnym nauczaniu, naprawdę uczyły się tylko 22 tysiące(Citation: 125).
+    Do 1949 roku co najmniej 60% północnokaukaskich specjalnych przesiedleńców było zupełnymi analfabetami, pełne wykształcenie średnie miało 2,1%, wyższe - 0,2%(Citation: 125).
+    Imperium zamknęło też drogę na wyższą uczelnię: absolwent szkoły potrzebował specjalnego zezwolenia republikańskich organów spraw wewnętrznych, uczyć się pozwalano tylko w Kazachstanie, Kirgizji i Uzbekistanie, a po dyplomie Czeczeni i Ingusze i tak nie mogli opuścić miejsc zesłania - i, według danych organów spraw wewnętrznych, znaczna część specjalnych przesiedleńców z wyższym wykształceniem, prawnicy, literaci i pedagodzy, nie mogła znaleźć pracy w zawodzie(Citation: 125).
+    Wykształconych ubywało nawet w liczbach bezwzględnych: w 1946 roku w Kazachstanie wśród wysiedlonych z Kaukazu Północnego było 1248 osób z wykształceniem wyższym i średnim zawodowym, do początku 1948 roku zostało ich 1127(Citation: 125).
+    Prezydium Rady Najwyższej ZSRR dekretem z 16 lipca 1956 roku zniosło ewidencję specjalnego osiedlenia - i drugim artykułem tego samego dekretu pozbawiło ludzi mienia i prawa do ojczyzny(Citation: 262).
+    Segregacji nie usprawiedliwiały nawet własne rachunki imperium.
+    W lutym 1953 roku inspektorzy komitetu centralnego partii bolszewickiej Ganienko i Ałatorcew objechali miejsca specjalnego osiedlenia w Kazachstanie i Uzbekistanie, a komisja, która rozpatrywała ich notatkę, streściła ją tak: „Wiele miejscowych organów partyjnych i sowieckich dopuszcza lekceważący stosunek do pracy wśród specjalnych osiedleńców, przechodzi obok licznych faktów samowoli wobec tej części ludności, naruszania ustawowych praw specjalnych osiedleńców, hurtowej nieufności politycznej wobec nich, co sztucznie rodzi nastroje niezadowolenia wśród specjalnych osiedleńców”(Citation: 533).
+    Ministerstwo Spraw Wewnętrznych w 1954 roku uznało za niezgodne z prawdą skargi na Czeczenów i Inguszów, którzy rzekomo terroryzowali miejscową ludność: w ewidencji specjalnego osiedlenia w 1954 roku było 506 043 ludzi wysiedlonych z Kaukazu Północnego, a skazanych i odsiadujących wyrok było wśród nich tylko 5418 - około jednego procenta(Citation: 533).
+    To samo ministerstwo naliczyło do 10 listopada 1955 roku wśród zesłanych „za zdradę” Czeczenów 2280 uczestników wojny, 4455 odznaczonych orderami i medalami oraz 2553 rodziny poległych na froncie, wśród Inguszów - jeszcze 1085, 1869 i 871(Citation: 620).
+    Imperium objęło amnestią nawet prawdziwych pomocników niemieckich okupantów: dekret z 17 września 1955 roku tak właśnie się nazywał - „O amnestii obywateli sowieckich, którzy współpracowali z okupantami w okresie Wielkiej Wojny Ojczyźnianej 1941-1945”.
+    Ale historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że narodów górskich, represjonowanych „rzekomo za «współpracę z Niemcami»”, „dekret ten nie objął”(Citation: 125).
+    W sierpniu 1956 roku inspekcja, która objechała Kazachstan i Kirgizję, meldowała Prezydium Rady Najwyższej po fakcie: „Od 1948 do 1953 r. warunki życia specjalnych osiedleńców były obciążone różnego rodzaju ograniczeniami, których nie uzasadniały poważne przyczyny z punktu widzenia zachowania samych specjalnych osiedleńców. Wielu Czeczenów zwolniono z pracy, wykluczono z partii, aresztowano, a potem skazywano na długie kary więzienia”(Citation: 533).
+    Prezydium Rady Najwyższej ZSRR dekretem z 9 stycznia 1957 roku uznało „za konieczne przywrócić autonomię narodową narodów czeczeńskiego i inguskiego”, samo przywrócenie zaleciło Prezydium Rady Najwyższej RFSRR i uchyliło jedynie zakaz powrotu: „artykuł 2 Dekretu z 16 lipca 1956 roku w części zakazującej Czeczenom i Inguszom powrotu do dawnego miejsca zamieszkania”(Citation: 263).
+    Dekret Prezydium Rady Najwyższej RFSRR tego samego dnia przywrócił republikę(Citation: 533), ale żaden z tych aktów nie kazał zwracać skonfiskowanego mienia.
   uk: |-
     Президія Верховної Ради СРСР указом від 11 березня 1952 року звеліла навіть тих, хто відбув строк, не випускати на волю: чеченців, інгушів та інші виселені народи, «які відбули покарання за різні злочини у виправно-трудових таборах, колоніях і тюрмах», належало «після закінчення строку покарання направляти етапом на спецпоселення, під нагляд органів Міністерства державної безпеки СРСР, за місцем проживання їхніх сімей»(Citation: 620).
     Загальнодержавна амністія 27 березня 1953 року була кримінальною і засланих не торкалася зовсім.

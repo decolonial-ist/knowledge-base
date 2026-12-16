@@ -1,31 +1,21 @@
 type: procedure
 id: C1108.T0024
 campaign:
-  C1108:
-    en: Imposition of an Image of Backwardness and the “Civilizing” Mission (1721–1800s)
-    uk: Нав’язування образу відсталості та «цивілізаторська» місія (1721–1800-ті рр.)
-    ru: Навязывание образа отсталости и «цивилизаторская» миссия (1721–1800-е гг.)
+  C1108: Imposition of an Image of Backwardness and the “Civilizing” Mission (1721–1800s)
 created: 2026-06-22
 modified: 2026-06-22
 version: '1.0'
 technique:
-  T0024:
-    en: Justification Through Religion
-    uk: Виправдання через релігію
-    ru: Оправдание через религию
-people: nokhchi
+  T0024: Justification Through Religion
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: 'Okupační správa Ruského impéria využívala k expanzi náboženské záminky: historik Michael Khodarkovsky uvádí memorandum generálního gubernátora P. S. Potěmkina, který v roce 1784 prohlašoval, že pod záminkou návratu k víře a vyslání kněží k horalům bude impérium moci rozlít „světlo božské blaženosti mezi všemi národy roztroušenými v horách“(Citation: 71).'
   en: 'The occupation administration of the Russian Empire used religious pretexts for expansion: historian Michael Khodarkovsky cites a memorandum by Governor-General P. S. Potemkin, who in 1784 declared that under the pretext of returning the highlanders to the faith and sending priests to them, the empire would be able to shed "the light of divine bliss among all the peoples scattered in the mountains"(Citation: 71).'
+  pl: 'Administracja okupacyjna Imperium Rosyjskiego wykorzystywała preteksty religijne do ekspansji: historyk Michael Khodarkovsky przytacza memorandum generał-gubernatora P. S. Potiomkina, który w 1784 roku oświadczał, że pod pretekstem powrotu do wiary i wysłania do górali duchownych imperium będzie mogło rozlać „światło boskiej szczęśliwości wśród wszystkich ludów rozproszonych w górach”(Citation: 71).'
   uk: 'Окупаційна адміністрація Російської імперії використовувала релігійні приводи для експансії: історик Майкл Ходарковський (Michael Khodarkovsky) наводить меморандум генерал-губернатора П. С. Потьомкіна, який 1784 року заявляв, що під приводом повернення до віри та відправлення до горців священників імперія зможе пролити «світло божественного блаженства серед усіх народів, розсіяних у горах»(Citation: 71).'
   ru: 'Оккупационная администрация Российской империи использовала религиозные предлоги для экспансии: историк Майкл Ходарковский (Michael Khodarkovsky) приводит меморандум генерал-губернатора П. С. Потемкина, который в 1784 году заявлял, что под предлогом возвращения в веру и отправки к горцам священников империя сможет пролить «свет божественного блаженства среди всех народов, рассеянных в горах»(Citation: 71).'

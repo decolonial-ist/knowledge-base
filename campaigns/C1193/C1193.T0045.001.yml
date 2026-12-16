@@ -1,31 +1,52 @@
 type: procedure
 id: C1193.T0045.001
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0045.001:
-    en: Destruction of Shrines and Necropolises
-    uk: Знищення святинь і некрополів
-    ru: Уничтожение святынь и некрополей
-people: nokhchi
+  T0045.001: Destruction of Shrines and Necropolises
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti ničili mešity, ostřelovali hřbitovy a srovnali se zemí starobylé mohyly jižně od Grozného.
+
+    Ruští dělostřelci, letci a posádky vrtulníků ostřelovali mešity ve vesnicích a městech Ičkerie(Citation: 986)(Citation: 27).
+    Když se okupanti blížili k vesnici, nejdřív stříleli na vrchol mešity, nejvyšší stavby, a odstřelovači ostřelovali mešity bezdůvodně(Citation: 988).
+    Podle odhadu Isy Adajeva, ředitele Národního muzea Ičkerie, ruská vojska do května 1996 zničila nebo poškodila 70 procent mešit v republice(Citation: 988).
+    Posádky ruských vrtulníků bombardovaly vesnické hřbitovy a odstřelovači je ostřelovali(Citation: 654)(Citation: 655).
+
+    V únoru a březnu 1995 stál ruský pluk dva měsíce a sedm dní u tří starobylých pohřebních mohyl, hliněných pahorků nad hroby, mezi vesnicemi Staryje Atagi a Čečen-Aul jižně od Grozného.
+    Městská rada Grozného vyčlenila kolem mohyl 26 hektarů pro archeologické muzeum a přivezli tam plot, cedule upozorňující, že jsou tu památky, a stavební materiál.
+    Vojáci mohyly uprostřed rozkopali speciálním strojem, který doprovází tankové pluky, a potom je srovnali se zemí.
+    Okupanti strhli tanky plot i cedule.
+    Vojáci mezi mohylami vykopali zákopy a stavební materiál muzea použili na kryty a kontrolní stanoviště.
+    Isa Adajev v květnu 1996 řekl veřejnému tribunálu ruské nadace „Glasnosť“ v Praze: „Bylo to cílené jednání. Jedním nebo dvěma náhodnými zásahy se nedalo způsobit to, co bylo způsobeno“(Citation: 988).
+
+    Počátkem února 1995 ruští odstřelovači stříleli z kopců nad Samaškami, vesnicí na západě Ičkerie, na vesnický hřbitov a poškodili hroby.
+    Kvůli ostřelování rodiny o den odložily pohřby Čečenců, které okupanti zabili minometnou palbou 2. února(Citation: 654).
+    V dubnu 1995 posádky ruských vrtulníků bombardovaly Koškeldy, vesnici na východě Ičkerie, i vesnický hřbitov(Citation: 655).
+    Od 14. do 20. prosince 1995 dělostřelci okupačních vojsk ostřelovali mešitu v Gudermesu, druhém největším městě Ičkerie, a zabili u ní více než 30 obyvatel města (více: „Nerozlišující útoky“)(Citation: 27).
+
+    Do února 1996 ruská vojska zničila mešity a minarety, věže při mešitách, v Bamutu, vesnici na západě Ičkerie(Citation: 986).
+
+    Od 3. do 9. března 1996 ruská vojska útočila na Sernovodsk, vesnici na západě Ičkerie.
+    Ruští vojáci spálili vesnickou mešitu i s těly Čečenců, která tam vesničané přinesli k pohřbení (více: „Hanobení mrtvých“)(Citation: 1356)(Citation: 988).
+    Sadyt Gisatovová, Čečenka ze Sernovodsku, v květnu 1996 řekla tribunálu „Glasnosti“ v Praze: „Když jsme přijeli do mešity, abychom pohřbili mrtvoly, které tam ležely, uviděli jsme, že mešita shořela. Shořely i všechny mrtvoly. Ve kterých zemích se ničí kostely a mešity? Vždyť je to svatyně svatých“(Citation: 988).
+
+    Do května 1996 okupační vojska při bombardování Grozného zničila památník obětem vysídlení Čečenců do Střední Asie v roce 1944 a nápis na kameni rozstřílela.
+    Čečenci památník postavili v roce 1992 z náhrobků, které kolonizátoři po vysídlení používali na stavbu budov, silnic a vepřínů(Citation: 310)(Citation: 988).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers destroyed mosques, shelled cemeteries and razed ancient burial mounds south of Grozny to the ground.
@@ -59,6 +80,39 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci burzyli meczety, ostrzeliwali cmentarze i zrównali z ziemią starożytne kurhany na południe od Groznego.
+
+    Rosyjscy artylerzyści, lotnicy i załogi śmigłowców ostrzeliwali meczety we wsiach i miastach Iczkerii(Citation: 986)(Citation: 27).
+    Podchodząc do wsi, okupanci najpierw strzelali w szczyt meczetu, najwyższej budowli, a snajperzy ostrzeliwali meczety bez powodu(Citation: 988).
+    Według oceny Isy Adajewa, dyrektora Muzeum Narodowego Iczkerii, do maja 1996 roku wojska rosyjskie zniszczyły lub uszkodziły 70 procent meczetów republiki(Citation: 988).
+    Załogi rosyjskich śmigłowców bombardowały wiejskie cmentarze, a snajperzy je ostrzeliwali(Citation: 654)(Citation: 655).
+
+    W lutym i marcu 1995 roku rosyjski pułk przez dwa miesiące i siedem dni stał przy trzech starożytnych kurhanach grobowych, ziemnych kopcach nad grobami, między wsiami Stare Atagi i Czeczen-Auł na południe od Groznego.
+    Rada miejska Groznego wydzieliła wokół kurhanów 26 hektarów pod muzeum archeologii i przywieziono tam ogrodzenie, znaki ostrzegające, że to zabytki, oraz materiały budowlane.
+    Żołnierze rozkopali kurhany pośrodku specjalną maszyną, która towarzyszy pułkom czołgów, a potem zrównali je z ziemią.
+    Okupanci czołgami zwalili ogrodzenie i znaki.
+    Żołnierze wykopali między kurhanami okopy, a materiały budowlane muzeum zużyli na schrony i posterunki kontrolne.
+    Isa Adajew w maju 1996 roku opowiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Pradze: „To były celowe działania. Jednym czy dwoma przypadkowymi trafieniami nie dało się zrobić tego, co zrobiono”(Citation: 988).
+
+    Na początku lutego 1995 roku rosyjscy snajperzy ostrzeliwali ze wzgórz nad Samaszkami, wsią na zachodzie Iczkerii, wiejski cmentarz i uszkodzili groby.
+    Z powodu ostrzału rodziny o dzień odłożyły pogrzeby Czeczenów, których okupanci zabili ogniem moździerzy 2 lutego(Citation: 654).
+    W kwietniu 1995 roku załogi rosyjskich śmigłowców bombardowały Koszkeldy, wieś na wschodzie Iczkerii, i wiejski cmentarz(Citation: 655).
+    Od 14 do 20 grudnia 1995 roku artylerzyści wojsk okupacyjnych ostrzeliwali meczet w Gudermesie, drugim co do wielkości mieście Iczkerii, i zabili przy nim ponad 30 mieszkańców miasta (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+
+    Do lutego 1996 roku wojska rosyjskie zburzyły meczety i minarety, wieże przy meczetach, w Bamucie, wsi na zachodzie Iczkerii(Citation: 986).
+
+    Od 3 do 9 marca 1996 roku wojska rosyjskie szturmowały Sernowodsk, wieś na zachodzie Iczkerii.
+    Rosyjscy żołnierze spalili wiejski meczet razem z ciałami Czeczenów, których mieszkańcy wsi przynieśli tam do pochówku (więcej: „Bezczeszczenie zwłok”)(Citation: 1356)(Citation: 988).
+    Sadyt Gisatowa, Czeczenka z Sernowodska, w maju 1996 roku opowiedziała trybunałowi „Głasnosti” w Pradze: „Kiedy przyjechaliśmy do meczetu, żeby pochować leżące tam zwłoki, zobaczyliśmy, że meczet spłonął. Spłonęły też wszystkie zwłoki. W jakich krajach niszczy się kościoły i meczety? To przecież świętość nad świętościami”(Citation: 988).
+
+    Do maja 1996 roku wojska okupacyjne podczas bombardowań Groznego zburzyły pomnik ofiar deportacji Czeczenów do Azji Środkowej w 1944 roku, a napis na kamieniu zbiły strzałami.
+    Czeczeni ułożyli pomnik w 1992 roku z nagrobków, których po deportacji kolonizatorzy używali do budowy budynków, dróg i ferm świń(Citation: 310)(Citation: 988).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти руйнували мечеті, обстрілювали кладовища і зрівняли із землею давні кургани на південь від Грозного.

@@ -1,34 +1,30 @@
 type: procedure
 id: C0100.T0109
 campaign:
-  C0100:
-    en: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
-    uk: 'Початок російсько-української війни: Збройне вторгнення та окупація Криму (2014)'
-    ru: 'Начало российско-украинской войны: Вооруженное вторжение и оккупация Крыма (2014)'
+  C0100: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
 created: 2026-04-27
 modified: 2026-08-17
 version: '1.0'
 technique:
-  T0109:
-    en: Sham Expression of Popular Will
-    uk: Імітація народного волевиявлення
-    ru: Имитация народного волеизъявления
-people: ukrainians
+  T0109: Sham Expression of Popular Will
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Imitace vůle lidu pod vojenskou okupací: nejprve kompars „sil sebeobrany“, potom fiktivní referendum.
+    Valné shromáždění OSN rozhodlo, že referendum 16. března 2014 „nebylo schváleno Ukrajinou“ a, „jelikož nemá žádnou platnost, nemůže být základem pro jakoukoli změnu statusu Autonomní republiky Krym nebo města Sevastopolu“(Citation: 202).
+    Obraz lidového vzepětí zajišťoval mitinkový a „dobrovolnický“ kompars, za nímž stáli ruští vojáci - to Putin přiznal 17. dubna 2014: „za zády sil sebeobrany Krymu se samozřejmě postavili naši vojáci“(Citation: 203).
   en: |-
     The manufacturing of an appearance of mass pro-Russian mobilization on the peninsula: behind the "self-defense forces," in whose name the operation was conducted, stood Russian troops, as Putin admitted on 17 April 2014: "behind the backs of Crimea's self-defense forces, our servicemen, of course, stood"(Citation: 202).
     Rally and "volunteer" crowds supplied the picture of a popular impulse whose legal significance the UN rejected(Citation: 203).
+  pl: |-
+    Pozorowanie woli narodu pod okupacją wojskową: najpierw statyści z „sił samoobrony”, potem fikcyjne referendum.
+    Zgromadzenie Ogólne ONZ orzekło, że referendum z 16 marca 2014 roku „nie zostało usankcjonowane przez Ukrainę” i, „nie mając mocy prawnej, nie może stanowić podstawy jakiejkolwiek zmiany statusu Autonomicznej Republiki Krymu ani miasta Sewastopola”(Citation: 202).
+    Obraz ludowego zrywu zapewniali wiecowi i „ochotniczy” statyści, za którymi stali rosyjscy żołnierze, - przyznał to Putin 17 kwietnia 2014 roku: „za plecami sił samoobrony Krymu oczywiście stanęli nasi żołnierze”(Citation: 203).
   uk: |-
     Створення видимості масової проросійської мобілізації на півострові: за «силами самооборони», від імені яких велася операція, стояли російські військові, що Путін визнав 17 квітня 2014 року: «за спиною сил самооборони Криму, звичайно, стали наші військовослужбовці»(Citation: 202).
     Мітингова та «добровольча» масовка забезпечувала картинку народного пориву, юридичне значення якої ООН відкинула(Citation: 203).

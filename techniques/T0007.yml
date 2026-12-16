@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-10-18
 version: '1.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Imposition of Its Own Picture of Reality
-  uk: Нав'язування власної картини реальності
-  ru: Навязывание своей картины реальности
+  TA0001: Legitimization of Domination
+name: Imposition of Its Own Picture of Reality
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou fakta o kolonizaci nahrazovat vlastním vyprávěním: popírat nebo překrucovat vlastní činy, vydávat zabrání za dobro pro ty, kterých se zmocnili.
+    Kolonizátor vnucuje svou verzi propagandou, aby ospravedlnil svou nadvládu v očích metropole, původního národa a celého světa.
   en: |-
     Aggressors may replace the facts of colonization with their own story: deny or distort their own actions, present the conquest as a benefit to the conquered.
     The colonizer imposes its version through propaganda to justify its domination in the eyes of the metropole, the Indigenous people and the whole world.
+  pl: |-
+    Agresorzy mogą zastępować fakty o kolonizacji własną opowieścią: zaprzeczać własnym działaniom albo je przeinaczać, przedstawiać zagarnięcie jako dobro dla ludzi z zagarniętych ziem.
+    Kolonizator narzuca swoją wersję propagandą, żeby usprawiedliwić swoje panowanie w oczach metropolii, rdzennego narodu i całego świata.
   uk: |-
     Агресори можуть підміняти факти про колонізацію власною розповіддю: заперечувати або спотворювати власні дії, видавати захоплення за благо для захоплених.
     Колонізатор нав'язує свою версію пропагандою, щоб виправдати своє панування в очах метрополії, корінного народу й усього світу.

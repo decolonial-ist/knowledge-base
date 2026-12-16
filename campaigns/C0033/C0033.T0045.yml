@@ -1,34 +1,28 @@
 type: procedure
 id: C0033.T0045
 campaign:
-  C0033:
-    en: Military Liquidation of the Zaporozhian Sich (1775)
-    uk: Військова ліквідація Запорозької Січі (1775)
-    ru: Военная ликвидация Запорожской Сечи (1775)
+  C0033: Military Liquidation of the Zaporozhian Sich (1775)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0045:
-    en: Destruction of Historical Memory
-    uk: Знищення історичної пам'яті
-    ru: Уничтожение исторической памяти
-people: ukrainians
+  T0045: Destruction of Historical Memory
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Vydání srpnového manifestu Kateřiny II., který oficiálně vymazává samu paměť o Siči: byla zničena „s vyhlazením do budoucna i samotného jména záporožských kozáků“, neboť impérium rozhodlo „zničit Záporožskou Sič i jméno kozáků od ní odvozené“(Citation: 147).
+    Hruševskyj: „Sič byla zničena a 3. srpna bylo carským ukazem oznámeno její zrušení, ‚se zničením samotného jména záporožských kozáků‘“(Citation: 250).
   en: |-
     The issuing of Catherine II's August manifesto, officially erasing the very memory of the Sich: it was destroyed "with the extirpation for the future of the very name of the Zaporozhian Cossacks," for the empire resolved "to destroy the Zaporozhian Sich and the name of the Cossacks derived from it"(Citation: 147).
     Hrushevsky: "The Sich was destroyed, and on 3 August a tsarist decree announced its abolition, 'with the annihilation of the very name of the Zaporozhian Cossacks'"(Citation: 250).
+  pl: |-
+    Wydanie sierpniowego manifestu Katarzyny II, który oficjalnie wymazuje samą pamięć o Siczy: została zburzona „z wytępieniem na przyszłość także samej nazwy Kozaków Zaporoskich”, bo imperium postanowiło „zburzyć Sicz Zaporoską i imię Kozaków, od niej wzięte”(Citation: 147).
+    Hruszewski: „Sicz zburzono i 3 sierpnia carskim ukazem ogłoszono jej zniesienie, «ze zniszczeniem samego imienia Kozaków zaporoskich»”(Citation: 250).
   uk: |-
     Видання серпневого маніфесту Катерини II, що офіційно стирає саму пам'ять про Січ: її зруйновано «з витребленням на майбутній час і самої назви Запорозьких козаків», бо імперія постановила «зруйнувати Січ Запорозьку та ім'я козаків від неї запозичене»(Citation: 147).
     Грушевський: «Сїч зруйновано, і дня 3 серпня царським указом оповіщено про її скасованнє, „з знищеннєм самого імени запорозьких козаків“»(Citation: 250).

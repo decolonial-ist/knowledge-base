@@ -3,21 +3,29 @@ id: C0041
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1817-01-01
 last_seen: 1828-12-31
 contributors: []
-name:
-  en: Introduction of Military Settlements and Liquidation of the Danubian Sich (1817–1828)
-  uk: Запровадження військових поселень і ліквідація Задунайської Січі (1817–1828)
-  ru: Введение военных поселений и ликвидация Задунайской Сечи (1817–1828)
+name: Introduction of Military Settlements and Liquidation of the Danubian Sich (1817–1828)
 description:
+  cs: |-
+    Kampaň, která měla svobodné obyvatelstvo změnit v bezprávné vojenské osadníky.
+    „Podnětem k němu se stal rozkaz o zrušení Bužského kozáckého vojska a o přeměně kozáků ve vojenské osadníky“(Citation: 185) – povstání bužských kozáků roku 1817 bylo krutě potlačeno.
+    Akty byly dva, každý z jiné strany povstání: jmenovitý ukaz ze 17. dubna 1817 předal okruh Bužského vojska „do přímé vojenské správy“ (PSZRI, sv. XXXIV, č. 26.802) - právě on se stal podnětem; ukaz z 8. října 1817 (č. 27.081), vydaný už po potlačení, likvidaci formálně stvrdil: „název Bužského kozáckého vojska se ruší“(Citation: 448).
+    Později košový Hladkyj s částí zadunajských kozáků „30. (18.) května 1828 překročili Kilijské rameno Dunaje, vstoupili do izmajilského přístavu a připojili se k ruské armádě“(Citation: 189) – to byl konec poslední svobodné kozácké obce: Zadunajská Sič „existovala od poslední čtvrtiny 18. stol. do roku 1828“(Citation: 189).
   en: |-
     A campaign to turn the free population into rightless military settlers.
     "The trigger was the order abolishing the Buh Cossack Host and turning the Cossacks into military settlers"(Citation: 185) – the Buh Cossacks' uprising of 1817 was brutally suppressed.
     There were two acts, on opposite sides of the uprising: the nominal decree of April 17, 1817 transferred the Buh Host's district "into direct military administration" (PSZRI, vol.
     XXXIV, no. 26,802) - this was the trigger; the decree of October 8, 1817 (no. 27,081), issued after the suppression, formalized the liquidation: "the name of the Buh Cossack Host is abolished"(Citation: 448).
     Later, kish otaman Hladky with part of the Danubian Cossacks "on May 30 (18), 1828 crossed the Kiliya mouth of the Danube, entered the port of Izmail, and joined the Russian army"(Citation: 189) – this was the end of the last free host: the Danubian Sich "existed from the last quarter of the 18th century until 1828"(Citation: 189).
+  pl: |-
+    Kampania zamiany wolnej ludności w pozbawionych praw kolonistów wojskowych.
+    „Bodźcem do niego stał się rozkaz o zniesieniu Bużańskiego Wojska Kozackiego i zamianie Kozaków w kolonistów wojskowych”(Citation: 185) - powstanie Kozaków bużańskich 1817 roku okrutnie stłumiono.
+    Akty były dwa, po obu stronach powstania: imienny ukaz z 17 kwietnia 1817 roku przekazał okręg Wojska Bużańskiego „pod bezpośredni zarząd wojskowy” (PSZRI, t.
+    XXXIV, nr 26.802) - to on stał się bodźcem; ukaz z 8 października 1817 roku (nr 27.081), już po stłumieniu, sformalizował likwidację: „nazwa Bużańskiego Wojska Kozackiego zostaje zniesiona”(Citation: 448).
+    Później koszowy Hładkyj z częścią Kozaków zadunajskich „30(18) maja 1828 przeszli przez kilijskie ramię Dunaju, weszli do portu w Izmaile i przyłączyli się do armii rosyjskiej”(Citation: 189) - był to koniec ostatniej wolnej wspólnoty kozackiej: Sicz Zadunajska „istniała od ostatniej ćwierci 18 w. do 1828”(Citation: 189).
   uk: |-
     Кампанія з перетворення вільного населення на безправних військових поселенців.
     «Поштовхом до нього став наказ про скасування Бузького козацького війська і перетворення козаків на військ. поселенців»(Citation: 185) – повстання бузьких козаків 1817 року було жорстоко придушене.

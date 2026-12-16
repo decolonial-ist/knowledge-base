@@ -1,35 +1,31 @@
 type: procedure
 id: C1161.T0164
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-08-10
 version: '1.0'
 technique:
-  T0164:
-    en: Pillage
-    uk: Мародерство
-    ru: Мародерство
-people: nokhchi
+  T0164: Pillage
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Po celou dobu Fezeho jarního tažení (únor-duben 1837) vojska brala Čečencům dobytek a majetek.
+    Podle Rozenových hlášení ministru války Černyšovovi: 5. února byl oddílu mully Udiho odebrán dobytek - „148 kusů dobytka různého druhu“; 11. února „bylo zabráno 213 kusů dobytka různého druhu, který patřil nepokorným Čečencům“; proti těm, kdo se ukryli v lesích, „bylo různými směry podniknuto pátrání... a mnohým z nich byl zabrán dobytek různého druhu a majetek“(Citation: 105).
+    Dubnový nájezd na gertlinskou vesnici podle hlášení z 30. května ukořistil „465 kusů drobného dobytka“(Citation: 105).
   en: |-
     Throughout Feze's spring tour (February-April 1837), the troops took the Chechens' livestock and property.
     According to Rozen's reports to Minister of War Chernyshev: on 5 February the livestock of mullah Udi's detachment was taken - "148 head of livestock of various kinds"; on 11 February "213 head of livestock of various kinds belonging to the unsubmissive Chechens were seized"; against those hiding in the forests "searches were made in various directions... and livestock of various kinds and property were seized from many of them"(Citation: 105).
     The April raid on the Gertli settlement, according to the report of 30 May, took "465 head of small livestock"(Citation: 105).
+  pl: |-
+    Przez cały wiosenny objazd Fezego (luty-kwiecień 1837) wojska zabierały bydło i mienie Czeczenów.
+    Według raportów Rozena dla ministra wojny Czernyszowa: 5 lutego odebrano bydło oddziału mułły Udi - „148 sztuk bydła różnego rodzaju”; 11 lutego „zagarnięto 213 sztuk bydła różnego rodzaju, należącego do niepokornych Czeczenów”; przeciw tym, którzy ukryli się w lasach, „przeprowadzono wypady w różnych kierunkach... i zagarnięto u wielu z nich różnego rodzaju bydło i mienie”(Citation: 105).
+    Kwietniowy rajd na wieś gertlińską, według raportu z 30 maja, zabrał „465 sztuk drobnego inwentarza”(Citation: 105).
   uk: |-
     Протягом усього весняного туру Фезе (лютий-квітень 1837) війська забирали худобу і майно чеченців.
     За рапортами Розена військовому міністру Чернишову: 5 лютого відбито худобу загону мулли Уді - «148 штук різного роду худоби»; 11 лютого «захоплено 213 штук різного роду худоби, що належала непокірним чеченцям»; проти тих, що переховувалися в лісах, «зроблені були за різними напрямками пошуки... і захоплено в багатьох із них різного роду худобу і майно»(Citation: 105).

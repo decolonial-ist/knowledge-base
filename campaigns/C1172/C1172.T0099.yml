@@ -1,35 +1,29 @@
 type: procedure
 id: C1172.T0099
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Svistunov, náčelník Těrské oblasti, 20. srpna 1877 nařídil náčelníkovi Argunského okruhu: „Nejen v případě, že některý aul přijme vzbouřence, ale i při sebemenším nepořádku v něm nebo neposlušnosti vůči úřadům budete posílat do Grozného amanáty takového aulu a já je budu střílet“ (amanát - člověk, kterého impérium bralo z obce jako rukojmí)(Citation: 253).
+    Plukovník Baťjanov podle historičky Z. Ch. Ibragimovy prohlašoval, že považuje „za užitečné opatření zastřelit z amanátů po pěti lidech z každého odpadlého aulu“(Citation: 251).
   en: |-
     Svistunov, head of the Terek oblast, ordered the head of the Argun okrug on 20 August 1877: "In the event not only of any aul receiving the mutineers, but of the slightest disorder in it or disobedience to the authorities, you will send the amanats of that aul to Grozny, and I will have them shot" (amanat - a person the empire took from a community as a hostage)(Citation: 253).
     Colonel Batyanov, according to historian Z. Kh.
     Ibragimova, declared that he considered it "a useful measure to shoot five of the amanats of every aul that had broken away"(Citation: 251).
+  pl: |-
+    Swistunow, naczelnik obwodu terskiego, nakazał naczelnikowi okręgu arguńskiego 20 sierpnia 1877 roku: „W razie nie tylko przyjęcia buntowników przez jakikolwiek auł, lecz także najmniejszego w nim nieporządku lub nieposłuszeństwa wobec władz, będzie pan przysyłał do Groznego amanatów takiego aułu, a ja będę ich rozstrzeliwał” (amanat - człowiek, którego imperium zabierało ze wspólnoty jako zakładnika)(Citation: 253).
+    Pułkownik Batjanow, według historyczki Z. Ch. Ibragimowej, oświadczał, że uważa za „pożyteczny środek rozstrzelać spośród amanatów po pięciu ludzi z każdego aułu, który wypowiedział posłuszeństwo”(Citation: 251).
   uk: |-
     Свистунов, начальник Терської області, приписав начальникові Аргунського округу 20 серпня 1877 року: «У разі не тільки прийняття заколотників яким-небудь аулом, а й найменшого в ньому безладу чи непослуху владі, ви надсилатимете до Грозного аманатів такого аулу, а я їх розстрілюватиму» (аманат - людина, яку імперія забирала з громади як заручника)(Citation: 253).
     Полковник Батьянов, за істориком З. Х. Ібрагімовою, заявляв, що вважає «корисним заходом розстріляти з числа аманатів по п'ять осіб кожного аулу, що відпав»(Citation: 251).

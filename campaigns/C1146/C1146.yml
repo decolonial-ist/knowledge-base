@@ -3,15 +3,19 @@ id: C1146
 created: 2026-06-27
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1821-03-01
 last_seen: 1822-02-04
 contributors: []
-name:
-  en: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
-  uk: 'Придушення повстання Нохчі: розорення сіл і примусове вирубування лісів Грековим (1821-1822)'
-  ru: 'Подавление восстания нохчи: разорение сёл и принудительная рубка лесов Грековым (1821-1822)'
+name: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
 description:
+  cs: |-
+    V letech 1821-1822 Nochčiové povstali proti tomu, že Ruské impérium zavádělo na řece Sunže pevnostní linii a vyhánělo obyvatele roviny do hor.
+    Historik D. A. Chožajev píše, že se na začátku roku 1822 Bejbulat Tajmijev s pomocí kádích Abdul-Kadyra z Germenčuku a mully Mustafy, který uprchl ze spáleného Sunženského aulu, „pokoušel vyvolat v Čečensku všeobecné povstání“(Citation: 95).
+    Velitel levého křídla Kavkazské linie Grekov tento odpor potlačoval trestným pustošením vesnic a tím, že nutil samotné obyvatele prosekávat průseky lesy Nochčiů.
+    Historik D. A. Chožajev cituje Grekovovo hlášení, v němž Grekov sám vyložil svůj cíl: zahnat Čečence do lesů, kde „chyběl už jen sníh a mráz, aby čečenský národ zakusil všechny pohromy, které jsou v podobných případech nevyhnutelné, a pocítil nutnost podrobit se“(Citation: 95).
+    Imperiální historik Potto potvrzuje průběh potlačování ze strany dobyvatele: 1. března 1821 vojska „obklíčila vesnici Ojsungur… a za trest obyvatelům, kteří před jejich příchodem uprchli, ji úplně zbořila“ a vykácela les „na jednu stranu až k Isti-Su, na druhou — až k Mičiku“(Citation: 75).
+    V únoru 1822, když se kádí Abdul-Kadyr postavil vojskům na Argunu se zbraní, „dělová koule utrhla Abdul-Kadyrovi nohu… třetího dne zemřel“, načež Grekov „spálil vesnice Šali a Malyje Atagi“(Citation: 75).
   en: |-
     In 1821-1822 the Nokhchi rose up against the Russian Empire’s imposition of a fortress line on the Sunzha River and the driving of the plain’s inhabitants into the mountains.
     The historian D. A. Khozhaev writes that in early 1822 Beibulat Taimiev, with the help of the qadi Abdul-Kadyr of Germenchuk and mullah Mustafa, who had fled the burned Sunzha aul, “attempted to raise a general uprising in Chechnya”(Citation: 95).
@@ -19,6 +23,13 @@ description:
     The historian D. A. Khozhaev cites Grekov’s report, in which he himself set out his aim: to drive the Chechens into the forests, where “only snow and cold weather were lacking for the Chechen people to experience all the calamities inevitable in such cases and to feel the necessity of submitting”(Citation: 95).
     The imperial historian Potto confirms the course of the suppression from the conqueror’s side: on March 1, 1821, the troops “surrounded the village of Oisungur… and, as punishment of the inhabitants, who had fled before their arrival, destroyed it completely,” felling the forest “in one direction as far as Isti-Su, in the other — as far as the Michik”(Citation: 75).
     In February 1822, when the qadi Abdul-Kadyr met the troops on the Argun with arms in hand, “a cannonball tore off Abdul-Kadyr’s leg… he died on the third day,” after which Grekov “burned the villages of Shali and Malye Atagi”(Citation: 75).
+  pl: |-
+    W latach 1821-1822 Nochczi powstali przeciwko temu, że Imperium Rosyjskie narzucało linię twierdz na rzece Sunży i wypędzało mieszkańców równiny w góry.
+    Historyk D. A. Chożajew pisze, że na początku 1822 roku Bejbułat Tajmijew z pomocą kadich Abduł-Kadyra z Germenczuka i mułły Mustafy, który uciekł ze spalonego aułu Sunżeńskiego, „próbował wzniecić powszechne powstanie w Czeczenii”(Citation: 95).
+    Dowódca lewego skrzydła Linii Kaukaskiej Griekow tłumił ten opór, karnie pustosząc wsie i zmuszając mieszkańców, by własnymi rękami wyrąbywali przesieki przez lasy Nochczi.
+    Historyk D. A. Chożajew przytacza raport Griekowa, w którym ten sam wyłożył swój cel: zapędzić Czeczenów do lasów, gdzie „brakowało tylko śniegu i zimna, żeby naród czeczeński doświadczył wszystkich nieszczęść nieuniknionych w takich wypadkach i poczuł, że musi się poddać”(Citation: 95).
+    Imperialny historyk Potto potwierdza przebieg tłumienia ze strony najeźdźcy: 1 marca 1821 roku wojska „otoczyły wieś Ojsungur… i za karę dla mieszkańców, którzy uciekli przed ich nadejściem, całkowicie ją zburzyły”, i wyrąbały las „w jedną stronę do Isti-Su, w drugą — do Micziku”(Citation: 75).
+    W lutym 1822 roku, gdy kadi Abduł-Kadyr z bronią w ręku wyszedł naprzeciw wojskom nad Argunem, „kula armatnia urwała Abduł-Kadyrowi nogę… trzeciego dnia zmarł”, po czym Griekow „spalił wsie Szali i Małyje Atagi”(Citation: 75).
   uk: |-
     У 1821-1822 роках Нохчі повстали проти насадження Російською імперією укріпленої лінії на річці Сунжі та зганяння мешканців рівнини в гори.
     Історик Д. А. Хожаєв пише, що на початку 1822 року Бейбулат Таймієв за допомогою кадіїв Абдул-Кадира з Герменчука та мулли Мустафи, який утік зі спаленого Сунженського аулу, «намагався підняти загальне повстання в Чечні»(Citation: 95).

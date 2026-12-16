@@ -1,31 +1,58 @@
 type: procedure
 id: C1193.T0037
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0037:
-    en: Puppet Government
-    uk: Маріонетковий уряд
-    ru: Марионеточное правительство
-people: nokhchi
+  T0037: Puppet Government
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko v Ičkerii dosazovalo sobě podřízené vlády.
+
+    23. listopadu 1994 Prozatímní rada, loutková opozice, oznámila vytvoření „Vlády národní obrody“ v čele s Chadžijevem(Citation: 27).
+    Ruská armáda předala Prozatímní radě obrněnou techniku a vrtulníky s posádkami k útoku na Groznyj, hlavní město Ičkerie, ale 26. listopadu Ozbrojené síly Ičkerie vojska útočníků rozdrtily (více: „Organizování převratu“)(Citation: 27).
+
+    17. prosince 1994, šest dní po otevřené invazi, ruský prezident Jelcin dekretem č. 2200 zřídil v Ičkerii okupační správu v čele s ruským ministrem pro národnostní záležitosti Jegorovem (více: „Zavedení nového systému správy“)(Citation: 27)(Citation: 985).
+    26. prosince loutková opozice vyhlásila Chadžijevovu „vládu“ podruhé.
+    „Vláda“ prohlásila, že je připravena jednat s Ruskem a nežádá stažení ruských vojsk(Citation: 27).
+
+    24. října 1995, dva týdny poté, co Moskva zastavila jednání s vedením Ičkerie, Rusko vyměnilo šéfa loutkové vlády Chadžijeva za Zavgajeva, posledního vedoucího představitele sovětské moci v Čečensko-Ingušsku.
+    14.-17. prosince Rusko uspořádalo pod okupací „hlasování“ a prohlásilo svého dosazence za „zvolenou“ hlavu republiky (více: „Předstírání projevu vůle lidu“)(Citation: 27).
+
+    Koncem ledna 1996 předseda ruské vlády Černomyrdin napsal poslancům ruského parlamentu, že výsledky „hlasování“ ukázaly, že Zavgajev má v republice podporu, a navrhl řešit válku jako spor Čečenců mezi sebou(Citation: 27).
+
+    27. května 1996 ruský prezident Jelcin přijímal v Kremlu delegaci Ičkerie v čele se Zelimchanem Jandarbijevem, úřadujícím prezidentem.
+    Rusko zařadilo Zavgajeva do své delegace.
+    Čečenští vyjednavači požadovali, aby dosazenec Moskvy odešel od stolu, ale ruská strana odmítla.
+    Rusko trvalo na tom, aby ujednání o zastavení palby podepsal šéf loutkové vlády, a delegace Ičkerie se znovu postavila proti.
+    Všichni členové ruské delegace včetně Zavgajeva dokument podepsali, stejně jako zástupci Ičkerie.
+    V reportáži zpravodajů NTV Čerkasova, Rebrova a Melichova pro pořad „Itogi“ se říká, že ruský dosazenec nechtěl se Zelimchanem Jandarbijevem podepisovat žádná ujednání: „Centrum [Moskva] však přikázalo a region [loutková vláda] odpověděl ‚rozkaz‘“(Citation: 1134).
+
+    14. července 1996 ruský prezident Jelcin dekretem „O opatřeních ke stabilizaci činnosti orgánů státní moci Čečenské republiky“ oznámil, že loutkový Výbor národní shody a „Vláda národní obrody“ už nejsou potřeba(Citation: 1160)(Citation: 27).
+    Místo nich Moskva uznala za vedení republiky „zvoleného“ Zavgajeva, jeho vládu, loutkový parlament a hlavy okresů(Citation: 27)(Citation: 1160).
+
+    Ochránci lidských práv z Memorialu píší, že ruská okupační správa ve skutečnosti kontrolovala loutkovou vládu(Citation: 27).
+    O dekretu č. 435, kterým ruský prezident Jelcin 31. března 1996 slíbil zastavit ofenzivu, zahájit jednání s Ičkerií a vyhlásit amnestii, píší: „všechna tato opatření byla považována za pomocná v procesu legitimizace [uznání za zákonný] loutkového režimu“(Citation: 27).
+    Tim Guldimann, vedoucí mise Organizace pro bezpečnost a spolupráci v Evropě v Grozném od ledna 1996, v roce 1998 napsal, že Moskva svými vojsky zatlačovala Ozbrojené síly Ičkerie na jih a využívala Zavgajevovu vládu, aby posílila vliv Ruska v Čečenské republice(Citation: 681).
+
+    31. července 1996 na setkání s Čečenci žijícími v Moskvě šéf loutkové vlády Zavgajev řekl, že Ozbrojené síly Ičkerie nekontrolují většinu okresů republiky(Citation: 1266).
+    6. srpna armáda Ičkerie zaútočila na okupanty v Grozném(Citation: 27).
+    7. srpna Zavgajev uprchl na základnu okupačních vojsk v Chankale na východním okraji města(Citation: 1127) a potom Čečenskou republiku opustil(Citation: 1165).
+    Koncem srpna milicionáři loutkové vlády přešli ze svých budov k ruským vojákům na letiště „Severnyj“ severně od hlavního města(Citation: 1127).
+    Obránci osvobodili Groznyj od okupantů a donutili Rusko zasednout k jednacímu stolu.
+    31. srpna 1996 Moskva podepsala s vedením Ičkerie mírové dohody v Chasavjurtu, městě v Dagestánu ovládaném Ruskem (více: „Fiktivní smlouvy“)(Citation: 661).
+    Až do listopadu 1996 kolonizátor nazýval Zavgajeva, který odjel, „hlavou republiky“(Citation: 27)(Citation: 687).
+    31. prosince 1996 odešla z Ičkerie poslední ruská vojska.
+    27. ledna 1997 Čečenci zvolili prezidentem Ičkerie Aslana Maschadova(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia installed governments under its control in Ichkeria.
@@ -65,6 +92,45 @@ description:
     Until November 1996 the colonizer called the departed Zavgayev the "head of the republic"(Citation: 27)(Citation: 687).
     On 31 December 1996, the last Russian troops left Ichkeria.
     On 27 January 1997 the Chechens elected Aslan Maskhadov president of Ichkeria(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja ustanawiała w Iczkerii podporządkowane sobie rządy.
+
+    23 listopada 1994 roku Rada Tymczasowa, marionetkowa opozycja, ogłosiła utworzenie „Rządu Odrodzenia Narodowego” z Chadżyjewem na czele(Citation: 27).
+    Armia rosyjska przekazała Radzie Tymczasowej pojazdy opancerzone i śmigłowce z załogami do szturmu na Grozny, stolicę Iczkerii, ale 26 listopada Siły Zbrojne Iczkerii rozbiły wojska napastników (więcej: „Organizowanie zamachu stanu”)(Citation: 27).
+
+    17 grudnia 1994 roku, sześć dni po otwartej inwazji, prezydent Rosji Jelcyn dekretem nr 2200 utworzył w Iczkerii zarząd okupacyjny z rosyjskim ministrem do spraw narodowości Jegorowem na czele (więcej: „Wprowadzanie nowego systemu rządów”)(Citation: 27)(Citation: 985).
+    26 grudnia marionetkowa opozycja ogłosiła „rząd” Chadżyjewa po raz drugi.
+    „Rząd” oświadczył, że jest gotowy do rokowań z Rosją i nie żąda wycofania wojsk rosyjskich(Citation: 27).
+
+    24 października 1995 roku, dwa tygodnie po tym, jak Moskwa wstrzymała rokowania z kierownictwem Iczkerii, Rosja wymieniła szefa marionetkowego rządu Chadżyjewa na Zawgajewa, ostatniego szefa władzy sowieckiej w Czeczeno-Inguszetii.
+    14-17 grudnia Rosja przeprowadziła pod okupacją „głosowanie” i ogłosiła swojego człowieka „wybranym” szefem republiki (więcej: „Pozorowanie woli narodu”)(Citation: 27).
+
+    Pod koniec stycznia 1996 roku szef rządu Rosji Czernomyrdin napisał do deputowanych rosyjskiego parlamentu, że wyniki „głosowania” pokazały poparcie dla Zawgajewa w republice, i zaproponował, by wojnę rozstrzygać jako spór Czeczenów między sobą(Citation: 27).
+
+    27 maja 1996 roku prezydent Rosji Jelcyn przyjmował na Kremlu delegację Iczkerii, na której czele stał Zelimchan Jandarbijew, pełniący obowiązki prezydenta.
+    Rosja włączyła Zawgajewa do swojej delegacji.
+    Czeczeńscy negocjatorzy zażądali, żeby człowiek Moskwy odszedł od stołu, ale strona rosyjska odmówiła.
+    Rosja nalegała, żeby szef marionetkowego rządu podpisał porozumienie o zawieszeniu broni, i delegacja Iczkerii znów się sprzeciwiła.
+    Wszyscy członkowie rosyjskiej delegacji, w tym Zawgajew, podpisali dokument, tak jak przedstawiciele Iczkerii.
+    W materiale korespondentów NTW Czerkasowa, Riebrowa i Mielichowa dla programu „Itogi” powiedziano, że człowiek Rosji nie chciał podpisywać żadnych porozumień z Zelimchanem Jandarbijewem: „Jednak centrum [Moskwa] rozkazało i region [marionetkowy rząd] odpowiedział «tak jest»”(Citation: 1134).
+
+    14 lipca 1996 roku prezydent Rosji Jelcyn dekretem „O środkach stabilizacji działalności organów władzy państwowej Republiki Czeczeńskiej” ogłosił, że marionetkowy Komitet Zgody Narodowej i „Rząd Odrodzenia Narodowego” nie są już potrzebne(Citation: 1160)(Citation: 27).
+    Zamiast nich Moskwa uznała za kierownictwo republiki „wybranego” Zawgajewa, jego rząd, marionetkowy parlament i szefów rejonów(Citation: 27)(Citation: 1160).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że rosyjski zarząd okupacyjny w rzeczywistości kontrolował marionetkowy rząd(Citation: 27).
+    Piszą oni o dekrecie nr 435, którym prezydent Rosji Jelcyn 31 marca 1996 roku obiecał wstrzymać ofensywę, rozpocząć rokowania z Iczkerią i ogłosić amnestię: „wszystkie te środki traktowano jako pomocnicze w procesie legitymizacji [uznania za legalny] marionetkowego reżimu”(Citation: 27).
+    Tim Guldimann, od stycznia 1996 roku szef misji Organizacji Bezpieczeństwa i Współpracy w Europie w Groznym, pisał w 1998 roku, że Moskwa wojskami spychała Siły Zbrojne Iczkerii na południe i wykorzystywała rząd Zawgajewa, żeby wzmocnić wpływy Rosji w Republice Czeczeńskiej(Citation: 681).
+
+    31 lipca 1996 roku na spotkaniu z Czeczenami mieszkającymi w Moskwie szef marionetkowego rządu Zawgajew powiedział, że Siły Zbrojne Iczkerii nie kontrolują większości rejonów republiki(Citation: 1266).
+    6 sierpnia armia Iczkerii zaatakowała okupantów w Groznym(Citation: 27).
+    7 sierpnia Zawgajew uciekł do bazy wojsk okupacyjnych w Chankale, na wschodnim skraju miasta(Citation: 1127), a potem opuścił Republikę Czeczeńską(Citation: 1165).
+    Pod koniec sierpnia milicjanci marionetkowego rządu przeszli ze swoich budynków do rosyjskich wojskowych na lotnisko „Siewiernyj” na północ od stolicy(Citation: 1127).
+    Obrońcy wyzwolili Grozny od okupantów i zmusili Rosję, by zasiadła do stołu rokowań.
+    31 sierpnia 1996 roku Moskwa podpisała z kierownictwem Iczkerii porozumienia pokojowe w Chasawjurcie, mieście w kontrolowanym przez Rosję Dagestanie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    Do listopada 1996 roku kolonizator nazywał Zawgajewa, który wyjechał, „szefem republiki”(Citation: 27)(Citation: 687).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły Iczkerię.
+    27 stycznia 1997 roku Czeczeni wybrali Asłana Maschadowa na prezydenta Iczkerii(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія ставила в Ічкерії підконтрольні уряди.

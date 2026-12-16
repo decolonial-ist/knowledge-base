@@ -1,31 +1,75 @@
 type: procedure
 id: C1193.T0105
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti ničili města a vesnice Ičkerie i s obydlími, nemocnicemi a školami(Citation: 27).
+
+    Ruští letci a dělostřelci ničili obytné čtvrti bombardováním a ostřelováním (více: „Nerozlišující útoky“)(Citation: 27).
+    V zabraných vesnicích a městech ruští vojáci a milicionáři plenili domy (více: „Plenění“) a potom je zapalovali benzinem, senem nebo plamenomety(Citation: 662)(Citation: 655)(Citation: 988).
+    Po válce z let 1994-1996 zůstalo bez domova 60 tisíc rodin z Grozného(Citation: 1166).
+
+    Okupanti ničili rozvodny, strhávali elektrická vedení a vyhazovali do povětří plynovody(Citation: 986)(Citation: 988).
+
+    V prosinci 1994 bombardovalo ruské letectvo Groznyj, hlavní město Ičkerie.
+    9. ledna 1995 Irina ze Třetího mikrorajonu na okraji Grozného vyprávěla organizaci Human Rights Watch v Ingušsku ovládaném Ruskem: „Naše čtvrť utrpěla jako první… buď 17., nebo 18. prosince vybombardovali tři devítipodlažní bytové domy ústavu ‚Promavtomatika‘. Všichni lidé zůstali bez domova“(Citation: 1128).
+    V noci na 20. prosince shodili ruští letci dvě bomby na blok přízemních domů na křižovatce Moskevské ulice a ulice Noje Buačidzeho a úplně nebo částečně zničili 18 domů(Citation: 27).
+    Ruské letectvo rozbombardovalo rozvodnu a Groznyj zůstal bez proudu(Citation: 986).
+    31. prosince 1994 zahájili okupanti útok na město.
+    Po 20. únoru 1995 ruské speciální jednotky v Grozném zapalovaly a vyhazovaly do povětří domy, ničily potrubí a elektrická vedení(Citation: 988).
+    Více než dva měsíce po začátku útoku, k 6. březnu 1995, se ruská vojska zmocnila Grozného.
+    1. května 1995 ruská novinářka Jevgenija Albacová, která byla v lednu ve městě, řekla na slyšení komise Kongresu USA: „Takové město už neexistuje. V Grozném není jediný dům, který by válka tak či onak nezničila“(Citation: 1038).
+
+    3. února 1995 příslušníci ruského OMONu (milicejní speciální jednotky) a vnitřních vojsk ruského ministerstva vnitra (předchůdců dnešní Rosgvardie) prohledávali domy ve stanici Petropavlovskaja severovýchodně od Grozného a spálili 14 domů.
+    Celkem okupanti ve stanici zničili 86 domů(Citation: 988).
+    V únoru 1995 rozbombardovali ruští letci v Argunu, městě východně od Grozného, dvě školy, sportovní školu, nemocnici a mateřskou školu(Citation: 654).
+    Koncem března 1995 se ruská vojska bez boje zmocnila Gudermesu, druhého největšího města Ičkerie, a 29. a 30. března v něm vojáci pálili domy plamenomety a v Parchomenkově ulici zůstaly celé dva domy(Citation: 27)(Citation: 655).
+    V dubnu 1995 ruská vojska měsíc ostřelovala Alleroj, vesnici na východě Ičkerie, kde žilo 4500-5000 lidí.
+    Okupanti úplně zničili raketami pětinu domů v Alleroji(Citation: 27).
+
+    7. dubna 1995 zaútočila vnitřní vojska ruského ministerstva vnitra a OMON na Samašky, vesnici na západě Ičkerie.
+    Čečenci v Samaškách vyprávěli pozorovatelům ruské lidskoprávní organizace Memorial, že vojáci a omonovci pálili domy 8. dubna, když vesnici prohledávali.
+    Ruští vojáci přenocovali ve škole v ulici Kooperativnaja a ráno ji zapálili a škola uvnitř vyhořela(Citation: 662).
+    10. dubna Čečenka příjmením Karnukajevová z ulice Rabočaja vyprávěla Pozorovatelské misi ruských lidskoprávních organizací: „Domy jsou spálené. Nemám teď kam jít. Zůstala jsem hladová a promrzlá na ulici se 4 dětmi“(Citation: 662).
+    Pracovník Memorialu Viktor Lozinskij od 18. dubna do 1. května 1995 prohlížel spálené domy v Samaškách.
+    V únoru 1996 řekl veřejnému tribunálu ruské nadace Glasnosť: „Vesnice se plánovitě vypalovala. Domy se zapalovaly takhle: pažbou se rozbilo sklo a na parapet se prostě položila čisticí vlna [hadry] napuštěná nějakou naftou a ta se zapálila“(Citation: 986).
+    Pozorovatelská mise zveřejnila správou Samašek sestavený seznam 198 usedlostí, kde okupanti úplně zničili aspoň jeden dům, a ve 155 z nich shořely skoro všechny domy(Citation: 662).
+    Ochránci lidských práv z Memorialu píšou, že ruští vojáci a pracovníci ministerstva vnitra spálili většinu domů ve vesnici úmyslně(Citation: 27).
+
+    Od 30. září 1995 do března 1996 ruská vnitřní vojska a milice držely v obklíčení Sernovodsk, vesnici na západě Ičkerie, strhávaly u vesnice elektrická vedení a několikrát vyhodily do povětří plynovod (více: „Dopravní blokáda“)(Citation: 988).
+    V prosinci 1995, poté co Ozbrojené síly Ičkerie osvobodily Gudermes, ruská vojska město ostřelovala a bombardovala.
+    Podle slov uprchlíků a odhadů novinářů okupanti zničili nebo poškodili asi 40 procent budov v Gudermesu(Citation: 656).
+
+    Od 3. do 9. března 1996 ruská vojska útočila na Sernovodsk, spálila nebo zničila 30 procent domů ve vesnici a ruští vojáci ručními plamenomety zapalovali byty uprchlíků na severním okraji vesnice(Citation: 988).
+    15. března 1996, 11 měsíců po prvním útoku, zaútočila ruská vojska na Samašky znovu a srovnala se zemí dům kultury a školu, kterou Čečenci znovu postavili.
+    Novináři, kteří přijeli po útoku, viděli v celé vesnici jen tři domy, které zůstaly stát(Citation: 988).
+    3. a 4. dubna 1996 bombardovali ruští letci Šalaži, vesnici na jihozápadě Ičkerie, a zničili desítky domů, celou horní část vesnice(Citation: 27)(Citation: 988).
+    6. dubna 1996 se ruská vojska zmocnila Žani-Vedena, horské vesnice o 38 usedlostech na jihovýchodě Ičkerie, ze které Čečenci odešli před ostřelováním, a měsíc k ní nikoho nepouštěla.
+    Když ruští vojáci odešli, zůstal ve vesnici jeden celý dům a na místě většiny domů našel pozorovatel Memorialu spáleniště bez stop po granátech a bombách(Citation: 27).
+    Od 9. do 11. července 1996 ruské dělostřelectvo ostřelovalo a letectvo bombardovalo Gechi, vesnici jihozápadně od Grozného.
+    Zpravodaj moskevského deníku Izvestija napsal, že okupanti zničili víc než třetinu vesnice(Citation: 27)(Citation: 1364).
+    V noci na 11. července ostřelovali ruští dělostřelci Machkety, horskou vesnici na jihovýchodě Ičkerie, ze salvových raketometů „Grad“ a „Uragan“, které nemohou vést mířenou palbu, a zničili 150 domů(Citation: 27)(Citation: 1364).
+    Od 6. do 22. srpna 1996 ruská vojska ostřelovala Groznyj těžkým dělostřelectvem a bombardovala ho a 21. srpna shodili ruští letci na bloky pětipodlažních domů v Sajchanovově a Uljanovově ulici zápalné bomby, po kterých domy uvnitř vyhořely(Citation: 27).
+    V bulletinu Mezinárodního výboru Červeného kříže z 2. září 1996 se píše, že po srpnových úderech zůstalo všech 80 tisíc lidí v Grozném bez elektřiny a lékařské péče: všechny nemocnice ve městě byly zničené nebo těžce poškozené(Citation: 1407).
+
+    26. července 1995 Výbor OSN pro lidská práva v připomínkách k Rusku vyjádřil politování nad tím, že ruské ozbrojené síly ničily školy, nemocnice a další civilní budovy(Citation: 736).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers destroyed the towns and villages of Ichkeria together with their housing, hospitals and schools(Citation: 27).
@@ -82,6 +126,62 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci burzyli miasta i wsie Iczkerii razem z domami mieszkalnymi, szpitalami i szkołami(Citation: 27).
+
+    Rosyjscy lotnicy i artylerzyści burzyli dzielnice mieszkalne bombardowaniami i ostrzałami (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+    W zagarniętych wsiach i miastach rosyjscy żołnierze i milicjanci grabili domy (więcej: „Grabież”), a potem podpalali je benzyną, sianem albo z miotaczy ognia(Citation: 662)(Citation: 655)(Citation: 988).
+    Po wojnie z lat 1994-1996 bez dachu nad głową zostało 60 tysięcy rodzin z Groznego(Citation: 1166).
+
+    Okupanci burzyli podstacje elektryczne, zrywali linie energetyczne, wysadzali gazociągi(Citation: 986)(Citation: 988).
+
+    W grudniu 1994 roku rosyjskie lotnictwo bombardowało Grozny, stolicę Iczkerii.
+    9 stycznia 1995 roku Irina z Trzeciego Mikrorejonu na obrzeżach Groznego opowiedziała Human Rights Watch w kontrolowanej przez Rosję Inguszetii: „Nasz rejon ucierpiał jako pierwszy… albo 17, albo 18 grudnia zbombardowano trzy dziewięciopiętrowe bloki mieszkalne instytutu «Promawtomatika». Wszyscy ludzie zostali bezdomni”(Citation: 1128).
+    W nocy z 19 na 20 grudnia rosyjscy lotnicy zrzucili dwie bomby na kwartał parterowych domów na skrzyżowaniu ulicy Moskowskiej i ulicy Noja Buaczidze i całkowicie albo częściowo zburzyli 18 domów(Citation: 27).
+    Rosyjskie lotnictwo zbombardowało podstację elektryczną i Grozny został bez prądu(Citation: 986).
+    31 grudnia 1994 roku okupanci zaczęli szturm na miasto.
+    Po 20 lutego 1995 roku rosyjskie oddziały specjalne podpalały i wysadzały w Groznym domy, niszczyły rury i linie energetyczne(Citation: 988).
+    Po ponad dwóch miesiącach od początku szturmu, do 6 marca 1995 roku, wojska rosyjskie zagarnęły Grozny.
+    1 maja 1995 roku rosyjska dziennikarka Jewgienija Albac, która w styczniu była w mieście, powiedziała na przesłuchaniu przed komisją Kongresu USA: „Takiego miasta już nie ma. W Groznym nie ma ani jednego domu, którego wojna w ten czy inny sposób by nie zniszczyła”(Citation: 1038).
+
+    3 lutego 1995 roku funkcjonariusze rosyjskiego OMON-u (milicyjnych oddziałów specjalnych) i żołnierze wojsk wewnętrznych MSW Rosji (poprzedników dzisiejszej Rosgwardii) przeszukiwali domy w Pietropawłowskiej, stanicy na północny wschód od Groznego, i spalili 14 domów.
+    W sumie okupanci zburzyli w stanicy 86 domów(Citation: 988).
+    W lutym 1995 roku rosyjscy lotnicy zbombardowali w Argunie, mieście na wschód od Groznego, dwie szkoły, szkołę sportową, szpital i przedszkole(Citation: 654).
+    Pod koniec marca 1995 roku wojska rosyjskie bez walki zagarnęły Gudermes, drugie co do wielkości miasto Iczkerii, a 29 i 30 marca żołnierze palili w nim domy z miotaczy ognia i przy ulicy Parchomenki całe zostały dwa domy(Citation: 27)(Citation: 655).
+    W kwietniu 1995 roku wojska rosyjskie przez miesiąc ostrzeliwały Alleroj, wieś na wschodzie Iczkerii, w której mieszkało 4500-5000 osób.
+    Okupanci całkowicie zburzyli rakietami piątą część domów w Alleroju(Citation: 27).
+
+    7 kwietnia 1995 roku wojska wewnętrzne MSW Rosji i OMON szturmowały Samaszki, wieś na zachodzie Iczkerii.
+    Czeczeni w Samaszkach opowiedzieli obserwatorom rosyjskiej organizacji obrony praw człowieka „Memoriał”, że żołnierze i omonowcy palili domy 8 kwietnia, kiedy przeszukiwali wieś.
+    Rosyjscy wojskowi nocowali w szkole przy ulicy Koopieratiwnej, a rano ją podpalili i szkoła wypaliła się od środka(Citation: 662).
+    10 kwietnia Czeczenka o nazwisku Karnukajewa z ulicy Raboczej opowiedziała Misji Obserwacyjnej rosyjskich organizacji obrony praw człowieka: „Domy są spalone. Nie mam teraz dokąd pójść. Głodna, zmarznięta zostałam na ulicy z 4 dzieci”(Citation: 662).
+    Pracownik „Memoriału” Wiktor Łozinski od 18 kwietnia do 1 maja 1995 roku oglądał spalone domy w Samaszkach.
+    W lutym 1996 roku powiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „Wieś planowo wypalano. Domy podpalano tak: kolbą rozbijano szybę i na parapecie po prostu kładziono czyściwo [szmaty] nasączone jakąś ropą, i je podpalano”(Citation: 986).
+    Misja Obserwacyjna opublikowała sporządzoną przez administrację Samaszek listę 198 zagród, w których okupanci całkowicie zburzyli co najmniej jeden dom, a w 155 z nich spłonęły prawie wszystkie domy(Citation: 662).
+    Obrońcy praw człowieka z „Memoriału” piszą, że rosyjscy wojskowi i funkcjonariusze MSW spalili większość domów we wsi celowo(Citation: 27).
+
+    Od 30 września 1995 roku do marca 1996 roku rosyjskie wojska wewnętrzne i milicja trzymały w okrążeniu Siernowodsk, wieś na zachodzie Iczkerii, zrywały przy wsi linie energetyczne i kilka razy wysadzały gazociąg (więcej: „Blokada transportowa”)(Citation: 988).
+    W grudniu 1995 roku, po tym jak Siły Zbrojne Iczkerii wyzwoliły Gudermes, wojska rosyjskie ostrzeliwały i bombardowały miasto.
+    Według słów uchodźców i ocen dziennikarzy okupanci zburzyli albo uszkodzili około 40 procent budynków Gudermesu(Citation: 656).
+
+    Od 3 do 9 marca 1996 roku wojska rosyjskie szturmowały Siernowodsk, spaliły albo zburzyły 30 procent domów we wsi, a rosyjscy żołnierze z ręcznych miotaczy ognia podpalali mieszkania uchodźców na północnym skraju wsi(Citation: 988).
+    15 marca 1996 roku, 11 miesięcy po pierwszym szturmie, wojska rosyjskie znów szturmowały Samaszki i zrównały z ziemią dom kultury i szkołę, którą Czeczeni odbudowali.
+    Dziennikarze, którzy przyjechali po szturmie, zobaczyli w całej wsi tylko trzy ocalałe domy(Citation: 988).
+    3 i 4 kwietnia 1996 roku rosyjscy lotnicy bombardowali Szałaży, wieś na południowym zachodzie Iczkerii, i zburzyli dziesiątki domów, całą górną część wsi(Citation: 27)(Citation: 988).
+    6 kwietnia 1996 roku wojska rosyjskie zagarnęły Żani-Wedeno, górską wieś z 38 zagród na południowym wschodzie Iczkerii, z której Czeczeni uszli przed ostrzałem, i przez miesiąc nikogo do niej nie dopuszczały.
+    Kiedy rosyjscy wojskowi odeszli, we wsi został jeden cały dom, a na miejscu większości domów obserwator „Memoriału” znalazł pogorzeliska bez śladów pocisków i bomb(Citation: 27).
+    Od 9 do 11 lipca 1996 roku rosyjska artyleria ostrzeliwała, a lotnictwo bombardowało Gechi, wieś na południowy zachód od Groznego.
+    Korespondent moskiewskiej gazety „Izwiestija” pisał, że okupanci zniszczyli ponad jedną trzecią wsi(Citation: 27)(Citation: 1364).
+    W nocy z 10 na 11 lipca rosyjscy artylerzyści ostrzeliwali Machkety, górską wieś na południowym wschodzie Iczkerii, z wieloprowadnicowych wyrzutni rakietowych „Grad” i „Uragan”, które nie mogą razić celnie, i zniszczyli 150 domów(Citation: 27)(Citation: 1364).
+    Od 6 do 22 sierpnia 1996 roku wojska rosyjskie ostrzeliwały Grozny z ciężkiej artylerii i bombardowały go, a 21 sierpnia rosyjscy lotnicy zrzucili na kwartały pięciopiętrowych bloków przy ulicach Sajchanowa i Uljanowa bomby zapalające, od których domy wypaliły się od środka(Citation: 27).
+    W biuletynie Międzynarodowego Komitetu Czerwonego Krzyża z 2 września 1996 roku napisano, że po sierpniowych uderzeniach wszystkie 80 tysięcy osób w Groznym zostało bez prądu i pomocy medycznej: wszystkie szpitale w mieście były zburzone albo poważnie uszkodzone(Citation: 1407).
+
+    26 lipca 1995 roku Komitet Praw Człowieka ONZ w uwagach o Rosji wyraził ubolewanie, że rosyjskie siły zbrojne burzyły szkoły, szpitale i inne budynki cywilne(Citation: 736).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти руйнували міста і села Ічкерії разом із житлом, лікарнями та школами(Citation: 27).

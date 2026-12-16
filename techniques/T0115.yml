@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Cultural Assimilation
-  uk: Культурна асиміляція
-  ru: Культурная ассимиляция
+  TA0005: Persistence
+name: Cultural Assimilation
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou uplatňovat komplexní opatření, která vytlačují jedinečné kulturní kódy původního národa a nahrazují je standardy a tradicemi metropole.
+    Umělé rozpuštění místní kultury v dominantní kultuře agresora umožňuje přetrhnout historickou kontinuitu, zbavit kolonizovanou společnost její národní identity a zajistit její nezvratné mentální splynutí s kolonizátorským státem.
   en: |-
     Aggressors may apply comprehensive measures to displace and replace the unique cultural codes of the Indigenous people with the standards and traditions of the metropole.
     The artificial dissolution of the local culture within the aggressor's dominant culture makes it possible to sever historical continuity, deprive the colonized society of its national identity, and ensure its irreversible mental merger with the colonizing state.
+  pl: |-
+    Agresorzy mogą stosować kompleksowe środki, by wypierać unikalne kody kulturowe rdzennego narodu i zastępować je standardami i tradycjami metropolii.
+    Sztuczne roztopienie lokalnej kultury w dominującej kulturze agresora pozwala zerwać ciągłość historyczną, pozbawić kolonizowane społeczeństwo jego tożsamości narodowej i zapewnić jego nieodwracalne mentalne zlanie się z państwem-kolonizatorem.
   uk: |-
     Агресори можуть застосовувати комплексні заходи з витіснення та заміщення унікальних культурних кодів корінного народу стандартами і традиціями метрополії.
     Штучне розчинення локальної культури в домінантній культурі агресора дає змогу розірвати історичну спадкоємність, позбавити колонізоване суспільство його національної ідентичності та забезпечити його незворотне ментальне злиття з державою-колонізатором.

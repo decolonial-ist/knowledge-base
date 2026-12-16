@@ -1,34 +1,28 @@
 type: procedure
 id: C1147.T0021
 campaign:
-  C1147:
-    en: Mass Killing of Elders Summoned to a Demonstrative Execution at Gerzel-Aul (1825)
-    uk: Масове вбивство старшин, скликаних на показову екзекуцію в Герзель-аулі (1825)
-    ru: Массовое убийство старшин, созванных на показательную экзекуцию в Герзель-ауле (1825)
+  C1147: Mass Killing of Elders Summoned to a Demonstrative Execution at Gerzel-Aul (1825)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium odstraňovalo vůdčí vrstvu odporu, kterou vylákalo pod záminkou vyšetřování.
+    Historik D. A. Chožajev píše, že pod rouškou „exemplární exekuce“ bylo do opevnění Gerzel-aul předvoláno „318 lidí z řad vážených osob aksajských (kumyckých a čečenských) osad“ - staršinové a ctění lidé společenství, které generál Lisanevič, „když jednoho po druhém vyvolával shromážděné“, po zabití generálů přikázal vyvraždit: „po Lisanevičově povelu ‚Bodat!‘ začali vojáci hromadně vyvražďovat všechny neozbrojené horaly, kteří byli v opevnění“(Citation: 95).
   en: |-
     The Russian Empire eliminated the leadership stratum of the resistance by luring it in under the pretext of an inquiry.
     Historian D. A. Khozhaev writes that under the guise of a «demonstrative execution», «318 respected men from the Aksai (Kumyk and Chechen) villages» — elders and revered men of the communities — were summoned to the Gerzel-aul fortification; General Lisanevich, «calling out those assembled one by one», after the killing of the generals ordered their extermination: «after Lisanevich's command „Stab them!" the mass extermination by the soldiers of all the unarmed highlanders present in the fortification began»(Citation: 95).
+  pl: |-
+    Imperium Rosyjskie usuwało kierowniczą warstwę oporu, zwabiwszy ją pod pretekstem dochodzenia.
+    Historyk D. A. Chożajew pisze, że pod pozorem „pokazowej egzekucji” do umocnienia w Gerzel-aule wezwano „318 osób spośród szanowanych ludzi aksajewskich (kumyckich i czeczeńskich) wsi” - starszyznę i poważanych ludzi społeczności, których generał Lisaniewicz, „wywołując po kolei zebranych”, po zabiciu generałów kazał wybić: „po komendzie Lisaniewicza «Kłuj!» zaczęło się masowe wybijanie przez żołnierzy wszystkich bezbronnych górali, którzy byli w umocnieniu”(Citation: 95).
   uk: |-
     Російська імперія усувала керівний прошарок опору, заманивши його під приводом розгляду.
     Історик Д. А. Хожаєв пише, що під виглядом «показової екзекуції» до Герзель-аульського укріплення були викликані «318 осіб із шанованих людей аксаївських (кумицьких і чеченських) селищ» — старшини та шановані люди громад, яких генерал Лисаневич, «викликаючи по черзі зібраних», після вбивства генералів скомандував винищити: «після команди Лисаневича „Коли!" почалося масове винищення солдатами всіх беззбройних горців, які були в укріпленні»(Citation: 95).

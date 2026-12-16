@@ -1,31 +1,23 @@
 type: procedure
 id: C1169.T0127
 campaign:
-  C1169:
-    en: Suppression of the 1860-1861 uprisings, the execution of Baysangur, and the shooting of the zikrists near Shali (1860-1864)
-    uk: Придушення повстань 1860-1861 років, страта Байсангура і розстріл зікристів біля Шалі (1860-1864)
-    ru: Подавление восстаний 1860-1861 годов, казнь Байсангура и расстрел зикристов у Шали (1860-1864)
+  C1169: Suppression of the 1860-1861 uprisings, the execution of Baysangur, and the shooting of the zikrists near Shali (1860-1864)
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0127:
-    en: Deportation
-    uk: Депортація
-    ru: Депортация
-people: nokhchi
+  T0127: Deportation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov počítají: „více než 1200 obyvatel Benoje, Engenoje, Dattychu, Gendargenu a dalších vesnic Ičkerie bylo násilně přesídleno“(Citation: 125); historik D. A. Chožajev upřesňuje, jak byli rozptýleni: obyvatelé Benoje „byli 29. ledna 1861 v počtu 1218 lidí vyhoštěni a rozesídleni po 5—10 dvorech do rovinných vesnic Čečenska, které jim byly určeny“(Citation: 95).
+    Vysídlovali i v zimě: historička Z. Ch. Ibragimovová píše - „Obzvlášť těžké bylo pro Čečence přesídlení podniknuté v prosinci 1860, za silných mrazů. 120 rodin horalů, které se v zimě neměly možnost ukrýt v lese, bylo během 2 dnů přesídleno na rovinu, jejich obydlí byla zpustošena vojsky. Během zimy 1861 bylo na Čečenskou rovinu vysídleno 1500 horských Čečenců“(Citation: 251).
+    Akkinské horské společenství bylo v červenci 1860 vysídleno celé: podle imperiálního hlášení „Vzbouření Akinci byli rozesídleni mezi Galaševce a další sousední kmeny; jejich obydlí byla zničena“(Citation: 109).
   en: |-
     The historians Ya.
     Z. Akhmadov and E. Kh.
@@ -33,6 +25,10 @@ description:
     Deportations went on in winter as well: the historian Z. Kh.
     Ibragimova writes - "Especially hard for the Chechens was the resettlement undertaken in December 1860, during severe frosts. 120 highlander families, having no way to shelter in the forest in winter, were resettled onto the plain within 2 days, their dwellings devastated by the troops. Over the winter of 1861, 1500 mountain Chechens were deported to the Chechen plain"(Citation: 251).
     The Akki mountain society was deported in its entirety in July 1860: according to an imperial report, "The mutinous Akkins were dispersed among the Galash people and other neighboring tribes; their dwellings were destroyed"(Citation: 109).
+  pl: |-
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow liczą: „ponad 1200 mieszkańców Benoju, Engenoju, Dattychu, Gendargenu i innych wsi Iczkerii przesiedlono przemocą”(Citation: 125); historyk D. A. Chożajew uściśla mechanizm rozproszenia: mieszkańców Benoju „29 stycznia 1861 roku w liczbie 1218 osób wysłano i rozsiedlono po 5—10 zagród we wskazanych im równinnych wsiach Czeczenii”(Citation: 95).
+    Wysiedlano także zimą: historyczka Z. Ch. Ibragimowa pisze - „Szczególnie ciężkie dla Czeczenów było przesiedlenie podjęte w grudniu 1860 roku, podczas silnych mrozów. 120 rodzin górali, które zimą nie mogły schronić się w lesie, przesiedlono w ciągu 2 dni na równinę, a ich domy wojska spustoszyły. W ciągu zimy 1861 roku na Równinę Czeczeńską wysiedlono 1500 górskich Czeczenów”(Citation: 251).
+    Akkińską wspólnotę górską w lipcu 1860 roku wysiedlono w całości: według imperialnego raportu „Zbuntowanych Akińców rozsiedlono między Gałaszewcami i innymi sąsiednimi plemionami; ich domy zniszczono”(Citation: 109).
   uk: |-
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов вважають: «понад 1200 жителів Беноя, Енгеноя, Даттиха, Гендаргена та інших селищ Ічкерії насильницьки переселені»(Citation: 125); історик Д. А. Хожаєв уточнює механізм розсіяння: жителі Беноя «29 січня 1861 року в числі 1218 осіб були вислані й розселені по 5—10 дворів у вказані їм рівнинні селища Чечні»(Citation: 95).
     Виселяли й узимку: історик З. Х. Ібрагімова пише - «Особливо тяжким для чеченців було переселення, здійснене в грудні 1860 року, під час сильних морозів. 120 родин горців, які не мали змоги сховатися в лісі взимку, були переселені протягом 2-х днів на рівнину, їхні житла розорені військами. Протягом зими 1861 року на Чеченську рівнину було виселено 1500 гірських чеченців»(Citation: 251).

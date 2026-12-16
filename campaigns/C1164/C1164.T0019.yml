@@ -1,35 +1,31 @@
 type: procedure
 id: C1164.T0019
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na povstání Čečenska impérium odpovědělo vysláním vojsk.
+    Generál Pullo, který velel levému křídlu Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), v hlášení z 9. března 1840 oznamoval, že vytáhl proti povstalcům: „včerejšího dne jsem vytáhl do Chankaly s 5 rotami“ (Chankala - lokalita u pevnosti Groznaja)(Citation: 126).
+    Druhým vysláním vojsk byl oddíl na řece Sunže: imperiální pokyn z 25. března 1840 mu uložil úkol „udržení Karabulaků v podrobení“ (Karabulakové - vajnašské společenství mezi Čečenskem a Ingušskem; „podrobení“ - imperiální formule podřízení)(Citation: 126).
   en: |-
     The empire answered the Chechen uprising by sending in troops.
     General Pullo, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), reported on 9 March 1840 about marching out against the insurgents: "I set out yesterday for Khankala with 5 companies" (Khankala - a tract by the Groznaya fortress)(Citation: 126).
     The second deployment was a detachment on the Sunzha river: an imperial instruction of 25 March 1840 set it the task of "keeping the Karabulaks in submission" (the Karabulaks - a Vainakh community between Chechnya and Ingushetia; "submission" - the empire's formula of subordination)(Citation: 126).
+  pl: |-
+    Na powstanie Czeczenii imperium odpowiedziało wprowadzeniem wojsk.
+    Generał Pułło, który dowodził lewym skrzydłem Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), w raporcie z 9 marca 1840 roku donosił o wymarszu przeciw powstańcom: „wyruszyłem wczoraj do Chankały z 5 kompaniami” (Chankała - uroczysko przy twierdzy Groznaja)(Citation: 126).
+    Drugim wprowadzeniem wojsk był oddział nad rzeką Sunżą: imperialne polecenie z 25 marca 1840 roku wyznaczyło mu zadanie „utrzymania Karabułaków w uległości” (Karabułacy - wajnachska społeczność między Czeczenią a Inguszetią; „uległość” - imperialna formuła podporządkowania)(Citation: 126).
   uk: |-
     На повстання Чечні імперія відповіла введенням військ.
     Генерал Пулло, який командував лівим флангом Кавказької лінії (ланцюга імперських укріплень на землі нохчі), рапортом від 9 березня 1840 року доносив про виступ проти повсталих: «я виступив учорашнього числа в Ханкалу з 5-ма ротами» (Ханкала - урочище біля фортеці Грозної)(Citation: 126).

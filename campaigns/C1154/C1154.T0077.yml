@@ -1,36 +1,32 @@
 type: procedure
 id: C1154.T0077
 campaign:
-  C1154:
-    en: 'Velyaminov''s winter raids on Chechen hamlets and villages along the Sunzha: capture of women and devastation of homesteads (1831-1832)'
-    uk: 'Зимові набіги Вельямінова на чеченські хутори й села вздовж Сунжі: полонення жінок і розорення дворів (1831-1832)'
-    ru: 'Зимние набеги Вельяминова на чеченские хутора и сёла по Сунже: пленение женщин и разорение дворов (1831-1832)'
+  C1154: 'Velyaminov''s winter raids on Chechen hamlets and villages along the Sunzha: capture of women and devastation of homesteads (1831-1832)'
 created: 2026-07-03
 modified: 2026-07-03
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V zimě let 1831-1832 generál Veljaminov z tábora u pevnosti Groznaja posílal vojska na čečenské vesnice z pomsty za podporu povstání: 23. prosince 1831 podplukovník Zass, velitel Mozdockého kozáckého pluku, zpustošil chutory na pravé straně Sunži naproti vesnici Čertugaj a v únoru 1832 Veljaminov „podnikl výpravu k potrestání čečenských vesnic ležících od pevnosti Groznaja proti proudu Sunži“ - to přiznává imperiální přehled válečných operací(Citation: 105).
+    Imperiální historik Volkonskij napsal o cíli nájezdů: „znepokojovat nepřítele a odvádět jeho pozornost od našich hranic“(Citation: 116).
+    Historik J. Z. Achmadov zaznamenal: „Další velká výprava byla namířena proti čečenským aulům ležícím na březích Sunži“(Citation: 125).
   en: |-
     In the winter of 1831–1832, General Velyaminov, from his camp near the Groznaya fortress, dispatched troops against Chechen settlements in revenge for their support of the uprising: on December 23, 1831, Lieutenant Colonel Zass, commander of the Mozdok Cossack Regiment, devastated the hamlets on the right side of the Sunzha opposite the village of Chertugai, and in February 1832 Velyaminov “undertook an expedition to punish the Chechen villages lying up the Sunzha from the Groznaya fortress” — this is acknowledged by the imperial survey of military operations(Citation: 105).
     The imperial historian Volkonsky wrote of the purpose of the raids: “to harass the enemy and divert his attention from our borders”(Citation: 116).
     The historian Ya.
     Z. Akhmadov recorded: “Another large expedition was directed against the Chechen auls situated along the banks of the Sunzha”(Citation: 125).
+  pl: |-
+    Zimą lat 1831-1832 generał Wieljaminow z obozu pod twierdzą Groznaja wysyłał wojska na czeczeńskie wsie w odwecie za wspieranie powstania: 23 grudnia 1831 roku podpułkownik Zass, dowódca Mozdockiego Pułku Kozackiego, spustoszył chutory po prawej stronie Sunży naprzeciw wsi Czertugaj, a w lutym 1832 roku Wieljaminow „podjął ekspedycję, by ukarać czeczeńskie wsie leżące od twierdzy Groznaja w górę Sunży” - przyznaje to imperialny przegląd działań wojennych(Citation: 105).
+    Imperialny historyk Wołkonski pisał o celu najazdów: „niepokoić nieprzyjaciela i odwracać jego uwagę od naszych granic”(Citation: 116).
+    Historyk J. Z. Achmadow odnotował: „Inna duża ekspedycja była skierowana przeciw czeczeńskim aułom położonym na brzegach Sunży”(Citation: 125).
   uk: |-
     Взимку 1831–1832 років генерал Вельямінов із табору біля фортеці Грозної спрямовував війська на чеченські селища в помсту за підтримку повстання: 23 грудня 1831 підполковник Засс, командир Моздокського козачого полку, розорив хутори по правий бік Сунжі навпроти села Чертугай, а в лютому 1832 Вельямінов «здійснив експедицію для покарання чеченських сіл, що лежать від фортеці Грозної вгору по Сунжі» — це визнає імперський огляд воєнних дій(Citation: 105).
     Імперський історик Волконський писав про мету набігів: «непокоїти ворога та відвертати його увагу від наших меж»(Citation: 116).

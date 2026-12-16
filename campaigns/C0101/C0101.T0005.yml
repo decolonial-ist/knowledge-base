@@ -1,34 +1,28 @@
 type: procedure
 id: C0101.T0005
 campaign:
-  C0101:
-    en: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
-    uk: 'Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)'
-    ru: 'Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)'
+  C0101: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0005:
-    en: Aggressor Claiming Victim Status
-    uk: Привласнення статусу жертви агресором
-    ru: Присвоение статуса жертвы агрессором
-people: ukrainians
+  T0005: Aggressor Claiming Victim Status
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0021:
-    en: Propaganda
-    uk: Пропаганда
-    ru: Пропаганда
+  S0021: Propaganda
 contributors: []
 description:
+  cs: |-
+    Zneužití tragédie v Oděse k vytvoření státního propagandistického mýtu a k převrácení rolí: skutečný obraz podle údajů OSN - střety „mezi stoupenci jednoty a stoupenci federalizace Ukrajiny, v jejichž důsledku zahynulo 48 lidí“, přičemž vyšetřování není dokončeno a „k odpovědnosti dosud nebyl nikdo pohnán“(Citation: 236).
+    Tato tragédie se využívala jako morální ospravedlnění další agrese - stejným postupem jako fejk o „ukřižovaném chlapci“, u něhož „neexistují žádné důkazy, které by tvrzení Pyšňakové potvrzovaly“(Citation: 217).
   en: |-
     The exploitation of the Odesa tragedy to build a state propaganda myth and invert the roles: the actual picture, per the UN, is clashes "between supporters of unity and supporters of the federalization of Ukraine, as a result of which 48 people died," while the investigation remains incomplete and "no one has yet been held to account"(Citation: 236).
     The tragedy was used as moral justification for further aggression - by the same device as the "crucified boy" fake, for which "there is no evidence to support Pyshniak's claim"(Citation: 217).
+  pl: |-
+    Wykorzystywanie tragedii w Odessie do stworzenia państwowego mitu propagandowego i odwrócenia ról: rzeczywisty obraz według danych ONZ - starcia „między zwolennikami jedności a zwolennikami federalizacji Ukrainy, w wyniku których zginęło 48 osób”, przy czym śledztwo nie jest zakończone i „do tej pory nikogo nie pociągnięto do odpowiedzialności”(Citation: 236).
+    Tę tragedię wykorzystywano jako moralne usprawiedliwienie dalszej agresji - tym samym chwytem, co fejk o „ukrzyżowanym chłopcu”, w sprawie którego „nie ma żadnych dowodów potwierdzających twierdzenie Pyszniak”(Citation: 217).
   uk: |-
     Експлуатація одеської трагедії для створення державного пропагандистського міфу та інверсії ролей: реальна картина за даними ООН - сутички «між прибічниками єдності та прибічниками федералізації України, внаслідок яких загинули 48 осіб», при цьому розслідування не завершене і «до відповідальності досі ніхто не притягнутий»(Citation: 236).
     Ця трагедія використовувалася як моральне виправдання подальшої агресії - тим самим прийомом, що й фейк про «розп'ятого хлопчика», щодо якого «немає жодних доказів, які підтверджували б твердження Пишняк»(Citation: 217).

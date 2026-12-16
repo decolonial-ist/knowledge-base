@@ -3,15 +3,18 @@ id: C1122
 created: 2026-06-15
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1661-01-01
 last_seen: 1676-01-01
 contributors: []
-name:
-  en: Establishment of Alien Governance and the Mobilization of the Nokhchi for the Crimean Campaigns (1661–1676)
-  uk: Встановлення чужорідного управління та мобілізація Нохчі в Кримські походи (1661–1676)
-  ru: Установление чужеродного управления и мобилизация нохчи в Крымские походы (1661–1676)
+name: Establishment of Alien Governance and the Mobilization of the Nokhchi for the Crimean Campaigns (1661–1676)
 description:
+  cs: |-
+    Okupační správa Moskevského carství udržovala režim, který podřízená společenství Nochčiů (Okočanů) v Těrském městě zbavoval samostatnosti, a prodloužila nad nimi moc loajálního cizího vládce, aby je později mohla mobilizovat.
+    V roce 1661 car Alexej Michajlovič vydal výsadní listinu kabardskému knížeti Kaspulatu Mucaloviči Čerkasskému a oficiálně mu nařídil, aby „nad Okočany a nad Čerkasy, kteří nám, velikému panovníkovi, slouží na Těreku, byl knížetem a spravoval a soudil je ve vojenském zřízení i ve všech našich záležitostech“(Citation: 82).
+    Jakmile jmenovaný vládce získal kontrolu, stal se nástrojem k plnění imperiálních úkolů: v roce 1676 ústřední aparát Vyslaneckého prikazu poslal knížeti Kaspulatu Mucaloviči Čerkasskému pokyn, že má přijet na Těrek, „aby přivedl obyvatelstvo severního Kavkazu k přísaze carům Ivanovi a Petrovi Alexejevičům“(Citation: 92).
+    V témže období byli podřízení Nochčiové násilím vrženi do vojenských tažení metropole proti Krymskému chanátu.
+    V hlášení knížete Kaspulata Mucaloviče Čerkasského Vyslaneckému prikazu z roku 1675 se konstatuje, že pro tažení do krymských ulusů měl k dispozici různé vojáky, mimo jiné „Okočanů 190 lidí“(Citation: 92), a historička I. Ch. Tchamokovová potvrzuje, že v roce 1675 na Krymu bojovaly oddíly, v nichž byli „s uzdeni, s nově pokřtěnými a s ‚Okočany‘“(Citation: 85).
   en: |-
     The occupation administration of the Tsardom of Muscovy maintained a regime that deprived the subordinated societies of the Nokhchi (the Okochans) of autonomy in the Terek town, prolonging the power over them of a loyal foreign ruler for their subsequent mobilization.
     In 1661, Tsar Aleksei Mikhailovich issued a charter of grant to the Kabardian prince Kaspulat Mutsalovich Cherkassky, officially prescribing that he «be prince over the Okochans and over the Cherkasses who serve us, the great sovereign, on the Terek, and administer and judge them in military organization and in all our affairs»(Citation: 82).
@@ -19,6 +22,12 @@ description:
     In the same period, the subordinated Nokhchi were forcibly thrown into the metropole's military campaigns against the Crimean Khanate.
     A dispatch from Prince Kaspulat Mutsalovich Cherkassky to the Ambassadorial Prikaz of 1675 states that for the campaign into the Crimean uluses he had at his disposal various fighting men, including «190 Okochan men»(Citation: 92), and the historian I. Kh.
     Tkhamokova confirms that in 1675 detachments fought in Crimea that included men «with uzdens, with the newly baptized, and with «Okochans»»(Citation: 85).
+  pl: |-
+    Administracja okupacyjna Carstwa Moskiewskiego nadal pozbawiała samodzielności podporządkowane społeczności Nochczi (Okoczan) w Grodzie Terskim i przedłużyła władzę lojalnego obcego zwierzchnika nad nimi, by później je mobilizować.
+    W 1661 roku car Aleksy Michajłowicz wystawił przywilej kabardyjskiemu księciu Kaspułatowi Mucałowiczowi Czerkasskiemu i oficjalnie nakazał mu „być księciem nad Okoczanami i Czerkiesami, którzy służą nam, wielkiemu władcy, nad Terekiem, zarządzać nimi w sprawach wojskowych i we wszelkich naszych sprawach oraz ich sądzić”(Citation: 82).
+    Po uzyskaniu kontroli mianowany zwierzchnik stał się narzędziem realizacji imperialnych zadań: w 1676 roku centralny aparat Prikazu Poselskiego wysłał księciu Kaspułatowi Mucałowiczowi Czerkasskiemu polecenie, że ma przybyć nad Terek „w celu zaprzysiężenia ludności Kaukazu Północnego na wierność carom Iwanowi i Piotrowi Aleksiejewiczom”(Citation: 92).
+    W tym samym okresie podporządkowanych Nochczi przymusowo rzucono na wyprawy wojenne metropolii przeciwko Chanatowi Krymskiemu.
+    W piśmie księcia Kaspułata Mucałowicza Czerkasskiego do Prikazu Poselskiego z 1675 roku stwierdzono, że na wyprawę do krymskich ułusów miał do dyspozycji różnych żołnierzy, w tym „190 Okoczan”(Citation: 92), a historyczka I. Ch. Tchamokowa potwierdza, że w 1675 roku na Krymie walczyły oddziały, w których byli ludzie „z uzdeniami, z nowo ochrzczonymi i «Okoczanami»”(Citation: 85).
   uk: |-
     Окупаційна адміністрація Московського царства підтримувала режим позбавлення підпорядкованих суспільств Нохчі (Окочан) самостійності в Терському місті, пролонгувавши владу над ними лояльного іноземного правителя для їхньої подальшої мобілізації.
     У 1661 році цар Олексій Михайлович видав жалувану грамоту кабардинському князеві Каспулату Муцаловичу Черкаському, офіційно приписавши йому «над Окочанами і над Черкасами, які нам, великому государю, служать на Терку, бути князем, і їх у ратній справі та в усіх наших ділах відати й судити»(Citation: 82).

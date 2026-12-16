@@ -4,26 +4,29 @@ created: 2026-06-10
 modified: 2026-08-30
 version: '1.1'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Forced Registration of Subjecthood
-  uk: Примусове оформлення підданства
-  ru: Принудительное оформление подданства
+  TA0003: Seizure of Governance
+  TA0005: Persistence
+name: Forced Registration of Subjecthood
 contributors: []
 description:
+  cs: |-
+    Agresoři nutí vůdce kolonizovaných společností, aby své podřízené postavení oficiálně právně stvrdili.
+    Děje se to pod hospodářským nebo vojenským tlakem a o podmínkách předem sepsaných smluv se nejedná(Citation: 71).
+    Aby si zajistil legitimitu v očích místního obyvatelstva, vyžaduje kolonizátor často přísahu věrnosti podle náboženských zvyků samotných podrobovaných národů(Citation: 70).
+    Historickým příkladem takové praxe je šerť - přísaha věrnosti, jejíž právní stvrzení nezřídka provázelo vydání rukojmí z řad příbuzných nebo místní šlechty(Citation: 71).
+    V některých případech je občanství metropole nutnou podmínkou svobody pohybu, možnosti obrátit se na soud nebo toho, aby člověk nebyl vyhoštěn kvůli nelegálnímu pobytu na území, které kolonizátor anektoval(Citation: 84).
   en: |-
     Aggressors force the leaders of colonized societies to formally codify their subordinate status in law.
     This process takes place under economic or military pressure, and the terms of the pre-drafted treaties are not open to negotiation(Citation: 71).
     To ensure legitimacy in the eyes of the local population, the colonizer often demands that an oath of allegiance be sworn according to the religious customs of the subjugated peoples themselves(Citation: 70).
     A historical example of this practice is the shert — an oath of allegiance whose legal codification was often accompanied by the surrender of hostages from among relatives or the local nobility(Citation: 71).
     In some cases, citizenship of the metropole is a necessary condition for freedom of movement, for the ability to go to court, or for not being expelled on the grounds of illegal presence in territory annexed by the colonizer(Citation: 84).
+  pl: |-
+    Agresorzy zmuszają przywódców kolonizowanych społeczeństw do oficjalnego, prawnego utrwalenia własnego podporządkowanego statusu.
+    Proces ten odbywa się pod presją gospodarczą lub wojskową, a warunki przygotowanych z góry umów nie podlegają dyskusji(Citation: 71).
+    Aby zapewnić sobie legitymację w oczach miejscowej ludności, kolonizator często żąda złożenia przysięgi wierności według obyczajów religijnych samych podbijanych narodów(Citation: 70).
+    Historycznym przykładem takiej praktyki jest szert - przysięga na wierność, której prawnemu utrwaleniu nierzadko towarzyszyło wydanie zakładników spośród krewnych lub miejscowych możnych(Citation: 71).
+    W niektórych przypadkach obywatelstwo metropolii jest koniecznym warunkiem swobody poruszania się, możliwości zwracania się do sądu albo tego, by nie zostać wypędzonym za nielegalny pobyt na terytorium anektowanym przez kolonizatora(Citation: 84).
   uk: |-
     Агресори примушують лідерів колонізованих суспільств до офіційного юридичного закріплення свого підлеглого статусу.
     Цей процес відбувається під економічним або військовим тиском, при цьому умови заздалегідь складених договорів не підлягають обговоренню(Citation: 71).

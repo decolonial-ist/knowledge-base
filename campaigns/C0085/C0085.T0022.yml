@@ -1,34 +1,28 @@
 type: procedure
 id: C0085.T0022
 campaign:
-  C0085:
-    en: Postwar Ideological Terror ("Zhdanovshchina") (1946–1953)
-    uk: Повоєнний ідеологічний терор («Жданівщина») (1946–1953)
-    ru: Послевоенный идеологический террор («Ждановщина») (1946–1953)
+  C0085: Postwar Ideological Terror ("Zhdanovshchina") (1946–1953)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: ukrainians
+  T0022: Terror
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0021:
-    en: Propaganda
-    uk: Пропаганда
-    ru: Пропаганда
+  S0021: Propaganda
 contributors: []
 description:
+  cs: |-
+    Organizování veřejné politické štvanice (útoky na Rylského, Sosjuru, Janovského, kampaň „boje proti kosmopolitům“), která šířila atmosféru strachu.
+    Jejím výsledkem byla poprava obviněných v případu Židovského antifašistického výboru: „12. srpna 1952 byli všichni popraveni“(Citation: 189).
   en: |-
     The staging of public political persecution (attacks on Rylsky, Sosiura, Yanovsky, the campaign against "cosmopolitans"), instilling an atmosphere of fear.
     Its outcome was the execution of the defendants in the JAC case: "on August 12, 1952 they were all executed"(Citation: 189).
+  pl: |-
+    Organizowanie publicznej nagonki politycznej (ataki na Rylskiego, Sosiurę, Janowskiego, kampania „walki z kosmopolitami”), która szerzyła atmosferę strachu.
+    Jej wynikiem była egzekucja oskarżonych w sprawie Żydowskiego Komitetu Antyfaszystowskiego: „12 sierpnia 1952 wszyscy oni zostali straceni”(Citation: 189).
   uk: |-
     Організація публічного політичного цькування (нападки на Рильського, Сосюру, Яновського, кампанія з «боротьби з космополітами»), що насаджувала атмосферу страху.
     Її підсумком стала страта фігурантів справи ЄАК: «12 серп. 1952 всі вони були страчені»(Citation: 189).

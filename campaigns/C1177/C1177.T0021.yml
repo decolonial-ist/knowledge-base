@@ -1,31 +1,27 @@
 type: procedure
 id: C1177.T0021
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Za dva měsíce operace roku 1925 SSSR zatkl a zastřelil vůdce odporu Čečenska a Dagestánu.
+    Imáma Nažmuddina Gocinského, duchovní hlavu odporu v Dagestánu a Čečensku, zatklo OGPU (politická policie, předchůdkyně dnešní FSB) 5. září 1925.
+    Místo jeho úkrytu prozradili pod hrozbou ostřelování vesnic starci ze Šarojského okresu, vzatí jako rukojmí.
+    Téhož dne velitel Severokavkazského vojenského okruhu Uborevič, zplnomocněný představitel OGPU pro kraj Jevdokimov a člen Revoluční vojenské rady okruhu Volodin hlásili do Moskvy: „Operace v Šarojském okrese skončila úspěšně. Po 5 dnech represí a agenturní práce bylo dnes ve 14 hodin prostřednictvím letadel přijato hlášení, že Gocinskij je zajat“(Citation: 477); zatkla ho operativní skupina GPU pod velením M. Ušajeva(Citation: 125).
+    Historička T. U. Elbuzdukajevová píše: „N. Gocinskij byl urychleně odvezen do Rostova na Donu, kde byl 15. října 1925 odsouzen k zastřelení“(Citation: 259).
+    Se zatýkáním počítá i instrukce o odzbrojení ze 4. srpna 1925 - připouští: „zatýkání vlivných osob aulu, reakčně smýšlejících“, s výhradou, že se k tomuto opatření má sahat „jako ke krajnímu, při zachování maximálního taktu“(Citation: 479).
+    Pod palbou se vzdávali i nevinní: historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou, že v Urus-Martanu se „po dělostřeleckém a leteckém ostřelování obce vzdali úřadům šejchové Solsa-hadži Jandarov a Bilu-hadži Gajtajev, kteří byli mimochodem brzy propuštěni pro naprostou nevinu“(Citation: 125).
   en: |-
     In the two months of the operation of 1925 the USSR arrested and shot the leaders of the resistance of Chechnya and Dagestan.
     Imam Nazhmuddin Gotsinsky, the spiritual head of the resistance in Dagestan and Chechnya, was arrested by the OGPU (the political police, a predecessor of today's FSB) on 5 September 1925.
@@ -36,6 +32,14 @@ description:
     Under shelling even the innocent surrendered: historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that in Urus-Martan, "after the artillery and aviation shelling of the settlement, the sheikhs Solsa-Haji Yandarov and Bilu-Haji Gaytayev surrendered to the authorities - soon, incidentally, released owing to their complete innocence"(Citation: 125).
+  pl: |-
+    W ciągu dwóch miesięcy operacji 1925 roku ZSRR aresztował i rozstrzelał przywódców oporu Czeczenii i Dagestanu.
+    Imama Nażmuddina Gocinskiego, duchowego przywódcę oporu w Dagestanie i Czeczenii, OGPU (policja polityczna, poprzedniczka dzisiejszej FSB) aresztowało 5 września 1925 roku.
+    Miejsce jego kryjówki wydali pod groźbą ostrzału wsi starcy-zakładnicy z rejonu szarojskiego.
+    Tego samego dnia dowódca Północnokaukaskiego Okręgu Wojskowego Uborewicz, pełnomocny przedstawiciel OGPU w Kraju Północnokaukaskim Jewdokimow i członek Rewolucyjnej Rady Wojennej okręgu Wołodin zameldowali do Moskwy: „Operacja w rejonie szarojskim zakończyła się pomyślnie. Po 5 dniach represji, pracy agenturalnej dziś o godzinie 14 za pośrednictwem samolotów otrzymano meldunek, że Gocinski został ujęty”(Citation: 477); aresztowała go grupa operacyjna GPU pod dowództwem M. Uszajewa(Citation: 125).
+    Historyczka T. U. Elbuzdukajewa pisze: „W trybie pilnym N. Gocinskiego wywieziono do Rostowa nad Donem, gdzie 15 października 1925 r. skazano go na rozstrzelanie”(Citation: 259).
+    Aresztowania przewiduje też instrukcja o rozbrojeniu z 4 sierpnia 1925 roku - dopuszcza ona: „dokonywanie aresztowań wpływowych osób aułu, nastawionych reakcyjnie”, z zastrzeżeniem, by sięgać po ten środek „jako po ostateczny, z zachowaniem maksymalnego taktu”(Citation: 479).
+    Pod ostrzałem poddawali się też niewinni: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że w Urus-Martanie „po ostrzałach artyleryjskich i lotniczych miejscowości władzom poddali się szejkowie Sołsa-Hadżi Jandarow i Biłu-Hadżi Gajtajew, których zresztą wkrótce zwolniono z powodu całkowitej niewinności”(Citation: 125).
   uk: |-
     За два місяці операції 1925 року СРСР заарештував і розстріляв лідерів опору Чечні та Дагестану.
     Імама Нажмуддіна Гоцинського, духовного главу опору в Дагестані та Чечні, ОГПУ (політична поліція, попередниця сучасної ФСБ) заарештувало 5 вересня 1925 року.

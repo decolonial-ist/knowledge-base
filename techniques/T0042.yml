@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Rewriting of School Curricula
-  uk: Переписування шкільних програм
-  ru: Переписывание школьных программ
+  TA0005: Persistence
+name: Rewriting of School Curricula
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou na okupovaných územích systematicky nahrazovat vzdělávací standardy a nuceně zavádět učební materiály a metodické příručky vytvořené v metropoli.
+    Vnucování nových osnov dějepisu, literatury a jazyka umožňuje kolonizátorovi vychovávat další generace místního obyvatelstva v paradigmatu bezpodmínečné loajality k agresorskému státu a přitom vymazávat jejich národní paměť a utvářet umělou identitu.
   en: |-
     Aggressors may carry out the systematic replacement of educational standards in occupied territories, forcibly introducing textbooks and teaching materials produced in the metropole.
     Imposing new curricula in history, literature, and language allows the colonizer to raise successive generations of the local population in a paradigm of unconditional loyalty to the aggressor state, erasing their national memory and forming an artificial identity.
+  pl: |-
+    Agresorzy mogą na okupowanych terytoriach systemowo wymieniać standardy edukacyjne, przymusowo wprowadzając materiały dydaktyczne i poradniki metodyczne stworzone w metropolii.
+    Narzucanie nowych programów nauczania historii, literatury i języka pozwala kolonizatorowi wychowywać kolejne pokolenia miejscowej ludności w paradygmacie bezwarunkowej lojalności wobec państwa-agresora, wymazując ich pamięć narodową i kształtując sztuczną tożsamość.
   uk: |-
     Агресори можуть здійснювати системну заміну освітніх стандартів на окупованих територіях, примусово впроваджуючи навчальні матеріали та методички, створені в метрополії.
     Нав'язування нових програм з історії, літератури та мови дозволяє колонізатору виховувати наступні покоління місцевого населення в парадигмі безумовної лояльності до держави-агресора, стираючи їхню національну пам'ять і формуючи штучну ідентичність.

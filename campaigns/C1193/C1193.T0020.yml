@@ -1,31 +1,65 @@
 type: procedure
 id: C1193.T0020
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0020:
-    en: Staging a Coup
-    uk: Організація перевороту
-    ru: Организация переворота
-people: nokhchi
+  T0020: Staging a Coup
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Ruské tajné služby a armáda dávaly loutkové opozici peníze, zbraně, instruktory, tankisty a piloty, aby svrhly Džochara Dudajeva, zvoleného prezidenta Čečenské republiky.
+
+    V létě 1994 ruské ministerstvo pro záležitosti národností a FSK (předchůdkyně dnešní FSB) pomáhaly loutkové opozici nabírat ozbrojené bojovníky ve Znamenském, vesnici na severozápadě Ičkerie, a v Urus-Martanu, městě jihozápadně od Grozného(Citation: 27).
+    Rusko vyčlenilo více než 150 miliard rublů Prozatímní radě, vedení loutkové opozice, které tato opozice schválila na sjezdu 3. června.
+    FSK v analytické zprávě označila předsedu Prozatímní rady za nejvhodnějšího pro podporu(Citation: 27).
+
+    3. září 1994 ruská vláda v provolání k čečenskému národu navrhla Džocharu Dudajevovi, aby odstoupil(Citation: 27).
+
+    5. září 1994 generální štáb ruské armády nařídil předat Prozatímní radě 10 obrněných transportérů a 6 bojových vrtulníků s posádkami(Citation: 27).
+    Z těchto vrtulníků ruští piloti ostřelovali raketami obytné domy v Ičkerii (více: „Nerozlišující útoky“).
+    V listopadu ruská armáda předala radě tanky(Citation: 27)(Citation: 1045).
+
+    V září a říjnu 1994 ruští důstojníci učili více než sto bojovníků Prozatímní rady řídit tanky T-62 a střílet z armádních minometů na cvičišti „Prudboj“ u Volgogradu, města na jihu Ruska(Citation: 1042)(Citation: 27).
+
+    V říjnu 1994 náčelník moskevské správy FSK Savosťjanov nařídil najít pro Prozatímní radu ruské vojáky a důstojníky, kteří umějí udržovat obrněnou techniku a bojovat s ní.
+    Vojenská kontrarozvědka FSK vybírala kandidáty(Citation: 1086).
+    Od 3. do 9. listopadu důstojníci FSK objížděli vojenské útvary u Moskvy a uzavírali s tankisty smlouvy(Citation: 27)(Citation: 1086).
+
+    V listopadu 1994 náčelník generálního štábu ruské armády Kolesnikov povolil poslat naverbované na Kavkaz.
+    Náměstek ruského ministra pro záležitosti národností Kotěnkov řídil jejich odeslání a do 16. listopadu naverbované přivezli do Mozdoku, města v Ruskem ovládané Severní Osetii u hranice Čečenské republiky(Citation: 27).
+    Rusko popíralo, že posílá své vojáky bojovat za Prozatímní radu (více: „Lži o vlastních činech“).
+
+    Na podzim 1994 příslušníci FSK bojovali na straně loutkové opozice(Citation: 27).
+
+    Od září 1994 až do útoku na Groznyj 26. listopadu bojovníci Prozatímní rady a ruské posádky napadali Ičkerii.
+    2. září bojovníci rady a kolona dvanácti tanků s ruskými posádkami napadli Groznyj.
+    Ozbrojené síly Ičkerie je zastavily u osady Dolinskij severozápadně od Grozného, vyřadily z boje tank a zajaly osm lidí, mezi nimi podle prvních údajů ruské vojáky(Citation: 717)(Citation: 729)(Citation: 26)(Citation: 27)(Citation: 710)(Citation: 1338).
+    30. září ruští piloti ze čtyř vrtulníků Prozatímní rady vypálili rakety na letiště „Severnyj“ v Grozném a zničili pět civilních letadel a dvě letadla armády Ičkerie a bojovníci loutkové opozice zablokovali vjezdy do města(Citation: 27)(Citation: 1068)(Citation: 1039).
+    Džochar Dudajev odmítl ultimátum Prozatímní rady, aby se do šesti hodin vzdal, a bojovníci rady se rozešli, aniž Groznyj napadli(Citation: 1068)(Citation: 1043).
+    15. října bojovníci Prozatímní rady zaútočili na Groznyj z jihu a ze severu a Ozbrojené síly Ičkerie útok odrazily.
+    Obránci zajali několik desítek útočníků, mezi nimi podle různých údajů 12 až 15 ruských důstojníků(Citation: 1043), a 16. října bojovníci rady ustoupili na své základny, do Znamenského a do Gechi, vesnice jihozápadně od Grozného(Citation: 27).
+
+    17. listopadu 1994, devět dní před útokem na Groznyj, přiletěla skupina ruských důstojníků v čele s náčelníkem generálního štábu Kolesnikovem z Moskvy do Mozdoku(Citation: 27).
+    Valerij Jakov, zvláštní zpravodaj moskevského deníku „Izvestija“, v listopadu 1996 o přípravě útoku psal: „Tam, v Mozdoku, na základně ‚Arsenal‘ smluvní vojáci [naverbovaní ruští vojáci]… cvičili čečenské posádky [Prozatímní rady]… Celkem smluvní vojáci dostali 40 úplně nových tanků, z toho 16 strojů mělo ‚ruské‘ posádky“(Citation: 727)(Citation: 1086).
+    26. listopadu bojovníci Prozatímní rady a ruští tankisté pod velením Žukova, zástupce velitele ruského armádního sboru z Volgogradu, zaútočili na Groznyj(Citation: 27)(Citation: 1086).
+    Zelimchan Jandarbijev, viceprezident Čečenské republiky, ve vzpomínkách psal, že ráno uviděl začátek útoku z okna své kanceláře v prezidentském paláci: „na severovýchodním okraji města, směrem od Tolstoj-Jurtu [vesnice severně od Grozného, kde stáli bojovníci Prozatímní rady], zaduněly tankové a dělostřelecké výstřely“(Citation: 713).
+    Tanky dojely do centra Grozného, kde je bojovníci Ozbrojených sil Ičkerie rozstříleli z granátometů(Citation: 27).
+    Obránci útočníky rozbili a podle údajů vlády Čečenské republiky zajali 68 ruských vojáků(Citation: 1071).
+    Mezi zajatci byli vojáci a důstojníci ruské Kantěmirovské tankové divize od Moskvy(Citation: 1085).
+
+    Ochránci lidských práv z Memorialu píší, že bez ruské vojenské pomoci loutková opozice nemohla Džochara Dudajeva svrhnout(Citation: 27).
+
+    Po porážce 26. listopadu Prozatímní rada stáhla bojovníky na základny(Citation: 1127)(Citation: 27).
+    O patnáct dní později, 11. prosince 1994, ruská armáda otevřeně vtrhla do Čečenské republiky Ičkerie (více: „Vojenská intervence“)(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russian special services and the army gave the puppet opposition money, weapons, instructors, tank crewmen and pilots in order to overthrow Dzhokhar Dudayev, the elected president of the Chechen Republic.
@@ -72,6 +106,52 @@ description:
 
     After the defeat of 26 November, the Provisional Council withdrew its fighters to its bases(Citation: 1127)(Citation: 27).
     Fifteen days later, on 11 December 1994, the Russian army openly invaded the Chechen Republic of Ichkeria (see: "Military Intervention")(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosyjskie służby specjalne i armia dawały marionetkowej opozycji pieniądze, broń, instruktorów, czołgistów i pilotów, żeby obalić Dżochara Dudajewa, wybranego prezydenta Republiki Czeczeńskiej.
+
+    Latem 1994 roku rosyjskie ministerstwo do spraw narodowości i FSK (poprzedniczka dzisiejszej FSB) pomagały marionetkowej opozycji rekrutować uzbrojonych bojowników w Znamienskoje, wsi na północnym zachodzie Iczkerii, i w Urus-Martanie, mieście na południowy zachód od Groznego(Citation: 27).
+    Rosja przeznaczyła ponad 150 miliardów rubli dla Rady Tymczasowej, kierownictwa marionetkowej opozycji, które ta zatwierdziła na zjeździe 3 czerwca.
+    FSK w notatce analitycznej nazwała szefa Rady Tymczasowej najodpowiedniejszym do wsparcia(Citation: 27).
+
+    3 września 1994 roku rząd Rosji w odezwie do narodu czeczeńskiego zaproponował Dżocharowi Dudajewowi, by podał się do dymisji(Citation: 27).
+
+    5 września 1994 roku Sztab Generalny armii rosyjskiej rozkazał przekazać Radzie Tymczasowej 10 transporterów opancerzonych i 6 śmigłowców bojowych z załogami(Citation: 27).
+    Z tych śmigłowców rosyjscy piloci ostrzeliwali rakietami domy mieszkalne w Iczkerii (więcej: „Ataki bez rozróżnienia”).
+    W listopadzie armia rosyjska przekazała radzie czołgi(Citation: 27)(Citation: 1045).
+
+    We wrześniu i październiku 1994 roku rosyjscy oficerowie uczyli ponad stu bojowników Rady Tymczasowej prowadzić czołgi T-62 i strzelać z wojskowych moździerzy na poligonie „Prudboj” pod Wołgogradem, miastem na południu Rosji(Citation: 1042)(Citation: 27).
+
+    W październiku 1994 roku szef moskiewskiego zarządu FSK Sawostjanow kazał znaleźć dla Rady Tymczasowej rosyjskich żołnierzy i oficerów, którzy umieją obsługiwać sprzęt pancerny i na nim walczyć.
+    Kontrwywiad wojskowy FSK dobierał kandydatów(Citation: 1086).
+    Od 3 do 9 listopada oficerowie FSK jeździli po jednostkach wojskowych pod Moskwą i zawierali z czołgistami kontrakty(Citation: 27)(Citation: 1086).
+
+    W listopadzie 1994 roku szef Sztabu Generalnego armii rosyjskiej Kolesnikow pozwolił wysłać zwerbowanych na Kaukaz.
+    Zastępca rosyjskiego ministra do spraw narodowości Kotienkow kierował wysyłką i do 16 listopada zwerbowanych przywieziono do Mozdoku, miasta w kontrolowanej przez Rosję Osetii Północnej przy granicy Republiki Czeczeńskiej(Citation: 27).
+    Rosja zaprzeczała, że wysyłała swoich wojskowych, by walczyli za Radę Tymczasową (więcej: „Kłamstwa o własnych działaniach”).
+
+    Jesienią 1994 roku funkcjonariusze FSK walczyli po stronie marionetkowej opozycji(Citation: 27).
+
+    Od września 1994 roku, do szturmu na Grozny 26 listopada, bojownicy Rady Tymczasowej i rosyjskie załogi napadali na Iczkerię.
+    2 września bojownicy rady i kolumna dwunastu czołgów z rosyjskimi załogami napadli na Grozny.
+    Siły Zbrojne Iczkerii zatrzymały ich przy osiedlu Dolinskij, na północny zachód od Groznego, unieruchomiły czołg i wzięły do niewoli osiem osób, wśród nich, według pierwszych danych, rosyjskich wojskowych(Citation: 717)(Citation: 729)(Citation: 26)(Citation: 27)(Citation: 710)(Citation: 1338).
+    30 września rosyjscy piloci z czterech śmigłowców Rady Tymczasowej ostrzelali rakietami lotnisko „Siewiernyj” w Groznym i zniszczyli pięć samolotów cywilnych i dwa samoloty armii Iczkerii, a bojownicy marionetkowej opozycji zablokowali wjazdy do miasta(Citation: 27)(Citation: 1068)(Citation: 1039).
+    Dżochar Dudajew odrzucił ultimatum Rady Tymczasowej, by poddać się w ciągu sześciu godzin, i bojownicy rady rozeszli się, nie napadając na Grozny(Citation: 1068)(Citation: 1043).
+    15 października bojownicy Rady Tymczasowej szturmowali Grozny od południa i od północy, a Siły Zbrojne Iczkerii odparły szturm.
+    Obrońcy wzięli do niewoli kilkudziesięciu napastników, wśród nich, według różnych danych, od 12 do 15 rosyjskich oficerów(Citation: 1043), a 16 października bojownicy rady wycofali się do swoich baz, do Znamienskoje i do Giechi, wsi na południowy zachód od Groznego(Citation: 27).
+
+    17 listopada 1994 roku, dziewięć dni przed szturmem na Grozny, grupa rosyjskich oficerów z szefem Sztabu Generalnego Kolesnikowem na czele przyleciała z Moskwy do Mozdoku(Citation: 27).
+    Walerij Jakow, specjalny korespondent moskiewskiej gazety „Izwiestija”, w listopadzie 1996 roku pisał o przygotowaniach do szturmu: „Tam, w Mozdoku, w bazie «Arsenał» żołnierze kontraktowi [zwerbowani rosyjscy wojskowi]… szkolili czeczeńskie załogi [Rady Tymczasowej]… W sumie żołnierze kontraktowi dostali 40 zupełnie nowych czołgów, z czego 16 maszyn miało «rosyjskie» załogi”(Citation: 727)(Citation: 1086).
+    26 listopada bojownicy Rady Tymczasowej i rosyjscy czołgiści pod dowództwem Żukowa, zastępcy dowódcy rosyjskiego korpusu armijnego z Wołgogradu, szturmowali Grozny(Citation: 27)(Citation: 1086).
+    Zelimchan Jandarbijew, wiceprezydent Republiki Czeczeńskiej, pisał we wspomnieniach, że rano zobaczył początek szturmu z okna swojego gabinetu w pałacu prezydenckim: „na północno-wschodnim skraju miasta, od strony Tołstoj-Jurtu [wsi na północ od Groznego, gdzie stali bojownicy Rady Tymczasowej], zagrzmiały wystrzały czołgów i artylerii”(Citation: 713).
+    Czołgi dotarły do centrum Groznego, gdzie bojownicy Sił Zbrojnych Iczkerii strzelali do nich z granatników(Citation: 27).
+    Obrońcy rozbili napastników i, według danych rządu Republiki Czeczeńskiej, wzięli do niewoli 68 rosyjskich wojskowych(Citation: 1071).
+    Wśród jeńców byli żołnierze i oficerowie rosyjskiej Kantemirowskiej Dywizji Pancernej spod Moskwy(Citation: 1085).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że bez rosyjskiej pomocy wojskowej marionetkowa opozycja nie mogła obalić Dżochara Dudajewa(Citation: 27).
+
+    Po klęsce 26 listopada Rada Tymczasowa wycofała bojowników do baz(Citation: 1127)(Citation: 27).
+    Piętnaście dni później, 11 grudnia 1994 roku, armia rosyjska otwarcie wtargnęła do Czeczeńskiej Republiki Iczkerii (więcej: „Interwencja zbrojna”)(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Російські спецслужби та армія давали маріонетковій опозиції гроші, зброю, інструкторів, танкістів і льотчиків, щоб скинути Джохара Дудаєва, обраного президента Чеченської Республіки.

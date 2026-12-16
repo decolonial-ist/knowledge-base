@@ -1,31 +1,28 @@
 type: procedure
 id: C1182.T0116.004
 campaign:
-  C1182:
-    en: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
-    uk: '«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)'
-    ru: '«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)'
+  C1182: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
 created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 technique:
-  T0116.004:
-    en: Ban on the Indigenous People's Religious Practice
-    uk: Заборона релігійної практики корінного народу
-    ru: Запрет религиозной практики коренного народа
-people: nokhchi
+  T0116.004: Ban on the Indigenous People's Religious Practice
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    V letech 1958-1989 kolonizátor prohlašoval čečenské svatyně za zavřené, soudil za tisk Koránu a vedl evidenci věřících.
+    10. prosince 1958 moskevský úřad pro dohled nad náboženstvím rozeslal svým místním úředníkům oběžník nadepsaný takto: „O opatřeních k ukončení poutí k takzvaným ‚svatým místům‘“; úkol v něm: „dosáhnout ukončení poutí a zavření takzvaných ‚svatých míst‘“(Citation: 649).
+    V Čečensku se tento oběžník vztáhl na hrob matky šejcha Kunta-Hadžiho - zakladatele nejpočetnějšího čečenského bratrstva.
+    Ve zprávě téhož úřadu za rok 1973 stojí: hrob „bylo asi před čtrnácti lety místními orgány moci prohlášeno za ‚zavřené‘. Avšak počínaje rokem 1961 ho náboženští aktivisté začali svévolně obnovovat… V letech 1970–1971 toto takzvané ‚svaté místo‘… navštívilo přes 10 tis[íc] os[ob]… Cestou poutníci, často za účasti dospívajících, konají kolektivní náboženský obřad ‚zikr‘ [společnou modlitbu s pohybem v kruhu a zpěvem]“(Citation: 647).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Zvlášť se potíralo konání obřadu ‚hlasitého‘ zikru [modlitby nahlas] kádirijského taríkatu [bratrstva] (řád Kunta-Hadžiho)“(Citation: 125).
+    29. června 1979 Okťabrský obvodní soud v Grozném soudil Alaudina Bogatyreva, Salaudina Dubajeva a Anatolije Juškina; v rozsudku stojí, že Bogatyrev „za účelem provozování zakázané živnosti… se zabýval polygrafickou výrobou literatury náboženského obsahu v arabštině ve značném rozsahu“: od roku 1971 do roku 1978 tajně vytiskli 2500 výtisků Koránu, 600 výtisků jeho částí a 500 učebnic arabštiny a soud rozhodl Bogatyreva „odsoudit“ „k 6 letům odnětí svobody s konfiskací majetku, s umístěním v nápravně pracovní kolonii s přísným režimem“ a Dubajeva a Juškina ke čtyřem letům(Citation: 642).
+    5. dubna 1983 Moskva přijala usnesení „O opatřeních k ideologické izolaci reakční části muslimského duchovenstva“; úředník pro dohled nad náboženstvím v regionu Muzarov podal 25. srpna 1983 hlášení: „organizačně ukončilo svou činnost 59 múridských [náboženských] skupin a společností a byla neutralizována činnost více než 100 služebníků kultu [mulláhů]… Byla provedena práce na vzetí do evidence všech extremistických živlů a fanatiků, byla sestavena mapa múridských [náboženských] organizací“; „Snížil se počet múridů [členů bratrstev] – z 20 tis. na 9 tis.“(Citation: 643).
+    Čečenci se nepodřídili: 5. května 1989 úřad pro dohled nad náboženstvím napočítal v republice 311 skupin bratrstev, „sdružujících asi 8300 lidí“, z toho „bratrstva ‚Kunta-Hadži‘ — 183 skupin“(Citation: 648).
   en: |-
     In 1958-1989 the coloniser declared Chechen shrines closed, put people on trial for printing the Quran and kept believers on file.
     On 10 December 1958 the Moscow agency supervising religion sent its officials in the regions a circular headed thus: "On Measures to Stop Pilgrimage to So-Called 'Holy Places'"; its task: "to achieve the cessation of pilgrimage and the closure of so-called 'holy places'"(Citation: 649).
@@ -37,6 +34,15 @@ description:
     On 29 June 1979 the Oktyabrsky district court of Grozny tried Alaudin Bogatyrev, Salaudin Dubaev and Anatoly Yushkin; the verdict states that Bogatyrev "with the aim of engaging in a prohibited trade… was engaged in the production by printing methods, on a significant scale, of literature of religious content in the Arabic language": from 1971 to 1978 they had clandestinely printed 2,500 copies of the Quran, 600 copies of parts of it and 500 Arabic textbooks, and the court ruled "to subject" Bogatyrev "to 6 years of deprivation of liberty with confiscation of property, to be served in a strict-regime corrective labour colony", and Dubaev and Yushkin to four years each(Citation: 642).
     On 5 April 1983 Moscow adopted a resolution "On Measures for the Ideological Isolation of the Reactionary Part of the Muslim Clergy"; Muzarov, the official supervising religion in the region, reported on 25 August 1983: "59 murid [religious] groups and societies have organisationally ceased their activity and the activity of more than 100 ministers of the cult [mullahs] has been neutralised… Work was carried out to put all extremist elements and fanatics on file, a map of murid [religious] organisations was drawn up"; "The number of murids [members of brotherhoods] has fallen - from 20 thousand to 9 thousand"(Citation: 643).
     The Chechens did not submit: on 5 May 1989 the agency supervising religion counted 311 brotherhood groups in the republic, "uniting about 8,300 people", of which "the 'Kunta-Haji' brotherhood - 183 groups"(Citation: 648).
+  pl: |-
+    W latach 1958-1989 kolonizator ogłaszał czeczeńskie miejsca święte zamkniętymi, sądził za drukowanie Koranu i prowadził ewidencję wiernych.
+    10 grudnia 1958 roku moskiewski urząd nadzoru nad religią rozesłał swoim urzędnikom w terenie okólnik zatytułowany tak: „O środkach służących zaprzestaniu pielgrzymek do tak zwanych «miejsc świętych»”; zadanie w nim: „doprowadzić do zaprzestania pielgrzymek i zamknięcia tak zwanych «miejsc świętych»”(Citation: 649).
+    W Czeczenii pod ten okólnik podpadł grób matki szejka Kunta-Hadżiego - założyciela najliczniejszego czeczeńskiego bractwa.
+    W sprawozdaniu tego samego urzędu za 1973 rok napisano: grób „około czternastu lat temu został ogłoszony przez miejscowe organy władzy «zamkniętym». Jednak począwszy od 1961 r. religianci samowolnie zaczęli go odbudowywać… W latach 1970–1971 to tak zwane «miejsce święte»… odwiedziło ponad 10 tys[ięcy] os[ób]… W drodze pielgrzymi, często z udziałem nastolatków, odprawiają zbiorowy obrzęd religijny «zikr» [wspólną modlitwę z ruchem po kole i śpiewem]”(Citation: 647).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Szczególnie tępiono odprawianie obrzędu «głośnego» zikru [modlitwy na głos] kadiryjskiego tarikatu [bractwa] (zakon Kunta-Hadżiego)”(Citation: 125).
+    29 czerwca 1979 roku Oktiabrski Sąd Rejonowy w Groznym sądził Ałaudina Bogatyriewa, Sałaudina Dubajewa i Anatolija Juszkina; w wyroku napisano, że Bogatyriew „w celu trudnienia się zakazanym rzemiosłem… zajmował się wytwarzaniem metodą poligraficzną, w znacznych rozmiarach, literatury o treści religijnej w języku arabskim”: od 1971 do 1978 roku potajemnie wydrukowali oni 2500 egzemplarzy Koranu, 600 egzemplarzy jego części i 500 podręczników języka arabskiego, a sąd postanowił „skazać” Bogatyriewa „na 6 lat pozbawienia wolności z konfiskatą mienia, z osadzeniem w poprawczej kolonii pracy o zaostrzonym rygorze”, a Dubajewa i Juszkina na cztery lata(Citation: 642).
+    5 kwietnia 1983 roku Moskwa przyjęła uchwałę „O środkach ideologicznej izolacji reakcyjnej części duchowieństwa muzułmańskiego”; urzędnik nadzorujący religię w regionie Muzarow złożył sprawozdanie 25 sierpnia 1983 roku: „organizacyjnie zaprzestało działalności 59 murydzkich [religijnych] grup i stowarzyszeń oraz zneutralizowano działalność ponad 100 sług kultu [mułłów]… Przeprowadzono pracę nad wzięciem na ewidencję wszystkich elementów ekstremistycznych i fanatyków, sporządzono mapę murydzkich [religijnych] organizacji”; „Zmniejszyła się liczba murydów [członków bractw] – z 20 tys. do 9 tys.”(Citation: 643).
+    Czeczeni się nie podporządkowali: 5 maja 1989 roku urząd nadzoru nad religią naliczył w republice 311 grup bractw, „skupiających około 8300 osób”, z czego „bractwa «Kunta-Hadżi» — 183 grupy”(Citation: 648).
   uk: |-
     У 1958-1989 роках колонізатор оголошував чеченські святині закритими, судив за друк Корану і вів облік вірян.
     10 грудня 1958 року московське відомство з нагляду за релігією розіслало своїм чиновникам на місцях циркуляр із такою назвою: «Про заходи з припинення паломництва до так званих „святих місць"»; завдання в ньому: «домогтися припинення паломництва і закриття так званих "святих місць"»(Citation: 649).

@@ -1,35 +1,29 @@
 type: procedure
 id: C0096.T0012
 campaign:
-  C0096:
-    en: Election Interference and Countering the "Orange Revolution" (2004)
-    uk: Втручання у вибори та протидія «Помаранчевій революції» (2004)
-    ru: Вмешательство в выборы и противодействие «Оранжевой революции» (2004)
+  C0096: Election Interference and Countering the "Orange Revolution" (2004)
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0012:
-    en: Support for Separatism
-    uk: Підтримка сепаратизму
-    ru: Поддержка сепаратизма
-people: ukrainians
+  T0012: Support for Separatism
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Vyvolávání hrozby rozštěpení země v reakci na protesty: na sjezdu v Severodoněcku 28. listopadu 2004 dala předsedkyně frakce „Regionů“ R. Bohatyrjovová přímý slib separatistického referenda - „my na něj s vámi nepůjdeme, my budeme pořádat referendum o vytvoření Jihovýchodního státu (ovace, potlesk)“(Citation: 246).
+    Přítomnost oficiálních představitelů Ruské federace tomu dodávala posvěcení Moskvy: starosta Moskvy J. Lužkov z tribuny připomněl, že „náš prezident Ruska Vladimir Vladimirovič Putin jako první poblahopřál Viktoru Fedorovyči Janukovyčovi k vítězství“(Citation: 246).
   en: |-
     The instigation of the threat of splitting the country in response to the protests: at the congress in Sievierodonetsk on November 28, 2004, Regions faction leader R. Bohatyriova gave a direct promise of a separatist referendum - "we will not go to it with you, we will hold a referendum on the creation of a South-Eastern state (ovation, applause)"(Citation: 246).
     The presence of Russian officials lent this Moscow's sanction: the mayor of Moscow Yu.
     Luzhkov reminded the hall from the rostrum that "our President of Russia Vladimir Vladimirovich Putin was the first to congratulate Viktor Fedorovych Yanukovych on his victory"(Citation: 246).
+  pl: |-
+    Inspirowanie groźby rozłamu kraju w odpowiedzi na protesty: na zjeździe w Siewierodoniecku 28 listopada 2004 roku szefowa frakcji „Regionów” R. Bohatyriowa wprost obiecała separatystyczne referendum - „my z wami na to nie pójdziemy, będziemy przeprowadzać referendum w sprawie utworzenia Państwa Południowo-Wschodniego (owacje, oklaski)”(Citation: 246).
+    Obecność oficjalnych przedstawicieli Federacji Rosyjskiej nadawała temu sankcję Moskwy: mer Moskwy J. Łużkow przypomniał z trybuny, że „nasz Prezydent Rosji Władimir Władimirowicz Putin jako pierwszy pogratulował Wiktorowi Fedorowyczowi Janukowyczowi zwycięstwa”(Citation: 246).
   uk: |-
     Інспірування загрози розколу країни у відповідь на протести: на з'їзді в Сєвєродонецьку 28 листопада 2004 року голова фракції «Регіонів» Р. Богатирьова дала пряму обіцянку сепаратистського референдуму - «ми на нього з вами не підемо, ми проводитимемо референдум про створення Південно-Східної держави (овації, оплески)»(Citation: 246).
     Присутність офіційних осіб РФ надавала цьому санкцію Москви: мер Москви Ю. Лужков з трибуни нагадав, що «наш Президент Росії Володимир Володимирович Путін першим привітав Віктора Федоровича Януковича з перемогою»(Citation: 246).

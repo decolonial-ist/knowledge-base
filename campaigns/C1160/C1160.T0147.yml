@@ -1,34 +1,28 @@
 type: procedure
 id: C1160.T0147
 campaign:
-  C1160:
-    en: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
-    uk: 'Винищення Малої Чечні експедицією Фезе: 92 полонених, понад тисяча спалених сакель (січень 1837)'
-    ru: 'Истребление Малой Чечни экспедицией Фезе: 92 пленных, более тысячи сожжённых саклей (январь 1837)'
+  C1160: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
 created: 2026-07-18
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    26. ledna 1837, čtvrtý den vyhlazování Malého Čečenska Fezeho výpravou - dva dny po zabrání sousedního Šalaž-jurtu se 14 zabitými - vojska po vstupu do aulu Ačchoj odebrala aulu přísahu „poslušnosti“ a 6 amanátů (amanát - člověk, kterého impérium bralo obci jako záruku podrobení)(Citation: 105).
+    Rámec vyslovuje sám deník výpravy, který Rozen předložil ministru války Černyšovovi 11. února 1837: „vojska k nim táhnou ne proto, aby je potrestala, ale právě proto, aby je utvrdila v poslušnosti“(Citation: 105) - upevnění podrobení pod vojenským tlakem, které impérium vydávalo za dobrovolný akt podrobených.
   en: |-
     On 26 January 1837, on the fourth day of the annihilation of Lesser Chechnya by Feze's expedition - two days after the taking of neighboring Shalazh-yurt with 14 killed - the troops, entering the aul of Achkhoy, took from it an oath "of submission" and 6 amanats (amanat - a person whom the empire took from a community as a guarantee of subordination)(Citation: 105).
     The frame is spelled out by the expedition journal itself, presented by Rozen to Minister of War Chernyshev on 11 February 1837: "the troops are proceeding to them not to punish them, but properly to confirm them in submission"(Citation: 105) - subordination secured under military pressure and framed by the empire as a voluntary act of those who had submitted.
+  pl: |-
+    26 stycznia 1837 roku, w czwartym dniu zagłady Małej Czeczenii z rąk ekspedycji Fezego - dwa dni po wzięciu sąsiedniego Szałaż-jurtu z 14 zabitymi - wojska, wkroczywszy do aułu Aczchoj, wzięły od niego przysięgę „na uległość” i 6 amanatów (amanat - człowiek, którego imperium zabierało wspólnocie jako gwarancję podporządkowania)(Citation: 105).
+    Ramę tę dziennik ekspedycji, przedstawiony przez Rozena ministrowi wojny Czernyszowowi 11 lutego 1837, sam wypowiada wprost: „wojska idą do nich nie po to, by ich ukarać, lecz właśnie po to, by utwierdzić ich w uległości”(Citation: 105) - utrwalenie podporządkowania pod naciskiem wojska, przedstawione przez imperium jako dobrowolny akt tych, którzy się podporządkowali.
   uk: |-
     26 січня 1837 року, на четвертий день винищення Малої Чечні експедицією Фезе - через два дні після взяття сусіднього Шалаж-юрта з 14 убитими - війська, увійшовши в аул Ачхой, взяли з нього присягу «в покірності» і 6 аманатів (аманат - людина, яку імперія забирала в громади як гарантію підпорядкування)(Citation: 105).
     Рамку журнал експедиції, представлений Розеном військовому міністру Чернишову 11 лютого 1837, проговорює сам: «війська прямують до них не для покарання їх, а власне для утвердження в покірності»(Citation: 105) - закріплення підпорядкування під військовим тиском, оформлене імперією як добровільний акт тих, хто підпорядкувався.

@@ -1,31 +1,24 @@
 type: procedure
 id: C1182.T0032
 campaign:
-  C1182:
-    en: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
-    uk: '«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)'
-    ru: '«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)'
+  C1182: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
 created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: nokhchi
+  T0032: Legal Segregation of the Population
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    V letech 1965-1989 kolonizátor zákonem a rozhodnutími správy držel Čečence mimo města a továrny jejich vlastní republiky.
+    Kolonizátor omezil přihlašování Čečenců k trvalému pobytu v Grozném už v roce 1958; historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „tato omezení fakticky přestala platit až v 80. letech 20. století“(Citation: 125).
+    Historička A. B. Kuzněcovová píše, že na začátku 70. let „vedení ČIASSR [Čečensko-ingušské republiky] (po dohodě se svazovým centrem [Moskvou]) oznámilo, že pracovní zdroje republiky (rozuměj – nezaměstnané) – je nutné využít na místě“(Citation: 265).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Už v roce 1979 mělo až 28 % všech práceschopných obyvatel Čečensko-ingušské ASSR podle oficiální statistiky hlavní příjem z práce v osobním záhumenkovém hospodářství, tj. fakticky byli nezaměstnaní. O deset let později úroveň skryté nezaměstnanosti podle některých odhadů vzrostla na 40 %“(Citation: 125).
   en: |-
     In 1965-1989 the coloniser, by law and by administrative decisions, kept the Chechens out of the cities and factories of their own republic.
     The coloniser had restricted the residence registration of Chechens in Grozny as early as 1958; historians Ya.
@@ -35,6 +28,11 @@ description:
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "Already in 1979 up to 28% of all able-bodied inhabitants of the Chechen-Ingush ASSR, according to official statistics, derived their main income from work on their personal household plots, that is, were in fact unemployed. Ten years later the level of hidden unemployment, by some estimates, had risen to 40%"(Citation: 125).
+  pl: |-
+    W latach 1965-1989 kolonizator prawem i decyzjami administracji trzymał Czeczenów z dala od miast i fabryk ich własnej republiki.
+    Kolonizator ograniczył meldowanie Czeczenów w Groznym już w 1958 roku; historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „ograniczenia te faktycznie przestały obowiązywać dopiero w latach 80. XX w.”(Citation: 125).
+    Historyczka A. B. Kuzniecowa pisze, że na początku lat siedemdziesiątych „kierownictwo CzIASRR [republiki czeczeńsko-inguskiej] (w uzgodnieniu z centrum związkowym [Moskwą]), ogłosiło, że zasoby pracy republiki (czytaj – bezrobotnych) – należy wykorzystywać na miejscu”(Citation: 265).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Już w 1979 r. do 28% wszystkich zdolnych do pracy mieszkańców Czeczeńsko-Inguskiej ASRR, według oficjalnych statystyk, czerpało główny dochód z pracy w przydomowym gospodarstwie, tj. faktycznie było bezrobotnymi. Po dziesięciu latach poziom ukrytego bezrobocia, według niektórych szacunków, wzrósł do 40%”(Citation: 125).
   uk: |-
     У 1965-1989 роках колонізатор законом і рішеннями адміністрації тримав чеченців поза містами й заводами власної республіки.
     Колонізатор обмежив прописку чеченців у Грозному ще в 1958 році; історики Я. З. Ахмадов та Е. Х. Хасмагомадов пишуть: «ці обмеження фактично перестали діяти лише у 80-х рр. XX ст.»(Citation: 125).

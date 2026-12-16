@@ -3,15 +3,18 @@ id: C1167
 created: 2026-07-31
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1852-01-04
 last_seen: 1857-12-31
 contributors: []
-name:
-  en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-  uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-  ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+name: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 description:
+  cs: |-
+    V letech 1852-1857 impérium hladem nutilo Velké Čečensko (rovinnou východní část Čečenska) k podřízení nebo k odchodu z půdy.
+    Období otevřela zimní výprava Barjatinského, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů), - imperiální historik Volkonskij, její účastník, vydal své vyprávění pod názvem „Pogrom Čečenska“; úkol oddílu o více než deseti tisících bajonetů zapsal takto: „rozbít nepřátelské shluky, zničit všechny prostředky obživy obyvatel i nepřítele a potom jednat podle okolností“(Citation: 119).
+    Ničení jídla se stalo doktrínou: Voroncov, místodržící a vrchní velitel na Kavkaze, v přípisu ministru války Černyševovi z 28. srpna 1852 hlásil, že Čečenci zbavení osevu a sena „musí - buď se přesídlit do našich hranic, nebo odejít do samé hloubi hor“(Citation: 107).
+    Už v březnu psal Voroncov Barjatinskému: „nedovolíme jim sít ani kosit, pokud neprojeví poslušnost“ - dopis z 21. března 1852 uvádí historik N. I. Pokrovskij(Citation: 129); historici J. Z. Achmadov a E. Ch. Chasmagomadov podávají tutéž politiku formulí z proklamací - velení Čečence varovalo, že jim nedovolí „ani orat, ani sít“, a uzavírají: „Tento slib byl dodržen doslova a v letech 1856-1857 nastal v Čečensku hlad, jaký Čečenci téměř nikdy nepoznali“(Citation: 125).
+    V témže období si impérium kupovalo špičky odporu - Bata Šamurzajev, Šamilův naíb (místodržící imáma, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání), který na podzim 1851 přešel k impériu, dostal hodnost, penzi a půdu „jako příklad pro další možné přeběhlíky“(Citation: 125) - a budovalo instituce podřízení: v roce 1852 byl v pevnosti Groznaja zřízen „Čečenský lidový soud“, který vypracoval „Pravidla pro správu podrobených Čečenců“(Citation: 125).
   en: |-
     In 1852-1857 the empire used famine to force Greater Chechnya (the lowland eastern part of Chechnya) into submission or off its land.
     The period was opened by the winter expedition of Baryatinsky, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi) - imperial historian Volkonsky, its participant, published his account under the title "The Pogrom of Chechnya"; the task of the detachment of more than ten thousand bayonets he recorded thus: "to smash the enemy hordes, destroy all means of subsistence of the inhabitants and the enemy, and then act according to circumstances"(Citation: 119).
@@ -20,6 +23,12 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov convey the same policy in the formula of the proclamations - the command warned the Chechens that it would let them "neither plow nor sow," and conclude: "This promise was kept in the literal sense, and in 1856-1857 a famine set in in Chechnya such as the Chechens had almost never known"(Citation: 125).
     In the same period the empire was buying up the leadership of the resistance - Bata Shamurzayev, a naib of Shamil (deputy of the Imam, leader of the highlanders' resistance of Dagestan and Chechnya to the Russian conquest), who went over to the empire in the autumn of 1851, received a rank, a pension and land "as an example for other potential defectors"(Citation: 125) - and was building institutions of subordination: in 1852 in the Groznaya fortress the "Chechen People's Court" was instituted, which worked out the "Rules for the Governance of Submissive Chechens"(Citation: 125).
+  pl: |-
+    W latach 1852-1857 imperium głodem zmuszało Wielką Czeczenię (równinną wschodnią część Czeczenii) do podporządkowania się albo do odejścia z ziemi.
+    Okres otworzyła zimowa ekspedycja Bariatinskiego, który dowodził na lewym skrzydle Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), - imperialny historyk Wołkonski, jej uczestnik, wydał swoją relację pod tytułem „Pogrom Czeczenii”; zadanie oddziału liczącego ponad dziesięć tysięcy bagnetów zapisał tak: „rozbić nieprzyjacielskie hordy, zniszczyć wszystkie środki wyżywienia mieszkańców i nieprzyjaciela, a potem działać stosownie do okoliczności”(Citation: 119).
+    Niszczenie żywności stało się doktryną: Woroncow, namiestnik i głównodowodzący na Kaukazie, w piśmie do ministra wojny Czernyszowa z 28 sierpnia 1852 roku zameldował, że pozbawieni zasiewów i siana Czeczeni „muszą - albo przesiedlić się w nasze granice, albo odejść w samą głąb gór”(Citation: 107).
+    Jeszcze w marcu Woroncow pisał do Bariatinskiego: „nie pozwolimy im ani siać, ani kosić, jeśli nie okażą uległości” - list z 21 marca 1852 roku przytacza historyk N. I. Pokrowski(Citation: 129); historycy J. Z. Achmadow i E. Ch. Chasmagomadow oddają tę samą politykę formułą z proklamacji - dowództwo ostrzegało Czeczenów, że nie pozwoli im „ani orać, ani siać”, i podsumowują: „Tę obietnicę spełniono dosłownie, i w latach 1856-1857 w Czeczenii nastał głód, jakiego Czeczeni prawie nigdy nie znali”(Citation: 125).
+    W tym samym okresie imperium przekupywało przywódców oporu - Bata Szamurzajew, naib Szamila (namiestnik imama, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi), który przeszedł na stronę imperium jesienią 1851 roku, dostał rangę, pensję i ziemię „jako przykład dla innych potencjalnych zbiegów”(Citation: 125) - i budowało instytucje podporządkowania: w 1852 roku w twierdzy Groznaja utworzono „Czeczeński Sąd Ludowy”, który opracował „Zasady zarządzania pokornymi Czeczenami”(Citation: 125).
   uk: |-
     У 1852-1857 роках імперія голодом примушувала Велику Чечню (рівнинну східну частину Чечні) до підпорядкування або відходу з землі.
     Період відкрила зимова експедиція Барятинського, що командував на лівому фланзі Кавказької лінії (ланцюга імперських укріплень на землі нохчі), - імперський історик Волконський, її учасник, видав свою розповідь під заголовком «Погром Чечні»; завдання загону в понад десять тисяч багнетів він записав так: «розбити ворожі скупчення, знищити всі засоби продовольства жителів і ворога, і потім діяти відповідно до обставин»(Citation: 119).

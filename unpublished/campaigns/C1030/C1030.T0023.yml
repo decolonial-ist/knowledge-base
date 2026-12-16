@@ -1,29 +1,17 @@
 type: procedure
 id: C1030.T0023
 campaign:
-  C1030:
-    en: Institutional terror and filtration camps (1994–1996)
-    uk: Інституційний терор і фільтраційні табори (1994–1996)
-    ru: Институциональный террор и фильтрационные лагеря (1994–1996)
+  C1030: Institutional terror and filtration camps (1994–1996)
 created: 2026-04-20
 modified: 2026-04-20
 version: '1.0'
 technique:
-  T0023:
-    en: Filtration Camp System
-    uk: Система фільтраційних таборів
-    ru: Система фильтрационных лагерей
-people: nokhchi
+  T0023: Filtration Camp System
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
   en: 'Creation of a network, not provided for by law, of official filtration points and secret prisons ("zindans," earthen pits, railcars) for the mass detention of civilians(Citation: 27).'

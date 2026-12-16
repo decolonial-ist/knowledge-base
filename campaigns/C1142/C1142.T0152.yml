@@ -1,36 +1,34 @@
 type: procedure
 id: C1142.T0152
 campaign:
-  C1142:
-    en: Punitive devastation of the Nokhchi villages along the Sunzha and pitting neighboring peoples against them under Rtishchev (1813-1816)
-    uk: Каральне розорення присунженських селищ Нохчі та нацьковування проти них сусідніх народів за Ртіщева (1813-1816)
-    ru: Карательное разорение присунженских селений нохчи и стравливание против них соседних народов при Ртищеве (1813-1816)
+  C1142: Punitive devastation of the Nokhchi villages along the Sunzha and pitting neighboring peoples against them under Rtishchev (1813-1816)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0152:
-    en: Pitting Neighboring Peoples Against Each Other
-    uk: Нацьковування сусідніх народів
-    ru: Стравливание соседних народов
-people: nokhchi
+  T0152: Pitting Neighboring Peoples Against Each Other
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium štvalo proti Nochčiům sousední národy, aby jejich nepřátelstvím oslabovalo Čečence.
+    V roce 1816 Nochčiové v čele s Bejbulatem Tajmijevem zajali majora Švecova(Citation: 95).
+    V odpověď velitel na Těreku generál Delpozzo dopisem kumyckým vládcům Endireje, Aksaje a Kosteku naléhal, aby šli proti Čečencům do války: „prosím vás, radím vám, přikazuji vám, abyste se spojili v jedné mysli a jedné vůli, neprodleně silou zbraní vrátili zajatého majora Švecova, učinili přítrž loupežnému národu… přijali takové usnesení, které by Čečence dovedlo k slabosti, k poslušnosti vůči nám, k úplnému otroctví před vámi“(Citation: 101).
+    Kumyčtí vládci podepsali „Závazky“, v nichž se zavázali „ukončit všechna vzájemná nepřátelství… a vytvořit bratrství“, „nikoho z Čečenců… nepřijímat… ale všude, kde se s ním kdo setká, ho zabít nebo živého předat nejbližšímu ruskému velení“, a nepouštět k nim žádné zboží(Citation: 101).
   en: |-
     The Russian Empire set neighboring peoples against the Nokhchi in order to weaken the Chechens through their enmity.
     In 1816, the Nokhchi led by Beibulat Taimiev took Major Shvetsov prisoner(Citation: 95).
     In response, the commander on the Terek, General Delpozzo, in a letter to the Kumyk lords of Endirey, Aksai, and Kostek, pressed them to go to war against the Chechens: «I ask you, I advise you, I order you to form among yourselves one council, one will, to return immediately by force of arms the captive Major Shvetsov, to put an end to the brigand people… to adopt such a resolution as would reduce the Chechens to weakness, to obedience to us, to complete slavery before you»(Citation: 101).
     The Kumyk lords signed «Obligations» in which they pledged «to cease all mutual enmities… and to form a brotherhood», «to receive none of the Chechens… but wherever any of them is encountered, to kill him or deliver him alive to the nearest Russian authorities», and to let no goods pass through to them(Citation: 101).
+  pl: |-
+    Imperium Rosyjskie szczuło na Nochczi sąsiednie narody, żeby ich wrogością osłabiać Czeczenów.
+    W 1816 roku Nochczi pod wodzą Bejbułata Tajmijewa wzięli do niewoli majora Szwiecowa(Citation: 95).
+    W odpowiedzi dowodzący nad Terekiem generał Delpozzo listem do kumyckich władców Endireju, Aksaju i Kosteku naciskał, żeby poszli wojną na Czeczenów: „proszę was, radzę, rozkazuję wam, byście mieli jedną myśl i jedną wolę, natychmiast siłą broni odzyskali wziętego do niewoli majora Szwiecowa, położyli kres rozbójniczemu narodowi… przyjęli takie postanowienie, które doprowadziłoby Czeczenów do słabości, posłuszeństwa wobec nas, całkowitego niewolnictwa wobec was”(Citation: 101).
+    Kumyccy władcy podpisali „Zobowiązania”, w których zobowiązali się „zaprzestać wszelkich wzajemnych waśni… i zawiązać braterstwo”, „nikogo z Czeczenów… nie przyjmować… lecz wszędzie, gdzie tylko się go napotka, zabić albo dostarczyć żywego najbliższemu rosyjskiemu dowództwu”, i nie przepuszczać do nich żadnych towarów(Citation: 101).
   uk: |-
     Російська імперія нацьковувала на Нохчі сусідні народи, щоб їхньою ворожнечею послаблювати Чеченців.
     1816 року Нохчі на чолі з Бейбулатом Таймієвим узяли в полон майора Швецова(Citation: 95).

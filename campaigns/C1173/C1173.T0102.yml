@@ -1,31 +1,24 @@
 type: procedure
 id: C1173.T0102
 campaign:
-  C1173:
-    en: 'Colonial oil: the seizure of the Grozny subsoil and the rent of the Cossack host (1845-1917)'
-    uk: 'Колоніальна нафта: вилучення грозненських надр і рента козацького війська (1845-1917)'
-    ru: 'Колониальная нефть: изъятие грозненских недр и рента казачьего войска (1845-1917)'
+  C1173: 'Colonial oil: the seizure of the Grozny subsoil and the rent of the Cossack host (1845-1917)'
 created: 2026-08-05
 modified: 2026-08-05
 version: '1.0'
 technique:
-  T0102:
-    en: Resource Exploitation
-    uk: Ресурсна експлуатація
-    ru: Ресурсная эксплуатация
-people: nokhchi
+  T0102: Resource Exploitation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Těrské kozácké vojsko Ruského impéria pronajímalo ropným společnostem odňatou čečenskou půdu a žilo z renty z cizího nerostného bohatství: roku 1899 se na pozemcích vojska vytěžilo asi 21,9 milionu pudů ropy z 26,22 milionu celkové těžby a jen za tento rok společnosti vojsku vyplatily 631,8 tisíce rublů(Citation: 125).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: největším vlastníkem ropných pozemků se stalo právě vojsko, samo netěžilo a obvyklé podmínky pronájmu činily 150 rublů ročně za děsjatinu (děsjatina - o něco víc než hektar) plus „od 2 do 6 kopějek z každého pudu vytěžené ropy“(Citation: 125).
+    Historička Z. Ch. Ibragimova zaznamenává vývoj: kapitál vojska vzrostl od roku 1877 do roku 1900 ze 400 tisíc na 3 miliony rublů - „Byl to výsledek příjmů z ropných pozemků“(Citation: 251).
+    Měřítko určilo samo naleziště: 27. srpna 1895 dal Achverdovův vrt č. 7 „fontánu neuvěřitelné síly, která dávala až 1 milion pudů denně... Hukot a pach ropy byly znát na 15 verst od ložiska“(Citation: 254).
   en: |-
     The Terek Cossack Host of the Russian Empire leased out the seized Chechen lands to oil companies and lived on rent from another people's subsoil: in 1899 about 21.9 million of the 26.22 million puds of total output were extracted on the host's lands, and in that year alone the companies paid the host 631.8 thousand rubles(Citation: 125).
     Historians Ya.
@@ -34,6 +27,11 @@ description:
     Historian Z. Kh.
     Ibragimova records the dynamic: the host's capital grew from 400 thousand rubles in 1877 to 3 million in 1900 - "This was the result of receiving income from the oil-bearing lands"(Citation: 251).
     The scale was set by the field itself: on 27 August 1895 well No. 7 of Akhverdov's company gave "a gusher of incredible force, yielding up to 1 million puds a day... The roar and the smell of oil could be sensed 15 versts from the field"(Citation: 254).
+  pl: |-
+    Terskie Wojsko Kozackie Imperium Rosyjskiego wydzierżawiało odebrane czeczeńskie ziemie spółkom naftowym i żyło z renty z cudzych złóż: w 1899 roku na ziemiach wojska wydobyto około 21,9 miliona pudów ropy z 26,22 miliona całego wydobycia, i tylko za ten rok spółki wypłaciły wojsku 631,8 tysiąca rubli(Citation: 125).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: największym właścicielem działek roponośnych okazało się właśnie wojsko, samo wydobycia nie prowadziło, a zwykłe warunki dzierżawy wynosiły 150 rubli rocznie za dziesięcinę (dziesięcina - nieco ponad hektar) plus „od 2 do 6 kopiejek od każdego puda wydobytej ropy”(Citation: 125).
+    Historyczka Z. Ch. Ibragimowa odnotowuje wzrost: kapitały wojska od 1877 do 1900 roku urosły z 400 tysięcy do 3 milionów rubli - „Był to wynik dochodów z ziem roponośnych”(Citation: 251).
+    Skalę wyznaczyło samo pole naftowe: 27 sierpnia 1895 roku odwiert nr 7 Achwerdowa dał „fontannę niewiarygodnej siły, która dawała do 1 mln pudów na dobę... Huk było słychać, a zapach ropy czuć 15 wiorst od złoża”(Citation: 254).
   uk: |-
     Терське козацьке військо Російської імперії здавало відібрані чеченські землі в оренду нафтовим компаніям і жило рентою з чужих надр: у 1899 році на землях війська видобуто близько 21,9 мільйона пудів нафти з 26,22 мільйона загального видобутку, і тільки за цей рік компанії виплатили війську 631,8 тисячі рублів(Citation: 125).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: найбільшим власником нафтоносних ділянок виявилося саме військо, розробки воно само не вело, а звичайні умови оренди становили 150 рублів на рік за десятину (десятина - трохи більше гектара) плюс «від 2 до 6 копійок з кожного пуда видобутої нафти»(Citation: 125).

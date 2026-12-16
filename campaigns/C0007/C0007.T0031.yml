@@ -1,35 +1,31 @@
 type: procedure
 id: C0007.T0031
 campaign:
-  C0007:
-    en: Kolomak Articles (1687)
-    uk: Коломацькі статті (1687)
-    ru: Коломакские статьи (1687)
+  C0007: Kolomak Articles (1687)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0031:
-    en: Restriction of Sovereignty
-    uk: Обмеження суверенітету
-    ru: Ограничение суверенитета
-people: ukrainians
+  T0031: Restriction of Sovereignty
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Systematická demontáž demokratických institucí autonomie.
+    Moskva kozákům kategoricky zakázala samostatně si volit vůdce a vést nezávislou zahraniční politiku: „a bez pokorné prosby a bez ukazu velkých panovníků... hetmana nevolit... a sami od sebe... nikomu nic nepsat“(Citation: 4).
+    Zrušení historického práva poskytovat azyl: autonomii donutili plnit funkce moskevského represivního aparátu a vydávat uprchlíky: „a ty uprchlíky a lidi všech stavů nepřijímat a u sebe je nedržet“(Citation: 4).
   en: |-
     The systematic dismantling of the autonomy's democratic institutions.
     Moscow categorically forbade the Cossacks to elect their leaders independently and to conduct an independent foreign policy: "and without a petition and without a decree of the great sovereigns... a hetman shall not be elected... nor shall they, on their own... write anything to anyone"(Citation: 4).
     The abolition of the historical right to grant asylum: the autonomy was forced to perform the functions of the Muscovite punitive apparatus and to hand over fugitives: "and those fugitives and people of all ranks shall not be received, nor kept among them"(Citation: 4).
+  pl: |-
+    Systemowy demontaż demokratycznych instytucji autonomii.
+    Moskwa kategorycznie zakazała Kozakom samodzielnie wybierać przywódców i prowadzić niezależną politykę zagraniczną: „a bez supliki i bez ukazu wielkich władców... hetmana nie wybierać... a od siebie im... do nikogo nic nie pisać”(Citation: 4).
+    Zniesienie historycznego prawa do udzielania schronienia: autonomię zmuszono, by pełniła funkcje moskiewskiego aparatu karnego i wydawała zbiegów: „i tych zbiegów ani ludzi żadnego stanu nie przyjmować, i u siebie ich nie trzymać”(Citation: 4).
   uk: |-
     Системний демонтаж демократичних інститутів автономії.
     Москва категорично заборонила козакам самостійно обирати лідерів і вести незалежну зовнішню політику: «а без чолобиття і без указу великих государів... гетьмана не обирати... а від себе їм... ні до кого нічого не писати»(Citation: 4).

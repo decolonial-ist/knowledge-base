@@ -1,34 +1,28 @@
 type: procedure
 id: C0006.T0024
 campaign:
-  C0006:
-    en: Publication of the "Synopsis" (1674)
-    uk: Видання «Синопсиса» (1674)
-    ru: Издание «Синопсиса» (1674)
+  C0006: Publication of the "Synopsis" (1674)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0024:
-    en: Justification Through Religion
-    uk: Виправдання через релігію
-    ru: Оправдание через религию
-people: ukrainians
+  T0024: Justification Through Religion
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0011:
-    en: Moscow Patriarchate
-    uk: Московський патріархат
-    ru: Московский патриархат
+  S0011: Moscow Patriarchate
 contributors: []
 description:
+  cs: |-
+    Imperiální historický mýtus stál přímo na náboženské manipulaci: expanze se ospravedlňovala konceptem náboženské jednoty.
+    Autor konstruoval ideologém, aby mohl „dát moskevskému carovi motivaci pokračovat v boji s Republikou obou národů za osvobození zbylé části ‚jednotného pravoslavného národa‘ z moci katolíků“(Citation: 184).
   en: |-
     The imperial historical myth was directly based on religious manipulation: expansion was justified by the concept of religious unity.
     The author constructed an ideologeme in order "to give the Muscovite tsar the motivation to continue the struggle with the Polish-Lithuanian Commonwealth for the liberation from Catholic rule of the remaining part of the 'single Orthodox people'"(Citation: 184).
+  pl: |-
+    Imperialny mit historyczny opierał się wprost na manipulacji religijnej: ekspansję usprawiedliwiano koncepcją jedności religijnej.
+    Autor konstruował ideologem, żeby „dać moskiewskiemu carowi motywację do dalszej walki z Rzecząpospolitą o wyzwolenie spod władzy katolików pozostałej części «jednego prawosławnego narodu»”(Citation: 184).
   uk: |-
     Імперський історичний міф прямо базувався на релігійній маніпуляції: експансія виправдовувалася концептом релігійної єдності.
     Автор конструював ідеологему, щоб «дати московському цареві мотивацію для продовження боротьби з Річчю Посполитою за визволення з-під влади католиків решти „єдиного православного народу“»(Citation: 184).

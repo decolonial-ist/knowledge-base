@@ -1,35 +1,31 @@
 type: procedure
 id: C1166.T0052
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0052:
-    en: Expropriation of Resources
-    uk: Вилучення ресурсів
-    ru: Изъятие ресурсов
-people: nokhchi
+  T0052: Expropriation of Resources
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Země vysídlených společenství Malého Čečenska (rovinné a podhorské západní části Čečenska) připadala impériu.
+    Generál Slepcov v hlášení generálu Iljinskému ze 4. října 1850 shrnul výsledek sestěhování horských aulů: „bohaté země mezi Sunžou a Ruskou cestou připadly do ničím neomezené držby vlády, takže celá rovina Malého Čečenska je nyní zcela vyčištěna od nepřátelského obyvatelstva“(Citation: 107).
+    „Ničím neomezená držba“ je formulace samotného hlášení: země byla vzata bez jakéhokoli úředního vyřízení práv dřívějších vlastníků.
   en: |-
     The land of the evicted communities of Lesser Chechnya (the lowland-piedmont western part of Chechnya) passed to the empire.
     General Sleptsov, in a report to General Ilyinsky of 4 October 1850, summed up the displacement of the mountain auls: "the rich lands between the Sunzha and the Russian road have passed into the unaccountable possession of the government, so that the entire plain of Lesser Chechnya is now completely cleared of the hostile population"(Citation: 107).
     "Unaccountable possession" is the report's own formula: the land was taken without any registration of the former owners' rights.
+  pl: |-
+    Ziemia wysiedlonych wspólnot Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii) przechodziła w ręce imperium.
+    Generał Slepcow w raporcie dla generała Iljinskiego z 4 października 1850 roku podsumował przesiedlenie górskich aułów: „bogate ziemie między Sunżą a Rosyjską drogą dostały się w nieograniczone władanie rządu, tak że cała równina Małej Czeczenii jest teraz zupełnie oczyszczona z wrogiej ludności”(Citation: 107).
+    „Nieograniczone władanie” to formuła samego raportu: ziemię zabrano bez jakiegokolwiek uregulowania praw dawnych właścicieli.
   uk: |-
     Земля виселених товариств Малої Чечні (рівнинно-передгірної західної частини Чечні) відходила імперії.
     Генерал Слєпцов рапортом генералу Іллінському від 4 жовтня 1850 року підбив підсумок зселення гірських аулів: «багаті землі між Сунжею і Російською дорогою дісталися в беззвітне володіння уряду, так що вся площина Малої Чечні нині цілком очищена від ворожого населення»(Citation: 107).

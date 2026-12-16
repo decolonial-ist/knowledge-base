@@ -1,31 +1,90 @@
 type: procedure
 id: C1193.T0168
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0168:
-    en: Impunity of Perpetrators
-    uk: Безкарність виконавців
-    ru: Безнаказанность исполнителей
-people: nokhchi
+  T0168: Impunity of Perpetrators
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Moskva po celou válku chránila své vojáky, milicionáře a velitele okupačních vojsk před odpovědností za zločiny proti Čečencům.
+
+    V Ičkerii vystupoval velitel vnitřních vojsk ruského ministerstva vnitra (předchůdců dnešní Rosgvardie) Škirko pod příjmením „Širokov“ a náčelník jejich štábu Lvov - jako „generál Jagodin“.
+    Zástupci velitele okupačních vojsk Romanov a Labunec si říkali „Antonov“ a „Alexejev“(Citation: 27)(Citation: 1136).
+
+    Vojenští prokurátoři uzavírali případy lidí, které ruští vojáci zastřelili v autech u kontrolních stanovišť, a odvolávali se na články 23 a 27 ruského zákona o vnitřních vojscích ministerstva vnitra(Citation: 27).
+
+    17. prosince 1994 ruští vojáci rozstříleli kolonu uprchlíků z Grozného u stanice Něstěrovskaja v Ingušsku ovládaném Ruskem.
+    Ruští prokurátoři případ přerušili, protože nenašli viníky(Citation: 27).
+
+    3. ledna 1995 ruští letci bombardovali Aršty, vesnici v Ingušsku, kde žili převážně Čečenci (více: „Kolektivní tresty“), a při druhém bombardování, 18. dubna, tam zabili tři ženy.
+    Ruští prokurátoři oba případy uzavřeli, protože v nich nenašli zločin(Citation: 27).
+    14. ledna 1995 tajemník Bezpečnostní rady Ruska Lobov řekl, že pravdu o bombardování Grozného má zjistit zvláštní komise.
+    Rusko takovou komisi nevytvořilo(Citation: 27).
+
+    24. ledna 1995 se v Grozném stali nezvěstnými dva synové Chusejna Chamidova.
+    2. dubna otec rozkopal jámu na dvoře domu v Majakovského ulici, kde předtím sídlil útvar vnitřních vojsk ruského ministerstva vnitra, a našel jejich těla (více: „Vraždění zajatců a zadržených“).
+    Prokuratura loutkové vlády zahájila trestní řízení a shromáždila důkazy.
+    Ruští vojenští prokurátoři řízení přerušili, protože nenašli viníky(Citation: 27).
+    24. dubna 1996 Chusejn Chamidov, který od ledna 1995 hledal v Ičkerii nezvěstné lidi, vypověděl před veřejným tribunálem ruské nadace Glasnosť v Moskvě: „Není ani jeden případ, který by byl vyšetřen a doveden k soudu… když jim předáváš dokumenty, předáváš oznámení o nějakém spáchaném zločinu, říkají: ‚A vy řekněte, kdo to udělal, vojáci ruské činné armády, nebo SOBRu [milicejní speciální jednotky], nebo ministerstva vnitra‘… A kdo má vědět, kdo zločin spáchal — uniformu mají jednu a tutéž. A na tomto základě nás odmítají“(Citation: 988).
+
+    Ruské soudy daly kapitánovi 81. pluku vnitřních vojsk ruského ministerstva vnitra Polivcevovi čtyři roky za vraždu čtyř Čečenců v Grozném 25. ledna 1995(Citation: 27).
+
+    7.-8. dubna 1995 ruská vnitřní vojska útočila na Samašky, vesnici na západě Ičkerie, a zabila 103 čečenských civilistů (více: „Masové vraždění civilistů“).
+    12. dubna se plukovník ruského ministerstva vnitra na stanovišti u vesnice představil ochráncům lidských práv jako Oblomov, ačkoli na řemeni jeho samopalu bylo napsáno příjmení „Jelanskij“.
+    19. dubna ruský prokurátor Džapov řekl pozorovateli ruské lidskoprávní organizace Memorial Andreji Blinušovovi, že neví, jak pohnat k odpovědnosti příslušníky speciálních jednotek ministerstva vnitra.
+    Pozorovatel si podle prokurátorových slov zapsal do deníku: „speciální jednotky ministerstva vnitra, které odcházejí z Čečenska, ničí veškerou svou dokumentaci o tom, co na území této republiky dělaly. Tyto jednotky často působí v maskách, bez jakýchkoli rozlišovacích znaků na uniformách, všichni důstojníci používají místo pravých příjmení dva až tři pseudonymy“(Citation: 1136).
+    27. dubna zastupující generální prokurátor Ruska Iljušenko zahájil trestní řízení o vraždách a žhářství ve vesnici(Citation: 1136).
+    V polovině května ruští vojenští vyšetřovatelé vyslechli část poškozených a svědků, ale hroby neotevírali a do Samašek už nepřijeli.
+    14. ledna 1997 prokurátoři případ uzavřeli.
+    21. listopadu 1997 uvedl zástupce hlavního vojenského prokurátora Ruska Smirnov Memorialu důvod: „vojáci jednali ve stavu krajní nouze a nutné obrany“(Citation: 27).
+
+    Ruský voják Veršinin dostal od soudu tři roky za to, že 17. dubna 1995 zastřelil chlapce Zelimchana Dědijeva ve stanici Petropavlovskaja severovýchodně od Grozného(Citation: 27).
+    14. června 1995 Generální prokuratura Ruska nařízením č. 15-6-95 přikázala prokurátorovi loutkové vlády v Grozném, aby případy zločinů ruských vojáků předával ruským vojenským prokurátorům, jen pokud jsou fakta zjištěna nesporně.
+    4. července 1996 prokurátor této vlády napsal generálnímu prokurátorovi Ruska Skuratovovi, že mu ruští prokurátoři vrátili 112 případů bez vyšetřování, protože v nich nenašli nesporné důkazy viny.
+    V dopise se píše, že nejmenovaní velitelé přikazovali nepouštět vyšetřovatele do vojenských útvarů a na kontrolní stanoviště(Citation: 27).
+    Vojáci Korovin, Šulin a Petrov dostali 14, šest a tři roky za to, že v noci na 7. července 1995 zabili dva Čečence v osadě Rodina u svého útvaru(Citation: 1367)(Citation: 27).
+    Ruští vojáci nepouštěli do svých útvarů vyšetřovatele loutkové prokuratury, kteří vyšetřovali vraždu sedmi Čečenců z rodiny Čapanovových ve vesnici Prigorodnoje u Grozného 7. července 1995.
+    V lednu 1996 loutková prokuratura případ přerušila(Citation: 27).
+    17. prosince 1996 dal soud příslušníkovi ruské milicejní speciální jednotky Permjakovovi podmíněně rok a půl za „zabití z nedbalosti“ Zaurbeka Uzujeva, kterého Permjakov 8. září 1995 zastřelil na kontrolním stanovišti během shromáždění za nezávislost Ičkerie(Citation: 27).
+    Vojenští prokurátoři přerušili případ bombardování Rošni-Ču, vesnice jihozápadně od Grozného, v říjnu 1995(Citation: 27).
+
+    Vojenští prokurátoři uzavřeli případ vraždy Šaripa Batajeva, Čečence z vesnice Aršty, kterého průzkumníci 693. pluku 58. armády Ruska zastřelili koncem února 1996.
+    Podle verze prokurátorů se velitel průzkumníků bránil(Citation: 27).
+    Na jaře 1996 ruští prokurátoři nezahájili trestní řízení o tom, jak okupanti v březnu vypálili Sernovodsk a zničili Samašky, vesnice na západě Ičkerie(Citation: 988).
+    30. června 1996 vojenský prokurátor Saprunov napsal prokuratuře loutkové vlády, že okupanti cestou do Pjatigorsku, města na jihu Ruska, zbili polovinu z 91 Čečenců ze Samašek, které ruští vojáci 15. března nezákonně zadrželi (více: „Mučení a týrání“)(Citation: 657)(Citation: 1152).
+    V březnu 1997 ruští prokurátoři případ přerušili, protože nenašli viníky: ti, kdo zadržovali, byli „s maskami na obličejích, a proto je jejich identifikace nemožná“(Citation: 27).
+    10. prosince 1996 prokurátor Hlavní vojenské prokuratury Ruska Sinicyn odpověděl na žádost Memorialu vyšetřit, jak se vojáci vnitřních vojsk ruského ministerstva vnitra kryli civilisty v Samaškách v březnu 1996 a pacienty 9. městské nemocnice v Grozném v srpnu 1996 (více: „Využívání lidí jako ‚živého štítu‘“).
+    Sinicyn napsal, že zprávu ochránců lidských práv přeposlal prokurátorům severního Kavkazu, aby ji přiložili ke zprávám tisku(Citation: 657), a 21. listopadu 1997 zástupce hlavního vojenského prokurátora Smirnov odpověděl, že v Samaškách se lidé schovávali za obrněnou technikou před ostřelováním(Citation: 27).
+    Vojenští prokurátoři přerušili případy bombardování Katyr-Jurtu a Šalaži, vesnic jihozápadně od Grozného, v březnu a dubnu 1996 (více: „Nerozlišující útoky“)(Citation: 27).
+    Prokurátor okupačních vojsk Ševčenko, aniž vyjel na místo, prohlásil, že vojáci vnitřních vojsk ruského ministerstva vnitra, kteří 15. července 1996 na předměstí Grozného zastřelili v osobních autech neozbrojené lidi, použili zbraně správně(Citation: 1364)(Citation: 27).
+    V polovině července 1996 ruští vojáci drželi bez obvinění dva Čečence z Veděnského okresu na jihovýchodě Ičkerie v armádní cele v Chankale, hlavní základně okupačních vojsk na východním okraji Grozného, a na požadavek vojenských prokurátorů je propustili.
+    Prokuratura okupačních vojsk uznala za nezákonné jen toto zadržení, ale trestní řízení nezahájila, protože viník, velitel Chankaly, zahynul v bojích v srpnu 1996(Citation: 27).
+
+    8. srpna 1996 Hlavní vojenská prokuratura Ruska odpověděla poslanci ruského parlamentu Juliji Rybakovovi, že od 11. prosince 1994 prokurátoři zahájili 129 trestních řízení o zločinech okupantů proti civilistům v Ičkerii.
+    Z nich 21 případů prokurátoři předali soudům, 21 uzavřeli, 26 nedokončili a 61 přerušili - 48 proto, že nenašli viníky, a 13 proto, že nevěděli, kde obvinění jsou(Citation: 27).
+
+    29. září 1997 Správa vojenských soudů Ruska odpověděla na dotaz Memorialu, že za celou válku soudy odsoudily 18 vojáků a důstojníků, z nich sedm - za vraždy(Citation: 27).
+
+    26. července 1995 Výbor OSN pro lidská práva vyjádřil politování nad tím, že se nikdo nezodpovídal za kruté zacházení se zajatci a zadrženými v Ičkerii(Citation: 736).
+    Ve zprávě Human Rights Watch z ledna 1997 se píše, že Rusko systematicky porušovalo lidská práva a stejně systematicky nepohánělo viníky k odpovědnosti(Citation: 657).
+    Ochránci lidských práv z Memorialu píšou, že za celou válku Rusko nepohnalo k odpovědnosti ani jednoho vysokého velitele.
+    Podle jejich údajů ruské soudy nikoho neodsoudily za bombardování vesnic a měst Ičkerie, filtrační tábory, mučení, braní rukojmí a živý štít(Citation: 27).
+
+    Podle informací Human Rights Watch se ruská delegace na mírových jednáních v srpnu 1996 postavila proti tomu, aby se jednalo o odpovědnosti za zločiny(Citation: 657).
+    Po mírových dohodách v Chasavjurtu z 31. srpna 1996 (více: „Fiktivní smlouvy“)(Citation: 661) Rusko přesunulo prokuraturu okupačních vojsk do Dagestánu, který ovládalo.
+    Ochránci lidských práv z Memorialu píšou, že potom prokurátoři téměř přestali vyšetřovat zločiny ruských vojáků a milicionářů(Citation: 27).
+    12. března 1997 poslanci v Moskvě usnesením č. 1199-II vyhlásili amnestii za zločiny spojené s válkou v Ičkerii(Citation: 1315).
+    Podle této amnestie ruští prokurátoři zastavovali nedokončené případy zločinů okupantů(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Throughout the war, Moscow shielded its soldiers, police officers and commanders of the occupation troops from responsibility for crimes against Chechens.
@@ -97,6 +156,77 @@ description:
     Human rights defenders of Memorial write that after this the prosecutors almost stopped investigating crimes by Russian servicemen and police officers(Citation: 27).
     On 12 March 1997, deputies in Moscow, by resolution No. 1199-II, declared an amnesty for crimes connected with the war in Ichkeria(Citation: 1315).
     Under this amnesty, Russian prosecutors terminated unfinished cases on crimes by the occupiers(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Moskwa przez całą wojnę chroniła swoich żołnierzy, milicjantów i dowódców wojsk okupacyjnych przed odpowiedzialnością za zbrodnie przeciw Czeczenom.
+
+    W Iczkerii dowódca wojsk wewnętrznych MSW Rosji (poprzedników dzisiejszej Rosgwardii) Szkirko występował pod nazwiskiem „Szyrokow”, a szef ich sztabu Lwow - jako „generał Jagodin”.
+    Zastępcy dowódcy wojsk okupacyjnych Romanow i Łabuniec używali nazwisk „Antonow” i „Aleksiejew”(Citation: 27)(Citation: 1136).
+
+    Prokuratorzy wojskowi umarzali sprawy dotyczące ludzi, których rosyjscy żołnierze rozstrzelali w samochodach przy punktach kontrolnych, i powoływali się na artykuły 23 i 27 rosyjskiej ustawy o wojskach wewnętrznych MSW(Citation: 27).
+
+    17 grudnia 1994 roku rosyjscy wojskowi rozstrzelali kolumnę uchodźców z Groznego koło stanicy Niestierowskaja w kontrolowanej przez Rosję Inguszetii.
+    Rosyjscy prokuratorzy zawiesili sprawę, nie znajdując winnych(Citation: 27).
+
+    3 stycznia 1995 roku rosyjscy lotnicy bombardowali Arszty, wieś w Inguszetii, gdzie mieszkali głównie Czeczeni (więcej: „Kary zbiorowe”), a przy drugim bombardowaniu, 18 kwietnia, zabili tam trzy kobiety.
+    Rosyjscy prokuratorzy umorzyli obie sprawy, nie znajdując przestępstwa(Citation: 27).
+    14 stycznia 1995 roku sekretarz Rady Bezpieczeństwa Rosji Łobow powiedział, że prawdę o bombardowaniach Groznego powinna ustalić specjalna komisja.
+    Rosja takiej komisji nie powołała(Citation: 27).
+
+    24 stycznia 1995 roku w Groznym zaginęli dwaj synowie Chusejna Chamidowa.
+    2 kwietnia ojciec rozkopał dół na podwórzu domu przy ulicy Majakowskiego, gdzie wcześniej stacjonowała jednostka wojsk wewnętrznych MSW Rosji, i znalazł ich ciała (więcej: „Zabijanie jeńców i zatrzymanych”).
+    Prokuratura marionetkowego rządu wszczęła sprawę i zebrała dowody.
+    Rosyjscy prokuratorzy wojskowi zawiesili ją, nie znajdując winnych(Citation: 27).
+    24 kwietnia 1996 roku Chusejn Chamidow, który od stycznia 1995 roku szukał zaginionych ludzi w Iczkerii, opowiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Moskwie: „Nie ma ani jednej sprawy zbadanej i doprowadzonej do sądu… kiedy przekazujesz im dokumenty, przekazujesz zgłoszenie o jakimś popełnionym przestępstwie, mówią: «A wy powiedzcie, kto to zrobił, żołnierze rosyjskiej armii czynnej czy SOBR-u [specnazu milicji], czy MSW»… A kto to wie, kto popełnił przestępstwo — mundury mają jednakowe. I na tej podstawie nam odmawiają”(Citation: 988).
+
+    Rosyjskie sądy dały kapitanowi 81 pułku wojsk wewnętrznych MSW Rosji Poliwcewowi cztery lata za zabójstwo czterech Czeczenów w Groznym 25 stycznia 1995 roku(Citation: 27).
+
+    7-8 kwietnia 1995 roku rosyjskie wojska wewnętrzne szturmowały Samaszki, wieś na zachodzie Iczkerii, i zabiły 103 czeczeńskich cywilów (więcej: „Masowe zabójstwa cywilów”).
+    12 kwietnia pułkownik MSW Rosji na posterunku pod wsią przedstawił się obrońcom praw człowieka jako Obłomow, choć na pasie jego automatu było napisane nazwisko „Jełanski”.
+    19 kwietnia rosyjski prokurator Dżapow powiedział obserwatorowi rosyjskiej organizacji obrony praw człowieka „Memoriał” Andriejowi Blinuszowowi, że nie wie, jak pociągnąć do odpowiedzialności funkcjonariuszy jednostek specjalnych MSW.
+    Obserwator zapisał w dzienniku ze słów prokuratora: „jednostki specjalne MSW, które wychodzą z Czeczenii, niszczą całą swoją dokumentację dotyczącą ich działań na terytorium tej republiki. Pododdziały te działają często w maskach, bez żadnych oznaczeń na mundurach, wszyscy oficerowie zamiast prawdziwych nazwisk używają dwóch-trzech pseudonimów”(Citation: 1136).
+    27 kwietnia pełniący obowiązki prokuratora generalnego Rosji Iljuszenko wszczął sprawę o zabójstwa i podpalenia we wsi(Citation: 1136).
+    W połowie maja rosyjscy śledczy wojskowi przesłuchali część poszkodowanych i świadków, ale grobów nie otwierali i do Samaszek więcej nie przyjechali.
+    14 stycznia 1997 roku prokuratorzy umorzyli sprawę.
+    21 listopada 1997 roku zastępca głównego prokuratora wojskowego Rosji Smirnow podał „Memoriałowi” przyczynę: „żołnierze działali w stanie wyższej konieczności i obrony koniecznej”(Citation: 27).
+
+    Rosyjski wojskowy Wierszynin dostał od sądu trzy lata za to, że 17 kwietnia 1995 roku zastrzelił chłopca Zelimchana Dedijewa w stanicy Pietropawłowskaja na północny wschód od Groznego(Citation: 27).
+    14 czerwca 1995 roku Prokuratura Generalna Rosji zarządzeniem nr 15-6-95 nakazała prokuratorowi marionetkowego rządu w Groznym, by przekazywał rosyjskim prokuratorom wojskowym sprawy o zbrodnie rosyjskich żołnierzy tylko wtedy, gdy fakty ustalono bezspornie.
+    4 lipca 1996 roku prokurator tego rządu napisał do prokuratora generalnego Rosji Skuratowa, że rosyjscy prokuratorzy zwrócili mu 112 spraw bez śledztwa, nie znajdując w nich bezspornych dowodów winy.
+    W liście napisano, że bezimienni dowódcy rozkazywali nie wpuszczać śledczych do jednostek wojskowych i na punkty kontrolne(Citation: 27).
+    Żołnierze Korowin, Szulin i Pietrow dostali 14 lat, sześć lat i trzy lata za to, że w nocy z 6 na 7 lipca 1995 roku zabili dwóch Czeczenów w osiedlu Rodina koło swojej jednostki(Citation: 1367)(Citation: 27).
+    Rosyjscy wojskowi nie wpuszczali do swoich jednostek śledczych marionetkowej prokuratury, którzy badali zabójstwo siedmiorga Czeczenów z rodziny Czapanowów we wsi Prigorodnoje pod Groznym 7 lipca 1995 roku.
+    W styczniu 1996 roku marionetkowa prokuratura zawiesiła sprawę(Citation: 27).
+    17 grudnia 1996 roku sąd dał funkcjonariuszowi rosyjskiego specnazu milicji Piermiakowowi półtora roku w zawieszeniu za „nieumyślne zabójstwo” Zaurbeka Uzujewa, którego ten 8 września 1995 roku zastrzelił na punkcie kontrolnym podczas wiecu na rzecz niepodległości Iczkerii(Citation: 27).
+    Prokuratorzy wojskowi zawiesili sprawę o bombardowanie Roszni-Czu, wsi na południowy zachód od Groznego, w październiku 1995 roku(Citation: 27).
+
+    Prokuratorzy wojskowi umorzyli sprawę o zabójstwo Szaripa Batajewa, Czeczena z Arszty, którego zwiadowcy 693 pułku 58 Armii Rosji zastrzelili pod koniec lutego 1996 roku.
+    Według wersji prokuratorów dowódca zwiadowców się bronił(Citation: 27).
+    Wiosną 1996 roku rosyjscy prokuratorzy nie wszczęli sprawy karnej dotyczącej tego, jak okupanci w marcu spalili Siernowodsk i zburzyli Samaszki, wsie na zachodzie Iczkerii(Citation: 988).
+    30 czerwca 1996 roku prokurator wojskowy Saprunow napisał do prokuratury marionetkowego rządu, że okupanci pobili w drodze do Piatigorska, miasta na południu Rosji, połowę z 91 Czeczenów z Samaszek, których rosyjscy wojskowi bezprawnie zatrzymali 15 marca (więcej: „Tortury i znęcanie się”)(Citation: 657)(Citation: 1152).
+    W marcu 1997 roku rosyjscy prokuratorzy zawiesili sprawę, nie znajdując winnych: zatrzymujący byli „z maskami na twarzach, w związku z czym ich rozpoznanie jest niemożliwe”(Citation: 27).
+    10 grudnia 1996 roku prokurator Głównej Prokuratury Wojskowej Rosji Sinicyn odpowiedział na prośbę „Memoriału”, by zbadać, jak żołnierze wojsk wewnętrznych MSW Rosji zasłaniali się cywilami w Samaszkach w marcu 1996 roku i chorymi ze Szpitala Miejskiego nr 9 w Groznym w sierpniu 1996 roku (więcej: „Używanie ludzi jako „żywych tarcz””).
+    Sinicyn napisał, że przesłał raport obrońców praw człowieka prokuratorom Kaukazu Północnego, żeby dołączono go do doniesień prasy(Citation: 657), a 21 listopada 1997 roku zastępca głównego prokuratora wojskowego Smirnow odpowiedział, że w Samaszkach ludzie chowali się za pojazdami opancerzonymi przed ostrzałem(Citation: 27).
+    Prokuratorzy wojskowi zawiesili sprawy o bombardowania Katyr-Jurtu i Szałaży, wsi na południowy zachód od Groznego, w marcu i kwietniu 1996 roku (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+    Prokurator wojsk okupacyjnych Szewczenko, nie wyjeżdżając na miejsce, oświadczył, że żołnierze wojsk wewnętrznych MSW Rosji, którzy 15 lipca 1996 roku rozstrzelali w samochodach osobowych nieuzbrojonych ludzi na przedmieściu Groznego, użyli broni prawidłowo(Citation: 1364)(Citation: 27).
+    W połowie lipca 1996 roku rosyjscy żołnierze bez zarzutów trzymali dwóch Czeczenów z rejonu wedeńskiego na południowym wschodzie Iczkerii w wojskowej celi w Chankale, głównej bazie wojsk okupacyjnych na wschodnim skraju Groznego, i wypuścili ich na żądanie prokuratorów wojskowych.
+    Prokuratura wojsk okupacyjnych uznała za bezprawne tylko to zatrzymanie, ale sprawy nie wszczęła, bo winny, komendant Chankały, zginął w walkach w sierpniu 1996 roku(Citation: 27).
+
+    8 sierpnia 1996 roku Główna Prokuratura Wojskowa Rosji odpowiedziała deputowanemu do rosyjskiego parlamentu Julijowi Rybakowowi, że od 11 grudnia 1994 roku prokuratorzy wszczęli 129 spraw o zbrodnie okupantów przeciw cywilom w Iczkerii.
+    Z tych spraw prokuratorzy 21 przekazali do sądów, 21 umorzyli, 26 nie zakończyli, a 61 zawiesili - 48 dlatego, że nie znaleźli winnych, i 13 dlatego, że nie wiedzieli, gdzie są oskarżeni(Citation: 27).
+
+    29 września 1997 roku Zarząd Sądów Wojskowych Rosji odpowiedział na zapytanie „Memoriału”, że przez całą wojnę sądy skazały 18 żołnierzy i oficerów, w tym siedmiu - za zabójstwa(Citation: 27).
+
+    26 lipca 1995 roku Komitet Praw Człowieka ONZ wyraził ubolewanie, że nikt nie odpowiedział za okrutne traktowanie jeńców i zatrzymanych w Iczkerii(Citation: 736).
+    W raporcie Human Rights Watch ze stycznia 1997 roku napisano, że Rosja systematycznie łamała prawa człowieka i równie systematycznie nie pociągała winnych do odpowiedzialności(Citation: 657).
+    Obrońcy praw człowieka z „Memoriału” piszą, że przez całą wojnę Rosja nie pociągnęła do odpowiedzialności ani jednego wyższego dowódcy.
+    Według ich danych rosyjskie sądy nikogo nie skazały za bombardowania wsi i miast Iczkerii, obozy filtracyjne, tortury, branie zakładników i żywe tarcze(Citation: 27).
+
+    Według informacji Human Rights Watch na negocjacjach pokojowych w sierpniu 1996 roku rosyjska delegacja sprzeciwiła się temu, by omawiać odpowiedzialność za zbrodnie(Citation: 657).
+    Po porozumieniach pokojowych w Chasawjurcie z 31 sierpnia 1996 roku (więcej: „Fikcyjne traktaty”)(Citation: 661) Rosja przeniosła prokuraturę wojsk okupacyjnych do kontrolowanego przez siebie Dagestanu.
+    Obrońcy praw człowieka z „Memoriału” piszą, że potem prokuratorzy prawie przestali badać zbrodnie rosyjskich wojskowych i milicjantów(Citation: 27).
+    12 marca 1997 roku deputowani w Moskwie uchwałą nr 1199-II ogłosili amnestię za przestępstwa związane z wojną w Iczkerii(Citation: 1315).
+    Na mocy tej amnestii rosyjscy prokuratorzy umarzali niezakończone sprawy o zbrodnie okupantów(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Москва всю війну виводила своїх солдатів, міліціонерів і командирів окупаційних військ з-під відповідальності за злочини проти чеченців.

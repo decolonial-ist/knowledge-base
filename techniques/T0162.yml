@@ -4,19 +4,19 @@ created: 2026-08-06
 modified: 2026-08-29
 version: '1.2'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Reprisals against Prisoners and Detainees
-  uk: Розправи над полоненими й затриманими
-  ru: Расправы над пленными и задержанными
+  TA0004: Defense Impairment
+name: Reprisals against Prisoners and Detainees
 contributors: []
 description:
+  cs: |-
+    Agresoři se mohou krutě vypořádávat s lidmi, kteří se ocitli v jejich moci a aktivně se neúčastní bojů - s těmi, kdo se vzdávají, se zajatci a zadrženými, s vojáky i civilisty: vydávat rozkazy nedávat pardon, zabíjet při vzdávání, popravovat a týrat v zajetí.
+    Mezinárodní právo chrání tuto kategorii bezpodmínečně: společný článek 3 Ženevských úmluv se vztahuje na všechny, kdo se „přímo neúčastní nepřátelství“, včetně těch, kdo složili zbraně, a zadržených; úmyslné zabití válečného zajatce je „vážné porušení“ třetí úmluvy (článek 130), zabití civilisty v rukou strany konfliktu - čtvrté úmluvy (článek 147); Římský statut uznává tyto činy za válečné zločiny (články 8(2)(a)(i), 8(2)(b)(vi), 8(2)(b)(xii) a 8(2)(c)(i)) a útok na osoby vyřazené z boje je zakázán i pravidlem č. 47 studie Mezinárodního výboru Červeného kříže (MVČK) o obyčejovém právu.
   en: |-
     Aggressors may deal reprisals to people who have fallen into their power and take no active part in hostilities - those surrendering, prisoners and detainees, military and civilian alike: issue orders that no quarter be given, kill people as they surrender, execute and torture them in captivity.
     International law protects this category unconditionally: Common Article 3 of the Geneva Conventions covers everyone «taking no active part in the hostilities», including those who have laid down their arms and those in detention; the wilful killing of a prisoner of war is a «grave breach» of the Third Convention (Article 130), of a civilian in a party's hands - of the Fourth Convention (Article 147); the Rome Statute treats these acts as war crimes (Articles 8(2)(a)(i), 8(2)(b)(vi), 8(2)(b)(xii) and 8(2)(c)(i)), and attacking persons hors de combat is also prohibited by customary Rule 47 of the study by the International Committee of the Red Cross (ICRC).
+  pl: |-
+    Agresorzy mogą rozprawiać się z ludźmi, którzy znaleźli się w ich władzy i nie biorą czynnego udziału w działaniach wojennych - z poddającymi się, jeńcami i zatrzymanymi, wojskowymi i cywilami: wydawać rozkazy, by nie dawać pardonu, zabijać przy poddawaniu się, wykonywać egzekucje i znęcać się w niewoli.
+    Prawo międzynarodowe chroni tę kategorię bezwarunkowo: wspólny artykuł 3 konwencji genewskich obejmuje wszystkie osoby „nie biorące bezpośrednio udziału w działaniach wojennych”, w tym tych, którzy złożyli broń, i zatrzymanych; umyślne zabójstwo jeńca wojennego to „ciężkie naruszenie” III konwencji (artykuł 130), osoby cywilnej w rękach strony - IV konwencji (artykuł 147); Statut rzymski uznaje te czyny za zbrodnie wojenne (artykuły 8(2)(a)(i), 8(2)(b)(vi), 8(2)(b)(xii) i 8(2)(c)(i)), a ataku na osoby wyłączone z walki zabrania także zasada zwyczajowa 47 studium Międzynarodowego Komitetu Czerwonego Krzyża (MKCK).
   uk: |-
     Агресори можуть розправлятися з людьми, які опинилися в їхній владі й не беруть активної участі у воєнних діях, - з тими, хто здається, полоненими й затриманими, військовими та цивільними: віддавати накази не давати пощади, вбивати під час здачі, страчувати й катувати в неволі.
     Право захищає цю категорію безумовно: спільна стаття 3 Женевських конвенцій покриває всіх, хто «безпосередньо не бере участі у воєнних діях», включно з тими, хто склав зброю, і затриманими; умисне вбивство військовополоненого - «серйозне порушення» III конвенції (стаття 130), цивільної особи в руках сторони - IV конвенції (стаття 147); Римський статут визнає ці діяння воєнними злочинами (статті 8(2)(a)(i), 8(2)(b)(vi), 8(2)(b)(xii) і 8(2)(c)(i)), а напад на виведених з ладу заборонено й звичаєвою нормою 47 зводу Міжнародного комітету Червоного Хреста (МКЧХ).

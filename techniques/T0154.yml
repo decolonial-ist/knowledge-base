@@ -4,25 +4,26 @@ created: 2026-07-23
 modified: 2026-07-23
 version: '1.0'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Manufacturing a Collaborating Elite
-  uk: Вирощування колабораціоністської еліти
-  ru: Выращивание коллаборационистской элиты
+  TA0003: Seizure of Governance
+  TA0005: Persistence
+name: Manufacturing a Collaborating Elite
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou uvnitř kolonizované společnosti pěstovat vrstvu kolaborantů a dávat jí moc a výsady nad krajany: úřady, plat, půdu, vyznamenání a ochranu agresora.
+    Tato vrstva se vytváří, nekupuje: agresor zřizuje úřady a „tradiční“ autority tam, kde žádné nebyly, sám jmenuje vykonavatele a výsadami je váže k sobě, a ne k jejich vlastnímu národu.
+    Společnost se štěpí na prostředníky agresora a na ty, kterým prostředníci vládnou; každodenní donucování se provádí rukama samotných kolonizovaných a ti se zodpovídají jen agresorovi.
+    Ve studiích kolonialismu je tento mechanismus popsán přesně: historik Ronald Robinson ukázal, že kolonizátor mohl „vyrobit malou moderní elitu kolaborantů a dosadit ji do podřízené mocenské pozice“; badatel v oboru kolonialismu Mahmood Mamdani nazval takovou konstrukci „decentralizovaným despotismem“ - „tradiční“ náčelníci jmenovaní kolonizátorem dostávají neomezenou moc nad vlastními lidmi a zodpovídají se jen kolonizátorovi.
   en: |-
     Aggressors may cultivate within the colonized society a layer of collaborators, endowing it with power and privileges over their compatriots: offices, salaries, land, decorations and the aggressor's protection.
     The layer is manufactured, not bought: the aggressor institutes offices and "traditional" authorities where none existed, appoints the executors and binds them by privileges to the aggressor rather than to their own people.
     The society splits into the aggressor's intermediaries and those governed by them; everyday coercion is carried out by the hands of the colonized themselves, while they answer only to the aggressor.
     Colonialism scholarship describes the mechanism precisely: the historian Ronald Robinson showed that the colonizer could "manufacture a small modern elite of collaborators and set them in subordinate authority"; the scholar of colonialism Mahmood Mamdani called this construction "decentralized despotism" - "traditional" chiefs appointed by the colonizer receive unlimited power over their own people while answering only to the colonizer.
+  pl: |-
+    Agresorzy mogą hodować wewnątrz kolonizowanego społeczeństwa warstwę kolaborantów, dając jej władzę nad rodakami i przywileje: urzędy, pensje, ziemię, odznaczenia i ochronę agresora.
+    Warstwę tę się tworzy, a nie kupuje: agresor ustanawia urzędy i „tradycyjne” władze tam, gdzie ich nie było, sam wyznacza wykonawców i przywiązuje ich przywilejami do siebie, a nie do ich własnego narodu.
+    Społeczeństwo pęka na pośredników agresora i tych, którymi oni rządzą; codzienny przymus stosuje się rękami samych skolonizowanych, a odpowiadają oni tylko przed agresorem.
+    W badaniach nad kolonializmem mechanizm ten opisano dokładnie: historyk Ronald Robinson pokazał, że kolonizator mógł „wytworzyć małą nowoczesną elitę kolaborantów i powierzyć jej podporządkowaną władzę”; badacz kolonializmu Mahmood Mamdani nazwał taką konstrukcję „zdecentralizowanym despotyzmem” - wyznaczeni przez kolonizatora „tradycyjni” naczelnicy dostają nieograniczoną władzę nad swoimi, odpowiadając tylko przed kolonizatorem.
   uk: |-
     Агресори можуть вирощувати всередині колонізованого суспільства шар колабораціоністів, наділяючи його владою і привілеями над співвітчизниками: посадами, жалуванням, землею, відзнаками і захистом агресора.
     Шар створюється, а не купується: агресор засновує посади і «традиційні» власті там, де їх не було, сам призначає виконавців і прив'язує їх привілеями до себе, а не до власного народу.

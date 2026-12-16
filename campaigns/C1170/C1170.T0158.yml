@@ -1,31 +1,27 @@
 type: procedure
 id: C1170.T0158
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0158:
-    en: Territorial Marking with Imperial Symbols
-    uk: Маркування території імперськими символами
-    ru: Маркировка территории имперскими символами
-people: nokhchi
+  T0158: Territorial Marking with Imperial Symbols
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    15. března 1873 byl schválen znak Těrské oblasti: „V černém štítě stříbrné vlnité kosmé břevno. Císařská standarta na zlaté žerdi. Štít je korunován starobylou Carskou korunou a obklopen zlatými dubovými listy spojenými Alexandrovskou stuhou“(Citation: 252).
+    Smysl znaku čte historička Z. Ch. Ibragimovová takto: stříbrné břevno - to je Těrek, který byl dlouho hranicí, a teď „oba jeho břehy spojila Císařská standarta a Těrek se stal zcela ruským - takový je základní smysl tohoto znaku“(Citation: 252).
+    Návrh znaku města Groznyj vypracoval B. V. Köhne, úředník heroldie: v modrém štítě stříbrná hora mezi dvěma zlatými mořskými liliemi a v pravé volné čtvrti - znak Těrské oblasti(Citation: 252), takže městský znak nesl imperiální symbol oblasti.
+    Zemi značili i postavou dobyvatele.
+    Prvním pomníkem Jermolovovi v Grozném byla „pečlivě uchovávaná zemljanka, v níž bydlel při zakládání pevnosti Groznaja“(Citation: 252), a později u zemljanky stanula bronzová busta generála.
+    Co tato značka znamenala, formuluje Ibragimovová takto: busta připomínala nejtragičtější roky dobývání Kavkazu a byla symbolem dramatického osudu horských národů a pomník generálovi, „který s barbarskou krutostí vyhlazoval celé národy ve jménu dobytí Kavkazu“, se stal pro Čečence „svého druhu ‚trnem v oku‘“(Citation: 252).
+    Značka přežila impérium: za sovětské moci pomník „se záviděníhodnou pravidelností v noci vyhazovali do povětří a stejně tak v noci obnovovali“(Citation: 252).
   en: |-
     On 15 March 1873 the coat of arms of the Terek oblast was approved: "In a black shield, a silver wavy bend to the right. An Imperial standard on a golden staff. The shield is crowned with the ancient Tsar's Crown and surrounded by golden oak leaves joined by the Alexander ribbon"(Citation: 252).
     Historian Z. Kh.
@@ -35,6 +31,14 @@ description:
     The first monument to Yermolov in Grozny was "the carefully preserved dugout in which he lived during the founding of the Groznaya fortress"(Citation: 252), and later a bronze bust of the general was set up by the dugout.
     What this sign meant, Ibragimova puts thus: the bust recalled the most tragic years of the conquest of the Caucasus and was a symbol of the dramatic fate of the mountain peoples, and the monument to the general who "with barbaric cruelty exterminated whole peoples in the name of the conquest of the Caucasus" became for Chechens "a kind of 'eyesore'"(Citation: 252).
     The sign outlived the empire: under Soviet rule the monument "was blown up by night with enviable regularity and just as regularly restored by night"(Citation: 252).
+  pl: |-
+    15 marca 1873 roku zatwierdzono herb obwodu terskiego: „W czarnej tarczy srebrny falisty skos w prawo. Cesarski sztandar na złotym drzewcu. Tarcza jest zwieńczona dawną Koroną Carską i otoczona złotymi liśćmi dębowymi, połączonymi wstęgą Aleksandrowską”(Citation: 252).
+    Sens tego znaku historyczka Z. Ch. Ibragimowa odczytuje tak: srebrny skos - to Terek, który długo był granicą, a teraz „oba jego brzegi połączył Cesarski sztandar i Terek stał się w pełni rosyjski - taki jest główny sens tego herbu”(Citation: 252).
+    Projekt herbu miasta Grozny wykonał B. W. Köhne, urzędnik heroldii: na błękitnej tarczy srebrna góra między dwiema złotymi liliami morskimi, a w prawym wolnym polu - herb obwodu terskiego(Citation: 252), tak że znak miasta niósł na sobie imperialny symbol obwodu.
+    Ziemię znaczono także postacią zdobywcy.
+    Pierwszym pomnikiem Jermołowa w Groznym była „troskliwie zachowywana ziemianka, w której mieszkał przy zakładaniu twierdzy Groznaja”(Citation: 252), a później przy ziemiance stanęło popiersie generała z brązu.
+    Co znaczył ten znak, Ibragimowa ujmuje tak: popiersie przypominało o najtragiczniejszych latach podboju Kaukazu i było symbolem dramatycznego losu ludów górskich, a pomnik generała, „z barbarzyńskim okrucieństwem wyniszczającego całe narody w imię podboju Kaukazu”, stał się dla Czeczenów „swego rodzaju «solą w oku»”(Citation: 252).
+    Znak przeżył imperium: za władzy sowieckiej pomnik „z godną pozazdroszczenia regularnością wysadzano nocami i tak samo nocami odbudowywano”(Citation: 252).
   uk: |-
     15 березня 1873 року затверджено герб Терської області: «У чорному щиті, срібна хвиляста перев'язь управо. Імператорський штандарт на золотому древку. Щит увінчаний давньою Царською Короною і оточений золотим дубовим листям, з'єднаним Александрівською стрічкою»(Citation: 252).
     Сенс знака історик З. Х. Ібрагімова читає так: срібна перев'язь - це Терек, який довго був кордоном, а тепер «обидва його береги були об'єднані Імператорським штандартом, і Терек став повністю російським - такий основний сенс цього герба»(Citation: 252).

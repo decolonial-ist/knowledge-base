@@ -1,36 +1,34 @@
 type: procedure
 id: C1166.T0022
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Masakr jako prostředek zastrašování byl vědomou praxí té doby - a impérium za něj udělovalo vyznamenání.
+    Historik N. I. Pokrovskij píše o úderu na chutor náiba Duby (místodržitele imáma Šamila, vůdce odporu horalů proti ruskému dobývání): „ruské velení se nevzdávalo ani jednotlivých krátkých úderů s cílem zastrašit Čečence. Za cíl jednoho z takových úderů byl vybrán chutor náiba Duby... Došlo k hotovému masakru“(Citation: 129).
+    Za tento masakr impérium rozdalo vyznamenání: imperiální důstojník Poltorackij, účastník masakru, uvádí rozkaz - „za vynikající statečnost a chrabrost prokázané v akci při vyhlazení aulu Duby se povyšují ti a ti a z praporčíků na podporučíka - Poltorackij“, a Voroncov, místodržitel na Kavkaze, poslal oddílu „128 odznaků vyznamenání vojenského řádu“ pro vojáky(Citation: 122).
+    Vyznamenání za „akci při vyhlazení aulu“ je oficiální uznání masakru za vzornou službu.
   en: |-
     Massacre as a means of intimidation was a conscious practice of the period - and the empire gave awards for it.
     Historian N. I. Pokrovsky writes of the strike on the hamlet of naib Duba (a deputy of Imam Shamil, leader of the highlanders' resistance to the Russian conquest): "the Russian command did not renounce separate short strikes aimed at terrifying the Chechens. The object of one such strike was the hamlet of naib Duba... What took place was an outright massacre"(Citation: 129).
     For this massacre the empire handed out awards: imperial officer Poltoratsky, a participant in the massacre, cites the order - "for the excellent courage and bravery shown in the action at the annihilation of the aul of Duba, such-and-such are promoted, and from ensign to second lieutenant - Poltoratsky," while Vorontsov, the viceroy in the Caucasus, sent the detachment "128 badges of the military order" for the soldiers(Citation: 122).
     An award for "the action at the annihilation of an aul" is official recognition of massacre as exemplary service.
+  pl: |-
+    Rzeź jako środek zastraszania była w tym okresie świadomą praktyką - a imperium za nią nagradzało.
+    Historyk N. I. Pokrowski pisze o uderzeniu na chutor naiba Duby (namiestnika imama Szamila, przywódcy oporu górali przeciw rosyjskiemu podbojowi): „rosyjskie dowództwo nie rezygnowało też z pojedynczych krótkich uderzeń w celu zastraszenia Czeczenów. Na obiekt jednego z takich uderzeń wybrano chutor naiba Duby... Doszło do prawdziwej rzezi”(Citation: 129).
+    Za tę rzeź imperium rozdało nagrody: imperialny oficer Połtoracki, uczestnik rzezi, przytacza rozkaz - „za wybitne męstwo i odwagę okazane w akcji przy zagładzie aułu Duby awansowani zostają tacy a tacy, a z chorążych na podporuczników - Połtoracki”, a Woroncow, namiestnik na Kaukazie, przysłał oddziałowi „128 znaków wyróżnienia orderu wojskowego” dla żołnierzy(Citation: 122).
+    Nagroda za „akcję przy zagładzie aułu” to oficjalne uznanie rzezi za wzorową służbę.
   uk: |-
     Різанина як засіб залякування була усвідомленою практикою періоду - й імперія нагороджувала за неї.
     Історик М. І. Покровський пише про удар по хутору наїба Дуби (намісника імама Шаміля, керівника опору горців російському завоюванню): «російське командування не відмовлялося і від окремих коротких ударів з метою залякування чеченців. Об'єктом одного з таких ударів обрано було хутір наїба Дуби... Сталася справжня різанина»(Citation: 129).

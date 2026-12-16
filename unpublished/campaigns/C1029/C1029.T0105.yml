@@ -1,29 +1,17 @@
 type: procedure
 id: C1029.T0105
 campaign:
-  C1029:
-    en: Military intervention and indiscriminate terror (1994–1996)
-    uk: Воєнна інтервенція та невибірковий терор (1994–1996)
-    ru: Военная интервенция и неизбирательный террор (1994–1996)
+  C1029: Military intervention and indiscriminate terror (1994–1996)
 created: 2026-04-20
 modified: 2026-04-20
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: 'Carpet bombing and strikes with Grad multiple launch rocket systems on Grozny, Shali, Sernovodsk, and other villages, destruction of residential neighborhoods, and the use of fuel-air explosive bombs(Citation: 27)(Citation: 26).'

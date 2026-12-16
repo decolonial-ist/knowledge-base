@@ -1,35 +1,31 @@
 type: procedure
 id: C1164.T0147
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium úředně označovalo podřízení čečenských společenství jako „podrobení“ (imperiální formule poddanství).
+    Po invazi generála Grabbeho, velitele vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), do Ičkerie (horského jihovýchodního Čečenska) v květnu 1839 zaznamenal imperiální přehled z roku 1840: „Ičkerijci po výpravě gen. Grabbeho k nim v roce 1839 ohlásili podrobení, ale sotva je upevněno“ - pochybnost o pevnosti „podrobení“ patří samotnému imperiálnímu dokumentu(Citation: 126).
+    Po potlačení povstání vydal Grabbe 14. června 1840 provolání k povstalcům: „Vzpamatujte se a zachraňte se nyní upřímným pokáním a okamžitým podrobením. Jinak naše vojska projdou všude...“, a 15. června - dvanáct bodů „Podmínek předepisovaných podrobujícím se horalům“, kde je druhým bodem přísaha: „Složit přísahu podrobení ruskému císaři a prostřednictvím staršinů předložit ruským úřadům přísežné listy“ (staršinové - hlavy aulových obcí)(Citation: 126).
   en: |-
     The empire registered the subordination of the Chechen communities as "submission" (the imperial formula of subjecthood).
     After the invasion of Ichkeria (mountainous south-eastern Chechnya) in May 1839 by general Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), the imperial survey of 1840 recorded: "The Ichkerians, in consequence of gen. Grabbe's expedition against them in 1839, declared their submission, but such is hardly consolidated" - the doubt about the firmness of the "submission" belongs to the imperial document itself(Citation: 126).
     After the suppression of the uprising Grabbe on 14 June 1840 issued a proclamation to the insurgents: "Come to your senses and save yourselves now by sincere repentance and immediate submission. Otherwise our troops will pass everywhere...", and on 15 June - the twelve points of the "Conditions prescribed to submitting highlanders", whose second point is the oath: "To take an oath of submission to the Russian emperor, and to present the oath sheets through the elders to the Russian authorities" (elders - the heads of aul communities)(Citation: 126).
+  pl: |-
+    Imperium zapisywało podporządkowanie czeczeńskich społeczności jako „uległość” (imperialna formuła poddaństwa).
+    Po inwazji generała Grabbego, dowódcy wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), na Iczkerię (górską południowo-wschodnią Czeczenię) w maju 1839 roku imperialny przegląd 1840 roku zapisał: „Iczkeryjczycy wskutek ekspedycji gen. Grabbego do nich w 1839 roku wyrazili uległość, lecz wątpliwe, by była ona utrwalona” - wątpliwość co do trwałości „uległości” należy do samego imperialnego dokumentu(Citation: 126).
+    Po stłumieniu powstania Grabbe 14 czerwca 1840 roku wydał odezwę do powstańców: „Opamiętajcie się i ratujcie siebie teraz szczerą skruchą i natychmiastową uległością. W przeciwnym razie nasze wojska przejdą wszędzie...”, a 15 czerwca - dwanaście punktów „Warunków nakazanych poddającym się góralom”, gdzie drugim punktem stoi przysięga: „Złożyć przysięgę uległości wobec cesarza rosyjskiego i przekazać przez starszyznę arkusze przysięgi rosyjskiej zwierzchności” (starszyzna - głowy wspólnot aułów)(Citation: 126).
   uk: |-
     Імперія оформлювала підпорядкування чеченських громад як «покірність» (імперська формула підданства).
     Після вторгнення генерала Граббе, командувача військ Кавказької лінії (ланцюга імперських укріплень на землі нохчі), в Ічкерію (гірську південно-східну Чечню) у травні 1839 року імперський огляд 1840 року записав: «Ічкеринці внаслідок експедиції до них ген. Граббе в 1839 році виявили покірність, але навряд чи така упрочена» - сумнів у міцності «покірності» належить самому імперському документу(Citation: 126).

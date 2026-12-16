@@ -1,31 +1,32 @@
 type: procedure
 id: C1180.T0127
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0127:
-    en: Deportation
-    uk: Депортація
-    ru: Депортация
-people: nokhchi
+  T0127: Deportation
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    29. ledna 1944 lidový komisař (ministr) vnitra Berija schválil hlavní dokument operace „Čečevica“ - „Instrukci o postupu při vysídlení Čečenců a Ingušů“(Citation: 533); 31. ledna vydal Státní výbor obrany SSSR dvě usnesení o deportaci a cílových místech(Citation: 125).
+    V prvním je rozepsáno přijetí vysídlených v místě vyhnanství: sovětské NKVD (předchůdce dnešní FSB) mělo za úkol poslat „v únoru–březnu t. r. k usídlení do Kazašské SSR až 400 tis. zvláštních přesídlenců, do Kirgizské SSR až 90 tis. osob“ a v každém okrese, kam lidi přiváželi, se nařizovalo „zřídit trojky ve složení předseda okresního výkonného výboru, tajemník okresního výboru strany a náčelník RO [okresního oddělení] NKVD“(Citation: 271).
+    Druhým usnesením se nařizovalo vézt lidi „podle tarifu pro přepravu vězňů“(Citation: 360).
+    7. února na poradě u Beriji „byly stanoveny konkrétní úkoly pro organizaci vysídlení 459 486 Čečenců a Ingušů - to je 97 635 rodin“ a bylo určeno datum - 22.-23. února(Citation: 260).
+    Kolonizátor stáhl do republiky, píší historici J. Z. Achmadov a E. Ch. Chasmagomadov, „až 19 tisíc příslušníků NKVD a NKGB a 100 tisíc bojeschopných vojáků vnitřních vojsk... přes 15 tisíc železničních vagonů a stovky lokomotiv, 6 tisíc nákladních automobilů“(Citation: 125) - pod krycí legendou: „byly rozšířeny fámy o konání velkého taktického cvičení v horách Čečenska a Ingušska“(Citation: 260).
+    23. února, o sovětském vojenském svátku („Den Rudé armády“), shromáždila vojska NKVD muže - historička Z. S. Isakijevová píše: „Místo do klubů muže odvezli (a odvedli) na shromaždiště pod zesílenou ozbrojenou stráží“(Citation: 260).
+    Čečenský historik A. G. Avtorchanov uvádí svědectví ruského studenta, očitého svědka, otištěné v emigrantském časopise „Prometheus“ v roce 1949 - o večeru 23. února v aulech: „Večer toho dne rozdělali rudoarmějci na návsích aulů ohně a začali zpívat a tančit. Obyvatelé aulů se bez jakéhokoli podezření sešli na tuto slavnost jako diváci. Když se takto většina obyvatel shromáždila na návsi, byli všichni muži zatčeni. Někteří Čečenci měli zbraně a na mnoha místech začala střelba... Muži zatčení na návsích byli zavřeni do stodol a začal hon na ty, kteří na návsi nebyli. Celá akce byla provedena za dvě až tři hodiny“(Citation: 369).
+    „Do 11 hodin prvního dne vysídlení bylo z různých vesnic odvezeno více než 94 tisíc lidí“(Citation: 125), do rána 24. února - více než 333 tisíc.
+    NKVD vezlo lidi ve 180 transportech: na základě „zlepšovacího“ návrhu úřad nakládku zhustil - v jeho papírech „zhuštění nakládky zvláštního kontingentu“ - z 24 na 45 lidí ve vagonu; historici píší: „Ve skutečnosti se do nákladních vagonů, ‚těplušek‘, cpalo až 80 lidí“(Citation: 125).
+    Cestou podle oficiálních údajů sovětského NKVD zemřelo 1361 lidí(Citation: 125); očitý svědek Ametistov, pozdější soudce Ústavního soudu Ruska, vzpomínal: „Viděl jsem, jak je [Čečence] přivezli ve vagonech - a polovinu vykládali už jako mrtvoly. Živé vyhodili do 40stupňového mrazu“(Citation: 125).
+    „Poslední transport s deportovanými Čečenci a Inguši zastavil k vykládce v kazašské stepi 20. března 1944“(Citation: 125).
+    A. G. Avtorchanov zapsal, jak to vypadalo pro národ: „23. února 1944... je během doslova 24 hodin zatčeno do jednoho všechno obyvatelstvo Čečensko-ingušské republiky a začíná jeho nakládání do vězeňských transportů k odeslání neznámým směrem“, a dekret o zrušení republiky „byl zveřejněn zpětně“ - o dva roky a čtyři měsíce později(Citation: 369).
   en: |-
     On 29 January 1944 People's Commissar (Minister) of Internal Affairs Beria approved the principal document of Operation "Chechevitsa" - the "Instruction on the Procedure for the Deportation of the Chechens and Ingush"(Citation: 533); on 31 January the State Defense Committee of the USSR issued two resolutions on the deportation and the destinations(Citation: 125).
     The first laid out the reception of the deported at the places of exile: the Soviet NKVD (predecessor of today's FSB) was instructed to send "in February-March of this year, for resettlement, up to 400 thousand people to the Kazakh SSR and up to 90 thousand people to the Kirghiz SSR," and in every destination district it was prescribed "to organize troikas consisting of the chairman of the district executive committee, the secretary of the district party committee and the head of the district branch [RO] of the NKVD"(Citation: 271).
@@ -41,6 +42,19 @@ description:
     En route, according to the official figures of the Soviet NKVD, 1,361 people died(Citation: 125); the eyewitness Ametistov, later a judge of the Constitutional Court of Russia, recalled: "I saw them [the Chechens] brought in in wagons - and half were unloaded already as corpses. The living were thrown out into 40-degree frost"(Citation: 125).
     "The last train with deported Chechens and Ingush pulled up for unloading in the Kazakh steppe on 20 March 1944"(Citation: 125).
     A. G. Avtorkhanov recorded how it looked to the people: "On 23 February 1944... within literally 24 hours the entire population of the Checheno-Ingush Republic was placed under arrest, and its loading into prisoner trains began, for dispatch to an unknown destination," while the decree liquidating the republic "was published backdated" - two years and four months later(Citation: 369).
+  pl: |-
+    29 stycznia 1944 roku ludowy komisarz (minister) spraw wewnętrznych Beria zatwierdził główny dokument operacji „Czeczewica” - „Instrukcję o trybie przeprowadzenia wysiedlenia Czeczenów i Inguszów”(Citation: 533); 31 stycznia Państwowy Komitet Obrony ZSRR wydał dwie uchwały o deportacji i miejscach przeznaczenia(Citation: 125).
+    W pierwszej rozpisano przyjęcie wysiedlonych w miejscu zesłania: sowieckiemu NKWD (poprzednikowi dzisiejszej FSB) polecono skierować „w lutym–marcu br. w celu rozsiedlenia do Kazachskiej SRR do 400 tys. specjalnych przesiedleńców, do Kirgiskiej SRR do 90 tys. osób”, a w każdym rejonie, do którego przywożono ludzi, nakazano „zorganizować trójki w składzie: przewodniczący rejonowego komitetu wykonawczego, sekretarz komitetu rejonowego i naczelnik RO [oddziału rejonowego] NKWD”(Citation: 271).
+    Drugą uchwałą nakazano wieźć ludzi „według taryfy przewozu więźniów”(Citation: 360).
+    7 lutego na naradzie u Berii „określono konkretne zadania dotyczące organizacji wysiedlenia 459 486 Czeczenów i Inguszów - to 97 635 rodzin”, wyznaczono datę - 22-23 lutego(Citation: 260).
+    Kolonizator ściągnął do republiki, piszą historycy J. Z. Achmadow i E. Ch. Chasmagomadow, „do 19 tysięcy funkcjonariuszy NKWD i NKGB oraz 100 tysięcy zdolnych do walki żołnierzy wojsk wewnętrznych... ponad 15 tysięcy wagonów kolejowych i setki parowozów, 6 tysięcy samochodów ciężarowych”(Citation: 125) - pod przykrywką: „rozpuszczono pogłoski o wielkich ćwiczeniach taktycznych w górach Czeczenii i Inguszetii”(Citation: 260).
+    23 lutego, w sowieckie święto wojskowe („Dzień Armii Czerwonej”), wojska NKWD zebrały mężczyzn - historyczka Z. S. Isakijewa pisze: „Zamiast do klubów mężczyzn powieziono (i poprowadzono) do punktów zbornych pod wzmocnioną zbrojną strażą”(Citation: 260).
+    Czeczeński historyk A. G. Awtorchanow przytacza relację rosyjskiego studenta, naocznego świadka, wydrukowaną w emigracyjnym czasopiśmie „Prometeus” w 1949 roku - o wieczorze 23 lutego w aułach: „Wieczorem tego dnia czerwonoarmiści rozpalili ogniska na placach aułów i zaczęli śpiewy i tańce. Mieszkańcy aułów, niczego nie podejrzewając, zebrali się na tę uroczystość jako widzowie. Kiedy w ten sposób większość mieszkańców zebrała się na placu, aresztowano wszystkich mężczyzn. Niektórzy Czeczeni mieli broń i w wielu miejscach zaczęła się strzelanina... Mężczyzn aresztowanych na placach zamknięto w szopach i zaczęło się polowanie na tych, których na placu nie było. Całą akcję przeprowadzono w dwie-trzy godziny”(Citation: 369).
+    „Do godziny 11 pierwszego dnia wysiedlenia z różnych miejscowości wywieziono ponad 94 tysiące ludzi”(Citation: 125), do rana 24 lutego - ponad 333 tysiące.
+    NKWD wiozło ludzi w 180 eszelonach: na „racjonalizatorski” wniosek resort zagęścił załadunek - „zagęszczenie załadunku kontyngentu specjalnego” w jego papierach - z 24 do 45 osób w wagonie; historycy piszą: „W rzeczywistości zaś do wagonów towarowych, «tiepłuszek», upychano i do 80 osób”(Citation: 125).
+    W drodze, według oficjalnych danych sowieckiego NKWD, zmarło 1361 osób(Citation: 125); naoczny świadek Amietistow, późniejszy sędzia Sądu Konstytucyjnego Rosji, wspominał: „Widziałem, jak przywieziono ich [Czeczenów] w wagonach - i połowę wyładowywano już jako trupy. Żywych wyrzucono na 40-stopniowy mróz”(Citation: 125).
+    „Ostatni eszelon z deportowanymi Czeczenami i Inguszami stanął do rozładunku w kazachskim stepie 20 marca 1944 r.”(Citation: 125).
+    A. G. Awtorchanow zapisał, jak to wyglądało dla narodu: „23 lutego 1944 roku... w ciągu dosłownie 24 godzin cała bez wyjątku ludność Republiki Czeczeńsko-Inguskiej zostaje aresztowana i zaczyna się jej załadunek do więziennych eszelonów w celu wysłania w nieznanym kierunku”, a dekret o likwidacji republiki „został opublikowany po fakcie” - po dwóch latach i czterech miesiącach(Citation: 369).
   uk: |-
     29 січня 1944 року народний комісар (міністр) внутрішніх справ Берія затвердив головний документ операції «Сочевиця» - «Інструкцію про порядок проведення виселення чеченців та інгушів»(Citation: 533); 31 січня Державний комітет оборони СРСР видав дві постанови про депортацію та місця призначення(Citation: 125).
     У першій розписано прийом виселених на місці заслання: радянському НКВД (попереднику сучасної ФСБ) доручалося направити «в лютому-березні ц. р. для розселення в Казахську РСР спецпереселенців до 400 тис. осіб, у Киргизьку РСР до 90 тис. осіб», а в кожному районі, куди привозили людей, приписувалося «організувати трійки у складі голови райвиконкому, секретаря райкому та начальника РВ [районного відділу] НКВД»(Citation: 271).

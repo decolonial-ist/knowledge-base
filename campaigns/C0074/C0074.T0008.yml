@@ -1,34 +1,31 @@
 type: procedure
 id: C0074.T0008
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-04-27
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: ukrainians
+  T0008: Deprivation of Agency
+people: Ukrainians
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors:
-- en: Palii Svitodar
-  uk: Палій Світодар
-  ru: Палий Светодар
+- Palii Svitodar
 description:
+  cs: |-
+    Odmítnutí bělogvardějského velení uznat ukrajinskou státnost.
+    Generál Děnikin jako vrchní velitel Ozbrojených sil jihu Ruska podepsal programové provolání „K obyvatelstvu Maloruska“ (srpen 1919), které boj za ukrajinský stát prohlásilo za zradu.
+    Symon Petljura (předseda Direktoria Ukrajinské lidové republiky a hlavní ataman její armády) a jeho spolubojovníci, stálo v provolání, „kteří zahájili rozkouskování Ruska, pokračují i nyní ve svém zlém díle vytváření samostatného ‚Ukrajinského státu‘ a boje proti obrození Jednotného Ruska“(Citation: 248).
+    Děnikin psal v první osobě: „vyhlašuji ruštinu státním jazykem na celém území Ruska a považuji za naprosto nepřípustné a zakazuji pronásledování maloruského lidového jazyka“(Citation: 248).
+    Slíbený „zákaz pronásledování“ jazyk neuznával, ale vykazoval mu místo nářečí.
+    Ukrajinštině v provolání zůstával všední život, soukromé školy, první roky obecné školy - Děnikin vysvětloval: „aby se žákům usnadnilo osvojení prvních základů vědění“; „zrádné hnutí“ za vlastní stát požadoval „zcela odlišovat“ od dovolené „lásky k rodnému kraji… a jeho místnímu lidovému jazyku“(Citation: 248).
+    Existenci národa Děnikin připouštěl, politickou subjektivitu mu upíral: úsilí o samostatný ukrajinský stát bylo prohlášeno za zradu, jazyk byl ponechán jako nářečí.
+    V noci na 1. září 1919 se po čtyřhodinovém jednání haličský generál Kravs a Děnikinův generál Bredov (podle deníku Vrchního velitelství Ukrajinské haličské armády - velitel gardového sboru) dohodli: haličské jednotky se týž den stahují z města „přinejmenším za linii kyjevských železničních stanic“, dále na linii Ihnativka - Vasylkiv - Hermanivka, a haličská armáda zaručuje: „nepodnikne žádná vystoupení proti armádě dobrovolníků [Děnikinově Dobrovolnické armádě]“(Citation: 495).
+    Čtvrtým bodem se haličské velení vzdávalo politické subjektivity: „Velitel kyjevské skupiny haličské armády prohlašuje, že haličská armáda operuje nezávisle na Petljurově armádě pod zvláštním haličským velením, bez jakýchkoli politických cílů, pouze s cílem bojovat proti bolševikům“(Citation: 495).
+    O den dříve, 30. srpna, při jednání s velením Děnikinovy 2. brigády její zástupci požadovali, aby se za „operační pásmo Děnikinových vojsk“ považovalo území jihovýchodně a východně od železnice Kozjatyn - Fastiv - Kyjev a aby pás mezi linií Fastiv - Volodarka - Saskiv - Buky a linií Bila Cerkva - Tarašča - Lysivka - Zvenyhorodka byl prohlášen za neutrální; v deníku je zapsáno: „Na tento požadavek jsme nepřistoupili“(Citation: 495).
   en: |-
     The refusal of the White commanders to recognize Ukrainian statehood.
     General Denikin, as commander-in-chief of the Armed Forces of South Russia, signed the programmatic address "To the Population of Little Russia" (August 1919), which declared the struggle for a Ukrainian state to be treason.
@@ -40,6 +37,17 @@ description:
     On the night of September 1, 1919, after four hours of negotiations, the Galician general Kravs and Denikin's general Bredov (according to the diary of the Supreme Command of the Ukrainian Galician Army - the commander of the Guards corps) agreed: the Galician units would withdraw from the city that same day "at least beyond the line of the Kyiv railway stations", then to the line Ihnativka - Vasylkiv - Hermanivka, while the Galician army guarantees that it "will make no moves against the army of the volunteers [Denikin's Volunteer Army]"(Citation: 495).
     In the fourth point the Galician command renounced political subjecthood: "The commander of the Kyiv group of the Galician army declares that the Galician army operates independently of Petliura's army under separate Galician command, without any political aims, and solely with the purpose of fighting the Bolsheviks"(Citation: 495).
     A day earlier, on August 30, at negotiations with the command of Denikin's 2nd brigade, its representatives demanded that the territory southeast and east of the Koziatyn - Fastiv - Kyiv railway be treated as "the operational zone of Denikin's troops", and that the strip between the line Fastiv - Volodarka - Saskiv - Buky and the line Bila Tserkva - Tarashcha - Lysivka - Zvenyhorodka be declared neutral; the diary records: "We did not agree to this demand"(Citation: 495).
+  pl: |-
+    Odmowa uznania ukraińskiej państwowości przez białogwardyjskie dowództwo.
+    Generał Denikin jako głównodowodzący Siłami Zbrojnymi Południa Rosji podpisał programową odezwę „Do ludności Małorosji” (sierpień 1919), która ogłosiła walkę o ukraińskie państwo zdradą.
+    Symon Petlura (przewodniczący Dyrektoriatu Ukraińskiej Republiki Ludowej i główny ataman jej armii) oraz jego współpracownicy, głosiła odezwa, „którzy zapoczątkowali rozczłonkowanie Rosji, także teraz nadal czynią swoje złe dzieło tworzenia samodzielnego «Państwa Ukraińskiego» i walki przeciw odrodzeniu Jednej Rosji”(Citation: 248).
+    Denikin pisał w pierwszej osobie: „ogłaszając językiem państwowym na całym obszarze Rosji język rosyjski, uważam za całkowicie niedopuszczalne prześladowanie małoruskiego języka ludowego i zakazuję go”(Citation: 248).
+    Obiecany „zakaz prześladowania” nie uznawał języka, tylko wyznaczał mu miejsce gwary.
+    Ukraińskiemu zostawały w odezwie życie codzienne, szkoły prywatne, pierwsze lata szkoły początkowej - Denikin wyjaśniał: „aby ułatwić uczniom przyswojenie pierwszych początków wiedzy”; „zdradziecki ruch” na rzecz państwa kazał „całkowicie odróżniać” od dozwolonej „miłości do ojczystego kraju… i jego miejscowego języka ludowego”(Citation: 248).
+    Istnienie narodu Denikin dopuszczał, podmiotowości politycznej odmawiał: dążenie do samodzielnego państwa ukraińskiego ogłoszono zdradą, język pozostawiono gwarą.
+    W nocy na 1 września 1919 roku po czterogodzinnych rokowaniach halicki generał Kraus i generał Denikina Bredow (według dziennika Naczelnej Komendy Ukraińskiej Armii Halickiej - dowódca korpusu gwardii) uzgodnili: oddziały halickie tego samego dnia zostają wyprowadzone z miasta „co najmniej za linię kijowskich stacji kolejowych”, dalej na linię Ihnatówka - Wasylków - Hermanówka, a armia halicka gwarantuje: „nie podejmie żadnych wystąpień przeciw armii ochotników [Armii Ochotniczej Denikina]”(Citation: 495).
+    W punkcie czwartym halickie dowództwo zrzekało się podmiotowości politycznej: „Dowódca kijowskiej grupy armii halickiej oświadcza, że armia halicka operuje niezależnie od armii Petlury pod osobnym halickim dowództwem, bez jakichkolwiek celów politycznych, a jedynie w celu walki przeciw bolszewikom”(Citation: 495).
+    Dzień wcześniej, 30 sierpnia, na rokowaniach z dowództwem 2 brygady Denikina jej przedstawiciele żądali, by za „pas operacyjny wojsk Denikina” uznać terytorium na południowy wschód i wschód od linii kolejowej Koziatyn - Fastów - Kijów, a pas między linią Fastów - Wołodarka - Saskiw - Buki a linią Biała Cerkiew - Taraszcza - Łysiwka - Zwinogródka ogłosić neutralnym; w dzienniku zapisano: „Na to żądanie się nie zgodziliśmy”(Citation: 495).
   uk: |-
     Відмова білогвардійського командування визнавати українську державність.
     Генерал Денікін як головнокомандувач Збройних сил Півдня Росії підписав програмне звернення «До населення Малоросії» (серпень 1919), яке оголосило боротьбу за українську державу зрадою.

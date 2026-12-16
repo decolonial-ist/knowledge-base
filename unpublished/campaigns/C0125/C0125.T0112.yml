@@ -1,29 +1,17 @@
 type: procedure
 id: C0125.T0112
 campaign:
-  C0125:
-    en: Plunder of the Occupied Territories (from 2022)
-    uk: Пограбування окупованих територій (з 2022)
-    ru: Разграбление оккупированных территорий (с 2022)
+  C0125: Plunder of the Occupied Territories (from 2022)
 created: 2026-08-17
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0112:
-    en: Theft of Cultural Property
-    uk: Крадіжка культурних цінностей
-    ru: Кража культурных ценностей
-people: ukrainians
+  T0112: Theft of Cultural Property
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
   en: ''

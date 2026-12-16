@@ -4,23 +4,20 @@ created: 2026-06-14
 modified: 2026-06-14
 version: '1.0'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Slave Trade
-  uk: Работоргівля
-  ru: Работорговля
+  TA0006: Extraction of Benefits
+  TA0005: Persistence
+name: Slave Trade
 contributors: []
 description:
+  cs: |-
+    Agresoři nebo místodržící, které jmenovali, mohou příslušníky násilně podrobeného původního národa komerčně prodávat do otroctví.
+    Taková praxe slouží jak k přímému nezákonnému obohacování okupačního aparátu, tak k fyzickému vyčerpávání demografického potenciálu kolonizované společnosti trvalým odebíráním lidí a jejich vyvážením mimo území, kde historicky žili.
   en: |-
     Aggressors, or the governors they appoint, may carry out the commercial sale of members of a forcibly subjugated Indigenous people into slavery.
     This practice is used both for the direct illegal enrichment of the occupation apparatus and for the physical depletion of the colonized society's demographic potential through the permanent removal and export of people beyond the lands of their historical residence.
+  pl: |-
+    Agresorzy lub wyznaczeni przez nich namiestnicy mogą dla zysku sprzedawać w niewolę ludzi z przymusowo podporządkowanego rdzennego narodu.
+    Taka praktyka służy zarówno bezpośredniemu nielegalnemu bogaceniu się aparatu okupacyjnego, jak i fizycznemu wyczerpywaniu demograficznego potencjału kolonizowanego społeczeństwa przez trwałe zabieranie i wywożenie ludzi poza obszar, na którym historycznie mieszkali.
   uk: |-
     Агресори або призначені ними намісники можуть здійснювати комерційний продаж представників примусово підкореного корінного народу в рабство.
     Подібна практика використовується як для прямого незаконного збагачення окупаційного апарату, так і для фізичного виснаження демографічного потенціалу колонізованого суспільства шляхом перманентного вилучення та вивезення людей за межі території їхнього історичного проживання.

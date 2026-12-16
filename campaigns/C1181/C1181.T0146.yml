@@ -1,31 +1,24 @@
 type: procedure
 id: C1181.T0146
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0146:
-    en: Administrative Corruption and Extortion
-    uk: Адміністративна корупція та здирництво
-    ru: Административная коррупция и вымогательство
-people: nokhchi
+  T0146: Administrative Corruption and Extortion
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že úředníci Organizačního výboru, který měl na starosti návrat Čečenců do republiky, „často vymáhali úplatky za propustky, které dávaly právo okamžitě se přestěhovat z Kazachstánu a Střední Asie na Kavkaz“(Citation: 125).
+    Cenu uvedl hlavní agronom ministerstva zemědělství Kazachstánu Ch. U. Arsanukajev v podání předsedovi vlády SSSR Bulganinovi z 27. srpna 1957: „rozdávání propustek bylo zorganizováno s tím záměrem, že si dosazenci členů Organizačního výboru, a ostatně i oni sami, pořádně naplnili kufry penězi - jednu propustku prodávali v průměru za 2 tis. rublů“ - a tlumočil slova navrátilců: „Ani Berija při našem vysídlení nezpůsobil našemu národu tak velkou hmotnou škodu, jakou nám nyní způsobil Organizační výbor ČIASSR [Čečensko-ingušské republiky]“(Citation: 533).
+    Úředník vlády RSFSR Bělov odpověděl 4. října 1957, že úplatky při vydávání propustek už projednávalo vedení bolševické strany („ÚV KSSS“), členům Organizačního výboru Tongijevovi a Dukuzovovi oblastní výbor strany „uložil přísný stranický trest“, a navrhl „spokojit se s přijatými opatřeními“(Citation: 533).
+    Domy vysídlených nikdo nevracel: „Jakkoli divoce to zní, nejčastěji museli Čečenci své domy a pozemky vykupovat od nových majitelů“(Citation: 125) - za státní úvěr vykupovaly domy těch, kdo odjeli, kolchozy a sovchozy republiky: k říjnu 1958 měly v evidenci 10 413 volných „obytných domů... po obyvatelstvu osetské, avarské a dalších národností, které odjelo“(Citation: 533).
   en: |-
     Historians Ya.
     Z. Akhmadov and E. Kh.
@@ -34,6 +27,11 @@ description:
     U. Arsanukayev in a statement to the head of the government of the USSR Bulganin on 27 August 1957: "the distribution of passes was organized with the calculation that the placemen of the members of the Organizing Committee, and they themselves, filled their suitcases handsomely with money - one pass was sold by them for 2 thousand rubles on average," - and he relayed the words of the returnees: "During our deportation even Beria did not inflict such great material damage on our people as the Organizing Committee of the ChIASSR [the Chechen-Ingush republic] has now inflicted on us"(Citation: 533).
     An official of the government of the RSFSR, Belov, replied on 4 October 1957 that the bribes taken for passes had already been examined by the leadership of the Bolshevik party (the "Central Committee of the CPSU"), that on the Organizing Committee members Tongiev and Dukuzov the party's oblast committee "imposed a strict party reprimand," and proposed "to confine ourselves to the measures taken"(Citation: 533).
     No one returned the houses of the deported: "Wild as it may seem, most often the Chechens had to buy back their houses and land from the new owners"(Citation: 125) - the collective and state farms of the republic bought up the houses of those who left with state credit: by October 1958 they had on their books 10,413 vacant "residential houses... from the departed population of Ossetian, Avar and other nationalities"(Citation: 533).
+  pl: |-
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że urzędnicy Komitetu Organizacyjnego, który zajmował się powrotem Czeczenów do republiki, „często wymuszali łapówki za przepustki dające prawo do natychmiastowego przesiedlenia się z Kazachstanu i Azji Środkowej na Kaukaz”(Citation: 125).
+    Cenę podał główny agronom Ministerstwa Rolnictwa Kazachstanu Ch. U. Arsanukajew w piśmie do szefa rządu ZSRR Bułganina z 27 sierpnia 1957 roku: „rozdawanie przepustek zorganizowano z takim wyrachowaniem, że protegowani członków Komitetu Organizacyjnego, a i oni sami, porządnie napełnili swoje walizki pieniędzmi - jedną przepustkę sprzedawali średnio za 2 tys. rubli” - i przekazywał słowa wracających: „Podczas naszego wysiedlenia nawet Beria nie wyrządził naszemu narodowi tak wielkiej szkody materialnej, jaką teraz wyrządził nam Komitet Organizacyjny CzIASRR [Republiki Czeczeńsko-Inguskiej]”(Citation: 533).
+    Urzędnik rządu RFSRR Biełow odpowiedział 4 października 1957 roku, że łapówki przy wydawaniu przepustek rozpatrywało już kierownictwo partii bolszewickiej („KC KPZR”), członkom Komitetu Organizacyjnego Tongijewowi i Dukuzowowi obwodowy komitet partii „nałożył na nich surową karę partyjną”, i zaproponował, by „poprzestać na podjętych środkach”(Citation: 533).
+    Domów wysiedlonych nikt nie zwracał: „Jakkolwiek dziko to brzmi, najczęściej Czeczeni musieli wykupywać swoje domy i ziemie od nowych właścicieli”(Citation: 125) - za kredyt państwowy domy tych, którzy wyjechali, wykupywały kołchozy i sowchozy republiki: do października 1958 roku miały one w ewidencji 10 413 wolnych „domów mieszkalnych... od ludności narodowości osetyjskiej, awarskiej i innych, która wyjechała”(Citation: 533).
   uk: |-
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть, що чиновники Оргкомітету, який відав поверненням чеченців до республіки, «часто вимагали хабарі за перепустки, що давали право негайно переселитися з Казахстану та Середньої Азії на Кавказ»(Citation: 125).
     Ціну назвав головний агроном Міністерства сільського господарства Казахстану Х. У. Арсанукаєв у заяві главі уряду СРСР Булганіну 27 серпня 1957 року: «роздача перепусток була організована з тим розрахунком, щоб ставленики членів Оргкомітету, та й самі вони, добряче наповнили свої валізи грошима - одна перепустка продавалася ними в середньому за 2 тис. крб.», - і передавав слова тих, хто повертався: «Під час нашого виселення Берія і то не завдав такої великої матеріальної шкоди нашому народові, як це нині завдав нам Оргкомітет ЧІАРСР [Чечено-Інгуської республіки]»(Citation: 533).

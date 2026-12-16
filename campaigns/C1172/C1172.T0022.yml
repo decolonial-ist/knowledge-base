@@ -1,36 +1,30 @@
 type: procedure
 id: C1172.T0022
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V nařízeních Svistunova, náčelníka Těrské oblasti, generálu Smekalovovi se neustále opakoval požadavek: „postupujte třeba jen pomalu vpřed a nemilosrdně ničte před sebou všechno a všechny... Naše síly budou stále přibývat; jen bez lítosti koste všechno, bijte a věšte nemilosrdně“ - nařízení cituje historička A. I. Ismailova podle imperiální publikace „Materiály k popisu rusko-turecké války z let 1877-78“(Citation: 253).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov zaznamenávají: v závěrečné fázi trestné oddíly „jednaly v plném souladu“ s tímto rozkazem(Citation: 125).
   en: |-
     In the instructions of Svistunov, head of the Terek oblast, to General Smekalov one demand was invariably repeated: "advance at least little by little, mercilessly destroying everything and everyone before you... Our forces will keep arriving; just mow down everything without pity, beat and hang without mercy" - the instructions are quoted by historian A. I. Ismailova from the imperial publication "Materials for the Description of the Russo-Turkish War of 1877-78"(Citation: 253).
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov record: at the final stage the punitive forces "acted in full accordance" with this order(Citation: 125).
+  pl: |-
+    W rozporządzeniach Swistunowa, naczelnika obwodu terskiego, dla generała Smiekałowa niezmiennie powtarzało się żądanie: „posuwajcie się choć po trochu naprzód, bezlitośnie niszcząc przed sobą wszystko i wszystkich... Nasze siły będą wciąż przybywać; tylko bez żalu koście wszystko, bijcie i wieszajcie bez litości” - rozporządzenia przytacza historyczka A. I. Ismaiłowa za imperialnym wydawnictwem „Materiały do opisu wojny rosyjsko-tureckiej lat 1877-78”(Citation: 253).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow odnotowują: na końcowym etapie oddziały karne „działały w pełnej zgodzie” z tym rozkazem(Citation: 125).
   uk: |-
     У розпорядженнях Свистунова, начальника Терської області, генералові Смєкалову незмінно повторювалася вимога: «просувайтеся хоч потроху вперед, нещадно знищуючи перед собою все і всіх... Сили наші все прибуватимуть; тільки без жалю косіть усе, бийте і вішайте нещадно» - розпорядження наводить історик А. І. Ісмаїлова за імперським виданням «Матеріали для опису російсько-турецької війни 1877-78 рр.»(Citation: 253).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов фіксують: на завершальному етапі карателі «діяли в повній відповідності» з цим наказом(Citation: 125).

@@ -1,31 +1,28 @@
 type: procedure
 id: C1182.T0114.003
 campaign:
-  C1182:
-    en: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
-    uk: '«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)'
-    ru: '«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)'
+  C1182: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
 created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 technique:
-  T0114.003:
-    en: Conversion of Schools to the Metropole's Language
-    uk: Переведення шкіл на мову метрополії
-    ru: Перевод школ на язык метрополии
-people: nokhchi
+  T0114.003: Conversion of Schools to the Metropole's Language
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Po návratu Čečenců z vyhnanství kolonizátor převedl všechny školy v republice na ruštinu od první třídy, čečenštinu omezil na několik hodin týdně a ve školách v Grozném ji nevyučoval vůbec.
+    Zákon RSFSR ze 16. dubna 1959 vyhlásil, že „výuka ve škole probíhá v mateřském jazyce žáků“, a volbu jazyka přenechal rodičům, ale školy s čečenštinou jako vyučovacím jazykem kolonizátor po návratu z vyhnanství neotevřel, takže nebylo z čeho vybírat(Citation: 700).
+    Sociolingvista Musa Ovchadov píše: „Po obnovení autonomie Čečensko-Ingušska se ruština stala vyučovacím jazykem ve školách republiky od 1. třídy“; „Ve školách hlavního města republiky Grozného se do konce 80. let minulého století čečenština nevyučovala (v roce 1989 žilo ve městě Grozném 121 tis. Čečenců ze 400 tis. jeho obyvatel)“(Citation: 632).
+    Pedagožka Isita Muschanovová píše: „výuka ve všech školách Čečensko-Ingušska probíhala v ruštině od prvního do posledního ročníku, zatímco na studium mateřského jazyka a rodné literatury bylo vyhrazeno jen několik hodin týdně“; republikové noviny z první poloviny 60. let psaly, že vrátit se k národní škole „znamená udělat krok zpět“(Citation: 634).
+    Filoložka Zulaj Chamidovová, která devět let usilovala o hodiny čečenštiny v městských školách, vzpomíná: „Ve školkách byla jazykem výchovy ruština, a pokud dítě umělo jen mateřský jazyk, trestali ho a vyžadovali, aby mluvilo jen rusky“; po jejím úsilí zavedli čečenštinu a inguštinu v městských školách „jako předmět, 1 hodinu týdně, zatímco na ruštinu bylo vyhrazeno 5 hodin týdně“(Citation: 633).
+    Podle výpočtu Musy Ovchadova měl celý školní kurz čečenského jazyka a literatury od 1. do 10. třídy v 70. a 80. letech 1497 hodin, v průměru 3,5 hodiny týdně(Citation: 632).
+    Výsledek je vidět na oficiální statistice SSSR: v čečenštině a inguštině vyšlo v roce 1940 154 knih a brožur, v roce 1970 - 49, v roce 1980 - 37, v roce 1985 - 39(Citation: 632); televize republiky vysílala v 80. letech čečensky 20-25 minut denně(Citation: 635).
+    Čečenci si jazyk vzít nedali: při sčítání lidu v roce 1989 uvedlo 938 765 z 956 879 Čečenců jako mateřský jazyk čečenštinu(Citation: 265).
   en: |-
     After the return of the Chechens from exile the coloniser switched all the schools of the republic to Russian from the first grade, reduced the Chechen language to a few lessons a week and in the schools of Grozny did not teach it at all.
     The law of the RSFSR of 16 April 1959 declared that "instruction at school is conducted in the pupils' native language" and left the choice of language to parents, but after the return from exile the coloniser opened no schools with Chechen as the language of instruction, so there was nothing to choose from(Citation: 700).
@@ -35,6 +32,15 @@ description:
     By Musa Ovkhadov's count, the entire school course of Chechen language and literature from grade 1 to grade 10 in the 1970s-1980s amounted to 1,497 hours, on average 3.5 hours a week(Citation: 632).
     The result is visible in the official statistics of the USSR: in the Chechen and Ingush languages 154 books and pamphlets were published in 1940, 49 in 1970, 37 in 1980 and 39 in 1985(Citation: 632); the republic's television in the 1980s broadcast in Chechen for 20-25 minutes a day(Citation: 635).
     The Chechens did not give up their language: according to the census of 1989, 938,765 of the 956,879 Chechens named Chechen as their native language(Citation: 265).
+  pl: |-
+    Po powrocie Czeczenów z zesłania kolonizator przestawił wszystkie szkoły republiki na język rosyjski od pierwszej klasy, sprowadził język czeczeński do kilku lekcji w tygodniu, a w szkołach Groznego nie uczył go wcale.
+    Ustawa RFSRR z 16 kwietnia 1959 roku głosiła, że „nauczanie w szkole odbywa się w języku ojczystym uczniów”, i oddawała wybór języka rodzicom, ale szkół z czeczeńskim językiem nauczania kolonizator po powrocie z zesłania nie otworzył, więc nie było z czego wybierać(Citation: 700).
+    Socjolingwista Musa Owchadow pisze: „Po przywróceniu autonomii Czeczeno-Inguszetii język rosyjski stał się językiem nauczania w szkołach republiki od 1 klasy”; „W szkołach stolicy republiki, miasta Groznego, do końca lat 80. ubiegłego stulecia języka czeczeńskiego nie uczono (w 1989 r. w mieście Groznym mieszkało 121 tysięcy Czeczenów na 400 tys. jego ludności)”(Citation: 632).
+    Pedagożka Isita Muschanowa pisze: „we wszystkich szkołach Czeczeno-Inguszetii uczono po rosyjsku od pierwszego do ostatniego roku nauki, podczas gdy na naukę języka ojczystego i ojczystej literatury przeznaczano zaledwie kilka godzin tygodniowo”; republikańskie gazety z pierwszej połowy lat 60. pisały, że wrócić do szkoły narodowej „znaczy zrobić krok wstecz”(Citation: 634).
+    Filolożka Zułaj Chamidowa, która przez dziewięć lat zabiegała o lekcje czeczeńskiego w szkołach miejskich, wspomina: „W przedszkolach językiem wychowania był język rosyjski, a jeśli dziecko znało tylko ojczysty, to je karano, żądając, by mówiło tylko po rosyjsku”; po jej staraniach języki czeczeński i inguski wprowadzono do szkół miejskich „jako przedmiot, 1 godzina tygodniowo, podczas gdy na język rosyjski przeznaczano 5 godzin tygodniowo”(Citation: 633).
+    Według wyliczeń Musy Owchadowa cały szkolny kurs języka czeczeńskiego i literatury od 1 do 10 klasy w latach 70. i 80. liczył 1497 godzin, średnio 3,5 godziny tygodniowo(Citation: 632).
+    Skutek widać w oficjalnych statystykach ZSRR: po czeczeńsku i ingusku w 1940 roku wyszły 154 książki i broszury, w 1970 - 49, w 1980 - 37, w 1985 - 39(Citation: 632); telewizja republiki w latach 80. nadawała po czeczeńsku 20-25 minut na dobę(Citation: 635).
+    Czeczeni języka nie oddali: według spisu z 1989 roku 938 765 z 956 879 Czeczenów podało czeczeński jako język ojczysty(Citation: 265).
   uk: |-
     Після повернення чеченців із заслання колонізатор перевів усі школи республіки на російську мову з першого класу, звів чеченську мову до кількох уроків на тиждень, а в школах Грозного не викладав її зовсім.
     Закон РРФСР від 16 квітня 1959 року проголосив, що «навчання в школі проводиться рідною мовою учнів», і віддав вибір мови батькам, але шкіл із чеченською мовою навчання після повернення із заслання колонізатор не відкрив, тож обирати не було з чого(Citation: 700).

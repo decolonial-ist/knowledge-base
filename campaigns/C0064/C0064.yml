@@ -3,18 +3,21 @@ id: C0064
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1877-01-01
 last_seen: 1878-12-31
 contributors: []
-name:
-  en: Russo-Turkish War and Pan-Slavism (1877–1878)
-  uk: Російсько-турецька війна та панславізм (1877–1878)
-  ru: Русско-турецкая война и панславизм (1877–1878)
+name: Russo-Turkish War and Pan-Slavism (1877–1878)
 description:
+  cs: |-
+    Využití obyvatel ukrajinských gubernií v další geopolitické válce na Balkáně.
+    Imperiální expanze se ospravedlňovala náboženstvím a ideologií panslavismu – Dostojevskij ji formuloval jako poslání: Slované „Dlouho… nebudou s to uznat nezištnost Ruska ani to, že velkolepě, svatě a ve světě neslýchaně pozvedlo prapor největší ideje“(Citation: 154).
   en: |-
     The use of the inhabitants of the Ukrainian governorates in yet another geopolitical war in the Balkans.
     Imperial expansion was justified by religion and the ideology of Pan-Slavism – Dostoevsky formulated it as a mission: the Slavs "for a long time… will be unable to recognize Russia's selflessness and her great, holy raising, unheard of in the world, of the banner of the greatest idea"(Citation: 154).
+  pl: |-
+    Wykorzystanie mieszkańców ukraińskich guberni w kolejnej geopolitycznej wojnie na Bałkanach.
+    Imperialną ekspansję usprawiedliwiano religią i ideologią panslawizmu - Dostojewski formułował ją jako misję: Słowianie „Długo… nie będą w stanie uznać bezinteresowności Rosji i wielkiego, świętego, niesłychanego w świecie podniesienia przez nią sztandaru największej idei”(Citation: 154).
   uk: |-
     Використання мешканців українських губерній у черговій геополітичній війні на Балканах.
     Імперська експансія виправдовувалася релігією та ідеологією панславізму – Достоєвський формулював її як місію: слов'яни «Довго… не в змозі будуть визнати безкорисливість Росії і велике, святе, нечуване у світі підняття нею прапора найвеличнішої ідеї»(Citation: 154).

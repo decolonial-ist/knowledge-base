@@ -1,31 +1,32 @@
 type: procedure
 id: C0109.T0158
 campaign:
-  C0109:
-    en: The "Historical Path" (1909–1911)
-    uk: «Історичний шлях» (1909–1911)
-    ru: «Исторический путь» (1909–1911)
+  C0109: The "Historical Path" (1909–1911)
 created: 2026-08-06
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0158:
-    en: Territorial Marking with Imperial Symbols
-    uk: Маркування території імперськими символами
-    ru: Маркировка территории имперскими символами
-people: ukrainians
+  T0158: Territorial Marking with Imperial Symbols
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Ruské impérium v roce 1911 postavilo v Kyjevě pomník kněžně Olze - na místě, které město o dva roky dříve vyhradilo pro pomník Ševčenkovi.
+    V květnu 1909 kyjevská městská duma vyhradila pro pomník Tarasu Ševčenkovi parčík na Mychajlivském náměstí(Citation: 429).
+    Kurátor kyjevského školního obvodu Zilov důvěrně napsal generálnímu gubernátorovi Trepovovi, že naproti „ruskému vládnímu ústavu“ se Ševčenko stavět nemá a že „by bylo třeba postavit pomník některé z osobností ruských dějin“(Citation: 429).
+    Z tohoto dopisu vyrostl program „historické cesty“: 7. dubna 1910 podal tajemník kyjevské pobočky Imperátorské ruské vojensko-historické společnosti plukovník Stěleckij memorandum s pořadím osmi monumentů - kněžna Olga, Oleg, Jaroslav, Vladimír, Vladimír Monomach, Svjatoslav, „prehistorický Kyjev“ a letopisec Nestor(Citation: 429).
+    15. března 1911 duma za přítomnosti 68 zastupitelů ze 72 přidělila společnosti prostranství mezi chrámem svaté Sofie a Mychajlivským klášterem - 46 hlasů proti 22 - a na témž zasedání zrušila vlastní rozhodnutí z roku 1909 a místo pro budoucího Ševčenka přesunula na křižovatku Karavajivské ulice: 41 proti 24(Citation: 429).
+    Nejprve duma betonový návrh odmítla jako nedostatečně „umělecky monumentální“ a o měsíc později povolila postavit jen dočasný model(Citation: 429) - to znamená, že na odebrané místo svolili postavit provizorium, jen aby bylo obsazené.
+    Pomník odhalili 4. září 1911: uprostřed kněžna Olga, vlevo apoštol Ondřej, který ukazuje na kyjevské vrchy, vpravo sedící Cyril a Metoděj(Citation: 424)(Citation: 425).
+    Model vytvořili sochaři Ivan Kavaleridze a Petro Snitkin, architektem byl Valerijan Rykov, projekt vedl sochař Fedir Balavenskyj(Citation: 428); historik Ihor Hyryč upozorňuje na paradox - autorem imperiálního monumentu se nakonec stal „jeden z ‚ukrajinomanů‘, budoucí vynikající sochař a filmový režisér, tehdy začínající výtvarník Ivan Kavaleridze“(Citation: 409).
+    Na podstavci bylo odlito: „Dar panovníka císaře městu Kyjevu. Léta Páně 1911“ - deset tisíc rublů na pomník skutečně dal carův kabinet, další tisíc přidal kyjevský kupec Mohylevskyj(Citation: 424)(Citation: 429).
+    Níže, na podstavci samotné kněžny, stálo: „Ona první z Rusi vešla do Království nebeského, ji totiž synové Rusi chválí jako tu, která stála na počátku“(Citation: 424) - křest Rusi se zapisoval do imperiálního rodokmenu přímo do kamene.
+    V roce 1919 sochu shodili z podstavce a rozlomenou vedví ji zakopali přímo pod pomníkem, v březnu 1923 odstranili ostatní postavy a v březnu 1926 komunální odbor Kyjeva nařídil odklidit beton nadobro(Citation: 424)(Citation: 429).
+    V roce 1996 sochu vykopali zpod záhonu a pomník obnovili podle starých náčrtů, tentokrát z mramoru(Citation: 428).
   en: |-
     In 1911 the Russian Empire put up a monument to princess Olha in Kyiv - on a site the city had allotted two years earlier for a monument to Shevchenko.
     In May 1909, the Kyiv city duma allotted the square on Mykhailivska Square for a monument to Taras Shevchenko(Citation: 429).
@@ -39,6 +40,19 @@ description:
     Below, on the pedestal of the princess herself, stood: "She was the first from Rus to enter the Kingdom of Heaven; her the sons of Rus praise as their initiator"(Citation: 424) - the baptism of Rus was being written into the imperial genealogy right on the stone.
     In 1919 the statue was thrown off its pedestal and buried, split in two, beneath the monument itself; in March 1923 the remaining figures were removed, and in March 1926 the communal department of Kyiv ordered the concrete cleared away for good(Citation: 424)(Citation: 429).
     In 1996 the statue was dug out from under the flowerbed and the monument was recreated from the old sketches, this time in marble(Citation: 428).
+  pl: |-
+    Imperium Rosyjskie w 1911 roku postawiło w Kijowie pomnik księżnej Olgi - w miejscu, które miasto dwa lata wcześniej przeznaczyło pod pomnik Szewczenki.
+    W maju 1909 roku kijowska duma miejska przeznaczyła pod pomnik Tarasa Szewczenki skwer na placu Michajłowskim(Citation: 429).
+    Kurator kijowskiego okręgu szkolnego Ziłow napisał poufnie do generał-gubernatora Triepowa, że naprzeciw „rosyjskiego zakładu rządowego” Szewczenki stawiać nie należy i „należałoby wznieść pomnik jednej z postaci rosyjskiej historii”(Citation: 429).
+    Z tego listu wyrósł program „drogi historycznej”: 7 kwietnia 1910 roku sekretarz kijowskiego oddziału Cesarskiego Rosyjskiego Towarzystwa Wojskowo-Historycznego pułkownik Stielecki złożył notatkę z kolejką ośmiu monumentów - księżna Olga, Oleg, Jarosław, Włodzimierz, Włodzimierz Monomach, Światosław, „przedhistoryczny Kijów” i kronikarz Nestor(Citation: 429).
+    15 marca 1911 roku duma, przy 68 radnych z 72, oddała towarzystwu teren między soborem Sofijskim a monasterem Michajłowskim - 46 głosów przeciw 22 - i na tym samym posiedzeniu uchyliła własną decyzję z 1909 roku, przenosząc miejsce przyszłego Szewczenki na skrzyżowanie Karawajewskiej: 41 przeciw 24(Citation: 429).
+    Najpierw duma odrzuciła betonowy projekt jako za mało „artystyczno-monumentalny”, a po miesiącu pozwoliła postawić tylko tymczasowy model(Citation: 429) - czyli na odebranym miejscu zgodzono się postawić prowizorkę, byle było zajęte.
+    Pomnik odsłonięto 4 września 1911 roku: księżna Olga pośrodku, po lewej apostoł Andrzej, który wskazuje na kijowskie wzgórza, po prawej siedzący Cyryl i Metody(Citation: 424)(Citation: 425).
+    Model lepili rzeźbiarze Iwan Kawaleridze i Petro Snitkin, architektem był Walerian Rykow, projektem kierował rzeźbiarz Fedir Baławeński(Citation: 428); historyk Ihor Hyrycz odnotowuje paradoks - autorem imperialnego monumentu okazał się „jeden z «ukrainomanów», przyszły wybitny rzeźbiarz i reżyser filmowy, a wtedy początkujący artysta Iwan Kawaleridze”(Citation: 409).
+    Na postumencie odlano napis: „Dar Najjaśniejszego Pana Cesarza dla miasta Kijowa. Roku Pańskiego 1911” - dziesięć tysięcy rubli na pomnik rzeczywiście dał gabinet carski, jeszcze tysiąc dołożył kijowski kupiec Mohylewski(Citation: 424)(Citation: 429).
+    Niżej, na postumencie samej księżnej, widniało: „Ona pierwsza z Rusi weszła do Królestwa Niebieskiego, ją bowiem synowie ruscy wysławiają jako tę, która dała początek”(Citation: 424) - chrzest Rusi wpisywano do imperialnego rodowodu wprost na kamieniu.
+    W 1919 roku posąg zrzucono z postumentu i zakopano, rozłupany na dwoje, pod samym pomnikiem, w marcu 1923 roku zdjęto pozostałe figury, a w marcu 1926 roku wydział komunalny Kijowa polecił usunąć beton ostatecznie(Citation: 424)(Citation: 429).
+    W 1996 roku posąg wykopano spod klombu, a pomnik odtworzono według dawnych szkiców, tym razem w marmurze(Citation: 428).
   uk: |-
     Російська імперія 1911 року поставила в Києві пам'ятник княгині Ользі - на місці, яке місто двома роками раніше відвело під пам'ятник Шевченкові.
     У травні 1909 року київська дума відвела під пам'ятник Тарасові Шевченку сквер на Михайлівській площі(Citation: 429).

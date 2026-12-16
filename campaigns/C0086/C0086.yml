@@ -3,21 +3,30 @@ id: C0086
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1953-05-01
 last_seen: 1954-12-31
 contributors: []
-name:
-  en: Suppression of the GULAG Uprisings (1953–1954)
-  uk: Придушення повстань у ГУЛАГу (1953–1954)
-  ru: Подавление восстаний в ГУЛАГе (1953–1954)
+name: Suppression of the GULAG Uprisings (1953–1954)
 description:
+  cs: |-
+    Amnestie po Stalinově smrti se nevztahovala na politické vězně, mezi nimiž tvořili obrovský podíl Ukrajinci.
+    To vyvolalo rozsáhlá povstání v systému koncentračních táborů (vorkutské, norilské, kengirské).
+    V Kengiru povstalci vytvořili systém samosprávy, rozhlas a dílny na výrobu zbraní a žádali příjezd komise ÚV KSSS.
+    Při potlačování norilského povstání „bylo zabito asi 100 lidí a více než 200 zraněno“(Citation: 201).
+    Do Kengiru úřady poslaly armádu: „do zóny vyrazilo 1 600 vojáků, 3 hasičské vozy, 5 tanků. Bylo to jediné potlačení táborových povstání pomocí tanků v sovětských dějinách“(Citation: 214).
   en: |-
     After Stalin's death, the amnesty did not extend to political prisoners, among whom Ukrainians made up an enormous share.
     This provoked large-scale uprisings within the concentration camp system (Vorkuta, Norilsk, Kengir).
     In Kengir, the insurgents created a system of self-government, a radio station, and workshops for making weapons, demanding the arrival of a commission of the CPSU Central Committee.
     During the suppression of the Norilsk uprising, "about 100 people were killed and more than 200 wounded"(Citation: 201).
     In Kengir, the authorities sent in the army: "1,600 soldiers, 3 fire engines, and 5 tanks moved into the zone. It was the only suppression of camp uprisings with tanks in Soviet history"(Citation: 214).
+  pl: |-
+    Po śmierci Stalina amnestia nie objęła więźniów politycznych, wśród których ogromną część stanowili Ukraińcy.
+    Wywołało to wielkie powstania w systemie obozów koncentracyjnych (workuckie, norylskie, kengirskie).
+    W Kengirze powstańcy stworzyli system samorządu, radio i warsztaty do wyrobu broni i żądali przyjazdu komisji KC KPZR.
+    Podczas tłumienia powstania norylskiego „zabito około 100 osób, a ponad 200 raniono”(Citation: 201).
+    Do Kengiru władze wprowadziły wojsko: „do strefy ruszyło 1600 żołnierzy, 3 wozy strażackie, 5 czołgów. Był to jedyny w sowieckiej historii przypadek tłumienia powstań obozowych czołgami”(Citation: 214).
   uk: |-
     Після смерті Сталіна амністія не торкнулася політичних в'язнів, серед яких величезну частку становили Українці.
     Це спровокувало масштабні повстання в системі концтаборів (Воркутинське, Норильське, Кенгірське).

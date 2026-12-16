@@ -3,15 +3,20 @@ id: C1174
 created: 2026-08-09
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1919-02-19
 last_seen: 1919-12-31
 contributors: []
-name:
-  en: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
-  uk: 'Денікінський терор у Чечні: зруйновані аули і 15 тисяч загиблих (1919)'
-  ru: 'Деникинский террор в Чечне: разрушенные аулы и 15 тысяч погибших (1919)'
+name: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
 description:
+  cs: |-
+    V roce 1919 Dobrovolnická armáda generála Děnikina dobývala Čečensko ultimáty, ztečemi a vypalováním vesnic - za rok po ní zůstalo 21 zničených aulů a 15 tisíc mrtvých.
+    Po pádu impéria (kampaň C1189) se národy Severního Kavkazu pokusily žít ve vlastním státě: v květnu 1918 horalské politické síly vyhlásily nezávislou Horskou republiku od Černého moře po Kaspické, první vládu vedl Čečenec Tapa Čermojev - ropný průmyslník (kampaň C1173), parlament - Inguš Vassan-Girej Džabagijev(Citation: 125).
+    V únoru 1919 obsadila Těrskou oblast Dobrovolnická armáda - vojska bývalých imperiálních důstojníků pod velením Děnikina, která bojovala s bolševiky za návrat Ruska v dřívějších hranicích; historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou: „Hlavní sílu Dobrovolnické armády tvořili kozáci, a proto jsou akce děnikinců v Těrské oblasti zaměřeny především na obnovení privilegovaného postavení kozáctva“(Citation: 125).
+    Horskou republiku Děnikin neuznal: delegaci její vlády odmítl přijmout; generál Ljachov, jmenovaný vládcem Těrské oblasti, souhlasil, že bude parlament republiky považovat jen za „poradní orgán při své osobě“, a vládcem Čečenska jmenovala Dobrovolnická armáda generála Alijeva(Citation: 125).
+    Na jednáních s Horskou vládou Ljachov prohlásil: „...V jednom domě nemohou být dva páni. Tam, kde platím já, budu pánem já. Požaduji podřízení mé moci, a kdo se jí nepodřídí, ať sám sebe viní z toho, co z toho vzejde“(Citation: 125).
+    Děnikinovo velení o odporu zapsalo: „Zuřivost Čečenců a jejich smělost dosahují krajní míry“(Citation: 125).
+    Výsledek roku shrnulo sovětské šetření z roku 1920, které uvádí historička J. F. Župikovová: „21 zničených aulů, 15 tisíc mrtvých Čečenců po sobě zanechala Děnikinova armáda“(Citation: 256).
   en: |-
     In 1919 the Volunteer Army of General Denikin conquered Chechnya with ultimatums, assaults and the burning of villages - the year it left behind ended with 21 destroyed auls and 15 thousand dead.
     After the fall of the empire (campaign C1189) the peoples of the North Caucasus tried to live in a state of their own: in May 1918 the highland political forces proclaimed the independent Mountain Republic from the Black Sea to the Caspian; its first government was headed by the Chechen Tapa Chermoyev, an oil industrialist (campaign C1173), its parliament by the Ingush Vassan-Girey Dzhabagiev(Citation: 125).
@@ -22,6 +27,14 @@ description:
     At the negotiations with the Mountain government Lyakhov declared: "...There cannot be two masters in one house. Where I pay, I shall be the master. I demand submission to my authority, and whoever does not submit to it, let him blame himself for what will come of it"(Citation: 125).
     The Denikin command recorded of the resistance: "The bitterness of the Chechens and their daring reach the utmost degree"(Citation: 125).
     The year's total was drawn by the Soviet survey of 1920, which historian E. F. Zhupikova cites: "21 destroyed auls and 15 thousand dead Chechens is what the Denikin army left behind it"(Citation: 256).
+  pl: |-
+    W 1919 roku Armia Ochotnicza generała Denikina podbijała Czeczenię ultimatami, szturmami i paleniem wsi - w ciągu roku zostawiła po sobie 21 zburzonych aułów i 15 tysięcy zabitych.
+    Po upadku imperium (kampania C1189) narody Kaukazu Północnego spróbowały żyć we własnym państwie: w maju 1918 roku górskie siły polityczne proklamowały niepodległą Republikę Górską od Morza Czarnego do Kaspijskiego, na czele pierwszego rządu stanął Czeczen Tapa Czermojew - przemysłowiec naftowy (kampania C1173), na czele parlamentu - Ingusz Wassan-Girej Dżabagijew(Citation: 125).
+    W lutym 1919 roku obwód terski zajęła Armia Ochotnicza - wojska byłych imperialnych oficerów pod dowództwem Denikina, które walczyły z bolszewikami o przywrócenie Rosji w dawnych granicach; historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Główną siłę Armii Ochotniczej stanowili Kozacy, dlatego działania denikinowców w obwodzie terskim są skierowane przede wszystkim na przywrócenie uprzywilejowanej pozycji kozactwa”(Citation: 125).
+    Republiki Górskiej Denikin nie uznał: odmówił przyjęcia delegacji jej rządu; generał Lachow, mianowany zarządcą obwodu terskiego, zgodził się uważać parlament republiki jedynie za „organ doradczy przy swojej osobie”, a zarządcą Czeczenii Armia Ochotnicza mianowała generała Alijewa(Citation: 125).
+    Na rozmowach z rządem Republiki Górskiej Lachow oświadczył: „...W jednym domu nie może być dwóch gospodarzy. Tam, gdzie ja płacę, ja będę gospodarzem. Żądam podporządkowania się mojej władzy, a kto się jej nie podporządkuje, niech sam siebie wini za to, co z tego wyniknie”(Citation: 125).
+    Dowództwo denikinowskie zapisało o oporze: „Zaciekłość Czeczenów i ich brawura dochodzą do skrajności”(Citation: 125).
+    Rok podsumowało sowieckie badanie z 1920 roku, które przytacza historyczka J. F. Żupikowa: „21 zburzonych aułów, 15 tys. zabitych Czeczenów zostawiła po sobie armia denikinowska”(Citation: 256).
   uk: |-
     У 1919 році Добровольча армія генерала Денікіна завойовувала Чечню ультиматумами, штурмами і спаленням сіл - за рік після неї залишилися 21 зруйнований аул і 15 тисяч загиблих.
     Після падіння імперії (кампанія C1189) народи Північного Кавказу спробували жити своєю державою: у травні 1918 року горські політичні сили проголосили незалежну Гірську Республіку від Чорного моря до Каспійського, перший уряд очолив чеченець Тапа Чермоєв - нафтопромисловець (кампанія C1173), парламент - інгуш Вассан-Гірей Джабагієв(Citation: 125).

@@ -5,15 +5,20 @@ modified: 2026-07-12
 version: '1.0'
 shortname: legitimization
 order: 1
-name:
-  en: Legitimization of Domination
-  uk: Легітимізація домінування
-  ru: Легитимизация доминирования
+name: Legitimization of Domination
 description:
+  cs: |-
+    Agresor vytváří ideologická, historická a právní zdůvodnění svého „práva“ rozhodovat o osudu kolonizovaného národa.
+    Techniky této taktiky působí před zabráním, během něj i po něm: vnucování obrazu zaostalosti, přivlastňování dějin, náboženská a „civilizační“ ospravedlnění vytvářejí obraz světa, v němž nadvláda vypadá jako něco přirozeného, a dokonce jako dobro.
+    Úspěšná legitimizace oslabuje odpor - jak samotného národa, tak vnějších pozorovatelů.
   en: |-
     The aggressor constructs ideological, historical, and legal justifications for its “right” to dispose of the fate of the colonized people.
     The techniques of this tactic operate before, during, and after the seizure: imposing an image of backwardness, appropriating history, and deploying religious and “civilizing” pretexts build a worldview in which domination appears natural and even beneficial.
     Successful legitimization reduces resistance – both from the people themselves and from outside observers.
+  pl: |-
+    Agresor tworzy ideologiczne, historyczne i prawne uzasadnienia swojego „prawa” do rozporządzania losem kolonizowanego narodu.
+    Techniki tej taktyki działają przed zagarnięciem, w jego trakcie i po nim: narzucanie obrazu zacofania, przywłaszczanie historii, religijne i „cywilizatorskie” usprawiedliwienia tworzą obraz świata, w którym panowanie wygląda na coś naturalnego, a nawet na dobro.
+    Skuteczna legitymizacja osłabia opór - zarówno samego narodu, jak i zewnętrznych obserwatorów.
   uk: |-
     Агресор формує ідеологічні, історичні та правові обґрунтування свого «права» розпоряджатися долею колонізованого народу.
     Техніки цієї тактики працюють до, під час і після захоплення: нав'язування образу відсталості, привласнення історії, релігійні та «цивілізаторські» виправдання створюють картину світу, в якій панування виглядає природним і навіть благом.

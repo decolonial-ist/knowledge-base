@@ -1,35 +1,31 @@
 type: procedure
 id: C0001.T0088
 campaign:
-  C0001:
-    en: Pereiaslav Council (1654)
-    uk: Переяславська рада (1654)
-    ru: Переяславская рада (1654)
+  C0001: Pereiaslav Council (1654)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0088:
-    en: Sham Treaties
-    uk: Фіктивні договори
-    ru: Фиктивные договоры
-people: ukrainians
+  T0088: Sham Treaties
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Moskevské carství využilo kritické situace Hetmanátu, aby mu vnutilo podobu podřízenosti, a od počátku odmítalo přijmout symetrické závazky.
+    Na požadavek kozáků, aby přísaha byla vzájemná, odpověděl carský vyslanec odmítnutím - podle zprávy samotného poselstva přísahat za panovníka, „to nikdy nebylo a nebude a hetmanovi se ani nesluší o něčem takovém mluvit, neboť každý poddaný má přísahat svému panovníkovi“(Citation: 249); Chmelnický musel 18. (8.) ledna 1654 třikrát za den svolat radu, ale Buturlin se odvolal na samoděržavnou povahu moci ruského monarchy a odmítl i podruhé(Citation: 195).
+    Samotná „smlouva“ nebyla dvoustranným aktem: „Originály dokumentů smlouvy se nedochovaly. Známy jsou jen jejich opisy a koncepty“; ukrajinská strana předkládala podmínky „ve formě proseb a suplik k carovi“ a „akty carské vlády měly formu ‚milostivých udělení‘ ze strany cara“(Citation: 185) - písemné podmínky byly sepsány až v Moskvě v březnu 1654.
   en: |-
     The Tsardom of Muscovy exploited the critical position of the Hetmanate to impose a format of subordination, refusing from the outset to take on symmetrical obligations.
     To the Cossacks' demand for a mutual oath the tsar's envoy answered with a refusal - by the embassy's own report, swearing on behalf of the sovereign was "a thing that has never happened and never will, and it is unbecoming for the hetman even to say such things, for every subject must swear to his sovereign"(Citation: 249); Khmelnytsky had to convene the council three times in a single day, 18 (8) January 1654, yet Buturlin, citing the autocratic character of the Russian monarch's power, refused a second time(Citation: 195).
     The "treaty" itself was not a bilateral act: "The originals of the treaty documents have not survived. Only their copies and drafts are known"; the Ukrainian side submitted its terms "in the form of petitions to the tsar," while "the acts of the tsarist government took the form of 'grants' from the tsar"(Citation: 185) - the written terms were drawn up only in Moscow in March 1654.
+  pl: |-
+    Carstwo Moskiewskie wykorzystało krytyczne położenie Hetmańszczyzny, żeby narzucić jej formułę podporządkowania, od początku odmawiając wzięcia na siebie symetrycznych zobowiązań.
+    Na żądanie Kozaków, by przysięga była wzajemna, carski poseł odpowiedział odmową - według sprawozdania samego poselstwa przysięgać za władcę „czegoś takiego nigdy nie było i nie będzie, a hetmanowi nawet mówić o tym nie wypada, bo każdy poddany powinien przysięgać swojemu władcy”(Citation: 249); Chmielnicki musiał trzy razy w ciągu dnia 18 (8) stycznia 1654 zwoływać radę, ale Buturlin, powołując się na samowładny charakter władzy rosyjskiego monarchy, odmówił także po raz drugi(Citation: 195).
+    Sam „traktat” nie był aktem dwustronnym: „Oryginały dokumentów traktatu się nie zachowały. Znane są tylko ich kopie i bruliony”; strona ukraińska przedstawiała warunki „w formie próśb-suplik do cara”, a „akty rządu carskiego miały formę «nadań» ze strony cara”(Citation: 185) - warunki na piśmie spisano dopiero w Moskwie w marcu 1654 roku.
   uk: |-
     Московське царство скористалося критичним становищем Гетьманщини, щоб нав'язати формат підпорядкування, від початку відмовившись брати на себе симетричні зобов'язання.
     На вимогу козаків про взаємну присягу царський посол відповів відмовою - за звітом самого посольства, присягати за государя «такого ніколи не бувало ані буде, і гетьманові навіть говорити такого не личить, бо всякий підданий повинен присягати свому государеві»(Citation: 249); Хмельницькому довелося тричі за день 18 (8) січня 1654 скликати раду, але В.Бутурлін, пославшись на самодержавний характер влади рос. монарха, відмовив і вдруге(Citation: 195).

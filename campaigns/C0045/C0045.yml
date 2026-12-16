@@ -3,15 +3,14 @@ id: C0045
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1831-01-01
 last_seen: 1831-12-31
 contributors: []
-name:
-  en: Abolition of Magdeburg Rights (1831)
-  uk: Скасування Магдебурзького права (1831)
-  ru: Отмена Магдебургского права (1831)
+name: Abolition of Magdeburg Rights (1831)
 description:
+  cs: 'Zrušení tradičního systému městské samosprávy: „Ke konečné likvidaci magdeburského práva došlo na západoukrajinských územích roku 1786 a ve městech střední a levobřežní Ukrajiny – roku 1831 (v Kyjevě – 1834)“(Citation: 194) – závěrečná etapa začleňování měst do imperiálního správního a soudního systému, které začalo už reformami 80. let 18. století.'
   en: 'The abolition of the traditional system of municipal self-government: "The final liquidation of Magdeburg law on the western Ukrainian lands took place in 1786, and in the cities of Central and Left-Bank Ukraine – in 1831 (in Kyiv – 1834)"(Citation: 194) – the final stage of embedding the cities into the imperial administrative-judicial system, begun as early as the reforms of the 1780s.'
+  pl: 'Zniesienie tradycyjnego systemu samorządu w miastach: „Ostateczna likwidacja prawa magdeburskiego na ziemiach zachodnioukraińskich nastąpiła w 1786, a w miastach Ukrainy Środkowej i Lewobrzeżnej – w 1831 (w Kijowie – 1834)”(Citation: 194) - ostatni etap wbudowywania miast w imperialny system administracyjno-sądowy, rozpoczętego jeszcze reformami lat osiemdziesiątych XVIII wieku.'
   uk: 'Скасування традиційної системи місцевого самоврядування в містах: «Остаточна ліквідація М[агдебурзького] п[рава] на західноукр. землях відбулася 1786, а в містах Центр. і Лівобереж. України – у 1831 (у Києві – 1834)»(Citation: 194) – фінальний етап вбудовування міст в імперську адміністративно-судову систему, розпочатого ще реформами 1780-х років.'
   ru: 'Упразднение традиционной системы местного самоуправления в городах: «Окончательная ликвидация магдебургского права на западноукраинских землях произошла в 1786, а в городах Центральной и Левобережной Украины – в 1831 (в Киеве – 1834)»(Citation: 194) – финальный этап встраивания городов в имперскую административно-судебную систему, начатого еще реформами 1780-х годов.'

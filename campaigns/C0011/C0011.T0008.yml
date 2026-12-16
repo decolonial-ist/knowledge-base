@@ -1,36 +1,34 @@
 type: procedure
 id: C0011.T0008
 campaign:
-  C0011:
-    en: Integration Reforms of Peter I and the Great Northern War (1700–1708)
-    uk: Інтеграційні реформи Петра I та Північна війна (1700–1708)
-    ru: Интеграционные реформы Петра I и Северная война (1700–1708)
+  C0011: Integration Reforms of Peter I and the Great Northern War (1700–1708)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: ukrainians
+  T0008: Deprivation of Agency
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Kurz na úplné pohlcení a zničení jména kozáckého státu.
+    Orlyk v Benderské ústavě z roku 1710 zaznamenal záměr Moskvy „Záporožské nížové vojsko vykořenit a jeho jméno navěky vymazat“(Citation: 4).
+    Hruševskyj potvrzuje, že šlo o soustavný kurz: Mazepovo spojenectví se švédským králem jen „dalo moskevské vládě záminku… pustit se důrazněji do rušení ukrajinské autonomie. Takovou linii vedla moskevská vláda od samého začátku“(Citation: 250).
+    Šlo o zotročení celého národa: Moskevský stát podle preambule Orlykovy ústavy dokázal práva a svobody „porušit a nadobro zničit a na svobodný kozácký národ, jím nikdy nedobytý, uvrhnout otrocké jho“(Citation: 332).
   en: |-
     A course toward the complete absorption and destruction of the very name of the Cossack state.
     In the Bendery Constitution of 1710, Orlyk recorded Moscow's intention "to eradicate the Zaporozhian Host of the Lower Dnipro and to efface its name forever"(Citation: 4).
     Hrushevsky confirms the course was systemic: Mazepa's alliance with the Swedish king merely "gave the Muscovite government occasion… to take up more forcefully the abolition of Ukrainian autonomy. The Muscovite government had pursued this line from the very beginning"(Citation: 250).
     What was at stake was the enslavement of the entire people: the Muscovite state, per the preamble of Orlyk's constitution, managed to "violate and utterly destroy" the rights and liberties "and to cast a slave's yoke upon the free Cossack people, never conquered by it"(Citation: 332).
+  pl: |-
+    Kurs na całkowite wchłonięcie i zniszczenie imienia państwa kozackiego.
+    Orłyk w konstytucji benderskiej z 1710 roku odnotował zamiar Moskwy, by „Wojsko Zaporoskie Niżowe wykorzenić i jego imię na wieki zgładzić”(Citation: 4).
+    Hruszewski potwierdza, że kurs był systemowy: sojusz Mazepy z królem szwedzkim tylko „dał rządowi moskiewskiemu powód… by mocniej zabrać się do znoszenia ukraińskiej autonomii. Taką linię rząd moskiewski prowadził od samego początku”(Citation: 250).
+    Chodziło o zniewolenie całego narodu: państwo moskiewskie, według preambuły konstytucji Orłyka, zdołało prawa i wolności „naruszyć i doszczętnie zburzyć, a na wolny naród kozacki, nigdy przez nie niepodbity, narzucić niewolnicze jarzmo”(Citation: 332).
   uk: |-
     Курс на повне поглинання та знищення самого імені козацької держави.
     Орлик у Бендерській конституції 1710 року фіксував намір Москви «Військо Запорозьке Низове викоренити й ім'я того вічно згладити»(Citation: 4).

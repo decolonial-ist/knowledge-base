@@ -4,20 +4,19 @@ created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Forced Public Repentance
-  uk: Примусове публічне каяття
-  ru: Принудительное публичное покаяние
+  TA0004: Defense Impairment
+  TA0001: Legitimization of Domination
+name: Forced Public Repentance
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou od kolonizovaných vyžadovat veřejné pokání - rituální sebeponížení, při němž se člověk zříká dřívější loajality, odporu a jeho vůdců, víry nebo přísah - jako podmínku ukončení násilí, propuštění nebo samotného práva žít na vlastní zemi.
+    Pokání není pouhé prohlášení: má následky.
+    Na zpovědi závisí osud člověka - svoboda, tábor, nebo zabití.
+    Kdo se veřejně kál, je zkompromitován před vlastními lidmi a k agresorovi ho váže už sám veřejný akt.
+    „Dobrovolná“ pokání předkládá agresor jako důkaz vlastní pravdy a jako ospravedlnění represivní povahy kolonizace.
+    Ruský kolonialismus nutí k pokání už celá staletí: impérium vyžadovalo od kavkazských horalů, aby se zřekli „zhoubného učení“ vůdce odporu a zároveň přísahali věrnost ruskému carovi; sovětská veřejná pokání a zříkání se „nepřátel lidu“ ve vlastních rodinách, stejně jako dnešní vynucené videoomluvy v Čečensku, jsou přímým pokračováním této praxe.
+    Po zabrání Krymu se praxe vynuceného pokání, které se natáčí na video a šíří na sociálních sítích, uplatňuje vůči těm, kdo zůstávají loajální Ukrajině nebo kritizují okupační úřady(Citation: 141).
   en: |-
     Aggressors may demand public repentance from the colonized — a ritual of self-abasement involving the renunciation of former loyalties, of the resistance and its leaders, of faith or oaths — as a condition for ending violence, for release, or for the very right to live on one's own land.
     Repentance is not a mere declaration: it carries consequences.
@@ -26,6 +25,14 @@ description:
     The aggressor holds up these "voluntary" repentances as proof of its own righteousness and as justification for the repressive character of colonization.
     Russian colonialism has practiced coerced repentance for centuries: the empire demanded that the highlanders of the Caucasus renounce the "pernicious teaching" of the resistance leader and swear an oath of allegiance to the Russian tsar; Soviet public confessions and denunciations of "enemies of the people" within one's own family, like today's forced video apologies in Chechnya, are a direct continuation of this practice.
     Since the seizure of Crimea, the practice of forced public repentance — filmed and circulated on social media — has been applied to those who remain loyal to Ukraine or criticize the occupation authorities(Citation: 141).
+  pl: |-
+    Agresorzy mogą żądać od kolonizowanych publicznej skruchy - rytualnego samoponiżenia z wyrzeczeniem się dawnej lojalności, oporu i jego przywódców, wiary lub przysiąg - jako warunku zaprzestania przemocy, uwolnienia lub samego prawa do życia na własnej ziemi.
+    Skrucha to nie tylko deklaracja: ma ona następstwa.
+    Od wyznania zależy los człowieka - wolność, obóz albo kaźń.
+    Ten, kto publicznie okazał skruchę, jest skompromitowany wobec swoich i przywiązany do agresora samym publicznym aktem.
+    „Dobrowolne” akty skruchy agresor przedstawia jako dowód własnej racji i usprawiedliwienie represyjnego charakteru kolonizacji.
+    Rosyjski kolonializm od stuleci praktykuje zmuszanie do skruchy: imperium żądało od górali Kaukazu wyrzeczenia się „zgubnej nauki” przywódcy oporu wraz z przysięgą na wierność rosyjskiemu carowi; sowieckie publiczne akty skruchy i wyrzekanie się „wrogów ludu” we własnych rodzinach, podobnie jak dzisiejsze wymuszone przeprosiny na wideo w Czeczenii, to bezpośredni ciąg dalszy tej praktyki.
+    Po zagarnięciu Krymu praktykę wymuszonej skruchy, nagrywanej na wideo i rozpowszechnianej w mediach społecznościowych, stosuje się wobec tych, którzy pozostają lojalni wobec Ukrainy lub krytykują władze okupacyjne(Citation: 141).
   uk: |-
     Агресори можуть вимагати від колонізованих публічного каяття — ритуального самоприниження зі зреченням колишньої лояльності, спротиву та його провідників, віри чи присяг — як умови припинення насильства, звільнення або самого права жити на своїй землі.
     Каяття — не просто декларація: воно має наслідки.

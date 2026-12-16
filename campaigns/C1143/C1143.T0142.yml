@@ -1,35 +1,31 @@
 type: procedure
 id: C1143.T0142
 campaign:
-  C1143:
-    en: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
-    uk: Показове знищення аулу Даді-юрт і зведення фортеці Внезапної для витіснення Нохчі з кумицької рівнини (1819)
-    ru: Показательное уничтожение аула Дади-юрт и возведение крепости Внезапной для вытеснения нохчи с кумыкской плоскости (1819)
+  C1143: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0142:
-    en: Restriction of Settlement Geography
-    uk: Обмеження географії розселення
-    ru: Ограничение географии расселения
-people: nokhchi
+  T0142: Restriction of Settlement Geography
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium vyhánělo Nochčie z půdy na rovině, aby ji uvolnilo pro sebe a pro loajální sousedy, a návrat jim uzavíralo pevnostmi.
+    Historik D. A. Chožajev uvádí přiznání generála Orbelianiho, že takové vyhánění bylo všeobecným systémem: „v celém Čečensku nezůstal jediný aul, jediný dvůr, který by se několikrát nestěhoval z jednoho místa na druhé“(Citation: 95).
+    Sám generál Jermolov to v hlášení císaři přiznává, pokud jde o Kačkalyky z řad Nochčiů: aby vyčistil břehy Aksaje, vyhnal je odtud a na jejich místě postavil pevnosti Amir-Adži-Jurt a Vnězapnaja, kvůli „jeho [Aksaje] osvobození od Kačkalyků, které jsem ihned přikázal odtud vyhnat; zřídil jsem pevnost Vnězapnaja“(Citation: 103).
   en: |-
     The Russian Empire drove the Nokhchi from the lowland to clear it for itself and for loyal neighbors, and blocked their return with fortresses.
     Historian D. A. Khozhaev cites the admission of General Orbeliani that this expulsion was a system applied everywhere: “in all of Chechnya there remained not a single aul, not a single household, that had not been resettled from one place to another several times over”(Citation: 95).
     General Yermolov himself, in a report to the emperor, admits this with regard to the Kachkalyk Nokhchi: to clear the Aksai riverside he drove them out of it and placed the fortresses of Amir-Adzhi-Yurt and Vnezapnaya in their place, for the sake of “freeing it [the Aksai] from the Kachkalyks, whom I immediately ordered to be driven out of it; I established the fortress of Vnezapnaya”(Citation: 103).
+  pl: |-
+    Imperium Rosyjskie wypędzało Nochczi z równinnej ziemi, żeby oczyścić ją dla siebie i dla lojalnych sąsiadów, i zamykało powrót twierdzami.
+    Historyk D. A. Chożajew przytacza wyznanie generała Orbelianiego, że takie wypędzanie było powszechnym systemem: „w całej Czeczenii nie został ani jeden auł, ani jedno gospodarstwo, które po kilka razy nie przesiedlałyby się z jednego miejsca na drugie”(Citation: 95).
+    Sam generał Jermołow w raporcie do cesarza przyznaje to w odniesieniu do kaczkałyckich Nochczi: żeby oczyścić aksajewskie pobrzeże, wygnał ich stamtąd i postawił na ich miejscu twierdze Amir-Adżi-Jurt i Wniezapnaja, dla „uwolnienia go [Aksaju] od Kaczkałyków, których natychmiast kazałem z niego wygnać; założyłem twierdzę Wniezapnaja”(Citation: 103).
   uk: |-
     Російська імперія зганяла Нохчі з рівнинної землі, щоб розчистити її під себе та під лояльних сусідів, і закривала повернення фортецями.
     Історик Д. А. Хожаєв наводить визнання генерала Орбеліані, що такий згін був повсюдною системою: «в усій Чечні не залишилося жодного аулу, жодного двору, які по кілька разів не переселялися б з одного місця на інше»(Citation: 95).

@@ -1,34 +1,28 @@
 type: procedure
 id: C0096.T0006
 campaign:
-  C0096:
-    en: Election Interference and Countering the "Orange Revolution" (2004)
-    uk: Втручання у вибори та протидія «Помаранчевій революції» (2004)
-    ru: Вмешательство в выборы и противодействие «Оранжевой революции» (2004)
+  C0096: Election Interference and Countering the "Orange Revolution" (2004)
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0006:
-    en: Dehumanization
-    uk: Дегуманізація
-    ru: Дегуманизация
-people: ukrainians
+  T0006: Dehumanization
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0021:
-    en: Propaganda
-    uk: Пропаганда
-    ru: Пропаганда
+  S0021: Propaganda
 contributors: []
 description:
+  cs: |-
+    Vedení agresivní informační kampaně ve prospěch „svého“ kandidáta za přímé účasti nejvyššího představitele Ruské federace: v přímém přenosu tří ukrajinských televizních kanálů zněla dva týdny před hlasováním chvála kandidátovy vlády - „vládě V. Janukovyče se podařilo víc: dokázali tento růst naplnit dobrou kvalitou. To znamená, že ekonomika Ukrajiny se rozvíjí diverzifikovaně“(Citation: 242).
+    Souběžně oponenty démonizovali a obviňovali je z nacionalismu a profašistických názorů.
   en: |-
     The conduct of an aggressive information campaign in favor of "their" candidate with the direct participation of the head of the Russian state: live on three Ukrainian television channels two weeks before the vote, praise was voiced for the candidate's government - "V. Yanukovych's government achieved more: they managed to fill this growth with good quality. That is, Ukraine's economy is developing in a diversified way"(Citation: 242).
     In parallel, opponents were demonized with accusations of nationalism and pro-fascist views.
+  pl: |-
+    Prowadzenie agresywnej kampanii informacyjnej na rzecz „swojego” kandydata z bezpośrednim udziałem pierwszej osoby Federacji Rosyjskiej: na żywo w trzech ukraińskich kanałach telewizyjnych na dwa tygodnie przed głosowaniem padały pochwały pod adresem rządu kandydata - „rządowi W. Janukowycza udało się więcej: potrafili wypełnić ten wzrost dobrą jakością. To znaczy gospodarka Ukrainy rozwija się w sposób zdywersyfikowany”(Citation: 242).
+    Równolegle demonizowano oponentów, zarzucając im nacjonalizm i profaszystowskie poglądy.
   uk: |-
     Ведення агресивної інформаційної кампанії на користь «свого» кандидата з прямою участю першої особи РФ: у прямому ефірі трьох українських телеканалів за два тижні до голосування лунали похвали урядові кандидата - «уряду В.Януковича вдалося більше: вони змогли наповнити це зростання гарною якістю. Тобто економіка України розвивається диверсифіковано»(Citation: 242).
     Паралельно опонентів демонізували, звинувачуючи в націоналізмі та профашистських поглядах.

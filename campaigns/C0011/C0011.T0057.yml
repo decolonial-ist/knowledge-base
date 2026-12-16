@@ -1,34 +1,28 @@
 type: procedure
 id: C0011.T0057
 campaign:
-  C0011:
-    en: Integration Reforms of Peter I and the Great Northern War (1700–1708)
-    uk: Інтеграційні реформи Петра I та Північна війна (1700–1708)
-    ru: Интеграционные реформы Петра I и Северная война (1700–1708)
+  C0011: Integration Reforms of Peter I and the Great Northern War (1700–1708)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0057:
-    en: Labor Exploitation
-    uk: Експлуатація праці
-    ru: Эксплуатация труда
-people: ukrainians
+  T0057: Labor Exploitation
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Masové nasazování obyvatel na stavbu vojenských objektů v zájmu Moskvy.
+    Car oficiálně děkoval hetmanovi a staršině za „horlivou péči (a nemalou vynaloženou námahu) při budování pečerského opevnění“ a sliboval za tuto „službu a námahu při budování zmíněného opevnění“ svou „převysokou milost“(Citation: 4).
   en: |-
     The mass conscription of the population for the construction of military installations in Moscow's interests.
     The tsar officially thanked the hetman and the starshyna for their "diligent zeal (and considerable labors borne) in the making of the Pechersk fortification" and promised for this "service and labors in the making of the said fortification" his "most exalted favor"(Citation: 4).
+  pl: |-
+    Masowe ściąganie ludności do budowy obiektów wojskowych w interesie Moskwy.
+    Car oficjalnie dziękował hetmanowi i starszyźnie za „gorliwe staranie (i niemałe poniesione trudy) przy budowie fortyfikacji peczerskiej” i obiecywał za tę „służbę i trudy przy budowie wspomnianej fortyfikacji” swoją „najwyższą łaskę”(Citation: 4).
   uk: |-
     Масове залучення населення до будівництва військових об'єктів в інтересах Москви.
     Цар офіційно дякував гетьманові та старшині за «усердне радіння (і чималопонесені труди) в робленні печерської фортифікації» й обіцяв за цю «службу і труди в робленні пом'янутої фортифікації» свою «превисоку милість»(Citation: 4).

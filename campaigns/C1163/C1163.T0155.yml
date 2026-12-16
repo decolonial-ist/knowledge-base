@@ -1,31 +1,24 @@
 type: procedure
 id: C1163.T0155
 campaign:
-  C1163:
-    en: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
-    uk: Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)
-    ru: Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)
+  C1163: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
 created: 2026-07-23
 modified: 2026-07-23
 version: '1.0'
 technique:
-  T0155:
-    en: Forced Disarmament
-    uk: Примусове роззброєння
-    ru: Принудительное разоружение
-people: nokhchi
+  T0155: Forced Disarmament
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Systém amanátů a daní Pulla, velitele levého křídla Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů), zahrnoval systematické odebírání zbraní obyvatelům zabraných aulů Čečenska.
+    Pullo to v memorandu z roku 1840 označil za vlastní program: „moc pristavů byla upevněna a zároveň byl položen základ systému odzbrojování horalů tím, že se ze všech aulů vybírala jedna puška z 10 saklí. Celkem bylo vybráno přes 1900 pušek, což je okolnost důležitá jak množstvím vybraných zbraní, tak zejména proto, že horalům byla poprvé vštípena myšlenka, že vláda má právo brát zbraně těm, kdo jich zneužili“ (saklja - dům horala; pristav - dozorce nad auly jmenovaný impériem; číslo 1900 je Pullův vlastní výkaz; historici J. Z. Achmadov a E. Ch. Chasmagomadov podle archivů napočítali kolem půldruhého tisíce)(Citation: 126).
+    Historik D. A. Chožajev píše: „Výpravy generála Pulla v prosinci 1839 a lednu 1840 na podporu ruské správy a zahájené odzbrojování čečenských rovinných aulů, kdy Pullo žádal vydat jednu pušku z každých deseti domů, vyvolaly pobouření v širokých vrstvách čečenského národa“(Citation: 95).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov označují odzbrojení za spoušť povstání: „Strach, že úřady po odzbrojení zavedou v Čečensku celoruské nevolnické pořádky, potupné pro lidi urozeného stavu, za něž se považovali prakticky všichni Čečenci, donutil horaly chopit se zbraní“(Citation: 125).
   en: |-
     The amanat-and-tribute system of Pullo, commander of the left flank of the Caucasus Line (a chain of imperial fortifications on the land of the Nokhchi), included the systematic confiscation of weapons from the inhabitants of the seized auls of Chechnya.
     Pullo in a memorandum of 1840 called it a program of his own: "the power of the pristavs was consolidated, and at the same time a beginning was laid to the system of disarming the highlanders, by exacting from all auls one gun from every 10 saklias. In all, upward of 1900 guns were collected - a circumstance important both for the quantity of weapons collected and especially because for the first time the thought was instilled in the highlanders that the government has the right to deprive of weapons those who have used them for evil" (saklia - a highlander's house; pristav - a superintendent over the auls appointed by the empire; the figure of 1900 is Pullo's self-report; the historians Ya.
@@ -35,6 +28,11 @@ description:
     The historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov name disarmament the trigger of the uprising: "The fear that after the disarmament the authorities would introduce in Chechnya the all-Russian serfdom order, shameful for people of noble standing, which practically all Chechens considered themselves to be, made the highlanders take up arms"(Citation: 125).
+  pl: |-
+    System amanatów i danin Pułły, dowódcy lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), obejmował systematyczne odbieranie broni mieszkańcom zagarniętych aułów Czeczenii.
+    Pułło w memoriale z 1840 roku nazwał to własnym programem: „władza prystawów została umocniona i wtedy też zapoczątkowano system rozbrajania górali, przez pobieranie od wszystkich aułów po jednej strzelbie od 10 sakli. Razem zebrano z górą 1900 strzelb, okoliczność ważna zarówno ze względu na ilość zebranej broni, jak i zwłaszcza dlatego, że góralom po raz pierwszy wpojono myśl, iż rząd ma prawo pozbawiać broni tych, którzy użyli jej w złym celu” (sakla - dom górala; prystaw - wyznaczony przez imperium nadzorca aułów; liczba 1900 - to własne sprawozdanie Pułły; historycy J. Z. Achmadow i E. Ch. Chasmagomadow doliczają się na podstawie archiwów około półtora tysiąca)(Citation: 126).
+    Historyk D. A. Chożajew pisze: „Ekspedycje generała Pułły w grudniu 1839 roku i styczniu 1840 dla podtrzymania rosyjskich rządów oraz rozpoczęte rozbrajanie czeczeńskich aułów równinnych, kiedy Pułło zażądał wydania po jednej strzelbie od każdych dziesięciu domów, wywołały oburzenie w szerokich warstwach narodu czeczeńskiego”(Citation: 95).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow nazywają rozbrajanie zapalnikiem powstania: „Strach, że w ślad za rozbrojeniem władze wprowadzą w Czeczenii ogólnorosyjskie porządki pańszczyźniane, haniebne dla ludzi stanu szlacheckiego, za jakich uważali się praktycznie wszyscy Czeczeni, zmusił górali do chwycenia za broń”(Citation: 125).
   uk: |-
     Аманатсько-податна система Пулло, командувача лівого флангу Кавказької лінії (ланцюга імперських укріплень на землі нохчі), включала систематичне вилучення зброї в жителів захоплених аулів Чечні.
     Пулло в доповідній записці 1840 року назвав це власною програмою: «владу приставів було зміцнено і тоді ж покладено початок системі роззброєння горців, стягненням з усіх аулів по одній рушниці з 10 сакель. Всього було зібрано понад 1900 рушниць, обставина важлива як за кількістю зібраної зброї, так і особливо тому, що горцям вперше було навіяно думку, що уряд має право позбавляти зброї тих, хто вжив її на зло» (сакля - дім горця; пристав - призначений імперією наглядач над аулами; цифра 1900 - самозвіт Пулло; історики Я. З. Ахмадов і Е. Х. Хасмагомадов налічують за архівами близько півтори тисячі)(Citation: 126).

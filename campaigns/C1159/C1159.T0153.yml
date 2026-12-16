@@ -1,36 +1,34 @@
 type: procedure
 id: C1159.T0153
 campaign:
-  C1159:
-    en: Failed Attempt at Religious Subjugation of the Highlanders to the Empire through the Hiring of the Preacher Taj ad-Din Mustafin (1836-1841)
-    uk: Невдала спроба релігійного підпорядкування горців імперії через найм проповідника Тадж ад-Діна Мустафіна (1836-1841)
-    ru: Неудачная попытка религиозного подчинения горцев империи через наём проповедника Тадж ад-Дина Мустафина (1836-1841)
+  C1159: Failed Attempt at Religious Subjugation of the Highlanders to the Empire through the Hiring of the Preacher Taj ad-Din Mustafin (1836-1841)
 created: 2026-07-17
 modified: 2026-07-17
 version: '1.0'
 technique:
-  T0153:
-    en: Creation of Puppet Religious Institutions
-    uk: Створення маріонеткових релігійних інститутів
-    ru: Создание марионеточных религиозных институтов
-people: nokhchi
+  T0153: Creation of Puppet Religious Institutions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V roce 1836 zřídilo velení ruského Kavkazského sboru za generála Rozena funkci duchovního vůdce všech sunnitů Kavkazu, kterou samo ovládalo, a jmenovalo do ní najatého kazaňského efendiho (muslimského teologa) Tadž ad-Dina Mustafina, vydržovaného ze státní pokladny - pokus navázat sunnitské duchovenstvo kolonizovaných národů včetně Nochčiů na postavu podřízenou impériu.
+    Historik N. I. Pokrovskij napsal: „vynořuje se široký projekt podřízení veškerého horalského sunnitského duchovenstva zvláštní duchovní osobě“; úkolem bylo „obrátit horaly na pravou cestu, podřídit je ruské vládě a Šamila zahubit nebo nám ho vydat živého“ (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání)(Citation: 129).
+    Uskutečnilo se jen zřízení funkce, jmenování a mnohaleté placení kazatele; podřídit duchovenstvo se nepodařilo: „V horách se kazatel neodvážil ukázat“(Citation: 129).
+    Impérium projekt ukončilo až po šesti letech: generál Golovin, který Rozena vystřídal, souhlasil s propuštěním Mustafina na základě zprávy ministra války Černyšova z 13. listopadu 1841 - „učení Tadžudina Effendiho po dobu 6 let nijak nezměnilo vztah horalů k nám“(Citation: 129).
   en: |-
     In 1836, the command of the Russian Caucasus Corps under General Rozen established under its own control the post of spiritual leader of all the Sunnis of the Caucasus, and appointed to it the hired Kazan efendi (Muslim theologian) Taj ad-Din Mustafin, maintained at the treasury's expense - an attempt to tie the Sunni clergy of the colonized peoples, including the Nokhchi, to a figure subordinate to the empire.
     The historian N. I. Pokrovsky wrote: "a broad project emerges for subordinating the entire mountain Sunni clergy to a special spiritual person"; the task set was "to turn the highlanders onto the true path, subordinate them to the Russian government, and destroy or hand over Shamil to us alive" (Shamil - imam, leader of the Dagestani and Chechen highlanders' resistance to the Russian conquest)(Citation: 129).
     Only the establishment of the post, the appointment, and the preacher's years-long payment took place; subordinating the clergy did not succeed: "The preacher did not dare to show himself in the mountains"(Citation: 129).
     The empire wound down the project only six years later: Golovin, who succeeded Rozen, agreed to release Mustafin based on a report by Minister of War Chernyshev of 13 November 1841 - "the teaching of Tajudin Effendi over the course of 6 years did not change the highlanders' attitude toward us in the slightest"(Citation: 129).
+  pl: |-
+    W 1836 roku dowództwo rosyjskiego Korpusu Kaukaskiego za generała Rozena ustanowiło podporządkowany sobie urząd duchowego przywódcy wszystkich sunnitów Kaukazu i mianowało na niego wynajętego kazańskiego efendiego (muzułmańskiego teologa) Tadż ad-Dina Mustafina, utrzymywanego ze skarbu - próba związania sunnickiego duchowieństwa kolonizowanych narodów, w tym Nochczi, z postacią podległą imperium.
+    Historyk N. I. Pokrowski pisał: „wyłania się szeroki projekt podporządkowania całego górskiego duchowieństwa sunnickiego specjalnej osobie duchownej”; za zadanie stawiano „nawrócić górali na drogę prawdy, podporządkować ich rosyjskiemu rządowi i zgładzić Szamila albo wydać go nam żywcem” (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi)(Citation: 129).
+    Doszło tylko do ustanowienia urzędu, mianowania i wieloletniego opłacania kaznodziei; podporządkować duchowieństwa się nie udało: „W górach kaznodzieja nie odważył się pokazywać”(Citation: 129).
+    Imperium zamknęło projekt dopiero po sześciu latach: generał Gołowin, który zastąpił Rozena, zgodził się zwolnić Mustafina po raporcie ministra wojny Czernyszowa z 13 listopada 1841 - „nauczanie Tadżudina Effendiego w ciągu 6 lat ani trochę nie zmieniło stosunku górali do nas”(Citation: 129).
   uk: |-
     У 1836 році командування російського Кавказького корпусу за генерала Розена заснувало підконтрольну собі посаду духовного вождя всіх суннітів Кавказу і призначило на неї найнятого казанського ефенді (мусульманського богослова) Тадж ад-Діна Мустафіна з утриманням за рахунок скарбниці - спроба замкнути суннітське духовенство колонізованих народів, включно з нохчі, на фігуру, підпорядковану імперії.
     Історик М. І. Покровський писав: «спливає широкий проєкт підпорядкування всього гірського суннітського духовенства спеціальній духовній особі»; завданням ставилося «навернути горців на шлях істинний, підпорядкувати їх російському уряду і винищити або видати нам живцем Шаміля» (Шаміль - імам, керівник опору горців Дагестану і Чечні російському завоюванню)(Citation: 129).

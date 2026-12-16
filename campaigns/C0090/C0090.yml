@@ -3,19 +3,24 @@ id: C0090
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1986-04-26
 last_seen: 1986-12-31
 contributors: []
-name:
-  en: Information Blockade Around the Chornobyl Disaster (1986)
-  uk: Інформаційна блокада навколо Чорнобильської катастрофи (1986)
-  ru: Информационная блокада вокруг Чернобыльской катастрофы (1986)
+name: Information Blockade Around the Chornobyl Disaster (1986)
 description:
+  cs: |-
+    Nejvyšší projev pohrdání koloniální správy životy místního obyvatelstva.
+    Po výbuchu v Černobylské jaderné elektrárně svazové centrum tajilo rozsah radiačního ohrožení: „utajení informací o katastrofě před veřejností bylo iniciováno vedením země“ a „mapy radioaktivního zamoření půdy zůstávaly utajené až do roku 1990“(Citation: 237).
+    Lidem upřeli právo na ochranu - obyvatelstvo „nevarovali před nebezpečím a nedávali mu žádná doporučení“ a „přestože v Kyjevě více než stonásobně vzrostl dávkový příkon záření, nezrušili ani prvomájový průvod, ani Závod míru“(Citation: 237)(Citation: 38).
   en: |-
     The ultimate manifestation of the colonial administration's disregard for the lives of the local population.
     After the explosion at the Chornobyl Nuclear Power Plant, the union center concealed the scale of the radiation threat: "the concealment of information about the catastrophe from the public was initiated by the country's leadership," and "the maps of radioactive contamination of lands remained classified until 1990"(Citation: 237).
     People were deprived of the right to protection - "the population was not warned of the danger and was given no recommendations," and, "despite the fact that in Kyiv the radiation dose rate increased more than a hundredfold, neither the May Day demonstration nor the Peace Cycling Race was cancelled"(Citation: 237)(Citation: 38).
+  pl: |-
+    Najwyższy przejaw lekceważenia życia miejscowej ludności przez administrację kolonialną.
+    Po wybuchu w Czarnobylskiej Elektrowni Jądrowej centrum związkowe ukrywało skalę zagrożenia radiacyjnego: „ukrywanie przed społeczeństwem informacji o katastrofie zainicjowało kierownictwo kraju”, a „mapy skażenia radioaktywnego ziem pozostawały utajnione do 1990”(Citation: 237).
+    Ludzi pozbawiono prawa do ochrony - ludności „nie ostrzegano o niebezpieczeństwie i nie dawano żadnych zaleceń”, i „mimo że w Kijowie moc dawki promieniowania wzrosła ponad stukrotnie, nie odwołano ani pochodu pierwszomajowego, ani Wyścigu Pokoju”(Citation: 237)(Citation: 38).
   uk: |-
     Найвищий прояв зневаги колоніальної адміністрації до життя місцевого населення.
     Після вибуху на ЧАЕС союзний центр приховував масштаби радіаційної загрози: «приховування від громадськості інформації про катастрофу ініційоване керівництвом країни», а «карти радіоактив. забруднення земель залишалися засекреченими до 1990»(Citation: 237).

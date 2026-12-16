@@ -3,14 +3,11 @@ id: C0116
 created: 2026-08-16
 modified: 2026-08-17
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 2022-04-01
 last_seen: 2022-09-10
 contributors: []
-name:
-  en: 'Izium: Torture Chambers and a Mass Grave (2022)'
-  uk: 'Ізюм: катівні та масове поховання (2022)'
-  ru: 'Изюм: пыточные и массовое захоронение (2022)'
+name: 'Izium: Torture Chambers and a Mass Grave (2022)'
 description:
   en: ''
   uk: ''

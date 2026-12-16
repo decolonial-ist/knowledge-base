@@ -4,16 +4,17 @@ created: 2026-05-24
 modified: 2026-09-18
 version: '1.0'
 tactics:
-  TA0002:
-    en: Preparation for Seizure
-    uk: Підготовка до захоплення
-    ru: Подготовка к захвату
-name:
-  en: Cultivation of an Imperial Diaspora
-  uk: Культивування імперської діаспори
-  ru: Культивирование имперской диаспоры
+  TA0002: Preparation for Seizure
+name: Cultivation of an Imperial Diaspora
 contributors: []
 description:
+  cs: |-
+    Pěstování imperiální diaspory je cílená politika bývalé metropole, která má udržovat a obnovovat zvláštní identitu u potomků kolonistů a osadníků, kteří zůstali na územích, jež se vymanila z její kontroly.
+    Tato politika se uskutečňuje prostřednictvím infrastruktury jazykové, vzdělávací a mediální reprodukce: financování škol a kulturních center, televizní vysílání v jazyce metropole, zjednodušené udělování občanství a statusu krajana, státní a kvazistátní fondy na podporu diaspory (Citation: 62)(Citation: 63).
+    Souběžně s institucionální kostrou pěstuje metropole afektivní infrastrukturu: nostalgii po imperiální minulosti, narativ kulturní nadřazenosti a zároveň narativ o tom, že diaspora je v novém státě obětí.
+    Tato práce má udržet ztotožnění s metropolí u druhé, třetí a dalších generací, které už dávno nemají osobní zkušenost se životem v impériu, a zabránit jejich společenské a politické integraci do států, v nichž žijí.
+    Konečný cíl této činnosti je revanšistický: metropole pokládá pěstovanou diasporu za zdroj, o který se bude moci opřít ve chvíli, kdy se pokusí změnit postimperiální hranice, ať už přímou anexí území, kde diaspora žije pohromadě, využitím jejích protestů jako casus belli, nebo destabilizací nových států zevnitř.
+    Historické příklady tento mechanismus obnažují: sudetští Němci v meziválečném Československu, kteří posloužili jako záminka pro mnichovskou dohodu z roku 1938 a následnou likvidaci československé státnosti; ruskojazyčné komunity v Moldavsku a na Krymu, které se staly rétorickým zdůvodněním ruských intervencí v letech 1992 a 2014; ruskojazyčné obyvatelstvo v Estonsku, Lotyšsku a Litvě jako trvalý objekt obdobné politiky.
   en: |-
     Cultivation of an imperial diaspora is a deliberate policy of the former metropole aimed at maintaining and reproducing a distinct identity among the descendants of colonists and settlers who remained in territories that have left its control.
     This policy is implemented through an infrastructure of linguistic, educational, and media reproduction: funding of schools and cultural centers, television broadcasting in the metropole's language, simplified granting of citizenship and 'compatriot' status, and state and quasi-state diaspora support funds (Citation: 62)(Citation: 63).
@@ -21,6 +22,13 @@ description:
     This work aims to sustain identification with the metropole among the second, third, and subsequent generations, who have long had no personal experience of imperial life, and to prevent their social and political integration into the states in which they live.
     The ultimate goal of this activity is revanchist: the metropole regards the cultivated diaspora as a resource it can rely on at the moment it attempts to revise post-imperial borders, whether through the outright annexation of territories where the diaspora lives compactly, the instrumentalization of its protests as a casus belli, or the destabilization of the new states from within.
     Historical examples lay this mechanism bare: the Sudeten Germans in interwar Czechoslovakia, who served as the pretext for the 1938 Munich Agreement and the subsequent liquidation of Czechoslovak statehood; the Russian-speaking communities in Moldova and in Crimea, which became the rhetorical grounds for the Russian interventions of 1992 and 2014; and the Russian-speaking population in Estonia, Latvia, and Lithuania as an ongoing object of the same policy.
+  pl: |-
+    Kultywowanie imperialnej diaspory to celowa polityka byłej metropolii, która ma podtrzymywać i odtwarzać odrębną tożsamość u potomków kolonistów i osadników pozostałych na terytoriach, które wyszły spod jej kontroli.
+    Politykę tę realizuje się przez infrastrukturę reprodukcji językowej, edukacyjnej i medialnej: finansowanie szkół i ośrodków kultury, nadawanie telewizyjne w języku metropolii, uproszczone nadawanie obywatelstwa i statusu rodaka, państwowe i quasi-państwowe fundusze wsparcia diaspory (Citation: 62)(Citation: 63).
+    Równolegle z tym szkieletem instytucjonalnym metropolia kultywuje infrastrukturę afektywną: nostalgię za imperialną przeszłością, narrację o wyższości kulturowej i zarazem narrację o wiktymizacji diaspory w nowym państwie.
+    Praca ta ma utrzymać identyfikację z metropolią w drugim, trzecim i kolejnych pokoleniach, które od dawna nie mają osobistego doświadczenia życia w imperium, i nie dopuścić do ich społecznej i politycznej integracji z państwami, w których żyją.
+    Ostateczny cel tych działań jest rewanżystowski: metropolia traktuje kultywowaną diasporę jako zasób, na którym będzie mogła się oprzeć w chwili, gdy spróbuje zrewidować postimperialne granice, czy to przez bezpośrednią aneksję terytoriów, gdzie diaspora mieszka w zwartych skupiskach, czy przez instrumentalizację jej protestów jako casus belli, czy przez destabilizację nowych państw od wewnątrz.
+    Przykłady historyczne obnażają ten mechanizm: Niemcy sudeccy w międzywojennej Czechosłowacji, którzy posłużyli za pretekst do układu monachijskiego z 1938 roku i późniejszej likwidacji czechosłowackiej państwowości; rosyjskojęzyczne społeczności w Mołdawii i na Krymie, które stały się retorycznym uzasadnieniem rosyjskich interwencji z lat 1992 i 2014; rosyjskojęzyczna ludność w Estonii, w Łotwie i w Litwie jako wciąż trwający obiekt takiej samej polityki.
   uk: |-
     Культивування імперської діаспори — цілеспрямована політика колишньої метрополії з підтримання та відтворення особливої ідентичності в нащадків колоністів і поселенців, які залишилися на територіях, що вийшли з-під її контролю.
     Ця політика реалізується через інфраструктуру мовного, освітнього та медійного відтворення: фінансування шкіл і культурних центрів, телемовлення мовою метрополії, спрощене надання громадянства та статусу співвітчизника, державні та квазідержавні фонди підтримки діаспори (Citation: 62)(Citation: 63).

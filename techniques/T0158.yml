@@ -4,24 +4,23 @@ created: 2026-08-01
 modified: 2026-08-01
 version: '1.0'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Territorial Marking with Imperial Symbols
-  uk: Маркування території імперськими символами
-  ru: Маркировка территории имперскими символами
+  TA0005: Persistence
+  TA0001: Legitimization of Domination
+name: Territorial Marking with Imperial Symbols
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou zabrání země stvrzovat hmotnými znaky vlastní moci: kříži a základními kameny ve chvíli obsazení území, pomníky dobyvatelům, pamětními deskami a stélami, erby, kultovními stavbami na místech cizích svatyní.
+    Na rozdíl od přejmenování místních názvů, které působí v řeči a na mapě, zabírá znak fyzické místo a odstranit ho lze jen rukama.
+    Prohlašuje zabrání za nezvratné a dějiny místa počítá od příchodu metropole: podstavec pomníku Bohdana Chmelnického v Kyjevě (1888) nesl nápis „Bohdanu Chmelnickému jednotné nedělitelné Rusko“ a desky pomníku Muravjova-Amurského v Chabarovsku (1891) vyjmenovávaly osoby, „které se aktivně podílely na připojení Poamuří k Rusku“.
   en: |-
     Aggressors may consolidate the seizure of land with material signs of their own power: crosses and foundation stones at the moment of occupation, monuments to conquerors, memorial plaques and stelae, coats of arms, places of worship raised on the sites of other peoples' sanctuaries.
     Unlike the renaming of place names, which operates in speech and on the map, a sign occupies physical space and can be removed only by hand.
     It declares the seizure irreversible and dates the history of the place from the arrival of the metropole: the pedestal of the monument to Bohdan Khmelnytsky in Kyiv (1888) bore the inscription "To Bohdan Khmelnytsky, one and indivisible Russia", while the plaques on the monument to Muravyov-Amursky in Khabarovsk (1891) listed those "who took an active part in the annexation of the Amur region to Russia".
+  pl: |-
+    Agresorzy mogą utrwalać zagarnięcie ziemi materialnymi znakami własnej władzy: krzyżami i kamieniami węgielnymi w chwili zajęcia terytorium, pomnikami zdobywców, tablicami pamiątkowymi i stelami, herbami, budowlami sakralnymi stawianymi na cudzych miejscach świętych.
+    W odróżnieniu od zmieniania nazw miejscowych, które działa w mowie i na mapie, znak zajmuje fizyczne miejsce i można go usunąć tylko rękami.
+    Ogłasza on, że zagarnięcie jest nieodwracalne, i liczy historię miejsca od przyjścia metropolii: na cokole pomnika Bohdana Chmielnickiego w Kijowie (1888) widniał napis „Bohdanowi Chmielnickiemu jedna niepodzielna Rosja”, a tablice pomnika Murawjowa-Amurskiego w Chabarowsku (1891) wymieniały osoby, „które wzięły czynny udział w przyłączeniu Przyamurza do Rosji”.
   uk: |-
     Агресори можуть закріплювати захоплення землі матеріальними знаками власної влади: хрестами й закладними каменями в момент зайняття території, пам'ятниками завойовникам, меморіальними дошками та стелами, гербами, культовими спорудами на місцях чужих святинь.
     На відміну від перейменування топонімів, яке діє в мовленні та на карті, знак посідає фізичне місце і знімається лише руками.

@@ -1,31 +1,26 @@
 type: procedure
 id: C1190.T0049
 campaign:
-  C1190:
-    en: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
-    uk: '«Бомби обрушилися на аули»: репресії та повітряні удари по гірській Чечні напередодні депортації (1941-1942)'
-    ru: '«Бомбы обрушились на аулы»: репрессии и воздушные удары по горной Чечне накануне депортации (1941-1942)'
+  C1190: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: nokhchi
+  T0049: Forced Mobilization
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    SSSR v roce 1941 násilím nahnal až 13 tisíc Čečenců, uznaných neschopnými vojenské služby, do „pracovní armády“ - stavebních praporů, vyslaných budovat obranné linie: lidi vezli k frontě beze zbraní a bez postavení vojáků.
+    Mobilizaci, jak píší historici J. Z. Achmadov a E. Ch. Chasmagomadov, provedly místní vojenské komisariáty „prakticky silovými metodami“(Citation: 125); historik M. K. Osmajev píše: „Lidi sbírali přímo na ulicích, aniž jim doručili povolávací rozkaz a předem vysvětlili účel mobilizace“, a mezi mobilizovanými „bylo nemálo starců a nemocných“(Citation: 549).
+    Historici píší o postavení mobilizovaných: ti „měli postavení vojáků, ale nebyli vedeni jako rudoarmějci“(Citation: 125).
+    Historici popisují výsledek: „Mobilizované masy byly naloženy do vlaků a v září 1941 se ocitly ve frontovém pásmu, kde jejich pracovní úsilí nikdo nepotřeboval. Armáda spěšně ustupovala. Přes 10 tisíc nešťastných občanů Čečensko-Ingušska zahynulo zimou, hladem, při bombardování, v důsledku zločinné lajdáckosti vojenského úřednictva“(Citation: 125).
+    M. K. Osmajev uvádí i jinou verzi osudu mobilizovaných: ještě než došli na místo určení, „byli rozprášeni německým letectvem“ a do Rostova na Donu se podle různých pramenů dostalo 1200 až 2 tisíce lidí, které do Grozného odvezla zvláštní komise koloniální správy Čečensko-Ingušska(Citation: 549).
+    Přeživší kolonizátor prohlásil za „dezertéry pracovní fronty“; historici píší: „Před zastřelením je stěží zachránila vládní komise z Čečensko-Ingušska, která na základě stížností odjela do Rostova na Donu“(Citation: 125).
   en: |-
     In 1941 the USSR forcibly herded up to 13 thousand Chechens deemed unfit for military service into the "labor army" - construction battalions sent to build defensive lines: the people were carried toward the front without weapons and without soldier status.
     The mobilization, as the historians Ya.
@@ -35,6 +30,13 @@ description:
     The historians describe the outcome: "The mobilized masses were loaded into trains and in September 1941 found themselves in the frontline zone, where no one needed their labor. The army was retreating in haste. Over 10 thousand unfortunate citizens of Checheno-Ingushetia died of cold, hunger and bombing, owing to the criminal negligence of the military officialdom"(Citation: 125).
     M. K. Osmayev cites another version of the fate of the mobilized: before even reaching their destination, "they were scattered by German aviation," and, by different sources, from 1,200 to 2 thousand people made it to Rostov-on-Don, whom a special commission of the colonial administration of Checheno-Ingushetia took back to Grozny(Citation: 549).
     The survivors the colonizer declared "deserters of the labor front"; the historians write: "They were barely saved from execution by a government commission from Checheno-Ingushetia that traveled to Rostov-on-Don in response to complaints"(Citation: 125).
+  pl: |-
+    W 1941 roku ZSRR siłą spędził do 13 tysięcy Czeczenów, uznanych za niezdolnych do służby wojskowej, do „armii pracy” - batalionów budowlanych, wysłanych do wznoszenia linii obronnych: ludzi powieziono w stronę frontu bez broni i bez statusu żołnierzy.
+    Mobilizację, jak piszą historycy J. Z. Achmadow i E. Ch. Chasmagomadow, miejscowe komisariaty wojskowe przeprowadziły „praktycznie metodami siłowymi”(Citation: 125); historyk M. K. Osmajew pisze: „Ludzi zabierano prosto z ulic, bez wręczania wezwań i bez uprzedniego wyjaśnienia celu mobilizacji”, a wśród zmobilizowanych „było niemało starców i chorych”(Citation: 549).
+    Historycy piszą o położeniu zmobilizowanych: ludzie ci „byli na prawach wojskowych, ale nie figurowali jako czerwonoarmiści”(Citation: 125).
+    Historycy opisują wynik: „Zmobilizowane masy załadowano do eszelonów i we wrześniu 1941 r. znalazły się one w strefie przyfrontowej, gdzie nikt nie potrzebował ich pracy. Armia pośpiesznie się cofała. Ponad 10 tysięcy nieszczęsnych obywateli Czeczeno-Inguszetii zginęło z zimna, głodu, od bombardowań, wskutek zbrodniczego niedbalstwa wojskowych urzędników”(Citation: 125).
+    M. K. Osmajew przytacza też inną wersję losu zmobilizowanych: jeszcze przed dotarciem do miejsca przeznaczenia „zostali rozproszeni przez niemieckie lotnictwo”, a do Rostowa nad Donem dotarło, według różnych źródeł, od 1200 do 2 tysięcy osób, które wywiozła do Groznego specjalna komisja administracji kolonialnej Czeczeno-Inguszetii(Citation: 549).
+    Ocalałych kolonizator ogłosił „dezerterami z frontu pracy”; historycy piszą: „Ledwo uratowała ich od rozstrzelania komisja rządowa z Czeczeno-Inguszetii, która po skargach wyjechała do Rostowa nad Donem”(Citation: 125).
   uk: |-
     СРСР 1941 року силоміць зігнав до 13 тисяч чеченців, визнаних непридатними до військової служби, у «трудармію» - будівельні батальйони, послані зводити оборонні рубежі: людей повезли до фронту без зброї та без статусу солдатів.
     Мобілізацію, як пишуть історики Я. З. Ахмадов і Е. Х. Хасмагомадов, місцеві військкомати провели «практично силовими методами»(Citation: 125); історик М. К. Осмаєв пише: «Людей забирали просто на вулицях без вручення повісток і попереднього роз'яснення мети мобілізації», а серед мобілізованих «було чимало старих і хворих»(Citation: 549).

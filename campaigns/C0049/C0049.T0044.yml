@@ -1,32 +1,26 @@
 type: procedure
 id: C0049.T0044
 campaign:
-  C0049:
-    en: Ban on the Language in Books and Public Speeches (1892–1905)
-    uk: Заборона мови в книжках і публічних виступах (1892–1905)
-    ru: Запрет языка в книгах и публичных выступлениях (1892–1905)
+  C0049: Ban on the Language in Books and Public Speeches (1892–1905)
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0044:
-    en: Destruction of Local Knowledge Systems
-    uk: Знищення локальних систем знань
-    ru: Уничтожение локальных систем знаний
-people: ukrainians
+  T0044: Destruction of Local Knowledge Systems
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Zničení základu pro výuku dětí v mateřském jazyce: „Zvláštním oběžníkem Hlavní správy pro záležitosti tisku z roku 1895 bylo zakázáno tisknout jakékoli knihy a sborníky v ukrajinském jazyce pro dětskou četbu, ‚i kdyby se podstatou svého obsahu jevily jako nezávadné‘“.
+    Cenzorova rezoluce na dětském sborníku: „Zjevně psáno pro děti, ty se však mají učit rusky. — Zakázat“(Citation: 181).
   en: 'The destruction of the basis for teaching children in their native language: "By a special circular of the Main Administration for Press Affairs in 1895, the printing of any books or collections in the Ukrainian language for children''s reading was forbidden, ''even if in the substance of their content they appeared well-intentioned.''" The censor''s resolution on a children''s collection: "Obviously written for children, but they must learn in Russian. — Forbid"(Citation: 181).'
+  pl: |-
+    Niszczenie podstaw nauczania dzieci w języku ojczystym: „Specjalnym cyrkularzem Głównego Zarządu do spraw Prasy z 1895 r. zakazano drukować jakiekolwiek książki i zbiory w języku ukraińskim do czytania dla dzieci, «choćby co do istoty treści wydawały się prawomyślne»”.
+    Rezolucja cenzora na zbiorze dla dzieci: „Napisane najwyraźniej dla dzieci, ale one powinny uczyć się po rosyjsku. — Zakazać”(Citation: 181).
   uk: |-
     Знищення бази для навчання дітей рідною мовою: «Спеціальним циркуляром Головного Управління в справах друку 1895 р. було заборонено друкувати будь-які книжки і збірники українською мовою для дитячого читання, „хоч би по суті змісту вони й видавалися благонаміреними“».
     Резолюція цензора на дитячій збірці: «Написано вочевидь для дітей, але вони мусять учитися по-російськи. — Заборонити»(Citation: 181).

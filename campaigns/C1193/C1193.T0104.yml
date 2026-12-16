@@ -1,31 +1,95 @@
 type: procedure
 id: C1193.T0104
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti zabíjeli neozbrojené Čečence na silnicích, v domech a ve sklepích.
+
+    V zabraných vesnicích a městech chodili ruští vojáci s milicionáři dům od domu při „začistkách“ (tak Rusové nazývali domovní prohlídky a zadržování Čečenců).
+    Okupanti házeli granáty do sklepů, kde se před ostřelováním ukrývaly rodiny.
+    Ruští vojáci zapalovali domy i s lidmi.
+    U zdí domů okupanti stříleli neozbrojené Čečence, mezi nimi ženy a staré lidi(Citation: 27).
+    Ruští odstřelovači stříleli na ty, kdo vycházeli z domů a sklepů.
+    Pod palbou odstřelovačů nemohly čečenské rodiny i několik dní odnést z ulic a pohřbít těla svých příbuzných(Citation: 656)(Citation: 659).
+
+    Ruští vojáci 17. prosince 1994 rozstříleli z obrněných transportérů kolonu uprchlíků z Grozného u hranice s Ingušskem ovládaným Ruskem a na místě zabili deset lidí(Citation: 27).
+    Ruský letec 22. prosince 1994 rozbombardoval osobní auta, která se nahromadila na křižovatce v Grozném, a potom vypálil ještě dvě rakety na ty, kdo přiběhli pomáhat raněným.
+    Celkem okupanti na křižovatce zabili až dvacet lidí(Citation: 27)(Citation: 986).
+
+    Začátkem ledna 1995 zatarasili příslušníci speciálních jednotek 67. brigády ruské vojenské rozvědky horskou silnici, po které z Grozného odcházeli před ostřelováním čečenští civilisté.
+    Průzkumníci přivolali bitevní letectvo a ruští letci rozbombardovali auta uprchlíků nahromaděná u zátarasu(Citation: 27).
+    V Šali, městě jihovýchodně od Grozného, shodili ruští letci 3. ledna 1995 kazetové bomby na trh s auty a podruhé bombardovali ty, kdo přiběhli pomáhat raněným (více: „Nerozlišující útoky“)(Citation: 27)(Citation: 986).
+    Ruští vojáci, kteří prohledávali dvory v osadě Butenko na okraji Grozného, zastřelili 29. ledna a 3. února 1995 ze samopalů čtyři lidi, mezi nimi tři z rodiny Gagajevových(Citation: 986)(Citation: 27).
+    Omonovci, příslušníci SOBRu (milicejní speciální jednotka) a vojáci vnitřních vojsk ruského ministerstva vnitra (předchůdců dnešní Rosgvardie) 3. února prohledávali domy ve stanici Petropavlovskaja severovýchodně od Grozného a zabili pět Čečenců(Citation: 988).
+
+    Začátkem března 1995 byly Ozbrojené síly Ičkerie na naléhání vesničanů nuceny odejít ze Samašek, vesnice na západě Čečenské republiky.
+    7. dubna po ostřelování zaútočilo na vesnici asi 250 vojáků Sofrinské brigády vnitřních vojsk ruského ministerstva vnitra, omonovci a příslušníci SOBRu z Moskvy, Podmoskví a Orenburgu.
+    Okupanti se Samašek zmocnili po krátkém boji s malou skupinou ozbrojených Čečenců z vesnice(Citation: 662)(Citation: 27).
+    Večer ruští vojáci zahnali čtyři muže, kteří se ukrývali v komoře, do montážní jámy v garáži a stříleli do nich ze samopalů.
+    Okupanti zabili 71letého Musaita Isajeva a zranili Nasruddina Bazujeva a Salavdiho Umachanova, kdežto Abdurachman Čindigajev přežil.
+    Salavdi Umachanov 4. srpna 1995 vyprávěl pracovníkovi Memorialu Olegu Orlovovi: „Musa [Musait Isajev] říká: ‚Chlapi, nestřílejte. Dobytek se musí nakrmit... Nestřílejte‘… Hned mu odtamtud dali dávku ze samopalu.“
+    Následující den ruští vojáci zabili zraněného Nasruddina Bazujeva a jeho dceru Raisu Masajevovou(Citation: 27).
+
+    8. dubna, když už ve vesnici nikdo nekladl odpor, prohledávali vojáci, omonovci a příslušníci SOBRu domy.
+    Sadulla Jusupov, starší Čečenec ze Samašek, 13. dubna vyprávěl pracovníkovi Memorialu Olegu Orlovovi: „V deset hodin ráno se sem přihnali vojáci… Řvali nelidským hlasem sprostě, nadávali, křičeli: ‚Vylezte, vy čubky!‘ a ke každému domu přišli, stříleli.“
+    Ruský voják vystřelil ze samopalu do zemního sklepa, kde se Sadulla Jusupov schoval, a druhý okupant tam hodil granát a zranil ho.
+    Když se Sadulla Jusupov dostal ven, uviděl na ulici těla šesti sousedů, mezi nimi dvou starců a ženy(Citation: 27).
+    Ruští vojáci zastřelili Lečiho Arsajeva z dvaceti metrů, aniž se ho pokusili zadržet, když věšel na plot svého domu bílou vlajku.
+    V Šaripovově ulici zapálili ruští vojáci dům, kde se ukrývali Čečenci.
+    Okupanti hned zastřelili Abi Achmetovovou, která vyšla z ohně se zdviženýma rukama.
+    Ve zprávě Pozorovatelské mise ruských lidskoprávních organizací se píše, že Juki Gajtukajevová, Madu Rasujev a Kesirt Rasujevová se z hořícího domu nedokázali dostat a zřejmě uhořeli zaživa(Citation: 662).
+    Mise zveřejnila jmenný seznam 103 lidí, které okupanti zabili v Samaškách 7. a 8. dubna(Citation: 662).
+    Ochránci lidských práv z Memorialu píšou, že nejméně polovinu z nich zabili ruští vojáci úmyslně(Citation: 27).
+
+    Opilí ruští vojáci 23. dubna 1995 spustili střelbu u obchodu v centru Gudermesu, druhého největšího města Ičkerie, a vojáci jiných ruských jednotek ji považovali za útok a tři a půl hodiny ve městě stříleli.
+    Podle počtů prokuratury, kterou Rusko dosadilo v Grozném, zabili okupanti toho dne deset neozbrojených lidí a osm zranili(Citation: 27).
+    7. července 1995, během jednání Ruska s Ičkerií, zabili ruští vojáci ve vsi Prigorodnoje u Grozného sedm Čečenců z rodiny Čapanovových, mezi nimi děti a staré lidi(Citation: 27).
+    Od 15. prosince 1995 střílely posádky ruských vrtulníků na Čečence, kteří odcházeli před ostřelováním z Gudermesu.
+    Na silnici východně od města letci zabili nebo zranili asi patnáct lidí(Citation: 27)(Citation: 656).
+    19.-20. prosince 1995, když se znovu zmocnili Gudermesu, který pět dní předtím osvobodily Ozbrojené síly Ičkerie, obcházeli ruští vojáci domy a házeli granáty do sklepů, kde se ukrývali staří lidé, nemocní a ranění.
+    Velitel okupačních vojsk Škirko mluvil o 267 civilistech zabitých v Gudermesu (více: „Lži o vlastních činech“)(Citation: 27).
+
+    Ruští vojáci, kteří vtrhli do Sernovodsku, vesnice na západě Ičkerie, zastřelili 3. března 1996 z obrněného transportéru tři muže v osobním autě a čtvrtého zranili(Citation: 27).
+    17. března, během druhého útoku na Samašky, vyvedli ruští vojáci ze sklepa na dvoře v Kalininově ulici asi 40 Čečenců, mezi nimi 10-15 dětí, a postavili je ke zdi.
+    Když okupanti vyšli za vrata, hodili do dvora tři granáty a zranili 17 lidí, z nichž dvě ženy zraněním podlehly(Citation: 27)(Citation: 988).
+    19. března vyvedli ruští vojáci ze sklepů na jednom ze dvorů v Samaškách Čečence, kteří se tam ukrývali, a seřadili je u zdi.
+    Okupanti zabili dávkou ze samopalu Čečenku Zachud Žadijevovou, která nerozuměla rozkazu „postavit se ke zdi“ v ruštině(Citation: 988).
+    25. dubna 1996 ostřelovali vojáci z ruského kontrolního stanoviště autobusy, kterými z obklíčeného Šali odváželi ženy a děti.
+    Okupanti zranili devět lidí, z nichž jedna žena zraněním podlehla(Citation: 27)(Citation: 1395).
+    V noci 15. července 1996 na severozápadním předměstí Grozného stříleli vojáci vnitřních vojsk ruského ministerstva vnitra ze dvou obrněných transportérů na neozbrojené lidi v osobních autech a zabili 12 nebo 13 lidí.
+    Okupanti auta zapálili a některým tělům uřezali uši (více: „Hanobení mrtvých“)(Citation: 1364)(Citation: 27).
+    1. srpna napadli omonovci ruského ministerstva vnitra osadu Dolinskij severozápadně od Grozného a zastřelili dva mladé muže, kteří spali v autě u domů (více: „Únosy lidí“)(Citation: 1275).
+    10. srpna ruští vojáci, kteří se zmocňovali oblasti Abakanské ulice v Grozném, stříleli z plamenometů do sklepů domů, aniž zjišťovali, jestli tam jsou lidé.
+    Ve sklepě domu č. 40 upálili okupanti 12 Čečenců ze dvou rodin, mezi nimi dvě děti ve věku tří a čtyř let a 85letou ženu(Citation: 27).
+    19. srpna 1996 velení okupačních vojsk požadovalo, aby všichni, kdo zůstávali v Grozném, do 48 hodin město opustili (více: „Kolektivní tresty“).
+    Následující den u vsi Gojty jižně od Grozného ostřelovala posádka ruského vrtulníku uprchlíky, kteří odjížděli z hlavního města autobusy a osobními auty, a zabila deset až dvanáct lidí(Citation: 27)(Citation: 1253).
+
+    Podle závěru Memorialu ruská vojska po celou válku úmyslně útočila na civilisty a nejvíc jich zabila bombardováním a ostřelováním(Citation: 27).
+    Tim Guldimann, vedoucí mise Organizace pro bezpečnost a spolupráci v Evropě v Grozném, psal, že v březnu 1996 jeho spolupracovníci ve zprávě vedení organizace označili počínání Ruska za válku proti civilnímu obyvatelstvu bez vojenské nutnosti(Citation: 681).
+
+    Ochránci lidských práv z Memorialu píšou, že Rusko nevedlo počty neozbrojených Čečenců, které zabilo(Citation: 27).
+    Pozorovatelská mise vyzpovídala 265 rodin uprchlíků z Grozného a podle jejich vyprávění odhadla, že od prosince 1994 do března 1995 zabili okupanti ve městě 25-29 tisíc lidí(Citation: 27).
+    V březnu 1996 uvedl generální tajemník OSN ve zprávě Komisi OSN pro lidská práva výpočet ruských lidskoprávních organizací: od 25. listopadu 1994 do 15. dubna 1995 zahynulo v Ičkerii kvůli válce Ruska 26 550 civilistů, mezi nimi 2300 dětí mladších 15 let a 5050 žen(Citation: 658).
+    Ve výroční zprávě za rok 1996 odhadla Human Rights Watch počet civilistů zabitých v Ičkerii od prosince 1994 na 18 500 až 80 000(Citation: 1253).
+
+    Za celou válku odsoudily ruské vojenské soudy za vraždy civilistů sedm vojáků (více: „Beztrestnost pachatelů“)(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers killed unarmed Chechens on the roads, in houses and in cellars.
@@ -102,6 +166,82 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci zabijali bezbronnych Czeczenów na drogach, w domach i w piwnicach.
+
+    W zagarniętych wsiach i miastach rosyjscy żołnierze z milicjantami chodzili po domach podczas „zaczystek” (tak Rosjanie nazywali przeszukania domów i zatrzymania Czeczenów).
+    Okupanci wrzucali granaty do piwnic, w których rodziny chowały się przed ostrzałem.
+    Rosyjscy żołnierze podpalali domy razem z ludźmi.
+    Pod ścianami domów okupanci rozstrzeliwali bezbronnych Czeczenów, wśród nich kobiety i starców(Citation: 27).
+    Rosyjscy snajperzy strzelali do tych, którzy wychodzili z domów i piwnic.
+    Pod ogniem snajperów czeczeńskie rodziny po kilka dni nie mogły zabrać z ulic i pochować ciał swoich krewnych(Citation: 656)(Citation: 659).
+
+    Rosyjscy wojskowi 17 grudnia 1994 roku rozstrzelali z transporterów opancerzonych kolumnę uchodźców z Groznego przy granicy z kontrolowaną przez Rosję Inguszetią i zabili na miejscu dziesięć osób(Citation: 27).
+    Rosyjski lotnik 22 grudnia 1994 roku zbombardował samochody osobowe, które zgromadziły się na skrzyżowaniu w Groznym, a potem wystrzelił jeszcze dwie rakiety w tych, którzy przybiegli pomagać rannym.
+    W sumie na skrzyżowaniu okupanci zabili do dwudziestu osób(Citation: 27)(Citation: 986).
+
+    Na początku stycznia 1995 roku żołnierze sił specjalnych z 67. brygady rosyjskiego wywiadu wojskowego zawalili górską drogę, którą czeczeńscy cywile uchodzili z Groznego przed ostrzałem.
+    Zwiadowcy wezwali lotnictwo szturmowe i rosyjscy lotnicy zbombardowali samochody uchodźców, które zgromadziły się przy zawale(Citation: 27).
+    W Szali, mieście na południowy wschód od Groznego, 3 stycznia 1995 roku rosyjscy lotnicy zrzucili bomby kasetowe na targ samochodowy i drugi raz zbombardowali tych, którzy przybiegli pomagać rannym (więcej: „Ataki bez rozróżnienia”)(Citation: 27)(Citation: 986).
+    Rosyjscy wojskowi, którzy przeszukiwali podwórza w osiedlu Butienko na obrzeżach Groznego, 29 stycznia i 3 lutego 1995 roku rozstrzelali z automatów cztery osoby, wśród nich trzy z rodziny Gagajewów(Citation: 986)(Citation: 27).
+    Omonowcy, funkcjonariusze SOBR-u (milicyjne oddziały specjalne) i żołnierze wojsk wewnętrznych MSW Rosji (poprzedników dzisiejszej Rosgwardii) 3 lutego przeszukiwali domy w Pietropawłowskiej, stanicy na północny wschód od Groznego, i zabili pięciu Czeczenów(Citation: 988).
+
+    Na początku marca 1995 roku Siły Zbrojne Iczkerii pod naciskiem mieszkańców wsi były zmuszone odejść z Samaszek, wsi na zachodzie Czeczeńskiej Republiki.
+    7 kwietnia, po ostrzale, około 250 żołnierzy brygady sofrińskiej wojsk wewnętrznych MSW Rosji, omonowcy i funkcjonariusze SOBR-u z Moskwy, spod Moskwy i z Orenburga szturmowali wieś.
+    Okupanci zagarnęli Samaszki po krótkiej walce z niewielką grupą uzbrojonych Czeczenów ze wsi(Citation: 662)(Citation: 27).
+    Wieczorem rosyjscy żołnierze zapędzili czterech mężczyzn, którzy chowali się w komórce, do kanału do naprawy samochodów w garażu i rozstrzelali ich z automatów.
+    Okupanci zabili 71-letniego Musaita Isajewa i ranili Nasruddina Bazujewa i Saławdiego Umachanowa, a Abdurachman Czindigajew przeżył.
+    Saławdi Umachanow 4 sierpnia 1995 roku opowiedział pracownikowi „Memoriału” Olegowi Orłowowi: „Musa [Musait Isajew] mówi: «Chłopaki, nie strzelajcie. Bydło trzeba nakarmić... Nie strzelajcie»… Momentalnie puścili w niego stamtąd serię z automatu”.
+    Następnego dnia rosyjscy wojskowi zabili rannego Nasruddina Bazujewa i jego córkę Raisę Masajewą(Citation: 27).
+
+    8 kwietnia, kiedy we wsi nikt już nie stawiał oporu, żołnierze, omonowcy i funkcjonariusze SOBR-u przeszukiwali domy.
+    Sadułła Jusupow, Czeczen w podeszłym wieku z Samaszek, 13 kwietnia opowiedział pracownikowi „Memoriału” Olegowi Orłowowi: „O dziesiątej rano przybiegli tu żołnierze… Wrzeszczeli nieludzkim głosem, klęli, bluzgali, krzyczeli: «Wychodźcie, suki!» i do każdego domu podchodzili, strzelali”.
+    Rosyjski żołnierz strzelił z automatu do ziemnej piwnicy, w której on się schował, a drugi okupant wrzucił tam granat i go ranił.
+    Wydostawszy się, Sadułła Jusupow zobaczył na ulicy ciała sześciorga sąsiadów, wśród nich dwóch starców i kobiety(Citation: 27).
+    Rosyjscy wojskowi zastrzelili Lecziego Arsajewa z dwudziestu metrów, nie próbując go zatrzymać, kiedy wieszał białą flagę na płocie swojego domu.
+    Na ulicy Szaripowa rosyjscy żołnierze podpalili dom, w którym chowali się Czeczeni.
+    Okupanci od razu zastrzelili Abi Achmetową, która wyszła z ognia z podniesionymi rękami.
+    W raporcie Misji Obserwacyjnej rosyjskich organizacji obrony praw człowieka napisano, że Juki Gajtukajewa, Madu Rasujew i Kesirt Rasujewa nie zdołali wydostać się z płonącego domu i najwyraźniej spłonęli żywcem(Citation: 662).
+    Misja opublikowała imienną listę 103 osób, które okupanci zabili w Samaszkach 7 i 8 kwietnia(Citation: 662).
+    Obrońcy praw człowieka z „Memoriału” piszą, że co najmniej połowę z nich rosyjscy wojskowi zabili celowo(Citation: 27).
+
+    Pijani rosyjscy wojskowi 23 kwietnia 1995 roku wszczęli strzelaninę przy sklepie w centrum Gudermesu, drugiego co do wielkości miasta Iczkerii, a żołnierze innych rosyjskich oddziałów wzięli ją za atak i trzy i pół godziny strzelali w mieście.
+    Według wyliczeń prokuratury, którą Rosja osadziła w Groznym, okupanci zabili tego dnia dziesięć bezbronnych osób i ranili osiem(Citation: 27).
+    7 lipca 1995 roku, podczas rokowań Rosji z Iczkerią, rosyjscy wojskowi zabili w Prigorodnoje, wsi pod Groznym, siedmioro Czeczenów z rodziny Czapanowów, wśród nich dzieci i starców(Citation: 27).
+    Od 15 grudnia 1995 roku załogi rosyjskich śmigłowców rozstrzeliwały Czeczenów, którzy uchodzili przed ostrzałem z Gudermesu.
+    Na drodze na wschód od miasta lotnicy zabili albo ranili około piętnastu osób(Citation: 27)(Citation: 656).
+    19-20 grudnia 1995 roku, ponownie zagarnąwszy Gudermes, który pięć dni wcześniej wyzwoliły Siły Zbrojne Iczkerii, rosyjscy żołnierze obchodzili domy i wrzucali granaty do piwnic, w których chowali się starcy, chorzy i ranni.
+    Dowódca wojsk okupacyjnych Szkirko podał liczbę 267 cywilów zabitych w Gudermesie (więcej: „Kłamstwa o własnych działaniach”)(Citation: 27).
+
+    Rosyjscy żołnierze, którzy wdarli się do Siernowodska, wsi na zachodzie Iczkerii, 3 marca 1996 roku rozstrzelali z transportera opancerzonego trzech mężczyzn w samochodzie osobowym i ranili czwartego(Citation: 27).
+    17 marca, podczas drugiego szturmu na Samaszki, rosyjscy żołnierze wyprowadzili z piwnicy na podwórzu przy ulicy Kalinina około 40 Czeczenów, wśród nich 10-15 dzieci, i ustawili ich pod ścianą.
+    Wyszedłszy za bramę, okupanci wrzucili na podwórze trzy granaty i ranili 17 osób, z których dwie kobiety zmarły od ran(Citation: 27)(Citation: 988).
+    19 marca rosyjscy żołnierze wyprowadzili z piwnic jednego z podwórzy w Samaszkach chowających się tam Czeczenów i ustawili ich pod ścianą.
+    Okupanci zabili serią z automatu Czeczenkę Zachud Żadijewą, która nie zrozumiała wydanego po rosyjsku rozkazu „stanąć pod ścianą”(Citation: 988).
+    25 kwietnia 1996 roku żołnierze z rosyjskiego posterunku ostrzelali autobusy, którymi z okrążonego Szali wywożono kobiety i dzieci.
+    Okupanci ranili dziewięć osób, z których jedna kobieta zmarła od ran(Citation: 27)(Citation: 1395).
+    Nocą 15 lipca 1996 roku na północno-zachodnim przedmieściu Groznego żołnierze wojsk wewnętrznych MSW Rosji z dwóch transporterów opancerzonych rozstrzelali bezbronnych ludzi w samochodach osobowych i zabili 12 albo 13 osób.
+    Okupanci podpalili samochody i niektórym ciałom obcięli uszy (więcej: „Bezczeszczenie zwłok”)(Citation: 1364)(Citation: 27).
+    1 sierpnia omonowcy MSW Rosji napadli na osiedle Dolinskij na północny zachód od Groznego i zastrzelili dwóch młodych mężczyzn, którzy spali w samochodzie przy domach (więcej: „Porwania ludzi”)(Citation: 1275).
+    10 sierpnia rosyjscy żołnierze, którzy zagarniali rejon ulicy Abakanskiej w Groznym, strzelali z miotaczy ognia do piwnic domów, nie sprawdzając, czy są tam ludzie.
+    W piwnicy domu nr 40 okupanci spalili 12 Czeczenów z dwóch rodzin, wśród nich dwoje dzieci w wieku trzech i czterech lat i 85-letnią kobietę(Citation: 27).
+    19 sierpnia 1996 roku dowództwo wojsk okupacyjnych zażądało od wszystkich, którzy pozostawali w Groznym, żeby w ciągu 48 godzin opuścili miasto (więcej: „Kary zbiorowe”).
+    Następnego dnia koło wsi Gojty na południe od Groznego załoga rosyjskiego śmigłowca ostrzelała uchodźców, którzy wyjeżdżali ze stolicy autobusami i samochodami osobowymi, i zabiła od dziesięciu do dwunastu osób(Citation: 27)(Citation: 1253).
+
+    Według wniosków „Memoriału” wojska rosyjskie przez całą wojnę celowo atakowały cywilów, a najwięcej z nich zabiły bombardowaniami i ostrzałami(Citation: 27).
+    Tim Guldimann, szef misji Organizacji Bezpieczeństwa i Współpracy w Europie w Groznym, pisał, że w marcu 1996 roku jego współpracownicy nazwali działania Rosji w raporcie dla kierownictwa organizacji wojną przeciw ludności cywilnej bez konieczności wojskowej(Citation: 681).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że Rosja nie liczyła bezbronnych Czeczenów, których zabiła(Citation: 27).
+    Misja Obserwacyjna wypytała 265 rodzin uchodźców z Groznego i na podstawie ich relacji oszacowała, że od grudnia 1994 roku do marca 1995 roku okupanci zabili w mieście 25-29 tysięcy osób(Citation: 27).
+    W marcu 1996 roku Sekretarz Generalny ONZ w raporcie dla Komisji Praw Człowieka ONZ przytoczył wyliczenie rosyjskich organizacji obrony praw człowieka: od 25 listopada 1994 roku do 15 kwietnia 1995 roku w Iczkerii wskutek wojny Rosji zginęło 26 550 cywilów, wśród nich 2300 dzieci poniżej 15 lat i 5050 kobiet(Citation: 658).
+    W dorocznym raporcie za 1996 rok Human Rights Watch oszacowała liczbę cywilów zabitych w Iczkerii od grudnia 1994 roku na od 18 500 do 80 000(Citation: 1253).
+
+    Przez całą wojnę rosyjskie sądy wojskowe skazały za zabójstwa cywilów siedmiu wojskowych (więcej: „Bezkarność sprawców”)(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти вбивали беззбройних чеченців на дорогах, у будинках і в підвалах.

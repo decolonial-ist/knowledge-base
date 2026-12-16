@@ -1,31 +1,25 @@
 type: procedure
 id: C1164.T0155
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0155:
-    en: Forced Disarmament
-    uk: Примусове роззброєння
-    ru: Принудительное разоружение
-people: nokhchi
+  T0155: Forced Disarmament
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Zimní výpravy generála Pulla, který velel levému křídlu Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), v prosinci 1839 - únoru 1840 fyzicky zabavily zbraně obyvatelům aulů Čečenska.
+    Systém vymyslel sám Pullo: v memorandu z roku 1840 psal, že tehdy „byl položen základ systému odzbrojování horalů tím, že se ze všech aulů vybírala jedna puška z 10 saklí“(Citation: 126).
+    Imperiální historik Jurov zapsal o prosincovém tažení roku 1839: obyvatelé „bez odmluvy platili daně nebo místo peněz odevzdávali zbraně“(Citation: 134).
+    Historik Š. A. Gapurov uvádí počty podle archivů: 455 pušek za prosincové tažení Malým Čečenskem a 545 - za lednové podél Mičiku(Citation: 132); sám Pullo v memorandu z roku 1840 vykázal zabavení „více než 1900 pušek“(Citation: 126).
+    V červnu 1840 zabavování zbraní zakotvili normou: bod 9 „Podmínek předepisovaných podrobujícím se horalům“, které 15. června 1840 vydal generál Grabbe, velitel vojsk Kavkazské linie, nařídil „Odevzdávat jednu dobrou pušku z každých 10 saklí jako zástavu jejich podrobení“ (saklja - dům horala)(Citation: 126).
   en: |-
     The winter expeditions of general Pullo, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), in December 1839 - February 1840 carried out the physical seizure of weapons from the inhabitants of Chechnya's auls.
     The system was conceived by Pullo himself: in his 1840 memorandum he wrote that it was then that "a beginning was laid to the system of disarming the highlanders, by levying one gun from every 10 saklias from all the auls"(Citation: 126).
@@ -33,6 +27,13 @@ description:
     Historian Sh.
     A. Gapurov gives the tally from the archives: 455 rifles for the December march through Lesser Chechnya and 545 for the January march along the Michik(Citation: 132); Pullo himself, in his memorandum of 1840, reported the seizure of "upwards of 1900 rifles"(Citation: 126).
     In June 1840 the seizure of weapons was fixed as a norm: point 9 of the "Conditions prescribed to submitting highlanders", issued by general Grabbe, commander of the troops of the Caucasus Line, on 15 June 1840, prescribed "To hand over one good rifle from every 10 saklias, as a pledge of their submission" (saklia - a highlander's house)(Citation: 126).
+  pl: |-
+    Zimowe ekspedycje generała Pułły, który dowodził lewym skrzydłem Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), w grudniu 1839 - lutym 1840 roku fizycznie odebrały broń mieszkańcom aułów Czeczenii.
+    System obmyślił sam Pułło: w notatce służbowej z 1840 roku pisał, że wtedy „dano początek systemowi rozbrajania górali przez pobieranie ze wszystkich aułów po jednej strzelbie od 10 sakli”(Citation: 126).
+    Imperialny historyk Jurow zapisał o grudniowej wyprawie 1839 roku: mieszkańcy „bez sprzeciwu płacili podatki albo zamiast pieniędzy dostarczali broń”(Citation: 134).
+    Historyk Sz.
+    A. Gapurow podaje rachunek według archiwów: 455 strzelb za grudniową wyprawę przez Małą Czeczenię i 545 - za styczniową nad Miczikiem(Citation: 132); sam Pułło w notatce służbowej z 1840 roku zdał sprawę z odebrania „z górą 1900 strzelb”(Citation: 126).
+    W czerwcu 1840 roku odbieranie broni utrwalono przepisem: punkt 9 „Warunków nakazanych poddającym się góralom”, wydanych przez generała Grabbego, dowódcę wojsk Linii Kaukaskiej, 15 czerwca 1840 roku, nakazywał „Wydawać po jednej dobrej strzelbie od każdych 10 sakli, jako zastaw ich uległości” (sakla - dom górala)(Citation: 126).
   uk: |-
     Зимові експедиції генерала Пулло, який командував лівим флангом Кавказької лінії (ланцюга імперських укріплень на землі нохчі), у грудні 1839 - лютому 1840 року провели фізичне вилучення зброї у жителів аулів Чечні.
     Систему задумав сам Пулло: у доповідній записці 1840 року він писав, що тоді «покладено початок системі обеззброєння горців, стягненням з усіх аулів по одній рушниці з 10 саклів»(Citation: 126).

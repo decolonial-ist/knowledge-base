@@ -1,34 +1,28 @@
 type: procedure
 id: C0017.T0102
 campaign:
-  C0017:
-    en: 'Forced Labor on Imperial Construction: The Ladoga Canal (1704–1725)'
-    uk: 'Примусова праця на імперських будовах: Ладозький канал (1704–1725)'
-    ru: 'Принудительный труд на имперских стройках: Ладожский канал (1704–1725)'
+  C0017: 'Forced Labor on Imperial Construction: The Ladoga Canal (1704–1725)'
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0102:
-    en: Resource Exploitation
-    uk: Ресурсна експлуатація
-    ru: Ресурсная эксплуатация
-people: ukrainians
+  T0102: Resource Exploitation
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Přenášení nákladů na vydržování mobilizovaných na samotné poddané: kozáci poslaní na imperiální stavby zůstávali bez zásobování a „trpí velkou nouzí a hladem, nemají ani jídlo pro sebe, ani zimní ubytování, ani krmivo pro koně“(Citation: 4).
+    Dělníky pro státní stavby car nařizoval prostě „vzít z Ukrajiny, z těch měst, která máte ve správě“(Citation: 4) a při samotných pracích lidé umírali „kvůli nadlidské dřině, hladu a drsnému podnebí“(Citation: 194).
   en: |-
     Shifting the upkeep of the mobilized onto the subjects themselves: Cossacks dispatched to the imperial construction sites were left without supply and "suffer great want from hunger, having neither food for themselves, nor winter quarters, nor fodder for the horses"(Citation: 4).
     Workers for state construction the tsar simply ordered to be "taken from Ukraine, from those towns that are under your authority"(Citation: 4), while at the works themselves people perished "from back-breaking labor, hunger and the harsh climate"(Citation: 194).
+  pl: |-
+    Przerzucanie utrzymania zmobilizowanych na samych poddanych: Kozacy wysłani na imperialne budowy zostawali bez zaopatrzenia i „wielką cierpią nędzę z głodu, nie mając ani żywności dla siebie, ani kwater zimowych, ani paszy dla koni”(Citation: 4).
+    Robotników na państwowe budowy car nakazywał po prostu „wziąć z Ukrainy, z tych miast, które wam podlegają”(Citation: 4), a na samych robotach ludzie ginęli „od pracy ponad siły, głodu i ciężkiego klimatu”(Citation: 194).
   uk: |-
     Перекладання утримання мобілізованих на самих підданих: відправлені на імперські будови козаки залишалися без постачання і «великої зазнають нужди від голоду, не маючи ні для себе харчів, ні стацій зимових, ні для коней корму»(Citation: 4).
     Робітників для казенних будов цар приписував просто «взяти з України, тих міст, які у вас відомі»(Citation: 4), а на самих роботах люди гинули «від непосильної праці, голоду й важкого клімату»(Citation: 194).

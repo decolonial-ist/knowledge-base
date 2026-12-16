@@ -3,18 +3,21 @@ id: C0094
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1991-08-01
 last_seen: 1991-08-01
 contributors: []
-name:
-  en: Diplomatic Blackmail (the "Chicken Kiev" Speech, August 1991)
-  uk: Дипломатичний шантаж (промова «Котлета по-київськи», серпень 1991)
-  ru: Дипломатический шантаж (речь «Котлета по-киевски» август 1991)
+name: Diplomatic Blackmail (the "Chicken Kiev" Speech, August 1991)
 description:
+  cs: |-
+    Využití mezinárodních pák svazovým centrem k udržení Ukrajiny v SSSR.
+    Vyvrcholením byla návštěva prezidenta USA Bushe v Kyjevě, který z tribuny Nejvyšší rady varoval před nezávislostí: „Američané nepodpoří ty, kdo usilují o nezávislost proto, aby vzdálenou tyranii nahradili místním despotismem. Nebudou pomáhat těm, kdo prosazují sebevražedný nacionalismus založený na etnické nenávisti“(Citation: 174).
   en: |-
     The union center's use of international levers to keep Ukraine within the USSR.
     The culmination was US president Bush's visit to Kyiv, where from the rostrum of the Verkhovna Rada he warned against independence: "Americans will not support those who seek independence in order to replace a far-off tyranny with a local despotism. They will not aid those who promote a suicidal nationalism based upon ethnic hatred"(Citation: 174).
+  pl: |-
+    Wykorzystanie przez centrum związkowe międzynarodowych dźwigni, by utrzymać Ukrainę w składzie ZSRR.
+    Kulminacją stała się wizyta prezydenta USA Busha w Kijowie, który z trybuny Rady Najwyższej przestrzegał przed niepodległością: „Amerykanie nie poprą tych, którzy dążą do niepodległości po to, by zastąpić odległą tyranię miejscowym despotyzmem. Nie będą pomagać tym, którzy szerzą samobójczy nacjonalizm oparty na nienawiści etnicznej”(Citation: 174).
   uk: |-
     Використання союзним центром міжнародних важелів для утримання України у складі СРСР.
     Кульмінацією став візит президента США Буша до Києва, який із трибуни Верховної Ради застерігав від незалежності: «американці не підтримають тих, хто домагається незалежності заради того, щоб замінити далеку тиранію місцевим деспотизмом. Вони не допомагатимуть тим, хто насаджує самогубний націоналізм на ґрунті етнічної ненависті»(Citation: 174).

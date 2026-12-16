@@ -1,31 +1,26 @@
 type: procedure
 id: C1167.T0121
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0121:
-    en: Artificial Famine
-    uk: Штучний голод
-    ru: Искусственный голод
-people: nokhchi
+  T0121: Artificial Famine
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Hlad byl plánovaným cílem politiky let 1852-1857 - impérium o tom psalo v rozkazech a zprávách.
+    29. července 1852 u aulu Belgatoj kolona, jak zapsal imperiální historik Volkonskij, „tam našla stejné zásoby sena jako den předtím a zničila je do posledního stébla“(Citation: 119).
+    Barjatinskij, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), v dopise Voroncovovi, místodržiteli na Kavkaze, z 16. srpna 1852 počítal, jaký to bude mít účinek na dagestánskou jízdu imáma Šamila, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání: „při nadcházející zimní expedici nemůže mít Šamil v Čečensku téměř žádnou tavlinskou jízdu, protože ji nebude čím živit“(Citation: 129).
+    Doktrínu stvrdil Voroncov úředním přípisem ministru války Černyševovi z 28. srpna 1852: Čečenci zbavení osevu a sena „musí - buď přesídlit na naše území, nebo odejít do samého nitra hor“(Citation: 107).
+    Generál Olševskij tuto praxi shrnul ve svých zápiscích: „Ničení obilných osevů... nutilo Čečence podrobovat se nám rychleji než jiná opatření a přesidlovat se na naše území“(Citation: 129).
+    Výsledek zaznamenali historici J. Z. Achmadov a E. Ch. Chasmagomadov: „v letech 1856-1857 nastal v Čečensku hlad, jaký Čečenci téměř nikdy nepoznali“(Citation: 125).
   en: |-
     Famine was the planned aim of the policy of 1852-1857 - the empire wrote about it in orders and reports.
     On 29 July 1852, near the aul Belgatoy, the column, by the record of imperial historian Volkonsky, "finding there the same stores of hay as the day before, annihilated them to the last stalk"(Citation: 119).
@@ -35,6 +30,13 @@ description:
     The result was recorded by historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov: "in 1856-1857 a famine set in in Chechnya such as the Chechens had almost never known"(Citation: 125).
+  pl: |-
+    Głód był zaplanowanym celem polityki lat 1852-1857 - imperium pisało o tym w rozkazach i sprawozdaniach.
+    29 lipca 1852 roku koło aułu Bełgatoj kolumna, według zapisu imperialnego historyka Wołkonskiego, „znalazłszy tam takie same zapasy siana jak dzień wcześniej, zniszczyła je do ostatniego źdźbła”(Citation: 119).
+    Bariatinski, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), w liście do Woroncowa, namiestnika na Kaukazie, z 16 sierpnia 1852 roku obliczał skutek dla dagestańskiej konnicy imama Szamila, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi: „podczas nadchodzącej zimowej ekspedycji Szamil prawie nie będzie mógł mieć w Czeczenii tawlińskiej kawalerii, bo nie będzie jej czym żywić”(Citation: 129).
+    Doktrynę utrwalił Woroncow w piśmie do ministra wojny Czernyszewa z 28 sierpnia 1852 roku: Czeczeni pozbawieni zasiewów i siana „muszą - albo przesiedlić się w nasze granice, albo odejść w samą głąb gór”(Citation: 107).
+    Generał Olszewski podsumował tę praktykę w zapiskach: „Niszczenie zasiewów zboża... prędzej niż inne środki zmuszało Czeczenów, by się nam korzyli i przesiedlali w nasze granice”(Citation: 129).
+    Skutek opisali historycy J. Z. Achmadow i E. Ch. Chasmagomadow: „w latach 1856-1857 w Czeczenii nastał głód, jakiego Czeczeni prawie nigdy nie znali”(Citation: 125).
   uk: |-
     Голод був спланованою метою політики 1852-1857 років - імперія писала про це в наказах і звітах.
     29 липня 1852 року біля аулу Белгатой колона, за записом імперського історика Волконського, «знайшовши там такі самі запаси сіна, як і напередодні, винищила їх до останнього стебельця»(Citation: 119).

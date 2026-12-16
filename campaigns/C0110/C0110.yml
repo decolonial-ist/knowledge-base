@@ -3,19 +3,24 @@ id: C0110
 created: 2026-08-06
 modified: 2026-08-31
 version: '1.0'
-people: ukrainians
+people: Ukrainians
 first_seen: 1911-01-01
 last_seen: 1911-12-31
 contributors: []
-name:
-  en: The Alexander II Monument in Kyiv (1911)
-  uk: Пам'ятник Олександрові II у Києві (1911)
-  ru: Памятник Александру II в Киеве (1911)
+name: The Alexander II Monument in Kyiv (1911)
 description:
+  cs: |-
+    Ruské impérium postavilo v roce 1911 v centru Kyjeva pomník Alexandru II., největší v celém impériu.
+    Vděčnost na podstavci nevyjadřovala Ukrajina ani Kyjev, ale „Jihozápadní kraj“ - tak impérium oficiálně nazývalo ukrajinské země na západ od Dněpru(Citation: 407)(Citation: 408).
+    Pomník odhalili 30. srpna 1911 na Carském náměstí; peníze vybrali celoruskou sbírkou, 200 tisíc rublů; ústřední podstavec nesl znak impéria, dvouhlavého orla, a nápis „Carovi-osvoboditeli vděčný Jihozápadní kraj. Rok 1911“(Citation: 411)(Citation: 407).
   en: |-
     In 1911 the Russian Empire put up in central Kyiv the largest monument to Alexander II in the entire empire.
     The gratitude on the pedestal was voiced not by Ukraine and not by Kyiv but by the "Southwestern Krai" - the empire's official name for the Ukrainian lands west of the Dnipro(Citation: 407)(Citation: 408).
     The monument was unveiled on 30 August 1911 on Tsarskaya Square; the money was raised by an all-Russian subscription, 200 thousand rubles; the central pedestal bore the coat of arms of the empire, the double-headed eagle, and the inscription "To the Tsar-Liberator, the grateful Southwestern Krai. The year 1911"(Citation: 411)(Citation: 407).
+  pl: |-
+    Imperium Rosyjskie w 1911 roku postawiło w centrum Kijowa największy w całym imperium pomnik Aleksandra II.
+    Wdzięczność na cokole wyrażała nie Ukraina i nie Kijów, lecz „Kraj Południowo-Zachodni” - tak imperium oficjalnie nazywało ukraińskie ziemie na zachód od Dniepru(Citation: 407)(Citation: 408).
+    Pomnik odsłonięto 30 sierpnia 1911 roku na placu Carskim; pieniądze zebrano w ogólnorosyjskiej zbiórce publicznej, 200 tysięcy rubli; na środkowym cokole był herb imperium, dwugłowy orzeł, i napis „Carowi-Wyzwolicielowi wdzięczny Kraj Południowo-Zachodni. Rok 1911”(Citation: 411)(Citation: 407).
   uk: |-
     Російська імперія 1911 року поставила в центрі Києва найбільший в усій імперії пам'ятник Олександрові II.
     Вдячність на п'єдесталі висловлювала не Україна і не Київ, а «Південно-Західний край» - так імперія офіційно називала українські землі на захід від Дніпра(Citation: 407)(Citation: 408).

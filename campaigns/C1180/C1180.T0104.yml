@@ -1,31 +1,26 @@
 type: procedure
 id: C1180.T0104
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Během vysídlení trestné oddíly sovětského NKVD (předchůdce dnešní FSB) zabíjely na místě Čečence, které nemohly dovézt k transportům, - těžce nemocné, staré lidi, ženy s dětmi: v papírech tohoto resortu byli vedeni jako „netransportovatelní“.
+    27. února 1944 v aulu Chajbach v Galančožském okrese trestné oddíly podle historiků J. Z. Achmadova a E. Ch. Chasmagomadova zabily „přes 700 lidí“: shromážděné „netransportovatelné“ obyvatele Chajbachu a okolních chutorů plukovník Gvišiani, jak píší historici, „nařídil zavřít... do stáje místního kolchozu L. P. Beriji, načež byla sama stáj obložena senem a zapálena“(Citation: 125).
+    Očitý svědek - zástupce lidového komisaře (ministra) spravedlnosti republiky Dzijaudin Malsagov - vypověděl: „Když stáj zachvátily plameny, obrovská, silně zpevněná vrata se pod náporem lidí zřítila a dav zešílelých lidí se skrz oheň vyvalil ven. Gvišiani zavelel: ‚Pal!‘ Z desítek hlavní zazněly dávky ze samopalů a kulometů... Nikdo se z ohně a z obklíčení samopalníků nedostal. Nikdo se nezachránil“(Citation: 125); Gvišiani dostal od lidového komisaře (ministra) vnitra Beriji, píší historici, „osobní poděkování, návrh na vyznamenání a povýšení v hodnosti“(Citation: 125).
+    Trestné oddíly zabíjely „netransportovatelné“ ve všech horských okresech: „47 těžce nemocných bylo usmrceno a pohřbeno v jedné jámě v areálu Urus-Martanské okresní nemocnice... po několika desítkách starých lidí, žen a dětí bylo upáleno v Cori, Targimu a Guli. Mnohé z těch, kdo toho dne utíkali z vesnic do hor nebo do lesa, stříleli na místě bez varování“(Citation: 125); „v Itum-Kalinském okrese... domy nacpali nemocnými a házeli do nich granáty a lahve se zápalnou směsí“(Citation: 125).
+    Historička Z. S. Isakijevová píše: na konci března 1944 vojska NKVD „zastřelila“ obyvatele horské Malchisty, ke kterým se v únoru kvůli sněžení nedostala(Citation: 260).
+    Střílení nemocných čekisté zaznamenali ve vlastní korespondenci: 28. května 1944 hlásil náčelník Galančožského operačního sektoru Granskij zástupci lidového komisaře (ministra) státní bezpečnosti Kobulovovi o „svévolném střílení starých Čečenek, nemocných a mrzáků, kteří zůstali po přesídlení“ - jen v Načchojevském vesnickém sovětu byli zastřeleni „nemocní a mrzáci“ v počtu „až 60 lidí“(Citation: 554).
   en: |-
     During the deportation the punitive forces of the Soviet NKVD (predecessor of today's FSB) killed on the spot those Chechens who could not be brought to the trains - the gravely ill, the old, women with children: in the agency's papers they were listed as "untransportable."
     On 27 February 1944 in the aul of Khaibakh, Galanchozh district, the punitive forces, according to historians Ya.
@@ -35,6 +30,13 @@ description:
     The punitive forces killed the "untransportable" throughout the mountain districts: "47 gravely ill people were put to death and buried in a single pit on the grounds of the Urus-Martan district hospital... several dozen old people, women and children were burned in Tsori, Targim and Guli. Many of those who fled that day from the villages into the mountains or forest were shot on the spot without warning"(Citation: 125); "in the Itum-Kale district... houses were packed with the sick and pelted with grenades and bottles of incendiary mixture"(Citation: 125).
     Historian Z. S. Isakieva writes: at the end of March 1944 NKVD troops "shot" the residents of mountainous Malkhista, whom they had failed to reach in February because of snowfall(Citation: 260).
     The Chekists recorded the shootings of the sick in their own correspondence: on 28 May 1944 the head of the Galanchozh operational sector Gransky reported to Deputy People's Commissar (Minister) of State Security Kobulov about the "unauthorized shootings of the elderly Chechen women, the sick and the crippled who remained after the resettlement" - in the Nachkhoevsky village soviet alone the "sick and crippled" shot numbered "up to 60 people"(Citation: 554).
+  pl: |-
+    Podczas wysiedlania oddziały karne sowieckiego NKWD (poprzednika dzisiejszej FSB) zabijały na miejscu Czeczenów, których nie mogły dowieźć do transportów - ciężko chorych, starców, kobiety z dziećmi: w papierach resortu figurowali oni jako „niezdolni do transportu”.
+    27 lutego 1944 roku w aule Chajbach w rejonie gałanczoskim oddziały karne, według historyków J. Z. Achmadowa i E. Ch. Chasmagomadowa, zabiły „ponad 700 osób”: zebranych „niezdolnych do transportu” mieszkańców Chajbachu i okolicznych chutorów pułkownik Gwiszyani, jak piszą historycy, „rozkazał zamknąć... w stajni miejscowego kołchozu im. Ł. P. Berii, po czym samą stajnię obłożono sianem i podpalono”(Citation: 125).
+    Naoczny świadek - zastępca ludowego komisarza (ministra) sprawiedliwości republiki Dzijaudin Malsagow - zeznawał: „Kiedy stajnię ogarnęły płomienie, ogromne, mocno wzmocnione wrota runęły pod naporem ludzi i przez ogień tłum oszalałych ludzi rzucił się na zewnątrz. Gwiszyani wydał komendę: «Ognia!» Z dziesiątek luf rozległy się serie z automatów i karabinów maszynowych... Nikt nie wyrwał się z ognia i z kordonu automatów. Nikt się nie uratował”(Citation: 125); Gwiszyani dostał od ludowego komisarza (ministra) spraw wewnętrznych Berii, piszą historycy, „osobiste podziękowanie, wniosek o odznaczenie i awans na wyższy stopień”(Citation: 125).
+    Oddziały karne zabijały „niezdolnych do transportu” we wszystkich górskich rejonach: „47 ciężko chorych uśmiercono i pochowano w jednym dole na terenie szpitala rejonowego w Urus-Martanie... po kilkadziesiąt starców, kobiet i dzieci spalono w Cori, Targimie i Guli. Wielu z tych, którzy tego dnia uciekli ze wsi w góry lub do lasu, rozstrzeliwano na miejscu bez ostrzeżenia”(Citation: 125); „w rejonie itum-kalińskim... domy zapełniano chorymi i obrzucano granatami i butelkami z mieszanką zapalającą”(Citation: 125).
+    Historyczka Z. S. Isakijewa pisze: pod koniec marca 1944 roku wojska NKWD „rozstrzelały” mieszkańców górskiej Małchisty, do których w lutym nie dotarły z powodu opadów śniegu(Citation: 260).
+    Rozstrzeliwanie chorych czekiści odnotowywali we własnej korespondencji: 28 maja 1944 roku naczelnik gałanczoskiego sektora operacyjnego Granski meldował zastępcy ludowego komisarza (ministra) bezpieczeństwa państwowego Kobułowowi o „samowolnych rozstrzeliwaniach starych Czeczenek, chorych, kalek, którzy zostali po przesiedleniu” - na terenie samej tylko naczchojewskiej rady wiejskiej rozstrzelano „chorych i kaleki” w liczbie „do 60 osób”(Citation: 554).
   uk: |-
     Під час виселення карателі радянського НКВД (попередника сучасної ФСБ) вбивали на місці чеченців, яких не могли довезти до ешелонів, - тяжкохворих, старих, жінок з дітьми: у паперах відомства вони йшли як «нетранспортабельні».
     27 лютого 1944 року в аулі Хайбах Галанчозького району карателі, за істориками Я. З. Ахмадовим та Е. Х. Хасмагомадовим, убили «понад 700 людей»: зібраних «нетранспортабельних» жителів Хайбаха та навколишніх хуторів полковник Гвішіані, як пишуть історики, «розпорядився замкнути... в стайні місцевого колгоспу ім. Л. П. Берії, після чого саму стайню обклали сіном і підпалили»(Citation: 125).

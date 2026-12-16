@@ -4,20 +4,22 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-name:
-  en: Proxy War
-  uk: Проксі-війна
-  ru: Прокси-война
+  TA0003: Seizure of Governance
+name: Proxy War
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou skrytě vyvolat a vést boje na území cílového regionu rukama loutkových ozbrojených uskupení, radikálních skupin nebo žoldnéřů.
+    Tato technika se používá k uchvácení správy silou bez formálního vyhlášení války.
+    Sponzorování, vyzbrojování a koordinace nezákonných oddílů umožňuje kolonizátorovi uměle vytvořit iluzi vnitřního občanského konfliktu, rozvrátit státní instituce místního obyvatelstva a nastolit vojenskou kontrolu nad územím, přičemž svou přímou účast formálně popírá.
   en: |-
     Aggressors may covertly initiate and wage combat operations on the territory of the target region through the hands of puppet armed formations, radical groups, or mercenaries.
     This technique is used for the forcible seizure of governance without a formal declaration of war.
     Sponsoring, arming, and coordinating illegal detachments allows the colonizer to artificially create the illusion of an internal civil conflict, destroy the state institutions of the local population, and establish military control over the territory while formally denying its direct involvement.
+  pl: |-
+    Agresorzy mogą skrycie wszczynać i prowadzić działania bojowe na terytorium regionu obranego za cel rękami marionetkowych formacji zbrojnych, grup radykalnych albo najemników.
+    Tę technikę stosuje się do siłowego zagarnięcia władzy bez formalnego wypowiedzenia wojny.
+    Sponsorowanie, zbrojenie i koordynowanie nielegalnych oddziałów pozwala kolonizatorowi sztucznie stworzyć iluzję wojny domowej, zniszczyć instytucje państwowe miejscowej ludności i ustanowić wojskową kontrolę nad terytorium, formalnie zaprzeczając swojemu bezpośredniemu udziałowi.
   uk: |-
     Агресори можуть приховано ініціювати та вести бойові дії на території цільового регіону руками маріонеткових збройних формувань, радикальних груп чи найманців.
     Ця техніка застосовується для силового захоплення управління без формального оголошення війни.

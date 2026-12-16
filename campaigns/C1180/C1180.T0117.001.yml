@@ -1,31 +1,26 @@
 type: procedure
 id: C1180.T0117.001
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0117.001:
-    en: Migratory Replacement
-    uk: Міграційне заміщення
-    ru: Миграционное замещение
-people: nokhchi
+  T0117.001: Migratory Replacement
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    23. února 1944 kolonizátor v Grozném zmobilizoval studenty a ženy v domácnosti, kteří nepracovali v továrnách, a od šesti ráno je rozvezl po čečenských aulech, ze kterých vojska půl hodiny po jejich příjezdu odvezla zatčené Čečence.
+    Čečenský historik A. G. Avtorchanov uvádí svědectví jednoho z mobilizovaných - ruského studenta Grozněnského ropného institutu: „Tak jsme byli podle pečlivě vypracovaného plánu rozděleni po aulech, 20 – 30 lidí na aul“(Citation: 369).
+    Student píše o práci, kterou jim v aulech dali: „Úkolem studentů bylo udržovat hospodářství v pořádku do příjezdu osadníků z Kurské a Orelské oblasti. Měli jsme shánět dobytek, krmit ho, převzít obilí, nářadí atd.“(Citation: 369).
+    Do poloviny května 1944 přijelo do Grozněnské oblasti tolik osadníků, že jejich počet odpovídal 40 % vysídlených Čečenců, z toho 6800 rodin ze Stavropolského kraje(Citation: 125).
+    Do okresů předaných Dagestánu kolonizátor přesídlil 65 tisíc lidí z 224 horských dagestánských vesnic(Citation: 125).
+    Umírali i přesídlenci: v Auchovském okrese v letech 1944-1947 zemřelo na nemoci asi 2 tisíce - téměř třetina - přesídlených Laků, jednoho z horských národů Dagestánu(Citation: 125).
   en: |-
     On 23 February 1944 the colonizer mobilized students and housewives not employed at factories in Grozny and from six in the morning drove them out to the Chechen auls, from which, half an hour after their arrival, the troops took away the arrested Chechens.
     The Chechen historian A. G. Avtorkhanov cites the testimony of one of the mobilized - a Russian student of the Grozny Petroleum Institute: "Thus we were, according to a carefully worked-out plan, distributed among the auls, 20-30 people per aul"(Citation: 369).
@@ -33,6 +28,13 @@ description:
     By mid-May 1944 settlers had arrived in Grozny Oblast numbering 40% of the deported Chechens, including 6,800 families from Stavropol Krai(Citation: 125).
     Into the districts handed to Dagestan the colonizer resettled 65 thousand people from 224 mountain villages of Dagestan(Citation: 125).
     The settlers died too: in the Aukh district in 1944-1947 about 2 thousand - nearly a third - of the resettled Laks, one of the mountain peoples of Dagestan, died of disease(Citation: 125).
+  pl: |-
+    23 lutego 1944 roku kolonizator zmobilizował w Groznym studentów i gospodynie domowe, którzy nie pracowali w fabrykach, i od szóstej rano rozwiózł ich po czeczeńskich aułach, z których pół godziny po ich przyjeździe wojska wywiozły aresztowanych Czeczenów.
+    Czeczeński historyk A. G. Awtorchanow przytacza świadectwo jednego ze zmobilizowanych - rosyjskiego studenta Groznieńskiego Instytutu Naftowego: „W ten sposób według starannie opracowanego planu rozdzielono nas po aułach, 20 – 30 osób na auł”(Citation: 369).
+    Student pisze o pracy, którą dano im w aułach: „Zadanie studentów polegało na tym, żeby do przybycia osadników z obwodów kurskiego i orłowskiego utrzymać gospodarstwa w porządku. Mieliśmy zbierać bydło, karmić je, przyjąć zboże, sprzęt itd.”(Citation: 369).
+    Do połowy maja 1944 roku do obwodu groznieńskiego przybyli osadnicy w liczbie równej 40% wysiedlonych Czeczenów, w tym 6800 rodzin z Kraju Stawropolskiego(Citation: 125).
+    Do rejonów przekazanych Dagestanowi kolonizator przesiedlił 65 tysięcy ludzi z 224 górskich wsi dagestańskich(Citation: 125).
+    Ginęli też przesiedleńcy: w rejonie auchowskim w latach 1944-1947 z powodu chorób zmarło około 2 tysięcy - prawie jedna trzecia - przesiedlonych Laków, jednego z górskich narodów Dagestanu(Citation: 125).
   uk: |-
     23 лютого 1944 року колонізатор мобілізував у Грозному студентів і домогосподарок, не зайнятих на фабриках, і з шостої ранку розвіз їх по чеченських аулах, з яких через півгодини після їхнього прибуття війська забрали заарештованих чеченців.
     Чеченський історик А. Г. Авторханов наводить свідчення одного з мобілізованих - російського студента Грозненського нафтового інституту: «У такий спосіб ми були за ретельно розробленим планом розподілені по аулах, 20 - 30 людей на аул»(Citation: 369).

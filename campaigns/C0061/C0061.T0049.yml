@@ -1,31 +1,21 @@
 type: procedure
 id: C0061.T0049
 campaign:
-  C0061:
-    en: The Crimean War and the Suppression of the "Kyiv Cossack Movement" (1853–1856)
-    uk: Кримська війна та придушення «Київської козаччини» (1853–1856)
-    ru: Крымская война и подавление «Киевской козаччины» (1853–1856)
+  C0061: The Crimean War and the Suppression of the "Kyiv Cossack Movement" (1853–1856)
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: ukrainians
+  T0049: Forced Mobilization
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Masový odvod rolníků do domobrany: „Podnětem k nim se stalo to, že byl během krymské války 1853—1856 zveřejněn manifest císaře Mikuláše I., který počítal s vytvořením pohyblivé státní domobrany“(Citation: 192) - manifest a ukazy o odvodu z 29. ledna 1855 (č. 28.991–28.993); Kyjevská gubernie ve výčtu gubernií, kde se odvádělo, nebyla, rolníci pochopili celoimperiální výzvu jako určenou jim(Citation: 449).'
   en: 'The mass enrollment of peasants into the militia: "The trigger was the publication, during the Crimean War of 1853–1856, of Emperor Nicholas I''s manifesto providing for the creation of a mobile state militia"(Citation: 192) - the manifesto and levy decrees of 29 January 1855 (Nos. 28.991–28.993); the Kyiv governorate was not on the list of governorates called up, and the peasants took the empire-wide summons as addressed to themselves(Citation: 449).'
+  pl: 'Masowy zaciąg chłopów do pospolitego ruszenia: „Powodem do nich stało się ogłoszenie podczas wojny krymskiej 1853—1856 manifestu cesarza Mikołaja I, który przewidywał utworzenie ruchomego państwowego pospolitego ruszenia”(Citation: 192) - manifest i ukazy o zaciągu z 29 stycznia 1855 roku (nr 28.991–28.993); guberni kijowskiej na liście guberni objętych zaciągiem nie było, chłopi uznali ogólnoimperialne wezwanie za skierowane do siebie(Citation: 449).'
   uk: 'Масовий набір селян до ополчення: «Приводом до них стало опублікування під час Кримської війни 1853—1856 маніфесту імп. Миколи I, що передбачав створення рухомого держ. ополчення»(Citation: 192) - маніфест та укази про набір від 29 січня 1855 року (№ 28.991–28.993); Київської губернії в переліку призваних губерній не було, селяни сприйняли загальноімперський заклик як звернений до себе(Citation: 449).'
   ru: 'Массовый набор крестьян в ополчение: «Поводом к ним стало опубликование во время Крымской войны 1853—1856 манифеста императора Николая I, предусматривавшего создание подвижного государственного ополчения»(Citation: 192) - манифест и указы о наборе от 29 января 1855 года (№ 28.991–28.993); Киевской губернии в перечне призываемых губерний не было, крестьяне восприняли общеимперский призыв как обращённый к себе(Citation: 449).'

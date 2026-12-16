@@ -3,18 +3,21 @@ id: C0025
 created: 2026-04-24
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1672-06-01
 last_seen: 1672-12-31
 contributors: []
-name:
-  en: The Konotop Articles of Ivan Samoilovych (1672)
-  uk: Конотопські статті Івана Самойловича (1672)
-  ru: Конотопские статьи Ивана Самойловича (1672)
+name: The Konotop Articles of Ivan Samoilovych (1672)
 description:
+  cs: |-
+    Další okleštění politické subjektivity Hetmanátu a vměšování do vnitřních záležitostí autonomie: „Celkově Konotopské články omezovaly hetmanskou moc ve prospěch staršinské oligarchie a také zužovaly autonomii Hetmanátu“(Citation: 193).
+    Oslabení hetmanské moci připravovalo půdu pro to, aby sílil vliv moskevské vlády na elity autonomie.
   en: |-
     A further curtailment of the Hetmanate's political agency and interference in the autonomy's internal affairs: "Overall, the Konotop Articles limited the hetman's power in favor of the officer oligarchy, and also narrowed the autonomy of the Hetmanate"(Citation: 193).
     The weakening of the hetman's power laid the ground for the growing influence of the Muscovite government over the autonomy's elites.
+  pl: |-
+    Dalsze okrawanie politycznej podmiotowości Hetmańszczyzny i ingerencja w wewnętrzne sprawy autonomii: „Ogólnie artykuły konotopskie ograniczały władzę hetmańską na korzyść oligarchii starszyzny, a także zawężały autonomię Hetmańszczyzny”(Citation: 193).
+    Osłabienie władzy hetmańskiej tworzyło grunt pod wzmocnienie wpływu rządu moskiewskiego na elity autonomii.
   uk: |-
     Подальше урізання політичної суб'єктності Гетьманщини та втручання у внутрішні справи автономії: «Загалом К[онотопські] с[татті] обмежували гетьман. владу на користь старшинської олігархії, а також звужували автономію Гетьманщини»(Citation: 193).
     Ослаблення гетьманської влади створювало ґрунт для посилення впливу московського уряду на еліти автономії.

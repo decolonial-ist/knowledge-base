@@ -3,15 +3,19 @@ id: C0067
 created: 2026-04-25
 modified: 2026-10-27
 version: '1.3'
-people: ukrainians
+people: Ukrainians
 first_seen: 1897-01-01
 last_seen: 1897-12-31
 contributors: []
-name:
-  en: All-Russian Census and the Erasure of Identity (1897)
-  uk: Всеросійський перепис і стирання ідентичності (1897)
-  ru: Всероссийская перепись и стирание идентичности (1897)
+name: All-Russian Census and the Erasure of Identity (1897)
 description:
+  cs: |-
+    Impérium provedlo všeobecné sčítání lidu roku 1897, zasazené do doktríny „trojjediného ruského národa“.
+    Jazykovědec Sergej Bulič v hesle pro Brockhausův a Jefronův encyklopedický slovník zařadil ukrajinskou řeč takto: „Maloruské nářečí ruského jaz[yka].“(Citation: 157).
+    Historici Ústavu dějin Ukrajiny Národní akademie věd upozorňují: „Sčítání roku 1897 nezaznamenávalo národnost, ale mateřský jazyk dotázaných, a protože mnozí Ukrajinci za něj označovali ruštinu, bylo etnických Ukrajinců ve skutečnosti víc, než sčítání uvádí“(Citation: 197).
+    Sčítání zachytilo i to, jak rozšířený byl ukrajinský jazyk.
+    Podle jeho souhrnného svazku „maloruské nářečí“ - imperiální název ukrajinského jazyka - označilo za mateřský jazyk 22 380 551 lidí ze 125 640 021 sečtených v impériu, tedy 17,8 %: druhý jazyk impéria podle počtu mluvčích po velkoruštině (ruštině)(Citation: 491).
+    Téměř každý čtvrtý mluvčí žil mimo devět ukrajinských gubernií a v Kubáňské oblasti (dnes převážně Krasnodarský kraj Ruska) byla ukrajinština nejrozšířenějším mateřským jazykem(Citation: 491).
   en: |-
     The empire conducted the general census of 1897, embedded in the doctrine of the "triune Russian people".
     The linguist Sergei Bulich, in his article for the Brockhaus and Efron Encyclopedic Dictionary, classified Ukrainian speech thus: "the Little Russian dialect of the Russian language"(Citation: 157).
@@ -19,6 +23,13 @@ description:
     The census also recorded the reach of the Ukrainian language.
     According to its consolidated volume, the "Little Russian dialect" - the imperial name for the Ukrainian language - was named as their native tongue by 22,380,551 people out of 125,640,021 counted in the empire, that is 17.8%: the empire's second language by number of speakers after Great Russian (Russian)(Citation: 491).
     Nearly one in four speakers lived outside the nine Ukrainian governorates, and in the Kuban region (now mostly Krasnodar krai of Russia) Ukrainian was the most widespread native language(Citation: 491).
+  pl: |-
+    Imperium przeprowadziło powszechny spis ludności 1897 roku, wpisany w doktrynę „trójjedynego narodu ruskiego”.
+    Językoznawca Siergiej Bulicz w artykule dla Słownika encyklopedycznego Brockhausa i Efrona sklasyfikował mowę ukraińską tak: „Małoruskie narzecze jęz[yka] rosyjskiego.”(Citation: 157).
+    Historycy z Instytutu Historii Ukrainy Narodowej Akademii Nauk zaznaczają: „Spis 1897 r. odnotowywał nie narodowość, lecz język ojczysty respondentów, a ponieważ wielu Ukraińców podawało jako taki rosyjski, etnicznych Ukraińców było w rzeczywistości więcej, niż wskazano w spisie”(Citation: 197).
+    Spis pokazał też skalę rozpowszechnienia języka ukraińskiego.
+    Według jego tomu zbiorczego „narzecze małoruskie” - imperialna nazwa języka ukraińskiego - jako język ojczysty podało 22 380 551 osób ze 125 640 021 spisanych w imperium, czyli 17,8%: drugi język imperium pod względem liczby użytkowników po wielkoruskim (rosyjskim)(Citation: 491).
+    Prawie co czwarty użytkownik mieszkał poza dziewięcioma ukraińskimi guberniami, a w obwodzie kubańskim (dziś głównie Kraj Krasnodarski Rosji) ukraiński był najbardziej rozpowszechnionym językiem ojczystym(Citation: 491).
   uk: |-
     Імперія провела загальний перепис 1897 року, вбудований у доктрину «триєдиного руського народу».
     Лінгвіст Сергій Булич у статті для Енциклопедичного словника Брокгауза і Ефрона так класифікував українську мову: «малоруське наріччя російської мови»(Citation: 157).

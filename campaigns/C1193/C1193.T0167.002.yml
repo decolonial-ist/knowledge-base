@@ -1,31 +1,63 @@
 type: procedure
 id: C1193.T0167.002
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0167.002:
-    en: Sham Ceasefire
-    uk: Фальшиве перемир'я
-    ru: Ложное перемирие
-people: nokhchi
+  T0167.002: Sham Ceasefire
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko vyhlašovalo zastavení palby nebo ho podepisovalo s Ičkerií a okupační vojska dál bombardovala vesnice a zahajovala nové ofenzivy.
+
+    Ruský prezident Jelcin vyhlašoval zastavení bojových akcí dekrety a v televizních projevech k občanům Ruska(Citation: 27)(Citation: 1357).
+    Předseda ruské vlády Černomyrdin, velitelé okupačních vojsk a ruské delegace sjednávali zastavení palby s představiteli Ičkerie(Citation: 27).
+    Rusko nařizovalo zastavení palby před výročním poselstvím Jelcina ruskému parlamentu 16. února 1995 a před volbami prezidenta Ruska v létě 1996(Citation: 27).
+
+    V noci na 10. ledna 1995 ruská vláda vyhlásila zastavení palby na 48 hodin a požadovala, aby se Ozbrojené síly Ičkerie vzdaly, a ve dne ruská armáda pokračovala v útoku na Groznyj(Citation: 27)(Citation: 988).
+    17. ledna se předseda ruské vlády Černomyrdin dohodl s ministry Ičkerie na zastavení palby v několika etapách a v noci na 19. ledna ruští letci shodili na prezidentský palác v Grozném bomby, které prorážejí beton(Citation: 1038)(Citation: 27).
+    13. února se velitel okupačních vojsk Kulikov dohodl s Aslanem Maschadovem, náčelníkem Hlavního štábu armády Ičkerie, na „příměří“ do 19. února a 18. února ruští dělostřelci ostřelovali pozice armády Ičkerie východně od Grozného(Citation: 27).
+
+    26. dubna 1995 ruský prezident Jelcin podepsal dekret o zastavení bojových akcí v Ičkerii od 28. dubna do 12. května.
+    V dekretu stojí: „v případě ozbrojených provokací v ČR [Čečenské republice] se činnost jednotek a útvarů dočasných sjednocených sil [ruských vojsk]… určuje podle situace“(Citation: 27)(Citation: 1346).
+    Generál Trošev, který na jaře 1995 velel vojskům ministerstva obrany Ruska v Ičkerii, psal ve vzpomínkách: „Chápali jsme, že vyhlášení moratoria [zastavení bojových akcí] mělo čistě politický charakter — země se připravovala na oslavy 50. výročí Velkého vítězství…“(Citation: 1130).
+    9. května přijely na oslavy do Moskvy hlavy cizích států(Citation: 27).
+
+    Od 28. dubna do 12. května 1995 ruští vojáci dál zabíjeli čečenské civilisty(Citation: 27).
+    1. května ruský odstřelovač zabil šestiletou Zulichan Junusovovou ve vesnici Staryje Atagi jižně od Grozného.
+    Isa Adajev, ředitel Čečenského národního muzea, byl na jejím pohřbu a v květnu 1996 v Praze vyprávěl veřejnému tribunálu ruské nadace Glasnosť: „Za několik dní při setkání s vojenským komandantem vyšlo najevo, že vojáci byli opilí a stříleli o sázku: trefí se, nebo ne. Tak tu holčičku zabili“(Citation: 988).
+    10. května ruští vojáci z komandatury Staropromyslovského obvodu Grozného smrtelně zranili Š. Čantijeva za volantem jeho auta(Citation: 27).
+    11. května, dva dny po oslavách v Moskvě, ruští letci bombardovali Šatoj, okresní středisko v horách na jihu Ičkerie(Citation: 986).
+    Není známo, kolik takových zločinů spáchala okupační vojska od 28. dubna do 12. května 1995.
+    12. května, jakmile lhůta dekretu skončila, ruská armáda obnovila ofenzivu na horské okresy Ičkerie(Citation: 27).
+
+    30. července 1995 Rusko podepsalo s Ičkerií dohodu o zastavení válečných akcí (více: „Fiktivní smlouvy“).
+    Od 17. srpna ruští letci bombardovali Rošni-Ču a Tangi-Ču, vesnice jihozápadně od Grozného, a 9. října okupanti zahájili novou ofenzivu(Citation: 986)(Citation: 27).
+
+    31. března 1996 ruský prezident Jelcin dekretem č. 435 oznámil „zastavení vojskových operací na území Čečenské republiky od 24.00 hodin 31. března 1996“(Citation: 1326).
+    1. dubna velitel okupačních vojsk Tichomirov oznámil, že bude ve válce pokračovat, a 4. dubna ruští vojáci zaútočili na Gojskoje, vesnici jihozápadně od Grozného, a v bojích zabili 26 Čečenců(Citation: 27).
+    27. května předseda ruské vlády Černomyrdin a Zelimchan Jandarbijev, zastupující prezident Ičkerie, podepsali v Moskvě ujednání o zastavení palby a večer 3. června ruští letci bombardovali vesnice Nožaj-Jurtovského a Vedenského okresu na jihovýchodě Ičkerie(Citation: 1124)(Citation: 27)(Citation: 1362).
+    10. června se Rusko v Nazrani zavázalo zastavit bombardování a do 7. července zrušit kontrolní stanoviště a 9. července, šest dní po Jelcinově vítězství ve volbách prezidenta Ruska, okupanti zahájili novou ofenzivu(Citation: 1124)(Citation: 1307)(Citation: 27).
+    13. srpna se zastupující velitel okupačních vojsk Pulikovskij setkal s náčelníkem Hlavního štábu armády Ičkerie Aslanem Maschadovem a Ičkerie oznámila, že se dohodli zastavit palbu od poledne 14. srpna.
+    14. srpna ruští letci bombardovali Komsomolskoje, vesnici severovýchodně od Grozného, a zabili devět Čečenců(Citation: 1367)(Citation: 1274).
+    18. srpna velení okupačních vojsk uzavřelo s armádou Ičkerie dohodu o zastavení palby a v noci na 20. srpna ruští letci obnovili bombardování Grozného(Citation: 1270)(Citation: 27).
+
+    Sergej Kovaljov, vedoucí Pozorovatelské mise ruských ochránců lidských práv, 11. května 1995 napsal v americkém časopise The New York Review of Books, že ruští velitelé vyhlašovali zastavení palby pod tlakem v Rusku i v zahraničí a mírový proces nezahajovali(Citation: 919).
+    Ochránci lidských práv z Memorialu píší, že Rusko využilo „příměří“ z roku 1995 k tomu, aby připravilo volby a upevnilo loutkovou vládu, a že Jelcinův „mírový plán“ z roku 1996 platil, dokud v Rusku nesečetli výsledky voleb(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 Rusko podepsalo s Ičkerií v Chasavjurtu mírové dohody a uznalo v nich „nepřípustnost použití ozbrojené síly nebo hrozby jejím použitím při řešení sporných otázek“ (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
+    Tři roky po dohodách v Chasavjurtu Rusko znovu napadlo Ičkerii.
+    21. září 1999 začali ruští letci bombardovat Groznyj a 29. září ruská armáda vtrhla do republiky(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia declared ceasefires or signed them with Ichkeria, while the occupation forces went on bombing villages and launched new offensives.
@@ -71,6 +103,51 @@ description:
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
     Three years after the agreements in Khasavyurt, Russia attacked Ichkeria again.
     On 21 September 1999, Russian pilots began bombing Grozny, and on 29 September the Russian army invaded the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja ogłaszała zawieszenie broni albo podpisywała je z Iczkerią, a wojska okupacyjne dalej bombardowały wsie i zaczynały nowe ofensywy.
+
+    Prezydent Rosji Jelcyn ogłaszał wstrzymanie działań bojowych dekretami i w telewizyjnych orędziach do obywateli Rosji(Citation: 27)(Citation: 1357).
+    Premier Rosji Czernomyrdin, dowódcy wojsk okupacyjnych i rosyjskie delegacje uzgadniali zawieszenie broni z przedstawicielami Iczkerii(Citation: 27).
+    Rosja wyznaczała zawieszenie broni przed dorocznym orędziem Jelcyna do rosyjskiego parlamentu 16 lutego 1995 roku i przed wyborami prezydenta Rosji latem 1996 roku(Citation: 27).
+
+    W nocy z 9 na 10 stycznia 1995 roku rosyjski rząd ogłosił zawieszenie broni na 48 godzin i zażądał, by Siły Zbrojne Iczkerii się poddały, a w dzień armia rosyjska dalej szturmowała Grozny(Citation: 27)(Citation: 988).
+    17 stycznia premier Rosji Czernomyrdin uzgodnił z ministrami Iczkerii zawieszenie broni w kilku etapach, a w nocy z 18 na 19 stycznia rosyjscy lotnicy zrzucili na pałac prezydencki w Groznym bomby, które przebijają beton(Citation: 1038)(Citation: 27).
+    13 lutego dowódca wojsk okupacyjnych Kulikow uzgodnił z Asłanem Maschadowem, szefem Sztabu Głównego armii Iczkerii, „rozejm” do 19 lutego, a 18 lutego rosyjscy artylerzyści ostrzelali pozycje armii Iczkerii na wschód od Groznego(Citation: 27).
+
+    26 kwietnia 1995 roku prezydent Rosji Jelcyn podpisał dekret o wstrzymaniu działań bojowych w Iczkerii od 28 kwietnia do 12 maja.
+    W dekrecie napisano: „w razie zbrojnych prowokacji w RCz [Republice Czeczeńskiej] działania pododdziałów i jednostek tymczasowych sił połączonych [wojsk rosyjskich]… określa się stosownie do sytuacji”(Citation: 27)(Citation: 1346).
+    Generał Troszew, który wiosną 1995 roku dowodził wojskami ministerstwa obrony Rosji w Iczkerii, pisał we wspomnieniach: „Rozumieliśmy, że ogłoszenie moratorium [wstrzymania działań bojowych] miało charakter czysto polityczny — kraj szykował się do obchodów 50-lecia Wielkiego Zwycięstwa…”(Citation: 1130).
+    9 maja na święto do Moskwy przyjechały głowy obcych państw(Citation: 27).
+
+    Od 28 kwietnia do 12 maja 1995 roku rosyjscy żołnierze dalej zabijali czeczeńskich cywilów(Citation: 27).
+    1 maja rosyjski snajper zabił sześcioletnią Zulichan Junusową w Starych Atagach, wsi na południe od Groznego.
+    Isa Adajew, dyrektor Czeczeńskiego Muzeum Narodowego, był na jej pogrzebie i w maju 1996 roku opowiedział w Pradze trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „Kilka dni później, przy spotkaniu z komendantem wojskowym, okazało się, że żołnierze byli pijani i strzelali o zakład: trafią czy nie. Tak zabili dziewczynkę”(Citation: 988).
+    10 maja rosyjscy żołnierze z komendantury rejonu staropromysłowskiego Groznego śmiertelnie ranili Sz.
+    Czantijewa za kierownicą jego samochodu(Citation: 27).
+    11 maja, dwa dni po święcie w Moskwie, rosyjscy lotnicy bombardowali Szatoj, stolicę rejonu w górach na południu Iczkerii(Citation: 986).
+    Nie wiadomo, ile takich zbrodni popełniły wojska okupacyjne od 28 kwietnia do 12 maja 1995 roku.
+    12 maja, gdy tylko termin z dekretu minął, armia rosyjska wznowiła ofensywę na górskie rejony Iczkerii(Citation: 27).
+
+    30 lipca 1995 roku Rosja podpisała z Iczkerią porozumienie o wstrzymaniu działań wojennych (więcej: „Fikcyjne traktaty”).
+    Od 17 sierpnia rosyjscy lotnicy bombardowali Roszni-Czu i Tangi-Czu, wsie na południowy zachód od Groznego, a 9 października okupanci zaczęli nową ofensywę(Citation: 986)(Citation: 27).
+
+    31 marca 1996 roku prezydent Rosji Jelcyn dekretem nr 435 ogłosił „wstrzymanie od godziny 24.00 31 marca 1996 r. operacji wojskowych na terytorium Republiki Czeczeńskiej”(Citation: 1326).
+    1 kwietnia dowódca wojsk okupacyjnych Tichomirow ogłosił, że będzie dalej prowadził wojnę, a 4 kwietnia rosyjscy żołnierze szturmowali Gojskoje, wieś na południowy zachód od Groznego, i w walkach zabili 26 Czeczenów(Citation: 27).
+    27 maja premier Rosji Czernomyrdin i Zelimchan Jandarbijew, pełniący obowiązki prezydenta Iczkerii, podpisali w Moskwie porozumienie o zawieszeniu broni, a wieczorem 3 czerwca rosyjscy lotnicy bombardowali wsie rejonów nożaj-jurtowskiego i wedeńskiego na południowym wschodzie Iczkerii(Citation: 1124)(Citation: 27)(Citation: 1362).
+    10 czerwca w Nazraniu Rosja zobowiązała się przerwać bombardowania i do 7 lipca zlikwidować punkty kontrolne, a 9 lipca, sześć dni po zwycięstwie Jelcyna w wyborach prezydenta Rosji, okupanci zaczęli nową ofensywę(Citation: 1124)(Citation: 1307)(Citation: 27).
+    13 sierpnia pełniący obowiązki dowódcy wojsk okupacyjnych Pulikowski spotkał się z szefem Sztabu Głównego armii Iczkerii Asłanem Maschadowem, a Iczkeria ogłosiła, że uzgodnili wstrzymanie ognia od południa 14 sierpnia.
+    14 sierpnia rosyjscy lotnicy bombardowali Komsomolskoje, wieś na północny wschód od Groznego, i zabili dziewięciu Czeczenów(Citation: 1367)(Citation: 1274).
+    18 sierpnia dowództwo wojsk okupacyjnych zawarło z armią Iczkerii porozumienie o zawieszeniu broni, a w nocy z 19 na 20 sierpnia rosyjscy lotnicy wznowili bombardowania Groznego(Citation: 1270)(Citation: 27).
+
+    Siergiej Kowalow, szef Misji Obserwacyjnej rosyjskich obrońców praw człowieka, 11 maja 1995 roku napisał w amerykańskim czasopiśmie The New York Review of Books, że rosyjscy dowódcy ogłaszali zawieszenie broni pod naciskiem w Rosji i za granicą, a procesu pokojowego nie zaczynali(Citation: 919).
+    Obrońcy praw człowieka z „Memoriału” piszą, że Rosja wykorzystała „rozejm” z 1995 roku, by przygotować wybory i umocnić marionetkowy rząd, a „plan pokojowy” Jelcyna z 1996 roku obowiązywał, dopóki w Rosji nie podliczono wyników wyborów(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku Rosja podpisała z Iczkerią porozumienia pokojowe w Chasawjurcie i uznała w nich „niedopuszczalność użycia siły zbrojnej lub groźby jej użycia przy rozwiązywaniu spornych kwestii” (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
+    Trzy lata po porozumieniach w Chasawjurcie Rosja znów napadła na Iczkerię.
+    21 września 1999 roku rosyjscy lotnicy zaczęli bombardować Grozny, a 29 września armia rosyjska wtargnęła do republiki(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія оголошувала припинення вогню або підписувала його з Ічкерією, а окупаційні війська далі бомбили села й починали нові наступи.

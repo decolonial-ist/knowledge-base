@@ -1,37 +1,37 @@
 type: procedure
 id: C1160.T0104
 campaign:
-  C1160:
-    en: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
-    uk: 'Винищення Малої Чечні експедицією Фезе: 92 полонених, понад тисяча спалених сакель (січень 1837)'
-    ru: 'Истребление Малой Чечни экспедицией Фезе: 92 пленных, более тысячи сожжённых саклей (январь 1837)'
+  C1160: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
 created: 2026-07-18
 modified: 2026-07-18
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při vyhlazování Malého Čečenska Fezeho výpravou v lednu 1837 vojska zabíjela obyvatele, kteří nekladli ozbrojený odpor.
+    Deník výpravy, který Rozen předložil ministru války Černyšovovi 11. února 1837, zaznamenává: Šalaž-jurt, obklíčený v noci na 24. ledna, byl zabrán „bez výstřelu a na místě skolili 14 duší“(Citation: 105) - zabíjení ve vsi, která se ozbrojeně nebránila.
+    25. ledna vyslal Feze podle téhož deníku kolony „k vypátrání a zničení obyvatelstva v hustých lesích proti proudu po obou březích řeky Šalaži“ - rozkaz ke zničení obyvatelstva řečený naplno(Citation: 105).
+    U Urus-Martanu po útěku obyvatel, zaznamenává deník, „zůstalo na místě 23 zabitých nepřátelských těl“(Citation: 105).
+    Celkový počet zabitých deník z jednotlivých epizod nesčítá; část padlých se bránila se zbraní v ruce - technika se dokládá zabíjením ve vsi zabrané bez výstřelu a rozkazem ke zničení obyvatelstva.
   en: |-
     During the annihilation of Lesser Chechnya by Feze's expedition in January 1837, the troops killed inhabitants who offered no armed resistance.
     The expedition journal, presented by Rozen to Minister of War Chernyshev on 11 February 1837, records: Shalazh-yurt, surrounded on the night of 24 January, was taken "without a shot, laying 14 souls on the spot"(Citation: 105) - killings in a village that put up no armed fight.
     On 25 January Feze, according to the same journal, dispatched columns "to discover and destroy the population in the dense forests up both banks of the Shalazha river" - an order for the destruction of the population in so many words(Citation: 105).
     At Urus-Martan, after the inhabitants had fled, the journal records, "23 enemy bodies remained on the spot"(Citation: 105).
     The total number of the killed is not summed up by episode in the journal; some of the fallen fought an armed defense - the technique is recorded on the basis of the killings in a village taken without a shot and of the order to destroy the population.
+  pl: |-
+    Podczas zagłady Małej Czeczenii z rąk ekspedycji Fezego w styczniu 1837 roku wojska zabijały mieszkańców, którzy nie stawiali zbrojnego oporu.
+    Dziennik ekspedycji, przedstawiony przez Rozena ministrowi wojny Czernyszowowi 11 lutego 1837, odnotowuje: otoczony w nocy z 23 na 24 stycznia Szałaż-jurt wzięto „bez wystrzału, położywszy trupem na miejscu 14 dusz”(Citation: 105) - zabójstwa we wsi, która nie stawiała zbrojnego oporu.
+    25 stycznia Feze, według tego samego dziennika, wysłał kolumny „dla wykrycia i zniszczenia ludności w gęstych lasach w górę obu brzegów rz. Szałaży” - rozkaz zniszczenia ludności wypowiedziany wprost(Citation: 105).
+    Pod Urus-Martanem po ucieczce mieszkańców, odnotowuje dziennik, „na miejscu zostały 23 ciała zabitych nieprzyjaciół”(Citation: 105).
+    Łącznej liczby zabitych we wszystkich epizodach w dzienniku nie podsumowano; część poległych broniła się zbrojnie - technikę stwierdza się na podstawie zabójstw we wsi wziętej bez wystrzału oraz rozkazu zniszczenia ludności.
   uk: |-
     Під час винищення Малої Чечні експедицією Фезе в січні 1837 року війська вбивали жителів, які не чинили збройного опору.
     Журнал експедиції, представлений Розеном військовому міністру Чернишову 11 лютого 1837, записує: оточений у ніч на 24 січня Шалаж-юрт узятий «без пострілу, поклавши на місці 14 душ»(Citation: 105) - вбивства в селі, яке не давало збройної відсічі.

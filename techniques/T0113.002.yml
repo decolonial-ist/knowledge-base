@@ -4,24 +4,21 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 parent:
-  T0113:
-    en: Linguistic Assimilation
-    uk: Лінгвістична асиміляція
-    ru: Лингвистическая ассимиляция
+  T0113: Linguistic Assimilation
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Exclusion of the Native Language from Official Use
-  uk: Виключення рідної мови з діловодства
-  ru: Исключение родного языка из делопроизводства
+  TA0005: Persistence
+name: Exclusion of the Native Language from Official Use
 contributors: []
 description:
+  cs: |-
+    V rámci jazykové asimilace mohou agresoři nuceně převádět činnost všech státních, soudních a správních institucí výhradně do jazyka metropole.
+    Vytvoření jazykové bariéry mezi byrokratickým aparátem a původním národem uměle marginalizuje místní obyvatelstvo, omezuje jeho přístup k veřejným službám a nutí je přecházet na jazyk kolonizátora, aby společensky a profesně přežilo.
   en: |-
     As part of linguistic assimilation, aggressors may forcibly convert the operation of all state, judicial, and administrative institutions exclusively to the language of the metropole.
     Creating a language barrier between the bureaucratic apparatus and the Indigenous people artificially marginalizes the local population, restricts its access to public services, and forces it to switch to the colonizer's language for social and career survival.
+  pl: |-
+    W ramach asymilacji językowej agresorzy mogą przymusowo przestawiać pracę wszystkich instytucji państwowych, sądowych i administracyjnych wyłącznie na język metropolii.
+    Tworzenie bariery językowej między aparatem biurokratycznym a rdzennym narodem sztucznie marginalizuje miejscową ludność, ogranicza jej dostęp do usług publicznych i zmusza do przechodzenia na język kolonizatora, aby przetrwać społecznie i zawodowo.
   uk: |-
     У межах лінгвістичної асиміляції агресори можуть примусово переводити роботу всіх державних, судових та адміністративних установ виключно на мову метрополії.
     Створення мовного бар'єра між бюрократичним апаратом і корінним народом штучно маргіналізує місцеве населення, обмежує його доступ до державних послуг і змушує переходити на мову колонізатора задля соціального та кар'єрного виживання.

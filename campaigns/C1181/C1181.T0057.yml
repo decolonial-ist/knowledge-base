@@ -1,37 +1,37 @@
 type: procedure
 id: C1181.T0057
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0057:
-    en: Labor Exploitation
-    uk: Експлуатація праці
-    ru: Эксплуатация труда
-people: nokhchi
+  T0057: Labor Exploitation
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Kolonizátor pod hrozbou vězení vykořisťoval práci deportovaných Čečenců.
+    Vláda SSSR usnesením z 21. února 1948 nařídila zorganizovat „správné a povinné pracovní využití zvláštních osídlenců“(Citation: 533).
+    Podle zpráv oddělení zvláštních osídlení tajné policie pracovali Čečenci a Inguši pro všechna ministerstva („narkomaty“) kromě vojenského: k 1. lednu 1949 bylo 125 753 lidí zaměstnáno v zemědělství, 6175 - v uhelném průmyslu, 9737 - v hutnictví, 12 011 - v místním průmyslu(Citation: 265).
+    Ty, které úřad zapisoval mezi „zlovolně se vyhýbající práci v kolchozech“, požadovaly Ministerstvo vnitra SSSR a generální prokurátor společným rozkazem soudit podle článku 82 - „odnětí svobody na 8 let“, ale tajná policie přiznávala, že na místech lidi vypovídali znovu, na stejných 8 let a úplně bez soudu - rozhodnutím kolchozních schůzí(Citation: 533).
+    I úlevu kolonizátor svázal s prací: usnesením z 5. července 1954 „O zrušení některých omezení v právním postavení zvláštních osídlenců“ vláda SSSR dovolila žít ne v hranicích komandatury, ale v rámci své oblasti - ovšem jen těm, kdo vykonávali společensky prospěšnou práci(Citation: 533)(Citation: 267).
   en: |-
     The colonizer exploited the labor of the deported Chechens under threat of prison.
     By its resolution of 21 February 1948 the government of the USSR ordered the organization of the "correct and obligatory labor utilization of the special settlers"(Citation: 533).
     According to the reports of the special settlements department of the secret police, the Chechens and Ingush worked at the disposal of all the ministries (the "narkomats") except the military one: as of 1 January 1949, 125,753 people were employed in agriculture, 6,175 in the coal industry, 9,737 in metallurgy, 12,011 in local industry(Citation: 265).
     Those whom the agency listed among the "malicious evaders of work on the collective farms" were, by joint order of the Ministry of Internal Affairs of the USSR and the Prosecutor General, to be tried under Article 82 - "deprivation of freedom for 8 years" - but the secret police admitted that on the ground people were sent into a new 8-year exile without any trial at all, by decisions of collective-farm meetings(Citation: 533).
     Even the relaxation the colonizer tied to labor: by the resolution of 5 July 1954 "On Lifting Certain Restrictions in the Legal Status of the Special Settlers" the government of the USSR allowed people to live not within the bounds of the commandant's office but within their oblast - yet only those engaged in socially useful labor(Citation: 533)(Citation: 267).
+  pl: |-
+    Kolonizator pod groźbą więzienia wyzyskiwał pracę deportowanych Czeczenów.
+    Rząd ZSRR uchwałą z 21 lutego 1948 roku kazał zorganizować „prawidłowe i obowiązkowe wykorzystanie specjalnych osiedleńców do pracy”(Citation: 533).
+    Według notatek wydziału specjalnych osiedleń tajnej policji Czeczeni i Ingusze pracowali w dyspozycji wszystkich ministerstw („narkomatów”) oprócz wojskowego: na 1 stycznia 1949 roku 125 753 osoby były zatrudnione w rolnictwie, 6175 - w przemyśle węglowym, 9737 - w metalurgii, 12 011 - w przemyśle miejscowym(Citation: 265).
+    Tych, których resort zapisywał jako „złośliwie uchylających się od pracy w kołchozach”, Ministerstwo Spraw Wewnętrznych ZSRR i Prokurator Generalny wspólnym rozkazem nakazywali sądzić z artykułu 82 - „pozbawienie wolności na 8 lat”, ale tajna policja przyznawała, że w terenie ludzi wysyłano na nowe zesłanie na te same 8 lat w ogóle bez sądu - decyzjami zebrań kołchozowych(Citation: 533).
+    Nawet złagodzenie kolonizator uzależnił od pracy: uchwałą z 5 lipca 1954 roku „O zniesieniu niektórych ograniczeń w położeniu prawnym specjalnych osiedleńców” rząd ZSRR pozwolił mieszkać nie w granicach komendantury, lecz w obrębie swojego obwodu - ale tylko zatrudnionym przy pracy społecznie użytecznej(Citation: 533)(Citation: 267).
   uk: |-
     Колонізатор під загрозою тюрми експлуатував працю депортованих чеченців.
     Уряд СРСР постановою від 21 лютого 1948 року звелів організувати «правильне й обов'язкове трудовикористання спецпоселенців»(Citation: 533).

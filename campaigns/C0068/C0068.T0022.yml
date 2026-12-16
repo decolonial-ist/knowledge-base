@@ -1,34 +1,28 @@
 type: procedure
 id: C0068.T0022
 campaign:
-  C0068:
-    en: Black Hundred Terror and Pogroms (1905–1907)
-    uk: Чорносотенний терор і погроми (1905–1907)
-    ru: Черносотенный террор и погромы (1905–1907)
+  C0068: Black Hundred Terror and Pogroms (1905–1907)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: ukrainians
+  T0022: Terror
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Zastrašování obyvatelstva a potlačování osvobozeneckého hnutí radikálními monarchistickými organizacemi, jejichž program stál na zásadách „jednota a nedělitelnost Ruského impéria, zachování samoděržaví… velmocenský šovinismus, antisemitismus, bojovné pravoslaví“(Citation: 196).
+    Výsledkem byly „masové židovské pogromy vyprovokované ‚Svazem‘, zejména v Ukrajině, v ‚pásmu osídlení‘“(Citation: 196).
   en: |-
     The intimidation of the population and suppression of the liberation movement by radical monarchist organizations whose program rested on the principles of "the unity and indivisibility of the Russian Empire, the preservation of autocracy… great-power chauvinism, antisemitism, militant Orthodoxy"(Citation: 196).
     The outcome was "the mass Jewish pogroms provoked by the 'Union,' particularly in Ukraine, in the 'Pale of Settlement'"(Citation: 196).
+  pl: |-
+    Zastraszanie ludności i tłumienie ruchu wyzwoleńczego przez radykalne organizacje monarchistyczne, których program opierał się na zasadach „jedność i niepodzielność Imperium Rosyjskiego, zachowanie samodzierżawia… wielkomocarstwowy szowinizm, antysemityzm, wojujące prawosławie”(Citation: 196).
+    Skutkiem były „sprowokowane przez «Związek» masowe pogromy Żydów, w szczególności w Ukrainie, w «strefie osiedlenia»”(Citation: 196).
   uk: |-
     Залякування населення та придушення визвольного руху радикальними монархічними організаціями, чия програма будувалася на засадах «єдність і неподільність Рос. імперії, збереження самодержавства… великодерж. шовінізм, антисемітизм, войовниче православ'я»(Citation: 196).
     Підсумком стали «спровоковані «Союзом» масові погроми єврейські, зокрема в Україні, у «смузі осілості»»(Citation: 196).

@@ -4,26 +4,29 @@ created: 2026-04-21
 modified: 2026-09-24
 version: '1.2'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Mass Killings of Civilians
-  uk: Масові вбивства цивільних
-  ru: Массовые убийства гражданских
+  TA0003: Seizure of Governance
+  TA0004: Defense Impairment
+name: Mass Killings of Civilians
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou masově zabíjet civilisty.
+    Přímo: střílet lidi, které vidí neozbrojené - kolony uprchlíků, obyvatele v domech a sklepích, ty, kdo se seběhli na pomoc raněným - nebo je lákat do pasti a udeřit na shluk lidí.
+    Prostřednictvím úderů na obydlená místa: když jedno místo bombardují a ostřelují opakovaně, zbraně volí proti shlukům lidí, civilisty nešetří a součet úderů se stává vyhlazením obyvatelstva.
+    Tato forma teroru se používá k fyzickému odstranění odporu (oslabení obrany) a k uchvácení správy prostřednictvím strachu a ochromení vůle k obraně.
+    Ženevská úmluva IV (článek 147) a společný článek 3 zakazují úmyslné zabití; Dodatkové protokoly I (článek 51(2)) a II (článek 13(2)) zakazují činit civilní obyvatelstvo předmětem útoku a terorizovat je; Římský statut kriminalizuje vraždu a vyhlazování jako zločiny proti lidskosti (článek 7(1)(a)-(b); Znaky skutkových podstat zločinů Mezinárodního trestního soudu: zabití „jako součást masového zabíjení příslušníků civilního obyvatelstva“) a úmyslný útok na civilní obyvatelstvo jako takové (články 8(2)(b)(i) a 8(2)(e)(i)); Mezinárodní trestní tribunál pro bývalou Jugoslávii vyvozuje útok na civilisty z nerozlišující povahy zbraně a z opakování úderů (případy Galić, odvolací rozsudek 2006, § 132; Martić, 2007, § 472; Kupreškić, 2000, § 526).
   en: |-
     Aggressors may kill civilians en masse.
     Directly: shooting people they can see are unarmed - refugee columns, residents in houses and cellars, those who ran to help the wounded - or luring them into a trap and striking the crowd.
     Through attacks on populated places: when bombing and shelling are repeated on the same spot, weapons are chosen against gatherings of people, civilians are not spared, and the sum of the strikes becomes the extermination of a population.
     This form of terror is used to physically eliminate resistance (impairment of defense) and to seize governance through fear and the paralysis of the will to defend.
     Geneva Convention IV (Article 147) and Common Article 3 prohibit wilful killing; Additional Protocols I (Article 51(2)) and II (Article 13(2)) prohibit making the civilian population the object of attack and terrorizing it; the Rome Statute criminalizes murder and extermination as crimes against humanity (Article 7(1)(a)-(b); the ICC Elements of Crimes: killing "as part of a mass killing of members of a civilian population") and intentionally directing attacks against the civilian population as such (Articles 8(2)(b)(i) and 8(2)(e)(i)); the International Criminal Tribunal for the former Yugoslavia infers an attack on civilians from the indiscriminate character of the weapon and the repetition of strikes (Galić, Appeal Judgement 2006, § 132; Martić, 2007, § 472; Kupreškić, 2000, § 526).
+  pl: |-
+    Agresorzy mogą masowo zabijać cywilów.
+    Bezpośrednio: rozstrzeliwać ludzi, o których widzą, że są nieuzbrojeni - kolumny uchodźców, mieszkańców w domach i piwnicach, tych, którzy zbiegli się na pomoc rannym - albo zwabiać ich w pułapkę i uderzać w skupisko ludzi.
+    Przez uderzenia w miejscowości: kiedy powtarzają bombardowania i ostrzały tego samego miejsca, dobierają broń przeciw skupiskom ludzi, nie oszczędzają cywilów, a suma uderzeń staje się eksterminacją ludności.
+    Ta forma terroru jest stosowana do fizycznej likwidacji oporu (osłabiania obrony) i zagarnięcia władzy przez strach i paraliż woli obrony.
+    IV Konwencja genewska (artykuł 147) i wspólny artykuł 3 zakazują umyślnego zabójstwa; Protokoły dodatkowe I (artykuł 51(2)) i II (artykuł 13(2)) zakazują czynić ludność cywilną celem ataków i ją terroryzować; Statut rzymski kryminalizuje zabójstwo i eksterminację jako zbrodnie przeciwko ludzkości (artykuł 7(1)(a)-(b); Elementy Definicji Zbrodni Międzynarodowego Trybunału Karnego: zabójstwo „jako część masowego zabójstwa osób należących do ludności cywilnej”) oraz zamierzone kierowanie ataków przeciwko ludności cywilnej jako takiej (artykuły 8(2)(b)(i) i 8(2)(e)(i)); Międzynarodowy Trybunał Karny dla byłej Jugosławii wnioskuje o ataku na cywilów z tego, że broń razi bez rozróżnienia, i z powtarzania uderzeń (sprawy Galić, apelacja 2006, § 132; Martić, 2007, § 472; Kupreškić, 2000, § 526).
   uk: |-
     Агресори можуть масово вбивати мирних жителів.
     Прямо: розстрілювати людей, яких бачать беззбройними, - колони біженців, жителів у будинках і підвалах, тих, хто збігся на допомогу пораненим, - або заманювати їх у пастку і бити по скупченню.

@@ -3,17 +3,21 @@ id: C1127
 created: 2026-06-18
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1711-01-01
 first_seen_citation:
 - '94'
 last_seen: 1717-12-31
 contributors: []
-name:
-  en: Strengthening of the Border Line and Reconnaissance of Resources (1711–1717)
-  uk: Зміцнення прикордонної лінії та розвідка ресурсів (1711–1717)
-  ru: Укрепление пограничной линии и разведка ресурсов (1711–1717)
+name: Strengthening of the Border Line and Reconnaissance of Resources (1711–1717)
 description:
+  cs: |-
+    Metropole dočasně snížila intenzitu přímých vojenských úderů a přešla k upevňování infrastruktury a ke zkoumání regionu.
+    Historik J. Z. Achmadov konstatuje, že vzhledem k zahraničněpolitické situaci „otázky spojené s horskými národy pro ně přestaly být prvořadé“(Citation: 94).
+    Okupační aparát přesto pokračoval v přípravě další expanze.
+    V letech 1711–1712 vláda scelila vojenské linie na hranici s územím Nochčiů: badatel uvádí, že „malá kozácká grebenská městečka podél Těreku se z nařízení cara Petra I. slučují do 5 stanic - od Červlenné po Kurďukovskou“(Citation: 94).
+    Souběžně probíhal koncepční a ekonomický průzkum: v roce 1714 předložil carův poradce A. Bekovič-Čerkasskij hlášení, v němž za „odpovídající životním zájmům ruského státu“ považoval „získání horalů na stranu Ruska“(Citation: 94).
+    V roce 1717 vyslala vláda odborníka, aby zinventarizoval potenciál území Nochčiů: autor zaznamenává „průzkum minerálních pramenů a dalšího přírodního bohatství řeky Těrek (včetně Bragunských teplých vod) doktorem Gottliebem Schoberem z pověření Petra I.“(Citation: 94).
   en: |-
     The metropole temporarily reduced the intensity of direct military strikes, shifting to infrastructural fortification and the study of the region.
     Historian Ya.
@@ -22,6 +26,13 @@ description:
     In 1711–1712, the government consolidated the military lines on the border with the lands of the Nokhchi: the researcher points out that “the small Greben Cossack towns along the Terek were consolidated, by order of Tsar Peter I, into 5 stanitsas — from Chervlyonnaya to Kurdyukovskaya”(Citation: 94).
     In parallel, conceptual and economic reconnaissance was under way: in 1714, the tsar’s adviser A. Bekovich-Cherkassky submitted a report in which he considered “drawing the Highlanders over to Russia’s side” to be “in keeping with the vital interests of the Russian state”(Citation: 94).
     In 1717, to inventory the potential of the Nokhchi lands, the government dispatched a specialist: the author records “the survey of mineral springs and other natural riches of the Terek River (including the Bragun warm springs) by Doctor Gottlieb Schober on the assignment of Peter I”(Citation: 94).
+  pl: |-
+    Metropolia czasowo zmniejszyła intensywność bezpośrednich uderzeń wojskowych i przeszła do umacniania infrastruktury oraz badania regionu.
+    Historyk J. Z. Achmadow stwierdza, że w związku z sytuacją w polityce zagranicznej „sprawy związane z narodami górskimi przestały być dla nich pierwszoplanowe”(Citation: 94).
+    Mimo to aparat okupacyjny nadal przygotowywał dalszą ekspansję.
+    W latach 1711–1712 rząd scalił rubieże wojskowe na granicy z ziemiami Nochczi: badacz wskazuje, że „małe kozackie gródki grebieńskie nad Terekiem zostają na polecenie cara Piotra I połączone w 5 stanic - od Czerwlonnej do Kurdiukowskiej”(Citation: 94).
+    Równolegle prowadzono rozpoznanie koncepcyjne i gospodarcze: w 1714 roku doradca cara A. Bekowicz-Czerkasski przedstawił raport, w którym uznawał za „odpowiadające żywotnym interesom państwa rosyjskiego” „przeciągnięcie górali na stronę Rosji”(Citation: 94).
+    W 1717 roku, by zinwentaryzować potencjał ziem Nochczi, rząd wysłał specjalistę: autor odnotowuje „zbadanie źródeł mineralnych i innych bogactw naturalnych rzeki Terek (w tym braguńskich ciepłych wód) przez doktora Gottlieba Schobera na zlecenie Piotra I”(Citation: 94).
   uk: |-
     Метрополія тимчасово знизила інтенсивність прямих військових ударів, перейшовши до інфраструктурного зміцнення та вивчення регіону.
     Історик Я. З. Ахмадов констатує, що у зв’язку із зовнішньополітичною ситуацією «питання, пов’язані з гірськими народами, перестали бути для них першочерговими»(Citation: 94).

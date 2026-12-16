@@ -1,34 +1,28 @@
 type: procedure
 id: C0030.T0008
 campaign:
-  C0030:
-    en: Liquidation of the Institution of the Hetmancy and the Second Little Russian Collegium (1764)
-    uk: Ліквідація інституту гетьманства та Друга Малоросійська колегія (1764)
-    ru: Ликвидация института гетманства и Вторая Малороссийская коллегия (1764)
+  C0030: Liquidation of the Institution of the Hetmancy and the Second Little Russian Collegium (1764)
 created: 2026-04-24
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0008:
-    en: Deprivation of Agency
-    uk: Позбавлення суб'єктності
-    ru: Лишение субъектности
-people: ukrainians
+  T0008: Deprivation of Agency
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Konečné zničení úřadu vůdce autonomie: po vynucené abdikaci Rozumovského ukaz Kateřiny II. z 10. listopadu 1764 předal moc Maloruskému kolegiu a jeho prezidentovi bylo nařízeno jednat „s gubernátorskou mocí, tedy jako náš zvláštní zmocněnec“(Citation: 145).
+    Instrukce Kateřiny II. generálnímu prokurátorovi Vjazemskému (1764) formulovala cíl otevřeně: „až pak v Malorusku hetman nebude, je třeba usilovat, aby věk i jméno hetmanů zmizely“(Citation: 144).
   en: |-
     The final elimination of the office of the autonomy's leader: after Rozumovsky's forced abdication, Catherine II's decree of November 10, 1764 handed power to the Little Russian Collegium, whose president was instructed to act "with a governor's authority, that is, as our special plenipotentiary"(Citation: 145).
     Catherine II's instruction to procurator-general Vyazemsky (1764) stated the goal openly: "and when there is no hetman in Little Russia, one must strive that the very age and name of hetmans vanish"(Citation: 144).
+  pl: |-
+    Ostateczne zniszczenie urzędu przywódcy autonomii: po wymuszonej rezygnacji Razumowskiego ukaz Katarzyny II z 10 listopada 1764 roku przekazał władzę Kolegium Małorosyjskiemu, a jego prezydentowi nakazano działać „z władzą gubernatorską, to znaczy jako nasz szczególny pełnomocnik”(Citation: 145).
+    Pouczenie Katarzyny II dla prokuratora generalnego Wiaziemskiego (1764) formułowało cel otwarcie: „kiedy zaś w Małorosji hetmana nie będzie, trzeba się starać, żeby czasy i imię hetmanów zniknęły”(Citation: 144).
   uk: |-
     Остаточне знищення посади лідера автономії: після вимушеного зречення Розумовського указ Катерини II від 10 листопада 1764 року передав владу Малоросійській колегії, а її президентові приписувалося діяти «з владою губернаторською, себто як особливий повірений наш»(Citation: 145).
     Настановлення Катерини II генерал-прокуророві Вяземському (1764) формулювало мету відкрито: «коли ж у Малоросії гетьмана не буде, то належить старатися, щоб вік та ім'я гетьманів зникло»(Citation: 144).

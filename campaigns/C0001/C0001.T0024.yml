@@ -1,34 +1,28 @@
 type: procedure
 id: C0001.T0024
 campaign:
-  C0001:
-    en: Pereiaslav Council (1654)
-    uk: Переяславська рада (1654)
-    ru: Переяславская рада (1654)
+  C0001: Pereiaslav Council (1654)
 created: 2026-04-24
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0024:
-    en: Justification Through Religion
-    uk: Виправдання через релігію
-    ru: Оправдание через религию
-people: ukrainians
+  T0024: Justification Through Religion
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0011:
-    en: Moscow Patriarchate
-    uk: Московський патріархат
-    ru: Московский патриархат
+  S0011: Moscow Patriarchate
 contributors: []
 description:
+  cs: |-
+    Zabrání území sousedního státu se obyvatelům Moskevského carství nepředkládalo jako akt politické nebo vojenské expanze, ale jako posvátná mise na ochranu bratrů ve víře.
+    Tento mýtus přežil staletí: ještě v roce 1990 ho Solženicyn opakoval doslova – „Návrat těchto zemí do Ruska tehdy všichni chápali jako OPĚTOVNÉ SJEDNOCENÍ“(Citation: 173).
   en: |-
     The seizure of a neighboring state's territories was presented to the population of the Tsardom of Muscovy not as an act of political or military expansion, but as a sacred mission of protecting brothers in faith.
     This myth outlived the centuries: as late as 1990 Solzhenitsyn reproduced it verbatim – "The return of these lands to Russia was then perceived by everyone as REUNIFICATION"(Citation: 173).
+  pl: |-
+    Zagarnięcie terytoriów sąsiedniego państwa przedstawiano ludności Carstwa Moskiewskiego nie jako akt ekspansji politycznej czy wojskowej, lecz jako świętą misję obrony braci w wierze.
+    Ten mit przetrwał wieki: jeszcze w 1990 roku Sołżenicyn powtarzał go dosłownie – „Powrót tych ziem do Rosji wszyscy wtedy pojmowali jako PONOWNE ZJEDNOCZENIE”(Citation: 173).
   uk: |-
     Захоплення територій сусідньої держави подавалося населенню Московського царства не як акт політичної чи воєнної експансії, а як священна місія захисту братів по вірі.
     Цей міф пережив століття: ще 1990 року Солженіцин відтворював його дослівно – «Повернення цих земель у Росію було всіма тоді усвідомлюване як ВОЗЗ'ЄДНАННЯ»(Citation: 173).

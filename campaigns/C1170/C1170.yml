@@ -3,17 +3,20 @@ id: C1170
 created: 2026-08-03
 modified: 2026-09-18
 version: '1.3'
-people: nokhchi
+people: Nokhchi
 first_seen: 1858-04-01
 first_seen_citation:
 - '252'
 last_seen: 1917-03-01
 contributors: []
-name:
-  en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-  uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-  ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+name: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 description:
+  cs: |-
+    V letech 1858-1917 žilo dobyté Čečensko pod režimem, který impérium samo nazvalo „vojensko-lidovou správou“: správní moc nad národem - v rukou důstojníků činné armády.
+    Jméno dal systému Barjatinskij, místodržící na Kavkaze, - historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou: „Systém správy horalů, který vytvářel, nazval A. I. Barjatinskij ‚vojensko-lidovým‘ a považoval ho za dočasný“, a o obsahu tohoto jména dodávají: „Současníci bez ostychu nazývali tento systém správy ‚vojenským‘“(Citation: 125).
+    Definici systému podal pozdější místodržící Voroncov-Daškov: je „založen na soustředění správní moci v rukou jednotlivých důstojníků pod nejvyšším vedením vrchního velitele Kavkazské armády a na tom, že se obyvatelstvu ponechává, aby se ve vnitřních záležitostech řídilo svými adaty“ (adaty - zvykové právo horalů)(Citation: 252).
+    Nutnost režimu vysvětloval imperiální generál Černjavskij takto: „pro tyto divoké národy jsou podobné úlevy ještě předčasné... Zde je zapotřebí síla, která poroučí, krotí a řídí“(Citation: 252).
+    Historik D. A. Chožajev o zavedeném pořádku píše: „V neklidné Těrské oblasti byl nastolen ‚vojensko-lidový‘ režim, který byl v podstatě režimem výjimečného stavu“; výsledek války formuluje zvlášť: „V kraji byl nastolen koloniální ‚vojensko-lidový‘ režim“(Citation: 95).
   en: |-
     In 1858-1917 conquered Chechnya lived under a regime the empire itself named "military-popular administration": administrative power over the people lay in the hands of officers of the active army.
     The system was named by Baryatinsky, viceroy in the Caucasus - historians Ya.
@@ -22,6 +25,12 @@ description:
     The system was defined by a later viceroy, Vorontsov-Dashkov: it was "based on the concentration of administrative power in the hands of individual officers, under the supreme direction of the commander-in-chief of the Caucasus Army, and on allowing the population to manage its internal affairs according to its own adats" (adats - the customary law of the highlanders)(Citation: 252).
     The imperial general Chernyavsky explained why the regime was needed: "for these savage peoples such privileges are still premature... What is needed here is a power that commands, bridles and governs"(Citation: 252).
     Historian D. A. Khozhaev writes of the order thus imposed: "In the restless Terek oblast a 'military-popular' regime was established, which was in essence a state-of-emergency regime"; the outcome of the war he states separately: "A colonial 'military-popular' regime was established in the land"(Citation: 95).
+  pl: |-
+    W latach 1858-1917 podbita Czeczenia żyła pod reżimem, który imperium samo nazwało „zarządem wojskowo-ludowym”: władza administracyjna nad narodem - w rękach oficerów armii czynnej.
+    Nazwę systemowi nadał Bariatinski, namiestnik na Kaukazie, - historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Tworzony przez siebie system rządów nad góralami A. I. Bariatinski nazwał «wojskowo-ludowym» i uważał go za tymczasowy”, i dodają o treści tej nazwy: „Współcześni bez skrępowania nazywali ten system rządów «wojskowym»”(Citation: 125).
+    Definicję systemu podał późniejszy namiestnik Woroncow-Daszkow: jest on „oparty na skupieniu władzy administracyjnej w rękach poszczególnych oficerów, pod najwyższym kierownictwem głównodowodzącego Armii Kaukaskiej, i na pozostawieniu ludności prawa do kierowania się w sprawach wewnętrznych własnymi adatami” (adaty - prawo zwyczajowe górali)(Citation: 252).
+    Konieczność reżimu imperialny generał Czerniawski tłumaczył tak: „dla tych dzikich ludów takie przywileje są jeszcze przedwczesne... Tu potrzebna jest siła, która rozkazuje, poskramia i rządzi”(Citation: 252).
+    Historyk D. A. Chożajew pisze o wprowadzonym porządku: „W niespokojnym obwodzie terskim ustanowiono reżim «wojskowo-ludowy», który w istocie był reżimem stanu wyjątkowego”; wynik wojny ujmuje osobno: „W regionie ustanowiono kolonialny reżim «wojskowo-ludowy»”(Citation: 95).
   uk: |-
     У 1858-1917 роках завойована Чечня жила під режимом, який імперія сама назвала «військово-народним управлінням»: адміністративна влада над народом - у руках офіцерів діючої армії.
     Ім'я системі дав Барятинський, намісник на Кавказі, - історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «Створювану ним систему управління горцями А. І. Барятинський назвав «військово-народною» і вважав її тимчасовою», і додають про зміст імені: «Сучасники, не соромлячись, називали цю систему управління «військовою»»(Citation: 125).

@@ -1,37 +1,33 @@
 type: procedure
 id: C1174.T0037
 campaign:
-  C1174:
-    en: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
-    uk: 'Денікінський терор у Чечні: зруйновані аули і 15 тисяч загиблих (1919)'
-    ru: 'Деникинский террор в Чечне: разрушенные аулы и 15 тысяч погибших (1919)'
+  C1174: 'Denikin''s terror in Chechnya: destroyed auls and 15 thousand dead (1919)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0037:
-    en: Puppet Government
-    uk: Маріонетковий уряд
-    ru: Марионеточное правительство
-people: nokhchi
+  T0037: Puppet Government
+people: Nokhchi
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V roce 1919 generál Děnikin neuznal a rozpustil Horskou vládu(Citation: 256); generál Ljachov, jmenovaný vládcem Těrské oblasti, souhlasil, že bude parlament republiky považovat jen za „poradní orgán při své osobě“(Citation: 125).
+    Vládcem Čečenska jmenovala Dobrovolnická armáda generála z řad Čečenců - historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Vládcem Čečenska byl pak za Dobrovolnickou armádu jmenován známý voják - generál Erischan (Irischan) Alijev, původem Čečenec“(Citation: 125).
+    29. března 1919 Děnikin svolal do Grozného poradu - jak píší titíž historici, „která měla ukončit krveprolití a potvrdit E. Alijeva jako vládce Čečenska“, - přítomni byli zástupci 42 vesnic, hlavně stoupenci Atagské rady (Čečenské národní rady, která zasedala ve vsi Staryje Atagi), podnikatelé a část duchovenstva(Citation: 125).
   en: |-
     In 1919 General Denikin refused to recognize the Mountain government and dissolved it(Citation: 256); General Lyakhov, appointed ruler of the Terek oblast, agreed to regard the republic's parliament as no more than "a consultative organ attached to his person"(Citation: 125).
     As ruler of Chechnya the Volunteer Army appointed a general from among the Chechens - historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "As Ruler of Chechnya on behalf of the Volunteer Army was appointed a well-known military man - General Eriskhan (Iriskhan) Aliev, a Chechen by origin"(Citation: 125).
     On 29 March 1919 Denikin convened a conference in Grozny - as the same historians write, one "called upon to put an end to the bloodshed and to confirm E. Aliev as ruler of Chechnya" - attended by representatives of 42 villages, mostly supporters of the Atagi Soviet (the Chechen National Council, which sat in Starye Atagi), entrepreneurs and part of the clergy(Citation: 125).
+  pl: |-
+    W 1919 roku generał Denikin nie uznał Rządu Górskiego i rozwiązał go(Citation: 256); mianowany rządcą obwodu terskiego generał Lachow zgodził się uważać parlament republiki jedynie za „organ doradczy przy swojej osobie”(Citation: 125).
+    Rządcą Czeczenii Armia Ochotnicza mianowała generała spośród Czeczenów - historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Rządcą zaś Czeczenii z ramienia Armii Ochotniczej mianowano znanego wojskowego - generała Erischana (Irischana) Alijewa, Czeczena z pochodzenia”(Citation: 125).
+    29 marca 1919 roku Denikin zwołał w Groznym naradę - jak piszą ci sami historycy, „która miała położyć kres rozlewowi krwi i zatwierdzić E. Alijewa jako rządcę Czeczenii” - obecni byli przedstawiciele 42 wsi, głównie zwolennicy Rady Atagińskiej (Czeczeńskiej Rady Narodowej, która obradowała w Starych Atagach), przedsiębiorcy i część duchowieństwa(Citation: 125).
   uk: |-
     У 1919 році генерал Денікін не визнав і розпустив Гірський уряд(Citation: 256); призначений правителем Терської області генерал Ляхов погодився вважати парламент республіки лише «дорадчим органом при своїй особі»(Citation: 125).
     Правителем Чечні Добровольча армія призначила генерала з чеченців - історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «Правителем же Чечні від Добровольчої армії було призначено відомого військового - генерала Ерісхана (Ірісхана) Алієва, чеченця за походженням»(Citation: 125).

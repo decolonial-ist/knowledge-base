@@ -3,19 +3,24 @@ id: C0016
 created: 2026-04-24
 modified: 2026-09-05
 version: '1.3'
-people: ukrainians
+people: Ukrainians
 first_seen: 1709-07-01
 last_seen: 1709-12-31
 contributors: []
-name:
-  en: The Reshetylivka Articles (1709)
-  uk: Решетилівські статті (1709)
-  ru: Решетиловские статьи (1709)
+name: The Reshetylivka Articles (1709)
 description:
+  cs: |-
+    První soustavná kampaň za demontáž smluvní subjektivity: místo rovnoprávné mezistátní smlouvy – carské „rozhodné“ rezoluce k hetmanovým prosebným článkům.
+    „Společný dokument, vyhotovený jako ukaz, podepsal státní kancléř hrabě G. Golovkin“(Citation: 196) - podpis „Státní kancléř, hrabě Golovkin. Dáno v Kyjevě 31. července roku 1709“ stojí pod zveřejněným textem samotného aktu(Citation: 393).
+    Články „plně zachovávaly dříve zavedenou kontrolu carského režimu nad místními financemi, fungováním správního aparátu, kozáckým vojskem a zahraniční politikou“(Citation: 196).
   en: |-
     The first systematic campaign to dismantle treaty-based agency: instead of an equal interstate treaty – the tsar's "decisive" resolutions upon the hetman's petitionary articles.
     "The joint document, drawn up as a decree, was signed by state chancellor Count G. Golovkin"(Citation: 196) - the signature "State Chancellor, Count Golovkin. Given at Kyiv, 31 July 1709" stands under the published act itself(Citation: 393).
     The articles "fully preserved the previously established control of the tsarist regime over local financing, the functioning of the administrative apparatus, the Cossack army, and foreign policy"(Citation: 196).
+  pl: |-
+    Pierwsza systemowa kampania demontażu podmiotowości opartej na układach: zamiast równoprawnego układu między państwami - carskie „decydujące” rezolucje na artykuły z prośbami hetmana.
+    „Wspólny dokument, sporządzony jako ukaz, podpisał kanclerz państwa hrabia G.Gołowkin”(Citation: 196) - podpis „Kanclerz Państwa, Hrabia Gołowkin. Dano w Kijowie, 31 lipca 1709 roku” stoi pod publikacją samego aktu(Citation: 393).
+    Artykuły „w pełni zachowywały ustanowioną wcześniej kontrolę caratu nad miejscowymi finansami, działaniem aparatu administracyjnego, wojskiem kozackim, polityką zagraniczną”(Citation: 196).
   uk: |-
     Перша системна кампанія з демонтажу договірної суб'єктності: замість рівноправного міждержавного договору – царські «рішительні» резолюції на просительні статті гетьмана.
     «Спільний документ, оформлений як указ, підписав держ. канцлер граф Г.Головкін»(Citation: 196) - підпис «Державний Канцлер, Граф Головкін. Дано в Києві, 31 липня 1709 року» стоїть під публікацією самого акта(Citation: 393).

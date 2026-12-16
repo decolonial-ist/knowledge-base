@@ -3,20 +3,27 @@ id: C1148
 created: 2026-06-27
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1826-01-26
 last_seen: 1826-05-18
 contributors: []
-name:
-  en: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
-  uk: Розорення рівнинних сіл Нохчі в каральному поході Єрмолова (1826)
-  ru: Разорение равнинных сёл нохчи в карательном походе Ермолова (1826)
+name: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
 description:
+  cs: |-
+    V lednu-květnu 1826 podniklo Ruské impérium velkou trestnou výpravu proti Nochčiům, při níž pustošilo vesnice na rovině za účast na povstání Bejbulata Tajmijeva a nutilo obyvatele, aby se podřídili.
+    Historik D. A. Chožajev píše, že „v lednu 1826, když se dočkal období nevýhodného pro obyvatele Čečenska, kdy bylo kvůli mrazům těžké ukrýt rodiny, zahajuje Jermolov velkou trestnou výpravu do Čečenska“, 26. ledna obsadil aul Bolšaja Ataga a pálil vesnice jednu za druhou(Citation: 95).
+    Sám generál Jermolov v hlášení císaři Mikuláši I. z 28. května 1826 průběh pustošení přiznává: při útoku na Urus-Martan „byla vesnice spálena a její překrásné sady vykáceny“, u Stavna-Kulu „bylo zajato 16 duší obojího pohlaví, několik lidí bylo zabito“ a vesnici Šali „nařídil vyhladit… a vykácet sady“(Citation: 103).
+    Historik D. A. Chožajev shrnuje: do 18. května 1826 „byly zničeny kvetoucí vesnice, vykáceny překrásné ovocné sady, spálena pole, odehnán dobytek. Byli zabiti lidé, zajaty ženy a děti… Lidé umírali hladem, zimou a na nemoci“(Citation: 95).
   en: |-
     In January-May 1826 the Russian Empire conducted a large punitive campaign against the Nokhchi, devastating lowland villages for participation in Beibulat Taimiev’s uprising and forcing the inhabitants into submission.
     The historian D. A. Khozhaev writes that “in January 1826, having waited for a period inconvenient for the inhabitants of Chechnya, when the frosts made it difficult to shelter families, Yermolov begins a large punitive campaign into Chechnya,” occupying the aul of Bolshaya Ataga on January 26 and burning settlements one after another(Citation: 95).
     General Yermolov himself, in a report to Emperor Nicholas I of May 28, 1826, admits the course of the devastation: during the storming of Urus-Martan “the village was burned and its splendid orchards cut down,” at Stavna-Kul “16 souls of both sexes were taken prisoner, several people killed,” and the village of Shali he “ordered to be exterminated… and its orchards cut down”(Citation: 103).
     The historian D. A. Khozhaev sums up: by May 18, 1826, “flourishing settlements had been destroyed, splendid fruit orchards cut down, fields burned, livestock driven off. People were killed, women and children taken prisoner… People were dying of hunger, cold, and disease”(Citation: 95).
+  pl: |-
+    Od stycznia do maja 1826 roku Imperium Rosyjskie prowadziło wielką wyprawę karną przeciwko Nochczi: pustoszyło równinne wsie za udział w powstaniu Bejbułata Tajmijewa i zmuszało mieszkańców do podporządkowania się.
+    Historyk D. A. Chożajew pisze, że „w styczniu 1826 roku, doczekawszy się niedogodnego dla mieszkańców Czeczenii okresu, gdy przez mrozy ciężko było ukrywać rodziny, Jermołow rozpoczyna wielką wyprawę karną na Czeczenię”, 26 stycznia zajmuje auł Bolszaja Ataga i pali wsie jedną po drugiej(Citation: 95).
+    Sam generał Jermołow w raporcie dla cesarza Mikołaja I z 28 maja 1826 roku przyznaje, jak przebiegało pustoszenie: przy szturmie Urus-Martanu „wieś spalono, a jej piękne sady wycięto”, pod Stawna-kulem „do niewoli wzięto 16 dusz obojga płci, zabito kilka osób”, a wieś Szali „kazał unicestwić… i wyciąć sady”(Citation: 103).
+    Historyk D. A. Chożajew podsumowuje: do 18 maja 1826 roku „zniszczono kwitnące wsie, wycięto piękne sady owocowe, spalono pola, uprowadzono bydło. Zabito ludzi, wzięto do niewoli kobiety i dzieci… Ludzie umierali z głodu, zimna i chorób”(Citation: 95).
   uk: |-
     У січні-травні 1826 року Російська імперія провела великий каральний похід проти Нохчі, розоряючи рівнинні села за участь у повстанні Бейбулата Таймієва та примушуючи мешканців до покірності.
     Історик Д. А. Хожаєв пише, що «в січні 1826 року, дочекавшись незручного для мешканців Чечні періоду, коли через морози стало важко переховувати сім’ї, Єрмолов починає великий каральний похід у Чечню», зайнявши 26 січня аул Велика Атага та спалюючи селища одне за одним(Citation: 95).

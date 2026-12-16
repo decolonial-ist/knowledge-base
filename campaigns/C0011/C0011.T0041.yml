@@ -1,31 +1,21 @@
 type: procedure
 id: C0011.T0041
 campaign:
-  C0011:
-    en: Integration Reforms of Peter I and the Great Northern War (1700–1708)
-    uk: Інтеграційні реформи Петра I та Північна війна (1700–1708)
-    ru: Интеграционные реформы Петра I и Северная война (1700–1708)
+  C0011: Integration Reforms of Peter I and the Great Northern War (1700–1708)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0041:
-    en: Implantation of Officials and Military Personnel
-    uk: Підселення чиновників і військових
-    ru: Подселение чиновников и военных
-people: ukrainians
+  T0041: Implantation of Officials and Military Personnel
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Dušení hospodářství autonomie systémem ubytovávání pravidelné armády u obyvatel: „A když kompanijci a serďuci stojí na zimních kvartýrech... 24 prostých lidí živí jednoho kompanijce bez jakýchkoli výmluv“(Citation: 4)(Citation: 3).'
   en: 'The strangulation of the autonomy''s economy through the system of billeting the regular army: "And when the kompaniytsi and serdiuks stand in winter quarters... 24 commoners feed a single kompaniyets without any excuses"(Citation: 4)(Citation: 3).'
+  pl: 'Duszenie gospodarki autonomii przez system kwaterunku wojskowego armii regularnej: „A kiedy na kwaterach zimowych stoją kompanijcy i serdiucy... 24 ludzi pospolitych karmi jednego kompanijca bez żadnych wymysłów”(Citation: 4)(Citation: 3).'
   uk: 'Удушення економіки автономії через систему військового постою регулярної армії: «А коли на зимових квартирах компанія і сердюки стоять... 24 особи посполитих одного компанійця без жодних вимислів годують»(Citation: 4)(Citation: 3).'
   ru: 'Удушение экономики автономии через систему военного постоя регулярной армии: «А когда на квартерах зимовых компанія и сердюки стоят... 24 человека людей посполитых едного компанійца без всяих вымыслов кормят»(Citation: 4)(Citation: 3).'

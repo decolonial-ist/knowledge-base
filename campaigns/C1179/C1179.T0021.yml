@@ -1,31 +1,29 @@
 type: procedure
 id: C1179.T0021
 campaign:
-  C1179:
-    en: The Great Terror in Chechen-Ingushetia (1937-1940)
-    uk: Великий терор у Чечено-Інгушетії (1937-1940)
-    ru: Большой террор в Чечено-Ингушетии (1937-1940)
+  C1179: The Great Terror in Chechen-Ingushetia (1937-1940)
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Čečenský historik A. G. Avtorchanov, který v těch letech pracoval v Čečensku a psal o tom v emigraci, píše: „Začátkem října 1937 přijel do Čečensko-Ingušska v doprovodu velkého čekistického štábu kandidát politbyra, předseda stranického kolegia při Komisi stranické kontroly při ústředním výboru a Ježovův zástupce – Škirjatov“(Citation: 369).
+    Škirjatov svolal do Leninova domu kultury v Grozném rozšířené plénum oblastního výboru strany - podle archivních protokolů plénum zasedalo 8.-10. října 1937 a účastníků bylo 194(Citation: 544) - a pozval tam i vedoucí pracovníky města a okresů.
+    Avtorchanov pokračuje: „Škirjatov vydal rozkaz zatknout všechny Čečence a Inguše, kteří jsou členy Čečensko-ingušského oblastního výboru“(Citation: 369).
+    Čekisté je zatkli hned na místě, v sále pléna.
+    Avtorchanov píše o tom, co následovalo: „Potom byl Škirjatovův rozkaz rozšířen i na všechny čečensko-ingušské pracovníky, od předsedy republikové vlády až po předsedu vesnického sovětu“(Citation: 369).
+    V říjnu a listopadu 1937 NKVD (předchůdce dnešní FSB) zatkl předsedu vlády republiky Aliho Gorčchanova, jeho zástupce Abdul-Chalima Salamova, druhého tajemníka oblastního výboru Chasiho Vachajeva, vedoucího oddělení kultury a propagandy oblastního výboru Magomeda Mamakajeva, lidového komisaře (ministra) školství Chamida Okujeva, předsedu Nejvyššího soudu Musu Chanijeva, prokurátora republiky Chasana Mechtijeva a předsedu Svazu sovětských spisovatelů Saida Badujeva.
+    Avtorchanov píše i o nižších patrech: „Zatčeni byli také předsedové okresních výkonných výborů (v Čečensko-ingušské republice bylo až 28 okresů), téměř všichni předsedové vesnických sovětů a kolchozů i jejich straničtí organizátoři“(Citation: 369).
+    Z 23 náčelníků okresních oddělení NKVD byl Čečencem jen Gojtijev a NKVD zatkl i jeho.
+    NKVD zatýkal a stranické orgány odvolávaly z funkcí - historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Celkem bylo v říjnu 1937 postiženo represemi 30 ze 76 členů a kandidátů Čečensko-ingušského oblastního výboru, včetně všech Čečenců a Ingušů; 20 z 28 tajemníků okresních stranických výborů; 77 členů okresních výborů a 192 vedoucích pracovníků venkovských okresů republiky“(Citation: 125); v roce 1938 kolonizátor odvolal téměř všechny vedoucí okresních pozemkových oddělení, 19 předsedů okresních výkonných výborů a 22 tajemníků okresních výborů(Citation: 125).
   en: |-
     The Chechen historian A. G. Avtorkhanov, who worked in Chechnya in those years and later wrote about it in emigration, writes: "At the beginning of October 1937, accompanied by a large Chekist staff, there arrived in Chechen-Ingushetia a candidate member of the Politburo, chairman of the Party Collegium of the KPK under the TsK and Yezhov's deputy – Shkiryatov"(Citation: 369).
     Shkiryatov convened an enlarged plenum of the oblast committee of the party in the Lenin House of Culture in Grozny - by the archival protocols the plenum ran on 8-10 October 1937, with 194 participants(Citation: 544) - and summoned there also the senior officials of the city and the districts.
@@ -38,6 +36,16 @@ description:
     The NKVD arrested, and the party organs removed from office - historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "In all, in October 1937, 30 of the 76 members and candidate members of the Chechen-Ingush obkom were repressed, including all the Chechens and Ingush; 20 of the 28 secretaries of district party committees; 77 members of district committees and 192 senior officials of the rural districts of the republic"(Citation: 125); in 1938 the colonizer removed almost all heads of the district land departments, 19 chairmen of district executive committees and 22 secretaries of district committees(Citation: 125).
+  pl: |-
+    Czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii i pisał o tym na emigracji, pisze: „Na początku października 1937 roku w towarzystwie dużego sztabu czekistów do Czeczeno-Inguszetii przybył kandydat na członka Politbiura, przewodniczący kolegium partyjnego przy KPK przy KC i zastępca Jeżowa – Szkiriatow”(Citation: 369).
+    Szkiriatow zebrał w groznieńskim Domu Kultury imienia Lenina rozszerzone plenum komitetu obwodowego partii - według protokołów z archiwum plenum trwało 8-10 października 1937 roku, uczestników było 194(Citation: 544) - i wezwał tam również pracowników na kierowniczych stanowiskach z miasta i rejonów.
+    Awtorchanow pisze dalej: „Szkiriatow wydał rozkaz aresztowania wszystkich Czeczenów i Inguszów, którzy byli członkami Czeczeno-Inguskiego Komitetu Obwodowego”(Citation: 369).
+    Czekiści aresztowali ich od razu, na sali plenum.
+    Awtorchanow pisze o tym, co było dalej: „Potem rozkaz Szkiriatowa rozciągnięto także na wszystkich czeczeno-inguskich pracowników, od przewodniczącego rządu republiki do przewodniczącego rady wiejskiej”(Citation: 369).
+    W październiku i listopadzie 1937 roku NKWD (poprzednik dzisiejszej FSB) aresztowało przewodniczącego rządu republiki Alego Gorczchanowa, jego zastępcę Abduł-Chalima Sałamowa, drugiego sekretarza komitetu obwodowego Chasiego Wachajewa, kierownika wydziału kultury i propagandy komitetu obwodowego Magomeda Mamakajewa, ludowego komisarza (ministra) oświaty Chamida Okujewa, przewodniczącego Sądu Najwyższego Musę Chanijewa, prokuratora republiki Chasana Mechtijewa i przewodniczącego Związku Pisarzy Sowieckich Saida Badujewa.
+    Awtorchanow pisze też o niższych szczeblach: „Aresztowano także przewodniczących rejonowych komitetów wykonawczych (w republice czeczeno-inguskiej było do 28 rejonów), prawie wszystkich przewodniczących rad wiejskich, kołchozów i ich organizatorów partyjnych”(Citation: 369).
+    Spośród 23 naczelników rejonowych wydziałów NKWD Czeczenem był tylko Gojtijew i NKWD aresztowało także jego.
+    NKWD aresztowało, a organy partyjne zdejmowały ze stanowisk - historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Łącznie w październiku 1937 r. represjonowano 30 z 76 członków i kandydatów na członków czeczeno-inguskiego obkomu, w tym wszystkich Czeczenów i Inguszów; 20 z 28 sekretarzy rejonowych komitetów partyjnych; 77 członków rajkomów i 192 pracowników kierowniczych rejonów wiejskich republiki”(Citation: 125); w 1938 roku kolonizator zdjął prawie wszystkich kierowników rejonowych wydziałów rolnych, 19 przewodniczących rejonowych komitetów wykonawczych i 22 sekretarzy komitetów rejonowych partii(Citation: 125).
   uk: |-
     Чеченський історик А. Г. Авторханов, який працював у ті роки в Чечні й писав про це в еміграції, пише: «На початку жовтня 1937 року в супроводі великого чекістського штабу в Чечено-Інгушетію прибув кандидат у члени Політбюро, голова партколегії при КПК при ЦК і заступник Єжова – Шкірятов»(Citation: 369).
     Шкірятов зібрав у грозненському Домі культури імені Леніна розширений пленум обласного комітету партії - за архівними протоколами пленум ішов 8-10 жовтня 1937 року, учасників було 194(Citation: 544) - і покликав туди ж відповідальних працівників міста й районів.

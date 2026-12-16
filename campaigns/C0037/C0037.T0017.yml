@@ -1,31 +1,21 @@
 type: procedure
 id: C0037.T0017
 campaign:
-  C0037:
-    en: Second and Third Partitions of the Polish-Lithuanian Commonwealth (1793–1795)
-    uk: Другий і третій поділи Речі Посполитої (1793–1795)
-    ru: Второй и третий разделы Речи Посполитой (1793–1795)
+  C0037: Second and Third Partitions of the Polish-Lithuanian Commonwealth (1793–1795)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0017:
-    en: Annexation of Territories
-    uk: Анексія територій
-    ru: Аннексия территорий
-people: ukrainians
+  T0017: Annexation of Territories
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Zabrání Pravobřežní Ukrajiny, Volyně a Podolí a jejich začlenění do impéria: Rusko získalo „Kyjevské, Braclavské a Podolské vojvodství a východní polovinu Volyňského vojvodství“ a při třetím dělení – „západní část Volyňského vojvodství, západní části Cholmské země a Belzského vojvodství“(Citation: 195).'
   en: 'The seizure and incorporation into the empire of Right-Bank Ukraine, Volhynia, and Podillia: Russia received "the Kyiv, Bratslav, and Podillia voivodeships and the eastern half of the Volhynian voivodeship," and under the third partition – "the western part of the Volhynian voivodeship, the western parts of the Kholm land and the Belz voivodeship"(Citation: 195).'
+  pl: 'Zagarnięcie i włączenie do imperium Ukrainy Prawobrzeżnej, Wołynia i Podola: Rosja otrzymała „województwa kijowskie, bracławskie i podolskie oraz wschodnią połowę województwa wołyńskiego”, a w trzecim rozbiorze - „zachodnią część województwa wołyńskiego, zachodnie części ziemi chełmskiej i województwa bełskiego”(Citation: 195).'
   uk: 'Захоплення та включення до складу імперії Правобережної України, Волині й Поділля: Росія отримала «Київське, Брацлавське і Подільське воєводства та сх. половину Волин. воєводства», а за третім поділом до Росії відійшли «зх. частина Волин. воєводства, зх. частини Холмської землі й Белзького воєводства»(Citation: 195).'
   ru: 'Захват и включение в состав империи Правобережной Украины, Волыни и Подолья: Россия получила «Киевское, Брацлавское и Подольское воеводства и восточную половину Волынского воеводства», а по третьему разделу – «западную часть Волынского воеводства, западные части Холмской земли и Белзского воеводства»(Citation: 195).'

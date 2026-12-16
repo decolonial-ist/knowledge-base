@@ -1,37 +1,37 @@
 type: procedure
 id: C1022.T0142
 campaign:
-  C1022:
-    en: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
-    uk: 'Мухаджирство: виселення чеченців до Османської імперії, заборона повернення та заміщення населення (1858-1872)'
-    ru: 'Мухаджирство: выселение чеченцев в Османскую империю, запрет возвращения и замещение населения (1858-1872)'
+  C1022: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0142:
-    en: Restriction of Settlement Geography
-    uk: Обмеження географії розселення
-    ru: Ограничение географии расселения
-people: nokhchi
+  T0142: Restriction of Settlement Geography
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Odpověď impéria na prosby navrátilců je zaznamenána formulí „na nejvyšší úrovni“: „O zpětném přesídlení horalů nemůže být ani řeči“(Citation: 125).
+    Podle pravidel, která v červnu 1861 schválil náčelník Hlavního štábu Kavkazské armády generál Karcov, se horalům, kteří přijali turecké poddanství nebo jimž propadly pasy, návrat „rozhodně zakazoval“(Citation: 251).
+    Do listopadu 1865 se na hranici nahromadilo 2600 lidí, kteří byli ochotni kvůli návratu přijmout pravoslaví, - „Ruské vedení však ani za takových podmínek nespěchalo pustit je přes hranici... neměli se už kam vrátit, rodová půda byla buď zkonfiskována, nebo prodána“(Citation: 251).
+    Ty, kdo se pokoušeli vrátit tajně, chytali celé roky: v roce 1867 bylo zadrženo 162 lidí, v roce 1868 - 663, v roce 1869 - 369, v roce 1870 - 1263; „Za deset let, od roku 1862 do roku 1872, se do Těrské oblasti dokázalo vrátit 5964 horalů (většinou Čečenci), z nichž 2315 lidí úřady nuceně znovu vyhostily do Turecka“(Citation: 125).
+    Ani ty, kterým návrat povolili, nepouštěli domů: Karabulaci, kteří se vrátili (vajnašské společenství příbuzné Čečencům), „nebyli vpuštěni do rodné země, ale byli usazeni jako jeden aul Sagopši na půdě čečenské vesnice Psedach“(Citation: 125).
   en: |-
     The empire's answer to the pleas of those who returned was fixed in a formula "at the very highest level": "Of any return migration of the highlanders there can be no talk"(Citation: 125).
     Under the rules approved in June 1861 by the chief of the Main Staff of the Caucasus Army, General Kartsov, highlanders who had entered Turkish subjecthood or overstayed their passports were "resolutely forbidden" to return(Citation: 251).
     By November 1865, 2,600 people had gathered at the border, ready to accept Orthodoxy for the sake of returning - "However, the Russian leadership even on such terms was in no hurry to let them through the border... they no longer had anywhere to return to; their ancestral lands had been either confiscated or sold"(Citation: 251).
     Those who tried to return secretly were caught for years: in 1867, 162 people were detained; in 1868 - 663; in 1869 - 369; in 1870 - 1,263; "Over ten years, from 1862 to 1872, 5,964 highlanders (mostly Chechens) managed to return to the Terek oblast, of whom 2,315 the authorities forcibly expelled to Turkey once again"(Citation: 125).
     Even those permitted were not allowed home: the returning Karabulaks (a Vainakh society kindred to the Chechens) "were not admitted to their native lands, but settled as a single aul, Sagopshi, on the lands of the Chechen village of Psedakh"(Citation: 125).
+  pl: |-
+    Odpowiedź imperium na prośby tych, którzy wrócili, utrwalono formułą „na najwyższym szczeblu”: „O powrotnym przesiedleniu górali nie może być mowy”(Citation: 125).
+    Według przepisów, które w czerwcu 1861 roku zatwierdził szef Sztabu Głównego Armii Kaukaskiej generał Karcow, góralom, którzy przyjęli tureckie poddaństwo albo mieli przeterminowane paszporty, wracać „stanowczo zabraniano”(Citation: 251).
+    Do listopada 1865 roku na granicy zebrało się 2600 osób gotowych przyjąć prawosławie, byle wrócić, - „Jednak rosyjskie kierownictwo nawet na takich warunkach nie spieszyło się z przepuszczaniem ich przez granicę... nie mieli już dokąd wracać, ziemie rodowe były albo skonfiskowane, albo sprzedane”(Citation: 251).
+    Tych, którzy próbowali wrócić potajemnie, łapano latami: w 1867 roku zatrzymano 162 osoby, w 1868 - 663, w 1869 - 369, w 1870 - 1263; „W ciągu dziesięciu lat, od 1862 do 1872 roku, do obwodu terskiego zdołało wrócić 5964 górali (głównie Czeczeni), z których 2315 osób władze przymusowo ponownie wysłały do Turcji”(Citation: 125).
+    Nawet tych, którym pozwolono wrócić, nie puszczano do domu: Karabułacy, którzy wrócili (społeczność wajnachska spokrewniona z Czeczenami), „nie zostali dopuszczeni na ojczyste ziemie, lecz osiedleni jednym aułem Sagopszy na ziemiach czeczeńskiej wsi Psedach”(Citation: 125).
   uk: |-
     Відповідь імперії на прохання тих, хто повернувся, зафіксована формулою «на найвищому рівні»: «Про зворотне переселення горців і мови бути не може»(Citation: 125).
     За правилами, затвердженими в червні 1861 року начальником Головного штабу Кавказької армії генералом Карцовим, горцям, які вступили в турецьке підданство або прострочили паспорти, повертатися «рішуче заборонялося»(Citation: 251).

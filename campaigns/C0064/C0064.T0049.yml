@@ -1,31 +1,21 @@
 type: procedure
 id: C0064.T0049
 campaign:
-  C0064:
-    en: Russo-Turkish War and Pan-Slavism (1877–1878)
-    uk: Російсько-турецька війна та панславізм (1877–1878)
-    ru: Русско-турецкая война и панславизм (1877–1878)
+  C0064: Russo-Turkish War and Pan-Slavism (1877–1878)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: ukrainians
+  T0049: Forced Mobilization
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Mobilizace obyvatel kolonizovaných ukrajinských gubernií do imperiální armády pro válku na Balkáně – v rámci všeobecné branné povinnosti, která v ukrajinských zemích platila od likvidace autonomie(Citation: 196).'
   en: 'The mobilization of the inhabitants of the colonized Ukrainian governorates into the imperial army for the war in the Balkans – under the universal military conscription in force in the Ukrainian lands since the liquidation of the autonomy(Citation: 196).'
+  pl: 'Mobilizacja mieszkańców skolonizowanych ukraińskich guberni do armii imperialnej na wojnę na Bałkanach – w ramach powszechnego obowiązku wojskowego, który obowiązywał na ziemiach ukraińskich od czasu likwidacji autonomii(Citation: 196).'
   uk: 'Мобілізація мешканців колонізованих українських губерній до імперської армії для війни на Балканах – у рамках загальної військової повинності, що діяла в українських землях з часів ліквідації автономії(Citation: 196).'
   ru: 'Мобилизация жителей колонизированных украинских губерний в имперскую армию для войны на Балканах – в рамках всеобщей воинской повинности, действовавшей в украинских землях со времен ликвидации автономии(Citation: 196).'

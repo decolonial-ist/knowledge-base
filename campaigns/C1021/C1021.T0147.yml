@@ -1,35 +1,31 @@
 type: procedure
 id: C1021.T0147
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria poté, co vvedla vojska na Sunžu a obsadila čečenskou zemi, požadovala od staršinů čečenských vesnic, aby obnovili přísahu impériu, pod hrozbou, že se s nimi vypořádá jako se „zjevnými nepřáteli“.
+    Imperiální generál Jermolov ve svých „Zápiscích“ dosvědčuje, že v květnu 1818 „byli ke mně svoláni staršinové téměř všech nejhlavnějších čečenských vesnic“, do vojenského tábora, a že požadoval, „aby se takových [loupeží] napříště nedopouštěli a aby na stvrzení obnovili dávnou přísahu poslušnosti a vrátili zajatce, které u sebe drží“(Citation: 96).
+    Požadavek zůstal nesplněn: staršinové „nic neslíbili“(Citation: 96).
   en: |-
     The Regular Army of the Russian Empire, having moved troops onto the Sunzha and occupied Chechen land, demanded that the elders of Chechen villages renew their oath of submission under threat of reprisal as against “open enemies.”
     Imperial general Yermolov testifies in his “Notes” that in May 1818 “the elders of almost all the principal Chechen villages were summoned to me,” to the military camp, and he demanded “that henceforth such [depredations] no longer be committed, and in confirmation they must renew their old oath of submission and return the captives held by them”(Citation: 96).
     The demand went unfulfilled: the elders “promised nothing”(Citation: 96).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego, wprowadziwszy wojska nad Sunżę i zająwszy czeczeńską ziemię, żądała od starszyzny czeczeńskich wsi odnowienia przysięgi na wierność imperium pod groźbą, że rozprawi się z nimi jak z „jawnymi nieprzyjaciółmi”.
+    Imperialny generał Jermołow w swoich „Zapiskach” zaświadcza, że w maju 1818 roku „starszyzna niemal wszystkich najważniejszych wsi czeczeńskich została zwołana do mnie”, do obozu wojskowego, i zażądał, „aby odtąd ich [rabunków] nie popełniano, a na potwierdzenie mają odnowić dawną przysięgę posłuszeństwa, zwrócić jeńców, których u siebie trzymają”(Citation: 96).
+    Żądanie pozostało niespełnione: starszyzna „niczego nie obiecała”(Citation: 96).
   uk: |-
     Регулярна армія Російської імперії, ввівши війська на Сунжу та зайнявши чеченську землю, вимагала від старшин чеченських селищ поновити присягу імперії під загрозою розправи як з «явними ворогами».
     Імперський генерал Єрмолов у своїх «Записках» свідчить, що в травні 1818 року «старшини майже всіх найголовніших чеченських сіл були скликані до мене», у військовий табір, і він зажадав, «щоб надалі таких [хижацтв] не чинили, і на підтвердження вони мають поновити давню присягу на покору, повернути утримуваних у них полонених»(Citation: 96).

@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Destruction of Local Media
-  uk: Знищення локальних медіа
-  ru: Уничтожение локальных медиа
+  TA0004: Defense Impairment
+name: Destruction of Local Media
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou fyzicky ničit redakce, zmocňovat se televizních a rozhlasových vysílacích středisek nebo je bořit a také vést cílené represe proti nezávislým novinářům na okupovaných územích.
+    Blokování kanálů rychlého varování a likvidace objektivních zdrojů informací znemožňuje kolonizované společnosti koordinovat obranu a činí ji zranitelnou vůči masivním informačně-psychologickým operacím kolonizátora.
   en: |-
     Aggressors may carry out the physical destruction of editorial offices, the seizure or demolition of television and radio broadcasting centers, as well as targeted repression against independent journalists in occupied territories.
     Blocking channels of rapid public alert and eliminating objective sources of information prevents the colonized society from coordinating defensive actions and leaves it vulnerable to the colonizer's massive information-psychological operations.
+  pl: |-
+    Agresorzy mogą fizycznie niszczyć redakcje, zagarniać albo burzyć ośrodki nadawcze telewizji i radia, a także celowo represjonować niezależnych dziennikarzy na okupowanych terytoriach.
+    Blokowanie kanałów szybkiego powiadamiania i likwidacja obiektywnych źródeł informacji nie pozwala kolonizowanemu społeczeństwu koordynować działań obronnych i czyni je podatnym na zmasowane operacje informacyjno-psychologiczne kolonizatora.
   uk: |-
     Агресори можуть здійснювати фізичне знищення редакцій, захоплення або руйнування теле- і радіомовних центрів, а також цілеспрямовані репресії проти незалежних журналістів на окупованих територіях.
     Блокування каналів оперативного оповіщення та ліквідація об'єктивних джерел інформації не дає колонізованому суспільству змоги координувати оборонні дії та робить його вразливим перед масованими інформаційно-психологічними операціями колонізатора.

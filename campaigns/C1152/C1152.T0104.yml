@@ -1,35 +1,31 @@
 type: procedure
 id: C1152.T0104
 campaign:
-  C1152:
-    en: 'Burning of Lowland Chechnya by Velyaminov''s Expedition: Demolition of Villages from the Sunzha to Mairtup, Seizure of Astemir''s Family, Collective Penalties Imposed on Chechen Villages, the Cutting Down of Fleeing Inhabitants of Dzulgai-Yurt, and Destruction of Winter Stores (1830-1831)'
-    uk: 'Випалювання рівнинної Чечні експедицією Вельямінова: знесення сіл від Сунжі до Маїртупа, захоплення сім''ї Астемира, колективні стягнення з чеченських сіл, рубання жителів Дзулгай-Юрта, які тікали, та винищення зимових запасів (1830-1831)'
-    ru: 'Выжигание плоскостной Чечни экспедицией Вельяминова: снос сёл от Сунжи до Маиртупа, захват семьи Астемира, коллективные взыскания с чеченских сёл, рубка бегущих жителей Дзулгай-Юрта и истребление зимних запасов (1830-1831)'
+  C1152: 'Burning of Lowland Chechnya by Velyaminov''s Expedition: Demolition of Villages from the Sunzha to Mairtup, Seizure of Astemir''s Family, Collective Penalties Imposed on Chechen Villages, the Cutting Down of Fleeing Inhabitants of Dzulgai-Yurt, and Destruction of Winter Stores (1830-1831)'
 created: 2026-07-03
 modified: 2026-07-03
 version: '1.0'
 technique:
-  T0104:
-    en: Mass Killings of Civilians
-    uk: Масові вбивства цивільних
-    ru: Массовые убийства гражданских
-people: nokhchi
+  T0104: Mass Killings of Civilians
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Za svítání 19. prosince 1830 kozáci z oddílu generála Veljaminova vtrhli do spící vesnice Dzulgaj-Jurt a sekali zaskočené obyvatele.
+    Imperiální historik Potto zaznamenal: „zajato bylo třicet devět lidí a asi dvanáct jich bylo rozsekáno. Ostatní se ukryli v lese a zahájili přestřelku“(Citation: 78).
+    Rozsekaní - to byli obyvatelé dostižení při náhlém nočním zabrání vesnice; ozbrojený odpor zahájili později jen ti, kdo stačili doběhnout do lesa.
   en: |-
     At dawn on December 19, 1830, Cossacks of General Velyaminov's detachment, having burst into the sleeping village of Dzulgai-Yurt, cut down the inhabitants caught unawares.
     The imperial historian Potto recorded: “thirty-nine people were taken prisoner, and about twelve were cut down. The rest, having taken cover in the forest, opened an exchange of fire”(Citation: 78).
     Those cut down were inhabitants overtaken during the sudden nighttime seizure of the village; armed resistance was mounted later only by those who managed to reach the forest.
+  pl: |-
+    O świcie 19 grudnia 1830 roku Kozacy z oddziału generała Wieljaminowa, wdarłszy się do śpiącej wsi Dzułgaj-Jurt, rąbali zaskoczonych mieszkańców.
+    Imperialny historyk Potto odnotował: „wzięto do niewoli trzydzieści dziewięć osób, a około dwunastu zarąbano. Pozostali, schroniwszy się w lesie, rozpoczęli strzelaninę”(Citation: 78).
+    Zarąbani to mieszkańcy dopadnięci podczas nagłego nocnego zagarnięcia wsi; zbrojny opór podjęli później tylko ci, którzy zdążyli dobiec do lasu.
   uk: |-
     На світанку 19 грудня 1830 козаки загону генерала Вельямінова, увірвавшись у сонне село Дзулгай-Юрт, рубали захоплених зненацька жителів.
     Імперський історик Потто зафіксував: «взято було в полон тридцять дев'ять осіб та осіб дванадцять порубано. Решта, сховавшись у лісі, зав'язали перестрілку»(Citation: 78).

@@ -1,37 +1,35 @@
 type: procedure
 id: C1173.T0032
 campaign:
-  C1173:
-    en: 'Colonial oil: the seizure of the Grozny subsoil and the rent of the Cossack host (1845-1917)'
-    uk: 'Колоніальна нафта: вилучення грозненських надр і рента козацького війська (1845-1917)'
-    ru: 'Колониальная нефть: изъятие грозненских недр и рента казачьего войска (1845-1917)'
+  C1173: 'Colonial oil: the seizure of the Grozny subsoil and the rent of the Cossack host (1845-1917)'
 created: 2026-08-05
 modified: 2026-08-05
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: nokhchi
+  T0032: Legal Segregation of the Population
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Ruské impérium rozkazy pro Těrskou oblast z 15. srpna 1890 a z března 1897 zakázalo čečenským vesnickým obcím „vstupovat do jakýchkoli dohod s těžařskými podnikateli“ bez svolení vlády - „Viníky v osobě vesnických činitelů poháněli k odpovědnosti a u soudů podávali žaloby na zrušení uzavřených smluv“(Citation: 251).
+    Důvod zákazu formuluje historička Z. Ch. Ibragimova: „Aulové obce byly zbaveny práva pronajímat ropné pozemky - půda jim nebyla dána do vlastnictví, ale jen do užívání s právem povrchového využití, její nerostné bohatství se považovalo za majetek státní pokladny“(Citation: 251).
+    Když ministerstvo zemědělství schválilo pravidla, která rolnickým obcím dovolovala, aby samy pronajímaly půdu k těžbě nerostů, náčelník Těrské oblasti generál Kachanov v roce 1894 „kategoricky vystupoval proti tomu, aby se na čečenskou půdu vztahovala“ tato pravidla - a požadoval, aby i v případě, že budou práva obcí uznána, schvaloval usnesení o pronájmu půdy náčelník okrsku a třetina příjmů šla „na úhradu podymné daně příslušných obcí“(Citation: 125).
+    Pro kozáky platilo opačné pravidlo: od roku 1891 měly stanice při přechodu nerostného bohatství na státní pokladnu nárok na náhradní půdu nebo odškodnění - „Pro čečenské obce stát žádné rezervní příděly půdy nestanovil. Tím spíš nebyla řeč o hmotné odměně“(Citation: 251).
   en: |-
     By orders for the Terek oblast of 15 August 1890 and March 1897 the Russian Empire forbade the Chechen village communities "to enter into any agreements with mining industrialists" without the government's permission - "The guilty, in the person of village officials, were brought to account, and suits were brought in the courts to annul the concluded contracts"(Citation: 251).
     The ground of the ban is formulated by historian Z. Kh.
     Ibragimova: "The aul communities were deprived of the right to lease out oil-bearing plots - the land was granted to them not by right of property but only into use with the right of surface working; its subsoil was considered the property of the treasury"(Citation: 251).
     When the Ministry of Agriculture confirmed rules that allowed peasant communities to lease out their own land for the working of the subsoil, the head of the Terek oblast, General Kakhanov, in 1894 "categorically objected to the extension to the Chechen lands" of these rules - and demanded that, even if the communities' rights were recognized, the resolution on leasing the land be confirmed by the uchastok chief and a third of the income go "to pay the podymnaya tax of the communities concerned"(Citation: 125).
     For the Cossacks the opposite rule was in force: from 1891, when subsoil passed to the treasury, stanitsas were entitled to replacement land or compensation - "For the Chechen communities no reserve land allotments were provided by the state. Still less was there any question of material reward"(Citation: 251).
+  pl: |-
+    Imperium Rosyjskie rozkazami dla obwodu terskiego z 15 sierpnia 1890 roku i z marca 1897 roku zakazało czeczeńskim wspólnotom wiejskim „wchodzić w jakiekolwiek umowy z przedsiębiorcami górniczymi” bez zgody rządu - „Winnych, w osobach wiejskich urzędników, pociągano do odpowiedzialności, a w sądach wytaczano powództwa o unieważnienie zawartych umów”(Citation: 251).
+    Podstawę zakazu formułuje historyczka Z. Ch. Ibragimowa: „Wspólnoty aułów pozbawiono prawa wydzierżawiania działek roponośnych - ziemię dawano im nie na prawach własności, lecz tylko w użytkowanie z prawem eksploatacji powierzchni, a jej złoża uważano za własność skarbu”(Citation: 251).
+    Gdy ministerstwo rolnictwa zatwierdziło przepisy, które pozwalały wspólnotom chłopskim samodzielnie wydzierżawiać ziemię pod eksploatację złóż, naczelnik obwodu terskiego generał Kachanow w 1894 roku „kategorycznie sprzeciwiał się rozciągnięciu na czeczeńskie ziemie” tych przepisów - i żądał, by nawet przy uznaniu praw wspólnot uchwałę o wydzierżawieniu ziemi zatwierdzał naczelnik uczastka, a jedna trzecia dochodów szła „na zapłatę podatku podymnego odpowiednich wspólnot”(Citation: 125).
+    Dla Kozaków obowiązywała odwrotna zasada: od 1891 roku, gdy złoża przechodziły na skarb, stanicom należała się ziemia zastępcza albo wynagrodzenie - „Dla czeczeńskich wspólnot państwo nie przewidziało zapasowych nadziałów ziemi. Tym bardziej nie było mowy o nagrodzie materialnej”(Citation: 251).
   uk: |-
     Російська імперія наказами по Терській області від 15 серпня 1890 року і березня 1897 року заборонила чеченським сільським громадам «входити ні в які угоди з гірничопромисловцями» без дозволу уряду - «Винних, в особі сільських посадових осіб, притягали до відповідальності і в судах порушували позови про знищення укладених договорів»(Citation: 251).
     Підставу заборони формулює історик З. Х. Ібрагімова: «Аульні громади були позбавлені права здавати в оренду нафтоносні ділянки - земля їм надавалася не на правах власності, а тільки в користування з правом поверхневої розробки, надра її вважалися надбанням скарбниці»(Citation: 251).

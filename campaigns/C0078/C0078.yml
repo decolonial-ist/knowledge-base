@@ -3,19 +3,24 @@ id: C0078
 created: 2026-04-27
 modified: 2026-08-08
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1932-08-01
 last_seen: 1933-12-31
 contributors: []
-name:
-  en: 'Terror by Famine: The Holodomor (1932–1933)'
-  uk: 'Терор голодом: Голодомор (1932–1933)'
-  ru: 'Террор голодом: Голодомор (1932–1933)'
+name: 'Terror by Famine: The Holodomor (1932–1933)'
 description:
+  cs: |-
+    Použití uměle vyvolaného hladomoru jako zbraně hromadného ničení k fyzickému a psychickému potlačení národního odporu.
+    Spuštění mašinerie obilních dodávek: konfiskace všech potravin, zavedení režimu „černých tabulí“ (úplná blokáda obcí)(Citation: 239) a zákaz rolníkům odjíždět z hladovějících oblastí: směrnice Stalina a Molotova z 22. ledna 1933 nařizovala „nepřipustit hromadný odjezd rolníků z Ukrajiny do jiných krajů“ a útěk hladovějících „za chlebem“ prohlásila za spiknutí, které je „zorganizováno nepřáteli sovětské moci, esery a agenty Polska“(Citation: 235).
+    Fyzické vyhlazování provázel totální psychologický teror a monstrprocesy(Citation: 22).
   en: |-
     The use of artificial famine as a weapon of mass destruction for the physical and psychological suppression of national resistance.
     The launch of a merciless grain-procurement machine, the confiscation of absolutely all food, the introduction of the "blackboard" regime (a total blockade of settlements)(Citation: 239), and a ban prohibiting peasants from leaving the starving districts: the directive of Stalin and Molotov of January 22, 1933 ordered "not to allow the mass departure of peasants from Ukraine to other regions," declaring the flight of the starving "for bread" a plot "organized by enemies of Soviet power, SRs and agents of Poland"(Citation: 235).
     Physical extermination was accompanied by total psychological terror and show trials(Citation: 22).
+  pl: |-
+    Użycie sztucznego głodu jako broni masowego rażenia, by fizycznie i psychicznie stłumić opór narodowy.
+    Uruchomienie machiny ściągania zboża: konfiskata całej żywności, wprowadzenie reżimu „czarnych tablic” (pełna blokada miejscowości)(Citation: 239) i zakaz wyjazdu chłopów z głodujących rejonów: dyrektywa Stalina i Mołotowa z 22 stycznia 1933 roku nakazywała „nie dopuszczać do masowego wyjazdu chłopów z Ukrainy do innych regionów”, a ucieczkę głodujących „po chleb” ogłosiła spiskiem, który „zorganizowali wrogowie władzy sowieckiej, eserowcy i agenci Polski”(Citation: 235).
+    Fizycznemu wyniszczaniu towarzyszyły totalny terror psychiczny i procesy pokazowe(Citation: 22).
   uk: |-
     Застосування штучного голоду як зброї масового ураження для фізичного та психологічного придушення національного опору.
     Запуск машини хлібозаготівель: конфіскація всього продовольства, запровадження режиму «чорних дощок» (повна блокада населених пунктів)(Citation: 239) та заборона селянам виїжджати з голодуючих районів: директива Сталіна і Молотова від 22 січня 1933 року наказувала «не допускати масовий виїзд селян з України в інші краї», оголосивши втечу голодуючих «за хлібом» змовою, яку «організовано ворогами Радянської влади, есерами й агентами Польщі»(Citation: 235).

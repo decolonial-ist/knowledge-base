@@ -1,37 +1,33 @@
 type: procedure
 id: C1181.T0105
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Kolonizátor ničil horské vesnice Čečenců, aby se národ neměl kam vrátit.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Politika vylidňování horského Čečenska, zahájená v únoru 1944, našla své pokračování v letech 1957-1960“ - a vysvětlují, jak se to dělalo: „Zbytky domů se vyhazovaly do povětří a pálily, bořily se mosty a stezky. Orgány KGB a ministerstva vnitra vyháněly silou zbraní do roviny rodiny horalů, kteří se všemožnými způsoby dostali po stezkách nad oblaky do svých rodných aulů“(Citation: 125).
+    Historička A. B. Kuzněcovová shrnuje: „Osady a obce (vysokohorské) vzdálené od komunikací byly zničeny“ a s osídlením venkovských okresů přistěhovalci „se ztratily dovednosti pastevectví s přeháněním stád, obdělávání vysokohorských pozemků a terasového zemědělství“(Citation: 265).
   en: |-
     The colonizer destroyed the mountain villages of the Chechens so that the people would have nowhere to return to.
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "The policy of depopulating Mountain Chechnya, begun in February 1944, found its continuation in 1957-1960" - and explain how it was done: "The remains of houses were blown up and burned, bridges and paths were demolished. The organs of the KGB and MVD drove out onto the plain by force of arms the families of highlanders who by hook or by crook had made their way along paths above the clouds into their native auls"(Citation: 125).
     Historian A. B. Kuznetsova sums up: "Settlements and populated places remote from communications (high-mountain ones) were destroyed," and with the settlement of the rural districts by newcomers "the skills of transhumant animal husbandry, of working high-mountain plots of land, of terrace farming were lost"(Citation: 265).
+  pl: |-
+    Kolonizator niszczył górskie wsie Czeczenów, żeby naród nie miał dokąd wracać.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Polityka wyludniania Górskiej Czeczenii, rozpoczęta w lutym 1944 r., znalazła swój dalszy ciąg w latach 1957-1960” - i wyjaśniają, jak to robiono: „Resztki domów wysadzano i palono, burzono mosty i ścieżki. Organy KGB i MWD siłą oręża wypędzały na równinę rodziny górali, którzy wszelkimi sposobami przedostali się podniebnymi ścieżkami do swoich rodzinnych aułów”(Citation: 125).
+    Historyczka A. B. Kuzniecowa podsumowuje: „Osiedla i miejscowości oddalone od szlaków komunikacyjnych (wysokogórskie) zostały zniszczone”, a wraz z zasiedleniem rejonów wiejskich przez przybyszów „utracono umiejętności pasterstwa sezonowego, uprawy wysokogórskich działek ziemi, rolnictwa tarasowego”(Citation: 265).
   uk: |-
     Колонізатор знищував гірські села чеченців, щоб народові не було куди повертатися.
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «Політика обезлюднення Гірської Чечні, розпочата в лютому 1944 р., знайшла своє продовження в 1957-1960 рр.» - і пояснюють, як це робилося: «Залишки будинків підривали і спалювали, руйнували мости і стежки. Органи КДБ і МВС силою зброї виганяли на рівнину сім'ї горян, які правдами і неправдами проникли захмарними стежками у свої рідні аули»(Citation: 125).

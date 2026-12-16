@@ -1,35 +1,31 @@
 type: procedure
 id: C0074.T0114.002
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0114.002:
-    en: Financial Discrimination Against Teachers
-    uk: Фінансова дискримінація педагогів
-    ru: Финансовая дискриминация педагогов
-people: ukrainians
+  T0114.002: Financial Discrimination Against Teachers
+people: Ukrainians
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Náčelník správy bílých v Katerynoslavské, Charkovské, Kurské a Poltavské gubernii generál Maj-Majevskij rozkazem č. 22 z 3. srpna 1919 odřízl ukrajinskou školu od státních peněz: „Uvolňování úvěrů ze státní pokladny na vydržování učebních zařízení s výukou v maloruském jazyce se nepřipouští“; zemstvům - orgánům místní samosprávy - a městům zakázal takové školy otevírat a podporovat a už otevřeným dovolil existovat jen „pod podmínkou, že jejich vydržování převezmou soukromé osoby a spolky“.
+    Učitelům rozkaz zavřel i cestu k postavení státního zaměstnance: „právo státní služby“ dostávali jen učitelé škol uznaných za „upevňující myšlenku jednotné ruské státnosti“(Citation: 582).
+    V Kyjevě téhož podzimu podle hlášení sovětské strany „se uvolňování úvěru školám na výuku ukrajinského jazyka zastavuje“(Citation: 589).
   en: |-
     General Mai-Maevsky, head of the Whites' administration in Katerynoslav, Kharkiv, Kursk and Poltava provinces, by order No. 22 of 3 August 1919 cut the Ukrainian school off from state money: "The release of credits from the treasury for the maintenance of educational institutions with instruction in the Little Russian language is not permitted"; the zemstvos - the organs of local self-government - and the towns he forbade to open or support such schools, and those already open he allowed to exist only "on condition of their being taken over for maintenance by private persons and societies."
     To the teachers the order closed off state standing as well: "the right of state service" was granted only to the teachers of schools recognized as "strengthening the idea of a single Russian statehood"(Citation: 582).
     In Kyiv that same autumn, by a summary of the Soviet side, "the release of credit to schools for the teaching of the Ukrainian language is discontinued"(Citation: 589).
+  pl: |-
+    Szef administracji białych w guberniach jekaterynosławskiej, charkowskiej, kurskiej i połtawskiej generał Maj-Majewski rozkazem nr 22 z 3 sierpnia 1919 roku odciął ukraińską szkołę od państwowych pieniędzy: „Wypłacanie środków ze skarbu państwa na utrzymanie placówek oświatowych z nauczaniem w języku małoruskim jest niedozwolone”; ziemstwom - organom samorządu lokalnego - i miastom zakazał otwierać i wspierać takie szkoły, a już otwartym pozwolił istnieć tylko „pod warunkiem przyjęcia ich na utrzymanie przez osoby prywatne i towarzystwa”.
+    Nauczycielom rozkaz zamknął też dostęp do statusu państwowego: „prawo służby państwowej” otrzymywali tylko nauczyciele szkół uznanych za „umacniające ideę jednej rosyjskiej państwowości”(Citation: 582).
+    W Kijowie tej samej jesieni, według komunikatu strony sowieckiej, „wypłacanie szkołom środków na nauczanie języka ukraińskiego zostaje wstrzymane”(Citation: 589).
   uk: |-
     Начальник адміністрації білих у Катеринославській, Харківській, Курській і Полтавській губерніях генерал Май-Маєвський наказом № 22 від 3 серпня 1919 року відрізав українську школу від державних грошей: «Відпуск кредитів із казни на утримання навчальних закладів із викладанням малоруською мовою не допускається»; земствам - органам місцевого самоврядування - і містам він заборонив відкривати й підтримувати такі школи, а вже відкритим дозволив існувати лише «за умови прийняття їх на утримання приватними особами й товариствами».
     Учителям наказ закрив і казенний статус: «право державної служби» отримували лише викладачі шкіл, визнаних «такими, що зміцнюють ідею єдиної російської державності»(Citation: 582).

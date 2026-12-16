@@ -1,31 +1,21 @@
 type: procedure
 id: C0079.T0113
 campaign:
-  C0079:
-    en: Cultural Terror and the "Executed Renaissance" (1933–1938)
-    uk: Культурний терор і «Розстріляне відродження» (1933–1938)
-    ru: Культурный террор и «Расстрелянное возрождение» (1933–1938)
+  C0079: Cultural Terror and the "Executed Renaissance" (1933–1938)
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
 technique:
-  T0113:
-    en: Linguistic Assimilation
-    uk: Лінгвістична асиміляція
-    ru: Лингвистическая ассимиляция
-people: ukrainians
+  T0113: Linguistic Assimilation
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Vynucená reforma pravopisu z roku 1933, zaměřená na umělé přiblížení ukrajinské gramatiky a terminologie ruštině(Citation: 22).'
   en: 'The forced orthography reform of 1933, aimed at artificially bringing Ukrainian grammar and terminology closer to the Russian language(Citation: 22).'
+  pl: 'Przymusowa reforma pisowni z 1933 roku, która miała sztucznie zbliżyć ukraińską gramatykę i terminologię do języka rosyjskiego(Citation: 22).'
   uk: 'Примусова реформа правопису 1933 року, спрямована на штучне зближення української граматики й термінології з російською мовою(Citation: 22).'
   ru: 'Принудительная реформа правописания 1933 года, направленная на искусственное сближение украинской грамматики и терминологии с русским языком(Citation: 22).'

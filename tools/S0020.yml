@@ -4,15 +4,18 @@ created: 2026-04-26
 modified: 2026-08-09
 version: '1.1'
 kind: tool
-name:
-  en: Controlled Opposition
-  uk: Підконтрольна опозиція
-  ru: Подконтрольная оппозиция
+name: Controlled Opposition
 contributors: []
 description:
+  cs: |-
+    Legální politické strany, hnutí nebo frakce uvnitř kolonizované společnosti, které agresorský stát tajně nebo otevřeně financuje, řídí a všestranně podporuje.
+    Používají se jako zástupný nástroj k destabilizaci, k procedurálnímu uchvácení moci zevnitř a k legitimizaci vnějšího vměšování pod rouškou vnitřního politického procesu.
   en: |-
     Legal political parties, movements, or factions within the colonized society that are covertly or openly sponsored, directed, and comprehensively supported by the aggressor state.
     They are used as a proxy instrument for destabilization, for the procedural seizure of power from within, and for legitimizing external interference under the guise of a domestic political process.
+  pl: |-
+    Legalne partie polityczne, ruchy lub frakcje wewnątrz kolonizowanego społeczeństwa, które państwo-agresor potajemnie lub jawnie sponsoruje, wszechstronnie wspiera i którymi kieruje.
+    Służą jako narzędzie zastępcze do destabilizacji, proceduralnego zagarnięcia władzy od wewnątrz i legitymizacji zewnętrznej ingerencji pod pozorem wewnętrznego procesu politycznego.
   uk: |-
     Легальні політичні партії, рухи або фракції всередині колонізованого суспільства, які таємно чи відкрито спонсоруються, скеровуються та всебічно підтримуються державою-агресором.
     Використовуються як проксі-інструмент для дестабілізації, процедурного захоплення влади зсередини та легітимізації зовнішнього втручання під виглядом внутрішнього політичного процесу.

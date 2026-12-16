@@ -1,33 +1,25 @@
 type: procedure
 id: C1129.T0077
 campaign:
-  C1129:
-    en: Suppression of the Uprising, Military Intervention, and Forced Formalization of Subjecthood (1722)
-    uk: Придушення повстання, воєнна інтервенція та примусове оформлення підданства (1722)
-    ru: Подавление восстания, военная интервенция и принудительное оформление подданства (1722)
+  C1129: Suppression of the Uprising, Military Intervention, and Forced Formalization of Subjecthood (1722)
 created: 2026-06-18
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Vláda Ruského impéria cíleně organizovala vojenské akce, aby potrestala původní obyvatelstvo, které se nepodřídilo: historik Š. B. Achmadov uvádí, že 4. srpna 1722 podle ukazu Petra I. „byla znovu podniknuta trestná výprava proti povstalým Čečencům a Andrejevcům“(Citation: 66).'
   en: |-
     The government of the Russian Empire purposefully organized military actions to punish the defiant Indigenous population: historian Sh.
     B. Akhmadov points out that on August 4, 1722, by decree of Peter I, "a punitive expedition was carried out for a second time against the rebellious Chechens and Andreevtsy"(Citation: 66).
+  pl: |-
+    Rząd Imperium Rosyjskiego celowo organizował akcje wojskowe, by ukarać ludność rdzenną, która się nie podporządkowała: historyk Sz.
+    B. Achmadow wskazuje, że 4 sierpnia 1722 roku z ukazu Piotra I „ponownie dokonano ekspedycji karnej przeciw Czeczenom i andriejewcom, którzy powstali”(Citation: 66).
   uk: 'Уряд Російської імперії цілеспрямовано організовував воєнні акції для покарання корінного населення, що не підкорилося: історик Ш. Б. Ахмадов вказує, що 4 серпня 1722 року за указом Петра I «повторно було здійснено каральну експедицію проти повсталих Чеченців та Андріївців»(Citation: 66).'
   ru: 'Правительство Российской империи целенаправленно организовывало военные акции для наказания не подчинившегося коренного населения: историк Ш. Б. Ахмадов указывает, что 4 августа 1722 года по указу Петра I «повторно совершена была карательная экспедиция против восставших чеченцев и андреевцев»(Citation: 66).'

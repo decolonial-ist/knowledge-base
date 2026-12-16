@@ -1,34 +1,28 @@
 type: procedure
 id: C0101.T0020
 campaign:
-  C0101:
-    en: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
-    uk: 'Продовження російсько-української війни: Збройна агресія на Донбасі (2014–2015)'
-    ru: 'Продолжение российско-украинской войны: Вооруженная агрессия на Донбассе (2014–2015)'
+  C0101: 'Continuation of the Russo-Ukrainian War: Armed Aggression in the Donbas (2014–2015)'
 created: 2026-04-27
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0020:
-    en: Staging a Coup
-    uk: Організація перевороту
-    ru: Организация переворота
-people: ukrainians
+  T0020: Staging a Coup
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Pokus o ozbrojené uchvácení moci na jaře 2014 ztečí oblastních správ: OSN zaznamenala, že už „v polovině dubna 2014“ „skupiny ozbrojených mužů se nezákonně, dobře organizovaně a koordinovaně zmocnily veřejných budov a služeben policie a bezpečnostních služeb ve městech a obcích Doněcké a Luhanské oblasti“ a „aby si udržely kontrolu nad zabranými oblastmi, postavily tyto skupiny barikády a kontrolní stanoviště“(Citation: 236).
+    V Charkově byl převrat rychle potlačen.
   en: |-
     An attempted armed seizure of power in the spring of 2014 by storming regional administrations: the UN recorded that already "in mid-April 2014" "groups of armed men unlawfully carried out a well-organized and coordinated seizure of public buildings and police and security service offices in towns and villages of the Donetsk and Luhansk regions," and "in order to retain control of the seized areas these groups set up barricades and checkpoints"(Citation: 236).
     In Kharkiv the coup was quickly suppressed.
+  pl: |-
+    Próba zbrojnego zagarnięcia władzy wiosną 2014 roku przez szturm na administracje obwodowe: ONZ odnotowała, że już „w połowie kwietnia 2014 roku” „grupy uzbrojonych ludzi bezprawnie dokonały dobrze zorganizowanego i skoordynowanego opanowania budynków publicznych oraz posterunków milicji i placówek służb bezpieczeństwa w miastach i miasteczkach obwodów donieckiego i ługańskiego”, a „w celu utrzymania kontroli nad zagarniętymi rejonami grupy te wzniosły barykady i posterunki kontrolne”(Citation: 236).
+    W Charkowie zamach stanu szybko stłumiono.
   uk: |-
     Спроба збройного захоплення влади навесні 2014 року через штурм обласних адміністрацій: ООН зафіксувала, що вже «у середині квітня 2014 року» «групи озброєних людей незаконно здійснили добре організоване і скоординоване захоплення громадських будівель та відділень міліції і служб безпеки в містах і селищах Донецької та Луганської областей», а «з метою збереження контролю над захопленими районами ці групи звели барикади і блокпости»(Citation: 236).
     У Харкові переворот було швидко придушено.

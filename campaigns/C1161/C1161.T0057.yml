@@ -1,34 +1,28 @@
 type: procedure
 id: C1161.T0057
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0057:
-    en: Labor Exploitation
-    uk: Експлуатація праці
-    ru: Эксплуатация труда
-people: nokhchi
+  T0057: Labor Exploitation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Přísaha, kterou Fezeho vojska odebrala v únoru 1837, se hned měnila v pracovní povinnost.
+    Rozenovo hlášení ministru války Černyšovovi ze 4. března 1837 zaznamenává: 21. února „obyvatelé šesti sousedních aulů projevili poslušnost a vyslali dělníky, aby spolu s Kumyky prosekali cestu v lesích přes Kačalykovské hory podél Mičiku“(Citation: 105) - právě podrobené obce postavilo impérium ke kácení lesa pro vojenskou cestu namířenou proti nim samým; povinnost byla součástí balíčku podrobení, jak ji později zakotví vzorové „Podmínky pro podrobující se horaly“.
   en: |-
     The submission taken by Feze's troops in February 1837 immediately turned into labor duty.
     Rozen's report to Minister of War Chernyshev of 4 March 1837 records: on 21 February "the inhabitants of six neighboring auls declared their submission and sent out workers to cut, together with the Kumyks, a road in the forests through the Qachqalyq mountains along the Michik"(Citation: 105) - communities just subordinated were set by the empire to cut the forest for a military road against themselves; the duty came as part of the package of submission, as the standard "Conditions Prescribed to Submitting Highlanders" would later codify it.
+  pl: |-
+    Przysięga, którą wojska Fezego wzięły w lutym 1837 roku, od razu zamieniała się w obowiązek pracy.
+    Raport Rozena dla ministra wojny Czernyszowa z 4 marca 1837 odnotowuje: 21 lutego „mieszkańcy sześciu sąsiednich aułów okazali uległość i wysłali robotników, by razem z Kumykami wyrąbali drogę w lasach przez góry kaczałykowskie wzdłuż Micziku”(Citation: 105) - dopiero co podporządkowanym wspólnotom imperium kazało rąbać las pod drogę wojskową wymierzoną w nie same; obowiązek ten szedł w pakiecie z podporządkowaniem, tak jak później utrwalą go wzorcowe „Warunki dla poddających się górali”.
   uk: |-
     Покірність, взята військами Фезе в лютому 1837 року, одразу оберталася трудовою повинністю.
     Рапорт Розена військовому міністру Чернишову від 4 березня 1837 записує: 21 лютого «жителі шести сусідніх аулів виявили покірність і вислали робітників для прорубки, разом з кумиками, дороги в лісах через Качаликівські гори по Мічику»(Citation: 105) - щойно підпорядковані громади імперія поставила рубати ліс під військову дорогу проти них же; повинність ішла в пакеті підпорядкування, як пізніше її закріплять типові «Умови, що приписуються горцям, які підкоряються».

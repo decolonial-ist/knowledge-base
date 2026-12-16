@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0002:
-    en: Preparation for Seizure
-    uk: Підготовка до захоплення
-    ru: Подготовка к захвату
-name:
-  en: Buying Up Media and Assets
-  uk: Скуповування медіа та активів
-  ru: Скупка медиа и активов
+  TA0002: Preparation for Seizure
+name: Buying Up Media and Assets
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou tajně nebo přes nastrčené osoby získávat kontrolní balíky akcií v klíčových sdělovacích prostředcích, strategických podnicích a objektech infrastruktury cílového regionu.
+    Monopolizace informačního a ekonomického prostoru umožňuje kolonizátorovi utvářet veřejnou agendu, jakou potřebuje, manipulovat míněním místního obyvatelstva a oslabovat samostatnost institucí původního národa ještě před začátkem otevřeného silového zásahu.
   en: |-
     Aggressors may covertly, or through front persons, acquire controlling stakes in key mass media outlets, strategic enterprises, and infrastructure facilities of the target region.
     Monopolizing the informational and economic space allows the colonizer to shape the desired public agenda, manipulate the opinion of the local population, and weaken the autonomy of the Indigenous people's institutions even before the start of open forcible intervention.
+  pl: |-
+    Agresorzy mogą potajemnie albo przez podstawione osoby nabywać pakiety kontrolne akcji w kluczowych środkach masowego przekazu, strategicznych przedsiębiorstwach i obiektach infrastruktury regionu obranego za cel.
+    Monopolizacja przestrzeni informacyjnej i gospodarczej pozwala kolonizatorowi kształtować potrzebną mu agendę publiczną, manipulować opinią miejscowej ludności i osłabiać samodzielność instytucji rdzennego narodu jeszcze przed rozpoczęciem otwartej ingerencji siłowej.
   uk: |-
     Агресори можуть таємно або через підставних осіб купувати контрольні пакети акцій у ключових засобах масової інформації, стратегічних підприємствах та інфраструктурних об'єктах цільового регіону.
     Монополізація інформаційного та економічного простору дає колонізаторові змогу формувати потрібний суспільний порядок денний, маніпулювати думкою місцевого населення та послаблювати самостійність інституцій корінного народу ще до початку відкритого силового втручання.

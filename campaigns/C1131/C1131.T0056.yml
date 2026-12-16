@@ -1,33 +1,23 @@
 type: procedure
 id: C1131.T0056
 campaign:
-  C1131:
-    en: Economic Discrimination and Reconnaissance of Territories (1726–1728)
-    uk: Економічна дискримінація та розвідка територій (1726–1728)
-    ru: Экономическая дискриминация и разведка территорий (1726–1728)
+  C1131: Economic Discrimination and Reconnaissance of Territories (1726–1728)
 created: 2026-06-21
 modified: 2026-06-21
 version: '1.0'
 technique:
-  T0056:
-    en: Taxation
-    uk: Оподаткування
-    ru: Налогообложение
-people: nokhchi
+  T0056: Taxation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: 'Okupační správa Ruského impéria vybírala diskriminační cla za přepravu zboží původního obyvatelstva: historik J. Z. Achmadov cituje celní knihy a konstatuje, že v roce 1726 „z cestovního listu těrského obyvatele, Okočana Kurmana Bogomatova... bylo podle ukazu vybráno clo 24 altynů v penězích“(Citation: 94).'
   en: |-
     The occupation administration of the Russian Empire levied discriminatory duties on the movement of goods of the Indigenous population: historian Ya.
     Z. Akhmadov quotes the customs books, stating that in 1726 "on the travel document of the Terek resident, the Okochanin Kurman Bogomatov... duties of 24 altyns in money were collected by decree"(Citation: 94).
+  pl: 'Administracja okupacyjna Imperium Rosyjskiego pobierała dyskryminujące cła za przewóz towarów ludności rdzennej: historyk J. Z. Achmadow cytuje księgi celne, stwierdzając, że w 1726 roku „od przepustki terskiego mieszkańca, Okoczanina Kurmana Bogomatowa... pobrano według ukazu 24 ałtyny cła w pieniądzach”(Citation: 94).'
   uk: 'Окупаційна адміністрація Російської імперії стягувала дискримінаційні мита за переміщення товарів корінного населення: історик Я. З. Ахмадов цитує митні книги, констатуючи, що 1726 року «з проїжджого листа з терського жителя Окоченина Курмана Богоматова... мита за указом 24 алтини грошима взято»(Citation: 94).'
   ru: 'Оккупационная администрация Российской империи взимала дискриминационные пошлины за перемещение товаров коренного населения: историк Я. З. Ахмадов цитирует таможенные книги, констатируя, что в 1726 году «с проезжего письма с терского жителя окоченина Курмана Богоматова... пошлин по указу 24 алтыни деньги взято»(Citation: 94).'

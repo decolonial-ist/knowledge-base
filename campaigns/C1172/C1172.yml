@@ -3,17 +3,20 @@ id: C1172
 created: 2026-08-03
 modified: 2026-09-18
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1877-04-13
 first_seen_citation:
 - '251'
 last_seen: 1878-05-31
 contributors: []
-name:
-  en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-  uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-  ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+name: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 description:
+  cs: |-
+    Povstání roku 1877 - historici J. Z. Achmadov a E. Ch. Chasmagomadov ho nazývají selskou válkou - impérium potlačovalo ničením všeho, co mohlo povstalce podpořit.
+    Metody formulovala historička A. I. Ismailovová: „Vypalování aulů, vysídlování obyvatelstva, ničení osevu - to jsou hlavní metody boje, které carské velení používá s nemilosrdnou důsledností“(Citation: 253).
+    Ráz rozkazů určil Svistunov, náčelník Těrské oblasti, - v jeho nařízeních generálu Smekalovovi se podle historičky A. I. Ismailovové neustále opakoval požadavek: „Proboha, jen neustupujte, ale postupujte alespoň pomalu vpřed a nemilosrdně před sebou ničte všechno a všechny... Naše síly budou stále přibývat; jen bez lítosti koste všechno, bijte a věšte nemilosrdně“(Citation: 253).
+    Zásadu trestání formuloval místodržící ve služební zprávě: „aby trest dopadal nejen na fanatiky, kteří hledají hrdinský čin sebeobětování, ale i na vinné prostředí kolem nich, aby strach z nevyhnutelného společného trestu... přiměl masu stavět se proti“(Citation: 251).
+    Odpověď národa zapsala táž imperiální strana - obyvatelé Mechket pod hrozbou vysídlení aulu odmítli náčelníkovi Těrské oblasti vydat Umu Dujeva, vůdce povstání v horském Čečensku: „...od národa je třeba žádat jen to, co je možné. Víš, jak těžké je pro nás rozloučit se s hroby otců a s vlastí, ale bez odmluvy se podrobujeme. Vydat Umu však nemůžeme. Byl to náš host“(Citation: 125).
   en: |-
     The uprising of 1877 - historians Ya.
     Z. Akhmadov and E. Kh.
@@ -22,6 +25,12 @@ description:
     The tone of the orders was set by Svistunov, head of the Terek oblast - in his instructions to General Smekalov, according to historian A. I. Ismailova, one demand was invariably repeated: "For God's sake, just do not fall back, but advance at least little by little, mercilessly destroying everything and everyone before you... Our forces will keep arriving; just mow down everything without pity, beat and hang without mercy"(Citation: 253).
     The principle of punishment was formulated by the viceroy in a memorandum: "so that punishment falls not only upon the fanatics seeking the feat of self-sacrifice, but also upon the guilty milieu surrounding them, so that by the fear of inevitable collective punishment... the mass is induced to counteract them"(Citation: 251).
     The people's answer was recorded by the same imperial side - the inhabitants of Mekhkety refused the head of the Terek oblast, who threatened to deport the aul, the surrender of Uma Duev, leader of the uprising in mountain Chechnya: "...only the possible should be demanded of a people. You know how hard it is for us to part with the graves of our fathers and with our homeland, yet we submit without protest. But we cannot hand over Uma. He was our guest"(Citation: 125).
+  pl: |-
+    Powstanie 1877 roku - historycy J. Z. Achmadow i E. Ch. Chasmagomadow nazywają je wojną chłopską - imperium tłumiło, wyniszczając wszystko, co mogło wesprzeć powstańców.
+    Metody ujęła historyczka A. I. Ismaiłowa: „Palenie aułów, zsyłanie ludności, niszczenie zasiewów - oto główne metody walki, które carskie dowództwo stosuje z bezlitosną konsekwencją”(Citation: 253).
+    Charakter rozkazom nadał Swistunow, naczelnik obwodu terskiego, - w jego poleceniach dla generała Smiekałowa, jak podaje historyczka A. I. Ismaiłowa, niezmiennie powtarzało się żądanie: „Na miłość boską, tylko nie cofajcie się, lecz posuwajcie się choć po trochu naprzód, bez litości niszcząc przed sobą wszystko i wszystkich... Nasze siły będą wciąż przybywać; tylko bez żalu koście wszystko, bijcie i wieszajcie bez litości”(Citation: 253).
+    Zasadę karania sformułował namiestnik w memoriale: „żeby kara obejmowała nie tylko samych fanatyków, którzy szukają czynu samopoświęcenia, ale i winne środowisko, które ich otacza, żeby strachem przed nieuchronną wspólną karą... skłonić masę do przeciwdziałania”(Citation: 251).
+    Odpowiedź narodu zapisała ta sama strona imperialna - mieszkańcy Mechkietów odmówili naczelnikowi obwodu terskiego wydania Umy Dujewa, przywódcy powstania w górskiej Czeczenii, mimo groźby wysiedlenia aułu: „...od narodu należy żądać tylko tego, co możliwe. Wiesz, jak trudno nam rozstać się z grobami ojców i z ojczyzną, ale poddajemy się bez sprzeciwu. Wydać Umy jednak nie możemy. Był naszym gościem”(Citation: 125).
   uk: |-
     Повстання 1877 року - історики Я. З. Ахмадов і Е. Х. Хасмагомадов називають його селянською війною - імперія придушувала винищенням усього, що могло підтримати повстанців.
     Методи сформулювала історик А. І. Ісмаїлова: «Спалення аулів, виселення населення, знищення посівів - ось основні методи боротьби, які царське командування застосовує з нещадною послідовністю»(Citation: 253).

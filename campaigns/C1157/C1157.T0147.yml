@@ -1,37 +1,37 @@
 type: procedure
 id: C1157.T0147
 campaign:
-  C1157:
-    en: Coercion of Devastated Zandak into Subordination and Tribute by Colonel Pullo (1836)
-    uk: Примус зруйнованого Зандака до підпорядкування й податі полковником Пулло (1836)
-    ru: Принуждение разорённого Зандака к подчинению и подати полковником Пулло (1836)
+  C1157: Coercion of Devastated Zandak into Subordination and Tribute by Colonel Pullo (1836)
 created: 2026-07-15
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0147:
-    en: Forced Registration of Subjecthood
-    uk: Примусове оформлення підданства
-    ru: Принудительное оформление подданства
-people: nokhchi
+  T0147: Forced Registration of Subjecthood
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    27. srpna 1836 plukovník Pullo přijal v pevnosti Groznaja vynucenou „poslušnost“ aulu Zandak na řece Jaman-su, který jeho oddíl zpustošil 23. srpna 1836 (kampaň C1156).
+    Podřízení bylo naplánováno už samotným zpustošením: v hlášení generálu Petrovovi z 27. srpna 1836 Pullo přiznal: „Protože jsem si byl jist, že obyvatelé Zandaku podle obecných pravidel Čečenců po potrestání začnou prosit o přijetí do poslušnosti, a protože to považuji za užitečné pro vládu, nepřikázal jsem vesnici vypálit“(Citation: 126).
+    V témž hlášení zaznamenal stav, v jakém vesnice k podřízení šla: zpustošení „uvrhlo jak obyvatele vesnice, tak všechny, kdo žijí v jejím okolí, do strachu a sklíčenosti“(Citation: 126).
+    Staršinové poslali „prosbu o přijetí do poslušnosti ruské vládě“ a poddanství bylo úředně stvrzeno za podmínek, které nadiktovalo impérium: věrnost, úplný rozchod s vůdcem čečenského odporu Tašu-Chadžim, zákaz shromáždění, vydání ruských zajatců výměnou za obyvatele Zandaku zajaté při zpustošení a stanovená dávka(Citation: 126).
+    Fakt a datum tohoto stvrzení Rozen zaznamenal v hlášení ministru války: „27. srpna se zandačtí staršinové dostavili k veliteli Sunženské linie s projevem poslušnosti, která od nich byla stanoveným pořádkem také přijata“(Citation: 105).
   en: |-
     On 27 August 1836, Colonel Pullo accepted at the Groznaya fortress the forced "submission" of the aul of Zandak on the Yaman-su river, devastated by his detachment on 23 August 1836 (campaign C1156).
     The subordination was engineered by the devastation itself: in a report to General Petrov dated 27 August 1836, Pullo admitted: "Being certain that the inhabitants of Zandak, following the common custom of the Chechens, would ask for submission after punishment, and considering such submission useful for the government, I did not order the village burned"(Citation: 126).
     The same report recorded the state in which the village went to its subordination: the devastation "brought both the inhabitants of the village and all those living in its vicinity into fear and despondency"(Citation: 126).
     The elders sent "a plea to be accepted into submission to the Russian government", and subjecthood was formalized on terms dictated by the empire: loyalty, a complete break with Tashu-Hadji, the leader of the Chechen resistance, a ban on assemblies, the handover of Russian captives in exchange for the inhabitants of Zandak seized during the devastation, and the established tribute(Citation: 126).
     Rozen recorded the fact and the date of the formalization in a dispatch to the Minister of War: "On 27 August the Zandak elders appeared before the commander of the Sunzha Line declaring their submission, which was accepted from them in the established order"(Citation: 105).
+  pl: |-
+    27 sierpnia 1836 roku pułkownik Pułło przyjął w twierdzy Groznaja wymuszoną „uległość” aułu Zandak nad rzeką Jaman-su, spustoszonego przez jego oddział 23 sierpnia 1836 roku (kampania C1156).
+    Podporządkowanie zaplanowano już samym spustoszeniem: w raporcie do generała Pietrowa z 27 sierpnia 1836 roku Pułło przyznał: „Będąc zaś pewien, że mieszkańcy Zandaku zgodnie z ogólnymi zwyczajami Czeczenów po ukaraniu zaczną prosić o przyjęcie ich uległości, i uważając ją za pożyteczną dla rządu, nie kazałem palić wsi”(Citation: 126).
+    W tym samym raporcie odnotował stan, w jakim wieś szła do podporządkowania: spustoszenie „wprawiło zarówno mieszkańców wsi, jak i wszystkich mieszkających w jej okolicy w strach i przygnębienie”(Citation: 126).
+    Starszyzna przysłała do niego „z prośbą o przyjęcie ich w uległość wobec rosyjskiego rządu”, i poddaństwo sformalizowano na warunkach podyktowanych przez imperium: wierność, całkowite zerwanie z przywódcą czeczeńskiego oporu Taszu-Hadżi, zakaz zgromadzeń, wydanie rosyjskich jeńców w zamian za mieszkańców Zandaku pojmanych podczas spustoszenia i ustalona danina(Citation: 126).
+    Fakt i datę sformalizowania Rosen odnotował w doniesieniu do ministra wojny: „27 sierpnia starszyzna zandacka stawiła się u dowodzącego Linią Sunżeńską z oświadczeniem uległości, którą też w ustalonym trybie od niej przyjęto”(Citation: 105).
   uk: |-
     27 серпня 1836 полковник Пулло прийняв у фортеці Грозній вимушену «покірність» аулу Зандак на річці Яман-су, зруйнованого його загоном 23 серпня 1836 (кампанія C1156).
     Підпорядкування було спроєктоване самим руйнуванням: у рапорті генералу Петрову від 27 серпня 1836 Пулло визнав: «Будучи ж упевнений, що жителі Зандака за загальними правилами чеченців після покарання проситимуть покірності, і вважаючи таку корисною для уряду, я не наказав палити села»(Citation: 126).

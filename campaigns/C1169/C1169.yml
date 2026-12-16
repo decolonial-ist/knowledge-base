@@ -3,17 +3,26 @@ id: C1169
 created: 2026-08-03
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1860-06-01
 first_seen_citation:
 - '125'
 last_seen: 1864-02-29
 contributors: []
-name:
-  en: Suppression of the 1860-1861 uprisings, the execution of Baysangur, and the shooting of the zikrists near Shali (1860-1864)
-  uk: Придушення повстань 1860-1861 років, страта Байсангура і розстріл зікристів біля Шалі (1860-1864)
-  ru: Подавление восстаний 1860-1861 годов, казнь Байсангура и расстрел зикристов у Шали (1860-1864)
+name: Suppression of the 1860-1861 uprisings, the execution of Baysangur, and the shooting of the zikrists near Shali (1860-1864)
 description:
+  cs: |-
+    Dvacet pět let drželi Čečenci a Dagestánci proti impériu vlastní stát - imamát, který vytvořil imám Šamil: s šaríatskými soudy, daněmi, armádou a místodržícími (naíby) v okruzích.
+    V roce 1859 imamát padl: v dubnu se vojska zmocnila jeho hlavního města Veděna, v srpnu se u dagestánského aulu Gunib vzdal sám Šamil.
+    Odvezli ho do Ruska pod dozor: jako místo pobytu mu císař Alexandr II. určil Kalugu, kde imámovi s rodinou dali vilu a dvacet tisíc rublů ročně na živobytí - takové zajetí prameny nazývají „čestným“.
+    O více než deset let později mu povolili pouť do Mekky (hadždž); v roce 1871 zemřel v Medíně (Arabský poloostrov, dnes Saúdská Arábie) a je tam pohřben(Citation: 128).
+    Poté Čečensko drželi silou.
+    V letech 1860-1861 se v Ičkerii a Argunském okruhu zvedla povstání - potlačili je výpravami s ničením aulů a vysídlováním obyvatel a ty, kdo je vedli, popravili nebo poslali do vyhnanství - do vnitřních gubernií Ruska, na Sibiř a do pevností: Bajsangura Benojevského oběsili podle rozsudku polního vojenského soudu, naíba Atabi-mullu Atajeva a Umu Dujeva rozvezli do různých gubernií, šejcha Kunta-Chadžiho - na neurčito do Usťužny v Novgorodské gubernii, jeho bratra - do Vyborské pevnosti, řadové stoupence - na pevnostní práce s usazením na Sibiři.
+    V lednu 1864 vojska u vesnice Šali postřílela neozbrojený průvod stoupenců šejcha Kunta-Chadžiho - muslimského kazatele, který učil, že Boha je třeba připomínat nahlas, sborově, se zpěvem a kroužením v kruhu.
+    Takové připomínání se nazývá zikr, odtud imperiální přezdívka jeho stoupenců - zikristé.
+    Co povstalce pohánělo, zapsala sama imperiální strana: plukovník Bělik koncem května 1860 hlásil náčelníkovi Těrské oblasti o obyvatelích Benoje, kteří se vrátili na spáleniště - ti „snažně prosili o dovolení usadit se na svých starých místech, - v opačném případě všichni přísahali, že zemřou, ale nepodřídí se“(Citation: 125).
+    Program tohoto období zaznamenal náčelník Hlavního štábu Kavkazské armády Karcov (v jiných pramenech - Karcev) v tajném memorandu z roku 1864: „jediný spolehlivý prostředek, jak zajistit trvalou poslušnost Čečenců, - zorganizovat jejich hromadné přesídlení zčásti do Turecka, zčásti na rovinu, co nejdál od hor“(Citation: 125).
+    Výsledek masakru u Šali formuluje historik D. A. Chožajev takto: „carské úřady vyprovokovaly horaly k vystoupení a uspořádaly jatka, když z děl postřílely zástupy muridů-zikristů, kteří jen s dýkami a prázdnými pochvami vyrazili proti karé vojáků“(Citation: 95) - muridové jsou šejchovi žáci.
   en: |-
     For twenty-five years the Chechens and Dagestanis held their own state against the empire - the Imamate created by Imam Shamil: with sharia courts, taxes, an army, and naib governors in the districts.
     In 1859 the Imamate fell: in April the troops took its capital, Vedeno; in August, near the Dagestani aul of Gunib, Shamil himself surrendered.
@@ -26,6 +35,18 @@ description:
     What moved the insurgents was recorded by the imperial side itself: Colonel Belik reported to the head of the Terek oblast in late May 1860 about the Benoy people who had returned to their burnt-out homes - they "earnestly begged permission to settle in their old places, - otherwise they had all sworn to die rather than submit"(Citation: 125).
     The program of the period was set down by the chief of the Main Staff of the Caucasus Army, Kartsov (Kartsev in other sources), in a secret memorandum of 1864: "the only sure means of securing the lasting submission of the Chechens is to organize their mass resettlement, partly to Turkey, partly to the plain, far away from the mountains"(Citation: 125).
     The outcome of the massacre near Shali is summed up by the historian D. A. Khozhayev: "the tsarist authorities provoked the highlanders into an action and staged a slaughter, gunning down with cannon the crowds of murid-zikrists who had advanced on the soldiers' squares with nothing but daggers and empty scabbards"(Citation: 95) - murids are a sheikh's disciples.
+  pl: |-
+    Przez dwadzieścia pięć lat Czeczeni i Dagestańczycy utrzymywali przeciw imperium własne państwo - imamat stworzony przez imama Szamila: z sądami szariackimi, podatkami, armią i namiestnikami-naibami w okręgach.
+    W 1859 roku imamat upadł: w kwietniu wojska zdobyły jego stolicę Wiedieno, w sierpniu pod dagestańskim aułem Gunib poddał się sam Szamil.
+    Wywieziono go do Rosji pod nadzór: na miejsce zamieszkania cesarz Aleksander II wyznaczył Kaługę, gdzie imamowi z rodziną dano rezydencję i dwadzieścia tysięcy rubli rocznego utrzymania - taką niewolę źródła nazywają „honorową”.
+    Ponad dziesięć lat później pozwolono mu na pielgrzymkę do Mekki (hadżdż); w 1871 roku zmarł w Medynie (Półwysep Arabski, dziś Arabia Saudyjska) i tam go pochowano(Citation: 128).
+    Potem Czeczenię trzymano siłą.
+    W latach 1860-1861 w Iczkerii i okręgu arguńskim wybuchły powstania - stłumiono je ekspedycjami z niszczeniem aułów i wysiedlaniem mieszkańców, a tych, którzy im przewodzili, stracono albo zesłano - do wewnętrznych guberni Rosji, na Syberię i do twierdz: Bajsangura Benojewskiego powieszono z wyroku wojskowego sądu polowego, naiba Atabi-mułłę Atajewa i Umę Dujewa rozwieziono po różnych guberniach, szejka Kunta-Hadżiego - bezterminowo do Ustiużny w guberni nowogrodzkiej, jego brata - do twierdzy wyborskiej, szeregowych zwolenników - na roboty forteczne z osiedleniem na Syberii.
+    W styczniu 1864 roku pod wsią Szali wojska rozstrzelały bezbronny pochód zwolenników szejka Kunta-Hadżiego - muzułmańskiego kaznodziei, który uczył, że Boga trzeba wspominać na głos, chórem, ze śpiewem i krążeniem w kole.
+    Takie wspominanie nazywa się zikr, stąd imperialne przezwisko jego zwolenników - zikryści.
+    Co kierowało powstańcami, zapisała sama strona imperialna: pułkownik Bielik donosił naczelnikowi obwodu terskiego pod koniec maja 1860 roku o mieszkańcach Benoj, którzy wrócili na zgliszcza - oni „usilnie prosili o pozwolenie osiedlenia się na swoich starych miejscach, - w przeciwnym razie wszyscy przysięgli umrzeć, ale się nie podporządkować”(Citation: 125).
+    Program tego okresu zapisał szef Sztabu Głównego Armii Kaukaskiej Karcow (w innych źródłach - Karcew) w tajnym memorandum z 1864 roku: „jedyny pewny środek zapewnienia trwałej uległości Czeczenów - zorganizować ich masowe przesiedlenie, po części do Turcji, po części na równinę, jak najdalej od gór”(Citation: 125).
+    Wynik rozprawienia się z ludźmi pod Szali historyk D. A. Chożajew ujmuje tak: „carskie władze sprowokowały górali do wystąpienia i urządziły masakrę, rozstrzeliwując z armat tłumy muridów-zikrystów, którzy z samymi kindżałami i pustymi pochwami ruszyli na czworobok żołnierzy”(Citation: 95) - muridzi to uczniowie szejka.
   uk: |-
     Двадцять п'ять років чеченці й дагестанці тримали проти імперії власну державу - імамат, створений імамом Шамілем: із шаріатськими судами, податками, армією та намісниками-наїбами в округах.
     1859 року імамат упав: у квітні війська взяли його столицю Ведено, у серпні біля дагестанського аулу Гуніб здався сам Шаміль.

@@ -1,35 +1,31 @@
 type: procedure
 id: C0100.T0037
 campaign:
-  C0100:
-    en: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
-    uk: 'Початок російсько-української війни: Збройне вторгнення та окупація Криму (2014)'
-    ru: 'Начало российско-украинской войны: Вооруженное вторжение и оккупация Крыма (2014)'
+  C0100: 'Beginning of the Russo-Ukrainian War: Armed Invasion and Occupation of Crimea (2014)'
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0037:
-    en: Puppet Government
-    uk: Маріонетковий уряд
-    ru: Марионеточное правительство
-people: ukrainians
+  T0037: Puppet Government
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Dosazení podřízené správy k moci pod krytím vojáků: rozhodnutí krymského parlamentu se přijímala v podmínkách, kdy „za zády sil sebeobrany Krymu se samozřejmě postavili naši vojáci“(Citation: 203).
+    Valné shromáždění OSN prohlásilo následné referendum za neplatné a potvrdilo, že „nebylo schváleno Ukrajinou“(Citation: 202).
+    Úřad vysokého komisaře OSN pro lidská práva zaznamenal i samotnou scénu „zvolení“: v noci na 27. února „ozbrojené skupiny bez označení se zmocnily budov místní vlády a parlamentu“ a „27. února poslanci krymského parlamentu v přítomnosti ozbrojených mužů odvolali místní vládu a zvolili Sergeje Aksjonova hlavou Krymu“(Citation: 326).
   en: |-
     The installation of a controlled administration under military cover: the decisions of the Crimean parliament were taken in conditions where "behind the backs of Crimea's self-defense forces, our servicemen, of course, stood"(Citation: 203).
     The UN General Assembly declared the ensuing referendum void and confirmed that it "was not authorized by Ukraine"(Citation: 202).
     OHCHR recorded the "election" scene itself: overnight into 27 February "armed groups without insignia took over the buildings of the local government and parliament," and "on 27 February, members of the Parliament of Crimea, in the presence of gunmen, dismissed the local Government and elected Sergey Aksenov as the Head of Crimea"(Citation: 326).
+  pl: |-
+    Doprowadzenie do władzy podporządkowanej administracji pod osłoną wojska: decyzje krymskiego parlamentu zapadały w warunkach, gdy „za plecami sił samoobrony Krymu oczywiście stanęli nasi żołnierze”(Citation: 203).
+    Zgromadzenie Ogólne ONZ uznało referendum, które potem nastąpiło, za pozbawione mocy i potwierdziło, że „nie zostało usankcjonowane przez Ukrainę”(Citation: 202).
+    Biuro Wysokiego Komisarza ONZ do spraw Praw Człowieka odnotowało też samą scenę „wyboru”: w nocy poprzedzającej 27 lutego „uzbrojone grupy bez oznak rozpoznawczych opanowały budynki lokalnego rządu i parlamentu”, a „27 lutego członkowie parlamentu Krymu, w obecności uzbrojonych ludzi, odwołali lokalny rząd i wybrali Siergieja Aksionowa na szefa Krymu”(Citation: 326).
   uk: |-
     Приведення до влади підконтрольної адміністрації під прикриттям військових: рішення кримського парламенту ухвалювалися в умовах, коли «за спиною сил самооборони Криму, звичайно, стали наші військовослужбовці»(Citation: 203).
     ГА ООН визнала подальший референдум таким, що не має сили, і підтвердила, що він «не був санкціонований Україною»(Citation: 202).

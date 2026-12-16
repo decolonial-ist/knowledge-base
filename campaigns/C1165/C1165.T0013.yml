@@ -1,31 +1,26 @@
 type: procedure
 id: C1165.T0013
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0013:
-    en: Creation of Agents of Influence
-    uk: Створення агентури впливу
-    ru: Создание агентуры влияния
-people: nokhchi
+  T0013: Creation of Agents of Influence
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium mělo tajné agenty uvnitř správy imámátu Šamila (imáma, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání).
+    Historik N. I. Pokrovskij píše podle imperiálních vojenských materiálů: „Achverdy-Magoma vyměnil velitele stráží mezi Argunem a Sunžou, Mullu-Gaziho, který byl tajným agentem carské vlády“ (Achverdy-Magoma - místodržící imáma v Malém Čečensku; Argun a Sunža - řeky v Čečensku)(Citation: 129).
+    Druhý agent - stařešina zaargunských společenství: generál Zavadovskij, který dočasně velel vojskům Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), v hlášení generálu Nejdgardtovi, hlavě imperiálních vojsk na Kavkaze, z 24. února 1845 předal zprávu z levého křídla o informacích získaných „prostřednictvím posla, který k němu přijel od zaargunského stařešiny, jenž má v lidu váhu a je s genpor. Gaksfortem v tajném styku“: agent oznamoval, že Šamil svolává poradu naibů (místodržících imáma) v Dargu, imámově sídle(Citation: 129).
+    Z přeběhlíků impérium dělalo agenty a průvodce za podmínek, na kterých se s nimi dohodlo.
+    Generál Labyncev, velitel Sunženské linie, v hlášení Voroncovovi, místodržícímu na Kavkaze, v létě 1846 popsal podmínky Čečence Topiho: „Když slíbil, že bude-li to provedeno, bude nejen zvědem v horách a průvodcem našich vojsk, ale že bude svým příkladem a přesvědčováním působit v náš prospěch a přemlouvat ostatní k podrobení... dovolil jsem rodinám Topiho... usadit se mezi přesídlenci, kteří jsou u opevnění“(Citation: 126).
+    Agentovi se neplatilo penězi, ale právem rodiny žít u opevnění - pod kontrolou téhož impéria.
   en: |-
     The empire kept secret agents inside the administration of the Imamate of Shamil (the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest).
     Historian N. I. Pokrovsky writes from imperial military materials: "Akhverdy-Magoma replaced the chief of the guard posts between the Argun and the Sunzha, Mulla-Gazi, who had been a secret agent of the tsarist government" (Akhverdy-Magoma - the deputy of the imam in Lesser Chechnya; the Argun and the Sunzha - rivers in Chechnya)(Citation: 129).
@@ -33,6 +28,13 @@ description:
     Defectors the empire formalised into agents and guides on the terms of a bargain.
     General Labyntsev, commander of the Sunzha Line, in a report to Vorontsov, viceroy in the Caucasus, in summer 1846 described the terms of the Chechen Topi: "Having promised, should this be carried into effect, not only to be a scout in the mountains and a guide for our troops, but, acting in our favour by his example and persuasion, to incline others to the offering of submission... I permitted the families of Topi... to settle among the resettlers located by the fortification"(Citation: 126).
     The agent was paid not in money but with his family's right to live by the fortification - under the control of the same empire.
+  pl: |-
+    Imperium trzymało tajnych agentów wewnątrz administracji imamatu Szamila (imama, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi).
+    Historyk N. I. Pokrowski pisze na podstawie imperialnych materiałów wojskowych: „Achwerdy-Magoma wymienił naczelnika wart między Argunem a Sunżą, Mułłę-Gaziego, który był tajnym agentem rządu carskiego” (Achwerdy-Magoma - namiestnik imama w Małej Czeczenii; Argun i Sunża - rzeki w Czeczenii)(Citation: 129).
+    Drugi agent - starszy społeczności zaarguńskich: generał Zawadowski, który tymczasowo dowodził wojskami Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), w raporcie do generała Neidhardta, zwierzchnika wojsk imperialnych na Kaukazie, z 24 lutego 1845 roku przekazał meldunek z lewego skrzydła o wiadomościach otrzymanych „przez przybyłego do niego posłańca od zaarguńskiego starszego, który ma poważanie wśród ludu i pozostaje z gen. lejtn. Gaksfortem w tajnych stosunkach”: agent donosił, że Szamil zwołuje naradę naibów (namiestników imama) w Dargo, siedzibie imama(Citation: 129).
+    Tych, którzy przechodzili na jego stronę, imperium zamieniało w agentów i przewodników na warunkach transakcji.
+    Generał Łabyncew, dowódca Linii Sunżeńskiej, w raporcie do Woroncowa, namiestnika na Kaukazie, latem 1846 roku opisał warunki Czeczena Topiego: „Gdy obiecał, że jeśli zostanie to wykonane, będzie nie tylko szpiegiem w górach i przewodnikiem naszych wojsk, lecz także, działając na naszą korzyść własnym przykładem i perswazją, będzie nakłaniał innych do okazania uległości... pozwoliłem rodzinom Topiego... osiedlić się wśród przesiedleńców, którzy znajdują się przy umocnieniu”(Citation: 126).
+    Agenta opłacano nie pieniędzmi, lecz prawem rodziny do życia przy umocnieniu - pod kontrolą tego samego imperium.
   uk: |-
     Імперія тримала таємних агентів усередині адміністрації імамату Шаміля (імама, керівника опору горців Дагестану і Чечні російському завоюванню).
     Історик Н. І. Покровський пише за імперськими воєнними матеріалами: «Ахверди-Магома змінив начальника караулів між Аргуном і Сунжею, Муллу-Газі, що був таємним агентом царського уряду» (Ахверди-Магома - намісник імама в Малій Чечні; Аргун і Сунжа - річки в Чечні)(Citation: 129).

@@ -4,24 +4,23 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Censorship
-  uk: Цензура
-  ru: Цензура
+  TA0005: Persistence
+  TA0004: Defense Impairment
+name: Censorship
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou zavádět tvrdou kontrolu nad všemi formami veřejného projevu, tiskem knih a hromadnými sdělovacími prostředky.
+    Zákaz vydávat literaturu bez svolení jmenovaných cenzorů, filtrování informací a represe proti nezávislým autorům umožňují kolonizátorovi monopolizovat informační prostor.
+    Brání to šíření nesouhlasných názorů a zajišťuje, že státní ideologie agresora je kolonizované společnosti vnucována bez jakékoli alternativy.
   en: |-
     Aggressors may impose strict control over all forms of public expression, book printing, and mass media.
     Banning the publication of literature without the sanction of appointed censors, filtering information, and repressing independent authors allow the colonizer to monopolize the information space.
     This prevents the spread of dissent and ensures that the aggressor's state ideology is imposed on the colonized society without alternative.
+  pl: |-
+    Agresorzy mogą wprowadzać ścisłą kontrolę nad wszystkimi formami publicznej wypowiedzi, drukiem książek i środkami masowego przekazu.
+    Zakaz wydawania literatury bez zgody wyznaczonych cenzorów, filtrowanie informacji i represje wobec niezależnych autorów pozwalają kolonizatorowi zmonopolizować przestrzeń informacyjną.
+    Zapobiega to szerzeniu się odmiennych poglądów i zapewnia, że państwowa ideologia agresora jest narzucana kolonizowanemu społeczeństwu bez żadnej alternatywy.
   uk: |-
     Агресори можуть запроваджувати жорсткий контроль над усіма формами публічного висловлювання, книгодрукуванням і засобами масової інформації.
     Заборона видавати літературу без санкції призначених цензорів, фільтрація інформації та репресії проти незалежних авторів дозволяють колонізатору монополізувати інформаційний простір.

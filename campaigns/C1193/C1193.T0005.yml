@@ -1,31 +1,65 @@
 type: procedure
 id: C1193.T0005
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0005:
-    en: Aggressor Claiming Victim Status
-    uk: Привласнення статусу жертви агресором
-    ru: Присвоение статуса жертвы агрессором
-people: nokhchi
+  T0005: Aggressor Claiming Victim Status
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko vydávalo své útoky za vynucenou odpověď a vinu za válku svalovalo na Ičkerii.
+
+    Prezident Ruska Jelcin, předseda vlády Černomyrdin, ministr obrany Gračov a velitelé okupačních vojsk prohlašovali ofenzivy ruské armády za odpověď na útoky a provokace armády Ičkerie a ze zmaření jednání obviňovali vedení Ičkerie(Citation: 27).
+    Velitelé to říkali novinářům ruských agentur, rozhlasu a televize(Citation: 27)(Citation: 656).
+
+    V noci na 29. listopadu 1994 prezident Ruska Jelcin prohlásil, že boje v Ičkerii se zastavit nepodařilo, a pohrozil, že použije všechny síly státu, pokud armáda Ičkerie a loutková opozice do 48 hodin nesloží zbraně(Citation: 1159)(Citation: 1049).
+    Rusko samo loutkovou opozici vyzbrojovalo a vedlo ji do boje a 29. listopadu Bezpečnostní rada Ruska rozhodla zahájit válku(Citation: 27).
+
+    18. února 1995, během „příměří“, ruští dělostřelci ostřelovali pozice armády Ičkerie u Šali, Argunu a Gudermesu, měst na východ od Grozného, a obránci palbu neopětovali (více: „Falešné příměří“)(Citation: 27).
+    19. února vláda Ruska oznámila, že armáda Ičkerie zaútočila na ruské jednotky na jižním okraji Grozného a zmařila jednání(Citation: 27)(Citation: 1345).
+
+    7. dubna 1995 vnitřní vojska ministerstva vnitra Ruska (předchůdci dnešní Rosgvardie) podnikla zteč na Samašky, vesnici na západě Ičkerie.
+    Během 7. a 8. dubna okupanti ve vesnici zabili 103 čečenských civilistů (více: „Masové vraždění civilistů“)(Citation: 662).
+    Večer 7. dubna ruské televizní kanály s odvoláním na vojáky oznámily, že bojovníci armády Ičkerie zastřelili stařešiny vesnice.
+    Toho dne ruští vojáci ostřelovali auta, v nichž stařešinové jeli, a všech osm lidí zůstalo naživu (více: „Lži o vlastních činech“)(Citation: 662).
+    1. května 1995 Sergej Kovaljov, poslanec ruského parlamentu, řekl na slyšení v Kongresu USA, že tato zpráva posloužila jako záminka k trestné akci proti vesnici(Citation: 1038).
+    V červenci 1995 šest z deseti poslanců komise ruského parlamentu, která vyšetřovala příčiny války, napsalo ve svém závěru, že velení okupačních vojsk se rozhodlo pro zteč na Samašky „po dalším zabití tří vojáků (pohraničníků)“(Citation: 662)(Citation: 1303)(Citation: 1418).
+    Pohraničníky zabili v lednu 1995, tři měsíce před ztečí, v sousední stanici Assinovskaja(Citation: 662).
+
+    Poté co 6. října 1995 neznámí lidé spáchali v Grozném atentát na velitele okupačních vojsk Romanova, prezident Ruska Jelcin 9. října a ministr obrany Gračov 10. října obvinili z atentátu stoupence Džochara Dudajeva, prezidenta Ičkerie.
+    Rusko přerušilo jednání s Ičkerií a přikázalo vojskům obnovit ofenzivu(Citation: 27)(Citation: 1349).
+    14. prosince Ozbrojené síly Ičkerie osvobodily Gudermes, druhé největší město republiky, a okupanti na něj až do 20. prosince útočili ztečí a zabili nejméně 267 obyvatel města (více: „Masové vraždění civilistů“)(Citation: 27).
+    26. prosince velitel okupačních vojsk Škirko prohlásil, že smrtí lidí je vinen ten, kdo první zahájí palbu, a že první útočí bojovníci armády Ičkerie(Citation: 656).
+
+    V lednu 1996 vláda Ruska napsala generálnímu tajemníkovi OSN, že Rusko chtělo od samého začátku věc vyřešit jednáním a že stoupenci Džochara Dudajeva, prezidenta Ičkerie, provokacemi maří mírový proces(Citation: 658).
+    Koncem ledna předseda vlády Ruska Černomyrdin v dopise poslancům ruského parlamentu obvinil ze zmaření jednání vedení Ičkerie a slíbil, že před novými údery na republiku rozvine propagandu.
+    Šéf vlády varoval, že oběti jsou nevyhnutelné, a to i mezi čečenskými civilisty(Citation: 27).
+
+    7. května 1996 posádky pěti ruských vrtulníků udeřily raketami na Urus-Martan, město na jihozápad od Grozného, kde se rok a půl nebojovalo, a na tržišti zabily pět Čečenců (více: „Nerozlišující útoky“)(Citation: 27)(Citation: 1278).
+    Fatima Ašgerijeva, která toho dne jela autobusem do Urus-Martanu, v květnu 1996 v Praze vypověděla před veřejným tribunálem ruské nadace „Glasnosť“: „Ze strany Urus-Martanu jsme neslyšeli jediný výstřel, jen výstřely z vrtulníků“(Citation: 988).
+    10. května ruští letci v Urus-Martanu znovu zabili jednoho Čečence a těžce zranili osm lidí, mezi nimi čtyři děti.
+    12. května posádky ruských vrtulníků zabily 20letého Chasmagomeda Arsemikova a zranily osm žen(Citation: 27)(Citation: 988).
+
+    12. května 1996 velitel okupačních vojsk Tichomirov ospravedlnil úder na Urus-Martan v pořadu „Vesti“ televizního kanálu RTR: „Zároveň tam došlo k pokusu vyprovokovat akci federálních [ruských] vojsk… A zároveň k ostřelování vrtulníků. Což samozřejmě vyvolalo odvetnou akci federálních vojsk“(Citation: 27).
+    13. května úředníci Urus-Martanovského okresu, ovládaného Ruskem, řekli v pořadu „Vremja“ televizního kanálu ORT, že ve městě nejsou žádné ozbrojené oddíly a na ruské vrtulníky nikdo nestřílel(Citation: 1420).
+    13., 14. a 17. května milicionáři okupační správy a ruští vojáci prohledávali domy v Urus-Martanu, ale nenašli jediného bojovníka armády Ičkerie(Citation: 27).
+
+    9. července 1996, měsíc poté, co se Rusko a Ičkerie v Nazrani, městě v Ruskem ovládaném Ingušsku, dohodly na zastavení palby, zahájili okupanti novou ofenzivu (více: „Falešné příměří“)(Citation: 1124).
+    17. července, když ruští letci bombardovali okolí Šatoje a Vedena, vesnic v horách na jihu Ičkerie, předseda vlády Ruska Černomyrdin prohlásil, že Ičkerie se jako první uchýlila k provokaci navzdory dohodám podepsaným v Moskvě a Nazrani(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu, městě v Ruskem ovládaném Dagestánu, podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    O tři roky později, 21. září 1999, začali ruští letci bombardovat Groznyj a 29. září ruská armáda do republiky vtrhla znovu(Citation: 27).
+    Rusko novou válku oficiálně nazvalo „protiteroristickou operací“(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia presented its attacks as a forced response and shifted the blame for the war onto Ichkeria.
@@ -72,6 +106,52 @@ description:
     On 31 August 1996, peace agreements were signed in Khasavyurt, a town in Russian-controlled Dagestan (see: "Sham Treaties")(Citation: 661).
     Three years later, on 21 September 1999, Russian pilots began bombing Grozny, and on 29 September the Russian army invaded the republic again(Citation: 27).
     Russia officially called the new war a "counter-terrorist operation"(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja przedstawiała swoje napaści jako wymuszoną odpowiedź i zrzucała na Iczkerię winę za wojnę.
+
+    Prezydent Rosji Jelcyn, premier Czernomyrdin, minister obrony Graczow i dowódcy wojsk okupacyjnych ogłaszali ofensywy armii rosyjskiej odpowiedzią na ataki i prowokacje armii Iczkerii, a o zerwanie rokowań oskarżali kierownictwo Iczkerii(Citation: 27).
+    Dowódcy mówili to dziennikarzom rosyjskich agencji, radia i telewizji(Citation: 27)(Citation: 656).
+
+    W nocy poprzedzającej 29 listopada 1994 roku prezydent Rosji Jelcyn ogłosił, że walk w Iczkerii nie udało się zatrzymać, i zagroził użyciem wszystkich sił państwa, jeśli armia Iczkerii i marionetkowa opozycja w ciągu 48 godzin nie złożą broni(Citation: 1159)(Citation: 1049).
+    Rosja sama zbroiła marionetkową opozycję i prowadziła ją do walki, a 29 listopada Rada Bezpieczeństwa Rosji postanowiła rozpocząć wojnę(Citation: 27).
+
+    18 lutego 1995 roku, w czasie „rozejmu”, rosyjscy artylerzyści ostrzelali pozycje armii Iczkerii pod Szali, Argunem i Gudermesem, miastami na wschód od Groznego, a obrońcy nie odpowiadali ogniem (więcej: „Fałszywy rozejm”)(Citation: 27).
+    19 lutego rząd Rosji ogłosił, że armia Iczkerii zaatakowała rosyjskie oddziały na południowym skraju Groznego i zerwała rokowania(Citation: 27)(Citation: 1345).
+
+    7 kwietnia 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) szturmowały Samaszki, wieś na zachodzie Iczkerii.
+    7 i 8 kwietnia okupanci zabili we wsi 103 czeczeńskich cywilów (więcej: „Masowe zabójstwa cywilów”)(Citation: 662).
+    Wieczorem 7 kwietnia rosyjskie kanały telewizyjne, powołując się na wojskowych, podały, że bojownicy armii Iczkerii rozstrzelali starszyznę wsi.
+    Tego dnia rosyjscy żołnierze ostrzelali samochody, którymi jechała starszyzna, a wszystkich ośmiu ludzi przeżyło (więcej: „Kłamstwa o własnych działaniach”)(Citation: 662).
+    1 maja 1995 roku Siergiej Kowalow, deputowany do rosyjskiego parlamentu, powiedział na wysłuchaniu w Kongresie USA, że ta wiadomość posłużyła za pretekst do akcji karnej przeciw wsi(Citation: 1038).
+    W lipcu 1995 roku sześciu z dziesięciu deputowanych komisji rosyjskiego parlamentu, która badała przyczyny wojny, napisało we wnioskach, że dowództwo wojsk okupacyjnych postanowiło szturmować Samaszki „po kolejnym zabójstwie trzech żołnierzy (pograniczników)”(Citation: 662)(Citation: 1303)(Citation: 1418).
+    Pograniczników zabito w styczniu 1995 roku, trzy miesiące przed szturmem, w sąsiedniej stanicy Assinowskiej(Citation: 662).
+
+    Po tym, jak 6 października 1995 roku nieznani sprawcy dokonali w Groznym zamachu na dowódcę wojsk okupacyjnych Romanowa, prezydent Rosji Jelcyn 9 października i minister obrony Graczow 10 października oskarżyli o zamach zwolenników Dżochara Dudajewa, prezydenta Iczkerii.
+    Rosja zawiesiła rokowania z Iczkerią i rozkazała wojskom wznowić ofensywę(Citation: 27)(Citation: 1349).
+    14 grudnia Siły Zbrojne Iczkerii wyzwoliły Gudermes, drugie co do wielkości miasto republiki, a okupanci szturmowali je do 20 grudnia i zabili co najmniej 267 mieszkańców miasta (więcej: „Masowe zabójstwa cywilów”)(Citation: 27).
+    26 grudnia dowódca wojsk okupacyjnych Szkirko oświadczył, że śmierci ludzi winien jest ten, kto pierwszy otwiera ogień, a pierwsi atakują bojownicy armii Iczkerii(Citation: 656).
+
+    W styczniu 1996 roku rząd Rosji napisał do Sekretarza Generalnego ONZ, że Rosja od samego początku chciała załatwić sprawę rokowaniami, a zwolennicy Dżochara Dudajewa, prezydenta Iczkerii, prowokacjami zrywają proces pokojowy(Citation: 658).
+    Pod koniec stycznia premier Rosji Czernomyrdin w liście do deputowanych rosyjskiego parlamentu oskarżył o zerwanie rokowań kierownictwo Iczkerii i obiecał przed nowymi uderzeniami na republikę rozwinąć propagandę.
+    Szef rządu uprzedził, że ofiary są nieuniknione, także wśród czeczeńskich cywilów(Citation: 27).
+
+    7 maja 1996 roku załogi pięciu rosyjskich śmigłowców uderzyły rakietami w Urus-Martan, miasto na południowy zachód od Groznego, gdzie od półtora roku nie było walk, i zabiły na targu pięciu Czeczenów (więcej: „Ataki bez rozróżnienia”)(Citation: 27)(Citation: 1278).
+    Fatima Aszgerijewa, która tego dnia jechała autobusem do Urus-Martanu, w maju 1996 roku opowiedziała w Pradze trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „Nie słyszeliśmy ani jednego strzału od strony Urus-Martanu, tylko strzały ze śmigłowców”(Citation: 988).
+    10 maja rosyjscy lotnicy znów zabili w Urus-Martanie jednego Czeczena i ciężko ranili ośmioro, wśród nich czworo dzieci.
+    12 maja załogi rosyjskich śmigłowców zabiły 20-letniego Chasmagomeda Arsemikowa i raniły osiem kobiet(Citation: 27)(Citation: 988).
+
+    12 maja 1996 roku dowódca wojsk okupacyjnych Tichomirow usprawiedliwił uderzenie na Urus-Martan w programie „Wiesti” kanału telewizyjnego RTR: „Była tam jednocześnie próba sprowokowania działań wojsk federalnych [rosyjskich]… I jednocześnie ostrzał śmigłowców. Co, oczywiście, wywołało działania odwetowe wojsk federalnych”(Citation: 27).
+    13 maja urzędnicy rejonu urus-martanowskiego, kontrolowanego przez Rosję, powiedzieli w programie „Wriemia” kanału telewizyjnego ORT, że w mieście nie ma zbrojnych oddziałów i nikt nie strzelał do rosyjskich śmigłowców(Citation: 1420).
+    13, 14 i 17 maja milicjanci administracji okupacyjnej i rosyjscy wojskowi przeszukiwali domy w Urus-Martanie, ale nie znaleźli ani jednego bojownika armii Iczkerii(Citation: 27).
+
+    9 lipca 1996 roku, miesiąc po tym, jak Rosja i Iczkeria uzgodniły zawieszenie broni w Nazraniu, mieście w kontrolowanej przez Rosję Inguszetii, okupanci rozpoczęli nową ofensywę (więcej: „Fałszywy rozejm”)(Citation: 1124).
+    17 lipca, gdy rosyjscy lotnicy bombardowali okolice Szatoja i Wedeno, wsi w górach na południu Iczkerii, premier Rosji Czernomyrdin oświadczył, że Iczkeria pierwsza posunęła się do prowokacji wbrew porozumieniom podpisanym w Moskwie i Nazraniu(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie, mieście w kontrolowanym przez Rosję Dagestanie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    Trzy lata później, 21 września 1999 roku, rosyjscy lotnicy zaczęli bombardować Grozny, a 29 września armia rosyjska znów wtargnęła do republiki(Citation: 27).
+    Rosja oficjalnie nazwała nową wojnę „operacją antyterrorystyczną”(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія виставляла свої напади вимушеною відповіддю і перекладала на Ічкерію провину за війну.

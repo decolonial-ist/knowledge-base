@@ -1,37 +1,33 @@
 type: procedure
 id: C1178.T0099
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Rukojmí byli v závěrečném hlášení o trestné operaci z roku 1930 vedeni jako samostatná evidenční kolonka: velitel okupačních vojsk Severokavkazského vojenského okruhu Belov hlásil krajskému výboru strany („krajkom VKS(b)“) doslova: „Zajištěno v Čečensku: aktivního kontrarevolučního a banditského živlu 122 os., z toho pohlavárů — vůdců hnutí — 9, dobrovolně se dostavilo pohlavárů — 7, rukojmí — 35. Řadoví účastníci, kteří se dostavili dobrovolně, nejsou započteni, jsou jich stovky“(Citation: 533).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov tento řádek hlášení citují: mezi zatčenými během operace - „vůdců povstaleckého hnutí — 9, rukojmí — 35“(Citation: 125).
+    Čečenský historik A. G. Avtorchanov, který v těch letech pracoval v Čečensku a psal o tom v emigraci, popsal, proč čekisté brali rukojmí a co je čekalo: „Ke starému carskému systému brát ‚amanáty‘ (rukojmí), aby ‚bandity‘ donutili vzdát se, se čekisté uchylovali neustále, a v širším měřítku“, ale „v dějinách sovětského Čečensko-Ingušska nebyl jediný případ, kdy by při příchodu ‚bandity‘ byli ‚amanáti‘ propuštěni“; o osudu jedněch i druhých Avtorchanov píše: ten, kdo se dostavil dobrovolně, „navzdory slavnostnímu slibu zachovat mu život, – býval zastřelen, kdežto ‚amanáti‘ byli posíláni do vyhnanství na Sibiř, včetně žen a dětí“(Citation: 369).
   en: |-
     Hostages figured as a separate accounting line in the final report on the punitive operation of 1930: Belov, commander of the occupation troops of the North Caucasus Military District, reported to the krai committee of the party (the "kraikom VKP(b)") verbatim: "Seized across Chechnya: of active counter-revolutionary and bandit element, 122 people, of them ringleaders - leaders of the movement - 9; ringleaders who appeared voluntarily - 7; hostages - 35. Rank-and-file participants who appeared voluntarily are not counted, they number hundreds"(Citation: 533).
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov quote this line of the report: among those arrested in the course of the operation - "leaders of the insurgent movement - 9, hostages - 35"(Citation: 125).
     The Chechen historian A. G. Avtorkhanov, who worked in Chechnya in those years and later wrote about it in emigration, described why the Chekists took hostages and what awaited them: "To the old tsarist system of taking 'amanats' (hostages) to force 'bandits' to surrender the Chekists resorted constantly, and on a wider scale", but "in the history of Soviet Checheno-Ingushetia there was not a single case of the 'amanats' being released when the 'bandit' appeared"; of the fate of both Avtorkhanov writes: the man who appeared voluntarily, "contrary to the solemn promise to spare his life, - was shot, while the 'amanats' were exiled to Siberia, including women and children"(Citation: 369).
+  pl: |-
+    Zakładnicy figurowali jako osobna rubryka w końcowym raporcie o operacji karnej z 1930 roku: dowódca wojsk okupacyjnych Północnokaukaskiego Okręgu Wojskowego Biełow zameldował komitetowi krajowemu partii („krajkom WKP(b)”) dosłownie: „Ujęto w Czeczenii: aktywnego elementu kontrrewolucyjnego i bandyckiego 122 os., z nich hersztów — przywódców ruchu — 9, dobrowolnie stawiło się hersztów — 7, zakładników — 35. Szeregowych uczestników, którzy stawili się dobrowolnie, nie policzono, są ich setki”(Citation: 533).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow cytują ten wiersz raportu: wśród aresztowanych w czasie operacji - „przywódców ruchu powstańczego — 9, zakładników — 35”(Citation: 125).
+    Czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii, a pisał o tym na emigracji, opisał, po co czekiści brali zakładników i co ich czekało: „Do starego carskiego systemu brania «amanatów» (zakładników), by zmusić «bandytów» do poddania się, czekiści uciekali się stale, i to na szerszą skalę”, ale „w historii sowieckiej Czeczeno-Inguszetii nie było ani jednego przypadku, żeby po stawieniu się «bandyty» zwolniono «amanatów»”; o losie jednych i drugich Awtorchanow pisze: tego, kto stawił się dobrowolnie, „wbrew uroczystej obietnicy, że zachowa życie, – rozstrzeliwano, a «amanatów» zsyłano na Syberię, w tym kobiety i dzieci”(Citation: 369).
   uk: |-
     Заручники значилися окремою обліковою графою в підсумковій доповіді про каральну операцію 1930 року: командувач окупаційних військ Північно-Кавказького військового округу Бєлов доповів крайовому комітетові партії («крайком ВКП(б)») дослівно: «Вилучено по Чечні: активного контрреволюційного і бандитського елементу 122 чол., з них ватажків — керівників руху — 9, добровільно з'явилося ватажків — 7, заручників — 35. Добровільно з'явлені рядові учасники не обліковані, їх сотні»(Citation: 533).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов цитують цей рядок доповіді: серед заарештованих у ході операції - «керівників повстанського руху — 9, заручників — 35»(Citation: 125).

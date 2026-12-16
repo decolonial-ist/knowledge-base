@@ -1,31 +1,26 @@
 type: procedure
 id: C1165.T0099
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Rukojmí nebrali za trest za povstání, ale na základě podezření - dřív, než aul cokoli udělal.
+    9. ledna 1842 velitel Sunženské linie v hlášení generálu Olševskému, veliteli levého křídla Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), informoval o nařízení pro Kumyckou rovinu (nížinu severovýchodně od Čečenska): „nařídil jsem plk. Frejtagovi... bude-li podezření, že některá vesnice chce uprchnout, ihned z ní vzít velký počet amanátů s tím, aby je živili sami obyvatelé“ (amanát - člověk, kterého impérium bralo z komunity jako rukojmí; hrozba odvety vůči rukojmímu držela příbuzné i celý aul v podřízenosti)(Citation: 126).
+    Totéž hlášení přiznává, čím impérium lidi drží: „Zima a amanáti je v současné době zdržují od útěku do Čečenska“(Citation: 126).
+    Rukojmí z vajnašských společenství brala i civilní správa impéria v Gruzii - na pouhou zprávu o přechodu k odporu.
+    26. května 1841 gruzínsko-imeretský civilní gubernátor oznámil Brajkovi, správci civilních záležitostí v Zakavkazském kraji, že po zprávě o přechodu Kistů (vajnašského společenství na hranici s Gruzií) na stranu Šamila (imáma, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání) gubernský tajemník Limmerman nařídil újezdním přísedícím (úředníkům újezdní správy) „zadržet zde pod věrohodnou záminkou všechny Kisty, kteří zimovali v Tušsku a na Alvanském poli“ (Tušsko a Alvanské pole - horská oblast a rovina na severovýchodě Gruzie)(Citation: 126).
+    Nezadržovali účastníky přechodu, ale ty, kdo přišli přezimovat; záminku pro zadržení nazývá „věrohodnou“ sám dokument.
   en: |-
     Hostages were taken not as punishment for a rising but on suspicion - before an aul had done anything.
     On 9 January 1842 the commander of the Sunzha Line, in a report to general Olshevsky, commander of the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), described his order for the Kumyk plain (the lowland to the north-east of Chechnya): ""I instructed Colonel Freitag... if there is a suspicion that some village wants to flee, then at once to take from it a large number of amanats, so that the inhabitants themselves should feed them"" (an amanat is a person whom the empire took from a community as a hostage; the threat of reprisal against the one taken held the family and the whole aul in submission)(Citation: 126).
@@ -33,6 +28,13 @@ description:
     Hostages from Vainakh communities were also taken by the empire's civil administration in Georgia - on the mere news of a defection to the resistance.
     On 26 May 1841 the civil governor of Georgia-Imereti reported to Brayko, administrator of the civil department of the Transcaucasian region, that on news of the defection of the Kistins (a Vainakh community on the border with Georgia) to the side of Shamil (the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest), provincial secretary Limmerman instructed the district assessors (officials of the district administration) ""to detain here, under a plausible pretext, all the Kistins who wintered in Tusheti and on the Alvani field"" (Tusheti and the Alvani field are a mountain region and a plain in north-eastern Georgia)(Citation: 126).
     Those detained were not the ones who had defected but those who had come for the winter; the pretext for the detention is called ""plausible"" by the document itself.
+  pl: |-
+    Zakładników brano nie za karę za powstanie, lecz na podstawie podejrzenia - zanim auł cokolwiek zrobił.
+    9 stycznia 1842 roku naczelnik Linii Sunżeńskiej w raporcie dla generała Olszewskiego, naczelnika lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), doniósł o rozporządzeniu dla Równiny Kumyckiej (niziny na północny wschód od Czeczenii): „nakazałem płk. Frejtagowi... jeśli będzie podejrzenie, że któraś wieś chce uciec, to natychmiast wziąć z niej dużą liczbę amanatów, tak żeby sami mieszkańcy ich żywili” (amanat - człowiek, którego imperium zabierało ze wspólnoty jako zakładnika; groźba rozprawienia się z zabranym trzymała krewnych i cały auł w posłuszeństwie)(Citation: 126).
+    Ten sam raport przyznaje, czym imperium trzyma ludzi: „Zima i amanaci powstrzymują ich obecnie od ucieczki do Czeczenii”(Citation: 126).
+    Zakładników z wajnachskich wspólnot brała też cywilna administracja imperium w Gruzji - na samą wieść o przejściu na stronę oporu.
+    26 maja 1841 roku gruzińsko-imeretyński gubernator cywilny doniósł Brajce, zarządzającemu częścią cywilną w Kraju Zakaukaskim, że na wieść o przejściu Kistów (wajnachskiej wspólnoty na granicy z Gruzją) na stronę Szamila (imama, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi) sekretarz gubernialny Limmerman nakazał asesorom powiatowym (urzędnikom zarządu powiatu) „zatrzymać tu pod wiarygodnym pretekstem wszystkich Kistów, którzy zimowali w Tuszetii i na Polu Alwańskim” (Tuszetia i Pole Alwańskie - górska kraina i równina w północno-wschodniej Gruzji)(Citation: 126).
+    Zatrzymywano nie uczestników przejścia, lecz tych, którzy przyszli na zimowanie; pretekst do zatrzymania sam dokument nazywa „wiarygodnym”.
   uk: |-
     Заручників брали не в покарання за повстання, а за підозрою - до того, як аул щось зробив.
     9 січня 1842 року начальник Сунженської лінії рапортом генералу Ольшевському, начальнику лівого флангу Кавказької лінії (ланцюга імперських укріплень на землі нохчі), доповів про розпорядження по Кумицькій площині (рівнині на північний схід від Чечні): «я предписал полк. Фрейтагу... ежели будет подозрение, что которая либо деревня хочет бежать, то тотчас взять из нее большое число аманатов, с тем, чтобы сами жители их кормили» (аманат - людина, яку імперія забирала з громади як заручника; загроза розправи над узятим тримала рідних і весь аул у підпорядкуванні)(Citation: 126).

@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Deprivation of Electricity and Heating
-  uk: Позбавлення електрики та опалення
-  ru: Лишение электричества и отопления
+  TA0004: Defense Impairment
+name: Deprivation of Electricity and Heating
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou systematicky ničit objekty energetické infrastruktury, tepelné elektrárny a elektrická vedení, aby vytvořili podmínky neslučitelné s normálním životem.
+    Masové odpírání základních životních potřeb je formou kolektivního trestu, jejímž cílem je fyzicky i psychicky zlomit vůli společnosti k odporu.
   en: |-
     Aggressors may systematically destroy energy infrastructure facilities, thermal power plants, and power transmission lines to create conditions incompatible with normal life.
     Mass deprivation of basic necessities serves as a form of collective punishment aimed at physically and psychologically breaking the society's will to resist.
+  pl: |-
+    Agresorzy mogą systematycznie niszczyć obiekty infrastruktury energetycznej, elektrociepłownie i linie energetyczne, aby stworzyć warunki uniemożliwiające normalne życie.
+    Masowe pozbawianie podstawowych dóbr jest formą kary zbiorowej, która ma fizycznie i psychicznie złamać wolę oporu społeczeństwa.
   uk: |-
     Агресори можуть систематично руйнувати об'єкти енергетичної інфраструктури, теплоелектростанції та лінії електропередачі для створення умов, несумісних із нормальною життєдіяльністю.
     Масове позбавлення базових благ є формою колективного покарання, спрямованого на те, щоб фізично й психологічно зламати волю суспільства до опору.

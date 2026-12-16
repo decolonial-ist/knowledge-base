@@ -3,15 +3,24 @@ id: C1175
 created: 2026-08-06
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1905-10-10
 last_seen: 1913-12-31
 contributors: []
-name:
-  en: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
-  uk: 'Колективні покарання епохи абрецтва: штрафи, постій військ і висилки за Зелімхана (1905-1913)'
-  ru: 'Коллективные наказания эпохи абречества: штрафы, постой войск и высылки за Зелимхана (1905-1913)'
+name: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
 description:
+  cs: |-
+    V letech 1905-1913 Ruské impérium podnikalo represálie proti celým čečenským vesnicím: ukládalo jim pokuty, ubytovávalo v nich vojska na náklady samotných obyvatel, posílalo do vyhnanství příbuzné a stovky rodin, bouralo chutory.
+    Záminky byly dvě - revoluce roku 1905 a abrek Zelimchan.
+    Na počátku 20. století uplynulo čtyřicet let od konce kavkazské války, ale jak píšou historici J. Z. Achmadov a E. Ch. Chasmagomadov, „Čečensko bylo spravováno opatřeními příznačnými pro stav stanného práva“, v kraji přetrvával „vojensko-okupační režim“ a omezující opatření jen sílila(Citation: 125).
+    Do toho přišla první ruská revoluce let 1905-1907: 24. října 1905 bylo v celém Čečensku vyhlášeno stanné právo, od ledna 1906 začaly pracovat polní vojenské soudy(Citation: 125).
+    Druhou záminkou se stalo abrectví - imperiálním slovem „abrek“ označovali horala, kterého postavili mimo zákon a který odešel se zbraní do hor.
+    Nejznámějším z nich byl Zelimchan z vesnice Charačoj: v roce 1901 byl podle vlastních slov ženatým mužem ze zámožné rodiny s mlýnem a včelínem, ale po sporu dvou rodů kvůli námluvám ho úřady zatkly spolu se starým otcem a příbuznými; Zelimchan uprchl z vězení v Grozném a až do své smrti v roce 1913 byl pro správu hlavním nepřítelem v kraji(Citation: 125).
+    Úřady neodpovídaly jemu, ale všem - navíc platil zákaz zbraní, který „se týkal výhradně horalů a přistěhovalců a nevztahoval se na kozáky“(Citation: 125).
+    Proti jednotlivým vesnicím a celým aulovým obvodům, zaznamenávají titíž historici, „se široce uplatňovaly kolektivní tresty“(Citation: 125).
+    Takové represálie byly nezákonné i podle měřítek samotného impéria: článek 50 Haagského řádu zákonů a obyčejů pozemní války - úmluvy, kterou Ruské impérium podepsalo a ratifikovalo, - zakazoval ukládat „hromadný trest, peněžitý nebo jiný... veškerému obyvatelstvu za činy jednotlivců, za které obyvatelstvo nemůže být činěno solidárně odpovědným“(Citation: 472).
+    A vojenská směrnice z konce roku 1907 nařizovala v případě povstání „rozhánět bandy až do úplného zničení a rovněž stírat z povrchu země vesnice, které je ukrývaly, s vědomím, že takový způsob bude nejen účinnější, ale i humánnější“(Citation: 125).
+    Výsledek formuloval čečenský revolucionář Aslanbek Šeripov: „Moc terorizovala mírné obyvatelstvo a abreci terorizovali tuto moc...“(Citation: 125).
   en: |-
     In 1905-1913 the Russian Empire dealt reprisals to entire Chechen villages: it fined them, quartered troops at the residents' own expense, exiled relatives and hundreds of families, demolished hamlets.
     There were two pretexts - the revolution of 1905 and the abrek Zelimkhan.
@@ -26,6 +35,18 @@ description:
     Such reprisals were lawless even by the empire's own standards: Article 50 of the Hague Regulations on the Laws and Customs of War on Land - a convention signed and ratified by the Russian Empire - laid down: "No general penalty, pecuniary or otherwise, shall be inflicted upon the population on account of the acts of individuals for which they cannot be regarded as jointly and severally responsible"(Citation: 472).
     And a military directive of late 1907 prescribed, in the event of an uprising, to act by "scattering the bands to the point of total annihilation, and likewise wiping off the face of the earth the villages that sheltered them, bearing in mind that such a method will be not only more effective but also more humane"(Citation: 125).
     The Chechen revolutionary Aslanbek Sheripov summed up the outcome: "The authorities terrorized the peaceful population, and the abreks terrorized these authorities..."(Citation: 125).
+  pl: |-
+    W latach 1905-1913 Imperium Rosyjskie rozprawiało się z całymi czeczeńskimi wsiami: nakładało na nie grzywny, kwaterowało w nich wojska na koszt samych mieszkańców, zsyłało krewnych i setki rodzin, burzyło chutory.
+    Preteksty były dwa - rewolucja 1905 roku i abrek Zelimchan.
+    Na początku XX wieku od końca wojny kaukaskiej minęło czterdzieści lat, ale, jak piszą historycy J. Z. Achmadow i E. Ch. Chasmagomadow, „Czeczenią rządzono środkami typowymi dla stanu wojennego”, w regionie utrzymywał się „reżim wojskowo-okupacyjny”, a ograniczenia tylko się zaostrzały(Citation: 125).
+    Na to tło nałożyła się pierwsza rosyjska rewolucja 1905-1907: 24 października 1905 roku stan wojenny wprowadzono w całej Czeczenii, od stycznia 1906 roku zaczęły działać wojskowe sądy polowe(Citation: 125).
+    Drugim pretekstem byli abrecy - imperialnym słowem „abrek” nazywano górala, którego wyjęto spod prawa i który odszedł w góry z bronią.
+    Najbardziej znanym z nich był Zelimchan ze wsi Characzoj: w 1901 roku, według jego własnych słów, był człowiekiem z rodziną, z zamożnego domu z młynem i pasieką, ale po kłótni dwóch rodów o swaty władze aresztowały go razem ze starym ojcem i krewnymi; Zelimchan uciekł z grozneńskiego więzienia i dopóki nie zginął w 1913 roku, był dla administracji głównym wrogiem w regionie(Citation: 125).
+    Władza odpowiadała nie jemu, lecz wszystkim - w dodatku obowiązywał zakaz posiadania broni, który „dotyczył wyłącznie górali i ludności napływowej i nie obejmował Kozaków”(Citation: 125).
+    Wobec poszczególnych wsi i całych okręgów aułowych, jak odnotowują ci sami historycy, „szeroko stosowano kary zbiorowe”(Citation: 125).
+    Takie rozprawianie się z ludźmi było bezprawne nawet według miar samego imperium: artykuł 50 Regulaminu haskiego dotyczącego praw i zwyczajów wojny lądowej - konwencji podpisanej i ratyfikowanej przez Imperium Rosyjskie, - stanowił: „Żadna zbiorowa kara pieniężna lub inna nie może być nałożoną na ludność za postępki jednostek, za które nie można jej czynić solidarnie odpowiedzialną”(Citation: 472).
+    A wojskowa dyrektywa z końca 1907 roku nakazywała w razie powstania działać, „rozpraszając bandy aż do całkowitego zniszczenia, a także ścierając z powierzchni ziemi wsie, które je ukrywały, pamiętając, że taki sposób będzie nie tylko skuteczniejszy, ale i bardziej humanitarny”(Citation: 125).
+    Podsumował to czeczeński rewolucjonista Asłanbek Szeripow: „Władza terroryzowała ludność cywilną, a abrecy terroryzowali tę władzę...”(Citation: 125).
   uk: |-
     У 1905-1913 роках Російська імперія розправлялася з цілими чеченськими селами: штрафувала їх, ставила війська на постій коштом самих жителів, висилала родичів і сотні сімей, зносила хутори.
     Приводів було два - революція 1905 року і абрек Зелімхан.

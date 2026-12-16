@@ -1,31 +1,28 @@
 type: procedure
 id: C0038.T0158
 campaign:
-  C0038:
-    en: Creation of the Little Russian Governorate-General (1801–1811)
-    uk: Створення Малоросійського генерал-губернаторства (1801–1811)
-    ru: Создание Малороссийского генерал-губернаторства (1801–1811)
+  C0038: Creation of the Little Russian Governorate-General (1801–1811)
 created: 2026-08-06
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0158:
-    en: Territorial Marking with Imperial Symbols
-    uk: Маркування території імперськими символами
-    ru: Маркировка территории имперскими символами
-people: ukrainians
+  T0158: Territorial Marking with Imperial Symbols
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Ruské impérium v letech 1804-1811 postavilo v centru Poltavy litinový Monument slávy na památku svého vítězství nad armádou Karla XII. z 27. června 1709 - za peníze samotného města a podle projektu poslaného z Petrohradu.
+    Osobním ukazem pro Senát z 11. září 1804 „O ponechání vesnic, které byly v držení města Poltavy, ve státní správě a o uvolnění příjmů z nich vybíraných do správy tamního generálního gubernátora na stavbu monumentu v Poltavě na památku 27. června 1709“ byly městské příjmy určeny na monument: „společnost poltavských občanů prosbou podanou generálnímu gubernátorovi knížeti Kurakinovi určila všechny tyto příjmy na stavbu monumentu v Poltavě na památku dne pro Rusko nezapomenutelného, 27. června 1709, a proto nařizujeme: jak příjmy, které se mají vyplatit nyní, tak i ty, které se budou ve prospěch tohoto města vybírat napříště, uvolňovat do správy tamního generálního gubernátora, dokud nebude započatý monument zcela dokončen“(Citation: 437).
+    Druhým aktem, osobním reskriptem maloruskému generálnímu gubernátorovi z 9. května 1805 „O zřízení monumentu na památku vítězství, které u Poltavy vybojoval císař Petr Veliký“, poslal císař hotový projekt a nařídil stavět: „posílám vám tímto plány tohoto monumentu, které byly sestaveny zde, a ukládám vám... přistoupit k jeho zřízení na místě, s výjimkou bronzových ozdob, které k němu patří a které budou zhotoveny zvlášť zde a dopraveny na místo určení“(Citation: 437).
+    Platí tedy Poltava, a o tom, jak bude znamení na její zemi vypadat, rozhoduje Petrohrad - až po bronz, který odlévají tamtéž a posílají hotový.
+    Základy monumentu položili 27. června 1804, litinový sloup postavili v květnu 1809 pod vedením Moskvina, inženýra Luhanského závodu, a celý soubor odhalili 27. června 1811, k dalšímu výročí bitvy(Citation: 432)(Citation: 442).
+    Na medailonu horního čtverce podstavce, v prstenci z hada mezi dvěma toulci, stálo „27. dne června roku 1709“, na protější straně - „Dokončen roku 1809“(Citation: 432): datum cizího vítězství bylo učiněno datem samotného místa.
+    Oba nápisy spolu s bronzovými basreliéfy zmizely roku 1901 - předrevoluční soupis to zaznamenává stroze: „Tento nápis i předchozí byly zničeny roku 1901 a tehdy byly také, neznámo kým, odneseny bronzové basreliéfy, které je obklopovaly“(Citation: 432); obnovili je až při generální opravě roku 1953(Citation: 442).
+    Monument stojí v Poltavě dodnes: k srpnu 2026 je veden jako památka národního významu pod ochranným číslem 160010-N(Citation: 441), Ukrajinský institut národní paměti dopisem z 29. července 2024 doporučil jej demontovat(Citation: 439), ale o památkách národního významu rozhoduje vláda a v seznamu takových rozhodnutí ke dni 20. května 2026 monument není(Citation: 440).
   en: |-
     In 1804-1811 the Russian Empire put up a cast-iron Monument of Glory in the center of Poltava in memory of its victory over the army of Charles XII on 27 June 1709 - with the city's own money and to a design sent from St. Petersburg.
     By the imperial decree to the Senate of 11 September 1804, "On leaving the villages formerly owned by the city of Poltava under state administration and on releasing the income collected from them to the local Governor-General for the construction in Poltava of a monument in memory of 27 June 1709," the city's revenues were assigned to the monument: "the community of Poltava citizens, through a petition submitted to Governor-General Prince Kurakin, has designated all these revenues for the construction in Poltava of a monument in memory of the day unforgettable for Russia, 27 June 1709, and so we command: the revenues now due for payment, as well as those henceforth collected in favor of this city, shall be released to the local Governor-General until the monument that has been begun is completely finished"(Citation: 437).
@@ -35,6 +32,15 @@ description:
     On the medallion of the upper square of the pedestal, inside a serpent ring between two quivers, stood "June the 27th, 1709," and on the opposite side - "Finished in 1809"(Citation: 432): the date of someone else's victory was made into the date of the place itself.
     Both inscriptions, together with the bronze bas-reliefs, disappeared in 1901 - the pre-revolutionary survey records it tersely: "This inscription and the preceding one were destroyed in 1901, and at the same time the bronze bas-reliefs that surrounded them were taken by persons unknown"(Citation: 432); they were restored only during the capital repairs of 1953(Citation: 442).
     The monument still stands in Poltava: as of August 2026 it is listed as a monument of national significance under heritage protection number 160010-Н(Citation: 441), the Ukrainian Institute of National Remembrance recommended dismantling it in a letter of 29 July 2024(Citation: 439), but decisions on monuments of national significance are made by the government, and the list of such decisions as of 20 May 2026 does not include the monument(Citation: 440).
+  pl: |-
+    Imperium Rosyjskie w latach 1804-1811 postawiło w centrum Połtawy żeliwny Pomnik Chwały na pamiątkę swojego zwycięstwa nad armią Karola XII 27 czerwca 1709 roku - za pieniądze samego miasta i według projektu przysłanego z Petersburga.
+    Imiennym ukazem do Senatu z 11 września 1804 roku „O pozostawieniu wsi, które były własnością miasta Połtawy, w zarządzie skarbu i o przekazywaniu zbieranego z nich dochodu do dyspozycji tamtejszego Generał-Gubernatora na budowę w Połtawie pomnika na pamiątkę 27 czerwca 1709 roku” dochody miasta przeznaczono na pomnik: „społeczność obywateli połtawskich, przez prośbę złożoną do Generał-Gubernatora Kniazia Kurakina, wszystkie te dochody przeznaczyła na budowę w Połtawie pomnika na pamiątkę niezapomnianego dla Rosji dnia, 27 czerwca 1709 roku, więc rozkazujemy: zarówno dochody należne do wypłaty teraz, jak i te, które będą zbierane na rzecz tego miasta w przyszłości, przekazywać do dyspozycji tamtejszego Generał-Gubernatora, dopóki rozpoczęty pomnik nie zostanie całkowicie ukończony”(Citation: 437).
+    Drugim aktem, imiennym reskryptem do generał-gubernatora małorosyjskiego z 9 maja 1805 roku „O budowie pomnika na pamiątkę zwycięstwa odniesionego pod Połtawą przez Cesarza Piotra Wielkiego”, cesarz przysłał gotowy projekt i polecił budować: „przesyłam wam przy tym plany tego pomnika, sporządzone tutaj, i polecam wam... przystąpić do jego budowy na miejscu, z wyjątkiem należących do niego ozdób z brązu, które zostaną osobno wykonane tutaj i dostarczone na miejsce przeznaczenia”(Citation: 437).
+    To znaczy płaci Połtawa, a o tym, jak będzie wyglądał znak na jej ziemi, decyduje Petersburg - aż po brąz, który odlewa się tam i przysyła gotowy.
+    Kamień węgielny pod pomnik położono 27 czerwca 1804 roku, żeliwną kolumnę postawiono w maju 1809 roku pod kierunkiem inżyniera Zakładu Ługańskiego Moskwina, a cały zespół odsłonięto 27 czerwca 1811 roku, na kolejną rocznicę bitwy(Citation: 432)(Citation: 442).
+    Na medalionie górnego kwadratu piedestału, w pierścieniu-wężu między dwoma kołczanami, widniało „Czerwca 27 dnia 1709 roku”, po przeciwnej stronie - „Ukończony w 1809 roku”(Citation: 432): datę cudzego zwycięstwa uczyniono datą samego miejsca.
+    Oba napisy razem z brązowymi płaskorzeźbami zniknęły w 1901 roku - przedrewolucyjny spis odnotowuje to zdawkowo: „Ten napis i poprzedni zniszczono w 1901 roku i wtedy też, nie wiadomo przez kogo, zabrano otaczające je brązowe płaskorzeźby”(Citation: 432); przywrócono je dopiero podczas remontu kapitalnego w 1953 roku(Citation: 442).
+    Pomnik stoi w Połtawie do dziś: według stanu na sierpień 2026 roku figuruje jako zabytek o znaczeniu narodowym pod numerem ochronnym 160010-N(Citation: 441), Ukraiński Instytut Pamięci Narodowej pismem z 29 lipca 2024 roku zalecił jego demontaż(Citation: 439), ale decyzje w sprawie zabytków o znaczeniu narodowym podejmuje rząd, a w wykazie takich decyzji według stanu na 20 maja 2026 roku pomnika nie ma(Citation: 440).
   uk: |-
     Російська імперія в 1804-1811 роках поставила в центрі Полтави чавунний Монумент Слави на пам'ять про свою перемогу над армією Карла XII 27 червня 1709 року - коштом самого міста і за проєктом, надісланим з Петербурга.
     Іменним указом Сенату від 11 вересня 1804 року «Про залишення сіл, що були у володінні міста Полтави, в казенному віданні та про відпуск зібраного з них доходу у відання тамтешнього генерал-губернатора для спорудження в Полтаві монумента на пам'ять 27 червня 1709 року» міські доходи були звернені на монумент: «товариство громадян полтавських, через подане до генерал-губернатора князя Куракіна прохання, всі ці доходи призначило на побудову в Полтаві монумента на пам'ять незабутнього для Росії дня, 27 червня 1709 року, то й повеліваємо: як нині належні до видачі, так і надалі збирані на користь цього міста доходи відпускати у відання тамтешнього генерал-губернатора, доки розпочатий монумент буде цілком закінчений»(Citation: 437).

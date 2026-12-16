@@ -1,34 +1,28 @@
 type: procedure
 id: C1176.T0162.003
 campaign:
-  C1176:
-    en: 'Sovietization of Chechnya: revkoms in place of Soviets, punitive operations and Cheka executions (1920-1924)'
-    uk: 'Радянізація Чечні: ревкоми замість Рад, каральні операції та розстріли ЧК (1920-1924)'
-    ru: 'Советизация Чечни: ревкомы вместо Советов, карательные операции и расстрелы ЧК (1920-1924)'
+  C1176: 'Sovietization of Chechnya: revkoms in place of Soviets, punitive operations and Cheka executions (1920-1924)'
 created: 2026-08-08
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.003:
-    en: Killing of Prisoners and Detainees
-    uk: Вбивство полонених і затриманих
-    ru: Убийство пленных и задержанных
-people: nokhchi
+  T0162.003: Killing of Prisoners and Detainees
+people: Nokhchi
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Zvláštní oddělení Kavkazské pracovní armády provádělo masové popravy zastřelením bez kontroly i ze strany vlastního velení: komisař armády Vračev si stěžoval, že o nich „...není téměř nic známo nejen Revolučnímu tribunálu nebo Politickému oddělení armády, ale ani mně, ani veliteli armády“(Citation: 125).
+    Při odzbrojování v květnu 1922 lidi nejdřív zajímali, potom stříleli: „bylo zajato a zastřeleno až 30 ‚banditů‘, jejichž majetek úřady zkonfiskovaly“(Citation: 125).
   en: |-
     The special department of the Caucasus Labor Army carried out mass shootings uncontrolled even by its own command: army commissar Vrachev complained that of them "...almost nothing is known not only to the Revolutionary Tribunal or the Political Department of the army, but to me or the army commander either"(Citation: 125).
     During the disarmament of May 1922 people were first captured and then shot: "up to 30 'bandits' were captured and shot, and their property was confiscated by the authorities"(Citation: 125).
+  pl: |-
+    Wydział Specjalny Kaukaskiej Armii Pracy prowadził masowe rozstrzeliwania bez kontroli nawet ze strony własnego dowództwa: komisarz armii Wraczew skarżył się, że o nich „...prawie nic nie wiadomo nie tylko Trybunałowi Rewolucyjnemu czy Wydziałowi Politycznemu armii, ale ani mnie, ani dowódcy armii”(Citation: 125).
+    Przy rozbrajaniu w maju 1922 roku ludzi najpierw chwytano, potem rozstrzeliwano: „schwytano i rozstrzelano do 30 «bandytów», których mienie władze skonfiskowały”(Citation: 125).
   uk: |-
     Особливий відділ Кавказької трудової армії вів масові розстріли безконтрольно навіть для власного командування: комісар армії Врачев скаржився, що про них «...майже нічого не відомо не тільки Ревтрибуналу чи Політичному відділу армії, а й ні мені, ні командувачу армії»(Citation: 125).
     Під час роззброєння у травні 1922 року людей спочатку брали, потім розстрілювали: «було захоплено і розстріляно до 30 «бандитів», чиє майно влада конфіскувала»(Citation: 125).

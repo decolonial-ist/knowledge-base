@@ -3,15 +3,19 @@ id: C1117
 created: 2026-06-14
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1631-01-01
 last_seen: 1640-12-31
 contributors: []
-name:
-  en: Police Registration and Restriction of Settlement (1631–1640)
-  uk: Поліцейський облік та обмеження розселення (1631–1640)
-  ru: Полицейский учет и ограничение расселения (1631–1640)
+name: Police Registration and Restriction of Settlement (1631–1640)
 description:
+  cs: |-
+    Okupační správa Moskevského carství zavedla přísnou statistickou kontrolu a omezila právo společenství Nochčiů (Okočanů, Mičkizanů a Šibuťanů) volně se pohybovat po území, které ovládala.
+    V roce 1631 car Michail Fjodorovič vydal prikazu Kazaňského paláce ukaz o soupisu příchozího obyvatelstva Těrského města a přímo zakázal, aby tam volně žili nepovolení přistěhovalci.
+    Dokument nařizoval zjišťovat osoby, „kterým nebude možné věřit“, a takové lidi „dát z Těrského města vyhánět a nařídit jim, aby odjeli, odkud kdo přijel, aby se od nich městu nestalo nic zlého“(Citation: 92).
+    Aby tento mechanismus fungoval, prováděla metropole pravidelně úplnou demografickou evidenci.
+    Ve státním soupisu sloužících lidí v oblasti prikazu Kazaňského paláce na rok 1637 ústřední moc podrobně zaznamenala počet obyvatel, včetně 350 sloužících „okockých lidí“ a 680 příchozích „Okočanů a Tatarů a Mičkizanů a Šibuťanů“(Citation: 82).
+    V roce 1640 z nařízení těrského vojevody těrský bojarský syn P. Lukin a písař F. Bělkov sestavili podrobný jmenný soupis obyvatel slobod a přísně zaevidovali každý dvůr podřízených Nochčiů (Okočanů), aby zajistili stálý dozor(Citation: 92)(Citation: 82).
   en: |-
     The occupation administration of the Tsardom of Muscovy introduced rigid statistical control and restricted the right of the Nokhchi societies (Okochans, Michkiz, and Shibut) to free movement within the controlled territory.
     In 1631, Tsar Mikhail Fedorovich issued a decree to the Prikaz of the Kazan Palace on a census of the newcomer population of the town of Terki, directly prohibiting the free residence of unsanctioned migrants.
@@ -19,6 +23,13 @@ description:
     To implement this mechanism, the metropole regularly conducted a total demographic accounting.
     In the state register of serving people for the region of the Prikaz of the Kazan Palace for 1637, the central authorities recorded in detail the number of inhabitants, including 350 serving «Okotsk people» and 680 newcomer «Okochans, and Tatars, and Michkiz, and Shibut»(Citation: 82).
     In 1640, on the orders of the Terek voivode, the Terek syn boyarsky P. Lukin and the clerk F. Belkov compiled a detailed name-by-name register of the population of the slobodas, rigidly documenting every household of the subordinated Nokhchi (Okochans) to ensure constant surveillance(Citation: 92)(Citation: 82).
+  pl: |-
+    Administracja okupacyjna Carstwa Moskiewskiego wprowadziła ścisłą kontrolę statystyczną i ograniczyła prawo społeczności Nochczi (Okoczan, Miczkizan i Szybutan) do swobodnego przemieszczania się na kontrolowanym przez siebie terytorium.
+    W 1631 roku car Michał Fiodorowicz wydał dla Prikazu Pałacu Kazańskiego ukaz o spisie ludności napływowej Grodu Terskiego i wprost zakazał swobodnego zamieszkiwania przybyszom bez zezwolenia.
+    W dokumencie nakazano wykrywać osoby, „którym nie będzie można wierzyć”, i takich ludzi „kazać wysyłać precz z Grodu Terskiego i kazać im jechać tam, skąd kto przyjechał, żeby grodowi nie stało się od nich nic złego”(Citation: 92).
+    Aby ten mechanizm działał, metropolia regularnie prowadziła całkowitą ewidencję ludności.
+    W państwowym wykazie ludzi służebnych z obszaru podległego Prikazowi Pałacu Kazańskiego na 1637 rok władza centralna szczegółowo zapisała liczbę mieszkańców, w tym 350 służebnych „ludzi okockich” i 680 przybyłych „Okoczan, Tatarów, Miczkizan i Szybutan”(Citation: 82).
+    W 1640 roku na polecenie wojewody terskiego terski syn bojarski P. Łukin i pisarz F. Biełkow sporządzili szczegółowy imienny wykaz ludności słobód i ściśle zewidencjonowali każde gospodarstwo podporządkowanych Nochczi (Okoczan), by zapewnić stały nadzór(Citation: 92)(Citation: 82).
   uk: |-
     Окупаційна адміністрація Московського царства запровадила жорсткий статистичний контроль та обмежила право на вільне пересування товариств Нохчі (Окочан, Мічкізян і Шибутян) на підконтрольній території.
     1631 року цар Михайло Федорович видав указ до приказу Казанського палацу про перепис прийшлого населення Терського міста, прямо заборонивши вільне проживання несанкціонованих переселенців.

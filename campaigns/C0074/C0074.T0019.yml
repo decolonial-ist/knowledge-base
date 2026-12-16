@@ -1,34 +1,38 @@
 type: procedure
 id: C0074.T0019
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-04-27
 modified: 2026-10-27
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: ukrainians
+  T0019: Military Intervention
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors:
-- en: Palii Svitodar
-  uk: Палій Світодар
-  ru: Палий Светодар
+- Palii Svitodar
 description:
+  cs: |-
+    Ofenziva Ukrajinského frontu Rudé armády v plném rozsahu na začátku roku 1919, jejímž cílem bylo znovu se zmocnit ukrajinských měst po odchodu rakousko-německých vojsk(Citation: 22).⏎V létě 1919 na Ukrajinu útočila i bílá armáda - Ozbrojené síly jihu Ruska v čele s generálem Děnikinem(Citation: 248).
+    Ofenziva Děnikinovy bílé armády na Kyjev probíhala pod heslem obnovy „jednotného a nedělitelného Ruska“(Citation: 22).
+    30. srpna 1919 Kyjev, který rudí opustili téměř bez boje, obsadila spojená ukrajinská vojska - 1. a 3. sbor Ukrajinské haličské armády (UHA) a Záporožská skupina armády Ukrajinské lidové republiky (UNR) pod společným velením haličského generála Kravse; na 16 hodin následujícího dne, neděle 31. srpna, Kravs naplánoval na Chreščatyku slavnostní přehlídku ukrajinských vojsk za účasti předsedy Direktoria UNR Symona Petljury(Citation: 25).
+    Den poté, co ukrajinské armády vstoupily do hlavního města, obsadila Kyjev i Děnikinova vojska pod velením generála Bredova a ukrajinské jednotky silou vytlačila(Citation: 25).
+    Události 31. srpna 1919 dostaly název „Kyjevská katastrofa“(Citation: 25)(Citation: 22).
+    Katastrofou se ten den stal pro ukrajinské armády a státnost UNR: hlavní město, které den předtím obsadily, ztratily za jediný den, při ozbrojeném střetu na Dumském náměstí byli zabití a ranění, několik set lidí padlo do zajetí(Citation: 25).
+    Historici Ústavu dějin Ukrajiny Národní akademie věd docházejí k závěru: „zpočátku úspěšná operace ukrajinských vojsk skončila bolestnou porážkou“.
+    O následcích píší: katastrofa „působila na ukrajinskou armádu demoralizujícím způsobem a prohloubila rozpory ve strategických cílech“ dvou ukrajinských politických vedení - naddněperského a haličského(Citation: 25).⏎Průběh dne je znám z deníku Vrchního velitelství - štábu Ukrajinské haličské armády.
+    Ráno 31. srpna štáb popsal takto: v 8 hodin Děnikinovy jednotky vstoupily do města, „zdá se, že přes prostřední neobsazený most a také přes železniční most, kam přejelo několik obrněných vlaků“, a rozmístily se na jihovýchodních předměstích(Citation: 495).
+    Služebně nejstarší z haličských velitelů otaman Vimetal se s Děnikinovými veliteli dohodl na dočasné demarkační linii, ale mezi 16. a 17. hodinou k městské dumě, kterou už obsadili Haličané, přišel Děnikinův generál Stackelberg s delegací důstojníků a oddílem 100-200 mužů; Kravs požadoval, aby je odvedli za dohodnutou linii(Citation: 495).
+    Rozuzlení štáb zapsal takto: shromážděný dav, „který věděl o přítomnosti Děnikinových vojsk v Kyjevě, požadoval, aby na dumě byla vedle ukrajinské vlajky, kterou jsme tam už vztyčili, vyvěšena i vlajka ruská“, a Kravs, „aby uklidnil dav, v němž bylo mnoho bývalých ruských důstojníků“, to povolil s odůvodněním „jako prapor společného boje obou armád proti bolševikům“(Citation: 495).
+    Jednotky Záporožské skupiny, které procházely kolem dumy, „strhly ruskou vlajku“; začala střelba - Děnikinovy oddíly napadly haličské jednotky rozptýlené po městě a podle téhož zápisu na ně ze střech a balkonů střílelo i „civilní obyvatelstvo“(Citation: 495).
+    Výsledek dne podle deníku: „10 zabitých kozáků“, odzbrojený štáb III. haličského sboru a jedenáct jeho setnin, děla Záporožské skupiny zanechaná ve městě; Děnikinovy síly Kravs odhadl „přinejmenším na dvě divize“(Citation: 495).
+    K bitvě o město nedošlo: po střelbě u dumy vypukla „velká panika“ - několik útvarů bylo odzbrojeno, ostatní se probojovaly ven z města; štáb shrnul: „jednotný odpor nebyl kvůli zmíněné panice možný“(Citation: 495).
+    Kravs vyjel jednat s Bredovem a už cestou potkal „silné kolony dobrovolníků [vojáků Děnikinovy Dobrovolnické armády]“, které pochodovaly na město(Citation: 495).⏎Kyjev zůstal v rukou děnikinců.
+    V noci na 1. září Kravs s Bredovem podepsal dohodu o stažení haličských jednotek; ke 2. září se vojska skupiny shromažďovala už na linii Ihnativka - Vasylkiv(Citation: 495).
+    O stažení rozhodlo velení: střelci skupiny podle zápisu z 1. září, „silně sklíčení posledními událostmi, požadují nový útok na Kyjev“(Citation: 495).⏎Na podzim 1919 přešla Rudá armáda do protiofenzivy, tentokrát už proti Děnikinovým vojskům(Citation: 22).
   en: |-
     A full-scale offensive by the Ukrainian Front of the Red Army in early 1919 to recapture Ukrainian cities after the withdrawal of Austro-German troops(Citation: 22).⏎In the summer of 1919 Ukraine was also under attack by the White army - the Armed Forces of South Russia led by General Denikin(Citation: 248).
     The advance of Denikin's White army on Kyiv ran under the slogan of restoring a "united and indivisible Russia"(Citation: 22).
@@ -47,6 +51,24 @@ description:
     Kravs set out to negotiate with Bredov and already on his way met "strong columns of volunteers [soldiers of Denikin's Volunteer Army]" marching on the city(Citation: 495).⏎Kyiv remained with Denikin's forces.
     On the night of September 1 Kravs signed with Bredov an agreement on the withdrawal of the Galician units; by September 2 the group's troops were already assembling on the Ihnativka - Vasylkiv line(Citation: 495).
     The withdrawal was the command's decision: the riflemen of the group, according to the entry for September 1, "deeply dispirited by the recent events, demand a new offensive on Kyiv"(Citation: 495).⏎In the fall of 1919 the Red Army went over to a counteroffensive, now against Denikin's forces(Citation: 22).
+  pl: |-
+    Pełnoskalowa ofensywa Frontu Ukraińskiego Armii Czerwonej na początku 1919 roku w celu ponownego zagarnięcia ukraińskich miast po odejściu wojsk austriacko-niemieckich(Citation: 22).⏎Latem 1919 roku na Ukrainę nacierała także biała armia - Siły Zbrojne Południa Rosji z generałem Denikinem na czele(Citation: 248).
+    Natarcie białej armii Denikina na Kijów szło pod hasłem przywrócenia „jednej i niepodzielnej Rosji”(Citation: 22).
+    30 sierpnia 1919 roku Kijów, niemal bez walki opuszczony przez czerwonych, zajęły połączone wojska ukraińskie - 1 i 3 korpus Ukraińskiej Armii Halickiej (UHA) oraz Grupa Zaporoska armii Ukraińskiej Republiki Ludowej pod wspólnym dowództwem halickiego generała Krausa; na godzinę 16 następnego dnia, niedzieli 31 sierpnia, Kraus wyznaczył na Chreszczatyku uroczystą defiladę wojsk ukraińskich z udziałem przewodniczącego Dyrektoriatu Ukraińskiej Republiki Ludowej Symona Petlury(Citation: 25).
+    Nazajutrz po tym, jak armie ukraińskie weszły do stolicy, Kijów zajęły także wojska Denikina pod dowództwem generała Bredowa, siłą wypierając oddziały ukraińskie(Citation: 25).
+    Wydarzenia 31 sierpnia 1919 roku otrzymały nazwę „katastrofa kijowska”(Citation: 25)(Citation: 22).
+    Katastrofą dzień ten stał się dla armii ukraińskich i państwowości Ukraińskiej Republiki Ludowej: zajętą dzień wcześniej stolicę straciły w ciągu doby, w starciu zbrojnym na placu Dumskim byli zabici i ranni, kilkaset osób trafiło do niewoli(Citation: 25).
+    Historycy Instytutu Historii Ukrainy Narodowej Akademii Nauk stwierdzają: „udana początkowo operacja wojsk ukraińskich obróciła się w bolesną klęskę”.
+    O skutkach piszą: katastrofa „wpłynęła demoralizująco na armię ukraińską i pogłębiła rozbieżności w celach strategicznych” dwóch ukraińskich kierownictw politycznych - naddnieprzańskiego i halickiego(Citation: 25).⏎Przebieg dnia jest znany z dziennika Naczelnej Komendy - sztabu Ukraińskiej Armii Halickiej.
+    Ranek 31 sierpnia sztab opisał tak: o godzinie 8 oddziały Denikina weszły do miasta, „zdaje się, przez środkowy nieobsadzony most, a także przez most kolejowy, którym przejechało kilka pociągów pancernych”, i rozlokowały się na południowo-wschodnich przedmieściach(Citation: 495).
+    Najstarszy rangą z halickich dowódców otaman Wimetal uzgodnił z dowódcami Denikina tymczasową linię demarkacyjną, ale między godziną 16 a 17 pod Dumę miejską, zajętą już przez Haliczan, podszedł generał Denikina Stackelberg z delegacją oficerów i oddziałem liczącym 100-200 ludzi; Kraus zażądał wycofania ich za uzgodnioną linię(Citation: 495).
+    Finał sztab zapisał tak: zgromadzony tłum, „wiedząc o obecności wojsk Denikina w Kijowie, zażądał wywieszenia na Dumie flagi rosyjskiej obok zatkniętej tam już przez nas ukraińskiej”, a Kraus, „żeby uspokoić tłum, w którym było wielu byłych oficerów rosyjskich”, pozwolił na to z uzasadnieniem „jako sztandar wspólnej walki obu armii przeciw bolszewikom”(Citation: 495).
+    Przechodzące obok Dumy oddziały Grupy Zaporoskiej „zerwały rosyjską flagę”; zaczęła się strzelanina - oddziały Denikina napadły na rozproszone po mieście oddziały halickie, a ogień do nich, według tego samego zapisu, prowadziła z dachów i balkonów także „ludność cywilna”(Citation: 495).
+    Bilans dnia w dzienniku: „10 zabitych kozaków”, rozbrojony sztab III korpusu halickiego i jedenaście jego sotni, porzucone w mieście działa Grupy Zaporoskiej; siły Denikina Kraus ocenił „co najmniej na dwie dywizje”(Citation: 495).
+    Do bitwy o miasto nie doszło: po strzelaninie pod Dumą wybuchła „wielka panika” - kilka pododdziałów zostało rozbrojonych, pozostałe z walką wyszły za miasto; sztab podsumował: „jednolity opór z powodu wspomnianej paniki był niemożliwy”(Citation: 495).
+    Kraus wyjechał na rokowania do Bredowa i już po drodze napotkał „silne kolumny ochotników [żołnierzy Armii Ochotniczej Denikina]”, maszerujące na miasto(Citation: 495).⏎Kijów pozostał w rękach denikinowców.
+    W nocy na 1 września Kraus podpisał z Bredowem porozumienie o wyprowadzeniu oddziałów halickich; do 2 września wojska grupy zbierały się już na linii Ihnatówka - Wasylków(Citation: 495).
+    Decyzję o wyprowadzeniu podjęło dowództwo: strzelcy grupy, według zapisu z 1 września, „mocno przygnębieni ostatnimi wydarzeniami, żądają nowego natarcia na Kijów”(Citation: 495).⏎Jesienią 1919 roku Armia Czerwona przeszła do kontrofensywy już przeciw wojskom Denikina(Citation: 22).
   uk: |-
     Повномасштабний наступ Українського фронту Червоної армії на початку 1919 року для повторного захоплення українських міст після відходу австро-німецьких військ(Citation: 22).⏎Влітку 1919 року на Україну наступала й біла армія - Збройні сили Півдня Росії на чолі з генералом Денікіним(Citation: 248).
     Наступ білої армії Денікіна на Київ ішов під гаслом відновлення «єдиної та неподільної Росії»(Citation: 22).

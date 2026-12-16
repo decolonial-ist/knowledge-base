@@ -1,29 +1,17 @@
 type: procedure
 id: C0106.T0165
 campaign:
-  C0106:
-    en: 'Irpin: Shooting the Evacuation (2022)'
-    uk: 'Ірпінь: розстріл евакуації (2022)'
-    ru: 'Ирпень: расстрел эвакуации (2022)'
+  C0106: 'Irpin: Shooting the Evacuation (2022)'
 created: 2026-08-16
 modified: 2026-09-18
 version: '1.0'
 technique:
-  T0165:
-    en: Indiscriminate Attacks
-    uk: Невибіркові напади
-    ru: Неизбирательные нападения
-people: ukrainians
+  T0165: Indiscriminate Attacks
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: ''

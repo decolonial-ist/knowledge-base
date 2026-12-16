@@ -3,15 +3,18 @@ id: C1110
 created: 2026-06-12
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1588-01-01
 last_seen: 1623-01-01
 contributors: []
-name:
-  en: Founding and Fortification of the Terek Town (1588–1623)
-  uk: Закладення та зміцнення Терського міста (1588–1623)
-  ru: Закладка и укрепление Терского города (1588–1623)
+name: Founding and Fortification of the Terek Town (1588–1623)
 description:
+  cs: |-
+    Okupační správa Moskevského carství založila při ústí řeky Těrek novou vojenskou základnu, aby kontrolovala přilehlá území včetně území Nochčiů.
+    Historička J. N. Kuševová píše, že základnu „stavěli v letech 1588-1589... Michajlo Burcev a Kelar Protasjev... hlavní sílu její posádky tvořili střelci vyzbrojení ‚ohnivým bojem‘, ručnicemi“(Citation: 83).
+    Infrastruktura základny se plánovitě rozšiřovala: historici A. S. Kulikov a V. A. Runov uvádějí, že „na počátku 17. století... se Těrské městečko proměnilo v dosti silnou pevnost. Její dělostřelectvo čítalo 40 velkých děl a posádka – více než tisíc střelců a kozáků“(Citation: 65).
+    Aby správa své pozice udržela, usazovala tam další vojáky: historička I. Ch. Tchamokovová uvádí, že „v roce 1589, brzy poté, co bylo město postaveno, tam mělo být z Astrachaně posláno 800 střelců a kozáků, ale astrachaňský vojevoda poslal jen 600 lidí“(Citation: 85).
+    Na tomto území se usazoval stálý vojenský kontingent placený státem: historička I. Ch. Tchamokovová cituje carský ukaz, podle něhož „byl v roce 1623 ‚na prosbu těrských a grebenských kozáků‘ na Těrek poslán carský ukaz o vyplacení žoldu 30 atamanům a 470 řadovým kozákům“(Citation: 85).
   en: |-
     The occupation administration of the Tsardom of Muscovy established a new military base at the mouth of the Terek River to control the adjacent territories, including the lands of the Nokhchi.
     Historian E. N. Kusheva writes that the base "was built in 1588–1589... by Mikhailo Burtsev and Kelar Protasyev... the main force of its garrison consisted of streltsy armed with 'fire combat' — pishchal firearms"(Citation: 83).
@@ -20,6 +23,12 @@ description:
     Tkhamokova notes that "in 1589, soon after the town was built, 800 streltsy and Cossacks were to be sent there from Astrakhan, but the Astrakhan voivode sent only 600 men"(Citation: 85).
     A permanent military contingent on state provision was entrenched in this territory: historian I. Kh.
     Tkhamokova cites a tsar's decree according to which "in 1623, 'upon the petition of the Terek and Greben Cossacks,' a tsar's decree was sent to the Terek ordering the payment of salaries to 30 atamans and 470 rank-and-file Cossacks"(Citation: 85).
+  pl: |-
+    Administracja okupacyjna Carstwa Moskiewskiego założyła nową bazę wojskową u ujścia rzeki Terek, by kontrolować przyległe terytoria, w tym ziemie Nochczi.
+    Historyczka J. N. Kuszewa pisze, że bazę „stawiali w latach 1588-1589... Michajło Burcew i Kielar Protasjew... w jej garnizonie główną siłę stanowili strzelcy uzbrojeni w «broń ognistą», piszczele”(Citation: 83).
+    Infrastrukturę bazy planowo rozbudowywano: historycy A. S. Kulikow i W. A. Runow zaznaczają, że „na początku XVII wieku... Gródek Terski zamienił się w dość potężną twierdzę. Jej artyleria liczyła 40 dużych dział, a garnizon – ponad tysiąc strzelców i Kozaków”(Citation: 65).
+    Aby utrzymać pozycje, administracja osiedlała tam dodatkowych wojskowych: historyczka I. Ch. Tchamokowa zaznacza, że „w 1589 r., wkrótce po zbudowaniu grodu, miano tam przysłać z Astrachania 800 strzelców i Kozaków, ale wojewoda astrachański przysłał tylko 600 ludzi”(Citation: 85).
+    Na tym terytorium osadzano na stałe kontyngent wojskowy na utrzymaniu państwa: historyczka I. Ch. Tchamokowa cytuje carski ukaz, zgodnie z którym „w 1623 r. «na prośbę Kozaków terskich i grebieńskich» wysłano nad Terek carski ukaz o wypłacie żołdu 30 atamanom i 470 szeregowym Kozakom”(Citation: 85).
   uk: |-
     Окупаційна адміністрація Московського царства заснувала нову військову базу в гирлі річки Терек для контролю над прилеглими територіями, включно із землями Нохчі.
     Історикиня Е. Н. Кушева пише, що базу «ставили її у 1588–1589 рр...

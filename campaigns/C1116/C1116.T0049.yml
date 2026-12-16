@@ -1,36 +1,32 @@
 type: procedure
 id: C1116.T0049
 campaign:
-  C1116:
-    en: Use of the Nokhchi in Military Expeditions, Intervention, and Imposition of Yasak (1626–1628)
-    uk: Використання Нохчі у воєнних експедиціях, інтервенція та обкладення ясаком (1626–1628)
-    ru: Использование нохчи в военных экспедициях, интервенция и обложение ясаком (1626–1628)
+  C1116: Use of the Nokhchi in Military Expeditions, Intervention, and Imposition of Yasak (1626–1628)
 created: 2026-06-14
 modified: 2026-06-14
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: nokhchi
+  T0049: Forced Mobilization
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Okupační správa nutila podřízené Nochčie k účasti v ozbrojených konfliktech: okocký murza Kochostrov Bijtemirov a Okočané sloužící v Těrském městě ve svém prosebném listu caru Michailu Fjodorovičovi podávali zprávu, že „s těmi, kdo tě, panovníku, neposlouchají, bojujeme my, tvoji nevolníci, a nešetříme svých hlav, za tebe, panovníku, proléváme svou krev a pokládáme své hlavy“(Citation: 82).
+
+    Okupační správa a síly k ní loajální posílaly podřízené Nochčie (Okočany) do ozbrojených konfliktů, mimo jiné proti jejich krajanům: historička I. Ch. Tchamokovová konstatuje, že v roce 1626 vojevodové poslali na tažení „252 Okočanů“(Citation: 85)(Citation: 92) a v roce 1628 během ozbrojené invaze kabardský murza Konšov-murza Bitemrjukov „táhl proti těmto ‚horským lidem‘... s ‚Okočany‘“(Citation: 85).
   en: |-
     The occupation administration compelled the subordinate Nokhchi to take part in armed conflicts: in their petition to Tsar Mikhail Fyodorovich, the Okotsky murza Kokhostrov Biytemirov and the serving Okochans of Tersky Town reported that «we, your sovereign's kholops (bonded servants), fight your sovereign's disobedient ones, not sparing our heads; for you, sovereign, we shed our blood and lay down our heads»(Citation: 82).
 
     The occupation administration and forces loyal to it sent the subordinate Nokhchi (Okochans) to take part in armed conflicts, including against their own compatriots: the historian I. Kh.
     Tkhamokova states that in 1626 the voivodes sent «252 Okochans»(Citation: 85)(Citation: 92) on a campaign, and in 1628, during an armed incursion, the Kabardian murza Konshov-murza Bitemryukov «went against these “mountain people”... with the “Okochans”»(Citation: 85).
+  pl: |-
+    Administracja okupacyjna zmuszała podporządkowanych Nochczi do udziału w konfliktach zbrojnych: w swojej petycji do cara Michała Fiodorowicza okocki murza Kochostrow Bijtemirow i służebni Okoczanie z Terskiego Grodu relacjonowali, że „z nieposłusznymi tobie, władco, bijemy się my, twoi, władco, niewolni słudzy, nie szczędząc swoich głów, za ciebie, władco, przelewamy swoją krew i składamy swoje głowy”(Citation: 82).
+
+    Administracja okupacyjna i lojalne wobec niej siły wysyłały podporządkowanych Nochczi (Okoczan) do udziału w konfliktach zbrojnych, w tym przeciw ich rodakom: historyczka I. Ch. Tchamokowa stwierdza, że w 1626 roku wojewodowie wysłali na wyprawę „252 Okoczan”(Citation: 85)(Citation: 92), a w 1628 roku podczas zbrojnej inwazji kabardyjski murza Konszow-murza Bitemriukow „chodził na tych «górskich ludzi»... z «Okoczanami»”(Citation: 85).
   uk: |-
     Окупаційна адміністрація примушувала підпорядкованих Нохчі до участі у збройних конфліктах: у своїй чолобитній цареві Михайлу Федоровичу окоцький мурза Кохостров Бійтеміров та служилі Окочани Терського міста звітували, що «з твоїми государевими непослушниками б'ємося ми, холопи твої государеві, не шкодуючи голів своїх, за тебе, государя, кров свою проливаємо і голови свої складаємо»(Citation: 82).
 

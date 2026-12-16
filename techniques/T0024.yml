@@ -4,20 +4,22 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Justification Through Religion
-  uk: Виправдання через релігію
-  ru: Оправдание через религию
+  TA0001: Legitimization of Domination
+name: Justification Through Religion
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou využívat náboženskou rétoriku a instituce k ideologickému zdůvodnění expanze.
+    Zabrání území se nepodává jako akt ozbrojené agrese, ale jako posvátná mise, jejímž cílem je ochrana souvěrců, obnova kanonické spravedlnosti nebo naplnění božského předurčení.
+    Takové narativy umožňují kolonizátorovi morálně ospravedlnit invazi v očích vlastní společnosti, mobilizovat ji k podpoře konfliktu a také zamaskovat politické pohlcení jako duchovní sjednocení.
   en: |-
     Aggressors may use religious rhetoric and institutions to provide ideological justification for expansion.
     The seizure of territories is presented not as an act of armed aggression but as a sacred mission to protect co-religionists, restore canonical justice, or fulfill a divine destiny.
     Using such narratives allows the colonizer to morally justify the invasion in the eyes of its own society, mobilize it to support the conflict, and disguise political absorption as spiritual unification.
+  pl: |-
+    Agresorzy mogą używać retoryki i instytucji religijnych do ideologicznego uzasadnienia ekspansji.
+    Zagarnięcie terytoriów przedstawia się nie jako akt zbrojnej agresji, lecz jako świętą misję obrony współwyznawców, przywrócenia sprawiedliwości kanonicznej albo wypełnienia boskiego przeznaczenia.
+    Posługiwanie się takimi narracjami pozwala kolonizatorowi moralnie usprawiedliwić inwazję w oczach własnego społeczeństwa, zmobilizować je do poparcia konfliktu, a także zamaskować polityczne wchłonięcie jako duchowe zjednoczenie.
   uk: |-
     Агресори можуть використовувати релігійну риторику та інституції для ідеологічного обґрунтування експансії.
     Захоплення територій подається не як акт збройної агресії, а як священна місія із захисту одновірців, відновлення канонічної справедливості чи виконання божественного призначення.

@@ -4,14 +4,8 @@ created: 2026-04-21
 modified: 2026-04-21
 version: '1.0'
 tactics:
-  TA0002:
-    en: Preparation for Seizure
-    uk: Підготовка до захоплення
-    ru: Подготовка к захвату
-name:
-  en: Creation of Fictitious Oppressed Groups (DEPRECATED)
-  uk: Створення фіктивних пригноблених груп (DEPRECATED)
-  ru: Создание фиктивных угнетенных групп (DEPRECATED)
+  TA0002: Preparation for Seizure
+name: Creation of Fictitious Oppressed Groups (DEPRECATED)
 contributors: []
 description:
   en: |-

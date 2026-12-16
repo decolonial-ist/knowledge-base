@@ -1,31 +1,66 @@
 type: procedure
 id: C1193.T0111
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0111:
-    en: Use of People as “Human Shields”
-    uk: Використання людей як «живого щита»
-    ru: Использование людей как «живого щита»
-people: nokhchi
+  T0111: Use of People as “Human Shields”
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti se před palbou Ozbrojených sil Ičkerie kryli čečenskými civilisty.
+
+    Ruští vojáci vyváděli Čečence ze sklepů, kde se schovávali před ostřelováním, odváděli muže z domů a v nemocnici brali lékaře a pacienty.
+    Okupanti je sázeli na obrněná vozidla nebo je stavěli před sebe, aby bojovníci armády Ičkerie nestříleli(Citation: 27)(Citation: 657).
+    Ruští vojáci hrozili, že Čečence, kterých se zmocnili, upálí nebo zastřelí, pokud obránci vystřelí nebo nevydají zajatce(Citation: 921).
+    Ruští vojáci jedny Čečence ze živého štítu po několika hodinách propouštěli a jiné odváželi na své základny.
+    Tam je okupanti zavírali do jam a bili (více: „Mučení a týrání“)(Citation: 921).
+
+    6.-8. března 1996, když armáda Ičkerie obklíčila v Grozném ruské kontrolní stanoviště č. 6, poradil důstojník ruské komandatury města vysílačkou vojákům na stanovišti, aby se zmocnili pár čečenských rodin a kryli se jimi.
+    Vojáci na stanovišti to neudělali(Citation: 1297)(Citation: 27)(Citation: 1298).
+
+    Od 15. března 1996 útočila vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) a 58. ruská armáda na Samašky, vesnici na západě Ičkerie (více: „Vojenská intervence“)(Citation: 27).
+    17. března ruští vojáci vyhnali Čečence ze sklepa domu v ulici Rabočaja, kde se schovávali před ostřelováním.
+    Major, velitel ruské jednotky, donutil vylézt na obrněné vozidlo tři ženy a tři chlapce Kirejevovy - pětiletého, jedenáctiletého a dvanáctiletého(Citation: 27)(Citation: 921).
+    Lejla Gaerbekova, jedna z těch tří žen na vozidle, 4. května 1996 vyprávěla ochránci lidských práv Andreji Mironovovi: „Pod hlavněmi samopalů nás posadili na tank [obrněné vozidlo] v ulici Rabočaja. Tři děti, jejich matka Koka, já a moje sestra Gaerbekova Aňa. <...> Postavili nás před tank a řekli: ‚Jestli odtamtud přiletí jediná kulka, upálíme vás.‘ A žádné kulky odtamtud nepřiletěly, nic.“
+    Vojáci postavili před vozidlo skoro všechny, kdo se schovávali ve sklepě, a pod namířenými zbraněmi je vedli asi 300 metrů, až ke kanálu uprostřed vesnice.
+    Mezi 12. a 14. hodinou major Čečencům nařídil, aby se rozešli.
+    Chizir Chačukajev, velitel jednotky armády Ičkerie v Samaškách, řekl ochráncům lidských práv z Memorialu, že jeho bojovníci nestříleli po obrněných vozidlech s lidmi a byli nuceni ustupovat a hlavní odpor kladli v centru vesnice, když okupanti lidi ze živého štítu propustili(Citation: 27)(Citation: 921).
+
+    15. března 1996 v Samaškách ruští vojáci vyvedli z domu v ulici Vygonnaja dva postarší Čečence, majitele a jeho souseda, posadili je nahoru na obrněné vozidlo a šest až sedm hodin je vozili pod palbou.
+    Po deváté večer velitel okupantů oba propustil(Citation: 921).
+
+    10. srpna 1996, když Ozbrojené síly Ičkerie osvobozovaly Groznyj, vojáci vnitřních vojsk ruského ministerstva vnitra prohledali 9. městskou nemocnici v Grozném.
+    Okupanti vzali na dva dny jako rukojmí asi 500 pacientů, jejich příbuzných, lékařů a zdravotních sester (více: „Braní rukojmí“).
+    Movsar Tembulatov, zástupce hlavního lékaře, 13. října 1996 v nemocnici vyprávěl ochráncům lidských práv z Memorialu a Human Rights Watch, jak ruští vojáci sestupovali do sklepa: „dopředu postaví mě nebo někoho dalšího z lékařů jako nějaké krytí, vzadu samopalník“(Citation: 921)(Citation: 27).
+
+    12. srpna 1996 bojovníci armády Ičkerie odrazili útok ruských vojsk, která se pokoušela probít k okupantům obklíčeným v nemocnici.
+    Velitel ruských vojáků v nemocnici souhlasil, že své vojáky odvede výměnou za zajatce, a požadoval pro sebe jako živý štít 100 lékařů, zdravotních sester, chodících pacientů a jejich příbuzných.
+    Chadis Malsagov, jeden z rukojmí, 24. srpna 1996 vyprávěl ochráncům lidských práv z Memorialu: „Jakmile všichni odešli od nemocnice, oni [ruští vojáci] postaví ženy do řady a říkají, že je zastřelí, jestli jim zajatce okamžitě nevydají.“
+    Bojovníci Chizira Chačukajeva vydali všechny zajatce.
+    U brány své základny okupanti lidi ze živého štítu propustili.
+    Když se lidé vraceli do nemocnice, ruská vojska na ni vypálila z minometů několik desítek min, zabila zdravotní sestru Toitu Kutuchanovu a zranila dvě zdravotní sestry, dva lékaře a jednu pacientku (více: „Nerozlišující útoky“).
+    Večer 12. a ráno 13. srpna pacienti a zdravotníci odešli z nemocnice do nedaleké budovy Mezinárodního výboru Červeného kříže(Citation: 921)(Citation: 27).
+
+    12. srpna 1996 vojáci 101. brigády vnitřních vojsk ruského ministerstva vnitra odvedli muže ze čtvrtí Grozného kolem „15. městečka“, své základny v Leninově ulici, a cestou tam se jimi kryli (více: „Braní rukojmí“)(Citation: 27).
+    Dva z nich, otce a syna, okupanti přivázali drátem k obrněnému transportéru, převezli pod palbou do Chankaly, hlavní základny okupačních vojsk na východním okraji města, a 16. srpna propustili(Citation: 921).
+
+    Ve zprávě Memorialu z roku 1996 se píše, že ruští vojáci a pracovníci ruských úřadů v Ičkerii systematicky brali rukojmí a kryli se živým štítem.
+    Podle údajů zprávy se okupanti kryli Čečenci posledních šest měsíců války, od března do srpna 1996, a nejčastěji to dělali vojáci vnitřních vojsk ruského ministerstva vnitra(Citation: 921).
+
+    Prokurátoři ruské armády nevyšetřovali, jak se ruská vojska při útocích kryla Čečenci, a nikoho za to nepohnali k odpovědnosti (více: „Beztrestnost pachatelů“)(Citation: 657)(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers shielded themselves with peaceful Chechens from the fire of the Armed Forces of Ichkeria.
@@ -73,6 +108,55 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci zasłaniali się czeczeńskimi cywilami przed ogniem Sił Zbrojnych Iczkerii.
+
+    Rosyjscy żołnierze wyprowadzali Czeczenów z piwnic, w których ci chowali się przed ostrzałem, zabierali mężczyzn z domów i brali lekarzy i chorych w szpitalu.
+    Okupanci sadzali ich na wozach opancerzonych albo stawiali przed sobą, żeby bojownicy armii Iczkerii nie strzelali(Citation: 27)(Citation: 657).
+    Rosyjscy wojskowi grozili, że spalą albo rozstrzelają pojmanych Czeczenów, jeśli obrońcy wystrzelą albo nie oddadzą jeńców(Citation: 921).
+    Jednych Czeczenów z żywej tarczy rosyjscy żołnierze wypuszczali po kilku godzinach, a innych wywozili do swoich baz.
+    Tam okupanci wsadzali ich do dołów i bili (więcej: „Tortury i znęcanie się”)(Citation: 921).
+
+    6-8 marca 1996 roku, gdy armia Iczkerii okrążyła w Groznym rosyjski posterunek kontrolny nr 6, oficer rosyjskiej komendantury miasta przez radio poradził żołnierzom z posterunku, by pojmali parę czeczeńskich rodzin i zasłonili się nimi.
+    Żołnierze na posterunku tego nie zrobili(Citation: 1297)(Citation: 27)(Citation: 1298).
+
+    Od 15 marca 1996 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) i rosyjska 58.
+    Armia szturmowały Samaszki, wieś na zachodzie Iczkerii (więcej: „Interwencja zbrojna”)(Citation: 27).
+    17 marca rosyjscy żołnierze wypędzili Czeczenów z piwnicy domu na ulicy Raboczej, gdzie ci chowali się przed ostrzałem.
+    Major, dowódca rosyjskiego pododdziału, zmusił do wejścia na wóz opancerzony trzy kobiety i trzech chłopców Kiriejewów - w wieku pięciu, jedenastu i dwunastu lat(Citation: 27)(Citation: 921).
+    Lejła Gajerbekowa, jedna z trzech kobiet na wozie, 4 maja 1996 roku opowiedziała obrońcy praw człowieka Andriejowi Mironowowi: „Pod lufami automatów posadzili nas na czołgu [wozie opancerzonym] na ulicy Raboczej. Troje dzieci, ich matka Koka, ja i moja siostra Gajerbekowa Ania. <...> Postawili nas przed czołgiem i powiedzieli: «Jeśli stamtąd padnie choć jedna kula, spalimy was». I nie było stamtąd żadnych kul, niczego”.
+    Żołnierze postawili przed wozem prawie wszystkich, którzy chowali się w piwnicy, i pod lufami prowadzili ich około 300 metrów, do kanału pośrodku wsi.
+    Między godziną 12 a 14 major kazał Czeczenom się rozejść.
+    Chizir Chaczukajew, dowódca pododdziału armii Iczkerii w Samaszkach, opowiedział obrońcom praw człowieka z „Memoriału”, że jego bojownicy nie strzelali do wozów opancerzonych z ludźmi i byli zmuszeni się wycofywać, a główny opór stawili w centrum wsi, gdy okupanci wypuścili ludzi z żywej tarczy(Citation: 27)(Citation: 921).
+
+    15 marca 1996 roku w Samaszkach rosyjscy żołnierze wyprowadzili z domu na ulicy Wygonnej dwóch starszych Czeczenów, gospodarza i jego sąsiada, posadzili ich na górze wozu opancerzonego i przez sześć-siedem godzin wozili pod kulami.
+    Po dziewiątej wieczorem dowódca okupantów wypuścił obu(Citation: 921).
+
+    10 sierpnia 1996 roku, gdy Siły Zbrojne Iczkerii wyzwalały Grozny, żołnierze wojsk wewnętrznych MSW Rosji przeszukali szpital miejski nr 9 w Groznym.
+    Okupanci na dwa dni wzięli jako zakładników około 500 chorych, ich krewnych, lekarzy i pielęgniarek (więcej: „Branie zakładników”).
+    Mowsar Tembułatow, zastępca lekarza naczelnego, 13 października 1996 roku opowiedział w szpitalu obrońcom praw człowieka z „Memoriału” i Human Rights Watch, jak rosyjscy żołnierze schodzili do piwnicy: „z przodu stawiają mnie albo kogoś jeszcze z lekarzy jako jakąś osłonę, z tyłu żołnierz z automatem”(Citation: 921)(Citation: 27).
+
+    12 sierpnia 1996 roku bojownicy armii Iczkerii odparli atak wojsk rosyjskich, które próbowały przebić się do okupantów okrążonych w szpitalu.
+    Dowódca rosyjskich wojskowych w szpitalu zgodził się wyprowadzić swoich żołnierzy w zamian za jeńców i zażądał dla siebie jako żywej tarczy 100 lekarzy, pielęgniarek, chodzących chorych i ich krewnych.
+    Chadis Malsagow, jeden z zakładników, 24 sierpnia 1996 roku opowiedział obrońcom praw człowieka z „Memoriału”: „Gdy tylko wszyscy odeszli od szpitala, oni [rosyjscy żołnierze] ustawiają kobiety w szeregu i mówią, że będą je rozstrzeliwać, jeśli jeńcy nie zostaną im natychmiast oddani”.
+    Bojownicy Chizira Chaczukajewa oddali wszystkich jeńców.
+    Przy bramie swojej bazy okupanci wypuścili ludzi z żywej tarczy.
+    Gdy ludzie wracali do szpitala, wojska rosyjskie wystrzeliły w niego z moździerzy kilkadziesiąt pocisków, zabiły pielęgniarkę Toitę Kutuchanową i raniły dwie pielęgniarki, dwóch lekarzy i chorą kobietę (więcej: „Ataki bez rozróżnienia”).
+    Wieczorem 12 i rano 13 sierpnia chorzy i medycy przeszli ze szpitala do pobliskiego budynku Międzynarodowego Komitetu Czerwonego Krzyża(Citation: 921)(Citation: 27).
+
+    12 sierpnia 1996 roku żołnierze 101.
+    Brygady wojsk wewnętrznych MSW Rosji zabrali mężczyzn z kwartałów Groznego wokół „15. miasteczka”, swojej bazy na ulicy Lenina, i zasłaniali się nimi w drodze do niej (więcej: „Branie zakładników”)(Citation: 27).
+    Dwóch z nich, ojca i syna, okupanci przywiązali drutem do transportera opancerzonego, przewieźli pod ogniem do Chankały, głównej bazy wojsk okupacyjnych na wschodnim skraju miasta, i 16 sierpnia wypuścili(Citation: 921).
+
+    W raporcie „Memoriału” z 1996 roku napisano, że rosyjscy wojskowi i funkcjonariusze rosyjskich służb w Iczkerii systematycznie brali zakładników i zasłaniali się żywą tarczą.
+    Według danych raportu okupanci zasłaniali się Czeczenami przez ostatnie sześć miesięcy wojny, od marca do sierpnia 1996 roku, najczęściej - żołnierze wojsk wewnętrznych MSW Rosji(Citation: 921).
+
+    Prokuratorzy armii rosyjskiej nie zbadali, jak wojska rosyjskie zasłaniały się Czeczenami podczas szturmów, i nikogo nie pociągnęli za to do odpowiedzialności (więcej: „Bezkarność sprawców”)(Citation: 657)(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти прикривалися мирними чеченцями від вогню Збройних сил Ічкерії.

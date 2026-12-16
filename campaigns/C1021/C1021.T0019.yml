@@ -1,35 +1,31 @@
 type: procedure
 id: C1021.T0019
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-08-07
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: nokhchi
+  T0019: Military Intervention
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria vváděla vojska na území Nochčiů mezi Těrekem a Sunžou, aby silou posunula přední opevněnou linii do hloubi čečenského teritoria a dostala kraj pod vojenskou kontrolu.
+    Historik D. A. Chožajev vymezuje smysl posunutí linie jako sevření nepodrobeného Čečenska „novými pevnostmi a opevněními“(Citation: 95).
+    Imperiální generál Jermolov v „Zápiscích“ dosvědčuje vvedení vojsk: „24. května se přepravil celý oddíl… jedním pochodem přešel od Těreku k řece Sunže“(Citation: 96).
   en: |-
     The Regular Army of the Russian Empire moved troops onto the Nokhchi lands between the Terek and the Sunzha in order to forcibly shift the forward fortified line deep into Chechen territory and place the region under military control.
     Historian D. A. Khozhaev defines the meaning of moving the line as squeezing Chechnya that had not submitted «with new fortresses and fortifications»(Citation: 95).
     The imperial general Yermolov, in his «Notes», attests to the deployment of troops: «on May 24 the entire detachment crossed over… in a single march it moved from the Terek to the Sunzha River»(Citation: 96).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego wprowadzała wojska na ziemie narodu Nochczi między Terekiem a Sunżą, żeby siłą przenieść wysuniętą linię umocnień w głąb terytorium czeczeńskiego i poddać kraj kontroli wojskowej.
+    Historyk D. A. Chożajew określa sens przeniesienia linii jako ściśnięcie niepodporządkowanej Czeczenii „nowymi twierdzami i umocnieniami”(Citation: 95).
+    Imperialny generał Jermołow w „Zapiskach” zaświadcza o wprowadzeniu wojsk: „24 maja przeprawił się cały oddział… jednym marszem przeszedł od Tereku nad rzekę Sunżę”(Citation: 96).
   uk: |-
     Регулярна армія Російської імперії вводила війська на землі Нохчі між Тереком і Сунжею, щоб силою перенести передову укріплену лінію вглиб чеченської території й поставити край під військовий контроль.
     Історик Д. А. Хожаєв визначає сенс перенесення лінії як стискання Чечні, що не підкорилася, «новими фортецями та укріпленнями»(Citation: 95).

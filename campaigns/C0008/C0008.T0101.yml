@@ -1,34 +1,28 @@
 type: procedure
 id: C0008.T0101
 campaign:
-  C0008:
-    en: Annexation of the Kyiv Metropolis by the Moscow Patriarchate (1685–1690)
-    uk: Анексія Київської митрополії Московським патріархатом (1685–1690)
-    ru: Аннексия Киевской митрополии Московским патриархатом (1685–1690)
+  C0008: Annexation of the Kyiv Metropolis by the Moscow Patriarchate (1685–1690)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0101:
-    en: Censorship
-    uk: Цензура
-    ru: Цензура
-people: ukrainians
+  T0101: Censorship
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0011:
-    en: Moscow Patriarchate
-    uk: Московський патріархат
-    ru: Московский патриархат
+  S0011: Moscow Patriarchate
 contributors: []
 description:
+  cs: |-
+    Zavedení cenzurního dohledu nad ukrajinským knihtiskem.
+    Patriarcha Joakim zakázal vydávat knihy bez svého schválení a poslal důtku za vydání knih bez předchozího povolení(Citation: 3)(Citation: 4) a v roce 1690 „Sněm Ruské pravoslavné církve odsoudil kyjevské nové knihy Petra Mohyly, Kyryla Stavroveckého, Joanykije Galjatovského, Sylvestra Kosova, Lazara Baranovyče a dalších a uvalil na ně prokletí a anatéma“(Citation: 163).
   en: |-
     The introduction of censorship control over Ukrainian book printing.
     Patriarch Joachim banned publications without his sanction and sent a reprimand for publishing books without prior permission(Citation: 3)(Citation: 4), and in 1690 "the Council of the Russian Orthodox Church condemned the 'new Kyivan books' of Petro Mohyla, Kyrylo Stavrovetsky, Ioanykii Galiatovsky, Sylvestr Kosov, Lazar Baranovych, and others, laying on them a curse and anathema"(Citation: 163).
+  pl: |-
+    Wprowadzenie cenzorskiej kontroli nad ukraińskim drukarstwem.
+    Patriarcha Joachim zakazał wydań bez swojej zgody i przysłał naganę za wydawanie ksiąg bez uprzedniego pozwolenia(Citation: 3)(Citation: 4), a w 1690 roku „Sobór Rosyjskiej Cerkwi Prawosławnej potępił kijowskie nowe księgi Piotra Mohyły, Cyryla Stawrowieckiego, Joannicjusza Galatowskiego, Sylwestra Kossowa, Łazarza Baranowicza i innych, nakładając na nie klątwę i anatemę”(Citation: 163).
   uk: |-
     Запровадження цензурного контролю над українським книгодрукуванням.
     Патріарх Йоаким заборонив видання без своєї санкції та надіслав догану за видання книг без попереднього дозволу(Citation: 3)(Citation: 4), а 1690 року «Собор Російської православної церкви засудив київські нові книги Петра Могили, Кирила Ставровецького, Іоаникія Галятовського, Сильвестра Косова, Лазаря Барановича та інших, наклавши на них проклятство й анафему»(Citation: 163).

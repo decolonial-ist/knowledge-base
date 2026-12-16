@@ -1,34 +1,28 @@
 type: procedure
 id: C1180.T0105
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Během deportace - operace „Čečevica“ - vojska sovětského NKVD (předchůdci dnešní Rosgvardie) vypalovala horské auly Čečenců hned poté, co pod eskortou vyhnala obyvatele k transportům do Kazachstánu a Kirgizie (dnešního Kyrgyzstánu) a odehnala jejich dobytek.
+    Čečenský historik A. G. Avtorchanov uvádí svědectví ruského studenta Grozněnského ropného institutu, kterého v den vysídlení poslali do jednoho z aulů: „V horských aulech tuto akci provedli jinak. Odtud byl evakuován všechen dobytek a potom auly vypálili, aby ‚bandity‘ připravili o základnu k životu. Celé dny bylo možné v horách pozorovat hořící auly“(Citation: 369).
   en: |-
     During the deportation - Operation "Chechevitsa" - the troops of the Soviet NKVD (predecessors of today's Rosgvardia) burned the mountain auls of the Chechens as soon as they had driven the residents under convoy to the trains bound for Kazakhstan and Kirghizia (today's Kyrgyzstan) and had driven off their livestock.
     The Chechen historian A. G. Avtorkhanov cites the testimony of a Russian student of the Grozny Petroleum Institute who was sent to one of the auls on the day of the deportation: "In the mountain auls this action was carried out differently. All the livestock was evacuated from there, and then the auls were burned, to deprive the 'bandits' of a base for existence. For days on end one could watch auls burning in the mountains"(Citation: 369).
+  pl: |-
+    Podczas deportacji - operacji „Czeczewica” - wojska sowieckiego NKWD (poprzednicy dzisiejszej Rosgwardii) paliły górskie auły Czeczenów zaraz po tym, jak pod konwojem wypędzały mieszkańców do transportów jadących do Kazachstanu i Kirgizji (dzisiejszego Kirgistanu) i uprowadzały ich bydło.
+    Czeczeński historyk A. G. Awtorchanow przytacza świadectwo rosyjskiego studenta Groznieńskiego Instytutu Naftowego, którego w dniu wysiedlenia wysłano do jednego z aułów: „W górskich aułach tę akcję przeprowadzono inaczej. Ewakuowano stamtąd całe bydło, a potem spalono auły, żeby pozbawić «bandytów» bazy do istnienia. Całymi dniami można było oglądać w górach płonące auły”(Citation: 369).
   uk: |-
     Під час депортації - операції «Сочевиця» - війська радянського НКВД (попередники сучасної Росгвардії) спалювали гірські аули чеченців одразу після того, як під конвоєм виганяли жителів до ешелонів у Казахстан і Киргизію (нинішній Киргизстан) і забирали їхню худобу.
     Чеченський історик А. Г. Авторханов наводить свідчення російського студента Грозненського нафтового інституту, якого в день виселення відправили в один з аулів: «У гірських аулах цю акцію провели інакше. Звідси було евакуйовано всю худобу, і тоді спалили аули, щоб позбавити "бандитів" бази для існування. Днями можна було спостерігати в горах палаючі аули»(Citation: 369).

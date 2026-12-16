@@ -4,16 +4,21 @@ created: 2026-04-02
 modified: 2026-08-09
 version: '1.1'
 kind: tool
-name:
-  en: Diplomacy
-  uk: Дипломатія
-  ru: Дипломатия
+name: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Nástroj zahraničněpolitického nátlaku a manipulací.
+    Kolonizátoři ho používají na mezinárodní scéně vůči suverénním (nebo formálně nezávislým) státům až do okamžiku jejich úplného pohlcení.
+    Zahrnuje vyjednávací procesy, vnucování zotročujících smluv, vytváření právních pastí, vnější hospodářské blokády, mezinárodní vydírání a tajné dohody s třetími zeměmi o dělení cizích území.
   en: |-
     An instrument of foreign-policy pressure and manipulation.
     It is applied by the colonizers in the international arena toward sovereign (or formally independent) states until their complete absorption.
     It includes negotiation processes, the imposition of enslaving treaties, the creation of legal traps, external economic blockades, international blackmail, and collusion with third countries on the partition of others' territories.
+  pl: |-
+    Narzędzie nacisku i manipulacji w polityce zagranicznej.
+    Kolonizatorzy stosują je na arenie międzynarodowej wobec suwerennych (lub formalnie niepodległych) państw do chwili ich całkowitego wchłonięcia.
+    Obejmuje procesy negocjacyjne, narzucanie niewolniczych traktatów, tworzenie pułapek prawnych, zewnętrzne blokady gospodarcze, szantaż międzynarodowy i zmowy z państwami trzecimi w sprawie podziału cudzych terytoriów.
   uk: |-
     Інструмент зовнішньополітичного тиску та маніпуляцій.
     Застосовується колонізаторами на міжнародній арені щодо суверенних (або формально незалежних) держав до моменту їхнього повного поглинання.

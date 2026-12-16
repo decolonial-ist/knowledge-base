@@ -3,20 +3,27 @@ id: C0075
 created: 2026-04-27
 modified: 2026-08-16
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1919-06-01
 last_seen: 1921-03-31
 contributors: []
-name:
-  en: Institutional Absorption through a "Military-Political Union" (1919–1921)
-  uk: Інституційне поглинання через «військово-політичний союз» (1919–1921)
-  ru: Институциональное поглощение через «военно-политический союз» (1919–1921)
+name: Institutional Absorption through a "Military-Political Union" (1919–1921)
 description:
+  cs: |-
+    Definitivní zničení ukrajinské suverenity vnucením smluv o takzvaném vojensko-politickém svazu.
+    Vedení RSFSR formálně zachovalo status nezávislé republiky, ale de facto převedlo pod svou přímou kontrolu klíčové ukrajinské resorty - vojenský, finanční, hospodářský a dopravní.
+    18. března 1921 podepsaly sovětské Rusko a sovětská Ukrajina s Polskem Rižskou mírovou smlouvu a rozdělily ukrajinské země.
+    Polsko, spojenec Ukrajinské lidové republiky (UNR) podle Varšavské dohody, podepsalo mír se sovětskou Ukrajinou, a uznalo ji tak za stát(Citation: 196)(Citation: 22)(Citation: 25).
   en: |-
     The final destruction of Ukrainian sovereignty through the imposition of treaties on a so-called military-political union.
     While formally preserving the status of an independent republic, the leadership of the RSFSR de facto brought the key Ukrainian agencies — military, financial, economic, and transport — under its direct control.
     On March 18, 1921, Soviet Russia and Soviet Ukraine signed the Treaty of Riga with Poland and divided the Ukrainian lands.
     Poland, the ally of the Ukrainian People's Republic (UNR) under the Treaty of Warsaw, signed peace with Soviet Ukraine, recognizing it as a state(Citation: 196)(Citation: 22)(Citation: 25).
+  pl: |-
+    Ostateczne zniszczenie ukraińskiej suwerenności przez narzucenie umów o tak zwanym sojuszu wojskowo-politycznym.
+    Formalnie pozostawiając Ukrainie status niepodległej republiki, kierownictwo RFSRR de facto wzięło pod swoją bezpośrednią kontrolę kluczowe ukraińskie resorty - wojskowy, finansowy, gospodarczy i transportowy.
+    18 marca 1921 roku sowiecka Rosja i sowiecka Ukraina podpisały z Polską ryski traktat pokojowy i podzieliły ukraińskie ziemie.
+    Polska, sojusznik Ukraińskiej Republiki Ludowej na mocy umowy warszawskiej, podpisała pokój z sowiecką Ukrainą i uznała ją za państwo(Citation: 196)(Citation: 22)(Citation: 25).
   uk: |-
     Остаточне знищення українського суверенітету шляхом нав'язування договорів про так званий військово-політичний союз.
     Формально зберігаючи статус незалежної республіки, керівництво РРФСР де-факто перевело під свій прямий контроль ключові українські відомства — військове, фінансове, економічне та транспортне.

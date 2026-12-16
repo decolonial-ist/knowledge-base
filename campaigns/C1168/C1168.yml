@@ -3,23 +3,32 @@ id: C1168
 created: 2026-08-03
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1857-01-15
 first_seen_citation:
 - '129'
 last_seen: 1859-08-19
 contributors: []
-name:
-  en: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
-  uk: 'Просіки і голод: завоювання Чечні Євдокимовим (1857-1859)'
-  ru: 'Просеки и голод: завоевание Чечни Евдокимовым (1857-1859)'
+name: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
 description:
+  cs: |-
+    V letech 1857-1859 impérium dokončilo dobytí Čečenska: průseky řezaly zemi na kusy, auly a zásoby byly vypalovány, vysílená společenství byla jedno po druhém nucena ke kapitulaci, ty, kdo se vzdali, sháněli na rovinu pod dozor.
+    Metodu formuloval sám generál Jevdokimov, který velel Čečenskému oddílu, - v hlášení ministru války Suchozanětovi z 25. března 1857 vysvětlil účel průseku: ten „odňal nepokorným široká pole, místa jejich osevu, a když takříkajíc rozřízl nepokorné obyvatelstvo, které hnízdilo v dosud nepřístupných lesích, postavil je před nutnost hledat spásu buď útěkem do hor, nebo odchodem k nám na mýtiny“(Citation: 109).
+    Imperiální historik Volkonskij vyvodil formuli tohoto období: „kamkoli vkročí naše noha – prosekávají se neprostupné lesy, dělají se průseky... zakládají se reduty, opevnění: příroda je přemožena – Kavkaz se vzdává“(Citation: 121).
+    Co podřízení přináší, řekl Čečencům imám Šamil (vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání) na shromáždění v Šali na podzim 1858 - řeč zapsal jeho společník a kronikář Gadži-Ali: „seberou vám zbraně a nedovolí vám mít ani nůž, Všechny vaše vážené muže pošlou na Sibiř a vy pak budete jako mužici“(Citation: 123).
+    Stav země vylíčil imámovi v dopise naíb Velkého Čečenska Talchig Šalinskij: „Čečensko hoří, imáme, pojď hasit“(Citation: 95).
   en: |-
     In 1857-1859 the empire completed its conquest of Chechnya: forest clearings (prosekas) cut the country into pieces, auls and food stores were burned, exhausted societies were forced into capitulation one after another, and those who surrendered were herded down to the plain under surveillance.
     The method was formulated by General Yevdokimov himself, who commanded the Chechen Detachment - in a report to Minister of War Sukhozanet of 25 March 1857 he explained the purpose of the clearing: it "took away from the unsubmissive their broad fields, the places of their crops, and, having cut apart, so to speak, the unsubmissive population that nested in forests hitherto inaccessible, put it under the necessity of seeking salvation either by flight into the mountains or by coming out to us onto the glades"(Citation: 109).
     The imperial historian Volkonsky distilled the formula of the period: "wherever our foot steps – impassable forests are cut through, clearings are made... redoubts and fortifications are laid down: nature is overpowered – the Caucasus surrenders"(Citation: 121).
     What subordination would bring, imam Shamil (leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest) told the Chechens at a gathering in Shali in the autumn of 1858 - the speech was written down by his companion and chronicler Hadji-Ali: "they will take away your weapons and will not allow you even to have a knife, All your honored men they will exile to Siberia, and after that you will be like muzhiks"(Citation: 123).
     The condition of the country was conveyed to the imam in a letter by Talkhig Shalinsky, naib of Greater Chechnya: "Chechnya is burning, imam, come put it out"(Citation: 95).
+  pl: |-
+    W latach 1857-1859 imperium dokończyło podbój Czeczenii: przesieki cięły kraj na części, auły i zapasy wypalano, wycieńczone wspólnoty jedną po drugiej zmuszano do kapitulacji, a tych, którzy się poddali, spędzano na równinę pod nadzór.
+    Metodę sformułował sam generał Jewdokimow, który dowodził Oddziałem Czeczeńskim, - w raporcie do ministra wojny Suchozaneta z 25 marca 1857 roku wyjaśnił, czemu służy przesieka: ona „odebrała niepokornym szerokie pola, miejsca ich zasiewów, i rozciąwszy, by tak rzec, niepokorną ludność, która gnieździła się w niedostępnych dotąd lasach, postawiła ją przed koniecznością szukania ratunku albo w ucieczce w góry, albo w wyjściu do nas na polany”(Citation: 109).
+    Imperialny historyk Wołkonski ułożył formułę tego okresu: „gdziekolwiek stanie nasza noga – wyrąbuje się nieprzebyte lasy, robi się przesieki... zakłada się reduty, umocnienia: przyroda pokonana – Kaukaz się poddaje”(Citation: 121).
+    Co niosło podporządkowanie, powiedział Czeczenom imam Szamil (przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi) na zgromadzeniu w Szali jesienią 1858 roku - mowę zapisał jego towarzysz i kronikarz Hadżi-Ali: „odbiorą wam broń i nawet noża nie pozwolą mieć, wszystkich waszych szanowanych ludzi zeszlą na Syberię i będziecie potem jak chłopi”(Citation: 123).
+    Stan kraju naib Wielkiej Czeczenii Tałchig Szalinski przekazał imamowi w liście: „Czeczenia płonie, imamie, przyjdź gasić”(Citation: 95).
   uk: |-
     У 1857-1859 роках імперія завершила завоювання Чечні: просіки різали країну на частини, аули й запаси випалювалися, знесилені товариства одне за одним примушувалися до капітуляції, тих, хто здався, зганяли на рівнину під нагляд.
     Метод сформулював сам генерал Євдокимов, який командував Чеченським загоном, - рапортом військовому міністрові Сухозанету від 25 березня 1857 року він пояснив призначення просіки: вона «відняла в непокірних широкі поля, місця їхніх посівів, і, розрізавши, так би мовити, непокірне населення, що гніздилося в недоступних досі лісах, поставила його перед необхідністю шукати порятунку або втечею в гори, або виходом до нас на галявини»(Citation: 109).

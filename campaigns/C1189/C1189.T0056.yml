@@ -1,37 +1,33 @@
 type: procedure
 id: C1189.T0056
 campaign:
-  C1189:
-    en: 'First World War in Chechnya: removal of the "unreliable element" into the "Savage Division", extraordinary security and mobilization of strikers (1914-1917)'
-    uk: 'Перша світова війна в Чечні: вивіз «ненадійного елементу» в «Дику дивізію», надзвичайна охорона і мобілізація страйкарів (1914-1917)'
-    ru: 'Первая мировая война в Чечне: вывоз «ненадежного элемента» в «Дикую дивизию», чрезвычайная охрана и мобилизация бастующих (1914-1917)'
+  C1189: 'First World War in Chechnya: removal of the "unreliable element" into the "Savage Division", extraordinary security and mobilization of strikers (1914-1917)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0056:
-    en: Taxation
-    uk: Оподаткування
-    ru: Налогообложение
-people: nokhchi
+  T0056: Taxation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Ruské impérium od zformování Čečenského pluku v roce 1914 uložilo jeho vydržování samotným čečenským obcím: úplná výstroj každého jezdce stála 300 rublů a neplatila je státní pokladna, ale vesnické obce, které člověka do pluku doporučily.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „vydržování národních pluků doléhalo těžkým břemenem na horalské rolníky“(Citation: 125).
+    Státní prostředky nestačily ani na ostatní: nový stav koní, shromážděný na podzim 1916 k doplnění divize, byl, jak píší titíž historici, „velmi špatný“ a velení divize se domáhalo peněz na nákup koní(Citation: 125).
   en: |-
     From the formation of the Chechen regiment in 1914 the Russian Empire laid its upkeep on the Chechen communities themselves: the full equipment of each horseman cost 300 rubles, and it was paid not by the treasury but by the village communities that had recommended the man into the regiment.
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: "the upkeep of the national regiments lay as a heavy burden on the peasant-highlanders"(Citation: 125).
     State funds did not suffice for the rest either: the new horses assembled to replenish the division in the autumn of 1916 were, as the same historians write, "very poor", and the division's command sought the allocation of funds to buy horses(Citation: 125).
+  pl: |-
+    Od sformowania Pułku Czeczeńskiego w 1914 roku Imperium Rosyjskie obarczyło jego utrzymaniem same czeczeńskie wspólnoty: pełny ekwipunek każdego jeźdźca kosztował 300 rubli, a płacił je nie skarb państwa, lecz wspólnoty wiejskie, które poleciły człowieka do pułku.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „utrzymanie pułków narodowych spadało ciężkim brzemieniem na chłopów-górali”(Citation: 125).
+    Państwowych pieniędzy nie starczało też na resztę: nowy stan koni, zebrany na uzupełnienie dywizji jesienią 1916 roku, był, jak piszą ci sami historycy, „bardzo słaby”, a dowództwo dywizji zabiegało o przyznanie środków na zakup koni(Citation: 125).
   uk: |-
     Російська імперія з формування Чеченського полку в 1914 році поклала його утримання на самі чеченські громади: повне спорядження кожного вершника обходилося в 300 рублів, і платили їх не скарбниця, а сільські громади, що рекомендували людину в полк.
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «утримання національних полків тяжким тягарем лягало на селян-горців»(Citation: 125).

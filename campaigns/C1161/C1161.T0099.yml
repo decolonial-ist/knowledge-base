@@ -1,35 +1,31 @@
 type: procedure
 id: C1161.T0099
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Za každou přísahu Fezeho jarního tažení (únor-duben 1837) se platilo lidmi: vojska brala amanáty (amanát - člověk, kterého impérium bralo obci jako záruku podrobení) každému společenství, které se podrobilo.
+    Rozenova hlášení ministru války Černyšovovi zaznamenávají mechanismus: Šali - „dali jako její zástavu amanáty“, Geldigen - „vydali amanáty vybrané z nejlepších rodin“, Jaman-su a Aksaj - „s jejím zajištěním amanáty“, Gojtinský les a Martanská soutěska - „dali amanáty jako záruku své poslušnosti“; souhrn ze 4. března 1837 počítá: ve dnech 12.-22. února „vzato 52 amanátů“(Citation: 105).
+    V dubnu v gertlinské vesnici podle hlášení z 30. května „Feze nařídil vzít pod stráž rodinu stařešiny a dalších 12 duší“(Citation: 105).
   en: |-
     Every oath of Feze's spring tour (February-April 1837) was paid for in people: the troops took amanats (amanat - a person whom the empire took from a community as a guarantee of subordination) from every community that submitted.
     Rozen's reports to Minister of War Chernyshev record the mechanism: Shali - "presented amanats as its pledge", Geldigen - "handed over amanats chosen from the best families", the Yaman-su and the Aksai - "with amanats as its security", the Goyta forest and the Martan gorge - "presented amanats as security for their submission"; the summary of 4 March 1837 counts: for 12-22 February "52 amanats were taken"(Citation: 105).
     In April, in the Gertli settlement, according to the report of 30 May, "Feze ordered the elder's family and 12 more souls to be taken into custody"(Citation: 105).
+  pl: |-
+    Za każdą przysięgę wiosennego objazdu Fezego (luty-kwiecień 1837) płacono ludźmi: wojska zabierały amanatów (amanat - człowiek, którego imperium zabierało wspólnocie jako gwarancję podporządkowania) każdej społeczności, która się podporządkowała.
+    Raporty Rozena dla ministra wojny Czernyszowa odnotowują mechanizm: Szali - „dali amanatów jako jej zastaw”, Geldigen - „wydali amanatów wybranych z najlepszych rodzin”, Jaman-su i Aksaj - „z zabezpieczeniem jej amanatami”, las gojtyński i wąwóz martański - „dali amanatów jako zabezpieczenie swojej uległości”; zestawienie z 4 marca 1837 podaje: w dniach 12-22 lutego „wzięto 52 amanatów”(Citation: 105).
+    W kwietniu we wsi gertlińskiej, według raportu z 30 maja, „Feze kazał wziąć pod straż rodzinę starszego wsi i jeszcze 12 dusz”(Citation: 105).
   uk: |-
     Кожна присяга весняного туру Фезе (лютий-квітень 1837) оплачувалася людьми: війська забирали аманатів (аманат - людина, яку імперія забирала в громади як гарантію підпорядкування) у кожної підпорядкованої громади.
     Рапорти Розена військовому міністру Чернишову фіксують механізм: Шалі - «представили в заставу оної аманатів», Гельдіген - «видали за вибором з кращих сімейств аманатів», Яман-су і Аксай - «із забезпеченням оної аманатами», Гойтинський ліс і Мартанське міжгір'я - «представили аманатів у забезпечення своєї покірності»; зведення від 4 березня 1837 рахує: за 12-22 лютого «взято аманатів 52 чол.»(Citation: 105).

@@ -1,34 +1,28 @@
 type: procedure
 id: C0008.T0015
 campaign:
-  C0008:
-    en: Annexation of the Kyiv Metropolis by the Moscow Patriarchate (1685–1690)
-    uk: Анексія Київської митрополії Московським патріархатом (1685–1690)
-    ru: Аннексия Киевской митрополии Московским патриархатом (1685–1690)
+  C0008: Annexation of the Kyiv Metropolis by the Moscow Patriarchate (1685–1690)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0015:
-    en: Bribery of Elites
-    uk: Підкуп еліт
-    ru: Подкуп элит
-people: ukrainians
+  T0015: Bribery of Elites
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Aby Moskva získala kontrolu nad církví, použila korupci na mezinárodní úrovni: Kyjevské metropolie se zmocnili „pomocí úplatků, manipulací a vydírání“(Citation: 212).
+    Platbu zaznamenal sám konstantinopolský patriarcha Dionysios v dopise carům: „Přijali jsme almužnu vašeho svatého carství od vašeho vyslance pana Nikity Alexejeviče, tři čtyřicítky sobolů a dvě stě zlatých“(Citation: 152).
   en: |-
     To gain control over the church, Moscow applied corruption at the international level: the Kyiv metropolitanate was seized "through bribery, manipulation, and blackmail"(Citation: 212).
     The payment was recorded by Patriarch Dionysius of Constantinople himself in a letter to the tsars: "We have received the alms of your holy tsardom from your envoy, lord Nikita Alekseevich – three forties of sables and two hundred gold pieces"(Citation: 152).
+  pl: |-
+    Żeby zdobyć kontrolę nad Cerkwią, Moskwa użyła korupcji na poziomie międzynarodowym: metropolię kijowską zagarnięto „drogą przekupstwa, manipulacji, szantażu”(Citation: 212).
+    Zapłatę odnotował sam patriarcha Konstantynopola Dionizy w liście do carów: „Przyjęliśmy jałmużnę waszego świętego carstwa od waszego wysłannika, pana Nikity Aleksiejewicza, trzy czterdziestki soboli i dwieście czerwonych złotych”(Citation: 152).
   uk: |-
     Для здобуття контролю над церквою Москва застосувала корупцію на міжнародному рівні: Київську митрополію захопили «шляхом підкупу, маніпуляцій, шантажу»(Citation: 212).
     Плату зафіксував сам константинопольський патріарх Діонісій у листі до царів: «Прийняли єсмо милостиню святого вашого царствія від посланого вашого господина Микити Олексійовича три сороки соболів і двісті червоних»(Citation: 152).

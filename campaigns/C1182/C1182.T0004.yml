@@ -1,31 +1,30 @@
 type: procedure
 id: C1182.T0004
 campaign:
-  C1182:
-    en: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
-    uk: '«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)'
-    ru: '«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)'
+  C1182: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
 created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 technique:
-  T0004:
-    en: Rewriting of History
-    uk: Переписування історії
-    ru: Переписывание истории
-people: nokhchi
+  T0004: Rewriting of History
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Od roku 1973 kolonizátor ospravedlňoval deportaci a nedovoloval Čečencům mluvit o ní ani o vojenském zabrání regionu a od roku 1979 vnutil „koncepci“ o „200. výročí dobrovolného vstupu Čečensko-Ingušska do svazku Ruska“ a pronásledoval historiky, kteří ji zpochybňovali.
+    Na schůzi okupační správy regionu 27. března 1973 jeden z jejích vedoucích představitelů Bokov ospravedlňoval vysídlení z roku 1944: „To všechno podle našeho názoru také donutilo vládu sáhnout k tomuto krajnímu opatření, aby skoncovala s protisovětským jednáním politických band [tak moc nazývala ozbrojené odpůrce], které se ukrývaly mezi značnou částí čečensko-ingušského obyvatelstva“, a do protokolu téže schůze zapsali nositele „nacionalistických“ myšlenek jmenovitě: „ze strany vyloučený spisovatel Chalid Ošajev, bývalý náměstek ředitele závodu Kostojev B., vyučující státní univerzity kandidát věd Vagapov J.“(Citation: 638).
+    Historička A. B. Kuzněcovová píše, že při projednávání dvousvazkového díla „Nástin dějin Čečensko-ingušské ASSR“ v roce 1973 kritizovali „zlehčování“ role ruského národa a práce historika V. I. Filkina, „přičemž při projednávání nepadlo ani slovo o deportaci“(Citation: 265).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že okupační správa regionu rozpoutala štvanici na čečenskou inteligenci „pod rouškou diskuse kolem ‚koncepce‘ o 200. výročí dobrovolného vstupu Čečensko-Ingušska do svazku Ruska“, za jejíhož autora byl považován archeolog Vinogradov, a ten se „opíral dokonce o autoritu ÚV KSSS [ústřední moci v Moskvě]“(Citation: 125).
+    V únoru 1979 historik Akademie věd L. I. Lavrov z pověření nadřízených napsal posudek na „Zdůvodňující zprávu“ k jubileu: přísahy z 18. století „nevedly ke skutečnému vstupu kraje do svazku Ruského impéria, protože se v něm ani po přísahách neobjevili úředníci carské správy“, a „chystaná oslava jubilea se ve světle řečeného jeví jako historicky neopodstatněná“; historik V. P. Krikunov, který memorandum zveřejnil v roce 1990, píše: „První exemplář memoranda se ztratil a při rozhodování, zda ‚slavit‘, nebo ‚neslavit‘ 200. ‚jubileum‘, k němu nebylo přihlédnuto (přesněji řečeno, přihlédnuto k němu bylo, a proto se zřejmě také ztratil)“(Citation: 701).
+    Historik Viktor Šnirelman píše: „V těchto letech se Vinogradov stal hlavním poradcem oblastního výboru KSSS [okupační správy regionu] pro ideologii a společenské vědy, což z něj fakticky udělalo prvního cenzora vědecké a vydavatelské činnosti v republice“; „Štvanici byli vystaveni takoví čečenští a ingušští historici jako M.N. Muzajev, A.Z. Vacujev, J.Z. Achmadov, Ch. Akijev, J.S. Vagapov, Ch.S. Achmadov a další“; knihu lingvisty Kjuriho Čokajeva „Jazyk a dějiny Vajnachů“ z roku 1977 „na oblastním výboru… označili za vzor ‚zarytého nacionalismu‘ a celý náklad byl okamžitě zničen“(Citation: 663).
+    Historici D. B. Abdurachmanov a J. Z. Achmadov také píší, že za nesouhlas s „koncepcí“ „byli oficiálně pranýřováni [veřejně zostouzeni] … docent Čečensko-ingušské státní univerzity F.P. Bokov, profesoři N.P. Gricenko, V.P. Krikunov“(Citation: 631).
+    Šnirelman píše, že šéf okupační správy regionu Vlasov koncepci zopakoval „ve svém vystoupení na III. plénu Čečensko-ingušského oblastního výboru KSSS 14. července 1979“ a „dal pokyn široce ji propagovat v místních médiích“ a v roce 1982 jubileum „dobrovolného vstupu“ spojili s 60. výročím republiky: „Při této příležitosti byla republika vyznamenána Řádem rudého praporu práce; vyznamenání dostali i její vedoucí představitelé. Konkrétně Vlasovovi byl udělen Leninův řád“(Citation: 663).
+    29. června 1984 okupační správa regionu zapsala do protokolu o práci ústavu dějin, sociologie a filologie: „Vagapov J.S., Achmadov J.Z., Vacujev A.Z. pronášejí politicky škodlivé soudy, zpochybňují vědeckost koncepce dobrovolného vstupu Čečenců a Ingušů do svazku Ruska“(Citation: 631).
+    Historici D. B. Abdurachmanov a J. Z. Achmadov píší, že teprve v roce 1990 „tentýž orgán KSSS zrušil své rozhodnutí o ústavu a jeho pracovnících jako chybné“(Citation: 631).
   en: |-
     From 1973 the coloniser justified the deportation and did not let the Chechens speak of it or of the military seizure of the region, and from 1979 it imposed a "concept" of "the 200th anniversary of the voluntary entry of Chechen-Ingushetia into Russia" and persecuted the historians who disputed it.
     At a meeting of the region's occupation administration on 27 March 1973 one of its leaders, Bokov, justified the eviction of 1944: "All this, in our view, forced the government to take this extreme measure in order to put an end to the anti-Soviet actions of the political bandit groups [the authorities' name for armed opponents], which found shelter among a significant part of the Chechen-Ingush population", and the minutes of the same meeting named the bearers of "nationalist" ideas one by one: "the writer Khalid Oshaev, expelled from the party, the former deputy director of a plant Kostoev B., the university lecturer and candidate of sciences Vagapov Ya."(Citation: 638).
@@ -41,6 +40,17 @@ description:
     On 29 June 1984 the region's occupation administration recorded in its minutes on the work of the Institute of History, Sociology and Philology: "Vagapov Ya. S., Akhmadov Ya. Z., Vatsuev A. Z. permit themselves politically harmful judgements, dispute the scholarly validity of the concept of the voluntary entry of the Chechens and the Ingush into Russia"(Citation: 631).
     Historians D. B. Abdurakhmanov and Ya.
     Z. Akhmadov write that only in 1990 did "the same organ of the CPSU revoke its decision concerning the institute and its staff as mistaken"(Citation: 631).
+  pl: |-
+    Od 1973 roku kolonizator usprawiedliwiał deportację i nie pozwalał Czeczenom mówić o niej ani o zbrojnym zagarnięciu regionu, a od 1979 roku narzucił „koncepcję” o „200-leciu dobrowolnego wejścia Czeczeno-Inguszetii w skład Rosji” i prześladował historyków, którzy ją podważali.
+    Na zebraniu okupacyjnej administracji regionu 27 marca 1973 roku jeden z członków jej kierownictwa Bokow usprawiedliwiał wysiedlenie z 1944 roku: „Wszystko to, naszym zdaniem, zmusiło rząd do sięgnięcia po ten ostateczny środek, żeby położyć kres antysowieckim działaniom band politycznych [tak władza nazywała zbrojnych przeciwników], które ukrywały się wśród znacznej części ludności czeczeńsko-inguskiej”, a w protokole tego samego zebrania nosicieli idei „nacjonalistycznych” zapisano imiennie: „wykluczony z partii pisarz Chalid Oszajew, były zastępca dyrektora zakładu Kostojew B., wykładowca uniwersytetu państwowego kandydat nauk Wagapow J.”(Citation: 638).
+    Historyczka A. B. Kuzniecowa pisze, że podczas dyskusji nad dwutomowymi „Szkicami z historii Czeczeńsko-Inguskiej ASRR” w 1973 roku krytykowano „pomniejszanie” roli narodu rosyjskiego oraz prace historyka W. I. Filkina, „przy czym w dyskusji nie padło ani słowo o deportacji”(Citation: 265).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że okupacyjna administracja regionu rozpętała nagonkę na czeczeńską inteligencję „pod pozorem dyskusji wokół «koncepcji» o 200-leciu dobrowolnego wejścia Czeczeno-Inguszetii w skład Rosji”, za której autora uchodził archeolog Winogradow, a on „opierał się nawet na autorytecie KC KPZR [władzy centralnej w Moskwie]”(Citation: 125).
+    W lutym 1979 roku historyk z Akademii Nauk Ł. I. Ławrow na polecenie przełożonych napisał opinię o „Notatce-uzasadnieniu” jubileuszu: przysięgi z XVIII wieku „nie prowadziły do faktycznego wejścia regionu w skład Imperium Rosyjskiego, ponieważ także po przysięgach nie pojawiali się w nim urzędnicy carskiej administracji”, a „planowane obchody jubileuszu w świetle powyższego wydają się historycznie nieuzasadnione”; historyk W. P. Krikunow, który opublikował notatkę w 1990 roku, pisze: „Pierwszy egzemplarz notatki zawieruszył się i przy rozstrzyganiu, czy «obchodzić», czy «nie obchodzić» 200-letni «jubileusz», nie został wzięty pod uwagę (a raczej został wzięty pod uwagę i dlatego, zdaje się, się zawieruszył)”(Citation: 701).
+    Historyk Wiktor Sznirelman pisze: „W tych latach Winogradow został głównym doradcą obkomu KPZR [okupacyjnej administracji regionu] do spraw ideologii i nauk społecznych, co faktycznie uczyniło go pierwszym cenzorem działalności naukowej i wydawniczej w republice”; „Nagonce poddano takich czeczeńskich i inguskich historyków, jak M.N. Muzajew, A.Z. Wacujew, J.Z. Achmadow, Ch. Akijew, J.S. Wagapow, Ch.S. Achmadow i in.”; książkę językoznawcy Kiuri Czokajewa „Język i historia Wajnachów” z 1977 roku „w obkomie… uznano za wzór «zajadłego nacjonalizmu», a cały nakład natychmiast zniszczono”(Citation: 663).
+    Historycy D. B. Abdurachmanow i J. Z. Achmadow piszą także, że za niezgadzanie się z „koncepcją” „oficjalnie piętnowani byli [publicznie hańbieni] … docent Czeczeńsko-Inguskiego Uniwersytetu Państwowego F.P. Bokow, profesorowie N.P. Gricenko, W.P. Krikunow”(Citation: 631).
+    Sznirelman pisze, że szef okupacyjnej administracji regionu Własow powtórzył koncepcję „w swoim wystąpieniu na III plenum Czeczeńsko-Inguskiego obkomu KPZR 14 lipca 1979 r.” i „polecił szeroko propagować ją w miejscowych mediach”, a w 1982 roku jubileusz „dobrowolnego wejścia” połączono z 60-leciem republiki: „Z tej okazji republikę odznaczono Orderem Czerwonego Sztandaru Pracy; odznaczenia otrzymali też jej przywódcy. Między innymi Własowowi wręczono Order Lenina”(Citation: 663).
+    29 czerwca 1984 roku okupacyjna administracja regionu zapisała w protokole o pracy instytutu historii, socjologii i filologii: „Wagapow J.S., Achmadow J.Z., Wacujew A.Z. dopuszczają się politycznie szkodliwych sądów, podważają naukowość koncepcji dobrowolnego wejścia Czeczenów i Inguszów w skład Rosji”(Citation: 631).
+    Historycy D. B. Abdurachmanow i J. Z. Achmadow piszą, że dopiero w 1990 roku „ten sam organ KPZR uchylił swoją decyzję w sprawie instytutu i jego pracowników jako błędną”(Citation: 631).
   uk: |-
     З 1973 року колонізатор виправдовував депортацію і не давав чеченцям говорити про неї та про військове захоплення регіону, а з 1979 року нав'язав «концепцію» про «200-річчя добровільного входження Чечено-Інгушетії до складу Росії» і переслідував істориків, які її заперечували.
     На зібранні окупаційної адміністрації регіону 27 березня 1973 року один із її керівників Боков виправдовував виселення 1944 року: «Усе це, на наш погляд, і змусило уряд піти на цей крайній захід, щоб покінчити з антирадянськими діями політбанд [так влада називала озброєних противників], які переховувалися серед значної частини чечено-інгуського населення», а до протоколу того самого зібрання носіїв «націоналістичних» ідей записали поіменно: «виключений з партії письменник Халід Ошаєв, колишній заступник директора заводу Костоєв Б., викладач держуніверситету кандидат наук Вагапов Я.»(Citation: 638).

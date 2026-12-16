@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-name:
-  en: Taxation
-  uk: Оподаткування
-  ru: Налогообложение
+  TA0006: Extraction of Benefits
+name: Taxation
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou na zabraných územích zavádět přímou kontrolu nad fiskálním systémem a dávky vybírané od místního obyvatelstva přesměrovávat přímo do vlastní pokladny.
+    Zavádění nových daní, přenášení finančního břemene imperiálních válek na bedra původního národa a umělé snižování společenského postavení místních obyvatel kvůli jejich co nejvyššímu zdanění umožňují kolonizátorovi systematicky odčerpávat zdroje a vyčerpávat ekonomiku regionu.
   en: |-
     Aggressors may establish direct control over the fiscal system in seized territories, redirecting levies collected from the local population straight into their own treasury.
     Introducing new taxes, shifting the financial burden of imperial wars onto the shoulders of an Indigenous people, and artificially lowering the social status of local residents in order to subject them to maximum economic taxation allow the colonizer to systematically siphon off resources and exhaust the region's economy.
+  pl: |-
+    Agresorzy mogą ustanawiać bezpośrednią kontrolę nad systemem fiskalnym na zagarniętych terytoriach, przekierowując należności ściągane z miejscowej ludności prosto do własnego skarbu.
+    Wprowadzanie nowych danin, przerzucanie finansowego ciężaru imperialnych wojen na barki rdzennego narodu i sztuczne obniżanie statusu społecznego miejscowych mieszkańców, aby maksymalnie obciążyć ich ekonomicznie, pozwalają kolonizatorowi systemowo wypompowywać zasoby i wyczerpywać gospodarkę regionu.
   uk: |-
     Агресори можуть встановлювати прямий контроль над фіскальною системою на захоплених територіях, перенаправляючи збори з місцевого населення безпосередньо до власної скарбниці.
     Запровадження нових податей, перекладання фінансового тягаря імперських воєн на плечі корінного народу та штучне зниження соціального статусу місцевих жителів задля їхнього максимального економічного оподаткування дозволяють колонізатору системно викачувати ресурси та виснажувати економіку регіону.

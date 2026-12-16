@@ -4,14 +4,8 @@ created: null
 modified: 2026-11-02
 version: '1.0'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Creation of a Secondary/Negative Image in Cinema, Literature, and Visual Propaganda
-  uk: Створення вторинного/негативного образу в кіно, літературі та візуальній пропаганді
-  ru: Создание вторичного/негативного образа в кино, литературе и визуальной пропаганде
+  TA0001: Legitimization of Domination
+name: Creation of a Secondary/Negative Image in Cinema, Literature, and Visual Propaganda
 contributors: []
 description:
   en: |-

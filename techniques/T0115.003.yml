@@ -4,24 +4,21 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 parent:
-  T0115:
-    en: Cultural Assimilation
-    uk: Культурна асиміляція
-    ru: Культурная ассимиляция
+  T0115: Cultural Assimilation
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Cultural Chauvinism
-  uk: Культурний шовінізм
-  ru: Культурный шовинизм
+  TA0005: Persistence
+name: Cultural Chauvinism
 contributors: []
 description:
+  cs: |-
+    V rámci kulturní asimilace mohou agresoři prostřednictvím státních institucí a médií systematicky vnucovat myšlenku bezvýhradné nadřazenosti kultury metropole nad kulturou kolonizované společnosti.
+    Pěstování přezíravého vztahu k umění, tradicím a zvykům místního obyvatelstva u něj vytváří komplex méněcennosti a podněcuje je, aby se v zájmu úspěšného začlenění do společnosti agresora masově a dobrovolně vzdávalo vlastních kořenů.
   en: |-
     As part of cultural assimilation, aggressors may systematically impose, through state institutions and media, the idea of the unconditional superiority of the metropole's culture over the culture of the colonized society.
     Cultivating a contemptuous attitude toward the art, traditions, and customs of the local population instills in it an inferiority complex, stimulating mass voluntary renunciation of one's own roots for the sake of successful integration into the aggressor's society.
+  pl: |-
+    W ramach asymilacji kulturowej agresorzy mogą systemowo narzucać przez instytucje państwowe i media ideę bezwzględnej wyższości kultury metropolii nad kulturą kolonizowanego społeczeństwa.
+    Kultywowanie lekceważącego stosunku do sztuki, tradycji i obyczajów miejscowej ludności wytwarza w niej kompleks niższości, pobudzając do masowego dobrowolnego wyrzekania się własnych korzeni w imię udanej integracji ze społeczeństwem agresora.
   uk: |-
     У межах культурної асиміляції агресори можуть системно нав'язувати через державні інституції та медіа ідею беззаперечної вищості культури метрополії над культурою колонізованого суспільства.
     Культивування зневажливого ставлення до мистецтва, традицій і звичаїв місцевого населення формує в нього комплекс меншовартості, стимулюючи масову добровільну відмову від власного коріння заради успішної інтеграції в суспільство агресора.

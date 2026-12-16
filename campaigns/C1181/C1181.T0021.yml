@@ -1,37 +1,37 @@
 type: procedure
 id: C1181.T0021
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR pomocí soudů a tajné policie pronásledoval náboženské vůdce deportovaných Čečenců.
+    Nejvyšší soud Kirgizské SSR rozsudkem z 1.-7. července 1952 poslal do táborů deset vůdců a stařešinů náboženských bratrstev - Nakšbandí, Kunta-Hadžiho, Avdy a Čimirzy - na 8 až 25 let; vůdci komunity Nuridu Džabrailovovi kladli za vinu, že „pod rouškou náboženského přesvědčení vedl ostře protisovětskou agitaci“ a „vyzýval masy zvláštních přesídlenců, aby nepracovaly v kolchoze“, vůdci bratrstva Kunta-Hadžiho Jusupu Achmatovovi - že „murídům [svým stoupencům] kategoricky zakazoval navštěvovat kulturně osvětová zařízení“ a „dětem zakazoval chodit do školy“; výsledek: „každý k 25 letům odnětí svobody s výkonem v ITL [nápravně pracovním táboře], s následnou ztrátou volebního práva na dobu 3 let a s konfiskací veškerého majetku“(Citation: 533).
+    Tajná policie duchovenstvo „rozpracovávala“ - tak se v jejím jazyce říkalo tajnému sledování: na člověka nebo skupinu založili tajný spis, sledovali je přes informátory a shromažďovali materiály k zatčení.
+    Historik V. A. Kozlov píše: dva „nejpříznačnější“ takové spisy na Čečence, založené v roce 1952 správami MGB (předchůdkyně dnešní FSB) v oblastech Kazašské SSR, „dostaly velmi výmluvné krycí názvy: ‚Tvrdohlaví‘ a ‚Fanatici‘. Oba spisy byly vedeny pod zabarvením ‚muslimské duchovenstvo‘“ (zabarvení - tak tajná policie nazývala téma spisu)(Citation: 533).
+    Ministr státní bezpečnosti Kazašské SSR Byzov hlásil 12. srpna 1950 o stejných spisech „Blok“, „Mstitelé“ a „Kavkazané“ - v posledním z nich vedla tajná policie stejným způsobem spis na bývalé vedoucí pracovníky Čečensko-Ingušska - a uváděl počet zatčených: „Celkem orgány MGB v Kazachstánu za rok 1949 a 7 měsíců roku 1950 zatkly za protisovětskou činnost 874 vysídlenců“(Citation: 533).
   en: |-
     The USSR persecuted the religious leaders of the deported Chechens through the courts and the secret police.
     By its verdict of 1-7 July 1952 the Supreme Court of the Kirghiz SSR sent to the camps ten leaders and elders of religious brotherhoods - Naqshbandi, Kunta-Haji, Avdy and Chimirza - for terms of 8 to 25 years; the community leader Nurid Dzhabrailov was charged with having "under the cover of religious convictions conducted sharply anti-Soviet agitation" and "called on the masses of special settlers not to work in the collective farm," the head of the Kunta-Haji brotherhood Yusup Akhmatov - with having "categorically forbidden the murids [his followers] to attend cultural and educational institutions" and "forbidden children to attend school"; the outcome: "to 25 years of deprivation of liberty to be served in an ITL [corrective labor camp], with subsequent loss of electoral rights for a term of 3 years and confiscation of all property, each"(Citation: 533).
     The secret police "worked up" the clergy - that was its own term for covert surveillance: a secret file was opened on a person or a group, informers were set to watch them and material was gathered for an arrest.
     Historian V. A. Kozlov writes: two "most characteristic" such files on Chechens, opened in 1952 by the MGB (predecessor of today's FSB) directorates of the regions of the Kazakh SSR, "received highly eloquent code names: 'The Stubborn' and 'The Fanatics.' Both cases were run under the coloring 'Muslim clergy'" (the coloring - what the secret police called the subject of a file)(Citation: 533).
     The minister of state security of the Kazakh SSR Byzov reported on 12 August 1950 on the same kind of files, "Bloc," "Avengers" and "Caucasians" - under the last of them the secret police was likewise running a file on former leading officials of Chechen-Ingushetia - and gave the number of those arrested: "In all, in Kazakhstan, for anti-Soviet activity the organs of the MGB arrested in 1949 and 7 months of 1950 874 deportees"(Citation: 533).
+  pl: |-
+    ZSRR z pomocą sądów i tajnej policji prześladował przywódców religijnych deportowanych Czeczenów.
+    Sąd Najwyższy Kirgiskiej SRR wyrokiem z 1-7 lipca 1952 roku wysłał do łagrów dziesięciu przywódców i starszych bractw religijnych - Nakszbandi, Kunta-Hadżiego, Awdy i Czimirzy - na okres od 8 do 25 lat; przywódcy wspólnoty Nuridowi Dżabraiłowowi zarzucono, że „pod przykrywką przekonań religijnych prowadził ostro antysowiecką agitację” i „wzywał masy specjalnych przesiedleńców, by nie pracowały w kołchozie”, przywódcy bractwa Kunta-Hadżiego Jusupowi Achmatowowi - że „kategorycznie zabraniał miurydom [swoim zwolennikom] chodzić do placówek kulturalno-oświatowych” i „zabraniał dzieciom chodzić do szkoły”; wynik: „na 25 lat pozbawienia wolności z odbyciem kary w ITŁ [poprawczym obozie pracy], z późniejszym pozbawieniem praw wyborczych na okres 3 lat i konfiskatą całego mienia, każdy”(Citation: 533).
+    Tajna policja „rozpracowywała” duchowieństwo - tak w jej języku nazywało się tajne śledzenie: na człowieka albo grupę zakładano tajną sprawę, śledzono ich przez informatorów i gromadzono materiały do aresztowania.
+    Historyk W. A. Kozłow pisze: dwie „najbardziej charakterystyczne” takie sprawy przeciw Czeczenom, założone w 1952 roku przez zarządy MGB (poprzednika dzisiejszej FSB) obwodów Kazachskiej SRR, „dostały bardzo wymowne kryptonimy: «Uparci» i «Fanatycy». Obie sprawy prowadzono pod zabarwieniem «duchowieństwo muzułmańskie»” (zabarwienie - tak tajna policja nazywała temat sprawy)(Citation: 533).
+    Minister bezpieczeństwa państwowego Kazachskiej SRR Byzow meldował 12 sierpnia 1950 roku o takich samych sprawach „Blok”, „Mściciele” i „Kaukazczycy” - w ramach ostatniej tajna policja tak samo prowadziła sprawę przeciw byłym pracownikom kierowniczym Czeczeno-Inguszetii - i podawał liczbę aresztowanych: „Ogółem w Kazachstanie za działalność antysowiecką organy MGB aresztowały w 1949 r. i w ciągu 7 miesięcy 1950 r. 874 wysiedleńców”(Citation: 533).
   uk: |-
     СРСР за допомогою судів і таємної поліції переслідував релігійних лідерів депортованих чеченців.
     Верховний суд Киргизької РСР вироком 1-7 липня 1952 року відправив до таборів десятьох керівників і старійшин релігійних братств - Накшбанді, Кунта-Хаджі, Авди та Чімірзи - на строки від 8 до 25 років; лідерові громади Нуріду Джабраїлову поставили за провину, що він «під прикриттям релігійних переконань проводив різко антирадянську агітацію» і «закликав маси спецпереселенців не працювати в колгоспі», керівникові братства Кунта-Хаджі Юсупу Ахматову - що він «категорично забороняв мюридам [своїм послідовникам] відвідувати культурно-освітні установи» і «забороняв дітям відвідувати школу»; підсумок: «до 25 років позбавлення волі з відбуванням у ВТТ [виправно-трудовому таборі], з подальшим позбавленням виборчих прав строком на 3 роки і конфіскацією всього майна кожен»(Citation: 533).

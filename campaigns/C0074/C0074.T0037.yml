@@ -1,31 +1,28 @@
 type: procedure
 id: C0074.T0037
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0037:
-    en: Puppet Government
-    uk: Маріонетковий уряд
-    ru: Марионеточное правительство
-people: ukrainians
+  T0037: Puppet Government
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    28. listopadu 1918 ústřední výbor bolševické strany (ÚV RKS(b)) vytvořil v ruském Kursku loutkovou vládu pro Ukrajinu, která si dala název „Prozatímní dělnicko-rolnická vláda Ukrajiny“, - politické krytí pro invazi vojsk sovětského Ruska do Ukrajiny.
+    Manifestem z 29. listopadu vyhlásila nastolení sovětské moci v Ukrajině a 29. ledna 1919 byla reorganizována na Radu lidových komisařů USRR podle ruského vzoru(Citation: 334).
+    Dekretem z 3. prosince 1918 - měsíc před zabráním Charkova - si tato vláda zřídila vlastní tajnou policii: Všeukrajinskou mimořádnou komisi(Citation: 575).
+
+    V létě 1919 Moskva vzala zástěrce, kterou sama vytvořila, i její represivní aparát.
+    11. června 1919 místopředseda ukrajinské tajné policie Šiškov telegrafoval ÚV RKS(b), že s ruskou tajnou policií není organizačně nijak spojena a že všechny místní komise v Ukrajině podléhají jen ukrajinské komisi, a ne moskevské(Citation: 590).
+    22. července 1919 šéf ruské tajné policie Dzeržinskij napsal šéfovi ukrajinské tajné policie Lacisovi, že věcí ukrajinské komise je provádět v Ukrajině politiku moskevského ústředí strany: „ve vztahu k nám jste se stal samostijnikem, stali jste se takovými objektivně“, a jejím úkolem je „být vykonavatelem politiky ÚV RKS [Ústředního výboru Ruské komunistické strany] na Ukrajině“(Citation: 577).
+    13. srpna 1919 se politbyro ÚV RKS(b) usneslo rozpustit ukrajinskou tajnou policii a sloučit ji s ruskou a provedením pověřilo Peterse; 14. srpna se politbyro ukrajinské pobočky strany (ÚV KS(b)U) podřídilo a 16. srpna byl Peters jmenován zástupcem ruské komise při koloniální správě Ukrajiny (USRR)(Citation: 584).
   en: |-
     On 28 November 1918 the Central Committee of the Bolshevik party (the CC RCP(b)) created in the Russian city of Kursk a puppet government for Ukraine, which named itself the "Provisional Workers' and Peasants' Government of Ukraine" - political cover for the invasion by the troops of Soviet Russia into Ukraine.
     By a manifesto of 29 November it proclaimed the establishment of Soviet power in Ukraine, and on 29 January 1919 it was reorganized into the Council of People's Commissars of the UkrSSR on the Russian model(Citation: 334).
@@ -35,6 +32,15 @@ description:
     On 11 June 1919 Shishkov, deputy chairman of the Ukrainian secret police, telegraphed the CC RCP(b) that it had no organizational ties whatsoever with the Russian one and that all local commissions in Ukraine were subordinate only to the Ukrainian, not the Moscow one(Citation: 590).
     On 22 July 1919 Dzerzhinsky, head of the Russian secret police, wrote to Latsis, head of the Ukrainian one, that the Ukrainian commission's business was to carry out in Ukraine the policy of the party's Moscow centre: "in relation to us You have become a samostiynik, become one objectively," and its task was "to be the conductor of the policy of the CC RCP [the Central Committee of the Russian Communist Party] in Ukraine"(Citation: 577).
     On 13 August 1919 the politburo of the CC RCP(b) resolved to dissolve the Ukrainian secret police, merging it with the Russian one, and charged Peters with the execution; on 14 August the politburo of the party's Ukrainian branch (the CC CP(b)U) submitted, and on 16 August Peters was appointed representative of the Russian commission attached to the colonial administration of Ukraine (the UkrSSR)(Citation: 584).
+  pl: |-
+    28 listopada 1918 roku Komitet Centralny partii bolszewickiej (KC RKP(b)) utworzył w rosyjskim Kursku marionetkowy rząd dla Ukrainy, który nazwał się „Tymczasowym Robotniczo-Chłopskim Rządem Ukrainy” - polityczną przykrywkę dla inwazji wojsk sowieckiej Rosji na Ukrainę.
+    Manifestem z 29 listopada ogłosił on ustanowienie władzy sowieckiej w Ukrainie, a 29 stycznia 1919 roku został przekształcony w Radę Komisarzy Ludowych USRR na wzór rosyjskiej(Citation: 334).
+    Dekretem z 3 grudnia 1918 roku - miesiąc przed zagarnięciem Charkowa - rząd ten założył własną tajną policję: Wszechukraińską Komisję Nadzwyczajną(Citation: 575).
+
+    Latem 1919 roku Moskwa odebrała stworzonemu przez siebie parawanowi także jego aparat represji.
+    11 czerwca 1919 roku zastępca przewodniczącego ukraińskiej tajnej policji Szyszkow telegrafował do KC RKP(b), że nie jest ona organizacyjnie w żaden sposób związana z rosyjską i że wszystkie miejscowe komisje w Ukrainie podlegają tylko ukraińskiej, a nie moskiewskiej(Citation: 590).
+    22 lipca 1919 roku szef rosyjskiej tajnej policji Dzierżyński napisał do szefa ukraińskiej Łacisa, że rzeczą ukraińskiej komisji jest prowadzić w Ukrainie politykę moskiewskiego centrum partii: „wobec nas staliście się samostijnikiem, staliście się takimi obiektywnie”, a jej zadanie to „być przekaźnikiem polityki KC RKP [Komitetu Centralnego Rosyjskiej Partii Komunistycznej] na Ukrainie”(Citation: 577).
+    13 sierpnia 1919 roku politbiuro KC RKP(b) postanowiło rozwiązać ukraińską tajną policję, zlewając ją z rosyjską, i zleciło wykonanie Petersowi; 14 sierpnia politbiuro ukraińskiej filii partii (KC KP(b)U) podporządkowało się, a 16 sierpnia Peters został mianowany przedstawicielem rosyjskiej komisji przy administracji kolonialnej Ukrainy (USRR)(Citation: 584).
   uk: |-
     28 листопада 1918 року Центральний комітет більшовицької партії (ЦК РКП(б)) створив у російському Курську маріонетковий уряд для України, що назвав себе «Тимчасовим робітничо-селянським урядом України», - політичне прикриття для вторгнення військ радянської Росії в Україну.
     Маніфестом від 29 листопада він оголосив про встановлення радянської влади в Україні, а 29 січня 1919 року був реорганізований у Раду народних комісарів УСРР за російським зразком(Citation: 334).

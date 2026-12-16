@@ -1,33 +1,23 @@
 type: procedure
 id: C1127.T0139
 campaign:
-  C1127:
-    en: Strengthening of the Border Line and Reconnaissance of Resources (1711–1717)
-    uk: Зміцнення прикордонної лінії та розвідка ресурсів (1711–1717)
-    ru: Укрепление пограничной линии и разведка ресурсов (1711–1717)
+  C1127: Strengthening of the Border Line and Reconnaissance of Resources (1711–1717)
 created: 2026-06-18
 modified: 2026-06-18
 version: '1.0'
 technique:
-  T0139:
-    en: Construction of Fortresses
-    uk: Зведення фортець
-    ru: Возведение крепостей
-people: nokhchi
+  T0139: Construction of Fortresses
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Vláda Moskevského carství slučovala militarizované osady na hranici se zeměmi Nochčiů do větších, aby posílila kontrolu: historik J. Z. Achmadov konstatuje, že v letech 1711–1712 „se malá grebenská kozácká městečka podél Těreku z nařízení cara Petra I. slučují do 5 stanic - od Červlenné po Kurďukovskou“(Citation: 94).'
   en: |-
     The government of the Tsardom of Muscovy consolidated militarized settlements on the border with the lands of the Nokhchi to strengthen control: historian Ya.
     Z. Akhmadov states that in 1711–1712 "the small Greben Cossack towns along the Terek were merged, by order of Tsar Peter I, into 5 stanitsas - from Chervlyonnaya to Kurdyukovskaya"(Citation: 94).
+  pl: 'Rząd Carstwa Moskiewskiego łączył zmilitaryzowane osady na granicy z ziemiami Nochczi w większe, by wzmocnić kontrolę: historyk J. Z. Achmadow stwierdza, że w latach 1711–1712 „małe grebeńskie gródki kozackie wzdłuż Tereku zostają połączone, z rozkazu cara Piotra I, w 5 stanic - od Czerwlonnej do Kurdiukowskiej”(Citation: 94).'
   uk: 'Уряд Московського царства укрупнював воєнізовані поселення на кордоні із землями Нохчі для посилення контролю: історик Я. З. Ахмадов констатує, що у 1711–1712 роках «дрібні козацькі гребінські містечка по Тереку зводяться, за розпорядженням царя Петра I, у 5 станиць - від Червленої до Курдюковської»(Citation: 94).'
   ru: 'Правительство Московского Царства укрупняло военизированные поселения на границе с землями нохчи для усиления контроля: историк Я. З. Ахмадов констатирует, что в 1711–1712 годах «мелкие казачьи гребенские городки по Тереку сводятся, по распоряжению царя Петра I, в 5 станиц - от Червленной до Курдюковской»(Citation: 94).'

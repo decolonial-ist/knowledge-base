@@ -3,15 +3,19 @@ id: C1112
 created: 2026-06-12
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1588-01-01
 last_seen: 1591-01-01
 contributors: []
-name:
-  en: Beginning of the political subjugation of the Nokhchi (1588–1591)
-  uk: Початок політичного підпорядкування Нохчі (1588–1591)
-  ru: Начало политического подчинения нохчи (1588–1591)
+name: Beginning of the political subjugation of the Nokhchi (1588–1591)
 description:
+  cs: |-
+    Okupační správa Moskevského carství vnutila elitě Nochčiů vazalství pod rouškou vojenského spojenectví, a to procedurou složení přísahy (šerti).
+    Jak uvádí historik Murat Yasar, pro Nochčie to vypadalo jako vojenský pakt: „mnozí místní vládci v jižních a východních pohraničních pásmech Moskovie, zejména na severním Kavkaze, chápali šerť spíše jako vojenské spojenectví mezi sebou a jedním z možných spojenců“(Citation: 72).
+    Správa však tento akt jednostranně vykládala jako bezvýhradné podřízení: historik Michael Khodarkovsky uvádí, že „v očích Moskvy teď šerť znamenala přísahu věrnosti nových a oddaných carových poddaných“(Citation: 70).
+    Historik Murat Yasar dodává, že souhlas se podněcoval podplácením: „podpis šerti šel ruku v ruce s peněžním platem a dary, které car místním vládcům dával“(Citation: 72).
+    K udržení kontroly sloužilo násilné zajímání příbuzných vůdců Nochčiů: editorka sborníku dokumentů J. N. Kuševová píše, že „jako amanát byl v Těrském městě ponechán jeho synovec Bataj“(Citation: 82).
+    Podřízená společenství Nochčiů byla povinna účastnit se vojenských operací okupační správy: editorka sborníku dokumentů J. N. Kuševová odkazuje na dokumenty „o možnosti účasti murzy Šicha... na tažení ruských vojáků“(Citation: 82).
   en: |-
     The occupation administration of the Tsardom of Muscovy imposed vassalage on the Nokhchi elite under the guise of a military alliance through the procedure of oath-taking (shert).
     As historian Murat Yasar notes, to the Nokhchi this looked like a military pact: "many local rulers in Muscovy's southern and eastern borderlands, especially in the North Caucasus, regarded the shert more as a military alliance between themselves and one of their potential allies"(Citation: 72).
@@ -19,6 +23,13 @@ description:
     Historian Murat Yasar adds that consent was incentivized through bribery: "the signing of the shert went hand in hand with the monetary allowances and gifts that the tsar gave to the local rulers"(Citation: 72).
     To maintain control, the forcible seizure of relatives of Nokhchi leaders was employed: E. N. Kusheva, compiler of a collection of documents, writes that "his nephew Batai was left as a hostage (amanat) in the Terek town"(Citation: 82).
     The subordinated Nokhchi communities were obligated to take part in the military operations of the occupation administration: E. N. Kusheva, compiler of a collection of documents, points to documents "on the possibility of the participation of Murza Shikh... in a campaign of Russian fighting men"(Citation: 82).
+  pl: |-
+    Administracja okupacyjna Carstwa Moskiewskiego narzuciła elicie Nochczi zależność wasalną pod pozorem sojuszu wojskowego, poprzez procedurę składania przysięgi (szertu).
+    Jak zaznacza historyk Murat Yasar, dla Nochczi wyglądało to jak pakt wojskowy: „wielu lokalnych władców na południowych i wschodnich pograniczach państwa moskiewskiego, zwłaszcza na Kaukazie Północnym, traktowało szert raczej jako sojusz wojskowy między nimi a jednym z potencjalnych sojuszników”(Citation: 72).
+    Jednak administracja jednostronnie traktowała ten akt jako bezwarunkowe podporządkowanie: historyk Michael Khodarkovsky wskazuje, że „w oczach Moskwy szert oznaczał teraz przysięgę wierności nowych i oddanych poddanych cara”(Citation: 70).
+    Historyk Murat Yasar dodaje, że do zgody zachęcano przekupstwem: „podpisanie szertu szło w parze z pieniężnym uposażeniem i podarunkami, które car dawał lokalnym władcom”(Citation: 72).
+    Aby utrzymać kontrolę, siłą brano krewnych przywódców Nochczi: redaktorka zbioru dokumentów J. N. Kuszewa pisze, że „jako amanata w Grodzie Terskim zostawiono jego bratanka Bataja”(Citation: 82).
+    Podporządkowane społeczności Nochczi zobowiązywano do udziału w operacjach wojskowych administracji okupacyjnej: redaktorka zbioru dokumentów J. N. Kuszewa wskazuje na dokumenty „o możliwości udziału murzy Szycha... w wyprawie rosyjskich żołnierzy”(Citation: 82).
   uk: |-
     Окупаційна адміністрація Московського царства нав'язала васалітет еліті Нохчі під виглядом військового союзу через процедуру складання присяги (шерті).
     Як зазначає історик Мурат Яшар (Murat Yasar), для Нохчі це виглядало як військовий пакт: «багато місцевих правителів у південних і східних прикордонних зонах Московії, особливо на Північному Кавказі, розглядали шерть радше як військовий союз між ними та одним із потенційних союзників»(Citation: 72).

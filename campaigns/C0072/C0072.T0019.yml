@@ -1,31 +1,26 @@
 type: procedure
 id: C0072.T0019
 campaign:
-  C0072:
-    en: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
-    uk: 'Радянсько-Українська війна: перше вторгнення і маріонетковий уряд (грудень 1917 - квітень 1918)'
-    ru: 'Советско-Украинская война: первое вторжение и марионеточное правительство (декабрь 1917 - апрель 1918)'
+  C0072: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
 created: 2026-04-27
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: ukrainians
+  T0019: Military Intervention
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V lednu 1918 vytáhla vojska sovětského Ruska na Kyjev.
+    16. (29.) ledna Antonov-Ovsejenko, lidový komisař pro boj s kontrarevolucí na Jihu, jmenoval Muravjova vrchním velitelem všech sovětských vojsk operujících proti Centrální radě(Citation: 610).
+    17. (30.) ledna z Bachmače (železniční uzel na cestě z Ruska do Kyjeva) hlásil Muravjov vládě sovětského Ruska a Antonovu-Ovsejenkovi: „Po dvoudenním boji rozbila 1. revoluční armáda Jegorova s podporou 2. armády Berzina u stanice Kruty kontrarevoluční vojska Rady, vedená samotným Petljurou“, a končil: „Táhnu na Kyjev. Rolníci nadšeně vítají revoluční vojska“(Citation: 610).
+    21. ledna (3. února) říkal Antonovu-Ovsejenkovi po přímé lince: „Revoluční armády jsou 20 verst od Darnycje. Druhý den postupujeme vpřed pěšky a na povozech, protože mosty jsou všechny vyhozeny do povětří vojsky, tratě jsou zničeny“(Citation: 610).
+    25. ledna (7. února) rozepsal Muravjov zabrání města ulici po ulici: „První armádě obsadit Fundukleivskou, Volodymyrskou, Chreščatyk a Kupecký sad. Druhé armádě obsadit arzenál, pevnost, Pečersk a všechny výšiny kolem pevnosti a Lávry. Veliteli 2. armády Berzinovi nasadit pro pouliční boj jednu nebo dvě baterie podle situace. Veliteli armády Jegorovovi zavést do města Brjanskou baterii“(Citation: 611).
+    27. ledna (9. února) hlásil Antonovu-Ovsejenkovi: „Konečně jsem se po 5denních bojích v ulicích Kyjeva zmocnil města“(Citation: 611).
   en: |-
     In January 1918 the troops of Soviet Russia marched on Kyiv.
     On 16 (29) January Antonov-Ovseyenko, people's commissar for the struggle against counter-revolution in the South, appointed Muravyov commander-in-chief of all Soviet troops acting against the Central Rada(Citation: 610).
@@ -33,6 +28,13 @@ description:
     On 21 January (3 February) he told Antonov-Ovseyenko over the direct line: "The revolutionary armies are 20 versts from Darnytsia. For the second day we are moving forward on foot and on carts, since all the bridges have been blown up by the Rada's troops, the tracks are wrecked"(Citation: 610).
     On 25 January (7 February) Muravyov laid out the seizure of the city street by street: "The First Army is to take Fundukleyevska, Volodymyrska, Khreshchatyk and the Merchants' Garden. The Second Army is to take the arsenal, the fortress, Pechersk and all the heights near the fortress and the Lavra. Army commander 2 Berzin is to bring in one or two batteries for street fighting, depending on the situation. Army commander Yegorov is to bring the Bryansk battery into the city"(Citation: 611).
     On 27 January (9 February) he reported to Antonov-Ovseyenko: "At last, after 5 days of fighting in the streets of Kyiv, I have taken possession of the city"(Citation: 611).
+  pl: |-
+    W styczniu 1918 roku wojska sowieckiej Rosji ruszyły na Kijów.
+    16(29) stycznia Antonow-Owsiejenko, komisarz ludowy do walki z kontrrewolucją na Południu, mianował Murawjowa głównodowodzącym wszystkich wojsk sowieckich działających przeciw Centralnej Radzie(Citation: 610).
+    17(30) stycznia z Bachmacza (węzeł kolejowy na drodze z Rosji do Kijowa) Murawjow meldował rządowi sowieckiej Rosji i Antonowowi-Owsiejence: „Po dwudniowym boju 1 armia rewolucyjna Jegorowa przy wsparciu 2 armii Bierzina pod st. Kruty rozbiła kontrrewolucyjne wojska rady, którym przewodził sam Petlura”, i kończył: „Idę na Kijów. Chłopi z zachwytem witają wojska rewolucyjne”(Citation: 610).
+    21 stycznia (3 lutego) mówił Antonowowi-Owsiejence przez bezpośrednie łącze: „Armie rewolucyjne są 20 wiorst od Darnicy. Drugą dobę posuwamy się naprzód pieszo i na furmankach, bo wszystkie mosty zostały wysadzone przez wojska, tory są zniszczone”(Citation: 610).
+    25 stycznia (7 lutego) Murawjow rozpisał zagarnięcie miasta ulica po ulicy: „Pierwsza armia ma zająć Funduklejewską, Włodzimierską, Chreszczatyk i Ogród Kupiecki. Druga armia ma zająć arsenał, twierdzę, Peczersk i wszystkie wzgórza koło twierdzy i Ławry. Dowódca 2 armii Bierzin ma wprowadzić do walki ulicznej jedną lub dwie baterie, zależnie od sytuacji. Dowódca armii Jegorow ma wprowadzić do miasta baterię briańską”(Citation: 611).
+    27 stycznia (9 lutego) zameldował Antonowowi-Owsiejence: „Wreszcie, po 5-dniowych walkach na ulicach Kijowa, opanowałem miasto”(Citation: 611).
   uk: |-
     У січні 1918 року війська радянської Росії пішли на Київ.
     16(29) січня Антонов-Овсієнко, народний комісар з боротьби з контрреволюцією на Півдні, призначив Муравйова головнокомандувачем усіх радянських військ, що діяли проти Центральної ради(Citation: 610).

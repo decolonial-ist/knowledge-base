@@ -1,31 +1,28 @@
 type: procedure
 id: C1180.T0121
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0121:
-    en: Artificial Famine
-    uk: Штучний голод
-    ru: Искусственный голод
-people: nokhchi
+  T0121: Artificial Famine
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR se při deportaci Čečenců a Ingušů z rodné země nepostaral o potraviny v místech vyhnanství - hladem a nemocemi zemřela ve vyhnanství za čtyři a půl roku téměř třetina deportovaných.
+    Oddělení zvláštního osídlení ministerstva vnitra sečetlo údaje za Kazašskou SSR: k 1. červenci 1949 zemřelo z Čečenců, Ingušů, Balkarů a Karačajců, kteří tam byli původně rozmístěni, 101 036 lidí - 23,3 % z počtu přivezených; „nejvyšší úmrtnost byla mezi vysídlenci ze severního Kavkazu a Kalmyky“(Citation: 533).
+    Dobytek a potraviny kolonizátor národu sebral ještě doma: usnesením Státního výboru obrany SSSR z 31. ledna 1944 dostaly lidové komisariáty (ministerstva) za úkol „převzít na severním Kavkaze od zvláštních přesídlenců dobytek a zemědělské produkty... a vydat na převzaté výměnné stvrzenky“ a ze sebraného dobytka se 350 koní, „schopných řadové služby“, předávalo jezdeckým jednotkám policie okupanta(Citation: 360).
+    Lidový komisař (ministr) vnitra Kirgizské SSR Pčolkin hlásil lidovému komisaři (ministru) vnitra SSSR Berijovi 22. dubna 1944: potraviny, které si vyhnanci přivezli, „docházejí“, „stanovená norma je krajně nedostatečná“, kolchozy pomoci „nejsou s to, protože je samy nemají, v důsledku toho se v jednotlivých okresech vyskytují případy... pojídání kořínků a trav“(Citation: 533).
+    Historik P. M. Poljan píše: kvůli nedostatku potravin, prostor a krmiva vyhnanci v Kirgizii „museli porazit až 90 %“ dobytka, který dostali „jako náhradu za dobytek zanechaný v místech dřívějšího bydliště“, a příděly, které pro ně byly vyčleněny, rozdávali místní šéfové jiným - v Kazalinském okrese „jednu tunu chleba vydali místnímu stranickému aktivu“, v kolchozech Bazar-Kurganského okresu „potraviny vydali jen práceschopným zvláštním přesídlencům a práce neschopné připravili o příděl“(Citation: 533).
+    Ve vyhnanství Čečenci a Inguši umírali po desítkách tisíc: do konce roku 1944 klesl počet vyhnanců („zvláštních přesídlenců“ v terminologii kolonizátora) v Kirgizii asi o 11,5 tisíce, v Kazachstánu - o více než 46 tisíc lidí(Citation: 125).
+    V roce 1945 zemřelo mezi severokavkazskými vyhnanci 44 652 dětí - narodilo se 2230; hladovělo nejméně 80 tisíc lidí(Citation: 125); v zimě 1948-1949 v Kazašské SSR (dnešním Kazachstánu) hladovělo až 118 tisíc, 418 lidí zemřelo hlady(Citation: 125).
+    Do října 1948 zemřelo ve vyhnanství asi 146,9 tisíce severokavkazských vyhnanců; přímé ztráty Čečenců a Ingušů historici počítají na 145,7 tisíce lidí a spolu s nenarozenými - na 300 tisíc; předválečný počet národ obnovil až k roku 1959(Citation: 125).
   en: |-
     The USSR, deporting the Chechens and Ingush from their native land, made no provision for food at the places of exile - and from famine and disease in exile almost a third of the deported died within four and a half years.
     The Special Settlements Department of the Ministry of Internal Affairs tallied the toll for the Kazakh SSR: by 1 July 1949, of the Chechens, Ingush, Balkars and Karachays initially resettled there, 101,036 people had died - 23.3% of those brought in; "the highest mortality was among the deportees from the North Caucasus and the Kalmyks"(Citation: 533).
@@ -35,6 +32,15 @@ description:
     In exile the Chechens and Ingush died by the tens of thousands: by the end of 1944 the number of exiles ("special settlers" in the colonizer's terms) had fallen by about 11.5 thousand in Kirghizia and by more than 46 thousand in Kazakhstan(Citation: 125).
     In 1945, among the North Caucasus exiles, 44,652 children died - 2,230 were born; no fewer than 80 thousand people were starving(Citation: 125); in the winter of 1948-1949 in the Kazakh SSR (today's Kazakhstan) up to 118 thousand were starving, and 418 people died of hunger(Citation: 125).
     By October 1948 about 146.9 thousand North Caucasus exiles had died in exile; historians put the direct losses of the Chechens and Ingush at 145.7 thousand people, and together with the unborn - at 300 thousand; the people recovered its pre-war numbers only by 1959(Citation: 125).
+  pl: |-
+    ZSRR, deportując Czeczenów i Inguszów z ojczystej ziemi, nie zadbał o żywność w miejscach zesłania - z głodu i chorób na zesłaniu w ciągu czterech i pół roku zmarła prawie jedna trzecia deportowanych.
+    Wydział Specjalnych Osiedleń Ministerstwa Spraw Wewnętrznych podsumował liczby dla Kazachskiej SRR: do 1 lipca 1949 roku spośród Czeczenów, Inguszów, Bałkarów i Karaczajów, których tam początkowo osiedlono, zmarło 101 036 osób - 23,3% przywiezionych; „najwyższa śmiertelność wystąpiła wśród wysiedleńców z Kaukazu Północnego i Kałmuków”(Citation: 533).
+    Kolonizator odebrał narodowi zwierzęta gospodarskie i żywność jeszcze w ojczyźnie: uchwałą Państwowego Komitetu Obrony ZSRR z 31 stycznia 1944 roku ludowe komisariaty (ministerstwa) zobowiązano „przyjąć na Kaukazie Północnym od specjalnych przesiedleńców zwierzęta gospodarskie i produkty rolne... z wydaniem kwitów wymiennych na to, co przyjęto”, a z odebranych zwierząt 350 koni „zdatnych do służby liniowej” przekazywano oddziałom kawalerii policji okupanta(Citation: 360).
+    Ludowy komisarz (minister) spraw wewnętrznych Kirgiskiej SRR Pczołkin meldował ludowemu komisarzowi (ministrowi) spraw wewnętrznych ZSRR Berii 22 kwietnia 1944 roku: żywność przywieziona przez zesłańców „wyczerpuje się”, „ustalona norma jest skrajnie niewystarczająca”, kołchozy pomóc „nie są w stanie z powodu jej braku, wskutek czego w niektórych rejonach zdarzają się przypadki... jedzenia korzeni i traw”(Citation: 533).
+    Historyk P. M. Polan pisze: z powodu braku żywności, pomieszczeń i paszy zesłańcy w Kirgizji „musieli zarżnąć do 90 %” zwierząt wydanych „w ramach rekompensaty za te, które zostawili w miejscach poprzedniego zamieszkania”, a przeznaczone dla nich przydziały miejscowe kierownictwo rozdawało innym - w rejonie kazalińskim „jedną tonę chleba wydano miejscowemu aktywowi partyjnemu”, w kołchozach rejonu bazar-kurgańskiego „żywność wydano tylko zdolnym do pracy specjalnym przesiedleńcom, a niezdolnych do pracy pozbawiono racji”(Citation: 533).
+    Na zesłaniu Czeczeni i Ingusze umierali dziesiątkami tysięcy: do końca 1944 roku liczba zesłańców („specjalnych przesiedleńców” w języku kolonizatora) w Kirgizji spadła o około 11,5 tysiąca, w Kazachstanie - o ponad 46 tysięcy osób(Citation: 125).
+    W 1945 roku wśród północnokaukaskich zesłańców zmarło 44 652 dzieci - urodziło się 2230; głodowało co najmniej 80 tysięcy osób(Citation: 125); zimą 1948-1949 roku w Kazachskiej SRR (dzisiejszym Kazachstanie) głodowało do 118 tysięcy, 418 osób zmarło z głodu(Citation: 125).
+    Do października 1948 roku na zesłaniu zmarło około 146,9 tysiąca północnokaukaskich zesłańców; bezpośrednie straty Czeczenów i Inguszów historycy szacują na 145,7 tysiąca osób, a razem z nienarodzonymi - na 300 tysięcy; przedwojenną liczebność naród odzyskał dopiero do 1959 roku(Citation: 125).
   uk: |-
     СРСР, депортуючи чеченців та інгушів з рідної землі, не подбав про продовольство в місцях заслання - від голоду і хвороб у засланні за чотири з половиною роки померла майже третина депортованих.
     Відділ спецпоселень Міністерства внутрішніх справ підбив рахунок по Казахській РСР: до 1 липня 1949 року з первісно розселених там чеченців, інгушів, балкарців і карачаївців померло 101 036 людей - 23,3% від числа привезених; «найбільша смертність була серед виселенців з Північного Кавказу та калмиків»(Citation: 533).

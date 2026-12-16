@@ -4,14 +4,8 @@ created: 2026-04-21
 modified: 2026-10-17
 version: '1.2'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: False Compromise / Entrapment (DEPRECATED)
-  uk: Фальшивий компроміс/пастка (DEPRECATED)
-  ru: Ложный компромисс/ловушка (DEPRECATED)
+  TA0004: Defense Impairment
+name: False Compromise / Entrapment (DEPRECATED)
 contributors: []
 description:
   en: |-

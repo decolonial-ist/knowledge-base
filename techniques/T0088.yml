@@ -4,24 +4,23 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0002:
-    en: Preparation for Seizure
-    uk: Підготовка до захоплення
-    ru: Подготовка к захвату
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-name:
-  en: Sham Treaties
-  uk: Фіктивні договори
-  ru: Фиктивные договоры
+  TA0002: Preparation for Seizure
+  TA0003: Seizure of Governance
+name: Sham Treaties
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou diplomatické dohody používat jako nástroj právní pasti na původní národ.
+    Když kolonizátor uzavírá smlouvu o protektorátu nebo spojenectví, od počátku odmítá převzít symetrické závazky a text dohody využívá výhradně k okleštění práv místního obyvatelstva.
+    Vytváří to legální základ pro pozdější jednostranné vměšování a demontáž nezávislých institucí bez formálního vyhlášení války.
   en: |-
     Aggressors may use diplomatic agreements as an instrument of legal entrapment for an Indigenous people.
     When concluding a treaty of protectorate or alliance, the colonizer refuses from the outset to assume symmetrical obligations, using the text of the agreement solely to curtail the rights of the local population.
     This creates a legal basis for subsequent unilateral interference and the dismantling of independent institutions without a formal declaration of war.
+  pl: |-
+    Agresorzy mogą wykorzystywać porozumienia dyplomatyczne jako narzędzie pułapki prawnej na rdzenny naród.
+    Zawierając traktat o protektoracie lub sojuszu, kolonizator od początku odmawia przyjęcia symetrycznych zobowiązań, wykorzystując tekst porozumienia wyłącznie do uszczuplania praw miejscowej ludności.
+    Tworzy to podstawę prawną do późniejszej jednostronnej ingerencji i demontażu niezależnych instytucji bez formalnego wypowiedzenia wojny.
   uk: |-
     Агресори можуть використовувати дипломатичні угоди як інструмент юридичної пастки для корінного народу.
     Укладаючи договір про протекторат чи союз, колонізатор від самого початку відмовляється брати на себе симетричні зобов'язання, використовуючи текст угоди виключно для урізання прав місцевого населення.

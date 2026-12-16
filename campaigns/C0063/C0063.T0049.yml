@@ -1,31 +1,21 @@
 type: procedure
 id: C0063.T0049
 campaign:
-  C0063:
-    en: Formation of the Ideology of Great-Power Chauvinism (1864–1876)
-    uk: Формування ідеології великодержавного шовінізму (1864–1876)
-    ru: Формирование идеологии великодержавного шовинизма (1864–1876)
+  C0063: Formation of the Ideology of Great-Power Chauvinism (1864–1876)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: ukrainians
+  T0049: Forced Mobilization
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Využívání Ukrajinců v imperiální armádě v rozsáhlých výbojných válkách na Kavkaze a v Centrální Asii – rekrutská povinnost se na ukrajinské gubernie vztahovala od likvidace autonomie(Citation: 196).'
   en: 'The use of Ukrainians within the imperial army in large-scale wars of conquest in the Caucasus and Central Asia – recruit conscription had extended to the Ukrainian governorates since the liquidation of the autonomy(Citation: 196).'
+  pl: 'Wykorzystywanie Ukraińców w szeregach armii imperialnej w wielkich wojnach zaborczych na Kaukazie i w Azji Środkowej – obowiązek rekrucki obejmował ukraińskie gubernie od czasu likwidacji autonomii(Citation: 196).'
   uk: 'Використання українців у складі імперської армії в масштабних загарбницьких війнах на Кавказі та в Центральній Азії – рекрутська повинність поширювалася на українські губернії з часів ліквідації автономії(Citation: 196).'
   ru: 'Использование украинцев в составе имперской армии в масштабных захватнических войнах на Кавказе и в Центральной Азии – рекрутская повинность распространялась на украинские губернии со времен ликвидации автономии(Citation: 196).'

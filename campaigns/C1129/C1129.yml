@@ -3,17 +3,24 @@ id: C1129
 created: 2026-06-18
 modified: 2026-09-05
 version: '1.3'
-people: nokhchi
+people: Nokhchi
 first_seen: 1722-01-01
 first_seen_citation:
 - '66'
 last_seen: 1722-12-31
 contributors: []
-name:
-  en: Suppression of the Uprising, Military Intervention, and Forced Formalization of Subjecthood (1722)
-  uk: Придушення повстання, воєнна інтервенція та примусове оформлення підданства (1722)
-  ru: Подавление восстания, военная интервенция и принудительное оформление подданства (1722)
+name: Suppression of the Uprising, Military Intervention, and Forced Formalization of Subjecthood (1722)
 description:
+  cs: |-
+    V roce 1722 nasadilo Ruské impérium pravidelnou armádu k fyzickému potlačení ozbrojeného odporu původního obyvatelstva.
+    Příčinou povstání byla hospodářská politika okupační správy: historik Š. B. Achmadov konstatuje, že „horské národy nadále zdůvodňovaly svou nespokojenost diskriminačními opatřeními správy města Těrki vůči obchodujícím horalům“(Citation: 66).
+    V důsledku tohoto tlaku „čečenští a enderijští páni a jejich poddaní odmítli přísahat poslušnost carským úřadům“(Citation: 66).
+    V reakci na to metropole zorganizovala trestná opatření: v rámci perského tažení Petra I. poslala vláda vojska na území, kde žila společenství Nochčiů.
+    Historik Š. B. Achmadov uvádí, že „23. července 1722 se carský oddíl v čele s generálem Veteranim... přiblížil k vesnici Enderi“(Citation: 66).
+    Kvůli odporu horalů následoval nový úder: historik uvádí, že na základě ukazu Petra I. byla 4. srpna 1722 „podruhé podniknuta trestná výprava proti povstalým Čečencům a Andrejevcům“(Citation: 66).
+    Vojenský tlak provázelo totální ničení infrastruktury: badatel konstatuje, že jeden z carských oddílů „přišel k Enderi, úplně je zpustošil a vypálil a zanechal po sobě jen popel“(Citation: 66) a během srpnového nájezdu bylo „Zničeno 3 tis. domů a spáleno obilí na polích“(Citation: 94).
+    Operace probíhala v tajné dohodě s třetí stranou: Achmadov doplňuje, že součástí sil byl „ozbrojený oddíl Kalmyků, vyslaný Ajuka-chánem na žádost cara, v počtu 3730 lidí“(Citation: 66).
+    Radikální násilí vedlo k právnímu podřízení pohraničních území Nochčiů: historik J. Z. Achmadov konstatuje, že po porážce místní knížata složila přísahu a „‚zahrnula do ní poprvé i své Čečence‘“(Citation: 94).
   en: |-
     In 1722, the Russian Empire employed the regular army for the physical suppression of the armed resistance of the Indigenous population.
     The uprising was caused by the economic policy of the occupation administration: historian Sh.
@@ -27,6 +34,18 @@ description:
     The operation was carried out in collusion with a third party: Akhmadov adds that the forces included “an armed detachment of Kalmyks numbering 3,730 men, sent by Ayuka Khan at the tsar’s request”(Citation: 66).
     The radical violence led to the legal subordination of the borderland territories of the Nokhchi: historian Ya.
     Z. Akhmadov states that after the defeat the local princes swore an oath, “‘including in it, for the first time, their Chechens as well’”(Citation: 94).
+  pl: |-
+    W 1722 roku Imperium Rosyjskie użyło armii regularnej, by fizycznie stłumić zbrojny opór ludności rdzennej.
+    Przyczyną powstania była polityka gospodarcza administracji okupacyjnej: historyk Sz.
+    B. Achmadow stwierdza, że „narody górskie nadal uzasadniały swoje niezadowolenie dyskryminacyjnymi działaniami administracji miasta Terki wobec górali zajmujących się handlem”(Citation: 66).
+    W wyniku tego nacisku „czeczeńscy i enderyjscy władcy oraz ich poddani odmówili złożenia przysięgi posłuszeństwa władzom carskim”(Citation: 66).
+    W odpowiedzi metropolia zorganizowała działania karne: w ramach wyprawy perskiej Piotra I rząd skierował wojska na terytoria, na których mieszkały społeczności Nochczi.
+    Historyk Sz.
+    B. Achmadow odnotowuje, że „23 lipca 1722 r. carski oddział pod dowództwem generała Veteraniego... zbliżył się do wsi Enderi”(Citation: 66).
+    Z powodu oporu górali nastąpiło nowe uderzenie: wskazuje on, że 4 sierpnia 1722 roku na mocy ukazu Piotra I „po raz drugi przeprowadzono ekspedycję karną przeciwko czeczeńskim i enderyjskim powstańcom”(Citation: 66).
+    Naciskowi wojskowemu towarzyszyło całkowite niszczenie infrastruktury: badacz stwierdza, że jeden z carskich oddziałów „przyszedł pod Enderi, całkowicie je spustoszył i spalił, zostawiając po sobie tylko popiół”(Citation: 66), a podczas sierpniowego rajdu „Zniszczono 3 tys. domów i spalono zboże na polach”(Citation: 94).
+    Operację prowadzono w zmowie ze stroną trzecią: Achmadow dodaje, że w skład sił wchodził „zbrojny oddział Kałmuków, wysłany przez Ajukę-chana na prośbę cara, w liczbie 3730 ludzi”(Citation: 66).
+    Skrajna przemoc doprowadziła do prawnego podporządkowania przygranicznych terytoriów Nochczi: historyk J. Z. Achmadow stwierdza, że po klęsce miejscowi książęta złożyli przysięgę, „«włączając do niej po raz pierwszy także swoich Czeczenów»”(Citation: 94).
   uk: |-
     У 1722 році Російська імперія застосувала регулярну армію для фізичного придушення збройного опору корінного населення.
     Причиною повстання стала економічна політика окупаційної адміністрації: історик Ш. Б. Ахмадов констатує, що «гірські народи, як і раніше, мотивували своє невдоволення дискримінаційними заходами адміністрації міста Терки щодо Горців, які торгували»(Citation: 66).

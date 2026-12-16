@@ -1,34 +1,28 @@
 type: procedure
 id: C0099.T0015
 campaign:
-  C0099:
-    en: Derailing the Association with the EU (2013–2014)
-    uk: Зрив асоціації з ЄС (2013–2014)
-    ru: Срыв ассоциации с ЕС (2013–2014)
+  C0099: Derailing the Association with the EU (2013–2014)
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0015:
-    en: Bribery of Elites
-    uk: Підкуп еліт
-    ru: Подкуп элит
-people: ukrainians
+  T0015: Bribery of Elites
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Využití ekonomického vydírání a slibů úvěru spolu se slevou na plyn k tomu, aby byl V. Janukovyč donucen zmařit podpis Dohody o přidružení s EU: 17. prosince 2013 bylo oznámeno snížení ceny plynu „na 268,5 dolaru za tisíc krychlových metrů“ (místo 410) a to, že „Ukrajina podle dvoustranných dohod dostane 15 miliard dolarů z ruského Fondu národního blahobytu tím, že Moskvě za tuto částku prodá své státní cenné papíry“.
+    Putin přitom zdůraznil: „Považujeme to za dočasné řešení s tím, že dlouhodobých, dlouhotrvajících dohod musí být dosaženo a dosaženo bude“(Citation: 234).
   en: |-
     The use of economic blackmail and promises of a loan together with a gas discount to coerce V. Yanukovych into derailing the signing of the Association Agreement with the EU: on December 17, 2013, a reduction of the gas price "to 268.5 dollars per thousand cubic meters" (instead of 410) was announced, along with the fact that "Ukraine, under the bilateral agreements, will receive 15 billion dollars from the Russian National Welfare Fund, selling Moscow its government securities for that amount."
     Putin stressed: "We consider this a temporary solution, bearing in mind that long-term, long-lasting agreements must and will be reached"(Citation: 234).
+  pl: |-
+    Wykorzystanie szantażu gospodarczego i obietnic kredytu wraz ze zniżką na gaz, żeby zmusić W. Janukowycza do storpedowania podpisania Umowy stowarzyszeniowej z UE: 17 grudnia 2013 roku ogłoszono obniżenie ceny gazu „do 268,5 dolara za tysiąc metrów sześciennych” (zamiast 410) oraz to, że „Ukraina, zgodnie z dwustronnymi ustaleniami, otrzyma 15 miliardów dolarów z rosyjskiego Funduszu Dobrobytu Narodowego, sprzedając Moskwie za tę sumę swoje państwowe papiery wartościowe”.
+    Putin podkreślił przy tym: „Uważamy, że to rozwiązanie tymczasowe, mając na uwadze, że długoterminowe, długotrwałe porozumienia powinny zostać i zostaną osiągnięte”(Citation: 234).
   uk: |-
     Використання економічного шантажу та обіцянок кредиту вкупі зі знижкою на газ для примусу В. Януковича до зриву підписання Угоди про асоціацію з ЄС: 17 грудня 2013 року було оголошено про зниження ціни газу «до 268,5 долара за тисячу кубометрів» (замість 410) і про те, що «Україна, згідно з двосторонніми домовленостями, отримає 15 мільярдів доларів з російського Фонду національного добробуту, продавши Москві на цю суму свої державні цінні папери».
     При цьому Путін підкреслив: «Ми вважаємо, що це тимчасове рішення, маючи на увазі, що довгострокові, довготривалі домовленості повинні бути й будуть досягнуті»(Citation: 234).

@@ -1,35 +1,31 @@
 type: procedure
 id: C1143.T0022
 campaign:
-  C1143:
-    en: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
-    uk: Показове знищення аулу Даді-юрт і зведення фортеці Внезапної для витіснення Нохчі з кумицької рівнини (1819)
-    ru: Показательное уничтожение аула Дади-юрт и возведение крепости Внезапной для вытеснения нохчи с кумыкской плоскости (1819)
+  C1143: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium ničilo jednotlivou vesnici pro výstrahu, aby hrůzou donutilo ostatní Nochčie opustit jejich vlastní zemi.
+    Imperiální historik Potto píše, že generál Jermolov se rozhodl vyčistit Kumyckou rovinu tím, že „donutí Čečence odejít… za horský Kačkalykovský hřbet“, že přimět je k tomu „bylo možné jen příkladem hrůzy“ a že „za smírnou oběť byl vybrán“ aul Dadi-Jurt(Citation: 75).
+    Sám Jermolov tento kalkul ve svých „Zápiscích“ přiznává: „přimět je k tomu, aby odvedli ženy, může jen příklad hrůzy“, a po zničení aulu „příklad Dadan-jurtu rozšířil hrůzu všude“(Citation: 96).
   en: |-
     The Russian Empire destroyed a single village demonstratively, in order to terrorize the rest of the Nokhchi into abandoning their lands.
     Imperial historian Potto writes that general Yermolov decided to clear the Kumyk plain, “forcing the Chechens to withdraw… beyond the Kachkalyk mountain ridge,” and they could be compelled to do so “only by an example of terror,” and the aul of Dadi-Yurt “was chosen as the expiatory sacrifice”(Citation: 75).
     Yermolov himself admits this calculation in his “Notes”: “only an example of terror can compel them to remove their wives,” and after the destruction of the aul “the example of Dadan-Yurt spread terror everywhere”(Citation: 96).
+  pl: |-
+    Imperium Rosyjskie pokazowo niszczyło pojedynczą wieś, żeby grozą zmusić pozostałych Nochczi do opuszczenia swoich ziem.
+    Imperialny historyk Potto pisze, że generał Jermołow postanowił oczyścić równinę kumycką, „zmuszając Czeczenów, by odeszli… za górski grzbiet Kaczkałykowski”, a przymusić ich do tego „można było tylko przykładem grozy”, i „na ofiarę przebłagalną wybrano” auł Dadi-Jurt(Citation: 75).
+    Sam Jermołow w swoich „Zapiskach” przyznaje się do tej kalkulacji: „zmusić ich do odesłania żon może tylko przykład grozy”, i po zniszczeniu aułu „przykład Dadan-Jurtu rozniósł wszędzie grozę”(Citation: 96).
   uk: |-
     Російська імперія знищувала окреме селище показово, щоб жахом примусити решту Нохчі покинути свої землі.
     Імперський історик Потто пише, що генерал Єрмолов вирішив очистити кумицьку рівнину, «змусивши Чеченців піти… за гірський Качкаликівський хребет», а спонукати їх до цього «можна було тільки прикладом жаху», і «спокутною жертвою було обрано» аул Даді-юрт(Citation: 75).

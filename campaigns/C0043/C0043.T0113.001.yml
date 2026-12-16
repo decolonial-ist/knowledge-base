@@ -1,31 +1,21 @@
 type: procedure
 id: C0043.T0113.001
 campaign:
-  C0043:
-    en: Ban on Ukrainian Book Printing (1720)
-    uk: Заборона українського книгодрукування (1720)
-    ru: Запрет украинского книгопечатания (1720)
+  C0043: Ban on Ukrainian Book Printing (1720)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0113.001:
-    en: Legislative Ban on the Native Language
-    uk: Законодавча заборона рідної мови
-    ru: Законодательный запрет родного языка
-people: ukrainians
+  T0113.001: Legislative Ban on the Native Language
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Přímý ukaz panovníka proti samotnému jazyku místního obyvatelstva v tisku: týmž ukazem Petra I. bylo nařízeno porovnávat knihy s moskevskými, „aby v nich nebyl žádný rozdíl ani zvláštní nářečí“(Citation: 143).'
   en: 'The ruler''s direct decree against the very language of the local population in print: the same decree of Peter I ordered books to be checked against Muscovite ones, "so that there be no discord or distinct dialect in them"(Citation: 143).'
+  pl: 'Bezpośredni ukaz władcy przeciw samemu językowi miejscowej ludności w druku: tym samym ukazem Piotra I nakazano porównywać książki z moskiewskimi, „aby nie było w nich żadnej różnicy ani odrębnego narzecza”(Citation: 143).'
   uk: 'Прямий указ правителя проти самої мови місцевого населення у друці: тим самим указом Петра I книги приписано звіряти з московськими, «аби ніякої різниці й осібного наріччя в них не було»(Citation: 143).'
   ru: 'Прямой указ правителя против самого языка местного населения в печати: тем же указом Петра I книги предписано сверять с московскими, «дабы никакой розни и особливаго наречия в оных не было»(Citation: 143).'

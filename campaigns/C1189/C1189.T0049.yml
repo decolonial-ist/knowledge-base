@@ -1,31 +1,24 @@
 type: procedure
 id: C1189.T0049
 campaign:
-  C1189:
-    en: 'First World War in Chechnya: removal of the "unreliable element" into the "Savage Division", extraordinary security and mobilization of strikers (1914-1917)'
-    uk: 'Перша світова війна в Чечні: вивіз «ненадійного елементу» в «Дику дивізію», надзвичайна охорона і мобілізація страйкарів (1914-1917)'
-    ru: 'Первая мировая война в Чечне: вывоз «ненадежного элемента» в «Дикую дивизию», чрезвычайная охрана и мобилизация бастующих (1914-1917)'
+  C1189: 'First World War in Chechnya: removal of the "unreliable element" into the "Savage Division", extraordinary security and mobilization of strikers (1914-1917)'
 created: 2026-08-09
 modified: 2026-08-09
 version: '1.0'
 technique:
-  T0049:
-    en: Forced Mobilization
-    uk: Примусова мобілізація
-    ru: Принудительная мобилизация
-people: nokhchi
+  T0049: Forced Mobilization
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    V květnu 1916 Ruské impérium mobilizovalo do armády stávkující dělníky grozněnských ropných polí - ty, kdo měli odklad vojenské služby a účastnili se stávky.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „bylo vydáno nařízení o okamžité mobilizaci všech grozněnských dělníků, kteří mají odklad vojenské služby a účastní se stávky“(Citation: 125).
+    Stávka začala sporem o mzdu: 12. května dělníci předali Radě sjezdu těrských ropných průmyslníků písemné požadavky na její zvýšení v průměru o 50 %, 21. května ve dvě hodiny odpoledne se na poplašný signál továrních sirén ropná pole zastavila a 31. května, píší titíž historici, „se dělníci všude začali vracet do práce“(Citation: 125).
+    Bojovat nechtěli ani ti, které už naverbovali: z půldruhého tisíce lidí čtvrtého náboru „Divoké divize“, kteří procházeli výcvikem v záložním pluku, dorazilo k bojovým útvarům jen 553 - ostatní vojenské velení vrátilo na Kavkaz „vzhledem k jejich ‚nespolehlivosti‘“(Citation: 125).
   en: |-
     In May 1916 the Russian Empire mobilized into the army the striking workers of the Grozny oil fields - those who held a deferral from military service and took part in the strike.
     Historians Ya.
@@ -33,6 +26,11 @@ description:
     Khasmagomadov write: "an order was issued on the immediate mobilization of all Grozny workers holding a deferral from military service and taking part in the strike"(Citation: 125).
     The strike began with a wage dispute: on 12 May the workers handed the Council of the Congress of Terek Oil Industrialists written demands for a wage rise of 50% on average, on 21 May at two in the afternoon the oil fields stopped at the alarm whistles of the plants, and on 31 May, the same historians write, "the workers everywhere began to return to work"(Citation: 125).
     Those already recruited did not want to fight either: of the one and a half thousand men of the fourth draft of the "Savage Division" training in the reserve regiment, only 553 reached the combat units - the rest the military command returned to the Caucasus "in view of their 'unreliability'"(Citation: 125).
+  pl: |-
+    W maju 1916 roku Imperium Rosyjskie zmobilizowało do armii strajkujących robotników grozneńskich pól naftowych - tych, którzy mieli odroczenie służby wojskowej i brali udział w strajku.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „wydano rozporządzenie o natychmiastowej mobilizacji wszystkich grozneńskich robotników, którzy mają odroczenie służby wojskowej i biorą udział w strajku”(Citation: 125).
+    Strajk zaczął się od sporu o płace: 12 maja robotnicy wręczyli Radzie Zjazdu Terskich Przemysłowców Naftowych pisemne żądania, by podnieść je średnio o 50%, 21 maja o drugiej po południu na sygnał alarmowych syren fabrycznych pola naftowe stanęły, a 31 maja, jak piszą ci sami historycy, „robotnicy wszędzie zaczęli wracać do pracy”(Citation: 125).
+    Nie chcieli walczyć także ci, których już zwerbowano: z półtora tysiąca ludzi czwartego naboru „Dzikiej Dywizji”, którzy szkolili się w pułku zapasowym, do oddziałów bojowych dotarło tylko 553 - pozostałych dowództwo wojskowe odesłało na Kaukaz „z uwagi na ich «niepewność»”(Citation: 125).
   uk: |-
     У травні 1916 року Російська імперія мобілізувала в армію страйкуючих робітників грозненських нафтопромислів - тих, хто мав відстрочку від військової служби і брав участь у страйку.
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «було видано розпорядження про негайну мобілізацію всіх грозненських робітників, які мають відстрочку від військової служби і беруть участь у страйку»(Citation: 125).

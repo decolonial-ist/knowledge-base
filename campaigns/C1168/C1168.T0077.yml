@@ -1,37 +1,37 @@
 type: procedure
 id: C1168.T0077
 campaign:
-  C1168:
-    en: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
-    uk: 'Просіки і голод: завоювання Чечні Євдокимовим (1857-1859)'
-    ru: 'Просеки и голод: завоевание Чечни Евдокимовым (1857-1859)'
+  C1168: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
 created: 2026-08-03
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historik N. I. Pokrovskij píše: „Celý leden 1857 kácejí Čečenský a Kumycký oddíl průseky“, a „10. listopadu začala nová expedice do Auchu. Auchovci nevydrželi a vzdali se, ‚vyjádřili podrobení‘“(Citation: 129).
+    V roce 1858 vstoupila vojska generála Jevdokimova do Argunské soutěsky: „Carská vojska postupují údolím Argunu. V lednu Čečenský oddíl obsadil východ z Argunské soutěsky na rovinu... teprve v červenci 1858 se Jevdokimov pohnul dál... 4. července přešel Mesken-Duk a pronikl do Šatojevského společenství“(Citation: 129).
+    Průběh letní expedice je vidět z deníku samotného generála Jevdokimova, předloženého ministru války Suchozanetovi hlášením z 11. srpna 1858, č. 237: 4. srpna přitáhl k Argunu imám Šamil „s veškerou svou jízdou z nazraňské expedice“ a zaujal se dvěma děly postavení za roklí Verdy-achk; „když se přesvědčil o našem úmyslu zůstat na pravém břehu Čanty-Argunu, přikázal zrušit tábor“, načež imperiální „2 lehká děla a 2 půlpudové moždíře zahájily na můj rozkaz palbu na horaly“.
+    Téhož dne si Jevdokimov „prohlédl místo, na němž má být postaveno hlavní opevnění, a ihned přikázal přistoupit k vytyčování“ tohoto opevnění(Citation: 109).
+    V únoru 1859 se vojska přiblížila k Veděnu, hlavnímu městu imamátu a sídlu imáma Šamila (vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání), - pevnost padla 1. dubna 1859(Citation: 129).
   en: |-
     Historian N. I. Pokrovsky writes: "Throughout January 1857 the Chechen and Kumyk detachments are cutting clearings", and "On 10 November a new expedition into Aukh began. The Aukhovites could not hold out and surrendered, 'brought submission'"(Citation: 129).
     In 1858 General Yevdokimov's troops entered the Argun gorge: "The tsarist troops are advancing along the Argun valley. In January the Chechen detachment occupied the exit from the Argun gorge onto the plain... only in July 1858 did Yevdokimov move further... on 4 July he crossed Mesken-Duk and penetrated into the Shatoy society"(Citation: 129).
     The course of the summer expedition can be seen from the journal of General Yevdokimov himself, submitted to Minister of War Sukhozanet with a report of 11 August 1858, No. 237: on 4 August imam Shamil approached the Argun "with all his cavalry from the Nazran expedition" and took position with two guns beyond the Verdy-akhk ravine; "having satisfied himself of our intention to remain on the right bank of the Chanty-Argun, he ordered the camp to be struck", after which the imperial "2 light guns and 2 half-pud mortars opened, at my order, fire on the highlanders".
     That same day Yevdokimov "inspected the site on which the main fortification was to be built, and at once ordered that its laying-out begin"(Citation: 109).
     In February 1859 the troops approached Vedeno, the capital of the Imamate and residence of imam Shamil (leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest) - the fortress fell on 1 April 1859(Citation: 129).
+  pl: |-
+    Historyk N. I. Pokrowski pisze: „Przez cały styczeń 1857 r. oddziały Czeczeński i Kumycki rąbią przesieki”, a „10 listopada zaczęła się nowa ekspedycja do Auchu. Auchowcy nie wytrzymali i poddali się, «okazali pokorę»”(Citation: 129).
+    W 1858 roku wojska generała Jewdokimowa weszły do Wąwozu Arguńskiego: „Wojska carskie prowadzą natarcie doliną Argunu. W styczniu Oddział Czeczeński zajął wyjście z Wąwozu Arguńskiego na równinę... dopiero w lipcu 1858 r. Jewdokimow ruszył dalej... 4 lipca przeszedł Mesken-Duk i przeniknął do społeczności szatojskiej”(Citation: 129).
+    Przebieg letniej ekspedycji widać w dzienniku samego generała Jewdokimowa, przesłanym ministrowi wojny Suchozanietowi z raportem z 11 sierpnia 1858 roku, № 237: 4 sierpnia nad Argun podszedł imam Szamil „z całą swoją kawalerią z ekspedycji nazrańskiej” i stanął z dwoma działami za jarem Werdy-achk; „przekonawszy się, że zamierzamy zostać na prawym brzegu Czanty-Argunu, kazał zwijać obóz”, po czym imperialne „2 lekkie działa i 2 półpudowe moździerze otworzyły, na mój rozkaz, ogień do górali”.
+    Tego samego dnia Jewdokimow „obejrzał miejsce, na którym ma stanąć główne umocnienie, i natychmiast kazał przystąpić do wytyczania” tego umocnienia(Citation: 109).
+    W lutym 1859 roku wojska podeszły pod Wedeno, stolicę imamatu i siedzibę imama Szamila (przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi), - twierdza padła 1 kwietnia 1859 roku(Citation: 129).
   uk: |-
     Історик М. І. Покровський пише: «Увесь січень 1857 р. Чеченський і Кумицький загони рублять просіки», а «З 10 листопада почалася нова експедиція в Аух. Ауховці не витримали і здалися, „принесли покірність“»(Citation: 129).
     У 1858 році війська генерала Євдокимова увійшли в Аргунську ущелину: «Царські війська ведуть наступ долиною Аргуна. У січні Чеченський загін зайняв вихід з Аргунської ущелини на площину... лише в липні 1858 р. Євдокимов рушив далі... 4 липня він перейшов Мескен-Дук і проник у Шатоєвське товариство»(Citation: 129).

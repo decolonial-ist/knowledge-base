@@ -3,21 +3,30 @@ id: C1145
 created: 2026-06-27
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1820-03-06
 last_seen: 1820-09-01
 contributors: []
-name:
-  en: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
-  uk: Нічний напад на аул Топлі, спалення Герменчука та примушення Нохчі до вирубування власних лісів (1820)
-  ru: Ночное нападение на аул Топли, сожжение Герменчука и принуждение нохчи к рубке своих лесов (1820)
+name: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
 description:
+  cs: |-
+    Na jaře 1820 vyslali generál Jermolov a velitel levého křídla Grekov vojska, aby prosekala cestu-průsek lesy Nochčiů k aulu Germenčuk, cestou zabíjeli obyvatele a pálili auly a sousední vesnice sháněli kácet tento průsek jejich vlastním lesem.
+    Imperiální historik Potto popisuje, jak se v noci na 6. března 1820 Grekovův oddíl skrytě přepravil za Sunžu a náhle napadl spící aul Topli: Grebenský kozácký pluk „bez odporu vtrhl do aulu, pohrouženého ještě do hlubokého spánku“, kozáci „se s dýkami vrhli do saklí“ a „část obyvatel byla povražděna dřív, než stačila vstát z postelí; druhá prosila o milost“(Citation: 75).
+    Dále Potto píše, že Grekov „shromáždil staršiny okolních vesnic a nařídil jim, aby okamžitě poslali dělníky se sekerami na kácení“, a „doutnající trosky vesnice… přiměly Čečence poslechnout“ - sehnaní Nochčiové pod hrozbou stejného masakru káceli průsek svým „hlubokým lesem“(Citation: 75).
+    Za tři dny byl průsek hotov a vojska „postoupila vpřed, spálila Germenčug a táhla zpět do Grozné“, ačkoli aul stál prázdný a obyvatelé už odešli(Citation: 75).
+    Sám Jermolov v příkazu Grekovovi z 15. března 1820 tento záměr udušení potvrzuje a schvaluje: „jedině omezování Čečenců v jejich nezbytných potřebách jim může vysvětlit výhodu poslušnosti a já jsem vám už dávno dovolil používat k tomu všechny možné prostředky“, a poznamenává, že Grekov „otevřel cestu dokonce na rovinu“(Citation: 103).
   en: |-
     In the spring of 1820, General Yermolov and Grekov, commander of the left flank, moved troops to cut a road-clearing through the forests of the Nokhchi to the aul of Germenchuk, killing inhabitants and burning auls along the way, while rounding up the neighboring villages to fell this clearing through their own forest.
     The imperial historian Potto describes how, on the night of March 6, 1820, Grekov’s detachment secretly crossed the Sunzha and suddenly attacked the sleeping aul of Topli: the Grebensky Cossack regiment “burst without resistance into the aul, still sunk in deep sleep,” the Cossacks “rushed through the saklias with daggers,” and “part of the inhabitants were slaughtered before they could rise from their beds; the others begged for mercy”(Citation: 75).
     Potto then writes that Grekov “gathered the elders of the surrounding villages and ordered them to send workers with axes at once for the felling,” and “the smoldering ruins of the village… compelled the Chechens to obey” — the Nokhchi, rounded up under threat of the same reprisal, cut the clearing through their own “dense forest”(Citation: 75).
     Three days later the clearing was ready, and the troops “advanced, burned Germenchug, and drew back to Groznaya,” although the aul stood empty and its inhabitants had already left(Citation: 75).
     Yermolov himself, in an instruction to Grekov of March 15, 1820, confirms and sanctions this design of strangulation: “only the squeezing of the Chechens in their essential needs can make plain to them the advantage of submission, and I long ago authorized you to employ every possible means to that end,” noting that Grekov had “opened a road even onto the plain”(Citation: 103).
+  pl: |-
+    Wiosną 1820 roku generał Jermołow i dowódca lewego skrzydła Griekow skierowali wojska do wyrąbywania drogi-przesieki przez lasy Nochczi do aułu Germenczuk, po drodze zabijając mieszkańców i paląc auły, a sąsiednie wsie spędzając do wyrębu tej przesieki przez ich własny las.
+    Imperialny historyk Potto opisuje, jak w noc poprzedzającą 6 marca 1820 roku oddział Griekowa skrycie przeprawił się za Sunżę i znienacka napadł na śpiący auł Topli: grebieński pułk kozacki „bez oporu wdarł się do aułu, pogrążonego jeszcze w głębokim śnie”, Kozacy „rozbiegli się po saklach z kindżałami”, i „część mieszkańców wyrżnięto, zanim zdążyła wstać z łóżek; druga prosiła o pardon”(Citation: 75).
+    Dalej Potto pisze, że Griekow „zebrał starszyznę okolicznych wsi i rozkazał jej natychmiast wysłać robotników z siekierami do wyrębu”, i „dymiące ruiny wsi… zmusiły Czeczenów do posłuszeństwa” - spędzeni Nochczi pod groźbą, że i z nimi tak się rozprawią, wyrąbywali przesiekę przez swój „nieprzebyty las”(Citation: 75).
+    Po trzech dniach przesieka była gotowa i wojska „posunęły się naprzód, spaliły Germenczug i pociągnęły z powrotem do Groznej”, chociaż auł stał pusty i mieszkańcy już odeszli(Citation: 75).
+    Sam Jermołow w poleceniu dla Griekowa z 15 marca 1820 roku potwierdza i zatwierdza ten zamysł duszenia: „tylko ograniczanie Czeczenów w ich niezbędnych potrzebach może im wytłumaczyć korzyść z uległości, i już dawno pozwoliłem panu używać do tego wszelkich możliwych środków”, i zaznacza, że Griekow „otworzył drogę nawet na równinę”(Citation: 103).
   uk: |-
     Навесні 1820 року генерал Єрмолов і начальник лівого флангу Греков рушили війська прорубувати дорогу-просіку крізь ліси Нохчі до аулу Герменчук, дорогою вбиваючи мешканців і спалюючи аули, а сусідні села зганяючи рубати цю просіку крізь їхній власний ліс.
     Імперський історик Потто описує, як у ніч на 6 березня 1820 року загін Грекова потай переправився за Сунжу і раптово напав на сплячий аул Топлі: гребенський козачий полк «без опору увірвався в аул, ще занурений у глибокий сон», козаки «кинулися по саклях із кинджалами», і «частина мешканців була вирізана перш, ніж встигла піднятися з ліжок; інша просила пощади»(Citation: 75).

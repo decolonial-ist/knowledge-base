@@ -1,31 +1,27 @@
 type: procedure
 id: C1170.T0032
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0032:
-    en: Legal Segregation of the Population
-    uk: Правова сегрегація населення
-    ru: Правовая сегрегация населения
-people: nokhchi
+  T0032: Legal Segregation of the Population
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Od roku 1882 se „zvlášť důležité“ případy, v nichž byli obviněnými horalé, předávaly polnímu vojenskému soudu; v roce 1893 byla se svolením císaře značná část trestních věcí horalů odňata obecným civilním soudům - do čí pravomoci tyto věci přešly, pramen neupřesňuje(Citation: 252).
+    Trestat bylo možné i bez soudu: náčelník oblasti zavíral horaly až na jeden měsíc podle vlastního uvážení, aulovým obcím ukládal postihy za ukrývání(Citation: 252); 19. listopadu 1893 byla na Těrskou oblast rozšířena pravidla administrativního vyhoštění do východní Sibiře na základě obvinění nebo podezření z krádeže koní a dobytka(Citation: 252) a podle historiků J. Z. Achmadova a E. Ch. Chasmagomadova o administrativním vyhnanství až na pět let rozhodoval velitel Kavkazské armády a místem vyhnanství byl ostrov Čečeň v Kaspickém moři(Citation: 125).
+    „Prozatímní řád o opatřeních, jak zdržet domorodé obyvatelstvo Těrské oblasti od loupežení“ z roku 1894 - jeho návrh předložil ke schválení náčelník Těrské oblasti generál Kachanov - podle historičky Z. Ch. Ibragimovové uzákonil kolektivní ručení vesnické obce za spáchané zločiny(Citation: 252); historici J. Z. Achmadov a E. Ch. Chasmagomadov zaznamenávají, jak to fungovalo: horalské vesnice platily za ukradený dobytek, „pokud se stopy ukradeného dobytka ztratily poblíž dané vesnice“, přičemž „se zcela přehlížela možnost, že zloději nemuseli být horalé“(Citation: 125).
+    Původním obyvatelům bylo zakázáno zastávat funkce pristava a náčelníka okruhu a být smírčími soudci(Citation: 252); řád z roku 1888 o správě Těrské a Kubáňské oblasti zavedl, slovy historičky Z. Ch. Ibragimovové, „úzce kastovní vojensko-kozáckou správu, na níž se nepodíleli nejen představitelé horských národů, ale ani nekozácký živel... horalé byli stavěni mimo působnost obecných zákonů“(Citation: 252).
+    V 90. letech 19. století správa zvláštním nařízením zakázala kozákům kunactví s horaly (kunactví - pobratimství, instituce přátelství mezi domy)(Citation: 252).
+    Oddělovali i ve službě: „politická nespolehlivost“ kavkazských muslimů přiměla moc vzdát se vytváření řadových jednotek z nich a od roku 1886 byli podle nařízení ministra války odvedenci z Těrské oblasti přidělováni jen k vojskům rozmístěným na Kavkaze(Citation: 252).
+    Zemstva se v oblasti nezaváděla vůbec; návrh o zemstevních institucích v Těrské oblasti, předložený v roce 1914 Státní dumě, nebyl do revoluce přijat(Citation: 252).
   en: |-
     From 1882 "especially important" cases in which the accused were highlanders were transferred to the field court-martial; in 1893, with the emperor's permission, a significant share of highlanders' criminal cases was withdrawn from the general civil courts - into whose jurisdiction these cases passed, the source does not specify(Citation: 252).
     Punishment could also be imposed without any court: the head of the oblast jailed highlanders for up to one month at his personal discretion, and imposed penalties on aul communities for harbouring(Citation: 252); on 19 November 1893 the rules of administrative deportation to Eastern Siberia on accusation or suspicion of stealing horses and livestock were extended to the Terek oblast(Citation: 252), and according to historians Ya.
@@ -40,6 +36,14 @@ description:
     In the 1890s the administration, by a separate order, forbade Cossacks to keep kunachestvo with highlanders (kunachestvo - sworn brotherhood, an institution of friendship between households)(Citation: 252).
     Service was segregated too: the "political unreliability" of the Caucasus Muslims led the authorities to give up forming line units from them, and from 1886, by order of the Minister of War, recruits from the Terek oblast were assigned only to troops stationed in the Caucasus(Citation: 252).
     Zemstvos were never introduced in the oblast at all; the proposal on zemstvo institutions in the Terek oblast, submitted to the State Duma in 1914, was not adopted before the revolution(Citation: 252).
+  pl: |-
+    Od 1882 roku „szczególnie ważne” sprawy, w których oskarżonymi byli górale, przekazywano sądowi polowemu; w 1893 roku za zgodą cesarza znaczną część spraw karnych górali odebrano sądom powszechnym - komu przypadły te sprawy, źródło nie podaje(Citation: 252).
+    Karać można było i bez sądu: naczelnik obwodu aresztował górali na czas do jednego miesiąca według własnego uznania, na wspólnoty aułów nakładał kary za ukrywanie(Citation: 252); 19 listopada 1893 roku na obwód terski rozciągnięto przepisy o administracyjnym zesłaniu na Syberię Wschodnią na podstawie oskarżenia lub podejrzenia o kradzież koni i bydła(Citation: 252), a według historyków J. Z. Achmadowa i E. Ch. Chasmagomadowa decyzję o administracyjnym zesłaniu na okres do pięciu lat podejmował dowódca Armii Kaukaskiej, a miejscem zesłania była wyspa Czeczeń na Morzu Kaspijskim(Citation: 125).
+    „Tymczasowe przepisy o środkach powstrzymywania tubylczej ludności obwodu terskiego od rozbojów” z 1894 roku - ich projekt przedstawił do zatwierdzenia naczelnik obwodu terskiego generał Kachanow - według historyczki Z. Ch. Ibragimowej zalegalizowały odpowiedzialność zbiorową wspólnoty wiejskiej za popełnione przestępstwa(Citation: 252); historycy J. Z. Achmadow i E. Ch. Chasmagomadow opisują, jak to działało: górskie wsie płaciły za uprowadzone bydło, „jeśli ślady uprowadzonego bydła gubiły się w pobliżu danej wsi”, przy czym „całkowicie pomijano możliwość, że złodzieje mogli wcale nie być góralami”(Citation: 125).
+    Rdzennym mieszkańcom zakazano zajmować stanowiska prystawa i naczelnika okręgu oraz być sędziami pokoju(Citation: 252); przepisy z 1888 roku o zarządzie obwodów terskiego i kubańskiego ustanowiły, słowami historyczki Z. Ch. Ibragimowej, „wąsko kastowy zarząd wojskowo-kozacki, bez udziału nie tylko przedstawicieli ludów górskich, ale i elementu niekozackiego... górali stawiano poza działaniem ogólnych praw”(Citation: 252).
+    W latach dziewięćdziesiątych XIX wieku administracja osobnym zarządzeniem zakazała Kozakom kunactwa z góralami (kunactwo - pobratymstwo, zwyczaj przyjaźni między domami)(Citation: 252).
+    Dzielono także w służbie: „polityczna nieprawomyślność” kaukaskich muzułmanów zmusiła władzę do rezygnacji z tworzenia z nich jednostek liniowych i od 1886 roku na polecenie ministra wojny rekrutów z obwodu terskiego przydzielano tylko do wojsk stacjonujących na Kaukazie(Citation: 252).
+    Ziemstw w obwodzie nie wprowadzono wcale; wniosku o instytucjach ziemskich w obwodzie terskim, wniesionego w 1914 roku do Dumy Państwowej, do rewolucji nie przyjęto(Citation: 252).
   uk: |-
     З 1882 року «особливо важливі» справи, де обвинуваченими були горці, передавалися військово-польовому суду; у 1893 році з дозволу імператора значну частину кримінальних справ горців вилучено із загальноцивільних судів - у чиє відання перейшли ці справи, джерело не уточнює(Citation: 252).
     Карати можна було й без суду: начальник області арештовував горців до одного місяця на власний розсуд, на аульні громади накладав стягнення за переховування(Citation: 252); 19 листопада 1893 року на Терську область поширено правила адміністративного вислання до Східного Сибіру за обвинуваченням або підозрою в крадіжці коней і худоби(Citation: 252), а за істориками Я. З. Ахмадовим і Е. Х. Хасмагомадовим рішення про адміністративне заслання строком до п'яти років ухвалював командувач Кавказької армії, і місцем заслання слугував острів Чечень на Каспії(Citation: 125).

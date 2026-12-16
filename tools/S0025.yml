@@ -4,18 +4,27 @@ created: 2026-06-08
 modified: 2026-08-09
 version: '1.1'
 kind: tool
-name:
-  en: Militarized Settlers
-  uk: Воєнізовані поселенці
-  ru: Военизированные поселенцы
+name: Militarized Settlers
 contributors: []
 description:
+  cs: |-
+    Nástroj demografické a silové expanze, který spojuje vojenskou službu se zemědělskou prací a fyzickým osídlováním území.
+    Stát ho používá k vytvoření ozbrojeného nárazníku na pomezí, k vytlačování původního obyvatelstva z jeho země a také k radikálnímu snížení nákladů na vydržování mnohatisícové armády.
+    Osadníci jsou převedeni na samozásobení, připoutáni k půdě a podléhají úplné kontrole vojenského velení.
+    Historické podoby: nepravidelná kozácká vojska (těrská, grebenská, kubáňská) a také instituce vojenských osad, kterou v Ruském impériu ve velkém rozsahu zavedl Alexandr I. pod vedením hraběte A. A. Arakčejeva.
+    Při zavádění tohoto systému se císař opíral o evropské zkušenosti: vzorem byl pruský kantonální systém doplňování armády (Kantonssystem), v jehož rámci byla země rozdělena na vojenské okruhy a vojenská služba se spojovala s obděláváním půdy, a to i na územích zabraných po dělení Polska.
   en: |-
     An instrument of demographic and military expansion that combines military service with agricultural labor and the physical settlement of territories.
     It is employed by the state to create an armed buffer on the frontier, to displace Indigenous populations from their lands, and to radically reduce the cost of maintaining an army of many thousands.
     The settlers are shifted to self-sufficiency, bound to the land, and placed under the total control of the military command.
     Historical incarnations: the irregular Cossack hosts (Terek, Greben, Kuban), as well as the institution of military settlements deployed on a large scale in the Russian Empire by Alexander I under the direction of Count A. A. Arakcheyev.
     In introducing this system, the emperor drew on European experience: the model was the Prussian cantonal system of army recruitment (Kantonssystem), under which the country was divided into military districts and a soldier's service was combined with cultivating the land, including on the territories seized after the partition of Poland.
+  pl: |-
+    Narzędzie ekspansji demograficznej i siłowej, łączące służbę wojskową z pracą na roli i fizycznym zagospodarowywaniem terytoriów.
+    Państwo stosuje je, by stworzyć zbrojny bufor na pograniczu, wyprzeć rdzenną ludność z jej ziem, a także radykalnie obniżyć koszty utrzymania wielotysięcznej armii.
+    Osadników przestawia się na samowystarczalność, przywiązuje do ziemi i poddaje totalnej kontroli dowództwa wojskowego.
+    Historyczne wcielenia: nieregularne wojska kozackie (terskie, grebieńskie, kubańskie), a także instytucja kolonii wojskowych, rozwinięta na wielką skalę w Imperium Rosyjskim przez Aleksandra I pod kierownictwem hrabiego A. A. Arakczejewa.
+    Wprowadzając ten system, cesarz opierał się na doświadczeniu europejskim: za wzór brano pruski kantonalny system uzupełniania armii (Kantonssystem), w którym kraj podzielono na okręgi wojskowe, a służbę żołnierską łączono z uprawą ziemi, także na terytoriach zagarniętych po rozbiorze Polski.
   uk: |-
     Інструмент демографічної та силової експансії, що поєднує військову службу із сільськогосподарською працею та фізичним освоєнням територій.
     Застосовується державою для створення озброєного буфера на фронтирі, витіснення корінного населення з його земель, а також для радикального зниження витрат на утримання багатотисячної армії.

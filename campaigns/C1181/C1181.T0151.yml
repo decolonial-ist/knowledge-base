@@ -1,31 +1,25 @@
 type: procedure
 id: C1181.T0151
 campaign:
-  C1181:
-    en: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
-    uk: '«Заслані навічно»: життя у спецпоселенні та повернення на зайняту батьківщину (1949-1965)'
-    ru: '«Сосланы навечно»: жизнь в спецпоселении и возвращение на занятую родину (1949-1965)'
+  C1181: '"Exiled Forever": Life in Special Settlement and Return to an Occupied Homeland (1949-1965)'
 created: 2026-09-05
 modified: 2026-09-05
 version: '1.0'
 technique:
-  T0151:
-    en: Imposition of Alien Governance
-    uk: Встановлення чужорідного управління
-    ru: Установление чужеродного управления
-people: nokhchi
+  T0151: Imposition of Alien Governance
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Kolonizátor ponechal nejvyšší funkce v obnovené republice ruským vedoucím činitelům.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že kolem prvního tajemníka oblastního výboru bolševické strany („obkomu KSSS“) Jakovleva „se vytvořilo seskupení vedoucích pracovníků, které se stavělo záporně ‚...k aktu obnovení autonomie čečensko-ingušského národa...‘“, a sám Jakovlev „otevřeně prohlašoval, že rozhodnutí o rehabilitaci národů postižených represemi považuje za velkou chybu“(Citation: 125).
+    Úředník vlády RSFSR Fedin hlásil 29. srpna 1957, že tři členové Organizačního výboru z řad Čečenců a Ingušů - Dukuzov, Malsagov a Tepsajev - „už více než osm měsíců nebyli jmenováni do žádných funkcí a v podstatě za nic konkrétního neodpovídají“, ačkoli „v republice je cítit velký nedostatek kádrů z řad Čečenců a Ingušů“(Citation: 533).
+    Spisovatel A. J. Kostěrin, svědek událostí, psal: „Všechno se vedlo a vede tak, aby to vyvolalo excesy ze strany vyhnanců jak proti stranicko-sovětským organizacím, tak proti těm, kdo osídlili jejich vesnice... Tyto excesy byly, jsou a bohužel budou, pokud se nezmění postoj a taktika obkomu“(Citation: 125).
+    Titíž historici píší: „V socialistickém Čečensko-Ingušsku se velmi rychle vytváří nepsaný systém rozdělování nejvyšších funkcí“ - funkce prvního tajemníka oblastního výboru strany, ministra vnitra, prokurátora, šéfa KGB (předchůdce dnešní FSB), ředitele „Grozněfti“ a další „se vyhrazují ruským vedoucím činitelům“(Citation: 125).
   en: |-
     The colonizer kept the highest posts of the restored republic for Russian leaders.
     Historians Ya.
@@ -34,6 +28,12 @@ description:
     An official of the government of the RSFSR, Fedin, reported on 29 August 1957 that three members of the Organizing Committee from among the Chechens and Ingush - Dukuzov, Malsagov and Tepsaev - "for more than eight months have not been appointed to any posts and in essence are responsible for nothing concrete," although "the republic feels a great shortage of cadres from among the Chechens and Ingush"(Citation: 533).
     The writer A. E. Kosterin, a witness of the events, wrote: "Everything was and is being done so as to provoke excesses on the part of the exiles both against the party-soviet organizations and against those who settled their villages... These excesses have been, are and, regrettably, will be, unless the position and tactics of the obkom change"(Citation: 125).
     The same historians write: "Very quickly an unspoken system of distributing the highest posts takes shape in socialist Chechen-Ingushetia" - the posts of first secretary of the party's oblast committee, minister of internal affairs, prosecutor, head of the KGB (predecessor of today's FSB), head of "Grozneft" and others "are reserved for Russian leaders"(Citation: 125).
+  pl: |-
+    Kolonizator zostawił najwyższe stanowiska przywróconej republiki rosyjskim kierownikom.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że wokół pierwszego sekretarza obwodowego komitetu partii bolszewickiej („obkomu KPZR”) Jakowlewa „utworzyło się ugrupowanie pracowników kierowniczych, które negatywnie odnosiło się «...do aktu przywrócenia autonomii narodu czeczeńsko-inguskiego...»”, a sam Jakowlew „otwarcie oświadczał, że uważa za wielki błąd decyzję o rehabilitacji represjonowanych narodów”(Citation: 125).
+    Urzędnik rządu RFSRR Fiedin meldował 29 sierpnia 1957 roku, że trzej członkowie Komitetu Organizacyjnego spośród Czeczenów i Inguszów - Dukuzow, Malsagow i Tepsajew - „od ponad ośmiu miesięcy nie zostali mianowani na żadne stanowiska i w istocie za nic konkretnego nie odpowiadają”, chociaż „w republice odczuwa się duży niedobór kadr spośród Czeczenów i Inguszów”(Citation: 533).
+    Pisarz A. J. Kostierin, świadek wydarzeń, pisał: „Wszystko prowadzono i prowadzi się tak, żeby wywołać ekscesy ze strony wygnańców i przeciw organizacjom partyjno-sowieckim, i przeciw tym, którzy zasiedlili ich wsie... Te ekscesy były, są i, niestety, będą, jeśli nie zmienią się stanowisko i taktyka obkomu”(Citation: 125).
+    Ci sami historycy piszą: „Bardzo szybko w socjalistycznej Czeczeno-Inguszetii kształtuje się nieoficjalny system podziału najwyższych stanowisk” - stanowiska pierwszego sekretarza obwodowego komitetu partii, ministra spraw wewnętrznych, prokuratora, szefa KGB (poprzednika dzisiejszej FSB), kierownika „Groznieftu” i inne „zostają zastrzeżone dla rosyjskich kierowników”(Citation: 125).
   uk: |-
     Колонізатор залишив вищі посади відновленої республіки за російськими керівниками.
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть, що навколо першого секретаря обласного комітету більшовицької партії («обкому КПРС») Яковлєва «склалося угруповання керівних працівників, яке негативно ставилося «...до акту відновлення автономії чечено-інгуського народу...»», а сам Яковлєв «відкрито заявляв, що вважає великою помилкою рішення про реабілітацію репресованих народів»(Citation: 125).

@@ -3,19 +3,24 @@ id: C0082
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1941-06-22
 last_seen: 1945-05-09
 contributors: []
-name:
-  en: Scorched Earth Tactics and Criminal Mobilization (1941–1945)
-  uk: Тактика «випаленої землі» та злочинна мобілізація (1941–1945)
-  ru: Тактика «выжженной земли» и преступная мобилизация (1941–1945)
+name: Scorched Earth Tactics and Criminal Mobilization (1941–1945)
 description:
+  cs: |-
+    Postoj sovětské moci k Ukrajině jako ke koloniálnímu zdroji za války.
+    Při ústupu v roce 1941 platila směrnice Rady lidových komisařů SSSR a ÚV VKS(b) z 29. června 1941: „Při vynuceném ústupu jednotek Rudé armády… nenechat nepříteli ani kilogram obilí, ani litr pohonných hmot… Veškerý cenný majetek… který nelze odvézt, musí být bezpodmínečně zničen“(Citation: 167).
+    V letech 1943–1944 probíhala na osvobozeném území mobilizace „čornosvytnyků“: ty „vrhali do bojů často okamžitě, bez vojenského výcviku… někdy neozbrojené, nepřevlečené do vojenské uniformy“(Citation: 211).
   en: |-
     The Soviet authorities' treatment of Ukraine as a colonial resource during the war.
     During the 1941 retreat the directive of the USSR Sovnarkom and the Central Committee of 29 June 1941 was in force: "In the forced withdrawal of Red Army units… leave the enemy not a kilogram of grain, not a liter of fuel… All valuable property… that cannot be evacuated must without fail be destroyed"(Citation: 167).
     In 1943–1944, on the liberated territory, the mobilization of the "chornosvytnyky" was carried out: they were "thrown into combat often at once, without undergoing military training… sometimes unarmed, not even changed into military uniform"(Citation: 211).
+  pl: |-
+    Stosunek władzy sowieckiej do Ukrainy jako do kolonialnego zasobu w czasie wojny.
+    Podczas odwrotu 1941 roku obowiązywała dyrektywa Rady Komisarzy Ludowych ZSRR i KC WKP(b) z 29 czerwca 1941 roku: „Przy wymuszonym odwrocie oddziałów Armii Czerwonej… nie zostawiać przeciwnikowi ani kilograma zboża, ani litra paliwa… Całe cenne mienie… którego nie można wywieźć, należy bezwarunkowo niszczyć”(Citation: 167).
+    W latach 1943–1944 na wyzwolonym terytorium prowadzono mobilizację „czornoswytnyków”: ich „rzucano do walki często od razu, bez szkolenia wojskowego… czasem nieuzbrojonych, nieprzebranych w mundury”(Citation: 211).
   uk: |-
     Ставлення радянської влади до України як до колоніального ресурсу під час війни.
     Під час відступу 1941 року діяла директива РНК СРСР і ЦК ВКП(б) від 29 червня 1941 року: «При вимушеному відході частин Червоної Армії… не залишати противникові ні кілограма хліба, ні літра пального… Все цінне майно… яке не може бути вивезене, повинно безумовно знищуватися»(Citation: 167).

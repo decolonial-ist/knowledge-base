@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Denial of a Distinct Identity
-  uk: Невизнання самостійної ідентичності
-  ru: Непризнание самостоятельной идентичности
+  TA0001: Legitimization of Domination
+name: Denial of a Distinct Identity
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou cíleně a systematicky šířit narativ, že původní národ není samostatným národem, ale jen regionální nebo zbloudilou větví národa metropole.
+    Vytváření falešného mýtu o jednom společném kořeni umožňuje agresorovi prohlásit politickou nezávislost kolonizované společnosti za historické nedorozumění a ospravedlnit jakékoli násilné akce jako přirozený proces „znovusjednocení“.
   en: |-
     Aggressors may deliberately and systematically disseminate a narrative that an Indigenous people is not a distinct nation but merely a regional or wayward branch of the metropole's people.
     Constructing a false myth of a single common root allows the aggressor to declare the political independence of the colonized society a historical misunderstanding and to justify any violent actions as a natural process of “reunification.”
+  pl: |-
+    Agresorzy mogą celowo i systemowo rozpowszechniać narrację o tym, że rdzenny naród nie jest odrębną nacją, lecz jedynie regionalną albo zbłąkaną gałęzią narodu metropolii.
+    Konstruowanie fałszywego mitu o jednym korzeniu pozwala agresorowi ogłosić polityczną niepodległość kolonizowanego społeczeństwa historycznym nieporozumieniem i usprawiedliwić wszelkie akty przemocy jako naturalny proces „ponownego zjednoczenia”.
   uk: |-
     Агресори можуть цілеспрямовано й системно транслювати наратив про те, що корінний народ не є окремою нацією, а являє собою лише регіональну чи заблудлу гілку народу метрополії.
     Конструювання фальшивого міфу про єдиний корінь дозволяє агресору оголосити політичну незалежність колонізованого суспільства історичним непорозумінням і виправдати будь-які насильницькі дії як природний процес «возз'єднання».

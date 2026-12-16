@@ -1,34 +1,28 @@
 type: procedure
 id: C1172.T0105
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Rozkaz plukovníka Lochvického ze 17. července 1877 pro Čeberlojevský okrsek nařídil: „do základů zpustošit vesnice Niželoj, Rigachoj a Nuj-Choj“(Citation: 253); historička A. I. Ismailova shrnuje: „Auly a osení Čaberlojevského okrsku byly veskrze zničeny; stejný osud potkal mnoho aulů Šatojevského a Jevdokimovského okrsku. Obyvatelé se ukryli v lesích“(Citation: 253).
+    V říjnu 1877, na zpáteční cestě od simsirských chutorů, historik D. A. Chožajev zaznamenává: „Rusové spálili a zničili Zandak a, podruhé, vesnici Benoj - všechno do posledního domu, včetně mešit, srovnali se zemí“(Citation: 95).
   en: |-
     The order of Colonel Lokhvitsky of 17 July 1877 for the Cheberloy uchastok (administrative section) prescribed: "to raze to the ground the villages of Nizheloy, Rigakhoy and Nuy-Khoy"(Citation: 253); historian A. I. Ismailova sums up: "The auls and crops of the Cheberloy uchastok were destroyed wholesale; the same fate befell many auls of the Shatoy and Evdokimovsky uchastoks. The inhabitants hid in the forests"(Citation: 253).
     In October 1877, on the way back from the Simsir hamlets, historian D. A. Khozhaev records: "the Russians burned and destroyed Zandak and, for the second time, the village of Benoy - everything, down to the last house, including the mosques, they leveled to the ground"(Citation: 95).
+  pl: |-
+    Rozkaz pułkownika Łochwickiego z 17 lipca 1877 roku dla uczastka czeberłojewskiego nakazał: „doszczętnie spustoszyć wsie Niżełoj, Rigachoj i Nuj-Choj”(Citation: 253); historyczka A. I. Ismaiłowa podsumowuje: „Auły i zasiewy uczastka czeberłojewskiego zostały całkowicie zniszczone; taki sam los spotkał wiele aułów uczastków szatojewskiego i jewdokimowskiego. Mieszkańcy ukryli się w lasach”(Citation: 253).
+    W październiku 1877 roku, w drodze powrotnej z chutorów simsirskich, jak odnotowuje historyk D. A. Chożajew, „Rosjanie spalili i zburzyli Zandak oraz, po raz drugi, wieś Benoj - wszystko do ostatniego domu, łącznie z meczetami, zrównali z ziemią”(Citation: 95).
   uk: |-
     Наказ полковника Лохвицького від 17 липня 1877 року по Чеберлоївській дільниці приписав: «розорити дощенту селища Нижелой, Ригахой і Нуй-Хой»(Citation: 253); історик А. І. Ісмаїлова підбиває підсумок: «Аули й посіви Чаберлоївської дільниці були суцільно знищені; така сама доля спіткала багато аулів Шатоївської та Євдокимівської дільниць. Жителі сховалися в лісах»(Citation: 253).
     У жовтні 1877 року, на зворотному шляху від сімсірських хуторів, історик Д. А. Хожаєв фіксує: «росіяни спалили і зруйнували Зандак і, вдруге, селище Беной - усе до останнього будинку, включно з мечетями, зрівняли із землею»(Citation: 95).

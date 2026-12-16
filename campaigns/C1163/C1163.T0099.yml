@@ -1,31 +1,26 @@
 type: procedure
 id: C1163.T0099
 campaign:
-  C1163:
-    en: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
-    uk: Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)
-    ru: Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)
+  C1163: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
 created: 2026-07-23
 modified: 2026-07-23
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1836-1840 Pullo, velitel Sunženské linie a poté levého křídla Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů), udělal z braní rukojmí nosnou instituci systému amanátů a daní v aulech Čečenska zabraných impériem.
+    Amanát - člověk, kterého impérium bralo z rodiny nebo obce jako rukojmí; hrozba, že odvedeného zabijí, držela příbuzné a celý aul v podřízenosti.
+    V memorandu z roku 1840 Pullo popsal metodu: „Amanáty jsem nebral bez rozmyslu, jak se to dělalo dříve, ale z nejváženějších nebo nejméně spolehlivých rodin, a tímto prostředkem bylo opakovaně mnoho aulů, které chystaly vzpouru, udrženo v poslušnosti“ - i rozsah instituce: „na vydržování amanátů se ročně vynakládalo až 20 tisíc rublů...“(Citation: 126).
+    Braní rukojmí přicházelo ve vlnách podle toho, jak vojska postupovala: imperiální historik Jurov o prosinci 1839 zapsal, že pod tlakem oddílu i vesnice, které uzavíraly vstup do Argunské soutěsky, „se pokořily, vydaly amanáty“ - vojska brala lidi jako „znamení poslušnosti“(Citation: 134).
+    Podmínky, v nichž byli rukojmí drženi, Jurov popsal takto: „s vězni a dokonce i s amanáty zacházeli nelidsky, drželi je ve vlhké jámě, kde nezřídka onemocněli“(Citation: 134).
+    V témže memorandu Pullo žádal, aby se držení rukojmí stalo časově neomezeným: amanáty je za provinění ručitelů „nutno bezpodmínečně podle jejich věku převádět mezi kantonisty nebo do trestaneckých rot a místa těch, kdo ubyli, obsazovat jinými amanáty“ - děti-rukojmí dávat mezi kantonisty (vojenský stav, do něhož impérium násilně zařazovalo nezletilé), dospělé - do trestaneckých rot (nucené práce pod vojenskou eskortou); v memorandu z roku 1840 je to zaznamenáno jako plán(Citation: 126).
   en: |-
     In 1836-1840 Pullo, commander of the Sunzha Line and then of the left flank of the Caucasus Line (a chain of imperial fortifications on the land of the Nokhchi), made hostage-taking the load-bearing institution of the amanat-and-tribute system in the auls of Chechnya seized by the empire.
     An amanat is a person whom the empire took away from a family or community as a hostage; the threat of reprisal against the taken one held the relatives and the whole aul in subjection.
@@ -33,6 +28,13 @@ description:
     The taking of hostages went in waves as the troops advanced: the imperial historian Yurov recorded of December 1839 that under the pressure of the detachment even the villages that barred the entrance to the Argun gorge "humbled themselves, handed over amanats" - the troops took people as a "token of submission"(Citation: 134).
     Yurov described the conditions in which the hostages were kept: "prisoners and even amanats were treated inhumanly, kept in a damp pit, where they often fell ill"(Citation: 134).
     In the same memorandum Pullo demanded that hostageship be made perpetual: for the offenses of those under warranty, amanats "must without fail, according to their age, be transferred into cantonists or convict companies, replacing the departed with other amanats" - child hostages to be handed into the cantonists (a military estate into which the empire forcibly enrolled minors), adults into convict companies (forced labor under military escort); in the memorandum of 1840 this is recorded as a plan(Citation: 126).
+  pl: |-
+    W latach 1836-1840 Pułło, dowódca Linii Sunżeńskiej, a potem lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), uczynił branie zakładników instytucją, na której opierał się system amanatów i danin w zagarniętych przez imperium aułach Czeczenii.
+    Amanat - człowiek, którego imperium zabierało z rodziny lub wspólnoty jako zakładnika; groźba rozprawienia się z zabranym trzymała bliskich i cały auł w posłuszeństwie.
+    W memoriale z 1840 roku Pułło opisał metodę: „Amanatów brałem nie bez wyboru, jak to robiono dawniej, lecz z rodzin najbardziej szanowanych albo najmniej pewnych, i tym sposobem wielokrotnie wiele aułów, które knuły bunt, utrzymano w posłuszeństwie” - oraz skalę tej instytucji: „na utrzymanie amanatów wydawano corocznie do 20 tysięcy rubli...”(Citation: 126).
+    Branie zakładników szło falami w miarę posuwania się wojsk: imperialny historyk Jurow zapisał o grudniu 1839 roku, że pod naciskiem oddziału nawet wsie, które zamykały wejście do wąwozu Argunu, „ukorzyły się, wydały amanatów” - wojska zabierały ludzi jako „znak uległości”(Citation: 134).
+    Warunki, w jakich trzymano zakładników, Jurow opisał tak: „z aresztantami, a nawet z amanatami obchodzono się nieludzko, trzymając ich w wilgotnej jamie, gdzie nierzadko zapadali na choroby”(Citation: 134).
+    W tym samym memoriale Pułło żądał, by zakładnictwo stało się bezterminowe: amanatów za przewinienia poręczycieli „należy bezwzględnie, stosownie do ich wieku, przenosić do kantonistów albo do rot aresztanckich, a miejsca ubyłych zapełniać innymi amanatami” - dzieci-zakładników oddawać do kantonistów (stan wojskowy, do którego imperium przymusowo wpisywało małoletnich), dorosłych - do rot aresztanckich (przymusowe roboty pod wojskowym konwojem); w memoriale z 1840 roku zapisano to jako plan(Citation: 126).
   uk: |-
     У 1836-1840 роках Пулло, командувач Сунженської лінії, а потім лівого флангу Кавказької лінії (ланцюга імперських укріплень на землі нохчі), зробив захоплення заручників несучим інститутом аманатсько-податної системи в захоплених імперією аулах Чечні.
     Аманат - людина, яку імперія забирала з родини чи громади як заручника; загроза розправи над взятим тримала рідних і весь аул у підпорядкуванні.

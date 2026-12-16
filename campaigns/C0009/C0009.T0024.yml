@@ -1,34 +1,28 @@
 type: procedure
 id: C0009.T0024
 campaign:
-  C0009:
-    en: '"Eternal Peace" with Poland (1686)'
-    uk: «Вічний мир» з Польщею (1686)
-    ru: «Вечный мир» с Польшей (1686)
+  C0009: '"Eternal Peace" with Poland (1686)'
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0024:
-    en: Justification Through Religion
-    uk: Виправдання через релігію
-    ru: Оправдание через религию
-people: ukrainians
+  T0024: Justification Through Religion
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Diplomatické stvrzení duchovní expanze: Moskva prosadila, aby byl do smlouvy zařazen článek o postavení pravoslavných v Republice obou národů – smlouva z roku 1686 polské straně ukládala „nedat činit žádný útisk ani nucení k římské víře a k unii“(Citation: 162) – a přisvojila si roli ochránce pravoslaví v polských zemích, přičemž se opírala o kyjevskou metropolii, již podřízenou Moskvě.
+    Smlouva zakotvovala i církevní páku: pravoslavným eparchiím v Republice obou národů „podle jejich duchovního řádu a obyčeje náleželo přijímat požehnání a svěcení od kyjevského metropolity; a to nikomu z nich nemá uškodit v milosti Jeho královského Veličenstva“(Citation: 333) - a kyjevská metropolie už byla podřízena Moskvě.
   en: |-
     The diplomatic entrenchment of spiritual expansion: Moscow secured the inclusion in the treaty of an article on the position of the Orthodox in the Commonwealth – the 1686 treaty ordered the Polish side "to inflict no oppression and no coercion toward the Roman faith or the Union"(Citation: 162) – and arrogated to itself the role of protector of Orthodoxy on Polish lands, relying on the Kyiv metropolitanate already subordinated to Moscow.
     The treaty also secured an ecclesiastical lever: the Orthodox eparchies in the Commonwealth "according to their spiritual rank and custom, are to receive blessing and ordination from the Metropolitan of Kyiv; and this shall harm none of them in the favor of His Royal Majesty"(Citation: 333) - while the Kyiv metropolitanate was already subordinated to Moscow.
+  pl: |-
+    Dyplomatyczne utrwalenie ekspansji duchowej: Moskwa doprowadziła do włączenia do traktatu artykułu o położeniu prawosławnych w Rzeczypospolitej – traktat z 1686 roku nakazywał stronie polskiej „nie kazać czynić żadnego ucisku ani przymuszania do wiary rzymskiej i do Unii”(Citation: 162) – i przywłaszczyła sobie rolę opiekuna prawosławia na ziemiach polskich, opierając się na metropolii kijowskiej, już podporządkowanej Moskwie.
+    Traktat utrwalał też dźwignię cerkiewną: prawosławnym eparchiom w Rzeczypospolitej „zgodnie z ich stanem duchownym i zwyczajem wypada przyjmować błogosławieństwo i święcenia od Metropolity Kijowskiego; i nikomu z nich nie ma to szkodzić w łasce Jego Królewskiej Mości”(Citation: 333) - a metropolia kijowska była już podporządkowana Moskwie.
   uk: |-
     Дипломатичне закріплення духовної експансії: Москва домоглася включення до договору статті про становище православних у Речі Посполитій – договір 1686 року приписував польській стороні «ніякого утиску і до віри Римської та до Унії примусу чинити не велить»(Citation: 162) – і привласнила собі роль покровителя православ'я на польських землях, спираючись на вже підпорядковану Москві київську митрополію.
     Договір закріплював і церковний важіль: православні єпархії в Речі Посполитій «за духовним їхнім чином і звичаєм, мали приймати благословення і рукоположення від Київського Митрополита; і то нікому з них у милості Його Королівської Величності шкодити не має»(Citation: 333) - а київська митрополія була вже підпорядкована Москві.

@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-name:
-  en: Sale of Territory
-  uk: Продаж території
-  ru: Продажа территории
+  TA0006: Extraction of Benefits
+name: Sale of Territory
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou uzavírat obchodní transakce, jimiž zabraná území i s původním národem, který na nich žije, předávají pod kontrolu třetích států výměnou za finanční kompenzaci.
+    Při takové diplomaticko-ekonomické operaci kolonizátor pohlíží na území čistě jako na likvidní aktivum k doplnění vlastní pokladny a svrchovanost, práva a národní zájmy místní společnosti zcela a demonstrativně přehlíží.
   en: |-
     Aggressors may conduct commercial transactions transferring seized lands, together with the Indigenous people living on them, to the control of third states in exchange for financial compensation.
     In carrying out such a diplomatic-economic operation, the colonizer treats the territory purely as a liquid asset for replenishing its own treasury, while the sovereignty, rights, and national interests of the local society are completely and demonstratively ignored.
+  pl: |-
+    Agresorzy mogą zawierać transakcje handlowe, w których przekazują zagarnięte ziemie wraz z żyjącym na nich rdzennym narodem pod kontrolę państw trzecich w zamian za rekompensatę finansową.
+    Podczas takiej operacji dyplomatyczno-gospodarczej kolonizator traktuje terytorium wyłącznie jako płynny składnik majątku do zasilenia własnego skarbu, a suwerenność, prawa i interesy narodowe miejscowego społeczeństwa są całkowicie i demonstracyjnie ignorowane.
   uk: |-
     Агресори можуть здійснювати комерційні угоди з передачі захоплених земель разом із корінним народом, що на них проживає, під контроль третіх держав в обмін на фінансову компенсацію.
     Під час реалізації такої дипломатично-економічної операції колонізатор розглядає територію суто як ліквідний актив для поповнення власної скарбниці, а суверенітет, права та національні інтереси місцевого суспільства повністю й демонстративно ігноруються.

@@ -3,17 +3,20 @@ id: C1130
 created: 2026-06-18
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1722-09-01
 first_seen_citation:
 - '94'
 last_seen: 1724-12-31
 contributors: []
-name:
-  en: Construction of the Holy Cross Fortress and Forced Resettlement (1722–1724)
-  uk: Зведення фортеці Святого Хреста та примусове переселення (1722–1724)
-  ru: Возведение крепости Святого Креста и принудительное переселение (1722–1724)
+name: Construction of the Holy Cross Fortress and Forced Resettlement (1722–1724)
 description:
+  cs: |-
+    V letech 1722–1724 provádělo Ruské impérium na zabraných liniích vojensko-infrastrukturní kolonizaci a demografické manipulace.
+    Na podzim 1722 začala stavba nové vojenské základny: historik J. Z. Achmadov konstatuje, že Petr I. „založil na Sulaku pevnost Svatý Kříž“(Citation: 94).
+    Aby si zajistila silovou kontrolu nad územím, osidlovala je metropole loajálními vojsky: badatel uvádí, že u pevnosti „usazují 1 tis. rodin kozáků z Donu“(Citation: 94).
+    Zároveň okupační správa zlikvidovala dosavadní správní centrum a násilně přemístila podřízená společenství Nochčiů: autor uvádí, že „Těrské město bylo do roku 1724 srovnáno se zemí a všechno jeho obyvatelstvo, včetně Okocké slobody, obývané lidmi původem z Čečenska... bylo převedeno do nové pevnosti“(Citation: 94).
+    Kolem nového opevnění se utvářela kontrolovaná nárazníková zóna: historik Š. B. Achmadov poznamenává, že „vedle pevnosti Svatého Kříže začaly velmi rychle vznikat slobodky obývané Čerkesy, Čečenci, Inguši, Kabardinci a dalšími“(Citation: 66).
   en: |-
     In 1722–1724, the Russian Empire carried out military-infrastructural colonization and demographic manipulation on the seized frontiers.
     In the autumn of 1722, construction of a new military base began: historian Ya.
@@ -22,6 +25,13 @@ description:
     At the same time, the occupation administration liquidated the former administrative center and forcibly relocated the subordinated Nokhchi societies: the author records that «the Terek town had been razed by 1724, and its entire population, including the Okotskaya sloboda, populated by natives of Chechnya... was transferred to the new fortress»(Citation: 94).
     A controlled buffer zone was taking shape around the new fortification: historian Sh.
     B. Akhmadov notes that «next to the fortress of the Holy Cross, slobodkas populated by Circassians, Chechens, Ingush, Kabardians, and others very quickly began to appear»(Citation: 66).
+  pl: |-
+    W latach 1722–1724 Imperium Rosyjskie prowadziło kolonizację wojskowo-infrastrukturalną i manipulacje demograficzne na zagarniętych rubieżach.
+    Jesienią 1722 roku zaczęła się budowa nowej bazy wojskowej: historyk J. Z. Achmadow stwierdza, że Piotr I „założył nad Sułakiem twierdzę Świętego Krzyża”(Citation: 94).
+    Aby zapewnić siłową kontrolę nad terytorium, metropolia zasiedlała je lojalnymi wojskami: badacz wskazuje, że przy twierdzy „osiedlają 1 tys. rodzin Kozaków znad Donu”(Citation: 94).
+    Jednocześnie administracja okupacyjna zlikwidowała dotychczasowy ośrodek administracyjny i przymusowo przesiedliła podporządkowane społeczności Nochczi: autor odnotowuje, że „Gród Terski do 1724 r. zrównano z ziemią, a całą jego ludność, w tym Słobodę Okocką, zamieszkaną przez przybyszów z Czeczenii... przeniesiono do nowej twierdzy”(Citation: 94).
+    Wokół nowego umocnienia powstawała kontrolowana strefa buforowa: historyk Sz.
+    B. Achmadow zaznacza, że „obok twierdzy Świętego Krzyża bardzo szybko zaczęły powstawać słobódki zamieszkane przez Czerkiesów, Czeczenów, Inguszów, Kabardyjczyków i in.”(Citation: 66).
   uk: |-
     У 1722–1724 роках Російська імперія здійснювала військово-інфраструктурну колонізацію та демографічні маніпуляції на захоплених рубежах.
     Восени 1722 року розпочалося будівництво нової військової бази: історик Я. З. Ахмадов констатує, що Петро I «заклав на Сулаку фортецю Святий Хрест»(Citation: 94).

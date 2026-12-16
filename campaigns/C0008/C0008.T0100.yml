@@ -1,34 +1,28 @@
 type: procedure
 id: C0008.T0100
 campaign:
-  C0008:
-    en: Annexation of the Kyiv Metropolis by the Moscow Patriarchate (1685–1690)
-    uk: Анексія Київської митрополії Московським патріархатом (1685–1690)
-    ru: Аннексия Киевской митрополии Московским патриархатом (1685–1690)
+  C0008: Annexation of the Kyiv Metropolis by the Moscow Patriarchate (1685–1690)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0100:
-    en: Seizure of Religious Institutions
-    uk: Захоплення релігійних інститутів
-    ru: Захват религиозных институтов
-people: ukrainians
+  T0100: Seizure of Religious Institutions
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0011:
-    en: Moscow Patriarchate
-    uk: Московський патріархат
-    ru: Московский патриархат
+  S0011: Moscow Patriarchate
 contributors: []
 description:
+  cs: |-
+    Likvidace nezávislé jurisdikce, aby se církev stala nástrojem asimilace – připojení ukrajinské církve k moskevské v roce 1686(Citation: 168).
+    Ekumenický patriarchát později oficiálně konstatoval, že tyto kroky „byly provedeny zcela v nesouladu se zákonnými kanonickými předpisy“(Citation: 164).
   en: |-
     The liquidation of independent jurisdiction to turn the church into an instrument of assimilation – the annexation of the Ukrainian church to the Muscovite one in 1686(Citation: 168).
     The Ecumenical Patriarchate later officially stated that these actions "were carried out entirely out of accord with the lawful canonical prescriptions"(Citation: 164).
+  pl: |-
+    Likwidacja niezależnej jurysdykcji, żeby zamienić Cerkiew w narzędzie asymilacji – przyłączenie Cerkwi ukraińskiej do moskiewskiej w 1686 roku(Citation: 168).
+    Patriarchat Ekumeniczny później oficjalnie stwierdził, że działania te „zostały dokonane zupełnie niezgodnie z prawomocnymi przepisami kanonicznymi”(Citation: 164).
   uk: |-
     Ліквідація незалежної юрисдикції для перетворення церкви на інструмент асиміляції – приєднання української церкви до московської 1686 року(Citation: 168).
     Вселенський патріархат згодом офіційно констатував, що ці дії «були здійснені зовсім не у згоді із законними канонічними приписами»(Citation: 164).

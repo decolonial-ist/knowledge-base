@@ -1,31 +1,32 @@
 type: procedure
 id: C1190.T0134
 campaign:
-  C1190:
-    en: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
-    uk: '«Бомби обрушилися на аули»: репресії та повітряні удари по гірській Чечні напередодні депортації (1941-1942)'
-    ru: '«Бомбы обрушились на аулы»: репрессии и воздушные удары по горной Чечне накануне депортации (1941-1942)'
+  C1190: '"Bombs Rained Down on the Auls": Repression and Air Strikes on Mountain Chechnya on the Eve of the Deportation (1941-1942)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0134:
-    en: Use as Cannon Fodder
-    uk: Використання як гарматного м'яса
-    ru: Использование в качестве пушечного мяса
-people: nokhchi
+  T0134: Use as Cannon Fodder
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    SSSR postavil čečensko-ingušské dobrovolníky do řad vojska, ale odepřel jim zbraně, zásobování i armádní číslo - a 3.-4. srpna 1942 je, se šavlemi a náhodnými puškami, vrhl proti německým tankům u Kotelnikova.
+    Bojovat šli Čečenci a Inguši i bez imperiálního donucení: už v prvním roce války bylo na frontě přes 18 tisíc lidí, do třetího roku - 32 tisíce, podle jiných údajů až 50 tisíc(Citation: 125).
+    Poté co SSSR zrušil odvody Čečenců a Ingušů, čečensko-ingušští důstojníci sovětské armády dosáhli povolení naverbovat dobrovolníky; jejich žádosti, aby naverbovaní dostali armádní výzbroj, zůstaly bez odpovědi.
+    Čečenský historik A. G. Avtorchanov, který o těchto událostech psal v emigraci, je jmenuje: „Z iniciativy Čečence, sovětského generála Supjana Mollajeva, Inguše plukovníka Abadijeva, majora Visantova, kapitána Achtajeva a dalších povolila sovětská vláda Čečensko-ingušské republice naverbovat dobrovolníky“(Citation: 369).
+    Shromáždily se dvě divize, bojová a záložní; bojová po evakuaci Kerče odešla na Jižní front.
+    V Krasnodaru ji velitel Jižního frontu maršál Buďonnyj postavil naproti divizi, která ustoupila z Kerče, a k těm, kdo ustoupili, se, jak uvádí Avtorchanov, obrátil těmito slovy: „Jen se na ně podívejte, na horaly, jejich otcové a dědové pod vedením velikého Šamila 25 let statečně bojovali a hájili svou nezávislost proti celému carskému Rusku. Vezměte si z nich příklad, jak se má bránit vlast!“(Citation: 369).
+    Ani jedna z obou divizí nebyla přijata do zásobování sovětské armády a nedostala armádní číslo.
+    Avtorchanov píše: „Vystrojila je sama Čečensko-ingušská republika, odtud dostávaly i proviant“(Citation: 369).
+    O výzbroji a obuvi bojovníků píše takto: „celá výzbroj těchto divizí se skládala jen ze šavlí a z náhodných pušek nejrůznějších systémů“(Citation: 369); „Mnozí z bojovníků byli bosí, protože domácí horalské střevíce se dávno prošlapaly“(Citation: 369).
+    Důstojníci požádali Buďonného, aby divize přijal do armády a dal jim armádní výzbroj.
+    Dále u Avtorchanova stojí: „Buďonnyj slíbil, že si to rozmyslí. Zatímco Buďonnyj přemýšlel, Němci se přepravili přes Don a čečensko-ingušská divize byla v témže stavu, bez jakékoli podpory, vržena doslova pod zdrcující palbu německých tanků, které se prudce draly ke Stalingradu. U Kotelnikova přejely 4. srpna 1942 německé tanky přes mrtvoly mnoha bojovníků této divize. Malá část padla do zajetí, jiná, v čele se štábem, se dokázala probít z obklíčení a ustoupila. Ale rozdrcení této divize spolu s rozdrcením celých sborů a armád Jižního frontu se stalo špatným vysvědčením pro celý čečensko-ingušský národ“(Citation: 369).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov popisují události jinak: sestavovala se jediná 114. čečensko-ingušská jezdecká divize - dobrovolníků přišlo o tisíc víc, než činil plný stav 4,5 tisíce, - Moskva ji rozpustila a 255. čečensko-ingušský jezdecký pluk majora Movlida Visaitova, vytvořený na jejím základě, vrhl SSSR ke Stalingradu(Citation: 125).
   en: |-
     The USSR put Chechen-Ingush volunteers into the line, but denied them weapons, supply and an army number - and on 3-4 August 1942 threw them, with sabers and miscellaneous rifles, against German tanks at Kotelnikovo.
     Chechens and Ingush went to fight without any imperial coercion: already in the first year of the war over 18 thousand were at the front, by the third year - 32 thousand, by other accounts up to 50 thousand(Citation: 125).
@@ -41,6 +42,19 @@ description:
     The historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov describe the events differently: a single 114th Chechen-Ingush Cavalry Division was being recruited - volunteers came a thousand over the establishment of 4.5 thousand - Moscow disbanded it, and the 255th Chechen-Ingush Cavalry Regiment of Major Movlid Visaitov, created on its base, was thrown by the USSR toward Stalingrad(Citation: 125).
+  pl: |-
+    ZSRR postawił czeczeńsko-inguskich ochotników w szeregu, ale odmówił im broni, zaopatrzenia i numeru w armii - i 3-4 sierpnia 1942 roku rzucił ich, z szablami i przypadkowymi karabinami, przeciw niemieckim czołgom pod Kotielnikowem.
+    Czeczeni i Ingusze szli walczyć także bez imperialnego przymusu: już w pierwszym roku wojny na froncie było ponad 18 tysięcy osób, do trzeciego roku - 32 tysiące, według innych danych do 50 tysięcy(Citation: 125).
+    Po tym, jak ZSRR zniósł pobór Czeczenów i Inguszów, czeczeńsko-inguscy oficerowie armii sowieckiej uzyskali zgodę na nabór ochotników; ich prośby, by uzbroić zwerbowanych po wojskowemu, pozostały bez odpowiedzi.
+    Czeczeński historyk A. G. Awtorchanow, który pisał o tych wydarzeniach na emigracji, wymienia ich z nazwiska: „Z inicjatywy Czeczena, sowieckiego generała Supjana Mołłajewa, Ingusza pułkownika Abadijewa, majora Wisantowa, kapitana Achtajewa i innych rząd sowiecki pozwolił Republice Czeczeńsko-Inguskiej na nabór ochotników”(Citation: 369).
+    Zebrały się dwie dywizje, czynna i zapasowa; czynna po ewakuacji Kerczu odeszła na Front Południowy.
+    W Krasnodarze dowódca Frontu Południowego marszałek Budionny ustawił ją naprzeciw dywizji, która wycofała się z Kerczu, i zwrócił się do tych, którzy się wycofali, jak przekazuje Awtorchanow, takimi słowami: „Patrzcie na nich, górali, ich ojcowie i dziadowie pod wodzą wielkiego Szamila przez 25 lat dzielnie walczyli i bronili swojej niepodległości przeciw całej carskiej Rosji. Bierzcie z nich przykład, jak trzeba bronić Ojczyzny!”(Citation: 369).
+    Żadnej z dwóch dywizji nie przyjęto na zaopatrzenie armii sowieckiej i żadna nie dostała numeru w armii.
+    Awtorchanow pisze: „Umundurowała je sama Republika Czeczeńsko-Inguska, stamtąd też dostawały prowiant”(Citation: 369).
+    O uzbrojeniu i butach bojowników pisze on tak: „całe uzbrojenie tych dywizji składało się z samych szabel i z przypadkowych karabinów najróżniejszych systemów”(Citation: 369); „Wielu bojowników było bosych, bo domowe góralskie czuwiaki dawno się zdarły”(Citation: 369).
+    Oficerowie poprosili Budionnego, by przyjął dywizje do armii i uzbroił je po wojskowemu.
+    Dalej u Awtorchanowa napisano: „Budionny obiecał pomyśleć. Kiedy Budionny myślał, Niemcy przeprawili się przez Don i czeczeńsko-inguską dywizję w tym samym stanie, bez żadnego wsparcia, rzucono dosłownie pod huraganowy ogień niemieckich czołgów, które gwałtownie parły na Stalingrad. Pod Kotielnikowem, 4 sierpnia 1942 roku, niemieckie czołgi przeszły po trupach wielu bojowników tej dywizji. Niewielka część trafiła do niewoli, inna, ze sztabem na czele, zdołała wyrwać się z okrążenia i wycofała się. Ale rozbicie tej dywizji razem z rozbiciem całych korpusów i armii Frontu Południowego stało się złym świadectwem dla całego narodu czeczeńsko-inguskiego”(Citation: 369).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow opisują wydarzenia inaczej: formowano jedną 114 Czeczeńsko-Inguską Dywizję Kawalerii - ochotników przyszło o tysiąc więcej, niż wynosił etat 4,5 tysiąca, - Moskwa ją rozformowała, a utworzony na jej bazie 255 Czeczeńsko-Inguski Pułk Kawalerii majora Mowlida Wisaitowa ZSRR rzucił pod Stalingrad(Citation: 125).
   uk: |-
     СРСР поставив чечено-інгуських добровольців у стрій, але відмовив їм у зброї, постачанні та армійському номері - і 3-4 серпня 1942 року кинув їх, із шашками та випадковими гвинтівками, проти німецьких танків під Котельниковим.
     Воювати чеченці та інгуші йшли й без імперського примусу: вже в перший рік війни на фронті були понад 18 тисяч людей, до третього року - 32 тисячі, за іншими відомостями до 50 тисяч(Citation: 125).

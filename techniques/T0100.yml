@@ -4,23 +4,20 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Seizure of Religious Institutions
-  uk: Захоплення релігійних інститутів
-  ru: Захват религиозных институтов
+  TA0003: Seizure of Governance
+  TA0005: Persistence
+name: Seizure of Religious Institutions
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou nad místními náboženskými institucemi zavádět přímou silovou a administrativní kontrolu, zbavovat je kanonické nezávislosti a podřizovat je svým duchovním centrům.
+    Likvidace nezávislé jurisdikce umožňuje odstranit uznávané národní instituce (uchvácení správy) a využívat náboženský aparát k dlouhodobému vnucování loajality a ideologickému upevnění okupace.
   en: |-
     Aggressors may establish direct forcible and administrative control over local religious institutions, depriving them of canonical independence and subordinating them to their own spiritual centers.
     The elimination of independent jurisdiction makes it possible to remove authoritative national institutions (seizure of governance) and to use the religious apparatus for the long-term imposition of loyalty and the ideological consolidation of the occupation.
+  pl: |-
+    Agresorzy mogą ustanawiać bezpośrednią siłową i administracyjną kontrolę nad miejscowymi instytucjami religijnymi, pozbawiając je kanonicznej niezależności i podporządkowując własnym ośrodkom duchowym.
+    Likwidacja niezależnej jurysdykcji pozwala usunąć cieszące się autorytetem instytucje narodowe (zagarnięcie władzy) i wykorzystywać aparat religijny do długotrwałego narzucania lojalności i ideologicznego utrwalania okupacji.
   uk: |-
     Агресори можуть встановлювати прямий силовий та адміністративний контроль над місцевими релігійними інституціями, позбавляючи їх канонічної незалежності та підпорядковуючи своїм духовним центрам.
     Ліквідація незалежної юрисдикції дозволяє усунути авторитетні національні інституції (захоплення управління) та використовувати релігійний апарат для довгострокового нав'язування лояльності й ідеологічного закріплення окупації.

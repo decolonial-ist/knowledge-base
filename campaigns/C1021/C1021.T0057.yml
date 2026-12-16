@@ -1,34 +1,28 @@
 type: procedure
 id: C1021.T0057
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0057:
-    en: Labor Exploitation
-    uk: Експлуатація праці
-    ru: Эксплуатация труда
-people: nokhchi
+  T0057: Labor Exploitation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria nutila čečenské vesnice k dodávkám a pracím pro stavbu pevnosti.
+    Imperiální generál Jermolov ve svých „Zápiscích“ dosvědčuje: „vesnicím, od nichž jsme měli amanáty, bylo nařízeno dodávat na stavbu dřevo“; nejbližší vesnice „se neodvážily projevit neposlušnost“(Citation: 96).
   en: |-
     The Regular Army of the Russian Empire forced Chechen villages to make deliveries and perform labor for the construction of the fortress.
     Imperial general Yermolov testifies in his “Notes”: “the villages from which we held amanats were ordered to deliver timber for the construction”; the nearest villages “dared not show disobedience”(Citation: 96).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego zmuszała czeczeńskie wsie do dostaw i robót na budowę twierdzy.
+    Imperialny generał Jermołow w swoich „Zapiskach” zaświadcza: „wsiom, od których mieliśmy amanatów, nakazano dostarczać drewno na budowę”; najbliższe wsie „nie śmiały okazać nieposłuszeństwa”(Citation: 96).
   uk: |-
     Регулярна армія Російської імперії примушувала чеченські селища до постачань і робіт для будівництва фортеці.
     Імперський генерал Єрмолов у своїх «Записках» свідчить: «наказано було селищам, від яких були в нас аманати, доставляти ліс на будівництво»; найближчі селища «не сміли виявити непослуху»(Citation: 96).

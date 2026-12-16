@@ -4,24 +4,21 @@ created: 2026-09-27
 modified: 2026-10-18
 version: '1.0'
 parent:
-  T0007:
-    en: Imposition of Its Own Picture of Reality
-    uk: Нав'язування власної картини реальності
-    ru: Навязывание своей картины реальности
+  T0007: Imposition of Its Own Picture of Reality
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Lies about Its Own Actions
-  uk: Брехня про власні дії
-  ru: Ложь о собственных действиях
+  TA0001: Legitimization of Domination
+name: Lies about Its Own Actions
 contributors: []
 description:
+  cs: |-
+    V rámci vnucování vlastního obrazu skutečnosti mohou agresoři popírat nebo překrucovat své činy: tvrdit, že k žádným zločinům nedošlo, vydávat civilisty, které zabili, za bojovníky, snižovat počet obětí, připisovat své zločiny jiným nebo samotným obětem.
+    Tak kolonizátor uniká odpovědnosti.
   en: |-
     As part of the imposition of its own picture of reality, aggressors may deny or distort their actions: claim that there were no crimes, present the civilians they killed as fighters, understate the number of victims, attribute their crimes to others or to the victims themselves.
     This is how the colonizer evades responsibility.
+  pl: |-
+    W ramach narzucania własnego obrazu rzeczywistości agresorzy mogą zaprzeczać swoim działaniom albo je przeinaczać: twierdzić, że zbrodni nie było, przedstawiać cywilów, których zabili, jako bojowników, zaniżać liczbę ofiar, przypisywać swoje zbrodnie innym albo samym ofiarom.
+    W ten sposób kolonizator unika odpowiedzialności.
   uk: |-
     У межах нав'язування власної картини реальності агресори можуть заперечувати або спотворювати свої дії: заявляти, що злочинів не було, видавати мирних жителів, яких вони вбили, за бійців, применшувати число жертв, приписувати свої злочини іншим або самим жертвам.
     Так колонізатор уникає відповідальності.

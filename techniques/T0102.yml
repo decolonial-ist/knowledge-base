@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-name:
-  en: Resource Exploitation
-  uk: Ресурсна експлуатація
-  ru: Ресурсная эксплуатация
+  TA0006: Extraction of Benefits
+name: Resource Exploitation
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou zavádět nekontrolovaný a vyčerpávající režim využívání přírodního bohatství, infrastrukturních objektů a výrobního potenciálu zabraného regionu.
+    Odčerpávání nerostných surovin, nezákonná těžba zdrojů a využívání potravinových rezerv v zájmu metropole zbavují původní národ ekonomické základny pro samostatnou existenci a veškeré bohatství regionu přesměrovávají na obohacování kolonizátora.
   en: |-
     Aggressors may establish an uncontrolled and exhausting regime of exploitation of the natural riches, infrastructure facilities, and productive potential of the seized region.
     Pumping out mineral resources, illegal resource extraction, and using food reserves in the interests of the metropole deprives the Indigenous people of the economic base for independent existence and redirects all the region's wealth toward the enrichment of the colonizer.
+  pl: |-
+    Agresorzy mogą ustanawiać niekontrolowany i wyniszczający reżim korzystania z bogactw naturalnych, obiektów infrastruktury i potencjału produkcyjnego zagarniętego regionu.
+    Wypompowywanie surowców mineralnych, nielegalne wydobycie zasobów i wykorzystywanie rezerw żywności w interesie metropolii pozbawiają rdzenny naród ekonomicznej podstawy samodzielnego istnienia i kierują wszystkie bogactwa regionu na wzbogacenie kolonizatora.
   uk: |-
     Агресори можуть встановлювати безконтрольний і виснажливий режим використання природних багатств, інфраструктурних об'єктів і виробничого потенціалу захопленого регіону.
     Викачування корисних копалин, незаконний видобуток ресурсів і використання продовольчих резервів в інтересах метрополії позбавляє корінний народ економічної бази для самостійного існування та перенаправляє всі багатства регіону на збагачення колонізатора.

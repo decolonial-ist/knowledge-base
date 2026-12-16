@@ -4,23 +4,20 @@ created: 2026-08-18
 modified: 2026-08-29
 version: '46023.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Manufacturing Criminals
-  uk: Фабрикація злочинців
-  ru: Фабрикация преступников
+  TA0001: Legitimization of Domination
+  TA0004: Defense Impairment
+name: Manufacturing Criminals
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou z nepohodlných lidí vyrábět „zločince“: přijímat zákony se skutkovými podstatami, pod které lze podřadit kohokoli („kontrarevoluční činnost“, „extremismus“, „diskreditace“), vymýšlet spiknutí a podzemní organizace, vyrábět „důkazy“, plnit spisy lidmi zatčenými podle seznamů a vyšetřování i procesy vést tajně nebo je měnit ve veřejné divadlo.
+    Uvěznění se stává věcí rozhodnutí, a ne faktu; každý rozsudek zpětně „dokazuje“ vinu kolonizovaných a ospravedlňuje represe jako boj se „zločinností“.
   en: |-
     Aggressors may manufacture "criminals" out of unwanted people: passing laws with offenses elastic enough to charge anyone ("counter-revolutionary activity", "extremism", "discreditation"), inventing conspiracies and underground organizations, forging "evidence", filling cases with people arrested by list, and keeping investigations and trials secret or turning them into public spectacle.
     Imprisonment becomes a matter of decision rather than fact, and every verdict retroactively "proves" the guilt of the colonized, justifying repression as a fight against "crime".
+  pl: |-
+    Agresorzy mogą fabrykować z niewygodnych ludzi „przestępców”: uchwalać ustawy z przestępstwami opisanymi tak, że można pod nie podciągnąć każdego („działalność kontrrewolucyjna”, „ekstremizm”, „dyskredytacja”), wymyślać spiski i organizacje podziemne, preparować „dowody”, wypełniać sprawy ludźmi aresztowanymi według list, a śledztwa i procesy prowadzić w tajemnicy albo zamieniać w publiczny spektakl.
+    Uwięzienie staje się kwestią decyzji, a nie faktu; każdy wyrok po fakcie „dowodzi” winy kolonizowanych i usprawiedliwia represje jako walkę z „przestępczością”.
   uk: |-
     Агресори можуть фабрикувати з неугодних людей «злочинців»: ухвалювати закони зі складами, під які можна підвести будь-кого («контрреволюційна діяльність», «екстремізм», «дискредитація»), вигадувати змови й підпільні організації, виготовляти «докази», наповнювати справи заарештованими за списками, а слідство і процеси вести таємно або перетворювати на публічну виставу.
     Ув'язнення стає питанням рішення, а не факту; кожен вирок заднім числом «доводить» провину колонізованих і виправдовує репресії як боротьбу зі «злочинністю».

@@ -1,36 +1,34 @@
 type: procedure
 id: C1175.T0159
 campaign:
-  C1175:
-    en: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
-    uk: 'Колективні покарання епохи абрецтва: штрафи, постій військ і висилки за Зелімхана (1905-1913)'
-    ru: 'Коллективные наказания эпохи абречества: штрафы, постой войск и высылки за Зелимхана (1905-1913)'
+  C1175: 'Collective punishment in the abrek era: fines, quartering of troops and exile for Zelimkhan (1905-1913)'
 created: 2026-08-06
 modified: 2026-08-06
 version: '1.0'
 technique:
-  T0159:
-    en: Collective Punishment
-    uk: Колективні покарання
-    ru: Коллективные наказания
-people: nokhchi
+  T0159: Collective Punishment
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Ruské impérium po „červlenských poradách“ z let 1905-1906 zavedlo mechanismus společného peněžního ručení: pokuty od viníků, „a v případě jejich platební neschopnosti - pokuty přecházely na vesnickou obec, k níž viník patřil“(Citation: 125).
+    Vesnice Staryje Atagi byla za ukrývání krajana-abreka pokutována dvakrát - 3 a poté 6 tisíci rublů; dostala také příkaz do tří dnů odevzdat „100 pušek, dva tisíce nábojů a 500 dýk“, vydat abreky Tomajeva a Chorsijeva, kteří se ve vesnici ukrývali, a „vybrat prostředky na vybavení vesnické policejní stanice telefonním spojením“(Citation: 125).
+    Cacan-Jurt v roce 1908 zaplatil „kontribuci“ za neodevzdané zbraně - 7 tisíc rublů(Citation: 125).
+    V roce 1911 bylo rozkazem místodržitele od veškerého čečenského obyvatelstva Grozněnského a Vedenského okruhu „vymoženo 100 tisíc rublů“ na odškodnění poškozeným „...při útoku Zelimchanovy tlupy“(Citation: 125).
   en: |-
     Following the Chervlyonnaya conferences of 1905-1906 the Russian Empire established a mechanism of circular monetary responsibility: fines on the guilty, "and in the event of their financial insolvency - the penal sanctions passed to the village community to which the guilty party belonged"(Citation: 125).
     Starye Atagi was fined twice for sheltering its fellow villager, an abrek - 3, then 6 thousand rubles; the same village was ordered, within three days, to hand over "100 rifles, two thousand cartridges and 500 daggers", to give up the abreks Tomayev and Khorsiev who were sheltering in the village, and "to collect funds for equipping the village police station with telephone communication"(Citation: 125).
     Tsatsan-Yurt in 1908 paid a "contribution" for undelivered weapons - 7 thousand rubles(Citation: 125).
     In 1911, by order of the Viceroy, "100 thousand rubles were exacted" from the entire Chechen population of the Grozny and Vedeno okrugs in compensation to those who had suffered "...during the attack of Zelimkhan's band"(Citation: 125).
+  pl: |-
+    Imperium Rosyjskie po „naradach czerwlońskich” z lat 1905-1906 ustanowiło mechanizm zbiorowej odpowiedzialności pieniężnej: grzywny od winnych, „a w razie ich niewypłacalności - kary pieniężne przechodziły na wspólnotę wiejską, do której należał winny”(Citation: 125).
+    Stare Atagi za ukrywanie abreka pochodzącego z tej wsi ukarano grzywną dwa razy - 3, potem 6 tysięcy rubli; tej samej wsi nakazano w ciągu trzech dni zdać „100 karabinów, dwa tysiące nabojów i 500 kindżałów”, wydać ukrywających się we wsi abreków Tomajewa i Chorsijewa oraz „zebrać środki na wyposażenie wiejskiego posterunku policji w łączność telefoniczną”(Citation: 125).
+    Cacan-Jurt w 1908 roku zapłacił „kontrybucję” za niezdaną broń - 7 tysięcy rubli(Citation: 125).
+    W 1911 roku rozkazem namiestnika od całej czeczeńskiej ludności okręgów grozneńskiego i wiedieńskiego „ściągnięto 100 tysięcy rubli” jako odszkodowanie dla poszkodowanych „...podczas napadu szajki Zelimchana”(Citation: 125).
   uk: |-
     За підсумками «червленських нарад» 1905-1906 років Російська імперія встановила механізм кругової грошової відповідальності: штрафи з винних, «а в разі їхньої матеріальної неспроможності - штрафні санкції переходили на сільську громаду, до якої належав винний»(Citation: 125).
     Старі Атаги за переховування земляка-абрека оштрафовано двічі - на 3, потім на 6 тисяч рублів; їм же приписано у триденний строк здати «100 гвинтівок, дві тисячі патронів і 500 кинджалів», видати абреків Томаєва і Хорсієва, які переховувалися в селі, і «зібрати кошти на обладнання сільської поліцейської дільниці телефонним зв'язком»(Citation: 125).

@@ -3,18 +3,21 @@ id: C0057
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1830-01-01
 last_seen: 1831-12-31
 contributors: []
-name:
-  en: Suppression of the November Uprising (1830–1831)
-  uk: Придушення Листопадового повстання (1830–1831)
-  ru: Подавление Ноябрьского восстания (1830–1831)
+name: Suppression of the November Uprising (1830–1831)
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria potlačuje národně osvobozenecké povstání: povstalecké oddíly na Volyni, Žytomyrsku, v Podolí a na Kyjevsku „byly v dubnu—květnu 1831 rozdrceny carskými vojsky“, načež „Carská vláda sáhla ke krutým represím proti účastníkům povstání“(Citation: 195).
+    Začíná éra utahování šroubů na Pravobřeží.
   en: |-
     The Russian Empire's regular army suppresses a national liberation uprising: the insurgent detachments in Volhynia, the Zhytomyr region, Podillia, and the Kyiv region "were routed by the tsarist troops in April–May 1831," after which "the tsarist government resorted to brutal repressions against the participants of the uprising"(Citation: 195).
     The era of tightening the screws on the Right Bank begins.
+  pl: |-
+    Regularna armia Imperium Rosyjskiego tłumi powstanie narodowowyzwoleńcze: oddziały powstańcze na Wołyniu, Żytomierszczyźnie, Podolu i Kijowszczyźnie „zostały w kwietniu—maju 1831 rozbite przez wojska carskie”, po czym „Rząd carski sięgnął po okrutne represje wobec uczestników powstania”(Citation: 195).
+    Zaczyna się epoka przykręcania śruby na Prawobrzeżu.
   uk: |-
     Регулярна армія Російської імперії придушує національно-визвольне повстання: повстанські загони на Волині, Житомирщині, Поділлі та Київщині «були в квітні—травні 1831 розгромлені царськими військами», після чого «Царський уряд вдався до жорстоких репресій проти учасників повстання»(Citation: 195).
     Починається епоха закручування гайок на Правобережжі.

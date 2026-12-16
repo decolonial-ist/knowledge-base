@@ -3,18 +3,21 @@ id: C0040
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1812-01-01
 last_seen: 1812-12-31
 contributors: []
-name:
-  en: 'War with Napoleon: Forced Mobilization and Deception (1812)'
-  uk: 'Війна з Наполеоном: примусова мобілізація та обман (1812)'
-  ru: 'Война с Наполеоном: принудительная мобилизация и обман (1812)'
+name: 'War with Napoleon: Forced Mobilization and Deception (1812)'
 description:
+  cs: |-
+    Falešný slib úřadů vrátit původnímu obyvatelstvu ztracené kozácké svobody výměnou za krev.
+    Impérium vyždímalo ze země maximum: „po obou jeho stranách byla Ukrajina využívána k doplňování, vystrojování a přesunům vojsk… včetně 75tisícové domobrany z Kyjevské, Podolské, Černihivské a Poltavské gubernie“(Citation: 185), a po válce útvary rozpustili a na sliby zapomněli(Citation: 24); když se bužští kozáci roku 1817 odmítli stát vojenskými osadníky, potlačily jejich povstání čtyři pluky s dělostřelectvem(Citation: 185).
   en: |-
     The authorities' false promise to return the lost Cossack liberties to the indigenous population in exchange for blood.
     The empire squeezed the maximum out of the land: "on both of its banks, Ukraine was used for the recruitment, equipping, and movement of troops… including a 75-thousand-strong militia from the Kyiv, Podillia, Chernihiv, and Poltava governorates"(Citation: 185), and after the war the formations were disbanded and the promises forgotten(Citation: 24); when the Buh Cossacks refused to be turned into military settlers in 1817, their uprising was crushed by four regiments with artillery(Citation: 185).
+  pl: |-
+    Fałszywa obietnica władz, że w zamian za krew zwrócą ludności rdzennej utracone kozackie wolności.
+    Imperium wycisnęło z kraju, ile się dało: „po obu jego stronach Ukrainę wykorzystywano do uzupełniania, wyposażania, przemieszczania wojsk… w tym 75-tysięcznego pospolitego ruszenia z guberni kijowskiej, podolskiej, czernihowskiej i połtawskiej”(Citation: 185), a po wojnie formacje rozwiązano, o obietnicach zapomniano(Citation: 24); kiedy Kozacy bużańscy w 1817 roku odmówili zamiany w kolonistów wojskowych, ich powstanie stłumiły cztery pułki z artylerią(Citation: 185).
   uk: |-
     Неправдива обіцянка влади повернути корінному населенню втрачені козацькі вольності в обмін на кров.
     Імперія вичавила з краю максимум: «з обох його боків Україна використовувалася для комплектування, спорядження, переміщення військ… в т. ч. 75-тис. ополчення з Київ., Подільської, Черніг. та Полтав. губ.»(Citation: 185), а після війни формування розпустили, обіцянки забули(Citation: 24); коли бузькі козаки 1817 року відмовилися ставати військовими поселенцями, їхнє повстання придушили чотири полки з артилерією(Citation: 185).

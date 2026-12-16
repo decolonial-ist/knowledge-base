@@ -1,34 +1,28 @@
 type: procedure
 id: C0014.T0045
 campaign:
-  C0014:
-    en: Liquidation of the Zaporozhian Sich (1709)
-    uk: Ліквідація Запорозької Січі (1709)
-    ru: Ликвидация Запорожской Сечи (1709)
+  C0014: Liquidation of the Zaporozhian Sich (1709)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0045:
-    en: Destruction of Historical Memory
-    uk: Знищення історичної пам'яті
-    ru: Уничтожение исторической памяти
-people: ukrainians
+  T0045: Destruction of Historical Memory
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Vydání oficiálního manifestu, který zakazoval používat samotný název Siče v jakýchkoli dokumentech(Citation: 4).
+    Fyzické ničení paměti: „hanobili hroby starých Záporožců“(Citation: 3).
   en: |-
     The issuing of an official manifesto banning the very name of the Sich in any documents(Citation: 4).
     Physical destruction of memory: "the graves of old Zaporozhians were desecrated"(Citation: 3).
+  pl: |-
+    Wydanie oficjalnego manifestu, który zakazywał używać samej nazwy Siczy w jakichkolwiek dokumentach(Citation: 4).
+    Fizyczne niszczenie pamięci: „bezczeszczono groby starych Zaporożców”(Citation: 3).
   uk: |-
     Видання офіційного маніфесту про заборону використовувати саму назву Січі в будь-яких документах(Citation: 4).
     Фізичне нищення пам'яті: «оскверняли могили старих запорожців»(Citation: 3).

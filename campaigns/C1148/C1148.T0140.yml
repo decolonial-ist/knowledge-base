@@ -1,34 +1,28 @@
 type: procedure
 id: C1148.T0140
 campaign:
-  C1148:
-    en: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
-    uk: Розорення рівнинних сіл Нохчі в каральному поході Єрмолова (1826)
-    ru: Разорение равнинных сёл нохчи в карательном походе Ермолова (1826)
+  C1148: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historik D. A. Chožajev píše, že do 18. května 1826 byly Nochčiům „vykáceny nádherné ovocné sady, spálena pole“(Citation: 95).
+    Sám generál Jermolov v hlášení císaři Mikuláši I. z 28. května 1826 přiznával, že u Urus-Martanu „její nádherné sady vykáceny“ a v osadě Šali přikázal „vykácet sady“(Citation: 103).
   en: |-
     Historian D. A. Khozhaev writes that by May 18, 1826, the Nokhchi's «splendid fruit orchards had been cut down, fields burned»(Citation: 95).
     General Yermolov himself, in a report to Emperor Nicholas I dated May 28, 1826, admitted that at Urus-Martan «its splendid orchards were cut down», and for the village of Shali he gave the order «to cut down the orchards»(Citation: 103).
+  pl: |-
+    Historyk D. A. Chożajew pisze, że do 18 maja 1826 roku u Nochczi „wycięto piękne sady owocowe, spalono pola”(Citation: 95).
+    Sam generał Jermołow w raporcie dla cesarza Mikołaja I z 28 maja 1826 roku przyznawał, że pod Urus-Martanem „piękne sady tej wsi wycięto”, a we wsi Szali kazał „wyciąć sady”(Citation: 103).
   uk: |-
     Історик Д. А. Хожаєв пише, що до 18 травня 1826 року в Нохчі були «вирубані прекрасні фруктові сади, спалені поля»(Citation: 95).
     Сам генерал Єрмолов у рапорті імператору Миколі I від 28 травня 1826 року визнавав, що під Урус-Мартаном «прекрасні сади оного вирубано», а щодо селища Шалі він наказав «вирубати сади»(Citation: 103).

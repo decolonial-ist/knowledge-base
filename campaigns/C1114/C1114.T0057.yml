@@ -1,34 +1,28 @@
 type: procedure
 id: C1114.T0057
 campaign:
-  C1114:
-    en: Deprivation of the Nokhchi of political agency and the imposition of alien governance (1614–1616)
-    uk: Позбавлення Нохчі суб'єктності та встановлення чужорідного управління (1614–1616)
-    ru: Лишение нохчи субъектности и установление чужеродного управления (1614–1616)
+  C1114: Deprivation of the Nokhchi of political agency and the imposition of alien governance (1614–1616)
 created: 2026-06-14
 modified: 2026-06-14
 version: '1.0'
 technique:
-  T0057:
-    en: Labor Exploitation
-    uk: Експлуатація праці
-    ru: Эксплуатация труда
-people: nokhchi
+  T0057: Labor Exploitation
+people: Nokhchi
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Dosazená správa nutila původní obyvatelstvo k neplacené práci: historička J. N. Kuševová uvádí, že kabardský kníže Sunčalej Janglyčevič Čerkasskij donucoval podřízené Okočany sloužící v Těrském městě „vyrábět pro něj všelijaké výrobky, orat pole a kosit seno“(Citation: 83).
+    Sama metropole celé roky neplatila za vojenskou službu původního obyvatelstva: v hlášení těrského vojevody Pjotra Petroviče Golovina astrachaňskému vojevodovi Ivanu Nikitičovi Odojevskému je zaznamenáno, že „prý konají pro panovníka cara... všelijaké panovníkovy těrské... služby... ale panovníkův peněžní ani obilní plat nedostali už desátý rok“(Citation: 92).
   en: |-
     The appointed administration forced the Indigenous population into unpaid labor: historian E. N. Kusheva points out that the Kabardian prince Sunchaley Yanglychevich Cherkassky compelled the service Okochans of the Terek town subordinate to him «to make all manner of wares for him, to plow the fields and to mow the hay»(Citation: 83).
     The metropole itself went years without paying for the military service of the Indigenous population: a report from the Terek voivode Pyotr Petrovich Golovin to the Astrakhan voivode Ivan Nikitich Odoyevsky records that they «serve the sovereign tsar... in all manner of the sovereign's Terek... services... yet have not been granted the sovereign's monetary and grain salary for the tenth year now»(Citation: 92).
+  pl: |-
+    Mianowana administracja zmuszała ludność rdzenną do darmowej pracy: historyczka J. N. Kuszewa wskazuje, że kabardyjski książę Sunczalej Janglyczewicz Czerkasski zmuszał podporządkowanych służebnych Okoczan z Terskiego Grodu, by „robili dla niego wszelkie wyroby, orali pola i kosili siano”(Citation: 83).
+    Sama metropolia latami nie płaciła ludności rdzennej za służbę wojskową: w piśmie wojewody terskiego Piotra Pietrowicza Gołowina do wojewody astrachańskiego Iwana Nikiticza Odojewskiego odnotowano, że „służą oni władcy, carowi... we wszelkich terskich... służbach władcy... a zapłaty od władcy w pieniądzach i zbożu nie dostają dziesiąty rok”(Citation: 92).
   uk: |-
     Призначена адміністрація примушувала корінне населення до безоплатної праці: історик Е. Н. Кушева вказує, що кабардинський князь Сунчалей Янгличевич Черкаський змушував підлеглих служилих Окочан Терського міста «вироби на нього всякі робити, ріллю орати і сіно косити»(Citation: 83).
     Сама метрополія роками не оплачувала військову службу корінного населення: у відписці терського воєводи Петра Петровича Головіна астраханському воєводі Івану Микитовичу Одоєвському зафіксовано, що вони «служать государеві цареві... всякі государеві терські... служби... а государевим грошовим і хлібним жалуванням не пожалувані десятий рік»(Citation: 92).

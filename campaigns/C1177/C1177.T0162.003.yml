@@ -1,31 +1,24 @@
 type: procedure
 id: C1177.T0162.003
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.003:
-    en: Killing of Prisoners and Detainees
-    uk: Вбивство полонених і затриманих
-    ru: Убийство пленных и задержанных
-people: nokhchi
+  T0162.003: Killing of Prisoners and Detainees
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR zastřelil téměř všechny zatčené během operace roku 1925 - lidi, kteří už byli v rukou vojsk a OGPU (politické policie, předchůdkyně dnešní FSB).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou: „Celkový počet zatčených přesáhl 300 lidí. Z celkového počtu zatčených bylo 105 lidí zastřeleno na místě, proti 183 lidem bylo zahájeno vyšetřování, které rovněž skončilo mimosoudním zastřelením, 21 lidí bylo posláno do vyhnanství“(Citation: 125).
+    „Aktivních“ mezi nimi nenacházely mnoho ani vlastní počty OGPU: v přehledu předloženém Stalinovi je jmenováno 50 „aktivních banditů a významných kontrarevolučních činitelů“, přičemž „Celkem zatčeno 400 banditů a živlů, které jim napomáhaly“(Citation: 476) - zastřelili většinou ne vůdce, ale řadové zadržené, jejichž vinu nezjišťoval žádný soud.
+    Tak zabili i hlavního zajatce operace: imáma Nažmuddina Gocinského - duchovní hlavu odporu v Dagestánu a Čečensku, zadrženého 5. září 1925 a odsouzeného v Rostově na Donu, - zastřelili, slovy horalského emigranta, který roku 1930 psal v pařížském časopise „Prométhée“, „Il fut fusillé sans jugement dans les souterrains du Guépéou de Rostov“ - bez soudu, ve sklepeních GPU v Rostově(Citation: 486).
   en: |-
     The USSR shot nearly all those arrested in the course of the operation of 1925 - people already in the hands of the troops and the OGPU (the political police, a predecessor of today's FSB).
     Historians Ya.
@@ -33,6 +26,11 @@ description:
     Khasmagomadov write: "The total number of arrested exceeded 300. Of the total number of arrested, 105 were shot on the spot; against 183 an investigation was opened, which also ended in extrajudicial shooting; 21 were exiled"(Citation: 125).
     Even the OGPU's own count found few "active" ones among them: the survey submitted to Stalin names 50 "active bandits and prominent counter-revolutionary figures", while "In all, 400 bandits and elements abetting them have been arrested"(Citation: 476) - those shot were mostly not leaders but rank-and-file detainees whose guilt was established by no court.
     So was killed the operation's chief prisoner as well: imam Nazhmuddin Gotsinsky - the spiritual head of the resistance in Dagestan and Chechnya, detained on 5 September 1925 and sentenced in Rostov-on-Don - was shot, in the words of a highlander emigre writing in the Paris journal Prométhée in 1930, "Il fut fusillé sans jugement dans les souterrains du Guépéou de Rostov" - without trial, in the cellars of the GPU in Rostov(Citation: 486).
+  pl: |-
+    ZSRR rozstrzelał prawie wszystkich aresztowanych w czasie operacji 1925 roku - ludzi, którzy byli już w rękach wojsk i OGPU (policji politycznej, poprzedniczki dzisiejszej FSB).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Ogólna liczba aresztowanych przekroczyła 300 osób. Z ogólnej liczby aresztowanych 105 osób rozstrzelano na miejscu, wobec 183 osób wszczęto śledztwo, które też zakończyło się pozasądowym rozstrzelaniem, 21 osób zesłano”(Citation: 125).
+    „Aktywnych” nawet według własnych rachunków OGPU było wśród nich niewielu: w przeglądzie przedłożonym Stalinowi wymieniono 50 „aktywnych bandytów i wybitnych działaczy kontrrewolucyjnych”, choć „Ogółem aresztowano 400 bandytów i wspierających ich elementów”(Citation: 476) - rozstrzeliwano głównie nie przywódców, lecz szeregowych zatrzymanych, których winy nie ustalał żaden sąd.
+    Tak zabito też głównego jeńca operacji: imama Nażmuddina Gocinskiego - duchowego przywódcę oporu w Dagestanie i Czeczenii, zatrzymanego 5 września 1925 roku i skazanego w Rostowie nad Donem - rozstrzelano, jak napisał góral-emigrant w paryskim czasopiśmie „Prométhée” w 1930 roku, „Il fut fusillé sans jugement dans les souterrains du Guépéou de Rostov” - bez sądu, w piwnicach GPU w Rostowie(Citation: 486).
   uk: |-
     СРСР розстріляв майже всіх заарештованих у ході операції 1925 року - людей, що вже перебували в руках військ і ОГПУ (політичної поліції, попередниці сучасної ФСБ).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «Загальне число заарештованих перевищило 300 осіб. Із загального числа заарештованих 105 осіб було розстріляно на місці, щодо 183 осіб було відкрито слідство, що також закінчилося позасудовим розстрілом, 21 особу вислано»(Citation: 125).

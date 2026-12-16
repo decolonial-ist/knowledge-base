@@ -1,34 +1,28 @@
 type: procedure
 id: C0087.T0010
 campaign:
-  C0087:
-    en: The Ideological Campaign of the "300th Anniversary of Reunification" and the Transfer of Crimea (1954)
-    uk: Ідеологічна кампанія «300-річчя возз'єднання» та передача Криму (1954)
-    ru: Идеологическая кампания «300-летие воссоединения» и передача Крыма (1954)
+  C0087: The Ideological Campaign of the "300th Anniversary of Reunification" and the Transfer of Crimea (1954)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0010:
-    en: Denial of a Distinct Identity
-    uk: Невизнання самостійної ідентичності
-    ru: Непризнание самостоятельной идентичности
-people: ukrainians
+  T0010: Denial of a Distinct Identity
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0021:
-    en: Propaganda
-    uk: Пропаганда
-    ru: Пропаганда
+  S0021: Propaganda
 contributors: []
 description:
+  cs: |-
+    Vnucování konceptu nerozlučné jednoty místo uznání samostatného národa: podle Tezí „Aktem znovusjednocení ukrajinský národ upevnil své těsné a nerozlučné historické pouto s ruským národem, v němž našel velkého spojence, věrného přítele a ochránce“(Citation: 171).
+    Oslavy i předání Krymu „Vzhledem ke společné ekonomice, územní blízkosti a těsným hospodářským a kulturním vazbám“(Citation: 169) sloužily témuž rámci.
   en: |-
     The imposition of a concept of unbreakable unity instead of recognizing a distinct nation: per the Theses, "by the act of reunification the Ukrainian people consolidated its close and unbreakable historical bond with the Russian people, in whom it found a great ally, a faithful friend and defender"(Citation: 171).
     The celebrations and the transfer of Crimea "taking into account the commonality of the economy, territorial proximity, and close economic and cultural ties"(Citation: 169) served the same frame.
+  pl: |-
+    Narzucanie koncepcji nierozerwalnej jedności zamiast uznania odrębnego narodu: według Tez „Aktem ponownego zjednoczenia naród ukraiński utrwalił swoją ścisłą i nierozerwalną historyczną więź z narodem rosyjskim, w którym znalazł wielkiego sojusznika, wiernego przyjaciela i obrońcę”(Citation: 171).
+    Obchody i przekazanie Krymu „Biorąc pod uwagę wspólnotę gospodarki, bliskość terytorialną oraz ścisłe więzi gospodarcze i kulturalne”(Citation: 169) służyły tej samej ramie.
   uk: |-
     Нав'язування концепту нерозривної єдності замість визнання окремої нації: за Тезами, «Актом возз'єднання український народ закріпив свій тісний і нерозривний історичний зв'язок з російським народом, в особі якого він знайшов великого союзника, вірного друга і захисника»(Citation: 171).
     Святкування та передача Криму «Враховуючи спільність економіки, територіальну близькість і тісні господарські та культурні зв'язки»(Citation: 169) працювали на ту саму рамку.

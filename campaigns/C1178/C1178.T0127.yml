@@ -1,31 +1,27 @@
 type: procedure
 id: C1178.T0127
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0127:
-    en: Deportation
-    uk: Депортація
-    ru: Депортация
-people: nokhchi
+  T0127: Deportation
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Od roku 1930 do roku 1936 SSSR vysídloval rolnické rodiny z Čečenska podle rozkazů a seznamů krajského výboru strany („Severokavkazský krajkom VKS(b)“), OGPU (politické policie, předchůdkyně dnešní FSB) a NKVD, který ji vystřídal.
+    V lednu 1930 vedení krajského výboru strany při rozdělování vysídlení 20 tisíc hospodářství rolníků prohlášených za zámožné mezi okruhy určilo Čečensku 500 hospodářství; hospodářství vysídlovali celé - rodinu se všemi členy domácnosti(Citation: 543).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší o týchž vysídleních v počtu lidí, ne hospodářství: „Na začátku roku 1930 je z Čečenska vysídleno 1500 rolníků prohlášených za kulaky“(Citation: 125).
+    Historik G. I. Kakagasanov uvádí podle zveřejněných dokumentů počty za první polovinu roku 1935 - z národnostních okresů Severokavkazského kraje bylo vysídleno 1553 rodin, a upřesňuje: „Z toho bylo vysídleno 473 rodin (2112 os.) z Čečenska“ - čtyři až pět lidí na rodinu(Citation: 258); za rok 1935 mají J. Z. Achmadov a E. Ch. Chasmagomadov stručnější počet: „v roce 1935 bylo z Čečensko-Ingušska vysídleno 450 kulackých rodin, dalších tisíc rodin bylo z Čečenska a Dagestánu vysídleno v roce 1936“(Citation: 125).
+    22. května 1936 šéf NKVD SSSR Jagoda telegramem č. 56379 nařídil náčelníkovi krajské správy NKVD Daginovi: „provést přesídlení za hranice kraje“ pěti set rolnických hospodářství z Čečensko-ingušské autonomní oblasti a pěti set z Dagestánu a dokončit ho „nejpozději v měsíci říjnu 1936“.
+    V telegramu je tento tisíc rodin rozdělen mezi Uzbeckou sovětskou socialistickou republiku (dnešní Uzbekistán) a Kirgizskou autonomní sovětskou socialistickou republiku (dnešní Kyrgyzstán).
+    Jagoda v telegramu předepsal i normy: věcí na rodinu - „o celkové váze do třiceti pudů na každou rodinu“ [asi 490 kilogramů], do vagonu nakládat „od 32 do 35 lidí“; práceschopné muže dovolil zatknout „10 dní před jejich odesláním“ - „s cílem zabránit jejich útěku“(Citation: 538).
   en: |-
     From 1930 to 1936 the USSR expelled peasant families from Chechnya by the orders and lists of the krai committee of the party (the "North Caucasus kraikom VKP(b)"), of the OGPU (the political police, a predecessor of today's FSB) and of the NKVD that replaced it.
     In January 1930 the leadership of the krai committee of the party, apportioning among the okrugs the expulsion of 20 thousand households of peasants declared well-off, assigned Chechnya 500 households; a household was expelled whole - the family with all its members(Citation: 543).
@@ -38,6 +34,14 @@ description:
     On 22 May 1936 the head of the NKVD of the USSR Yagoda, by telegram No. 56379, ordered Dagin, head of the krai NKVD directorate: "to carry out the resettlement beyond the borders of the krai" of five hundred peasant households from the Chechen-Ingush Autonomous Oblast and five hundred from Dagestan, finishing "no later than October 1936".
     In the telegram this thousand families is divided between the Uzbek Soviet Socialist Republic (today's Uzbekistan) and the Kirghiz Autonomous Soviet Socialist Republic (today's Kyrgyzstan).
     Yagoda also wrote the norms into the telegram: belongings per family - "of a total weight up to thirty poods per family" [about 490 kilograms], loading "from 32 to 35 people" per railcar; able-bodied men he permitted to be arrested "10 days before their dispatch" - "with the aim of preventing their flight"(Citation: 538).
+  pl: |-
+    Od 1930 do 1936 roku ZSRR wysiedlał chłopskie rodziny z Czeczenii na rozkazy i według list komitetu krajowego partii („Północnokaukaski krajkom WKP(b)”), OGPU (policji politycznej, poprzedniczki dzisiejszej FSB) i NKWD, które je zastąpiło.
+    W styczniu 1930 roku kierownictwo komitetu krajowego partii, rozdzielając między okręgi wysiedlenie 20 tysięcy gospodarstw chłopów uznanych za zamożnych, wyznaczyło Czeczenii 500 gospodarstw; wysiedlano całe gospodarstwo - rodzinę ze wszystkimi domownikami(Citation: 543).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą o tych samych wysiedleniach, licząc ludzi, a nie gospodarstwa: „Na początku 1930 r. z Czeczenii wysiedla się 1500 chłopów uznanych za kułaków”(Citation: 125).
+    Historyk G. I. Kakagasanow podaje według opublikowanych dokumentów liczby z pierwszej połowy 1935 roku - z rejonów narodowych Kraju Północnokaukaskiego wysiedlono 1553 rodziny, i uściśla: „Z nich 473 rodziny (2112 os.) wysiedlono z Czeczenii” - cztery-pięć osób na rodzinę(Citation: 258); za 1935 rok u J. Z. Achmadowa i E. Ch. Chasmagomadowa rachunek jest krótszy: „w 1935 r. z Czeczeno-Inguszetii wysiedlono 450 rodzin kułackich, jeszcze tysiąc rodzin wysiedlono z Czeczenii i Dagestanu w 1936 r.”(Citation: 125).
+    22 maja 1936 roku szef NKWD ZSRR Jagoda telegramem nr 56379 nakazał naczelnikowi krajowego zarządu NKWD Daginowi: „przeprowadzić przesiedlenie poza granice Kraju” pięciuset gospodarstw chłopskich z Czeczeńsko-Inguskiego Obwodu Autonomicznego i pięciuset z Dagestanu i zakończyć je „nie później niż w październiku 1936 roku”.
+    W telegramie ten tysiąc rodzin podzielono między Uzbecką Socjalistyczną Republikę Radziecką (dzisiejszy Uzbekistan) i Kirgiską Autonomiczną Socjalistyczną Republikę Radziecką (dzisiejszy Kirgistan).
+    Jagoda zapisał w telegramie także normy: rzeczy dla rodziny - „o łącznej wadze do trzydziestu pudów na każdą rodzinę” [około 490 kilogramów], do wagonu ładować „od 32 do 35 osób”; mężczyzn zdolnych do pracy pozwolił aresztować „na 10 dni przed ich wysłaniem” - „w celu zapobieżenia ich ucieczce”(Citation: 538).
   uk: |-
     З 1930 по 1936 рік СРСР висилав селянські родини з Чечні за наказами і списками крайового комітету партії («Північно-Кавказький крайком ВКП(б)»), ОГПУ (політичної поліції, попередниці сучасної ФСБ) і НКВД, що прийшов йому на зміну.
     У січні 1930 року керівництво крайового комітету партії, розподіляючи по округах виселення 20 тисяч господарств селян, оголошених заможними, призначило Чечні 500 господарств; виселяли господарство цілком - родину з усіма домочадцями(Citation: 543).

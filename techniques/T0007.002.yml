@@ -4,24 +4,21 @@ created: 2026-09-27
 modified: 2026-10-18
 version: '1.0'
 parent:
-  T0007:
-    en: Imposition of Its Own Picture of Reality
-    uk: Нав'язування власної картини реальності
-    ru: Навязывание своей картины реальности
+  T0007: Imposition of Its Own Picture of Reality
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Occupation as Salvation
-  uk: Окупація як порятунок
-  ru: Оккупация как спасение
+  TA0001: Legitimization of Domination
+name: Occupation as Salvation
 contributors: []
 description:
+  cs: |-
+    V rámci vnucování vlastního obrazu skutečnosti mohou agresoři prohlašovat invazi a okupaci za záchranu těch, kterých se zmocnili: za „nastolení pořádku“, „ochranu obyvatelstva“, „osvobození“ nebo „civilizační misi“.
+    Tak kolonizátor ospravedlňuje svou nadvládu v očích metropole, původního národa a celého světa.
   en: |-
     As part of the imposition of its own picture of reality, aggressors may declare the invasion and occupation to be the salvation of the conquered: "restoring order", "protecting the population", "liberation" or a "civilizing mission".
     This is how the colonizer justifies its domination in the eyes of the metropole, the Indigenous people and the whole world.
+  pl: |-
+    W ramach narzucania własnego obrazu rzeczywistości agresorzy mogą ogłaszać inwazję i okupację wybawieniem dla ludzi z zagarniętych ziem: „zaprowadzaniem porządku”, „ochroną ludności”, „wyzwoleniem” albo „misją cywilizacyjną”.
+    W ten sposób kolonizator usprawiedliwia swoje panowanie w oczach metropolii, rdzennego narodu i całego świata.
   uk: |-
     У межах нав'язування власної картини реальності агресори можуть оголошувати вторгнення та окупацію порятунком захоплених: «наведенням порядку», «захистом населення», «визволенням» або «цивілізаторською місією».
     Так колонізатор виправдовує своє панування в очах метрополії, корінного народу й усього світу.

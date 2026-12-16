@@ -1,31 +1,50 @@
 type: procedure
 id: C1193.T0162.001
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0162.001:
-    en: Denial of Quarter
-    uk: Відмова в пощаді
-    ru: Отказ в пощаде
-people: nokhchi
+  T0162.001: Denial of Quarter
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Ruští vedoucí představitelé a velení okupačních vojsk prohlašovali, že bojovníky Ozbrojených sil Ičkerie budou střílet na místě a ničit.
+
+    Nejvyšší představitelé Ruska prohlašovali před novináři v Moskvě, že bojovníky Ičkerie je třeba zničit(Citation: 922)(Citation: 1122), a velení okupačních vojsk to prohlašovalo v ultimátech a rozkazech vojskům(Citation: 27).
+
+    V únoru 1995 náčelník generálního štábu Ruska Kolesnikov řekl o Čečencích zajatých ruskými vojsky: „se zajatci zacházejí normálně, ačkoli nemusejí, protože podle zákonů je bylo třeba střílet na místě jako bandity“ (tak Rusko nazývalo bojovníky Ozbrojených sil Ičkerie)(Citation: 922)(Citation: 654).
+
+    10. ledna 1996 ruští letci z vrtulníků udeřili raketami na čelo kolony autobusů, která přejela z Dagestánu ovládaného Ruskem do Ičkerie(Citation: 27).
+    V autobusech jeli bojovníci Ozbrojených sil Ičkerie pod velením Salmana Radujeva a rukojmí, která vzali v Kizljaru, dagestánském městě.
+    Ochránci lidských práv z Memorialu píší podle slov Valerije Jakova, zpravodaje moskevského deníku „Izvestija“, který mluvil s příslušníky speciálních jednotek: „Výsadek speciálních jednotek vysazený poblíž měl rozkaz zničit teroristy [tak Rusové nazývali bojovníky Ozbrojených sil Ičkerie], kteří po ostřelování zůstali naživu“(Citation: 27).
+    Prvními raketami letci zničili vůz ruské milice, který kolonu doprovázel, a palbu zastavili.
+    Výsadek na autobusy nezaútočil.
+    Bojovníci armády Ičkerie se s rukojmími vrátili do Dagestánu a opevnili se v Pervomajském, vesnici u hranice Ičkerie(Citation: 27).
+
+    15. ledna 1996 ruská vojska pod vedením ředitele FSB Barsukova a ministra vnitra Kulikova začala útočit na Pervomajskoje(Citation: 27).
+    Ochránci lidských práv z Memorialu píší: „Při blokádě, pokusu o útok a ostřelování vesnice Pervomajskoje nebylo hlavním úkolem federální strany [ruských vojsk] osvobození rukojmí, ale zničení teroristů. Takový zločinný přístup vedl ke smrti a zranění části rukojmí“.
+    18. ledna většina bojovníků armády Ičkerie vyšla z obklíčení a vrátila se do Ičkerie a rukojmí odvedla s sebou.
+    Podle informace výboru ruského parlamentu pro bezpečnost zahynulo v Pervomajském 16 rukojmí(Citation: 27).
+    Ministr vnitra Kulikov 20. ledna v rozhovoru pro deník „Rossijskije vesti“ řekl, že ruská vojska v Pervomajském zabila 153 bojovníků armády Ičkerie a asi 40 zajala.
+    Okupanti poslali všechny zajatce do filtračního tábora(Citation: 1355).
+    Rusko vyměnilo zajatce za milicionáře, které bojovníci Salmana Radujeva odvedli s sebou z Pervomajského, a těla zabitých bojovníků - za civilní rukojmí odvedená do Ičkerie(Citation: 27).
+
+    15. ledna 1996, v den útoku na Pervomajskoje, Jelcin řekl o bojovnících Salmana Radujeva: „Chceme přece jen, aby tihle teroristé byli potrestáni. A vůbec vykořeněni z čečenské země“(Citation: 1122).
+    16. ledna vedoucí administrativy prezidenta Ruska Jegorov řekl, že je „pro to… aby všechny banditské formace [tak Rusko nazývalo Ozbrojené síly Ičkerie]… byly zničeny“(Citation: 1122).
+    19. srpna 1996 velitel okupačních vojsk Pulikovskij požadoval, aby Ozbrojené síly Ičkerie odešly z Grozného, dal čečenským civilistům 48 hodin na odchod z města a oznámil, že potom udeří letectvem, dělostřelectvem a salvovými raketomety, které nemohou vést mířenou palbu, „na místa, kde se nacházejí ozbrojenci“.
+    V noci 20. srpna, aniž počkala na konec lhůty, ruská vojska znovu začala Groznyj ostřelovat a bombardovat (více: „Nerozlišující útoky“)(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russian leaders and the command of the occupation troops declared that fighters of the Armed Forces of Ichkeria would be shot on the spot and destroyed.
@@ -57,6 +76,37 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosyjscy przywódcy i dowództwo wojsk okupacyjnych ogłaszali, że bojowników Sił Zbrojnych Iczkerii będą rozstrzeliwać na miejscu i niszczyć.
+
+    Najwyżsi przywódcy Rosji ogłaszali dziennikarzom w Moskwie, że bojowników Iczkerii trzeba zniszczyć(Citation: 922)(Citation: 1122), a dowództwo wojsk okupacyjnych - w ultimatach i rozkazach dla wojsk(Citation: 27).
+
+    W lutym 1995 roku szef Sztabu Generalnego Rosji Kolesnikow powiedział o Czeczenach schwytanych przez wojska rosyjskie: „z jeńcami obchodzą się normalnie, choć nie muszą, bo według prawa należało ich rozstrzeliwać na miejscu jako bandytów” (tak Rosja nazywała bojowników Sił Zbrojnych Iczkerii)(Citation: 922)(Citation: 654).
+
+    10 stycznia 1996 roku rosyjscy lotnicy ze śmigłowców uderzyli rakietami w czoło kolumny autobusów, która przejechała z kontrolowanego przez Rosję Dagestanu do Iczkerii(Citation: 27).
+    Autobusami jechali bojownicy Sił Zbrojnych Iczkerii pod dowództwem Salmana Radujewa i zakładnicy, których wzięli w Kizlarze, dagestańskim mieście.
+    Obrońcy praw człowieka z „Memoriału” piszą, powołując się na słowa Walerija Jakowa, korespondenta moskiewskiej gazety „Izwiestija”, który rozmawiał ze specnazowcami: „Wysadzony w pobliżu desant specnazu miał rozkaz zniszczyć terrorystów [tak Rosjanie nazywali bojowników Sił Zbrojnych Iczkerii], którzy pozostali przy życiu po ostrzale”(Citation: 27).
+    Pierwszymi rakietami lotnicy zniszczyli samochód rosyjskiej milicji, który eskortował kolumnę, i przerwali ogień.
+    Desant nie zaatakował autobusów.
+    Bojownicy armii Iczkerii z zakładnikami wrócili do Dagestanu i umocnili się w Pierwomajskim, wsi przy granicy Iczkerii(Citation: 27).
+
+    15 stycznia 1996 roku wojska rosyjskie pod kierownictwem dyrektora FSB Barsukowa i ministra spraw wewnętrznych Kulikowa zaczęły szturmować Pierwomajskoje(Citation: 27).
+    Obrońcy praw człowieka z „Memoriału” piszą: „Podczas blokowania, próby szturmu i ostrzałów wsi Pierwomajskoje głównym zadaniem strony federalnej [wojsk rosyjskich] było nie uwolnienie zakładników, lecz zniszczenie terrorystów. Takie zbrodnicze podejście doprowadziło do śmierci i zranienia części zakładników”.
+    18 stycznia większość bojowników armii Iczkerii wyszła z okrążenia i wróciła do Iczkerii, zabierając ze sobą zakładników.
+    Według notatki komisji bezpieczeństwa rosyjskiego parlamentu w Pierwomajskim zginęło 16 zakładników(Citation: 27).
+    Minister spraw wewnętrznych Kulikow 20 stycznia w wywiadzie dla gazety „Rossijskije wiesti” powiedział, że wojska rosyjskie zabiły w Pierwomajskim 153 bojowników armii Iczkerii, a około 40 wzięły do niewoli.
+    Okupanci wysłali wszystkich jeńców do obozu filtracyjnego(Citation: 1355).
+    Rosja wymieniła jeńców na milicjantów, których bojownicy Salmana Radujewa zabrali ze sobą z Pierwomajskiego, a ciała zabitych bojowników - na cywilnych zakładników zabranych do Iczkerii(Citation: 27).
+
+    15 stycznia 1996 roku, w dniu szturmu na Pierwomajskoje, Jelcyn powiedział o bojownikach Salmana Radujewa: „Chcemy jednak, żeby ci terroryści zostali ukarani. I w ogóle wykarczowani z czeczeńskiej ziemi”(Citation: 1122).
+    16 stycznia szef administracji prezydenta Rosji Jegorow powiedział, że opowiada się „za tym… żeby wszystkie formacje bandyckie [tak Rosja nazywała Siły Zbrojne Iczkerii]… zostały zniszczone”(Citation: 1122).
+    19 sierpnia 1996 roku dowódca wojsk okupacyjnych Pulikowski zażądał od Sił Zbrojnych Iczkerii, by odeszły z Groznego, dał czeczeńskim cywilom 48 godzin na wyjście z miasta i ogłosił, że potem uderzy lotnictwem, artylerią i wieloprowadnicowymi wyrzutniami rakietowymi, które nie mogą razić celnie, „w miejsca przebywania bojówkarzy”.
+    Nocą 20 sierpnia, nie czekając na koniec terminu, wojska rosyjskie znów zaczęły ostrzeliwać i bombardować Grozny (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Російські керівники та командування окупаційними військами оголошували, що бійців Збройних сил Ічкерії розстрілюватимуть на місці і знищуватимуть.

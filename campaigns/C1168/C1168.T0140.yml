@@ -1,37 +1,37 @@
 type: procedure
 id: C1168.T0140
 campaign:
-  C1168:
-    en: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
-    uk: 'Просіки і голод: завоювання Чечні Євдокимовим (1857-1859)'
-    ru: 'Просеки и голод: завоевание Чечни Евдокимовым (1857-1859)'
+  C1168: 'Forest clearings and famine: Yevdokimov''s conquest of Chechnya (1857-1859)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Průsek - široký pás vykácený v lese, aby obránci přišli o úkryt a aby jím mohla projít vojska, - byl nosným nástrojem dobývání v letech 1857-1859: les, který chránil čečenská společenství, byl kácen plánovitě.
+    „Deník vojenských operací Čečenského oddílu“ od 15. ledna 1857 zaznamenává všední dny: „21. dne byla všechna vojska... zaměstnána ničením aulů, sadů a lesa“; „22. dne tatáž činnost. Auly jsou definitivně zničeny, sady vykáceny a Geldygenský průsek proražen v šířce 750 sažení“ - to je asi půldruhého kilometru (sažeň - o něco víc než dva metry)(Citation: 109).
+    Účel průseků oznámil generál Jevdokimov, který velel Čečenskému oddílu, ministru války Suchozanetovi v hlášení z 25. března 1857: průsek „odňal nepodrobeným široká pole, místa jejich osevů“, a obyvatelstvo postavil před volbu - „hledat záchranu buď útěkem do hor, nebo vyjitím k nám na mýtiny“(Citation: 109).
+    19. března 1857 obsadil generál Nikolai Gojtěmirovskou bránu - průchod do Auchu a Ičkerie (čečenských oblastí na severovýchodě a jihovýchodě): hlášení vysvětluje úkol - „Aby bylo zničeno toto hnízdo loupežníků a otevřeny přístupy do Auchu a Ičkerie, bylo nutné zmocnit se lokality Gojtěmir-Kapu a zřídit tam průsek“(Citation: 109); historik D. A. Chožajev to potvrzuje podle dějin pluku: „19. března 1857 byla tato opevnění carskými vojsky zabrána a zničena“(Citation: 95).
+    V únoru 1859 se les kácel už u hradeb Veděna - hlavního města imamátu, Šamilova státu: „8. února 1859 vyšla početná carská vojska přes odpor Čečenců a Dagestánců k opevnění Veděno, když předtím vyčistila od lesů celý prostor mezi vesnicemi Těvzan a Elistanži“(Citation: 95).
   en: |-
     The proseka - a wide swath cut through the forest to deprive the defenders of cover and send troops along it - was the load-bearing instrument of the conquest of 1857-1859: the forest that protected Chechen societies was felled systematically.
     The "Journal of Military Operations of the Chechen Detachment" from 15 January 1857 records the daily routine: "on the 21st all the troops... were engaged in the annihilation of auls, orchards and forest"; "on the 22nd the same occupations. The auls have been finally destroyed, the orchards felled, and the Geldygen clearing laid out 750 sazhens wide" - about one and a half kilometers (a sazhen is just over two meters)(Citation: 109).
     The purpose of the clearings was reported by General Yevdokimov, who commanded the Chechen Detachment, to Minister of War Sukhozanet in a report of 25 March 1857: the clearing "took away from the unsubmissive their broad fields, the places of their crops", and confronted the population with a choice - "to seek salvation either by flight into the mountains or by coming out to us onto the glades"(Citation: 109).
     On 19 March 1857 General Nikolai seized the Goytemir Gates - the passage into Aukh and Ichkeria (Chechen regions in the northeast and southeast): the report explains the task - "To destroy this nest of brigands and open the approaches into Aukh and Ichkeria, it was necessary to take possession of the Goytemir-Kapu tract and build a clearing there"(Citation: 109); historian D. A. Khozhayev confirms from the regimental history: "on 19 March 1857 these fortifications were captured by the tsarist troops and destroyed"(Citation: 95).
     In February 1859 the forest was already being felled at the walls of Vedeno - the capital of the Imamate, Shamil's state: "on 8 February 1859, despite the resistance of the Chechens and Dagestanis, the numerous tsarist troops, having cleared of forest the whole space between the villages of Tevzan and Elistanzhi, came out to the fortification of Vedeno"(Citation: 95).
+  pl: |-
+    Przesieka - szeroki pas wyrąbany w lesie, by pozbawić broniących się osłony i puścić nim wojska, - była podstawowym narzędziem podboju lat 1857-1859: las, który chronił czeczeńskie społeczności, wyrąbywano planowo.
+    „Dziennik działań wojennych Oddziału Czeczeńskiego” od 15 stycznia 1857 roku zapisuje codzienność: „Dnia 21 wszystkie wojska... były zajęte unicestwianiem aułów, sadów i lasu”; „Dnia 22 te same zajęcia. Auły zniszczono do końca, sady wyrąbano, a przesiekę geldygeńską poprowadzono na szerokość 750 sąż.” - to około półtora kilometra (sążeń - trochę ponad dwa metry)(Citation: 109).
+    Do czego służą przesieki, generał Jewdokimow, który dowodził Oddziałem Czeczeńskim, wyłożył ministrowi wojny Suchozanietowi w raporcie z 25 marca 1857 roku: przesieka „odebrała niepokornym szerokie pola, miejsca ich zasiewów”, a ludność postawiła przed wyborem - „szukać ratunku albo w ucieczce w góry, albo w wyjściu do nas na polany”(Citation: 109).
+    19 marca 1857 roku generał Nikołai zajął Wrota Gojtemirowskie - przejście do Auchu i Iczkerii (czeczeńskich krain na północnym wschodzie i południowym wschodzie): raport wyjaśnia zadanie - „Aby zniszczyć to gniazdo rozbójników i otworzyć dostęp do Auchu i Iczkerii, trzeba było opanować uroczysko Gojtemir-Kapu i urządzić tam przesiekę”(Citation: 109); historyk D. A. Chożajew potwierdza to za historią pułku: „19 marca 1857 roku umocnienia te zostały zagarnięte przez wojska carskie i zniszczone”(Citation: 95).
+    W lutym 1859 roku las rąbano już pod murami Wedeno - stolicy imamatu, państwa Szamila: „8 lutego 1859 roku, mimo oporu Czeczenów i Dagestańczyków, liczne wojska carskie, oczyściwszy z lasów całą przestrzeń między wsiami Tewzan i Elistanżi, wyszły pod umocnienie Wedeno”(Citation: 95).
   uk: |-
     Просіка - широка смуга, вирубана в лісі, щоб позбавити оборонців укриття і пустити нею війська, - була несучим інструментом завоювання 1857-1859 років: ліс, що захищав чеченські товариства, вирубувався планомірно.
     «Журнал воєнних дій Чеченського загону» з 15 січня 1857 року фіксує будні: «21-го числа всі війська... зайняті були винищенням аулів, садів і лісу»; «22-го числа ті самі заняття. Аули остаточно знищені, сади вирубані, і Гельдигенська просіка прокладена завширшки 750 саж.» - це близько півтора кілометра (сажень - трохи більше двох метрів)(Citation: 109).

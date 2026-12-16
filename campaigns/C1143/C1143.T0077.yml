@@ -1,36 +1,34 @@
 type: procedure
 id: C1143.T0077
 campaign:
-  C1143:
-    en: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
-    uk: Показове знищення аулу Даді-юрт і зведення фортеці Внезапної для витіснення Нохчі з кумицької рівнини (1819)
-    ru: Показательное уничтожение аула Дади-юрт и возведение крепости Внезапной для вытеснения нохчи с кумыкской плоскости (1819)
+  C1143: Demonstrative destruction of the aul of Dadi-Yurt and the construction of the Vnezapnaya fortress to force the Nokhchi off the Kumyk plain (1819)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium posílalo vojska pustošit vesnice Nochčiů jako trest za to, že se nepodřídili.
+    Historik D. A. Chožajev píše, že generál Jermolov přikázal generálmajoru Sysojevovi a plukovníku Bekoviči-Čerkasskému „obklíčit pokojnou vesnici Dadi-Jurt“ a „potrestat zbraní a nikomu nedat pardon“(Citation: 95).
+    Jermolov ve svých „Zápiscích“ svůj rozkaz potvrzuje: obklíčit aul, nabídnout obyvatelům, aby odešli, „a budou-li se vzpírat, potrestat zbraní a nikomu nedat pardon“(Citation: 96).
+    Patnáctého září 1819 aul obklíčilo a útokem vzalo šest kabardských rot a sedm setnin kozáků(Citation: 75).
   en: |-
     The Russian Empire sent troops to ravage Nokhchi villages as punishment for insubordination.
     Historian D. A. Khozhayev writes that general Yermolov ordered Major General Sysoyev and Colonel Bekovich-Cherkassky to “surround the peaceful village of Dadi-Yurt” and to “punish it by force of arms, giving quarter to no one”(Citation: 95).
     Yermolov confirms his order in his “Notes”: to surround the aul, offer the inhabitants the chance to leave, “and should they resist, to punish them by force of arms, giving quarter to no one”(Citation: 96).
     On the fifteenth of September 1819 the aul was surrounded by six Kabardian companies and seven sotnias of Cossacks and taken by storm(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie posyłało wojska, żeby pustoszyły wsie Nochczi za karę za nieposłuszeństwo.
+    Historyk D. A. Chożajew pisze, że generał Jermołow rozkazał generałowi majorowi Sysojewowi i pułkownikowi Bekowiczowi-Czerkasskiemu „otoczyć pokojową wieś Dadi-Jurt” i „ukarać bronią, nikomu nie dając pardonu”(Citation: 95).
+    Jermołow w swoich „Zapiskach” potwierdza swój rozkaz: otoczyć auł, zaproponować mieszkańcom, by odeszli, „a jeśli będą się sprzeciwiać, ukarać bronią, nikomu nie dając pardonu”(Citation: 96).
+    Piętnastego września 1819 roku auł otoczyło sześć kabardyńskich kompanii i siedem sotni Kozaków i zdobyło go szturmem(Citation: 75).
   uk: |-
     Російська імперія посилала війська розоряти нохчійські селища на покарання за відмову підкоритися.
     Історик Д. А. Хожаєв пише, що генерал Єрмолов наказав генерал-майорові Сисоєву та полковникові Бековичу-Черкаському «оточити мирне селище Даді-юрт» і «покарати зброєю, нікому не даючи пощади»(Citation: 95).

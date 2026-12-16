@@ -1,31 +1,26 @@
 type: procedure
 id: C1165.T0021
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    29. ledna 1841 generál Golovin, velitel Samostatného kavkazského sboru (hlava imperiálních vojsk a správy na Kavkaze), nařídil generálu Grabbemu, veliteli vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), zorganizovat vraždu Achverdy-Magomy, Šamilova naiba v Malém Čečensku (místodržícího imáma, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání): „lze předpokládat, že se za dobrou odměnu najdou lidé, kteří se odhodlají Achverdy-Magomu zahubit. Není pochyb, že zničením tohoto podnikavého Šamilova spolubojovníka bychom se zbavili jednoho z jeho nejnebezpečnějších nástrojů a uklidnění Čečenska by pak bylo věcí mnohem méně obtížnou“(Citation: 126).
+    Golovin určil rozpočet i vykonavatele: Grabbemu bylo přiznáno „právo použít podle vašeho uvážení až dva tisíce rublů ve stříbře z mimořádných částek“ a „provedením této věci je nejvhodnější pověřit genmjr. Olševského“, velitele levého křídla linie(Citation: 126).
+    Smrt Achverdy-Magomy s touto objednávkou nesouvisí: v létě 1843 padl v boji u vesnice Šatili na hranici s Gruzií - historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou: „K uspokojení ruského velení Achverdy-Magoma padl v létě 1843 ve střetu u chevsurské vesnice Šatili“(Citation: 125).
+    Účastníky odporu impérium postavilo před vojenské soudy s urychleným trestáním.
+    Rozkazy císaře Mikuláše I. z 29. prosince 1843 a 14. února 1844, předané vojskům 24. května 1844, nařídily: „Důstojníky z řad horalů, kteří se účastnili vzpoury, stejně jako kádí a další hlavní podněcovatele postavit před vojenský soud podle polního trestního zákoníku... Rozsudky soudu po mém konečném potvrzení neprodleně vykonávat“ (kádí - muslimský soudce)(Citation: 126).
+    Před polní vojenský soud podle této normy nešli vojáci protivníka, ale duchovní a obecní představitelé - „kádí a další hlavní podněcovatelé“.
   en: |-
     On 29 January 1841 general Golovin, commander of the Separate Caucasus Corps (head of the empire's troops and administration in the Caucasus), instructed general Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), to organise the assassination of Akhverdy-Magoma, Shamil's naib in Lesser Chechnya (the deputy of the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest): "it may be supposed that for good pay men will be found who will resolve on the destruction of Akhverdy-Magoma. There is no doubt that through the elimination of this enterprising associate of Shamil we would rid ourselves of one of his most dangerous instruments, and the pacification of Chechnya would then be a far less difficult matter"(Citation: 126).
     Golovin allotted a budget and an executor: Grabbe was granted "the right to employ at your discretion up to two thousand rubles in silver from the extraordinary sums", and "the execution of this affair is most fittingly to be laid upon maj.-gen. Olshevsky", commander of the left flank of the line(Citation: 126).
@@ -35,6 +30,13 @@ description:
     Participants of the resistance the empire handed over to military courts with expedited punishment.
     The commands of emperor Nicholas I of 29 December 1843 and 14 February 1844, conveyed to the troops on 24 May 1844, prescribed: "Officers from among the highlanders who took part in the revolt, as well as qadis and other chief instigators, are to be handed over to a military court under the field criminal code... The sentences of the court, upon final confirmation by me, are to be carried out without delay" (qadi - a Muslim judge)(Citation: 126).
     Under this norm it was not enemy soldiers who went before the field court-martial, but spiritual and communal leaders - "qadis and other chief instigators".
+  pl: |-
+    29 stycznia 1841 roku generał Gołowin, dowódca Samodzielnego Korpusu Kaukaskiego (zwierzchnik imperialnych wojsk i administracji na Kaukazie), polecił generałowi Grabbemu, dowódcy wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), zorganizować zabójstwo Achwerdy-Magomy, naiba Szamila w Małej Czeczenii (namiestnika imama, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi): „można sądzić, że za dobrą zapłatę znajdą się ludzie, którzy zdecydują się na zgładzenie Achwerdy-Magomy. Nie ma wątpliwości, że przez unicestwienie tego przedsiębiorczego współtowarzysza Szamila pozbylibyśmy się jednego z jego najgroźniejszych narzędzi, a uspokojenie Czeczenii byłoby wtedy sprawą o wiele mniej trudną”(Citation: 126).
+    Gołowin wyznaczył budżet i wykonawcę: Grabbemu przyznano „prawo użyć według Pańskiego uznania do dwóch tysięcy rubli sr. z sum nadzwyczajnych”, a „wykonanie tej sprawy najlepiej powierzyć gen. mjr. Olszewskiemu”, dowódcy lewego skrzydła linii(Citation: 126).
+    Śmierć Achwerdy-Magomy nie jest związana z tym zleceniem: latem 1843 roku zginął w walce pod wsią Szatili na granicy z Gruzją - historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Ku zadowoleniu rosyjskiego dowództwa Achwerdy-Magoma zginął latem 1843 r. w starciu pod chewsurską wsią Szatili”(Citation: 125).
+    Uczestników oporu imperium oddało pod sądy wojskowe, które rozprawiały się z nimi w przyspieszonym trybie.
+    Rozkazy cesarza Mikołaja I z 29 grudnia 1843 roku i 14 lutego 1844 roku, przekazane wojskom 24 maja 1844 roku, nakazywały: „Oficerów spośród górali, uczestniczących w buncie, jak również kadich i pozostałych głównych prowodyrów oddać pod sąd wojskowy według polowego kodeksu karnego... Wyroki sądu, po ostatecznym zatwierdzeniu przeze mnie, wykonywać bezzwłocznie” (kadi - sędzia muzułmański)(Citation: 126).
+    Pod sąd polowy na mocy tego przepisu szli nie żołnierze przeciwnika, lecz przywódcy duchowi i wspólnotowi - „kadiowie i pozostali główni prowodyrzy”.
   uk: |-
     29 січня 1841 року генерал Головін, командир Окремого Кавказького корпусу (глава імперських військ і адміністрації на Кавказі), приписав генералу Граббе, командувачу військ Кавказької лінії (ланцюга імперських укріплень на землі нохчі), організувати вбивство Ахверди-Магоми, наїба Шаміля в Малій Чечні (намісника імама, керівника опору горців Дагестану і Чечні російському завоюванню): «можна вважати, що за добру плату знайдуться люди, які зважаться на винищення Ахверди-Магоми. Немає сумніву, що через знищення цього заповзятливого сподвижника Шаміля ми позбулися б одного з найнебезпечніших його знарядь, і заспокоєння Чечні було б тоді справою значно менш складною»(Citation: 126).
     Головін виділив бюджет і виконавця: Граббе надано «право вжити за вашими міркуваннями до двох тисяч рублів ср. з сум екстраординарних», а «виконання справи цієї найближче покласти на ген.-м. Ольшевського», начальника лівого флангу лінії(Citation: 126).

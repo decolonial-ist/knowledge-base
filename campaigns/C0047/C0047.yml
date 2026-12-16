@@ -3,15 +3,20 @@ id: C0047
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1876-01-01
 last_seen: 1887-12-31
 contributors: []
-name:
-  en: The Ems Ukaz and Total Censorship (1876–1887)
-  uk: Емський указ і тотальна цензура (1876–1887)
-  ru: Эмский указ и тотальная цензура (1876–1887)
+name: The Ems Ukaz and Total Censorship (1876–1887)
 description:
+  cs: |-
+    Úplné vytlačení jazyka z kulturní a literární sféry.
+    Emský ukaz nařídil: „Nepřipouštět dovoz do impéria… jakýchkoli knih vydávaných v zahraničí v maloruském nářečí“, „Zakázat v impériu tisk jakýchkoli původních děl nebo překladů v témže nářečí“ a „Zakázat rovněž veškerá divadelní představení, texty k notám a veřejná čtení v témže nářečí“(Citation: 153).
+    Povolené slovníky se připouštěly jen „pod podmínkou, že budou vytištěny podle všeruského pravopisu“(Citation: 181).
+
+    Po pěti letech pravidla přezkoumala Zvláštní porada - zasedli v ní Solskij, Ostrovskij, vrchní prokurátor synodu Pobědonoscev a Vjazemskij, - a ministr vnitra Ignaťjev ohlásil výsledek císaři 3. října 1881; svolení následovalo 8. října(Citation: 386).
+    Zveřejnit revizi se neplánovalo a Ignaťjev vysvětlil proč: „pravidla o užívání maloruského nářečí stanovená roku 1876 nebyla vyhlášena, a proto se ani navrhovaná vysvětlení nezamýšlí dávat na obecnou vědomost“(Citation: 386).
+    Oběžník odešel generálnímu gubernátorovi Drentelnovi 16. října s označením „Důvěrné“(Citation: 386) - lidé tedy byli souzeni podle pravidel, která jim nikdo neukázal.
   en: |-
     The complete displacement of the language from the cultural and literary sphere.
     The Ems ukase prescribed: "Not to permit the import into the empire… of any books whatsoever published abroad in the Little Russian dialect," "To forbid in the empire the printing, in the same dialect, of any original works or translations whatsoever," and "To forbid likewise any stage performances, texts to musical scores, and public readings in the same dialect"(Citation: 153).
@@ -20,6 +25,14 @@ description:
     Five years later the rules were revised by a Special Conference - it included Solsky, Ostrovsky, the chief procurator of the Synod Pobedonostsev, and Viazemsky, - and the minister of internal affairs Ignatiev reported the result to the emperor on 3 October 1881; assent followed on 8 October(Citation: 386).
     There were no plans to publish the revision, and Ignatiev explained why: "the rules on the use of the Little Russian dialect established in 1876 were not promulgated, and therefore it is not intended to make the projected clarifications known to the general public"(Citation: 386).
     The circular went out to governor-general Drenteln on 16 October stamped "Confidential"(Citation: 386) - that is, people were judged by rules they were never shown.
+  pl: |-
+    Całkowite wyparcie języka ze sfery kultury i literatury.
+    Ukaz emski nakazał: „Nie dopuszczać do wwozu w granice imperium… jakichkolwiek książek wydawanych za granicą w narzeczu małoruskim”, „Zabronić w imperium druku, w tymże narzeczu, jakichkolwiek dzieł oryginalnych lub przekładów” oraz „Zabronić tak samo wszelkich przedstawień scenicznych, tekstów do nut i publicznych odczytów w tymże narzeczu”(Citation: 153).
+    Dozwolone słowniki dopuszczano tylko „pod warunkiem, że będą drukowane z zachowaniem pisowni ogólnorosyjskiej”(Citation: 181).
+
+    Po pięciu latach zasady przejrzano na nowo na Naradzie Specjalnej - weszli do niej Solski, Ostrowski, oberprokurator Synodu Pobiedonoscew i Wiaziemski - a minister spraw wewnętrznych Ignatjew przedstawił wynik cesarzowi 3 października 1881 roku; zgoda nadeszła 8 października(Citation: 386).
+    Zmian nie zamierzano ogłaszać, a Ignatjew wyjaśnił dlaczego: „zasady używania narzecza małorosyjskiego, ustanowione w 1876 r. nie zostały ogłoszone, dlatego też projektowanych wyjaśnień nie zamierza się podawać do powszechnej wiadomości”(Citation: 386).
+    Cyrkularz poszedł do generał-gubernatora Drentelna 16 października z klauzulą „Poufne”(Citation: 386) - to znaczy ludzi sądzono według zasad, których im nie pokazywano.
   uk: |-
     Повне витіснення мови з культурної та літературної сфери.
     Емський указ приписав: «Не допускати ввозу в межі імперії… будь-яких книг, видаваних за кордоном малоруським наріччям», «Заборонити в імперії друкування, тим самим наріччям, будь-яких оригінальних творів або перекладів» і «Заборонити так само всілякі тим самим наріччям сценічні вистави, тексти до нот і публічні читання»(Citation: 153).

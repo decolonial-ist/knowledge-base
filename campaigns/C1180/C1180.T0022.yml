@@ -1,37 +1,33 @@
 type: procedure
 id: C1180.T0022
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší o dnech vysídlení Čečenců: „během dvou až tří dnů, kdy vysídlení probíhalo, zabíjely trestné oddíly tu a tam po jednom dvou lidech a celkem pobily nejeden tisíc lidí. Přitom se hlasitě a zřetelně rusky oznamovalo: za pokus o útěk - zastřelení, za nesplnění rozkazu - zastřelení, za projev protestu - zastřelení“(Citation: 125).
+    Čečenský historik Dalchan Chožajev píše, že hrozby „oznamovali rusky, i když mnozí tomu jazyku nerozuměli“, a vraždění začalo od prvních hodin: „Na čečenské rovině byly během několika hodin zastřeleny stovky lidí (muži, ženy, děti i starci)“; v horách, kde lidi hnali k silnicím pěšky, „častěji než na rovině stříleli ty, kdo zaostávali, zeslábli nebo nepochopili rozkaz, a také jen tak - ‚při pokusu o útěk‘“(Citation: 553).
+    Historička Z. S. Isakijevová píše o kolonách z horských vesnic: „Ty, kdo nemohli jít, vyváděli z kolony a stříleli a nedovolili je ani pohřbít“(Citation: 260).
   en: |-
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write about the days of the deportation of the Chechens: "over the two or three days that the deportation lasted, killing one or two people here and there, the punitive forces destroyed in total no less than a thousand people. And it was announced loudly and distinctly, in Russian: for attempted escape - execution, for failure to obey an order - execution, for expressing protest - execution"(Citation: 125).
     The Chechen historian Dalkhan Khozhaev writes that the threats "were announced in Russian, though many did not understand the language," and the toll of reprisals began within the first hours: "On the Chechen plain hundreds of people (men, women, children and the old) were shot within a few hours"; in the mountains, where people were driven to the roads on foot, "more often than on the plain, they shot down stragglers, the enfeebled, those who misunderstood an order, or simply - 'attempting to escape'"(Citation: 553).
     Historian Z. S. Isakieva writes about the columns from the mountain villages: "Those who could not walk were led out of the column and shot, without even permission to bury them"(Citation: 260).
+  pl: |-
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą o dniach wysiedlania Czeczenów: „w ciągu dwóch-trzech dób, kiedy trwało wysiedlanie, zabijając po jednej-dwie osoby to tu, to tam, oddziały karne wymordowały łącznie niejeden tysiąc ludzi. Przy tym głośno i wyraźnie ogłaszano po rosyjsku: za próbę ucieczki - rozstrzelanie, za niewykonanie rozkazu - rozstrzelanie, za wyrażenie protestu - rozstrzelanie”(Citation: 125).
+    Czeczeński historyk Dalchan Chożajew pisze, że groźby „ogłaszano po rosyjsku, choć wielu nie rozumiało tego języka”, a rachunek mordów zaczął się od pierwszych godzin: „Na równinie Czeczenii w ciągu kilku godzin rozstrzelano setki ludzi (mężczyzn, kobiety, dzieci i starców)”; w górach, gdzie ludzi pędzono do dróg pieszo, „częściej niż na równinie zastrzeliwano tych, którzy zostawali w tyle, osłabli, nie zrozumieli rozkazu, albo i tak po prostu - «przy próbie ucieczki»”(Citation: 553).
+    Historyczka Z. S. Isakijewa pisze o kolumnach z górskich wsi: „Tych, którzy nie mogli iść, wyprowadzano z kolumny i rozstrzeliwano, nie pozwalając ich nawet pochować”(Citation: 260).
   uk: |-
     Історики Я. З. Ахмадов та Е. Х. Хасмагомадов пишуть про дні виселення чеченців: «протягом двох-трьох діб, поки йшло виселення, вбиваючи по одній-дві людини то тут то там, карателі загалом знищили не одну тисячу людей. Причому голосно і виразно оголошувалося російською мовою: за спробу втечі - розстріл, за невиконання наказу - розстріл, за вираження протесту - розстріл»(Citation: 125).
     Чеченський історик Далхан Хожаєв пише, що погрози «оголошували російською, хоча багато хто мови не розумів», і рахунок розправ пішов з перших годин: «На рівнинній Чечні за кілька годин були розстріляні сотні людей (чоловіки, жінки, діти та старі)»; у горах, де людей гнали до доріг пішки, «частіше, ніж на рівнині, пристрілювали відсталих, знесилених, тих, хто не зрозумів наказу, та й просто - «при спробі втечі»»(Citation: 553).

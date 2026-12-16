@@ -1,34 +1,28 @@
 type: procedure
 id: C0102.T0006
 campaign:
-  C0102:
-    en: Ideological Preparation for the Full-Scale Invasion (2020–2021)
-    uk: Ідеологічна підготовка до повномасштабного вторгнення (2020–2021)
-    ru: Идеологическая подготовка к полномасштабному вторжению (2020–2021)
+  C0102: Ideological Preparation for the Full-Scale Invasion (2020–2021)
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0006:
-    en: Dehumanization
-    uk: Дегуманізація
-    ru: Дегуманизация
-people: ukrainians
+  T0006: Dehumanization
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Článek D. Medveděva, místopředsedy Bezpečnostní rady Ruské federace, v „Kommersantu“ (11. října 2021), který marginalizuje ukrajinské vedení: „nemá pro nás smysl jednat s vazaly. Jednat je třeba s lenním pánem“, „v čele Ukrajiny stojí slabí lidé, kteří usilují jen o to, aby si nacpali kapsy“, a jednání s nimi jsou „absolutně nesmyslná“(Citation: 241).
+    Ukrajinského prezidenta tamtéž přirovnali k hypotetickému Židovi ve službách SS(Citation: 241).
   en: |-
     An article by D. Medvedev, deputy chairman of Russia's Security Council, in Kommersant (11 October 2021) marginalizing the Ukrainian leadership: "it is pointless for us to deal with vassals. One must do business with the suzerain"; "at the head of Ukraine stand weak people who strive only to line their own pockets," and negotiations with them are "absolutely pointless"(Citation: 241).
     In the same text the Ukrainian president was likened to a hypothetical Jew serving in the SS(Citation: 241).
+  pl: |-
+    Artykuł D. Miedwiediewa, wiceprzewodniczącego Rady Bezpieczeństwa Federacji Rosyjskiej, w „Kommiersancie” (11 października 2021), marginalizujący ukraińskie kierownictwo: „nam z wasalami nie ma sensu mieć do czynienia. Sprawy trzeba załatwiać z suzerenem”, „na czele Ukrainy stoją słabi ludzie, którzy dążą tylko do tego, by napchać sobie kieszenie”, a rozmowy z nimi są „absolutnie bezsensowne”(Citation: 241).
+    Ukraińskiego prezydenta porównano tam też do hipotetycznego Żyda na służbie w SS(Citation: 241).
   uk: |-
     Стаття Д. Медведєва, заступника голови Радбезу РФ, у «Коммерсанті» (11 жовтня 2021), що маргіналізує українське керівництво: «нам з васалами справу мати безглуздо. Справи треба вести з сюзереном», «на чолі України стоять слабкі люди, які прагнуть лише набити свої кишені», а переговори з ними «абсолютно безглузді»(Citation: 241).
     Українського президента там само порівняли з гіпотетичним євреєм на службі в СС(Citation: 241).

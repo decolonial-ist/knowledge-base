@@ -3,18 +3,21 @@ id: C0038
 created: 2026-04-25
 modified: 2026-08-06
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1801-01-01
 last_seen: 1811-12-31
 contributors: []
-name:
-  en: Creation of the Little Russian Governorate-General (1801–1811)
-  uk: Створення Малоросійського генерал-губернаторства (1801–1811)
-  ru: Создание Малороссийского генерал-губернаторства (1801–1811)
+name: Creation of the Little Russian Governorate-General (1801–1811)
 description:
+  cs: |-
+    Administrativní pohlcení: „MALORUSKÁ GENERÁLNÍ GUBERNIE — administrativně-územní a politická jednotka Ruského impéria, vytvořená roku 1802 pro inkorporaci a integraci levobřežní Ukrajiny do Ruského impéria“(Citation: 194).
+    Výsledek je zaznamenán tamtéž: „Za dobu existence Maloruské generální gubernie byly definitivně zlikvidovány zbytky autonomie Hetmanátu“(Citation: 194).
   en: |-
     Administrative absorption: "the LITTLE RUSSIAN GOVERNORATE-GENERAL – an administrative-territorial and political unit of the Russian Empire, created in 1802 for the incorporation and integration of Left-Bank Ukraine into the Russian Empire"(Citation: 194).
     The outcome is recorded there as well: "During the existence of the governorate-general, the remnants of the Hetmanate's autonomy were finally liquidated"(Citation: 194).
+  pl: |-
+    Wchłonięcie administracyjne: „GENERAŁ-GUBERNATORSTWO MAŁOROSYJSKIE — jednostka administracyjno-terytorialna i polityczna Imperium Rosyjskiego, utworzona w 1802, żeby wcielić Ukrainę Lewobrzeżną do Imperium Rosyjskiego i ją z nim zintegrować”(Citation: 194).
+    Wynik zapisano tamże: „W czasie istnienia Generał-gubernatorstwa Małorosyjskiego ostatecznie zlikwidowano resztki autonomii Hetmańszczyzny”(Citation: 194).
   uk: |-
     Адміністративне поглинання: «МАЛОРОСІЙСЬКЕ ГЕНЕРАЛ-ГУБЕРНАТОРСТВО — адм.-тер. і політ. одиниця Російської імперії, створена 1802 для інкорпорації та інтеграції Лівобережної України у склад Рос. імперії»(Citation: 194).
     Підсумок зафіксовано там само: «За час існування М[алоросійського] г[енерал]-г[убернаторства] остаточно ліквідовані залишки автономії Гетьманщини»(Citation: 194).

@@ -4,24 +4,23 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Terror
-  uk: Терор
-  ru: Террор
+  TA0005: Persistence
+  TA0004: Defense Impairment
+name: Terror
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou proti místnímu obyvatelstvu používat systematické, demonstrativní a rozsáhlé násilí.
+    Tato forma radikálního nátlaku se používá k neutralizaci obrany v aktivní fázi konfliktu a k následnému upevnění okupačního režimu.
+    Masové mimosoudní popravy, veřejné vraždění a týrání mají úplně psychicky zlomit vůli kolonizované společnosti, fyzicky potlačit odpor a donutit ji k bezpodmínečné poslušnosti.
   en: |-
     Aggressors may use systemic, demonstrative, and large-scale violence against the local population.
     This form of radical pressure is used to neutralize defenses in the active phase of a conflict and for the subsequent consolidation of the occupation regime.
     Carrying out mass extrajudicial executions, public reprisals, and torture is aimed at the total psychological breaking of the colonized society's will, the physical suppression of resistance, and coercion into unconditional submission.
+  pl: |-
+    Agresorzy mogą używać wobec miejscowej ludności systemowej, demonstracyjnej przemocy na wielką skalę.
+    Tę formę radykalnego nacisku stosuje się do neutralizacji obrony w aktywnej fazie konfliktu i do późniejszego utrwalenia reżimu okupacyjnego.
+    Masowe egzekucje pozasądowe, publiczne kaźnie i katowanie mają całkowicie złamać psychicznie wolę kolonizowanego społeczeństwa, fizycznie stłumić opór i zmusić do bezwarunkowej uległości.
   uk: |-
     Агресори можуть використовувати системне, демонстративне та масштабне насильство проти місцевого населення.
     Ця форма радикального тиску застосовується для нейтралізації захисту в активній фазі конфлікту та для подальшого закріплення окупаційного режиму.

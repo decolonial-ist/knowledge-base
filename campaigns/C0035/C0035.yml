@@ -3,21 +3,28 @@ id: C0035
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.3'
-people: ukrainians
+people: Ukrainians
 first_seen: 1783-04-08
 last_seen: 1783-12-31
 contributors: []
-name:
-  en: Military Annexation of the Crimean Khanate (1783)
-  uk: Військова анексія Кримського ханства (1783)
-  ru: Военная аннексия Крымского ханства (1783)
+name: Military Annexation of the Crimean Khanate (1783)
 description:
+  cs: |-
+    Zabrání Krymského chanátu a jeho násilné začlenění do Ruského impéria: „rozhodli jsme se MY vzít pod vládu NAŠI poloostrov Krym, ostrov Tamaň a celou kubáňskou stranu“(Citation: 148).
+    Ve vztahu k Ukrajině anexi zajišťovala nucená mobilizace kozáků jako vojenského zdroje, kolonizace přilehlých jižních stepí, která měla vytvořit loajální týl, a vymazávání kozáckých místních jmen: území zničené Siče bylo manifestem Kateřiny II. z 3. srpna 1775 přičleněno „podle vhodnosti k Novoruské gubernii“(Citation: 147).
+    Ve vztahu ke Krymu to byla likvidace státu a vládnoucí dynastie: „na jaře 1782 byl chán Šahin Giraj nucen uprchnout pod ruskou ochranu“(Citation: 193), manifest o přijetí Krymu Kateřina II. podepsala 8. dubna 1783 (PSZRI, 1. sbírka, sv. XXI, č. 15.108)(Citation: 391) a chán byl poslán do vyhnanství do Kalugy; původní obyvatelstvo bylo vytlačováno ve vlnách emigrace - „jestliže do roku 1787 emigrovalo jen 8 tis., pak roku 1792 to už byly desítky tisíc“(Citation: 193).
   en: |-
     The seizure of the Crimean Khanate and its forcible incorporation into the Russian Empire: "WE have resolved to take under OUR dominion the Crimean peninsula, the island of Taman, and the entire Kuban side"(Citation: 148).
     With regard to Ukraine, the annexation was secured through the forced mobilization of Cossacks as a military resource, the colonization of the adjacent southern steppes to create a loyal rear, and the erasure of Cossack toponyms: the lands of the destroyed Sich were assigned by Catherine II's manifesto of 3 August 1775 "as convenient to the Novorossiysk Governorate"(Citation: 147).
     For Crimea this meant the liquidation of the state and its ruling dynasty: "in the spring of 1782 Khan Shahin Girey was forced to flee under Russian protection"(Citation: 193), the manifesto on the taking of Crimea was signed by Catherine II on April 8, 1783 (PSZRI, coll.
     1, vol.
     XXI, no. 15,108)(Citation: 391), and the khan was exiled to Kaluga; the indigenous population was being squeezed out in waves of emigration - "if before 1787 only 8 thousand had emigrated, by 1792 it was already tens of thousands"(Citation: 193).
+  pl: |-
+    Zagarnięcie Chanatu Krymskiego i jego przymusowe włączenie do Imperium Rosyjskiego: „postanowiliśmy MY wziąć pod władzę NASZĄ Półwysep Krymski, wyspę Tamań i całą stronę kubańską”(Citation: 148).
+    Wobec Ukrainy aneksję zapewniały przymusowa mobilizacja Kozaków jako zasobu wojskowego, kolonizacja przyległych południowych stepów, żeby stworzyć lojalne zaplecze, i wymazywanie kozackich nazw miejscowych: ziemie zniszczonej Siczy manifestem Katarzyny II z 3 sierpnia 1775 roku przypisano „dla dogodności do Guberni Noworosyjskiej”(Citation: 147).
+    Wobec Krymu była to likwidacja państwa i panującej dynastii: „wiosną 1782 chan Szahin Girej musiał uciekać pod rosyjską protekcję”(Citation: 193), manifest o przyjęciu Krymu Katarzyna II podpisała 8 kwietnia 1783 roku (PSZRI, zb.
+    1, t.
+    XXI, nr 15.108)(Citation: 391), a chana zesłano do Kaługi; ludność rdzenną wypychano falami emigracji - „jeśli do 1787 wyemigrowało tylko 8 tys., to w 1792 były to już dziesiątki tysięcy”(Citation: 193).
   uk: |-
     Захоплення Кримського ханства та його насильницьке включення до складу Російської імперії: «зважилися МИ взяти під державу НАШУ півострів Кримський, острів Тамань і всю Кубанську сторону»(Citation: 148).
     Щодо України анексія забезпечувалася примусовою мобілізацією козаків як військового ресурсу, колонізацією прилеглих південних степів для створення лояльного тилу та стиранням козацьких топонімів: землі знищеної Січі маніфестом Катерини II від 3 серпня 1775 року було причислено «за придатністю до Новоросійської Губернії»(Citation: 147).

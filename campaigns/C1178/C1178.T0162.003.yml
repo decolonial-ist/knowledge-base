@@ -1,31 +1,26 @@
 type: procedure
 id: C1178.T0162.003
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.003:
-    en: Killing of Prisoners and Detainees
-    uk: Вбивство полонених і затриманих
-    ru: Убийство пленных и задержанных
-people: nokhchi
+  T0162.003: Killing of Prisoners and Detainees
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR střílel zatčené Čečence - včetně zajatých vůdců povstání.
+    V březnu 1932 povstal proti nucenému slučování hospodářství do kolchozů („kolektivizaci“) Nožaj-Jurtovský okres Čečenska; historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Pět zajatých vůdců povstání bylo brzy zastřeleno“(Citation: 125).
+    Vzápětí si čekisté přišli pro duchovenstvo - J. Z. Achmadov a E. Ch. Chasmagomadov pokračují: „Zatčeni byli někteří známí čečenští šejchové a Kana-šejch Chantijev byl v dubnu 1933 zastřelen“(Citation: 125).
+    Kana-šejch Chantijev byl duchovní učitel muslimů (šejch) ze vsi Lacha-Nevre, dnešního Nadtěrečného; badatel A. Duchajev, kterého cituje historik K. G. Dendijev, o něm píše: „Naposledy byl zatčen 17. března 1933, ve věku 85 let... a 9. dubna téhož roku odsouzen k nejvyššímu trestu. Rozsudek byl vykonán 10. května 1933. V roce 1990 byl Kana-Šejch Chantijev rehabilitován“(Citation: 544).
+    Prameny se rozcházejí v datu zastřelení: duben, nebo 10. května 1933.
+    Počet zastřelených se neomezuje na špičky: čečenský historik A. G. Avtorchanov, který v těch letech pracoval v Čečensku a psal o tom v emigraci, píše, že v případu „Čečenského nacionalistického centra“, vykonstruovaném OGPU (politickou policií, předchůdkyní dnešní FSB), stříleli i řadové lidi - kolik, nelze zjistit(Citation: 369).
   en: |-
     The USSR shot arrested Chechens - including captured leaders of the uprisings.
     In March 1932 the Nozhay-Yurt district of Chechnya revolted against the forced merging of households into kolkhozes ("collectivization"); historians Ya.
@@ -37,6 +32,13 @@ description:
     Kana-Sheikh Khantiev was a spiritual mentor of Muslims (a sheikh) from the village of Lakha-Nevre, today's Nadterechnoye; researcher A. Dukhaev, quoted by historian K. G. Dendiev, writes of him: "He was arrested for the last time on 17 March 1933, at the age of 85... and on 9 April of the same year sentenced to the supreme measure of punishment. The sentence was carried out on 10 May 1933. In 1990 Kana-Sheikh Khantiev was rehabilitated"(Citation: 544).
     The sources diverge on the date of the execution: April or 10 May 1933.
     The count of those shot is not limited to the top: the Chechen historian A. G. Avtorkhanov, who worked in Chechnya in those years and later wrote about it in emigration, writes that in the case of the "Chechen nationalist center", fabricated by the OGPU (the political police, a predecessor of today's FSB), rank-and-file people were shot as well - how many, it is impossible to establish(Citation: 369).
+  pl: |-
+    ZSRR rozstrzeliwał aresztowanych Czeczenów - w tym schwytanych przywódców powstań.
+    W marcu 1932 roku przeciw przymusowemu łączeniu gospodarstw w kołchozy („kolektywizacji”) powstał rejon nożaj-jurtowski Czeczenii; historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Pięciu schwytanych przywódców powstania wkrótce rozstrzelano”(Citation: 125).
+    Zaraz potem czekiści przyszli po duchowieństwo - J. Z. Achmadow i E. Ch. Chasmagomadow piszą dalej: „Aresztowano niektórych znanych czeczeńskich szejchów, a Kana-szejch Chantijew został rozstrzelany w kwietniu 1933 r.”(Citation: 125).
+    Kana-szejch Chantijew to duchowy przewodnik muzułmanów (szejch) ze wsi Łacha-Newre, dzisiejszego Nadterecznego; badacz A. Duchajew, którego cytuje historyk K. G. Dendijew, pisze o nim: „Po raz ostatni aresztowano go 17 marca 1933 roku, w wieku 85 lat... i 9 kwietnia tego samego roku skazano na najwyższy wymiar kary. Wyrok wykonano 10 maja 1933 r. W 1990 roku Kana-Szejch Chantijew został zrehabilitowany”(Citation: 544).
+    Źródła różnią się co do daty rozstrzelania: kwiecień albo 10 maja 1933 roku.
+    Rachunek rozstrzelanych nie kończy się na przywódcach: czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii, a pisał o tym na emigracji, pisze, że w sprawie „Czeczeńskiego Centrum Nacjonalistycznego”, sfabrykowanej przez OGPU (policję polityczną, poprzedniczkę dzisiejszej FSB), rozstrzeliwano też szeregowych - ilu, ustalić się nie da(Citation: 369).
   uk: |-
     СРСР розстрілював заарештованих чеченців - зокрема захоплених керівників повстань.
     У березні 1932 року проти примусового зведення господарств у колгоспи («колективізації») повстав Ножай-Юртівський район Чечні; історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: «П'ятеро захоплених керівників повстання були невдовзі розстріляні»(Citation: 125).

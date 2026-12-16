@@ -1,31 +1,25 @@
 type: procedure
 id: C1172.T0127
 campaign:
-  C1172:
-    en: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
-    uk: '«Косіть усе, бийте і вішайте нещадно»: придушення повстання 1877 року і страти в Грозному (1877-1878)'
-    ru: '«Косите все, бейте и вешайте беспощадно»: подавление восстания 1877 года и казни в Грозном (1877-1878)'
+  C1172: '"Mow Down Everything, Beat and Hang Without Mercy": Suppression of the 1877 Uprising and the Executions in Grozny (1877-1878)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0127:
-    en: Deportation
-    uk: Депортація
-    ru: Депортация
-people: nokhchi
+  T0127: Deportation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    „Už v srpnu 1877 bylo do vyhnanství posláno prvních 150 obyvatel vesnic Zandak a Dattych, menší skupiny vyhnanců byly odesílány celý podzim“(Citation: 125).
+    „Na jaře následujícího roku, 1878, bylo z Těrské oblasti posláno do vyhnanství dalších 110 rodin a z Dagestánu - 660 rodin. Většina vyhnanců zemřela už v prvních měsících vyhnanství. Je také známo, že přes 500 Čečenců bylo odsouzeno k doživotní katorze“(Citation: 125).
+    Historička Z. Ch. Ibragimova uvádí počty za jedinou gubernii: „z 1625 horalů vysídlených roku 1878 do Novgorodské gubernie zemřelo v prvních měsících 429 (z toho 118 mužů, ostatní - ženy) a 74 bylo uznáno za beznadějně nemocné“(Citation: 251).
+    Podmínky popsal novinář J. Polujanskij, který vyhnance navštívil: „V Čerepovci jsou horalé umístěni v polorozpadlé, dávno neobývané chatrči... Z padesáti lidí jich už zemřelo až třicet, převážně děti, na souchotiny a břišní tyfus... Na obživu se dospělým vydává denně po 6 kopějkách, dětem po 3 kopějkách“(Citation: 251).
+    Uvnitř Čečenska byly horské vesnice sháněny dolů na rovinu: „Z uvedené oblasti byly téměř do jednoho vysídleny vesnice Mechkety, Chatuni a Tauzeň“(Citation: 125); plán vysídlit do jednoho Salatavce, „až 3000 duší“, do severních gubernií byl seškrtán na 200 lidí jen kvůli nedostatku eskorty(Citation: 253).
   en: |-
     "Already in August 1877 the first 150 inhabitants of the villages of Zandak and Dattykh were deported; small parties of exiles were being sent off throughout the autumn"(Citation: 125).
     "In the spring of the following year, 1878, another 110 families were deported from the Terek oblast, and 660 families from Dagestan. Most of the deportees died within the first months of exile. It is also known that over 500 Chechens were sentenced to lifelong katorga labor"(Citation: 125).
@@ -34,6 +28,12 @@ description:
     The conditions were described by journalist Yu.
     Poluyansky, who visited the exiles: "In Cherepovets the highlanders are housed in a half-ruined, long-uninhabited hovel... Of the fifty people, up to thirty have already died, mostly children, of consumption and typhoid fever... For subsistence the adults are allotted 6 kopecks a day, the children 3 kopecks"(Citation: 251).
     Within Chechnya, mountain villages were being driven down onto the plain: "From the locality indicated, the villages of Mekhkety, Khatuni and Tauzen have been deported almost to a man"(Citation: 125); the plan for the wholesale deportation of the Salatavians, "up to 3000 souls," to the northern governorates was cut down to 200 people only for lack of escort troops(Citation: 253).
+  pl: |-
+    „Już w sierpniu 1877 r. zesłano pierwszych 150 mieszkańców wsi Zandak i Dattych, niewielkie partie zesłańców wyprawiano przez całą jesień”(Citation: 125).
+    „Wiosną następnego, 1878 r., z obwodu terskiego zesłano jeszcze 110 rodzin, a z Dagestanu - 660 rodzin. Większość zesłanych zmarła już w pierwszych miesiącach zesłania. Wiadomo też, że ponad 500 Czeczenów skazano na dożywotnie roboty katorżnicze”(Citation: 125).
+    Historyczka Z. Ch. Ibragimowa podaje liczby dla jednej guberni: „z 1625 górali wysiedlonych w 1878 roku do guberni nowogrodzkiej w pierwszych miesiącach zmarło 429 (w tym 118 mężczyzn, reszta - kobiety) i 74 uznano za beznadziejnie chorych”(Citation: 251).
+    Warunki opisał dziennikarz J. Połujanski, który odwiedził zesłańców: „W Czerepowcu górali umieszczono w na wpół rozwalonej, od dawna niezamieszkanej ruderze... Z pięćdziesięciu osób zmarło już do trzydziestu, przeważnie dzieci, na gruźlicę i dur brzuszny... Na wyżywienie dorosłym wydają dziennie po 6 kopiejek, dzieciom po 3 kopiejki”(Citation: 251).
+    Wewnątrz Czeczenii górskie wsie spędzano na równinę: „Ze wskazanej okolicy niemal co do jednego wysiedlono wsie Mechkety, Chatuni i Tauzeń”(Citation: 125); plan wysiedlenia wszystkich Sałatawców, „do 3000 dusz”, do północnych guberni okrojono do 200 osób tylko z powodu braku konwoju(Citation: 253).
   uk: |-
     «Уже в серпні 1877 р. було вислано перших 150 жителів селищ Зандак і Даттих, невеликі партії засланців відправлялися всю осінь»(Citation: 125).
     «Навесні наступного, 1878 р., з Терської області вислано ще 110 сімей, а з Дагестану - 660 родин. Більша частина висланих померла вже в перші місяці заслання. Відомо також, що понад 500 чеченців було засуджено до довічних каторжних робіт»(Citation: 125).

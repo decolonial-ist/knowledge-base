@@ -1,34 +1,28 @@
 type: procedure
 id: C0002.T0039
 campaign:
-  C0002:
-    en: Truce of Vilna (1656)
-    uk: Віленське перемир'я (1656)
-    ru: Виленское перемирие (1656)
+  C0002: Truce of Vilna (1656)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0039:
-    en: Collusion with a Third Party Behind the People's Back
-    uk: Змова з третьою стороною за спиною народу
-    ru: Сговор с третьей стороной за спиной народа
-people: ukrainians
+  T0039: Collusion with a Third Party Behind the People's Back
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Jakmile se politické zájmy změnily, Moskva přistoupila na separátní mír se svým nedávným nepřítelem – Polskem, přičemž vyjednávala za zády ukrajinského spojence: „Prioritou jednání byly územní a finanční otázky a také podmínky elekce (zvolení) ruského cara na polský trůn“(Citation: 185) – osud kozáckých zemí se v tomto handlu stal platidlem.
+    Jednání se vedla v obci Niemieża u Vilna od srpna 1656; příměří bylo podepsáno 24. října(Citation: 185).
   en: |-
     As soon as political interests changed, Moscow went for a separate peace with its recent enemy – Poland – negotiating behind its Ukrainian ally's back: "The priorities at the negotiations were territorial and financial questions, as well as the terms of the election of the Russian tsar to the Polish throne"(Citation: 185) – the fate of the Cossack lands became a bargaining chip in this deal.
     The negotiations were held at Niemieza near Vilna from August 1656; the armistice was signed on October 24(Citation: 185).
+  pl: |-
+    Gdy tylko zmieniły się interesy polityczne, Moskwa poszła na separatystyczny pokój ze swoim niedawnym wrogiem – Polską, układając się za plecami ukraińskiego sojusznika: „Priorytetem w rokowaniach były kwestie terytorialne i finansowe, a także warunki elekcji (wyboru) rosyjskiego cara na tron polski”(Citation: 185) – los ziem kozackich stał się w tym targu kartą przetargową.
+    Rokowania toczyły się w Niemieży pod Wilnem od sierpnia 1656 roku; rozejm podpisano 24 października(Citation: 185).
   uk: |-
     Щойно політичні інтереси змінилися, Москва пішла на сепаратний мир зі своїм недавнім ворогом – Польщею, домовляючись за спиною українського союзника: «Пріоритетними на переговорах були територіальні й фінансові питання, а також умови елекції (обрання) рос. царя на польс. престол»(Citation: 185) – доля козацьких земель стала розмінною монетою в цьому торзі.
     Переговори велися в Нємєжі під Вільно із серпня 1656 року; перемир'я підписано 24 жовтня(Citation: 185).

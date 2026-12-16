@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Information Isolation
-  uk: Інформаційна ізоляція
-  ru: Информационная изоляция
+  TA0004: Defense Impairment
+name: Information Isolation
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou blokovat komunikační kanály, nezávislá média a přístup k vnějším zdrojům informací.
+    Vytvoření informačního vakua zajišťuje neutralizaci obrany, protože společnost připravuje o možnost koordinovat odpor, a také umožňuje agresorovi skrýt rozsah páchaných válečných zločinů.
   en: |-
     Aggressors may block communication channels, independent media, and access to external sources of information.
     Creating an information vacuum ensures the neutralization of defenses by depriving the society of the ability to coordinate resistance, and also allows the aggressor to conceal the scale of the war crimes being committed.
+  pl: |-
+    Agresorzy mogą blokować kanały łączności, niezależne media i dostęp do zewnętrznych źródeł informacji.
+    Stworzenie próżni informacyjnej zapewnia neutralizację obrony, bo pozbawia społeczeństwo możliwości koordynowania oporu, a także pozwala agresorowi ukryć skalę popełnianych zbrodni wojennych.
   uk: |-
     Агресори можуть блокувати канали зв'язку, незалежні ЗМІ та доступ до зовнішніх джерел інформації.
     Створення інформаційного вакууму забезпечує нейтралізацію захисту шляхом позбавлення суспільства можливості координувати опір, а також дозволяє агресору приховати масштаби скоюваних воєнних злочинів.

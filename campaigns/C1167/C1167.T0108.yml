@@ -1,31 +1,24 @@
 type: procedure
 id: C1167.T0108
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0108:
-    en: Economic Blockade
-    uk: Економічна блокада
-    ru: Экономическая блокада
-people: nokhchi
+  T0108: Economic Blockade
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Strategii hladu doplňovala blokáda obchodu.
+    Voroncov, místodržitel a vrchní velitel na Kavkaze, v dopise Barjatinskému, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), z 21. března 1852 spolu s hrozbou „nedovolíme jim sít ani kosit“ nařizoval omezit prodej soli těm, kdo se impériu nepodřídili; dopis uvádí historik N. I. Pokrovskij(Citation: 129).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov podle kroniky dagestánského autora Geničutlinského popisují blokádu soli, železa a kalika (bavlněné tkaniny)(Citation: 125).
+    V letech krymské války impérium blokádu nepovolilo: titíž historici píší - „Až 200 tisíc vojáků a důstojníků spolehlivě blokuje oblasti, kde horalé na Severním Kavkaze působí - ani těžké porážky na Krymu nepřiměly ruské velení tuto blokádu povolit“(Citation: 125).
   en: |-
     The famine strategy was supplemented by a trade blockade.
     Vorontsov, viceroy and commander-in-chief in the Caucasus, in a letter to Baryatinsky, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), of 21 March 1852, together with the threat "we will not allow them to sow or to mow," prescribed restricting the sale of salt to those who had not submitted to the empire; the letter is cited by historian N. I. Pokrovsky(Citation: 129).
@@ -33,6 +26,11 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov convey, after the chronicle of the Dagestani author Genichutlinsky, a blockade of salt, iron and coarse cotton cloth(Citation: 125).
     In the years of the Crimean War the empire did not loosen the blockade: the same historians write - "Up to 200 thousand soldiers and officers confidently blockade the areas of the highlanders' operations in the North Caucasus - even the heavy defeats in the Crimea did not make the Russian command loosen this blockade"(Citation: 125).
+  pl: |-
+    Strategię głodu uzupełniała blokada handlu.
+    Woroncow, namiestnik i głównodowodzący na Kaukazie, w liście do Bariatinskiego, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), z 21 marca 1852 roku razem z groźbą „nie pozwolimy im ani siać, ani kosić” nakazywał ograniczyć sprzedaż soli tym, którzy nie podporządkowali się imperium; list przytacza historyk N. I. Pokrowski(Citation: 129).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow opisują za kroniką dagestańskiego autora Geniczutlinskiego blokadę soli, żelaza i perkalu (tkaniny bawełnianej)(Citation: 125).
+    W latach wojny krymskiej imperium nie osłabiło blokady: ci sami historycy piszą - „Do 200 tysięcy żołnierzy i oficerów pewnie blokuje rejony działań górali na Kaukazie Północnym - nawet ciężkie klęski na Krymie nie zmusiły rosyjskiego dowództwa, by osłabiło tę blokadę”(Citation: 125).
   uk: |-
     Голодну стратегію доповнювала блокада торгівлі.
     Воронцов, намісник і головнокомандувач на Кавказі, листом Барятинському, що командував на лівому фланзі Кавказької лінії (ланцюга імперських укріплень на землі нохчі), від 21 березня 1852 року разом із погрозою «ми їм не дозволимо ні сіяти, ні косити» приписував обмежити продаж солі тим, хто не підкорився імперії; лист наводить історик М. І. Покровський(Citation: 129).

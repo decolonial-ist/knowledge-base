@@ -1,31 +1,86 @@
 type: procedure
 id: C1193.T0159
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0159:
-    en: Collective Punishment
-    uk: Колективні покарання
-    ru: Коллективные наказания
-people: nokhchi
+  T0159: Collective Punishment
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti ostřelovali a bombardovali celé vesnice a města Ičkerie za to, že se odmítly podřídit.
+
+    Velení okupačních vojsk zpravidla po Čečencích ve vesnicích požadovalo, aby odevzdali zbraně, nestříleli na ruské vojáky nebo aby dosáhli toho, že Ozbrojené síly Ičkerie z vesnice odejdou(Citation: 27).
+    V jiných vesnicích ruští velitelé požadovali, aby jim vydali zajaté ruské vojáky nebo aby vesnicí nechali projet jejich techniku(Citation: 988)(Citation: 1427).
+    Velitelé okupačních vojsk s odkazem na údaje své rozvědky požadovali po Čečencích ve vesnici, aby výměnou za bezpečí odevzdali libovolně stanovený počet samopalů(Citation: 655).
+
+    Pokud vesnice požadavky nesplnila, ruská vojska ji obklíčila.
+    Okupanti nepouštěli Čečence z vesnice a nepropouštěli k nim jídlo ani léky (více: „Zdravotnická a humanitární blokáda“).
+    Ruské dělostřelectvo obklíčenou vesnici ostřelovalo a letectvo ji bombardovalo (více: „Nerozlišující útoky“).
+    Ruští vojáci zahajovali palbu před lhůtou, kterou sami stanovili, nebo poté, co vesnice zbraně odevzdala(Citation: 27)(Citation: 655).
+
+    Poté, co 8. ledna 1995 bojovníci armády Ičkerie zajali příslušníky ruských speciálních jednotek, ruští letci z vrtulníků pohrozili, že budou bombardovat Komsomolskoje, Alchazurovo a Rošni-Ču, vesnice jihozápadně od Grozného, a potom udeřili na okraj Rošni-Ču, přestože příslušníci speciálních jednotek ve vesnici nebyli(Citation: 27)(Citation: 988).
+    V lednu posádky ruských vrtulníků rozhazovaly nad Bamutem, vesnicí jihozápadně od Grozného, letáky velení okupačních vojsk s hrozbou, že odpoví „mohutnými raketovými a bombovými údery“, pokud z vesnice začnou střílet na ruská vojska(Citation: 27).
+    V lednu okupanti rozhazovali nad Šali, městem jihovýchodně od Grozného, letáky s hrozbou, že zahájí „odvetnou palbu“ „na celou vesnici“ za „jediný výstřel [směrem k okupantům] ze Šali“(Citation: 27)(Citation: 662).
+
+    Od 26. února do 3. března 1995 ruští vojáci na stanovišti u Samašek, vesnice na západě Ičkerie, hrozili stařešinům úderem na vesnici, pokud nepřemluví ostatní vesničany, aby „věc vyřešili mírově“(Citation: 662).
+    8. března se stařešinové zavázali vyvést z vesnice armádu Ičkerie a odevzdat těžké zbraně a ruský generál Kosolapov s nimi podepsal dohodu, podle které ruská vojska do Samašek nevstoupí a nepoužijí sílu proti čečenským civilistům (více: „Falešné záruky bezpečnosti“).
+    Stařešinové závazek splnili, ale od 13. března ruští vojáci na stanovištích 25 dní nikoho ze Samašek nepouštěli a nepropouštěli tam jídlo ani léky (více: „Dopravní blokáda“)(Citation: 662).
+    6. dubna zástupce velitele okupačních vojsk Romanov požadoval, aby vesnice do sedmi hodin ráno 7. dubna odevzdala 264 samopalů, dva kulomety a jedno bojové vozidlo pěchoty a vpustila do vesnice vnitřní vojska ruského ministerstva vnitra (předchůdce dnešní Rosgvardie), ale stařešinové odpověděli, že tolik zbraní ve vesnici není(Citation: 27)(Citation: 662).
+    7. dubna ruský generál, který odmítl uvést své jméno, dal stařešinům lhůtu do 16 hodin, ale okupanti začali vesnici ostřelovat z minometů dříve.
+    Juzbek Šovchalov, stařešina Samašek, který se účastnil jednání s velením okupačních vojsk, 9. dubna 1995 vyprávěl pozorovateli Memorialu, co se dělo, když ruská vojska na vesnici útočila: „‚Vydej ozbrojence [tak Rusové nazývali Ozbrojené síly Ičkerie]‘. Říkám: ‚Ozbrojenci tady nejsou‘… Obrněné transportéry... Střílejí z velkorážných kulometů. Přímo ve vesnici. Do domu, kde se bydlí... Buď dům spálí, nebo dům zanikne, cokoli...“(Citation: 662).
+    7. a 8. dubna ruští vojáci zabili v Samaškách 103 čečenských civilistů, jejichž jména ochránci lidských práv sepsali (více: „Masové vraždění civilistů“)(Citation: 662)(Citation: 27).
+
+    3. března 1995 velení okupačních vojsk požadovalo po Čečencích v Argunu, Gudermesu a Šali, městech východně a jihovýchodně od Grozného, aby v zájmu záchrany lidských životů přemluvili Ozbrojené síly Ičkerie k odchodu(Citation: 27)(Citation: 662).
+    23. března se okupanti zmocnili Argunu a 30.-31. března, když byli obránci nuceni odejít, Gudermesu a Šali (více: „Vojenská intervence“)(Citation: 27).
+    8. dubna velitel okupačních vojsk na jihu Ičkerie Labunec písemně pohrozil, že bude dělostřelectvem ostřelovat Zakan-Jurt, vesnici východně od Samašek, pokud Čečenci ve vesnici neodevzdají zbraně a nevydají bojovníky armády Ičkerie, a 11. dubna vojáci ruského ministerstva vnitra prohledali každý dvůr a zbraně nenašli(Citation: 1136)(Citation: 662).
+    V dubnu 1995 Čečenci v Bači-Jurtu, Koškeldy a Alleroji, vesnicích na východě Ičkerie, pod hrozbou bombardování koupili samopaly a odevzdali je okupantům, ale ruští vojáci tyto vesnice přesto ostřelovali (více: „Totální ničení infrastruktury“)(Citation: 655)(Citation: 27).
+    Vnitřní vojska ruského ministerstva vnitra a ruská milice déle než pět měsíců, od 30. září 1995 do útoku v březnu 1996, svíraly v obklíčení Sernovodsk, vesnici na západě Ičkerie, kde žilo přes 10 000 lidí a přes 3000 uprchlíků(Citation: 1427)(Citation: 27).
+    Velitel okupačních vojsk na jihozápadě Ičkerie Artěmov písemně pohrozil vesnici dělostřeleckými a leteckými údery, pokud vesnice neodzbrojí asi sto bojovníků armády Ičkerie a nepropustí přes Sernovodsk ruskou techniku(Citation: 1427).
+
+    11. února 1996 velení okupačních vojsk požadovalo po Čečencích v Novogrozněnském, osadě na východě Ičkerie, aby odevzdali zbraně a vyhnali obránce, a když obránci neodešli, okupanti ostřelováním a útokem zabili v osadě nejméně 50 čečenských civilistů (více: „Nerozlišující útoky“)(Citation: 27).
+    V březnu 1996 ruští vojáci požadovali po Katyr-Jurtu, vesnici jihozápadně od Grozného, aby odevzdal samopaly a deset zajatých ruských vojáků, kteří ve vesnici nebyli, a 28. března ruský letec shodil na vesnici bomby a zabil devět lidí z rodiny Chažgirijevových (více: „Nerozlišující útoky“)(Citation: 988)(Citation: 27).
+
+    Na jaře 1996 velení okupačních vojsk a loutková vláda v Grozném nutily vesnice podepisovat „Protokol o míru a shodě“.
+    Podle tohoto dokumentu se vesnice zavazovala vydat obránce, odevzdat zbraně a vpustit ruské vojáky a za jediného bojovníka armády Ičkerie nalezeného ve vesnici okupanti hrozili, že budou Čečence střílet a vesnici zničí(Citation: 988).
+    31. března 1996 prezident Ruska Jelcin dekretem č. 435 učinil podepisování takových protokolů součástí svého programu pro Ičkerii(Citation: 1326) a ruské letectvo bombardovalo vesnice, které protokol odmítaly podepsat(Citation: 27).
+
+    17. dubna 1996 Čečenci v Čiri-Jurtu, vesnici jižně od Grozného, na základě ultimáta generála Šamanova propustili zajaté ruské vojáky, ale když technika okupantů od vesnice odjížděla, ruští tankisté jediným výstřelem srovnali se zemí dům rodiny Abdully Dachajeva, představitele úřadů Ičkerie v Čiri-Jurtu(Citation: 27).
+    19. dubna okupanti obklíčili Šali a 25. dubna požadovali po městě, aby vydalo obránce, odevzdalo zbraně a propustilo zajaté ruské vojáky.
+    Téhož dne ruští letci město bombardovali (více: „Nerozlišující útoky“)(Citation: 1359)(Citation: 27).
+    Koncem dubna stařešinové Komsomolského podepsali s okupanty dohodu o míru, ale od 30. dubna do 1. května ruští letci vesnici bombardovali a zranili čtyři čečenské civilisty(Citation: 1360).
+    6. května se ruská vojska bez boje zmocnila Šali, kde žádní obránci ani zajatci nebyli(Citation: 27).
+    Toho dne okupanti obklíčili Komsomolskoje a pohrozili, že ho zničí, pokud bojovníci armády Ičkerie do noci neodevzdají zbraně, ale kolem třetí hodiny odpoledne, před uplynutím lhůty, ruské dělostřelectvo zahájilo palbu a zabilo několik čečenských civilistů(Citation: 988).
+
+    8. července 1996 velitel okupačních vojsk Tichomirov na tiskové konferenci v Chankale, hlavní základně okupačních vojsk na východním okraji Grozného, pohrozil Ičkerii odvetnými opatřeními, pokud Zelimchan Jandarbijev, úřadující prezident Ičkerie, 9. července nevrátí všechny ruské zajatce(Citation: 1307).
+    Od 9. do 15. července ruská vojska obklíčila a ostřelovala Gechi, vesnici jihozápadně od Grozného, kde stála jednotka armády Ičkerie, a Machkety, horskou vesnici na jihovýchodě republiky.
+    V Gechi okupanti zabili 19 čečenských civilistů, v Machketech - 25 (více: „Nerozlišující útoky“)(Citation: 1364)(Citation: 1127)(Citation: 1309).
+    Od 10. července okupační velení zavedlo v Ičkerii zákaz vycházení a zakázalo vjíždět auty do Grozného a vyjíždět z města(Citation: 27)(Citation: 1127).
+
+    Ruští vojáci ničili domy příbuzných představitelů Ičkerie a velitelů její armády(Citation: 27)(Citation: 1127).
+    15. července 1996 posádky sedmi ruských vrtulníků udeřily raketami na Staryje Atagi, vesnici jižně od Grozného, a zničily dům matky Zelimchana Jandarbijeva, úřadujícího prezidenta Ičkerie, ale matka i sousedé přežili(Citation: 1127)(Citation: 1364).
+    V létě 1996 ruští vojáci vyhodili v horské vesnici Veděno do povětří dům otce Šamila Basajeva, jednoho z velitelů armády Ičkerie(Citation: 27).
+
+    19. srpna 1996 zastupující velitel okupačních vojsk Pulikovskij požadoval, aby armáda Ičkerie odešla z Grozného, a dal občanům Ičkerie 48 hodin na odchod z města, kde podle jedněch údajů zůstávalo nejméně 50-70 tisíc lidí, podle jiných - 300 tisíc(Citation: 27)(Citation: 1127)(Citation: 1253).
+    Generál pohrozil, že po uplynutí této lhůty udeří na město letectvem, dělostřelectvem a salvovými raketomety, které nemohou vést mířenou palbu, a v noci na 20. srpna, aniž počkali na konec lhůty, okupanti obnovili ostřelování a bombardování Grozného(Citation: 1127).
+
+    Ochránci lidských práv z Memorialu píší, že velení okupačních vojsk kladlo požadavky celé vesnici jako celku a při odmítnutí hrozilo masakrem všem, kdo v ní žili(Citation: 27).
+    Ve zprávě Human Rights Watch z května 1995 se uvádí, že požadavky na odevzdání zbraní někdy slouží ruským vojákům jako záminka k útoku na vesnici nebo k zadržování Čečenců(Citation: 655).
+    Není známo, kolik takových zločinů okupační vojska spáchala od prosince 1994 do srpna 1996.
+
+    21. srpna 1996 tajemník Rady bezpečnosti Ruska generál Lebeď odvolal hrozbu generála Pulikovského, že udeří na Groznyj, a před novináři ji označil za nepovedený vtip(Citation: 1127)(Citation: 1313).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers shelled and bombed entire villages and towns of Ichkeria for refusing to submit.
@@ -93,6 +148,73 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci ostrzeliwali i bombardowali całe wsie i miasta Iczkerii za odmowę podporządkowania się.
+
+    Zazwyczaj dowództwo wojsk okupacyjnych żądało od Czeczenów we wsiach, by oddali broń, nie strzelali do rosyjskich żołnierzy albo doprowadzili do tego, żeby Siły Zbrojne Iczkerii odeszły ze wsi(Citation: 27).
+    W innych wsiach rosyjscy dowódcy żądali wydania wziętych do niewoli rosyjskich wojskowych albo przepuszczenia przez wieś swoich pojazdów wojskowych(Citation: 988)(Citation: 1427).
+    Dowódcy wojsk okupacyjnych, powołując się na dane swojego wywiadu, żądali od Czeczenów we wsi wydania dowolnie wyznaczonej liczby karabinów automatycznych w zamian za bezpieczeństwo(Citation: 655).
+
+    Jeśli wieś nie spełniała żądań, wojska rosyjskie ją okrążały.
+    Okupanci nie wypuszczali Czeczenów ze wsi i nie przepuszczali do nich jedzenia ani leków (więcej: „Blokada medyczna i humanitarna”).
+    Rosyjska artyleria ostrzeliwała okrążoną wieś, a lotnictwo ją bombardowało (więcej: „Ataki bez rozróżnienia”).
+    Rosyjscy wojskowi otwierali ogień przed terminem, który sami wyznaczali, albo po tym, jak wieś oddała broń(Citation: 27)(Citation: 655).
+
+    Po tym, jak 8 stycznia 1995 roku bojownicy armii Iczkerii wzięli do niewoli rosyjskich specnazowców, rosyjscy lotnicy ze śmigłowców zagrozili, że zbombardują Komsomolskoje, Ałchazurowo i Roszni-Czu, wsie na południowy zachód od Groznego, a potem uderzyli w obrzeża Roszni-Czu, choć specnazowców we wsi nie było(Citation: 27)(Citation: 988).
+    W styczniu załogi rosyjskich śmigłowców rozrzucały nad Bamutem, wsią na południowy zachód od Groznego, ulotki dowództwa wojsk okupacyjnych z groźbą, że odpowie ono „potężnymi uderzeniami rakietowo-bombowymi”, jeśli ze wsi ktoś otworzy ogień do wojsk rosyjskich(Citation: 27).
+    W styczniu okupanci rozrzucali nad Szali, miastem na południowy wschód od Groznego, ulotki z groźbą, że otworzą „ogień odwetowy” „do całej wsi” za „jeden strzał [w stronę okupantów] z Szali”(Citation: 27)(Citation: 662).
+
+    Od 26 lutego do 3 marca 1995 roku rosyjscy wojskowi na posterunku koło Samaszek, wsi na zachodzie Iczkerii, grozili starszyźnie uderzeniem na wieś, jeśli nie namówi ona współmieszkańców, by „załatwić sprawę pokojowo”(Citation: 662).
+    8 marca starszyzna zobowiązała się wyprowadzić ze wsi armię Iczkerii i oddać ciężką broń, a rosyjski generał Kosołapow podpisał z nią umowę, według której wojska rosyjskie nie wchodzą do Samaszek i nie używają siły wobec czeczeńskich cywilów (więcej: „Fałszywe gwarancje bezpieczeństwa”).
+    Starszyzna wypełniła zobowiązanie, ale od 13 marca rosyjscy wojskowi na posterunkach przez 25 dni nie wypuszczali nikogo z Samaszek i nie przepuszczali tam jedzenia ani leków (więcej: „Blokada transportowa”)(Citation: 662).
+    6 kwietnia zastępca dowódcy wojsk okupacyjnych Romanow zażądał, by do siódmej rano 7 kwietnia oddać 264 karabiny automatyczne, dwa karabiny maszynowe i jeden bojowy wóz piechoty oraz wpuścić do wsi wojska wewnętrzne MSW Rosji (poprzedników dzisiejszej Rosgwardii), ale starszyzna odpowiedziała, że tyle broni we wsi nie ma(Citation: 27)(Citation: 662).
+    7 kwietnia rosyjski generał, który odmówił podania nazwiska, dał starszyźnie czas do godziny 16, ale okupanci zaczęli ostrzeliwać wieś z moździerzy wcześniej.
+    Juzbek Szowchałow, członek starszyzny Samaszek, który brał udział w rozmowach z dowództwem wojsk okupacyjnych, 9 kwietnia 1995 roku opowiedział obserwatorowi „Memoriału”, co się działo, gdy wojska rosyjskie szturmowały wieś: „«Dawaj bojówkarzy [tak Rosjanie nazywali Siły Zbrojne Iczkerii]». Mówię: «Bojówkarzy tu nie ma»… Transportery opancerzone... Strzelają z wielkokalibrowych karabinów maszynowych. W samej wsi. W ten dom, w którym mieszkają... Albo dom palą, albo dom ginie, co tylko chcesz...”(Citation: 662).
+    7 i 8 kwietnia rosyjscy wojskowi zabili w Samaszkach 103 czeczeńskich cywilów, których obrońcy praw człowieka spisali z imienia i nazwiska (więcej: „Masowe zabójstwa cywilów”)(Citation: 662)(Citation: 27).
+
+    3 marca 1995 roku dowództwo wojsk okupacyjnych zażądało od Czeczenów w Argunie, Gudermesie i Szali, miastach na wschód i południowy wschód od Groznego, by namówili Siły Zbrojne Iczkerii do odejścia, żeby ocalić życie ludzi(Citation: 27)(Citation: 662).
+    23 marca okupanci zagarnęli Argun, a 30-31 marca, gdy obrońcy byli zmuszeni odejść, - Gudermes i Szali (więcej: „Interwencja zbrojna”)(Citation: 27).
+    8 kwietnia dowódca wojsk okupacyjnych na południu Iczkerii Łabuniec zagroził na piśmie, że ostrzela z artylerii Zakan-Jurt, wieś na wschód od Samaszek, jeśli Czeczeni we wsi nie oddadzą broni i nie wydadzą bojowników armii Iczkerii, a 11 kwietnia żołnierze MSW Rosji przeszukali każde podwórze i broni nie znaleźli(Citation: 1136)(Citation: 662).
+    W kwietniu 1995 roku Czeczeni w Baczi-Jurcie, Koszkeldy i Ałłeroju, wsiach na wschodzie Iczkerii, pod groźbą bombardowania kupili i oddali okupantom karabiny automatyczne, ale rosyjscy wojskowi i tak ostrzelali te wsie (więcej: „Totalne niszczenie infrastruktury”)(Citation: 655)(Citation: 27).
+    Wojska wewnętrzne MSW Rosji i rosyjska milicja przez ponad pięć miesięcy, od 30 września 1995 roku do szturmu w marcu 1996 roku, trzymały w okrążeniu Sernowodsk, wieś na zachodzie Iczkerii, gdzie mieszkało ponad 10 000 ludzi i ponad 3000 uchodźców(Citation: 1427)(Citation: 27).
+    Dowódca wojsk okupacyjnych na południowym zachodzie Iczkerii Artiemow zagroził wsi na piśmie uderzeniami artylerii i lotnictwa, jeśli wieś nie rozbroi około stu bojowników armii Iczkerii i nie przepuści przez Sernowodsk rosyjskich pojazdów wojskowych(Citation: 1427).
+
+    11 lutego 1996 roku dowództwo wojsk okupacyjnych zażądało od Czeczenów w Nowogroznienskim, osiedlu na wschodzie Iczkerii, by oddali broń i wypędzili obrońców, a gdy obrońcy nie odeszli, okupanci ostrzałami i szturmem zabili w osiedlu co najmniej 50 czeczeńskich cywilów (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+    W marcu 1996 roku rosyjscy wojskowi zażądali od Katyr-Jurtu, wsi na południowy zachód od Groznego, oddania karabinów automatycznych i dziesięciu wziętych do niewoli rosyjskich żołnierzy, których we wsi nie było, a 28 marca rosyjski lotnik zrzucił na wieś bomby i zabił dziewięć osób z rodziny Chażgirijewów (więcej: „Ataki bez rozróżnienia”)(Citation: 988)(Citation: 27).
+
+    Wiosną 1996 roku dowództwo wojsk okupacyjnych i marionetkowy rząd w Groznym zmuszały wsie do podpisywania „Protokołu o pokoju i zgodzie”.
+    Według tego dokumentu wieś zobowiązywała się wydać obrońców, oddać broń i wpuścić rosyjskich wojskowych, a za jednego znalezionego we wsi bojownika armii Iczkerii okupanci grozili, że będą rozstrzeliwać Czeczenów i zniszczą wieś(Citation: 988).
+    31 marca 1996 roku prezydent Rosji Jelcyn dekretem nr 435 uczynił podpisywanie takich protokołów częścią swojego programu dla Iczkerii(Citation: 1326), a rosyjskie lotnictwo bombardowało wsie, które odmawiały podpisania protokołu(Citation: 27).
+
+    17 kwietnia 1996 roku Czeczeni w Cziri-Jurcie, wsi na południe od Groznego, na ultimatum generała Szamanowa wypuścili wziętych do niewoli rosyjskich wojskowych, ale gdy pojazdy okupantów odjeżdżały spod wsi, rosyjscy czołgiści jednym strzałem zburzyli do fundamentów dom rodziny Abdułły Dachajewa, przedstawiciela władz Iczkerii w Cziri-Jurcie(Citation: 27).
+    19 kwietnia okupanci okrążyli Szali, a 25 kwietnia zażądali od miasta, by wydało obrońców, oddało broń i uwolniło wziętych do niewoli rosyjskich żołnierzy.
+    Tego samego dnia rosyjscy lotnicy bombardowali miasto (więcej: „Ataki bez rozróżnienia”)(Citation: 1359)(Citation: 27).
+    Pod koniec kwietnia starszyzna Komsomolskiego podpisała z okupantami porozumienie o pokoju, ale od 30 kwietnia do 1 maja rosyjscy lotnicy bombardowali wieś i ranili czterech czeczeńskich cywilów(Citation: 1360).
+    6 maja wojska rosyjskie bez walki zagarnęły Szali, gdzie nie było ani obrońców, ani jeńców(Citation: 27).
+    Tego dnia okupanci okrążyli Komsomolskoje i zagrozili, że je zniszczą, jeśli bojownicy armii Iczkerii do nocy nie oddadzą broni, ale około trzeciej po południu, przed terminem, rosyjska artyleria otworzyła ogień i zabiła kilku czeczeńskich cywilów(Citation: 988).
+
+    8 lipca 1996 roku dowódca wojsk okupacyjnych Tichomirow na konferencji prasowej w Chankale, głównej bazie wojsk okupacyjnych na wschodnim skraju Groznego, zagroził Iczkerii działaniami odwetowymi, jeśli Zelimchan Jandarbijew, pełniący obowiązki prezydenta Iczkerii, 9 lipca nie zwróci wszystkich rosyjskich jeńców(Citation: 1307).
+    Od 9 do 15 lipca wojska rosyjskie okrążyły i ostrzelały Gechi, wieś na południowy zachód od Groznego, gdzie stał pododdział armii Iczkerii, oraz Machkiety, górską wieś na południowym wschodzie republiki.
+    W Gechi okupanci zabili 19 czeczeńskich cywilów, w Machkietach - 25 (więcej: „Ataki bez rozróżnienia”)(Citation: 1364)(Citation: 1127)(Citation: 1309).
+    Od 10 lipca dowództwo okupacyjne wprowadziło w Iczkerii godzinę policyjną i zakazało wjeżdżać do Groznego i wyjeżdżać z miasta samochodami(Citation: 27)(Citation: 1127).
+
+    Rosyjscy wojskowi burzyli domy krewnych przywódców Iczkerii i dowódców jej armii(Citation: 27)(Citation: 1127).
+    15 lipca 1996 roku załogi siedmiu rosyjskich śmigłowców uderzyły rakietami w Stare Atagi, wieś na południe od Groznego, i zburzyły dom matki Zelimchana Jandarbijewa, pełniącego obowiązki prezydenta Iczkerii, ale matka i sąsiedzi przeżyli(Citation: 1127)(Citation: 1364).
+    Latem 1996 roku rosyjscy wojskowi wysadzili w górskiej wsi Wiedieno dom ojca Szamila Basajewa, jednego z dowódców armii Iczkerii(Citation: 27).
+
+    19 sierpnia 1996 roku pełniący obowiązki dowódcy wojsk okupacyjnych Pulikowski zażądał, żeby armia Iczkerii odeszła z Groznego, i dał obywatelom Iczkerii 48 godzin na wyjście z miasta, w którym według jednych danych pozostawało co najmniej 50-70 tysięcy ludzi, według innych - 300 tysięcy(Citation: 27)(Citation: 1127)(Citation: 1253).
+    Generał zagroził, że po tym terminie uderzy na miasto lotnictwem, artylerią i wieloprowadnicowymi wyrzutniami rakietowymi, które nie mogą razić celnie, a w nocy poprzedzającej 20 sierpnia, nie czekając na koniec terminu, okupanci wznowili ostrzał i bombardowanie Groznego(Citation: 1127).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że dowództwo wojsk okupacyjnych stawiało żądania całej wsi naraz i w razie odmowy groziło, że rozprawi się ze wszystkimi, którzy w niej mieszkali(Citation: 27).
+    W raporcie Human Rights Watch z maja 1995 roku napisano, że żądania oddania broni czasem służą rosyjskim wojskowym za pretekst do ataku na wieś albo do zatrzymywania Czeczenów(Citation: 655).
+    Nie wiadomo, ile takich zbrodni popełniły wojska okupacyjne od grudnia 1994 roku do sierpnia 1996 roku.
+
+    21 sierpnia 1996 roku sekretarz Rady Bezpieczeństwa Rosji generał Lebiedź odwołał groźbę generała Pulikowskiego, że uderzy na Grozny, i nazwał ją wobec dziennikarzy nieudanym żartem(Citation: 1127)(Citation: 1313).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти обстрілювали й бомбили цілі села й міста Ічкерії за відмову підкоритися.

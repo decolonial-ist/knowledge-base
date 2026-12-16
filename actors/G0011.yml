@@ -3,19 +3,18 @@ id: G0011
 created: 2026-04-02
 modified: 2026-08-09
 version: '1.1'
-name:
-  en: Russian Federation
-  uk: Російська Федерація
-  ru: Российская Федерация
+name: Russian Federation
 contributors: []
-associated_groups:
-- Московское царство
-- Российская империя
-- СССР
 description:
+  cs: |-
+    Státní útvar existující od roku 1991.
+    Vystupuje jako aktér, který používá jak zděděné imperiální nástroje tvrdé síly (vojenská intervence, loutkové vlády, masové vraždění), tak moderní metody kontroly (hospodářská a dopravní blokáda, zástupné války vedené přes tajné služby, kybernetické útoky, online propaganda a indoktrinace).
   en: |-
     A state formation since 1991.
     It acts as an actor employing both inherited imperial instruments of hard power (military intervention, puppet governments, mass killings) and modern methods of control (economic and transport blockades, proxy wars through security services, cyberattacks, networked propaganda, and indoctrination).
+  pl: |-
+    Twór państwowy istniejący od 1991 roku.
+    Występuje jako aktor, który stosuje zarówno odziedziczone imperialne narzędzia twardej siły (interwencja zbrojna, rządy marionetkowe, masowe zabójstwa), jak i współczesne metody kontroli (blokada gospodarcza i transportowa, wojny zastępcze prowadzone przez służby specjalne, cyberataki, propaganda sieciowa i indoktrynacja).
   uk: |-
     Державне утворення з 1991 року.
     Виступає актором, що застосовує як успадковані імперські інструменти жорсткої сили (військова інтервенція, маріонеткові уряди, масові вбивства), так і сучасні методи контролю (економічна та транспортна блокада, проксі-війни через спецслужби, кібератаки, мережева пропаганда та індоктринація).

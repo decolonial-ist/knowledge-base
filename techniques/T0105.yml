@@ -4,23 +4,20 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0003:
-    en: Seizure of Governance
-    uk: Захоплення управління
-    ru: Захват управления
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Total Destruction of Infrastructure
-  uk: Тотальне знищення інфраструктури
-  ru: Тотальное уничтожение инфраструктуры
+  TA0003: Seizure of Governance
+  TA0004: Defense Impairment
+name: Total Destruction of Infrastructure
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou úmyslně a masivně ničit sídla původního národa - obytné domy, nemocnice, školy, sakrální stavby, systémy zajišťující základní životní potřeby - až do úplného zničení.
+    Národ přichází o bydlení, hospodářství a fyzické prostředí pro život na své zemi.
   en: |-
     Aggressors may deliberately and massively destroy the settlements of an indigenous people - homes, hospitals, schools, houses of worship, life-support systems - up to complete destruction.
     The people are deprived of housing, livelihood, and the physical environment of life on their own land.
+  pl: |-
+    Agresorzy mogą rozmyślnie i na masową skalę burzyć miejscowości rdzennego narodu - domy mieszkalne, szpitale, szkoły, budynki sakralne, systemy niezbędne do życia - aż do całkowitego zniszczenia.
+    Naród zostaje pozbawiony mieszkań, gospodarstw i fizycznego środowiska życia na swojej ziemi.
   uk: |-
     Агресори можуть навмисно й масовано руйнувати населені пункти корінного народу - житлові будинки, лікарні, школи, культові споруди, системи життєзабезпечення - аж до повного знищення.
     Народ позбавляється житла, господарства і фізичного середовища життя на своїй землі.

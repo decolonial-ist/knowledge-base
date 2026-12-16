@@ -4,20 +4,22 @@ created: 2026-04-27
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Punitive Psychiatry
-  uk: Каральна психіатрія
-  ru: Карательная психиатрия
+  TA0004: Defense Impairment
+name: Punitive Psychiatry
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou využívat státní systém psychiatrické péče k politickým účelům, aby pronásledovali, na neurčito izolovali a mučili jinak smýšlející.
+    Lidem, kteří nesouhlasí s režimem (disidentům, obráncům lidských práv, občanským aktivistům), jsou vykonstruovány falešné diagnózy (například neexistující „plíživá schizofrenie“), načež jsou nuceně umisťováni do uzavřených ústavů.
+    Tato technika umožňuje kolonizátorovi nebo totalitnímu systému neutralizovat odpor bez formálních soudních procesů, přičemž oběti vystavuje ničivému působení léků a opoziční činnost stigmatizuje jako projev šílenství.
   en: |-
     Aggressors may use the state psychiatric care system for political purposes to persecute, indefinitely isolate, and torture dissenters.
     Those who disagree with the regime (dissidents, human rights defenders, civic activists) have false diagnoses fabricated against them (for example, the nonexistent "sluggish schizophrenia"), after which they are forcibly confined to closed institutions.
     This technique allows the colonizer or a totalitarian system to neutralize resistance without formal judicial proceedings, subjecting victims to destructive medication regimes and stigmatizing opposition activity as a manifestation of insanity.
+  pl: |-
+    Agresorzy mogą używać państwowego systemu opieki psychiatrycznej w celach politycznych do prześladowania, bezterminowej izolacji i torturowania inaczej myślących.
+    Tym, którzy nie zgadzają się z reżimem (dysydentom, obrońcom praw człowieka, aktywistom obywatelskim), fabrykuje się fałszywe diagnozy (na przykład nieistniejącą „schizofrenię bezobjawową”), po czym przymusowo umieszcza się ich w zamkniętych szpitalach.
+    Ta technika pozwala kolonizatorowi lub systemowi totalitarnemu neutralizować opór bez formalnych procesów sądowych, poddając ofiary wyniszczającemu działaniu leków i piętnując działalność opozycyjną jako przejaw szaleństwa.
   uk: |-
     Агресори можуть використовувати державну систему психіатричної допомоги в політичних цілях для переслідування, безстрокової ізоляції та катування інакодумців.
     Незгодним із режимом (дисидентам, правозахисникам, громадським активістам) фабрикують фальшиві діагнози (наприклад, неіснуючу «млявоплинну шизофренію»), після чого їх примусово поміщають у закриті стаціонари.

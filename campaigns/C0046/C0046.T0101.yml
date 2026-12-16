@@ -1,31 +1,21 @@
 type: procedure
 id: C0046.T0101
 campaign:
-  C0046:
-    en: 'The Valuev Circular: Ban on the Language and Schools (1862–1869)'
-    uk: 'Валуєвський циркуляр: заборона мови та шкіл (1862–1869)'
-    ru: 'Валуевский циркуляр: запрет языка и школ (1862–1869)'
+  C0046: 'The Valuev Circular: Ban on the Language and Schools (1862–1869)'
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0101:
-    en: Censorship
-    uk: Цензура
-    ru: Цензура
-people: ukrainians
+  T0101: Censorship
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Zavření národního tisku: ukrajinský společensko-politický a literárně-umělecký časopis „Osnova“ (Petrohrad, leden 1861 - říjen 1862) zanikl: plány na reorganizaci časopisu zmařil ministr vnitra Valujev, když neschválil vydávání podle obnoveného programu(Citation: 24).'
   en: 'The closure of the national press: the Ukrainian socio-political and literary journal "Osnova" (St. Petersburg, January 1861 - October 1862) came to an end: the plans to reorganize the publication were thwarted by the minister of internal affairs Valuev, who refused to sanction its publication under a renewed program(Citation: 24).'
+  pl: 'Zamknięcie prasy narodowej: ukraińskie czasopismo społeczno-polityczne i literacko-artystyczne „Osnowa” (Sankt Petersburg, styczeń 1861 - październik 1862) przestało wychodzić: plany reorganizacji pisma zniweczył minister spraw wewnętrznych Wałujew, który nie zatwierdził wydawania według odnowionego programu(Citation: 24).'
   uk: 'Закриття національної преси: український суспільно-політичний і літературно-мистецький часопис «Основа» (Санкт-Петербург, січень 1861 - жовтень 1862) припинився: плани реорганізації видання зірвав міністр внутрішніх справ Валуєв - «міністр внутр[ішніх] справ Рос[ійської] імперії П.Валуєв не санкціонував видання «О[снови]» за оновленою програмою»(Citation: 24).'
   ru: 'Закрытие национальной прессы: украинский общественно-политический и литературно-художественный журнал «Основа» (Санкт-Петербург, январь 1861 - октябрь 1862) прекратился: планы реорганизации издания сорвал министр внутренних дел Валуев, не санкционировав выпуск по обновлённой программе(Citation: 24).'

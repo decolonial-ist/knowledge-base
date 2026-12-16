@@ -1,31 +1,24 @@
 type: procedure
 id: C1177.T0077
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na vesnice, které kladly odpor, podnikala vojska nájezdy s plošnými prohlídkami a zatýkáním.
+    Instrukce o masových prohlídkách, kterou k operaci vydal štáb OGPU (politické policie, předchůdkyně dnešní FSB), nařizovala obkličovat domy, zadržovat a prohledávat všechny, kdo v nich jsou, a o zatýkání mluví v bodech 7 a 8: „Všichni, kdo se v té či oné míře staví proti úspěšnému provedení masové operace, jsou voláni k odpovědnosti a zatýkáni“, „Zlovolní ukrývači zbraní jsou zatýkáni“; o tom, co se při prohlídce bere, týž dokument říká: „Při prohlídkách a zatýkání se zabírá pouze veškerá korespondence včetně korespondence v arabštině a také všechny zbraně nalezené při prohlídce“(Citation: 479).
+    Informační oddělení OGPU shrnulo operaci v „Přehledu politického stavu SSSR za září 1925“ s označením „Přísně tajné“ slovy „Na naší straně ztráty 20 lidí“(Citation: 476) a o zabitých a raněných v ostřelovaných a vybombardovaných aulech nesdělilo nic.
+    Počet ztrát za celou operaci uvádějí historici J. Z. Achmadov a E. Ch. Chasmagomadov podle časopisecké publikace z roku 1995: šest zabitých civilistů, 30 raněných, dalších 12 zabitých bylo zařazeno mezi „bandity“, při ztrátách samotných vojsk pět zabitých a devět raněných(Citation: 125).
   en: |-
     Through the resisting villages the troops moved in raids with house-to-house searches and arrests.
     The instruction on mass searches, issued for the operation by the staff of the OGPU (the political police, a predecessor of today's FSB), ordered houses to be cordoned off and everyone found in them to be detained and searched, and speaks of arrests in points 7 and 8: "All who counteract in one measure or another the successful conduct of the mass operation are brought to account and arrested", "Malicious concealers of weapons are arrested"; of what was taken during a search the same document says: "During searches and arrests only all correspondence is taken, including correspondence in the Arabic language, as well as all weapons found during the search"(Citation: 479).
@@ -33,6 +26,11 @@ description:
     The count of losses for the operation as a whole is given by historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov from a journal publication of 1995: six killed civilians, 30 wounded, a further 12 killed assigned to the "bandits", with the troops' own losses at five killed and nine wounded(Citation: 125).
+  pl: |-
+    Przez wsie, które stawiały opór, wojska szły rajdami z powszechnymi rewizjami i aresztowaniami.
+    Instrukcja o masowych rewizjach, wydana na potrzeby operacji przez sztab OGPU (policji politycznej, poprzedniczki dzisiejszej FSB), kazała otaczać domy kordonem, zatrzymywać i rewidować wszystkich, którzy w nich są, a o aresztowaniach mówi w punktach 7 i 8: „Wszyscy, którzy w takim czy innym stopniu przeciwdziałają pomyślnemu przeprowadzeniu masowej operacji, są pociągani do odpowiedzialności i aresztowani”, „Osoby uporczywie ukrywające broń są aresztowane”; o tym, co zabierano przy rewizji, ten sam dokument mówi: „Przy rewizjach i aresztowaniach zabiera się wyłącznie całą korespondencję, w tym także korespondencję w języku arabskim, a także całą broń znalezioną przy rewizji”(Citation: 479).
+    Wydział Informacyjny OGPU podsumował operację w „Przeglądzie stanu politycznego ZSRR za wrzesień 1925 r.” z klauzulą „Ściśle tajne” słowami „Po naszej stronie straty 20 ludzi”(Citation: 476), a o zabitych i rannych w ostrzelanych i zbombardowanych aułach nie podał nic.
+    Liczby strat z całej operacji historycy J. Z. Achmadow i E. Ch. Chasmagomadow podają za publikacją w czasopiśmie z 1995 roku: sześciu zabitych cywilów, 30 rannych, jeszcze 12 zabitych zaliczono do „bandytów”, przy stratach samych wojsk wynoszących pięciu zabitych i dziewięciu rannych(Citation: 125).
   uk: |-
     Селами, що чинили опір, війська йшли рейдами з поголовними обшуками та арештами.
     Інструкція про масові обшуки, видана до операції штабом ОГПУ (політичної поліції, попередниці сучасної ФСБ), веліла оточувати будинки, затримувати й обшукувати всіх, хто в них перебуває, а про арешти говорить пунктами 7 і 8: «Усі, хто протидіє тією чи іншою мірою успішному проведенню масової операції, притягаються до відповідальності і заарештовуються», «Злісні переховувачі зброї заарештовуються»; про взяте при обшуку той самий документ говорить: «При обшуках і арештах забирається тільки лише все листування, у тому числі й листування арабською мовою, а також уся знайдена при обшуку зброя»(Citation: 479).

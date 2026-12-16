@@ -1,31 +1,24 @@
 type: procedure
 id: C1165.T0108
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0108:
-    en: Economic Blockade
-    uk: Економічна блокада
-    ru: Экономическая блокада
-people: nokhchi
+  T0108: Economic Blockade
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1841-1846 impérium drželo nepodrobené Čečensko v obchodní blokádě.
+    7. května 1841 generál Grabbe, velitel vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), rozeslal šesti velitelům úseků linie nařízení „přijmout nejpřísnější opatření, aby nepodrobeným horalům nebyl předáván střelný prach, síra, olovo ani jakékoli jiné zásoby, a z naší strany nad plněním tohoto vést neochabující a stálý dohled“(Citation: 126).
+    Účinek blokády přiznalo imperiální memorandum „O politickém stavu Čečenska“ přiložené k hlášení generála Nejdgardta, hlavy imperiálních vojsk na Kavkaze, z 20. listopadu 1843: Čečencům chybějí látky, železo a sůl a „příčinu toho je třeba hledat v přerušení obchodních styků s Rusy, a nikoli v nedostatku potravin“(Citation: 126).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že čečenská náibství (oblasti imámátu spravované místodržiteli imáma - náiby) se stala jeho ekonomickou základnou: obilí a další zemědělské produkty čečenských rolníků daly „imámátu možnost žít téměř dvě desetiletí v podmínkách úplné ekonomické blokády“(Citation: 125).
   en: |-
     In 1841-1846 the empire held Chechnya, which had not submitted, under a trade blockade.
     On 7 May 1841 general Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), sent to six sector commanders of the line an instruction "to take the strictest measures so that no gunpowder, sulphur, lead or any other supplies be passed to the unsubmissive highlanders, and on our side to keep unflagging and constant watch over the execution of this"(Citation: 126).
@@ -33,6 +26,11 @@ description:
     The historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that the Chechen naibstvos (districts of the imamate governed by the imam's deputies, the naibs) became its economic base: the grain and other farm produce of Chechen peasants gave "the imamate the possibility of living for almost two decades under conditions of a complete economic blockade"(Citation: 125).
+  pl: |-
+    W latach 1841-1846 imperium trzymało Czeczenię, która mu się nie podporządkowała, w blokadzie handlowej.
+    7 maja 1841 roku generał Grabbe, dowódca wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), rozesłał sześciu naczelnikom odcinków linii nakaz, by „podjąć najsurowsze środki, żeby niepokornym góralom nie przekazywano prochu, siarki, ołowiu ani żadnych innych zapasów, a z naszej strony pilnować wykonania tego nieustannie i stale”(Citation: 126).
+    Skutek blokady przyznała imperialna notatka „O stanie politycznym Czeczenii” dołączona do raportu generała Nejdgardta, zwierzchnika imperialnych wojsk na Kaukazie, z 20 listopada 1843 roku: Czeczenom brakuje tkanin, żelaza i soli, a „przyczyny tego należy szukać w zerwaniu więzi handlowych z Rosjanami, a nie w braku żywności”(Citation: 126).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że czeczeńskie naibstwa (okręgi imamatu, którymi rządzili namiestnicy imama - naibowie) stały się jego bazą gospodarczą: zboże i inne produkty rolne czeczeńskich chłopów dały „imamatowi możliwość życia przez prawie dwa dziesięciolecia w warunkach pełnej blokady gospodarczej”(Citation: 125).
   uk: |-
     У 1841-1846 роках імперія тримала Чечню, що не підкорилася, в торговельній блокаді.
     7 травня 1841 року генерал Граббе, командувач військ Кавказької лінії (ланцюга імперських укріплень на землі нохчі), розіслав шістьом начальникам дільниць лінії припис «вжити найсуворіших заходів, щоб непокірним горцям не передавалося пороху, сірки, свинцю чи будь-яких інших припасів, а з нашого боку за виконанням цього мати неослабний і постійний нагляд»(Citation: 126).

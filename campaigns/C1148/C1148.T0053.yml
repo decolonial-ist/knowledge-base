@@ -1,35 +1,31 @@
 type: procedure
 id: C1148.T0053
 campaign:
-  C1148:
-    en: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
-    uk: Розорення рівнинних сіл Нохчі в каральному поході Єрмолова (1826)
-    ru: Разорение равнинных сёл нохчи в карательном походе Ермолова (1826)
+  C1148: Devastation of the Lowland Nokhchi Villages in Yermolov’s Punitive Campaign (1826)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: nokhchi
+  T0053: Abduction of People
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Historik D. A. Chožajev píše, že do 18. května 1826 byly Nochčiům „vzaty do zajetí ženy a děti“(Citation: 95).
+    Sám generál Jermolov v hlášení císaři Mikuláši I. z 28. května 1826 počet upřesňoval: při náhlém útoku na osadu Stavna-kul 2. května „bylo zajato 16 duší obojího pohlaví“ a při útoku na aul Malaja Ataga 16. května „zajal 15 duší obojího pohlaví“(Citation: 103).
+    Imperiální historik Volkonskij zajetí u Stavnokolu potvrzuje: náhlý pochod „nám přinesl šestnáct zajatců“(Citation: 116).
   en: |-
     Historian D. A. Khozhaev writes that by May 18, 1826, «women and children had been taken captive» from the Nokhchi(Citation: 95).
     General Yermolov himself, in a report to Emperor Nicholas I dated May 28, 1826, specified the number: in the surprise attack on the village of Stavna-kul on May 2, «16 souls of both sexes were taken captive», and in the attack on Malaya Ataga on May 16 he «captured 15 souls of both sexes»(Citation: 103).
     The imperial historian Volkonsky confirms the seizure at Stavnokol: the sudden movement «brought us sixteen captives»(Citation: 116).
+  pl: |-
+    Historyk D. A. Chożajew pisze, że do 18 maja 1826 roku u Nochczi „wzięto do niewoli kobiety i dzieci”(Citation: 95).
+    Sam generał Jermołow w raporcie dla cesarza Mikołaja I z 28 maja 1826 roku uściślał liczbę: przy nagłym napadzie na wieś Stawna-kul 2 maja „do niewoli wzięto 16 dusz obojga płci”, a przy napadzie na Małą Atagę 16 maja „pojmał 15 dusz obojga płci”(Citation: 103).
+    Imperialny historyk Wołkonski potwierdza pojmanie pod Stawnokolem: nagły ruch „dał nam szesnastu jeńców”(Citation: 116).
   uk: |-
     Історик Д. А. Хожаєв пише, що до 18 травня 1826 року в Нохчі було «взято в полон жінок і дітей»(Citation: 95).
     Сам генерал Єрмолов у рапорті імператору Миколі I від 28 травня 1826 року уточнював число: під час раптового нападу на селище Ставна-куль 2 травня «в полон взято обох статей 16 душ», а під час нападу на Малу Атагу 16 травня «захопив обох статей 15 душ у полон»(Citation: 103).

@@ -1,31 +1,68 @@
 type: procedure
 id: C0104.T0019
 campaign:
-  C0104:
-    en: 'Soviet-Ukrainian War: Third Invasion and the Final Soviet Occupation (December 1919 - November 1921)'
-    uk: 'Радянсько-Українська війна: третє вторгнення і остаточна радянська окупація (грудень 1919 - листопад 1921)'
-    ru: 'Советско-Украинская война: третье вторжение и окончательная советская оккупация (декабрь 1919 - ноябрь 1921)'
+  C0104: 'Soviet-Ukrainian War: Third Invasion and the Final Soviet Occupation (December 1919 - November 1921)'
 created: 2026-08-16
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0019:
-    en: Military Intervention
-    uk: Воєнна інтервенція
-    ru: Военная интервенция
-people: ukrainians
+  T0019: Military Intervention
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    12. prosince 1919 vydalo velení sovětského Jižního frontu tajnou směrnici č. 188.
+    Dokument podepsali velitel frontu Jegorov, budoucí hlava SSSR Stalin a náčelník štábu Pětin.
+    Směrnice přikazovala armádě uchvatitelů „v nejkratší době se zmocnit města Kyjeva“(Citation: 504).
+    16. prosince 1919 armáda sovětského Ruska (RSFSR) obsadila Kyjev potřetí od začátku komunistické revoluce(Citation: 504)(Citation: 22).
+
+    Ukrajinská lidová republika (ULR) je ukrajinský stát vyhlášený v roce 1917.
+    Do prosince 1919 její armádu, osm až deset tisíc vojáků, z nichž mnozí měli tyfus, sevřeli u Starokosťantynivu na Volyni: z jihu a východu Děnikinova Dobrovolnická armáda, ze západu polská armáda, ze severu vojska sovětského Ruska.
+    Současníci této situaci říkali „trojúhelník smrti“(Citation: 195).
+    Na poradě v Nové Čortoryji 4.-6. prosince 1919 se předseda Direktoria ULR Symon Petljura a velení armády rozhodli zrušit pravidelnou frontu.
+    Armáda ULR pod velením Mychajla Omeljanovyče-Pavlenka vyrazila na tažení týlem sovětských a bílých vojsk: za 180 dní, od 6. prosince 1919 do 6. května 1920, ušlo kolem deseti tisíc vojáků po Ukrajině dva a půl tisíce kilometrů.
+    Tomuto tažení se říká První zimní pochod(Citation: 195).
+
+    Téže zimy sovětská vojska okupovala většinu Ukrajiny.
+    Data zabrání měst podle hlášení frontů: 11. prosince 1919 Poltava a Charkov, 16. prosince Kupjansk, 24. prosince Luhansk, 5. ledna 1920 Mariupol, 7. února Oděsa(Citation: 504).
+    Na pravém břehu Dněpru došel ruský okupant až k polské frontě: Kamenec Podolský, Proskuriv a Starokosťantyniv drželi Poláci(Citation: 195).
+
+    Vedení ULR podepsalo spojeneckou smlouvu s Polskem a zajistilo si podporu jeho armády v boji proti ruským okupantům.
+    Na jaře 1920 vyrazily armády Polska a ULR osvobodit Kyjev.
+    6. května 1920 velitel Jihozápadního frontu sovětské armády Jegorov telegrafoval v tajném rozkazu č. 304: „Kyjev má nepřítel dostat jen za cenu svých nejtěžších ztrát“(Citation: 499).
+    Armády ULR a Polska vybojovaly Kyjev zpět: 7. května dojely polské průzkumné jednotky do centra města městskou tramvají a 8. května do hlavního města vstoupilo deset pluků 3. polské armády(Citation: 498).
+
+    Okupant shromáždil síly a 6. června prolomil polskou frontu jižně od Kyjeva, u Samhorodku.
+    10. června polská vojska vyhodila do povětří Řetězový a Rusanivský most a ustoupila z Kyjeva(Citation: 498).
+    12. června 1920 Jegorov hlásil: „Jednotky 58. divize obsadily Pečersk a vstupují do Kyjeva“.
+    Rozkazy přetnout železnici Kyjev - Korosteň, vydané den předtím, podepsali Jegorov a Stalin(Citation: 499).
+
+    18. října 1920 nastalo na polsko-sovětské frontě příměří a Armáda ULR zůstala proti uchvatiteli sama(Citation: 498).
+    K 10. listopadu držela frontu silami 8968 bodáků a 3250 šavlí s 95 děly a 687 kulomety.
+    Sovětské velení proti ní vyslalo 12. a 14. armádu, Baškirskou jízdní brigádu a Kotovského jízdní brigádu: 24 000 bodáků, 4000 šavlí, 120 děl a pět obrněných vlaků(Citation: 502).
+    Okupační vojska zaútočila první a zmařila chystanou ofenzivu na Podolí, v dnešní Vinnycké a Chmelnycké oblasti.
+    Za jedenáct dní bojů ztratila Armáda ULR kolem 13 tisíc vojáků, téměř všechno dělostřelectvo a čtyři obrněné vlaky(Citation: 498).
+
+    21. listopadu 1920 přešlo kolem 12 tisíc vojáků ULR se štábem Symona Petljury a s ministerstvy řeku Zbruč, po níž vedla hranice s územím předaným Polsku podle Varšavské smlouvy(Citation: 498).
+    Účastník ústupu Mychajlo Andrusjak vzpomínal: „Smutně, se svěšenými hlavami skládali kozáci po přechodu mostu zbraně a pochodovali dál na Západ“(Citation: 505).
+
+    Na podzim 1921 se vojáci armády ULR naposledy pokusili vyvolat všeobecné povstání proti sovětským okupantům.
+    Tomuto tažení se říká Druhý zimní pochod a jeho průběh je znám z hlášení náčelníka Polního povstaleckého štábu plukovníka Jurije Otmarštejna, které podal Symonu Petljurovi.
+    Ve 2 hodiny v noci 4. listopadu 1921 přešel oddíl polsko-ukrajinskou hranici u vesnice Borove: 155 důstojníků a úředníků, 645 kozáků, 32 koní, puškami bylo vyzbrojeno kolem 56 procent mužů(Citation: 501).
+    7. listopadu oddíl pod celkovým velením Jurije Ťuťunnyka bojem osvobodil železniční uzel Korosteň a propustil z vězení 600 politických vězňů, ale téhož rána ustoupil: k městu se blížil obrněný vlak sovětských okupantů s děly, proti kterým oddíl neměl co postavit, a náboji musel šetřit.
+    V boji padlo sedm důstojníků a dvanáct kozáků(Citation: 501).
+
+    Dál už oddíl jít nemohl.
+    Polovina pěchoty šla bez bot a s omrzlýma nohama, trén vezl až 80 raněných a náboje doplňovali jen tím, co brali zabitým a zajatým Rusům.
+    Štáb se rozhodl obrátit zpět, směrem k Polsku(Citation: 501).
+    Vojska ruského uchvatitele zablokovala oblast tažení ULR a 17. listopadu obklíčila oddíl u vesnice Mali Myňky na severu Žytomyrské oblasti.
+    Přes 400 vojáků padlo v boji, 537 upadlo do zajetí a víc než stovka se z obklíčení probila a 20. listopadu odešla za polskou hranici(Citation: 185)(Citation: 186).
+    Zajatce odvezli do vesnice Bazar, kde jich 359 zastřelili(Citation: 500).
+    Ozbrojený boj pravidelné Armády ULR tím skončil(Citation: 25).
   en: |-
     On December 12, 1919, the command of the Soviet Southern Front issued secret directive No. 188.
     The document was signed by front commander Yegorov, the future head of the USSR Stalin, and chief of staff Petin.
@@ -75,6 +112,55 @@ description:
     Over 400 soldiers died in the battle, 537 were taken prisoner, and more than a hundred broke out of the encirclement and crossed the Polish border on November 20(Citation: 185)(Citation: 186).
     The prisoners were taken to the village of Bazar, where 359 of them were shot(Citation: 500).
     The armed struggle of the regular UNR Army ended there(Citation: 25).
+  pl: |-
+    12 grudnia 1919 roku dowództwo sowieckiego Frontu Południowego wydało tajną dyrektywę nr 188.
+    Dokument podpisali dowódca frontu Jegorow, przyszły przywódca ZSRR Stalin i szef sztabu Pietin.
+    Dyrektywa nakazywała armii najeźdźców „w najkrótszym czasie opanować m. Kijów”(Citation: 504).
+    16 grudnia 1919 roku armia sowieckiej Rosji (RFSRR) zajęła Kijów po raz trzeci od początku rewolucji komunistycznej(Citation: 504)(Citation: 22).
+
+    Ukraińska Republika Ludowa - państwo ukraińskie proklamowane w 1917 roku.
+    Do grudnia 1919 roku jej armię, osiem-dziesięć tysięcy żołnierzy, z których wielu chorowało na tyfus, ściśnięto pod Starokonstantynowem na Wołyniu: od południa i wschodu Armia Ochotnicza Denikina, od zachodu armia polska, od północy wojska sowieckiej Rosji.
+    Współcześni nazywali to położenie „trójkątem śmierci”(Citation: 195).
+    Na naradzie w Nowej Czartoryi 4-6 grudnia 1919 roku przewodniczący Dyrektoriatu Ukraińskiej Republiki Ludowej Symon Petlura i dowództwo armii postanowili zlikwidować regularny front.
+    Armia Ukraińskiej Republiki Ludowej pod dowództwem Mychajła Omelianowycza-Pawłenki wyruszyła w rajd po tyłach wojsk sowieckich i białych: w ciągu 180 dni, od 6 grudnia 1919 roku do 6 maja 1920 roku, około dziesięciu tysięcy żołnierzy przeszło przez Ukrainę dwa i pół tysiąca kilometrów.
+    Ten rajd nazywa się Pierwszym Pochodem Zimowym(Citation: 195).
+
+    Tej samej zimy wojska sowieckie wzięły pod okupację większą część Ukrainy.
+    Daty zagarnięcia miast według meldunków frontów: 11 grudnia 1919 roku Połtawa i Charków, 16 grudnia Kupiańsk, 24 grudnia Ługańsk, 5 stycznia 1920 roku Mariupol, 7 lutego Odessa(Citation: 504).
+    Na Prawobrzeżu rosyjski okupant doszedł do frontu polskiego: Kamieniec Podolski, Płoskirów i Starokonstantynów trzymali Polacy(Citation: 195).
+
+    Kierownictwo Ukraińskiej Republiki Ludowej podpisało sojusz z Polską i zapewniło sobie wsparcie jej armii w walce z rosyjskimi okupantami.
+    Wiosną 1920 roku armie Polski i Ukraińskiej Republiki Ludowej ruszyły wyzwalać Kijów.
+    6 maja 1920 roku dowódca Frontu Południowo-Zachodniego armii sowieckiej Jegorow telegrafował w tajnym rozkazie nr 304: „Kijów powinien przypaść przeciwnikowi tylko za cenę największych strat z jego strony”(Citation: 499).
+    Armie Ukraińskiej Republiki Ludowej i Polski odbiły Kijów: 7 maja polskie pododdziały rozpoznawcze dojechały do centrum miasta miejskim tramwajem, a 8 maja do stolicy weszło dziesięć pułków 3 Armii polskiej(Citation: 498).
+
+    Okupant zebrał siły i 6 czerwca przerwał front polski na południe od Kijowa, pod Samhorodkiem.
+    10 czerwca wojska polskie, wysadziwszy mosty Łańcuchowy i Rusanowski, wycofały się z Kijowa(Citation: 498).
+    12 czerwca 1920 roku Jegorow meldował: „Oddziały 58 dywizji zajęły Peczersk i wchodzą do Kijowa”.
+    Rozkazy o przecięciu linii kolejowej Kijów - Korosteń, wydane dzień wcześniej, podpisali Jegorow i Stalin(Citation: 499).
+
+    18 października 1920 roku na froncie polsko-sowieckim nastąpił rozejm i Armia Ukraińskiej Republiki Ludowej została przeciw najeźdźcy sama(Citation: 498).
+    Na 10 listopada trzymała front siłami 8968 bagnetów i 3250 szabel przy 95 działach i 687 karabinach maszynowych.
+    Przeciw niej dowództwo sowieckie rzuciło 12 i 14 armię, Baszkirską Brygadę Kawalerii i brygadę kawalerii Kotowskiego: 24 000 bagnetów, 4000 szabel, 120 dział i pięć pociągów pancernych(Citation: 502).
+    Wojska okupacyjne zaatakowały pierwsze i udaremniły przygotowywane natarcie na Podolu, w dzisiejszych obwodach winnickim i chmielnickim.
+    W ciągu jedenastu dób walk Armia Ukraińskiej Republiki Ludowej straciła około 13 tysięcy żołnierzy, prawie całą artylerię i cztery pociągi pancerne(Citation: 498).
+
+    21 listopada 1920 roku około 12 tysięcy żołnierzy Ukraińskiej Republiki Ludowej ze sztabem Symona Petlury i ministerstwami przeszło rzekę Zbrucz, wzdłuż której biegła granica z ziemiami przekazanymi Polsce na mocy umowy warszawskiej(Citation: 498).
+    Uczestnik odwrotu Mychajło Andrusiak wspominał: „Smutno, ze spuszczonymi głowami składali kozacy broń po przejściu przez most i maszerowali dalej na Zachód”(Citation: 505).
+
+    Jesienią 1921 roku żołnierze armii Ukraińskiej Republiki Ludowej podjęli ostatnią próbę wzniecenia powszechnego powstania przeciw sowieckim okupantom.
+    Ten rajd nazywa się Drugim Pochodem Zimowym, a jego przebieg znany jest z raportu szefa Polowego Sztabu Powstańczego pułkownika Jurija Otmarsztajna, złożonego Symonowi Petlurze.
+    O godzinie 2 w nocy 4 listopada 1921 roku oddział przekroczył granicę polsko-ukraińską koło wsi Borowe: 155 starszyn i urzędników, 645 kozaków, 32 konie, w karabiny uzbrojonych było około 56 procent ludzi(Citation: 501).
+    7 listopada oddział pod ogólnym dowództwem Jurija Tiutiunnyka w walce wyzwolił stację węzłową Korosteń i wypuścił z więzienia 600 więźniów politycznych, ale tego samego ranka wycofał się: do miasta zbliżał się pociąg pancerny sowieckich okupantów z działami, którym oddział nie miał czego przeciwstawić, a naboje trzeba było oszczędzać.
+    W walce zginęło siedmiu starszyn i dwunastu kozaków(Citation: 501).
+
+    Dalej oddział iść nie mógł.
+    Połowa piechoty szła bez butów i z odmrożonymi nogami, tabor wiózł do 80 rannych, a naboje uzupełniano tylko tym, co zabierano zabitym i wziętym do niewoli Rosjanom.
+    Sztab postanowił zawrócić, w stronę Polski(Citation: 501).
+    Wojska rosyjskiego najeźdźcy zablokowały rejon rajdu Ukraińskiej Republiki Ludowej i 17 listopada okrążyły oddział koło wsi Małe Mińki na północy obwodu żytomierskiego.
+    Ponad 400 żołnierzy zginęło w walce, 537 dostało się do niewoli, a ponad stu przebiło się z okrążenia i 20 listopada odeszło za polską granicę(Citation: 185)(Citation: 186).
+    Jeńców przewieziono do wsi Bazar, gdzie 359 z nich rozstrzelano(Citation: 500).
+    Na tym walka zbrojna regularnej Armii Ukraińskiej Republiki Ludowej się zakończyła(Citation: 25).
   uk: |-
     12 грудня 1919 року командування радянського Південного фронту віддало таємну директиву № 188.
     Документ підписали командувач фронту Єгоров, майбутній очільник СРСР Сталін і начальник штабу Пєтін.

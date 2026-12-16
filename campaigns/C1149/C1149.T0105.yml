@@ -1,35 +1,31 @@
 type: procedure
 id: C1149.T0105
 campaign:
-  C1149:
-    en: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
-    uk: Знищення аулу біженців Узені-Юрт, вимагання заручників із Гельдигена та захоплення мешканців Самашок під час жнив (1826-1827)
-    ru: Уничтожение аула беженцев Узени-Юрт, вымогание заложников с Гельдигена и захват жителей Самашек на жатве (1826-1827)
+  C1149: Destruction of the Refugee Aul of Uzeni-Yurt, Extortion of Hostages from Geldigen, and Capture of Samashki Residents at Harvest (1826-1827)
 created: 2026-07-02
 modified: 2026-07-02
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    10. ledna 1827 vojska generála Laptěva, velitele levého křídla Kavkazské linie, srovnala se zemí vesnici Uzeni-Jurt na břehu Argunu, jejíž obyvatelé uprchli za řeku.
+    Imperiální historik Potto přiznává: „vesnice Uzeni-Jurt se vším majetkem... byla zničena do základů“(Citation: 78).
+    Vesnice byla domovem lidí, jejichž dřívější auly vyhladila vojska při Jermolovově trestné výpravě roku 1826 a kteří se odmítli přestěhovat pod kontrolu dobyvatele.
   en: |-
     On January 10, 1827, the troops of General Laptev, commander of the left flank of the Caucasus Line, razed the village of Uzeni-Yurt on the bank of the Argun, whose inhabitants had fled across the river.
     The imperial historian Potto acknowledges: «the village of Uzeni-Yurt, with all its property... was destroyed to its foundations»(Citation: 78).
     The village had served as home to people whose former auls had been exterminated by troops in Yermolov's punitive campaign of 1826 and who had refused to resettle under the conqueror's control.
+  pl: |-
+    10 stycznia 1827 roku wojska generała Łaptiewa, dowódcy lewego skrzydła Linii Kaukaskiej, zburzyły wieś Uzeni-Jurt nad brzegiem Argunu, której mieszkańcy uciekli za rzekę.
+    Imperialny historyk Potto przyznaje: „wieś Uzeni-Jurt, z całym dobytkiem... została zniszczona doszczętnie”(Citation: 78).
+    Wieś była domem ludzi, których dawne auły wojska unicestwiły w wyprawie karnej Jermołowa z 1826 roku i którzy odmówili przesiedlenia się pod kontrolę zdobywcy.
   uk: |-
     10 січня 1827 війська генерала Лаптєва, начальника лівого флангу Кавказької лінії, знесли селище Узені-Юрт на березі Аргуна, жителі якого втекли за річку.
     Імперський історик Потто визнає: «село Узені-Юрт, з усім майном... було знищено дощенту»(Citation: 78).

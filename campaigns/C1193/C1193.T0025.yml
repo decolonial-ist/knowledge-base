@@ -1,31 +1,63 @@
 type: procedure
 id: C1193.T0025
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0025:
-    en: Information Isolation
-    uk: Інформаційна ізоляція
-    ru: Информационная изоляция
-people: nokhchi
+  T0025: Information Isolation
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti bombardovali čečenskou televizi, rušili satelitní spojení novinářů a nepouštěli je na místa svých úderů.
+
+    Velitelé okupačních vojsk nařizovali nepouštět novináře na místa útoků a bombardování.
+    Ruští vojáci a milicionáři na kontrolních stanovištích nepouštěli novináře, včetně těch s akreditací ruské vlády, k vesnicím a městům, na které ruská vojska útočila (více: „Cenzura“)(Citation: 27)(Citation: 988).
+    Ochránci lidských práv z americké organizace Committee to Protect Journalists píší, že ruští vojáci v Ičkerii rušili satelitní spojení novinářů, znehodnocovali natočený film a ničili techniku(Citation: 1121).
+
+    29. listopadu 1994 Rusko oznámilo, že ve 14:00 přeruší veškeré spojení s Ičkerií(Citation: 1159).
+    Od 21. do 24. prosince ruští piloti útočili na televizní středisko v Grozném.
+    Velitel ruského vojenského letectva Dějněkin pojmenoval cíl těchto úderů: „zastavit zběsilou protiruskou propagandu“(Citation: 27).
+
+    3. ledna 1995 ruští piloti bombardovali Šali, město jihovýchodně od Grozného.
+    Ochránci lidských práv z Human Rights Watch píší, že piloti zřejmě mířili na radiokomunikační věž, ale zabili několik obyvatel města na tržišti a v nemocnici (více: „Nerozlišující útoky“)(Citation: 654).
+    7. a 8. dubna vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) útočila na Samašky, vesnici na západě Ičkerie, a zabila tam 103 čečenských civilistů (více: „Masové vraždění civilistů“)(Citation: 662).
+    11. dubna okupanti na stanovišti u vesnice tam nepustili novináře a pustili je až 13. dubna(Citation: 1136)(Citation: 662).
+    8. října ruští piloti bombardovali Rošni-Ču, vesnici jihozápadně od Grozného (více: „Nerozlišující útoky“).
+    Okupanti uzavřeli všechny příjezdové cesty k vesnici a příslušníci speciální jednotky milice z ruského města Irkutsk tam na stanovišti nepouštěli novináře s odvoláním na rozkaz(Citation: 27)(Citation: 1434).
+    Od 11. prosince, před „volbami“ šéfa loutkové vlády 14.-17. prosince, ruští vojáci na kontrolních stanovištích nepouštěli do Grozného novináře bez zvláštních propustek (více: „Předstírání projevu vůle lidu“)(Citation: 27).
+    Od 14. do 20. prosince, poté co Ozbrojené síly Ičkerie osvobodily Gudermes, druhé největší město republiky, okupanti město ostřelovali a bombardovali a do 25. prosince tam nepouštěli tisk (více: „Nerozlišující útoky“)(Citation: 656).
+
+    V lednu 1996 velení okupačních vojsk uzavřelo pro tisk Groznyj a východ Ičkerie(Citation: 656).
+    Od února do prvních březnových dnů okupanti ostřelovali dělostřelectvem obklíčenou osadu Novogrozněnskij na východě Ičkerie a vesnice Alleroj, Centoroj, Bači-Jurt a Suvorov-Jurt (více: „Nerozlišující útoky“).
+    Ruští vojáci tam nepouštěli novináře(Citation: 27).
+    Od 3. do 9. března ruská vojska ostřelovala dělostřelectvem a z vrtulníků Sernovodsk, vesnici na západě Ičkerie (více: „Nerozlišující útoky“)(Citation: 27).
+    Od 6. do 9. března, kdy Ozbrojené síly Ičkerie útočily na okupanty v Grozném, ruští úředníci nepouštěli novináře do města(Citation: 1121).
+    10. března ruský vojenský velitel Sernovodsku zakázal pouštět do vesnice novináře, ochránce lidských práv a jakékoli cizince (více: „Vyhošťování a nevpouštění mezinárodních misí“)(Citation: 27).
+
+    15. března 1996 vnitřní vojska ruského ministerstva vnitra a ruská 58. armáda zahájily útok na Samašky (více: „Vojenská intervence“)(Citation: 27).
+    Zdroje se rozcházejí v počtu čečenských civilistů, které okupanti ve vesnici během útoku zabili: 35 podle seznamu vesničanů(Citation: 27), nebo kolem 600 podle lékařky, která tam léčila lidi (více: „Nerozlišující útoky“)(Citation: 1127)(Citation: 988).
+    17. a 18. března okupanti nepustili k vesnici nezávislé novináře z Moskvy.
+    Marija Ejsmont, zpravodajka moskevského deníku „Segodňa“, 22. dubna vyprávěla veřejnému tribunálu ruské nadace „Glasnosť“ v Moskvě, že ji 26. a 27. března ruští vojáci zastavovali na cestách do Samašek a do vesnice se dostala po pěti dnech.
+    V Sernovodsku ruští vojáci, kteří se účastnili útoku, poslali novináře zpět se slovy: „Nejezděte tam, nemáte tam co dělat, tím spíš, že tam už není vůbec na co se dívat“.
+    Alexandr Trušin, zpravodaj moskevského listu „Obščaja gazeta“, 21. dubna vyprávěl tribunálu nadace „Glasnosť“, že na začátku dubna velitel ruského kontrolního stanoviště u vesnice zavolal generálovi a novináře nepustil: „Zeptal jsem se kapitána: ‚Nahlásil jste, proč jedeme, za jakým účelem?‘ Odpověděl: ‚Ano, generál o tom ví, a přesto je rozkaz vás nepustit‘“(Citation: 988).
+    Ochránci lidských práv z Memorialu píší, že zprávy o tomto útoku se do televize a rozhlasu nedostaly(Citation: 27).
+
+    21. dubna 1996 okupanti zabili Džochara Dudajeva, prezidenta Ičkerie, při jeho hovoru satelitním telefonem s prostředníkem v mírových jednáních; podle verze, kterou ochránci lidských práv z Memorialu považují za pravděpodobnou, ruští vojáci zaměřili signál tohoto telefonu (více: „Neutralizace opozice“)(Citation: 1609)(Citation: 27).
+    8. srpna 1996, kdy Ozbrojené síly Ičkerie osvobozovaly Groznyj, ruští vojáci nepustili do města čtyři novináře zahraničních médií ani jedním ze dvou vjezdů(Citation: 1121).
+
+    Ochránci lidských práv z Memorialu píší, že ve druhém roce války ruská vojska odřízla od tisku oblasti, které považovala za nežádoucí, mnohem těsněji a úspěšněji než v prvním roce(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers bombed Chechen television, jammed journalists' satellite links and kept them away from the sites of their strikes.
@@ -70,6 +102,50 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci bombardowali czeczeńską telewizję, zagłuszali łączność satelitarną dziennikarzy i nie dopuszczali ich do miejsc swoich uderzeń.
+
+    Dowódcy wojsk okupacyjnych rozkazywali nie dopuszczać dziennikarzy do miejsc szturmów i bombardowań.
+    Rosyjscy wojskowi i milicjanci w punktach kontrolnych nie przepuszczali dziennikarzy, także tych z akredytacją rządu Rosji, do wsi i miast, w które uderzały wojska rosyjskie (więcej: „Cenzura”)(Citation: 27)(Citation: 988).
+    Obrońcy praw człowieka z amerykańskiego Committee to Protect Journalists piszą, że rosyjscy wojskowi w Iczkerii zagłuszali łączność satelitarną dziennikarzy, psuli nakręcone taśmy i niszczyli sprzęt(Citation: 1121).
+
+    29 listopada 1994 roku Rosja ogłosiła, że o 14:00 odetnie całą łączność z Iczkerią(Citation: 1159).
+    Od 21 do 24 grudnia rosyjscy piloci uderzali w ośrodek telewizyjny w Groznym.
+    Dowódca rosyjskiego lotnictwa wojskowego Diejniekin nazwał cel tych uderzeń: „położyć kres zajadłej antyrosyjskiej propagandzie”(Citation: 27).
+
+    3 stycznia 1995 roku rosyjscy piloci bombardowali Szali, miasto na południowy wschód od Groznego.
+    Obrońcy praw człowieka z Human Rights Watch piszą, że piloci najwyraźniej celowali w maszt łączności radiowej, a zabili kilku mieszkańców miasta na targu i w szpitalu (więcej: „Ataki bez rozróżnienia”)(Citation: 654).
+    7 i 8 kwietnia wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) szturmowały Samaszki, wieś na zachodzie Iczkerii, i zabiły tam 103 czeczeńskich cywilów (więcej: „Masowe zabójstwa cywilów”)(Citation: 662).
+    11 kwietnia okupanci na posterunku pod wsią nie przepuścili tam dziennikarzy i wpuścili ich dopiero 13 kwietnia(Citation: 1136)(Citation: 662).
+    8 października rosyjscy piloci bombardowali Roszni-Czu, wieś na południowy zachód od Groznego (więcej: „Ataki bez rozróżnienia”).
+    Okupanci zablokowali wszystkie dojazdy do wsi, a funkcjonariusze milicyjnego oddziału specjalnego z rosyjskiego miasta Irkuck na posterunku nie wpuszczali tam dziennikarzy, powołując się na rozkaz(Citation: 27)(Citation: 1434).
+    Od 11 grudnia, przed „wyborami” szefa marionetkowego rządu 14-17 grudnia, rosyjscy żołnierze w punktach kontrolnych nie wpuszczali do Groznego dziennikarzy bez specjalnych przepustek (więcej: „Pozorowanie woli narodu”)(Citation: 27).
+    Od 14 do 20 grudnia, po tym jak Siły Zbrojne Iczkerii wyzwoliły Gudermes, drugie co do wielkości miasto republiki, okupanci ostrzeliwali i bombardowali miasto, a do 25 grudnia nie wpuszczali tam prasy (więcej: „Ataki bez rozróżnienia”)(Citation: 656).
+
+    W styczniu 1996 roku dowództwo wojsk okupacyjnych zamknęło dla prasy Grozny i wschód Iczkerii(Citation: 656).
+    Od lutego do pierwszych dni marca okupanci ostrzeliwali z artylerii okrążone osiedle Nowogroznienskij na wschodzie Iczkerii oraz wsie Alleroj, Centoroj, Baczi-Jurt i Suworow-Jurt (więcej: „Ataki bez rozróżnienia”).
+    Rosyjscy wojskowi nie wpuszczali tam dziennikarzy(Citation: 27).
+    Od 3 do 9 marca wojska rosyjskie ostrzeliwały z artylerii i ze śmigłowców Siernowodsk, wieś na zachodzie Iczkerii (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+    Od 6 do 9 marca, kiedy Siły Zbrojne Iczkerii atakowały okupantów w Groznym, rosyjscy urzędnicy nie wpuszczali dziennikarzy do miasta(Citation: 1121).
+    10 marca rosyjski komendant wojskowy Siernowodska zakazał wpuszczać do wsi dziennikarzy, obrońców praw człowieka i wszelkich cudzoziemców (więcej: „Wydalanie i niedopuszczanie misji międzynarodowych”)(Citation: 27).
+
+    15 marca 1996 roku wojska wewnętrzne MSW Rosji i 58. armia rosyjska zaczęły szturm na Samaszki (więcej: „Interwencja zbrojna”)(Citation: 27).
+    Źródła różnią się co do liczby czeczeńskich cywilów, których okupanci zabili we wsi podczas szturmu: 35 według listy sporządzonej przez mieszkańców wsi(Citation: 27) albo około 600 według słów lekarki, która leczyła tam ludzi (więcej: „Ataki bez rozróżnienia”)(Citation: 1127)(Citation: 988).
+    17 i 18 marca okupanci nie przepuścili do wsi niezależnych dziennikarzy z Moskwy.
+    Marija Ejsmont, korespondentka moskiewskiej gazety „Siegodnia”, 22 kwietnia opowiedziała trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Moskwie, że 26 i 27 marca rosyjscy wojskowi zatrzymywali ją na drogach do Samaszek, a do wsi dostała się po pięciu dniach.
+    W Siernowodsku rosyjscy żołnierze, którzy brali udział w szturmie, zawrócili dziennikarzy słowami: „Nie trzeba tam jechać, nie macie tam nic do roboty, tym bardziej że tam już zupełnie nie ma na co patrzeć”.
+    Aleksandr Truszyn, korespondent moskiewskiej „Obszczej gaziety”, 21 kwietnia opowiedział trybunałowi „Głasnosti”, że na początku kwietnia dowódca rosyjskiego punktu kontrolnego pod wsią zadzwonił do generała i nie przepuścił dziennikarzy: „Zapytałem kapitana: «Zameldował pan, po co jedziemy, w jakim celu?» Odpowiedział: «Tak, generał wie, a mimo to rozkazano was nie przepuszczać»”(Citation: 988).
+    Obrońcy praw człowieka z „Memoriału” piszą, że doniesienia o tym szturmie nie trafiły do telewizji i radia(Citation: 27).
+
+    21 kwietnia 1996 roku okupanci zabili Dżochara Dudajewa, prezydenta Iczkerii, podczas jego rozmowy przez telefon satelitarny z pośrednikiem w rokowaniach pokojowych; według wersji, którą obrońcy praw człowieka z „Memoriału” uważają za prawdopodobną, rosyjscy wojskowi namierzyli sygnał tego telefonu (więcej: „Neutralizacja opozycji”)(Citation: 1609)(Citation: 27).
+    8 sierpnia 1996 roku, kiedy Siły Zbrojne Iczkerii wyzwalały Grozny, rosyjscy żołnierze nie wpuścili do miasta czterech dziennikarzy zagranicznych mediów żadnym z dwóch wjazdów(Citation: 1121).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że w drugim roku wojny wojska rosyjskie odcinały od prasy rejony, które uważały za niepożądane, znacznie szczelniej i skuteczniej niż w pierwszym roku(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти бомбили чеченське телебачення, глушили супутниковий зв'язок журналістів і не пускали їх до місць своїх ударів.

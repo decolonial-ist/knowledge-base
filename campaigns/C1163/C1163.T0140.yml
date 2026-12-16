@@ -1,35 +1,31 @@
 type: procedure
 id: C1163.T0140
 campaign:
-  C1163:
-    en: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
-    uk: Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)
-    ru: Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)
+  C1163: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
 created: 2026-07-23
 modified: 2026-07-23
 version: '1.0'
 technique:
-  T0140:
-    en: Destruction of the Natural Landscape
-    uk: Руйнування природного ландшафту
-    ru: Разрушение природного ландшафта
-people: nokhchi
+  T0140: Destruction of the Natural Landscape
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V rámci systému amanátů a daní Pulla, velitele levého křídla Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů), vojska ničila čečenské lesy - životní prostředí a ochranu čečenských společenství.
+    Pullo v memorandu z roku 1840 hlásil: „vykáceli jsme všechny lesy na dostřel pušky po obou stranách cesty, směrem od pevnosti Groznaja přes Martan, Ačchoj a Kurčali ke Gruzínské vojenské cestě a na druhou stranu přes Germenčuk, Geldygen a podél Mičiku do horského Čečenska, celkem v délce 165 verst“ (vyjmenovány jsou čečenské vesnice a řeky od pevnosti Groznaja po horské Čečensko; versta - o něco víc než kilometr)(Citation: 126).
+    Čečenský spisovatel Abuzar Ajdamirov zaznamenává prodloužení průseku (pruhu vykáceného v lese pro průchod vojsk) od pevnosti Groznaja k vesnici Šali v roce 1837(Citation: 127).
   en: |-
     Within the amanat-and-tribute system of Pullo, commander of the left flank of the Caucasus Line (a chain of imperial fortifications on the land of the Nokhchi), the troops destroyed the Chechen forests - the environment of life and the protection of the Chechen communities.
     Pullo reported in a memorandum of 1840: "we cleared all the forests to the distance of a gunshot on both sides of the road, in the direction from the Groznaya fortress through Martan, Achkhoy and Kurchali to the Military-Georgian road, and in the other direction through Germenchuk, Geldygen and along the Michik into highland Chechnya, altogether over a stretch of 165 versts" (the listed names are Chechen villages and rivers from the Groznaya fortress to mountain Chechnya; a verst is slightly over a kilometer)(Citation: 126).
     The Chechen writer Abuzar Aydamirov records the continuation of the clearing (a strip cut through the forest for the passage of troops) from the Groznaya fortress toward the village of Shali in 1837(Citation: 127).
+  pl: |-
+    W ramach systemu amanatów i danin Pułły, dowódcy lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), wojska niszczyły czeczeńskie lasy - środowisko życia i ochronę czeczeńskich społeczności.
+    Pułło w memoriale z 1840 roku zdał sprawę: „wycięto wszystkie lasy na odległość strzału ze strzelby po obu stronach drogi, w kierunku od twierdzy Groznaja przez Martan, Aczchoj i Kurczali do Gruzińskiej Drogi Wojennej, a w drugą stronę przez Germenczuk, Geldygen i wzdłuż Micziku do górskiej Czeczenii, razem na długości 165 wiorst” (wymieniono czeczeńskie wsie i rzeki od twierdzy Groznaja do górskiej Czeczenii; wiorsta - nieco ponad kilometr)(Citation: 126).
+    Czeczeński pisarz Abuzar Ajdamirow odnotowuje przedłużenie przesieki (wyciętego w lesie pasa do przemarszu wojsk) od twierdzy Groznaja do wsi Szali w 1837 roku(Citation: 127).
   uk: |-
     У рамках аманатсько-податної системи Пулло, командувача лівого флангу Кавказької лінії (ланцюга імперських укріплень на землі нохчі), війська знищували чеченські ліси - середовище життя і захист чеченських товариств.
     Пулло в доповідній записці 1840 року відзвітував: «розчистили всі ліси на відстані рушничного пострілу по обидва боки дороги, у напрямку від фортеці Грозної через Мартан, Ачхой і Курчалі до Військово-Грузинської дороги, а в інший бік через Герменчук, Гельдиген і по Мічику в нагірну Чечню, всього на протязі 165 верст» (перелічені чеченські селища і ріки від фортеці Грозної до гірської Чечні; верста - трохи більше кілометра)(Citation: 126).

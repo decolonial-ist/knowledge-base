@@ -3,19 +3,24 @@ id: C0079
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1933-01-01
 last_seen: 1938-12-31
 contributors: []
-name:
-  en: Cultural Terror and the "Executed Renaissance" (1933–1938)
-  uk: Культурний терор і «Розстріляне відродження» (1933–1938)
-  ru: Культурный террор и «Расстрелянное возрождение» (1933–1938)
+name: Cultural Terror and the "Executed Renaissance" (1933–1938)
 description:
+  cs: |-
+    Prudké ukončení politiky „ukrajinizace“.
+    Začátek fyzické likvidace a politického očerňování intelektuální elity - spisovatelů, vědců, režisérů a také starých národních komunistů (dohnání M. Skrypnyka k sebevraždě)(Citation: 22).
+    Souběžně s fyzickým terorem probíhalo rozbití Ukrajinské autokefální pravoslavné církve, rozsáhlá cenzura, přepisování dějin a umělé přibližování ukrajinštiny ruštině; díla vydaná v Ukrajinské SSR do roku 1933 byla podle sestavitele antologie „Rozstřílené obrození“ „ničena v důsledku nového kurzu Moskvy na rozbití a koloniální provincializaci Ukrajiny“(Citation: 196).
   en: |-
     The abrupt rollback of the policy of "Ukrainization."
     The start of the physical extermination and political defamation of the intellectual elite - writers, scholars, film directors, as well as the old national communists (M. Skrypnyk was driven to suicide)(Citation: 22).
     In parallel with the physical terror came the destruction of the Ukrainian Autocephalous Orthodox Church, large-scale censorship, the rewriting of history, and the artificial convergence of the Ukrainian language with Russian; works published in the Ukrainian SSR before 1933, in the words of the compiler of the anthology "Executed Renaissance," were "destroyed as a result of Moscow's new course toward the rout and colonial provincialization of Ukraine"(Citation: 196).
+  pl: |-
+    Gwałtowne zwinięcie polityki „ukrainizacji”.
+    Początek fizycznego niszczenia i politycznego szkalowania elity intelektualnej - pisarzy, uczonych, reżyserów, a także starych narodowych komunistów (doprowadzenie M. Skrypnyka do samobójstwa)(Citation: 22).
+    Równolegle z terrorem fizycznym trwały rozbijanie Ukraińskiego Autokefalicznego Kościoła Prawosławnego, cenzura na wielką skalę, przepisywanie historii i sztuczne zbliżanie języka ukraińskiego do rosyjskiego; utwory wydane w USRR przed 1933 rokiem, według słów redaktora antologii „Rozstrzelane odrodzenie”, były „niszczone wskutek nowego kursu Moskwy na rozgromienie i kolonialną prowincjonalizację Ukrainy”(Citation: 196).
   uk: |-
     Різке згортання політики «українізації».
     Старт фізичного знищення та політичного шельмування інтелектуальної еліти - письменників, учених, режисерів, а також старих націонал-комуністів (доведення до самогубства М. Скрипника)(Citation: 22).

@@ -4,21 +4,14 @@ created: 2026-09-27
 modified: 2026-10-18
 version: '1.0'
 parent:
-  T0167:
-    en: Perfidy
-    uk: Віроломство
-    ru: Вероломство
+  T0167: Perfidy
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Sham Ceasefire
-  uk: Фальшиве перемир'я
-  ru: Ложное перемирие
+  TA0004: Defense Impairment
+name: Sham Ceasefire
 contributors: []
 description:
+  cs: 'Agresoři mohou vyhlašovat nebo podepisovat příměří a porušovat je: během přestávky přisouvat vojska a zaujímat pozice nebo pokračovat v útocích, zatímco příměří platí jen na papíře.'
   en: 'Aggressors may declare or sign a ceasefire and break it: bring up troops and take up positions during the pause, or continue the attacks while the ceasefire holds only on paper.'
+  pl: 'Agresorzy mogą ogłaszać lub podpisywać rozejm i łamać go: podciągać wojska i zajmować pozycje w czasie przerwy albo dalej atakować, gdy rozejm istnieje tylko na papierze.'
   uk: 'Агресори можуть оголошувати або підписувати перемир''я й порушувати його: підтягувати війська й займати позиції під час паузи або продовжувати напади, поки воно тримається лише на папері.'
   ru: 'Агрессоры могут объявлять или подписывать перемирие и нарушать его: подтягивать войска и занимать позиции за время паузы или продолжать нападения, пока оно держится только на бумаге.'

@@ -1,34 +1,28 @@
 type: procedure
 id: C0017.T0057
 campaign:
-  C0017:
-    en: 'Forced Labor on Imperial Construction: The Ladoga Canal (1704–1725)'
-    uk: 'Примусова праця на імперських будовах: Ладозький канал (1704–1725)'
-    ru: 'Принудительный труд на имперских стройках: Ладожский канал (1704–1725)'
+  C0017: 'Forced Labor on Imperial Construction: The Ladoga Canal (1704–1725)'
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0057:
-    en: Labor Exploitation
-    uk: Експлуатація праці
-    ru: Эксплуатация труда
-people: ukrainians
+  T0057: Labor Exploitation
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Masová mobilizace kozáckých pluků na otrocké stavební práce: kopání Ladožského kanálu „se provádělo hlavně rukama ukrajinských kozáků“ a „kvůli nadlidské dřině, hladu a drsnému podnebí tam umíraly desítky tisíc lidí“(Citation: 194).
+    V roce 1721 byl na kanál poslán „10tisícový kozácký sbor“ v čele s P. Polubotkem(Citation: 195); práce pokračovaly i v letech 1721–23(Citation: 196).
   en: |-
     The mass mobilization of Cossack regiments for penal construction labor: the digging of the Ladoga Canal "was carried out chiefly by the hands of Ukrainian Cossacks," and there "tens of thousands of people perished from back-breaking labor, hunger and the harsh climate"(Citation: 194).
     In 1721 a "10,000-strong Cossack corps" headed by P. Polubotok was dispatched to the canal(Citation: 195); the works continued through 1721–23(Citation: 196).
+  pl: |-
+    Masowa mobilizacja pułków kozackich do katorżniczych robót budowlanych: kopanie Kanału Ładoskiego „odbywało się głównie rękami ukraińskich Kozaków”, i tam „od pracy ponad siły, głodu i ciężkiego klimatu ginęły dziesiątki tysięcy ludzi”(Citation: 194).
+    W 1721 roku na kanał wysłano „10-tysięczny korpus kozacki” z P. Połubotkiem na czele(Citation: 195); roboty trwały także w latach 1721–23(Citation: 196).
   uk: |-
     Масова мобілізація козацьких полків на каторжні будівельні роботи: копання Ладозького каналу «здійснювалося, гол. чин., руками укр. козаків», і там «від непосильної праці, голоду й важкого клімату гинули десятки тисяч осіб»(Citation: 194).
     У 1721 році на канал було відправлено «10-тис. козац. корпус» на чолі з П. Полуботком(Citation: 195); роботи тривали й у 1721–23 роках(Citation: 196).

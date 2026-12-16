@@ -1,34 +1,28 @@
 type: procedure
 id: C0003.T0018
 campaign:
-  C0003:
-    en: Muscovite–Ukrainian War (1658–1659)
-    uk: Московсько-українська війна (1658–1659)
-    ru: Московско-украинская война (1658–1659)
+  C0003: Muscovite–Ukrainian War (1658–1659)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0018:
-    en: Proxy War
-    uk: Проксі-війна
-    ru: Прокси-война
-people: ukrainians
+  T0018: Proxy War
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Ve snaze oslabit Hetmanát zevnitř a nedovolit mu zpřetrhat vazalské pouto Moskva uměle rozdmýchávala občanskou válku, když podporovala a vyzbrojovala vnitřní opozici proti zákonnému hetmanovi: „Provolání I. Vyhovského hetmanem bylo negativně přijato představiteli sil, které mu oponovaly“, v jejichž čele stáli poltavský plukovník Puškar a košový ataman Barabaš(Citation: 196).
+    Jejich vystoupení zahájilo období Ruiny.
   en: |-
     Seeking to weaken the Hetmanate from within and prevent it from breaking vassalage, Moscow artificially fomented civil war, supporting and arming the internal opposition against the lawful hetman: "The proclamation of I. Vyhovsky as hetman was received negatively by the representatives of the forces opposed to him," led by Poltava colonel Pushkar and kish otaman Barabash(Citation: 196).
     Their revolt opened the period of the bloody Ruin.
+  pl: |-
+    Chcąc osłabić Hetmańszczyznę od środka i nie pozwolić jej zerwać zależności wasalnej, Moskwa sztucznie rozniecała wojnę domową, wspierając i zbrojąc wewnętrzną opozycję przeciw prawowitemu hetmanowi: „Ogłoszenie I. Wyhowskiego hetmanem zostało źle przyjęte przez przedstawicieli sił będących wobec niego w opozycji”, na których czele stali pułkownik połtawski Puszkar i ataman koszowy Barabasz(Citation: 196).
+    Ich wystąpienie otworzyło okres Ruiny.
   uk: |-
     Прагнучи ослабити Гетьманщину зсередини й не дати їй розірвати васалітет, Москва штучно розпалювала громадянську війну, підтримуючи та озброюючи внутрішню опозицію проти законного гетьмана: «Проголошення гетьманом І.Виговського було негативно сприйнято представниками опозиційних йому сил», на чолі яких стояли полтавський полковник Пушкар і кошовий отаман Барабаш(Citation: 196).
     Їхній виступ відкрив період Руїни.

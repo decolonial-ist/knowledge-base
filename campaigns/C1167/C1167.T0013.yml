@@ -1,36 +1,34 @@
 type: procedure
 id: C1167.T0013
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0013:
-    en: Creation of Agents of Influence
-    uk: Створення агентури впливу
-    ru: Создание агентуры влияния
-people: nokhchi
+  T0013: Creation of Agents of Influence
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Podplacení naíbové dělali pro impérium rozvědku a podíleli se na plánování výprav.
+    Imperiální historik Volkonskij píše o Batovi Šamurzajevovi, Šamilově naíbovi (místodržiteli imáma, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání), který přešel k impériu: Bata „měl všude své agenty, kteří mu hlásili všechny Šamilovy pohyby“, a zimní expedice roku 1852 „byla podniknuta a vedena knížetem Barjatinským“ podle Batových pokynů; „Velitel oddílu se netajil tím, že za úspěšné dobytí aulů vděčí z velké části i Batovi“(Citation: 119).
+    Barjatinskij, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), v dopise Voroncovovi, místodržiteli na Kavkaze, ze 4. června 1852 potvrzoval: „Bata mi sdělil mnoho zajímavého o Šamilových tajných piklech u Osetů“(Citation: 129).
+    V červenci 1856 přeběhl k impériu Jusuf-Chadži Safarov, bývalý rádce imamátu, a písemně nabídl své znalosti Barjatinskému: „Vím mnoho o Šamilovi a jeho vojscích... doufám, že budu ruské vládě užitečný, a ručím za to, že zničím vše, co jsem u Šamila vytvořil, protože pán domu ví nejlépe, co se v něm děje“(Citation: 125).
   en: |-
     The bought-over naibs conducted reconnaissance for the empire and took part in planning the marches.
     Imperial historian Volkonsky writes of Bata Shamurzayev, a naib of Shamil (deputy of the Imam, leader of the highlanders' resistance of Dagestan and Chechnya to the Russian conquest) who had gone over to the empire: Bata "had his agents everywhere, informing him of all Shamil's movements," and the winter expedition of 1852 "was undertaken and conducted by Prince Baryatinsky" on Bata's directions; "The chief of the detachment did not conceal that for the successful taking of the auls he owed much to Bata as well"(Citation: 119).
     Baryatinsky, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), in a letter to Vorontsov, viceroy in the Caucasus, of 4 June 1852 confirmed: "Bata has passed on to me much of interest concerning Shamil's secret intrigues among the Ossetians"(Citation: 129).
     In July 1856 Yusuf-Hadji Safarov, a former counselor of the Imamate, defected to the empire and offered his knowledge to Baryatinsky in writing: "I know much about Shamil and his troops... I hope to be useful to the Russian government and I guarantee to destroy everything I made at Shamil's, because the master of the house knows best what goes on in it"(Citation: 125).
+  pl: |-
+    Przekupieni naibowie prowadzili dla imperium wywiad i brali udział w planowaniu wypraw.
+    Imperialny historyk Wołkonski pisze o Bacie Szamurzajewie, naibie Szamila (namiestniku imama, przywódcy oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi), który przeszedł na stronę imperium: Bata „miał wszędzie swoich agentów, którzy donosili mu o wszystkich ruchach Szamila”, a zimowa ekspedycja 1852 roku „została podjęta i poprowadzona przez księcia Bariatinskiego” według wskazówek Baty; „Dowódca oddziału nie ukrywał, że udane zdobycie aułów w dużej mierze zawdzięcza także Bacie”(Citation: 119).
+    Bariatinski, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), w liście do Woroncowa, namiestnika na Kaukazie, z 4 czerwca 1852 roku potwierdzał: „Bata przekazał mi wiele ciekawego o tajnych knowaniach Szamila wśród Osetyjczyków”(Citation: 129).
+    W lipcu 1856 roku na stronę imperium zbiegł Jusuf-Hadżi Safarow, były doradca imamatu, i na piśmie zaoferował swoją wiedzę Bariatinskiemu: „Wiem wiele o Szamilu i jego wojskach... mam nadzieję być pożyteczny dla rosyjskiego rządu i ręczę, że zniszczę wszystko, co zrobiłem u Szamila, bo gospodarz domu najlepiej wie, co się w nim dzieje”(Citation: 125).
   uk: |-
     Перекуплені наїби вели для імперії розвідку і брали участь у плануванні походів.
     Імперський історик Волконський пише про Бату Шамурзаєва, наїба Шаміля (намісника імама, керівника опору горців Дагестану і Чечні російському завоюванню), що перейшов до імперії: Бата «мав повсюди своїх агентів, які повідомляли йому про всі рухи Шаміля», а зимова експедиція 1852 року «була розпочата і ведена князем Барятинським» за вказівками Бати; «Начальник загону не приховував, що успішним узяттям аулів він багато завдячує і Баті»(Citation: 119).

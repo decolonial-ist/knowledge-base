@@ -1,36 +1,32 @@
 type: procedure
 id: C1170.T0035
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0035:
-    en: Forced Passportization
-    uk: Примусова паспортизація
-    ru: Принудительная паспортизация
-people: nokhchi
+  T0035: Forced Passportization
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    „Řád o povoleních k pobytu“ z roku 1894 upevnil stavovskou nerovnost: šlechtici, úředníci a kupci dostávali pasové knížky s neomezenou platností, horalé připsaní k vesnickým obcím - knížky na pět let nebo krátkodobé pasy a propustky k opuštění bydliště(Citation: 252).
+    Jak režim působil, formuluje historička Z. Ch. Ibragimovová podle materiálů oblasti: „Těrští horalé, pokud se objevili za Kubání nebo v jiných částech Ruského impéria bez pasů, byli považováni za tuláky a zločince a jako takoví byli trestáni“; píše také: „Pasový systém sloužil správě Těrské oblasti jako oblíbený prostředek, jak omezovat i osoby jí dobře známé“(Citation: 252).
+    Uvnitř oblasti platil režim povolování odchodů: povolení vzdálit se až na měsíc dával vesnický stařešina, na delší dobu - náčelník okruhu; svévolné vzdálení se trestalo pokutou, vězením nebo veřejnými pracemi a přestěhovat se z jedné obce do druhé horal nemohl bez souhlasu dvou vesnických obcí - té, kterou opouštěl, a té, do které přecházel(Citation: 125).
   en: |-
     The 1894 "Regulation on Residence Permits" enshrined estate inequality: nobles, officials and merchants received passport books of unlimited duration, while highlanders ascribed to village communities received five-year books or short-term passports and bilets (written passes) for absence(Citation: 252).
     Historian Z. Kh.
     Ibragimova states the regime's effect from the oblast's records: "Terek highlanders, should they appear beyond the Kuban or in other parts of the Russian Empire without passports, were considered vagrants and malefactors and were punished as such"; she also writes: "The passport system served the administration of the Terek oblast as a favourite means of constraining even persons well known to it"(Citation: 252).
     Inside the oblast a regime of absences operated: leave of up to a month was granted by the village elder, for a longer term - by the okrug head; unauthorized absence was punished by fine, arrest or public works, and a highlander could not move from one community to another without the consent of two village communities - the one he was leaving and the one he was joining(Citation: 125).
+  pl: |-
+    „Przepisy o dokumentach pobytowych” z 1894 roku utrwaliły nierówność stanową: szlachta, urzędnicy i kupcy dostawali bezterminowe książeczki paszportowe, górale przypisani do wspólnot wiejskich - książeczki na pięć lat albo krótkoterminowe paszporty i przepustki na wyjazd(Citation: 252).
+    Jak działał ten reżim, historyczka Z. Ch. Ibragimowa opisuje na podstawie materiałów obwodu: „Górali terskich, jeśli pojawili się za Kubanią lub w innych częściach Imperium Rosyjskiego bez paszportów, uważano za włóczęgów i złoczyńców i jako takich karano”; pisze też: „System paszportowy służył administracji obwodu terskiego za ulubiony środek krępowania nawet dobrze jej znanych osób”(Citation: 252).
+    Wewnątrz obwodu obowiązywał reżim wyjazdów: pozwolenie na wyjazd do miesiąca dawał starszyna wiejski, na dłużej - naczelnik okręgu; samowolny wyjazd karano grzywną, aresztem lub robotami publicznymi, a przenieść się z jednej wspólnoty do drugiej góral nie mógł bez zgody dwóch wspólnot wiejskich - tej, którą opuszczał, i tej, do której przechodził(Citation: 125).
   uk: |-
     «Положення про види на проживання» 1894 року закріпило станову нерівність: дворяни, чиновники та купці отримували безстрокові паспортні книжки, приписані до сільських громад горці - книжки на п'ять років або короткострокові паспорти й білети на відлучку(Citation: 252).
     Дію режиму історик З. Х. Ібрагімова формулює за матеріалами області: «Терські горці, у разі появи своєї за Кубанню або в інших частинах Російської імперії без паспортів, вважалися бродягами і зловмисниками і як такі каралися»; вона ж пише: «Паспортна система слугувала для адміністрації Терської області улюбленим засобом утиску навіть добре їй відомих осіб»(Citation: 252).

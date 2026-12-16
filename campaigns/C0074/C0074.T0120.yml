@@ -1,31 +1,31 @@
 type: procedure
 id: C0074.T0120
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-04-27
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0120:
-    en: Extermination Based on Identity
-    uk: Винищення за ознакою ідентичності
-    ru: Истребление по признаку идентичности
-people: ukrainians
+  T0120: Extermination Based on Identity
+people: Ukrainians
 actor:
-  G0014:
-    en: White Movement (AFSR)
-    uk: Білий рух (ЗСПР)
-    ru: Белое движение (ВСЮР)
+  G0014: White Movement (AFSR)
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Jednotky Dobrovolnické armády („bílí“) se 25. srpna 1919 (7. září podle dnešního kalendáře) zmocnily města Fastiv v Kyjevské gubernii - a týž den začaly olupovat obyvatele židovských čtvrtí města.
+    Dočasný komandant bílých Pachomov dostal od židovské delegace 25 tisíc rublů a slíbil přijmout opatření, ale okamžitě zastavit násilí odmítl a vysvětlil proč: „protože vojsko je proti Židům velmi rozezlené“.
+    Posádce bílých velel Bělogorcev.
+    Bílí zabíjeli podle rozvrhu: „K večeru obvykle svolávali všechny kozáky, pravidelné a partyzány zvlášť, na nástup. Po nástupu a modlitbě se ve skupinách rozbíhali po městě ‚do práce‘“.
+    Ty, kdo utíkali, chytali na železnici: „Mnohé cestou vyváděli z vlaků a odváděli do lesa na zastřelení“(Citation: 568).
+
+    Když ke komandantovi přišla ruská delegace s prosbou, aby pogrom zastavil, protože jím začalo trpět i ruské obyvatelstvo, zeptal se: „A kdo loupí?“ - a když uslyšel, že se účastní i ruské obyvatelstvo, odpověděl: „A potom řeknou, že loupili kozáci“(Citation: 568).
+    23. září 1919 komandant bílých ve Fastivu Kundo vydal rozkaz č. 2, v němž oznámil, že je vše urovnáno: „Dodávám, že opatření k ochraně pořádku v městečku byla dávno přijata, jakékoli obavy jsou naprosto neopodstatněné. Všechny případy loupeží, násilí a rekvizic prosím neprodleně hlaste komandatuře“(Citation: 581).
+
+    Zmocněnec Ruského Červeného kříže Rabinovič popsal výsledek tří dnů takto: „Pogrom jako smršť zničil, spálil a rozmetal větší polovinu městečka… Z doutnajících trosek spálenišť stále ještě vytahovali mrtvoly lidí upálených v domech“(Citation: 587).
+    K 30. září 1919 ve Fastivu napočítali 600 zabitých, 100 upálených a 315 raněných - při osmi tisících židovských obyvatel města, a nebylo to úplné číslo: „zabitých je mnohem víc, protože ještě dodnes se v lesích nacházejí mrtvoly“(Citation: 568).
   en: |-
     Units of the Volunteer Army (the "Whites") captured the town of Fastiv in Kyiv province on 25 August 1919 (7 September by the modern calendar) - and on the same day began robbing the inhabitants of the town's Jewish quarters.
     Pakhomov, the Whites' temporary commandant, having received 25,000 roubles from a Jewish delegation, promised to take measures but refused to stop the violence at once, explaining why: "since the troops are greatly embittered against the Jews."
@@ -37,6 +37,18 @@ description:
 
     Rabinovich, a commissioner of the Russian Red Cross, described the result of the three days thus: "The pogrom, like a tornado, destroyed, burned and scattered the greater half of the town... From the smouldering ruins of the fires bodies of those burned in the houses were still being recovered"(Citation: 587).
     By 30 September 1919, 600 killed, 100 burned and 315 wounded had been counted in Fastiv - out of eight thousand Jewish inhabitants of the town, and the figure was incomplete: "there are far more killed, since to this day bodies are being found in the woods"(Citation: 568).
+  pl: |-
+    Oddziały Armii Ochotniczej („biali”) zagarnęły miasto Fastów w guberni kijowskiej 25 sierpnia 1919 roku (7 września według współczesnego kalendarza) - i tego samego dnia zaczęły grabić mieszkańców żydowskich dzielnic miasta.
+    Tymczasowy komendant białych Pachomow, otrzymawszy od żydowskiej delegacji 25 tysięcy rubli, obiecał podjąć kroki, ale odmówił natychmiastowego powstrzymania przemocy i wyjaśnił dlaczego: „ponieważ wojsko jest bardzo zawzięte na Żydów”.
+    Garnizonem białych dowodził Biełogorcew.
+    Biali zabijali według rozkładu dnia: „Pod wieczór zwykle zbierano wszystkich kozaków, regularnych i partyzantów osobno, na apel. Po apelu i modlitwie rozsypywali się grupami po mieście «do pracy»”.
+    Uciekających łapali na kolei: „Wielu po drodze zdejmowano z pociągów i odprowadzano do lasu na rozstrzelanie”(Citation: 568).
+
+    Kiedy do komendanta przyszła rosyjska delegacja z prośbą o przerwanie pogromu, bo zaczęła od niego cierpieć także ludność rosyjska, ten zapytał: „A kto grabi?” - i usłyszawszy, że bierze w tym udział także ludność rosyjska, odpowiedział: „A potem powiedzą, że grabili kozacy”(Citation: 568).
+    23 września 1919 roku komendant białych w Fastowie Kundo wydał rozkaz nr 2, w którym ogłosił, że wszystko załatwiono: „Dodaję, że kroki dla ochrony porządku w miasteczku dawno podjęto, wszelkie obawy są zupełnie bezpodstawne. O wszystkich przypadkach grabieży, o przemocy i rekwizycjach proszę niezwłocznie zawiadamiać komendanturę”(Citation: 581).
+
+    Pełnomocnik Rosyjskiego Czerwonego Krzyża Rabinowicz opisał wynik trzech dni tak: „Pogrom, niczym trąba powietrzna, zburzył, spalił i rozmiótł większą połowę miasteczka… Z tlących się ruin pogorzelisk wciąż jeszcze wydobywano zwłoki spalonych w domach”(Citation: 587).
+    Do 30 września 1919 roku w Fastowie naliczono 600 zabitych, 100 spalonych i 315 rannych - przy ośmiu tysiącach żydowskich mieszkańców miasta, i była to liczba niepełna: „zabitych jest o wiele więcej, bo jeszcze po dziś dzień znajduje się zwłoki w lasach”(Citation: 568).
   uk: |-
     Частини Добровольчої армії («білі») захопили місто Фастів Київської губернії 25 серпня 1919 року (7 вересня за сучасним календарем) - і того ж дня почали грабувати мешканців єврейських кварталів міста.
     Тимчасовий комендант білих Пахомов, отримавши від єврейської делегації 25 тисяч рублів, обіцяв ужити заходів, але одразу зупинити насильство відмовився і пояснив чому: «бо військо дуже озлоблене проти євреїв».

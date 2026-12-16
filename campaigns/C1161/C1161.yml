@@ -3,15 +3,21 @@ id: C1161
 created: 2026-07-21
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1837-02-04
 last_seen: 1837-04-30
 contributors: []
-name:
-  en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-  uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-  ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+name: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 description:
+  cs: |-
+    V únoru-dubnu 1837 velení ruského Kavkazského sboru provedlo sérii výprav generála Feze po Čečensku a nutilo obec za obcí k přísaze impériu.
+    Svolení Rozen formuloval v hlášení ministru války Černyšovovi: výprava „za Argunem“ je užitečná „ke zmenšení důvěry Čečenců k podněcovatelům a k jejich odvrácení od záměru spojit se se Šamilem“ (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání)(Citation: 105).
+    Rozen ve svých raportech Černyšovovi sám popisuje mechanismus: po zničení aulů Achoj-jurt, Ljumik-jurt, Seid-jurt a Avtur „Čečenci, zachvácení strachem z předchozích akcí... upadli do velké sklíčenosti“ - a vojska vzala přísahy s amanáty (amanát - člověk, kterého impérium bralo obci jako záruku podřízení) od Šali 6. února, od Germenčuku 8., od Geldigenu 15., od šesti aulů na Mičiku 21., od aulů na Jaman-su a Aksaji 25. a koncem března - od staršinů Gojtinského lesa a Martanské soutěsky(Citation: 105).
+    Souhrn raportu ze 4. března 1837 počítá za jedenáct únorových dní: „našimi vojsky bylo vzato do zajetí 52 duší obyvatel, kteří se dobrovolně nepodrobili... a amanátů bylo vzato 52 osob“(Citation: 105).
+    Svůj kalkul generál Feze ohlásil otevřeně - jednal „s úmyslem využívat podle možnosti panický strach“ (raport Veljaminovovi z 15. března 1837)(Citation: 126).
+    V březnu vojska prošla vzhůru po Džalce: „čtyři auly, které opustili, byly obsazeny a vyhlazeny bez odporu“, zničeny byly kutany (zimoviště pro dobytek) se zásobami obilí(Citation: 105).
+    Koncem dubna noční výpad na gertlinskou vesnici vzal „18 duší patřících k rodinám lupičů“ a 465 kusů dobytka a „vesnici byla uložena pokuta 132 kusů dobytka“(Citation: 105).
+    Hlas Nochčiů zachycuje toto tažení jako invazi - historik D. A. Chožajev píše: „koncem února-začátkem března nepřítel znovu vtrhl do Ičkerie. 1. března došlo u vesnice Aleroj k boji mezi oddílem Tašu-hadžiho spolubojovníka Udi-mully a vojsky generála Feziho“ (Tašu-Hadži - šejch, v letech 1834-1836 imám Čečenska, duchovní a vojenský vůdce čečenského odporu)(Citation: 95).
   en: |-
     In February-April 1837, the command of the Russian Caucasus Corps conducted a series of expeditions under General Feze across Chechnya, coercing community after community into an oath to the empire.
     Rozen stated the sanction in a dispatch to Minister of War Chernyshev: a campaign "beyond the Argun" would be useful "for diminishing the Chechens' trust in the instigators and turning them away from the intention of joining Shamil" (Shamil - imam, leader of the Dagestani and Chechen highlanders' resistance to the Russian conquest)(Citation: 105).
@@ -21,6 +27,15 @@ description:
     In March the troops passed up the Dzhalka: "the four auls they had abandoned were occupied and annihilated without resistance", and the kutans (winter shelters for livestock) with their grain stores were destroyed(Citation: 105).
     At the end of April a night raid on the Gertli settlement took "18 souls belonging to the families of the brigands" and 465 head of livestock, and "a fine of 132 head of livestock was imposed on the settlement"(Citation: 105).
     The voice of the Nokhchi records the tour as an invasion - the historian D. A. Khozhaev writes: "at the end of February-beginning of March the enemy again invaded Ichkeria. On 1 March, at the village of Aleroy, a battle took place between the detachment of Tashu-Hadji's companion Udi-mullah and the troops of General Fezi" (Tashu-Hadji - sheikh, imam of Chechnya in 1834-1836, spiritual and military leader of the Chechen resistance)(Citation: 95).
+  pl: |-
+    Od lutego do kwietnia 1837 roku dowództwo rosyjskiego Korpusu Kaukaskiego przeprowadziło serię ekspedycji generała Fezego po Czeczenii i zmuszało społeczność za społecznością do przysięgi imperium.
+    Zgodę Rosen sformułował w meldunku dla ministra wojny Czernyszowa: wyprawa „za Argunem” jest pożyteczna, „żeby zmniejszyć u Czeczenów zaufanie do podżegaczy i odwieść ich od zamiaru połączenia się z Szamilem” (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciwko rosyjskiemu podbojowi)(Citation: 105).
+    Rosen w swoich raportach dla Czernyszowa sam opisuje mechanizm: po zniszczeniu aułów Achoj-Jurt, Lumik-Jurt, Seid-Jurt i Awtur „Czeczeni, ogarnięci strachem po wcześniejszych działaniach... popadli w wielkie przygnębienie” - i wojska wzięły przysięgi z amanatami (amanat - człowiek, którego imperium zabierało wspólnocie jako gwarancję podporządkowania) od Szali 6 lutego, od Germenczuka 8 lutego, od Geldigenu 15 lutego, od sześciu aułów nad Miczikiem 21 lutego, od aułów nad Jaman-su i Aksajem 25 lutego, a pod koniec marca - od starszyzny lasu Gojtyńskiego i wąwozu Martańskiego(Citation: 105).
+    W zestawieniu z raportu z 4 marca 1837 roku wyliczono za jedenaście lutowych dni: „nasze wojska wzięły do niewoli 52 dusze mieszkańców, którzy nie poddali się dobrowolnie... i wzięto 52 amanatów”(Citation: 105).
+    Swoją rachubę generał Feze zameldował otwarcie - działał „z zamiarem wykorzystania w miarę możności panicznego strachu” (raport dla Wieljaminowa z 15 marca 1837 roku)(Citation: 126).
+    W marcu wojska przeszły w górę Dżałki: „cztery opuszczone przez nich auły zajęto i unicestwiono bez oporu”, zniszczono kutany (zimowe zagrody dla bydła) z zapasami zboża(Citation: 105).
+    Pod koniec kwietnia w nocnym rajdzie na wieś Gertlińską wzięto „18 dusz należących do rodzin drapieżców” i 465 sztuk bydła, i „na wieś nałożono grzywnę w wysokości 132 sztuk bydła”(Citation: 105).
+    Głos Nochczi odnotowuje ten objazd jako inwazję - historyk D. A. Chożajew pisze: „na przełomie lutego i marca wróg znów wtargnął do Iczkerii. 1 marca pod wsią Aleroj doszło do walki między oddziałem Udi-mułły, towarzysza Taszu-Hadżiego, a wojskami generała Feziego” (Taszu-Hadżi - szejk, w latach 1834-1836 imam Czeczenii, duchowy i wojskowy przywódca czeczeńskiego oporu)(Citation: 95).
   uk: |-
     У лютому-квітні 1837 року командування російського Кавказького корпусу провело серію експедицій генерала Фезе по Чечні, примушуючи громаду за громадою до присяги імперії.
     Санкцію Розен сформулював у донесенні військовому міністру Чернишову: похід «за Аргуном» корисний «для зменшення в чеченцях довіри до підбурювачів і відхилення їх від наміру з'єднатися з Шамілем» (Шаміль - імам, керівник опору горців Дагестану і Чечні російському завоюванню)(Citation: 105).

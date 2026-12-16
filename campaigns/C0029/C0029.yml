@@ -3,19 +3,24 @@ id: C0029
 created: 2026-04-24
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1734-01-01
 last_seen: 1750-12-31
 contributors: []
-name:
-  en: The Governing Council of the Hetman Government and the Lubny Treaty (1734–1750)
-  uk: Правління гетьманського уряду та Лубенський договір (1734–1750)
-  ru: Правление гетманского правительства и Лубенский договор (1734–1750)
+name: The Governing Council of the Hetman Government and the Lubny Treaty (1734–1750)
 description:
+  cs: |-
+    Dlouhé období přímé správy Levobřeží bez volby hetmana.
+    „SPRÁVA HETMANSKÉ VLÁDY — mocenský orgán, který roku 1734 po smrti hetmana D. Apostola vytvořila vláda ruské císařovny Anny, aby spravoval levobřežní Ukrajinu (Hetmanát) a nepřipustil nové volby hetmana“; „v podstatě stál v jeho čele carský rezident“(Citation: 195).
+    Zároveň impérium vrátilo pod kontrolu Záporoží: „Anna udělila Záporožcům amnestii a dovolila jim vrátit se na stará sičová místa (1734) a založit Novou Sič“(Citation: 185) – v předvečer války s Tureckem byli kozáci vraceni jako vojenský zdroj koruny.
   en: |-
     A long period of direct rule over the Left Bank without the election of a hetman.
     "The GOVERNANCE OF THE HETMAN'S GOVERNMENT was an organ of power created by the government of Russian empress Anna in 1734 after the death of hetman D. Apostol to govern Left-Bank Ukraine (the Hetmanate) and to prevent new hetman elections"; "in essence its head was the tsar's resident"(Citation: 195).
     At the same time the empire brought Zaporizhzhia back under control: "Anna amnestied the Zaporozhians and allowed them to return to the old Sich grounds (1734) and found the New Sich"(Citation: 185) – on the eve of war with Turkey the Cossacks were being brought back as a military resource of the crown.
+  pl: |-
+    Długi okres bezpośrednich rządów nad Lewobrzeżem bez wyborów hetmana.
+    „ZARZĄD URZĘDU HETMAŃSKIEGO — organ władzy utworzony przez rząd rosyjskiej cesarzowej Anny w 1734 po śmierci hetmana D.Apostoła, żeby rządzić Ukrainą Lewobrzeżną (Hetmańszczyzną) i nie dopuścić do nowych wyborów hetmana”; „w istocie na jego czele stał carski rezydent”(Citation: 195).
+    Jednocześnie imperium odzyskało kontrolę nad Zaporożem: „Anna ogłosiła amnestię dla Zaporożców i pozwoliła im wrócić na dawne miejsca siczowe (1734) i założyć Nową Sicz”(Citation: 185) - w przededniu wojny z Turcją Kozaków ściągano z powrotem jako zasób wojskowy korony.
   uk: |-
     Тривалий період прямого управління Лівобережжям без виборів гетьмана.
     «ПРАВЛІННЯ ГЕТЬМАНСЬКОГО УРЯДУ — орган влади, створений урядом рос. імп. Анни Іванівни 1734 після смерті гетьмана Д.Апостола для управління Лівобережною Україною (Гетьманщиною) та недопущення нових гетьман. виборів»; «по суті його головою був царський резидент»(Citation: 195).

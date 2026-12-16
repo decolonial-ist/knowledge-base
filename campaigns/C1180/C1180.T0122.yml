@@ -1,37 +1,37 @@
 type: procedure
 id: C1180.T0122
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0122:
-    en: Medical and Humanitarian Blockade
-    uk: Медична та гуманітарна блокада
-    ru: Медицинская и гуманитарная блокада
-people: nokhchi
+  T0122: Medical and Humanitarian Blockade
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Kolonizátor odřízl Čečence od lékařské pomoci od prvního dne vysídlení: čečenský historik Dalchan Chožajev píše, že vojska při vyhánění lidí z domů „nemocné shazovala z nemocničních lůžek“(Citation: 553).
+    V transportech propukl skvrnitý tyfus - ve zprávě sovětského NKVD (předchůdce dnešní FSB) ze 7. dubna 1944 o lidech dovezených do Kirgizie se uvádí: „zemřelo 412 lidí a 278 bylo hospitalizováno“(Citation: 555).
+    Bez karantény a lékařské péče na místě se epidemie rozrostla: k 1. dubnu 1944 onemocnělo v Kazachstánu asi 4800 lidí, v Kirgizii - přes 2000(Citation: 125).
+    Kolonizátor pod hrozbou zatčení zakázal místním obyvatelům pomáhat umírajícím Čečencům.
+    Čečenský historik A. G. Avtorchanov píše: „Místnímu obyvatelstvu bylo kategoricky zakázáno pomáhat umírajícím jídlem, vodou nebo léky. I prostý projev lidského soucitu s hynoucími ženami a dětmi se trestal zatčením“(Citation: 369).
   en: |-
     The colonizer cut the Chechens off from medical care from the first day of the deportation: the Chechen historian Dalkhan Khozhaev writes that the troops, driving people out of their homes, "threw the sick off their hospital beds"(Citation: 553).
     Typhus broke out in the trains - the certificate of the Soviet NKVD (predecessor of today's FSB) of 7 April 1944 on those brought to Kirghizia states: "412 people died and 278 were hospitalized"(Citation: 555).
     With no quarantine and no medicine at the destinations the epidemic spread: by 1 April 1944 about 4,800 people had fallen ill in Kazakhstan, over 2,000 in Kirghizia(Citation: 125).
     The colonizer forbade local residents, on pain of arrest, to help the dying Chechens.
     The Chechen historian A. G. Avtorkhanov writes: "The local population was categorically forbidden to render help to the dying by giving food, water or medicine. Even a simple display of human sympathy for the perishing women and children was punished with arrests"(Citation: 369).
+  pl: |-
+    Kolonizator odciął Czeczenów od pomocy medycznej od pierwszego dnia wysiedlenia: czeczeński historyk Dalchan Chożajew pisze, że wojska, wypędzając ludzi z domów, „chorych zrzucały ze szpitalnych łóżek”(Citation: 553).
+    W transportach wybuchł tyfus plamisty - w notatce sowieckiego NKWD (poprzednika dzisiejszej FSB) z 7 kwietnia 1944 roku o ludziach dowiezionych do Kirgizji napisano: „zmarło 412 osób, a 278 hospitalizowano”(Citation: 555).
+    Bez kwarantanny i opieki medycznej na miejscu epidemia się rozrosła: do 1 kwietnia 1944 roku w Kazachstanie zachorowało około 4800 osób, w Kirgizji - ponad 2000(Citation: 125).
+    Kolonizator pod groźbą aresztu zakazał miejscowym mieszkańcom pomagać umierającym Czeczenom.
+    Czeczeński historyk A. G. Awtorchanow pisze: „Miejscowej ludności kategorycznie zakazano pomagać umierającym przez podawanie jedzenia, wody lub leków. Nawet zwykły przejaw ludzkiego współczucia dla ginących kobiet i dzieci karano aresztami”(Citation: 369).
   uk: |-
     Колонізатор відрізав чеченцям медичну допомогу з першого дня виселення: чеченський історик Далхан Хожаєв пише, що війська, виганяючи людей з домівок, «хворих скидали з лікарняних ліжок»(Citation: 553).
     В ешелонах спалахнув висипний тиф - у довідці радянського НКВД (попередника сучасної ФСБ) від 7 квітня 1944 року про довезених до Киргизії сказано: «померло 412 людей і 278 госпіталізовано»(Citation: 555).

@@ -1,31 +1,44 @@
 type: procedure
 id: C1193.T0007.002
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0007.002:
-    en: Occupation as Salvation
-    uk: Окупація як порятунок
-    ru: Оккупация как спасение
-people: nokhchi
+  T0007.002: Occupation as Salvation
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Moskva po celou válku prohlašovala invazi a okupaci za dobro pro Čečence.
+
+    30. listopadu 1994 ruský prezident Jelcin podepsal tajný dekret č. 2137 „O opatřeních k obnovení ústavní zákonnosti a právního pořádku na území Čečenské republiky“ (tak kolonizátor nazval přípravu napadení Ičkerie)(Citation: 27).
+    9. prosince prezident dekretem č. 2166 uložil ruské vládě použít všechny prostředky „k zajištění… práv a svobod občanů“(Citation: 650).
+
+    27. ledna 1995 Jelcin podepsal dekret č. 79 „O zajištění podmínek pro znovuvytvoření ústavních orgánů moci v Čečenské republice“ (více: „Zavedení nového systému správy“)(Citation: 27)(Citation: 1423).
+    12. července 1996, čtvrtý den ofenzivy okupačních vojsk, prezident dekretem č. 1028 označil za ústavní orgány vládu, kterou Moskva dosadila v Grozném (více: „Loutková vláda“)(Citation: 27)(Citation: 1423)(Citation: 1160).
+
+    11. prosince 1994, v den otevřené invaze, se Jelcin obrátil k občanům Ruska: „Naším cílem je najít politické řešení problémů jednoho ze subjektů Ruské federace — Čečenské republiky, ochránit její občany před ozbrojeným extremismem“.
+    Ruský prezident slíbil: „Ukládám všem úředním osobám odpovědným za provádění opatření k obnovení ústavního pořádku v Čečenské republice [tak Rusko nazývalo svou válku proti nezávislé Ičkerii], aby nepoužívaly násilí proti civilnímu obyvatelstvu a vzaly ho pod ochranu“(Citation: 27).
+    O týden později, od 18. prosince, ruští letci bombardovali Groznyj a od 19. prosince do útoku 31. prosince - každý den.
+    Ochránci lidských práv z ruské organizace Memorial píší: „Bomby a rakety dopadaly hlavně na čtvrti, kde stály obytné domy a kde s jistotou nebyly žádné vojenské objekty“ (více: „Nerozlišující útoky“)(Citation: 27).
+    Podle odhadu Pozorovatelské mise ruských lidskoprávních organizací okupanti od prosince 1994 do března 1995 zabili v Grozném 25-29 tisíc civilních obyvatel města (více: „Masové vraždění civilistů“)(Citation: 27).
+
+    Ruská vláda 11. ledna 1996 odpověděla generálnímu tajemníkovi OSN na dotaz o lidských právech v Ičkerii, že krajně složitá situace donutila Moskvu použít ozbrojenou sílu.
+    V odpovědi se uvádí, že 29. srpna 1995 Jelcin jmenoval tajemníka Bezpečnostní rady Ruska Lobova svým zástupcem v Ičkerii, aby zaručil lidská práva a připravil svobodné volby (více: „Předstírání projevu vůle lidu“)(Citation: 658).
+
+    23. dubna 1996 předseda ruské vlády Černomyrdin prohlásil na zasedání vládní komise pro urovnání války: „V Chartě OSN je také uveden pojem ‚vynucení míru‘ a v tomto případě může být použit“(Citation: 27).
+    O dva dny později, 25. dubna, ruští letci bombardovali Šali, město jihovýchodně od Grozného, které okupační vojska obklíčila o šest dní dříve (více: „Nerozlišující útoky“).
+    Okupanti zabili čečenské civilisty a 29 lidí podle sdělení přednosty Šalinského okresu agentuře Interfax zranili(Citation: 27).
+    O 11 dní později, 6. května, se ruská vojska bez boje zmocnila Šali a žádné obránce tam nenašla (více: „Kolektivní tresty“)(Citation: 27).
+
+    17. července 1996 předseda ruské vlády Černomyrdin prohlásil na zasedání vládní komise pro urovnání války, že Rusko za půl roku zlikvidovalo „protiústavní režim“ (tak Rusko nazývalo vládu Ičkerie), který ohrožoval jeho územní celistvost(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Throughout the war, Moscow declared the invasion and occupation a blessing for the Chechens.
@@ -51,6 +64,31 @@ description:
     Eleven days later, on 6 May, Russian troops seized Shali without a fight and found no defenders there (see: "Collective Punishment")(Citation: 27).
 
     On 17 July 1996, Chernomyrdin, chairman of the Russian government, stated at a meeting of the government commission on settling the war that in six months Russia had liquidated the "anti-constitutional regime" (that is what Russia called the government of Ichkeria) that had threatened its territorial integrity(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Moskwa przez całą wojnę ogłaszała inwazję i okupację dobrodziejstwem dla Czeczenów.
+
+    30 listopada 1994 roku prezydent Rosji Jelcyn podpisał tajny dekret nr 2137 „O działaniach na rzecz przywrócenia konstytucyjnej praworządności i porządku prawnego na terytorium Republiki Czeczeńskiej” (tak kolonizator nazwał przygotowanie napaści na Iczkerię)(Citation: 27).
+    9 grudnia prezydent dekretem nr 2166 polecił rosyjskiemu rządowi użyć wszelkich środków „dla zapewnienia… praw i wolności obywateli”(Citation: 650).
+
+    27 stycznia 1995 roku Jelcyn podpisał dekret nr 79 „O zapewnieniu warunków do odtworzenia konstytucyjnych organów władzy w Republice Czeczeńskiej” (więcej: „Wprowadzanie nowego systemu rządów”)(Citation: 27)(Citation: 1423).
+    12 lipca 1996 roku, w czwartym dniu ofensywy wojsk okupacyjnych, prezydent dekretem nr 1028 nazwał konstytucyjnymi organami rząd, który Moskwa osadziła w Groznym (więcej: „Rząd marionetkowy”)(Citation: 27)(Citation: 1423)(Citation: 1160).
+
+    11 grudnia 1994 roku, w dniu otwartej inwazji, Jelcyn zwrócił się do obywateli Rosji: „Nasz cel polega na tym, by znaleźć polityczne rozwiązanie problemów jednego z podmiotów Federacji Rosyjskiej — Republiki Czeczeńskiej, obronić jej obywateli przed zbrojnym ekstremizmem”.
+    Prezydent Rosji obiecał: „Zobowiązuję wszystkie osoby urzędowe odpowiedzialne za prowadzenie działań na rzecz przywrócenia w Republice Czeczeńskiej porządku konstytucyjnego [tak Rosja nazywała swoją wojnę przeciw niepodległej Iczkerii], by nie stosowały przemocy wobec ludności cywilnej, by wzięły ją pod ochronę”(Citation: 27).
+    Tydzień później, od 18 grudnia, rosyjscy piloci bombardowali Grozny, a od 19 grudnia do szturmu 31 grudnia - codziennie.
+    Obrońcy praw człowieka z rosyjskiej organizacji „Memoriał” piszą: „Bomby i rakiety spadały głównie na kwartały, gdzie stały domy mieszkalne i gdzie, jak z góry było wiadomo, nie było obiektów wojskowych” (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+    Według szacunków Misji Obserwacyjnej rosyjskich organizacji praw człowieka od grudnia 1994 roku do marca 1995 roku okupanci zabili w Groznym 25-29 tysięcy cywilnych mieszkańców miasta (więcej: „Masowe zabójstwa cywilów”)(Citation: 27).
+
+    Rząd Rosji 11 stycznia 1996 roku odpowiedział sekretarzowi generalnemu ONZ na zapytanie o prawa człowieka w Iczkerii, że skrajnie trudna sytuacja zmusiła Moskwę do użycia siły zbrojnej.
+    W odpowiedzi napisano, że 29 sierpnia 1995 roku Jelcyn mianował sekretarza Rady Bezpieczeństwa Rosji Łobowa swoim przedstawicielem w Iczkerii, aby zagwarantować prawa człowieka i przygotować wolne wybory (więcej: „Pozorowanie woli narodu”)(Citation: 658).
+
+    23 kwietnia 1996 roku premier Rosji Czernomyrdin oświadczył na posiedzeniu rządowej komisji do spraw uregulowania wojny: „W Karcie ONZ figuruje także pojęcie «wymuszanie pokoju» i w tym przypadku można je zastosować”(Citation: 27).
+    Dwa dni później, 25 kwietnia, rosyjscy piloci bombardowali Szali, miasto na południowy wschód od Groznego, które wojska okupacyjne otoczyły sześć dni wcześniej (więcej: „Ataki bez rozróżnienia”).
+    Okupanci zabili czeczeńskich cywilów, a 29 osób, jak przekazał agencji „Interfax” szef rejonu szalińskiego, ranili(Citation: 27).
+    Po 11 dniach, 6 maja, wojska rosyjskie bez walki zagarnęły Szali i nie znalazły tam obrońców (więcej: „Kary zbiorowe”)(Citation: 27).
+
+    17 lipca 1996 roku premier Rosji Czernomyrdin oświadczył na posiedzeniu rządowej komisji do spraw uregulowania wojny, że w pół roku Rosja zlikwidowała „antykonstytucyjny reżim” (tak Rosja nazywała rząd Iczkerii), który zagrażał jej integralności terytorialnej(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Москва всю війну оголошувала вторгнення та окупацію благом для чеченців.

@@ -1,31 +1,31 @@
 type: procedure
 id: C1179.T0160
 campaign:
-  C1179:
-    en: The Great Terror in Chechen-Ingushetia (1937-1940)
-    uk: Великий терор у Чечено-Інгушетії (1937-1940)
-    ru: Большой террор в Чечено-Ингушетии (1937-1940)
+  C1179: The Great Terror in Chechen-Ingushetia (1937-1940)
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0160:
-    en: Sham Trials
-    uk: Фіктивні суди
-    ru: Фиктивные суды
-people: nokhchi
+  T0160: Sham Trials
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Mimosoudní orgán - „trojka“ - vynášel v Čečensko-Ingušsku rozsudky podle operačního rozkazu lidového komisaře (ministra) vnitra SSSR Ježova č. 00447 z 30. července 1937 a složení trojky Ježov schválil textem rozkazu: „Schvaluji následující osobní složení republikových, krajských a oblastních trojek: ... Čečensko-ingušská ASSR: předseda - Děmenťjev; členové Jegorov, Vachajev“(Citation: 545) - lidový komisař (ministr) vnitra republiky Děmenťjev, první tajemník oblastního výboru strany Jegorov a druhý tajemník Vachajev.
+    Historik G. I. Kakagasanov tuto instituci popisuje: „Mimosoudní orgán vytvořený k provádění represivní politiky... V jejím složení byli: náčelník OGPU, tajemník stranické organizace, prokurátor republiky, kraje, oblasti“(Citation: 258).
+    Postup práce trojky a režim utajení jsou popsány v textu rozkazu: trojky projednávají „materiály ke každému zatčenému nebo skupině zatčených“ a rozsudky první kategorie se vykonávají „s povinným úplným utajením času a místa výkonu rozsudku“(Citation: 545).
+    O zastřelení NKVD (Lidový komisariát (ministerstvo) vnitra - nástupce OGPU a předchůdce dnešní FSB) příbuzným odsouzených neříkal; Kakagasanov píše: „Častěji se to dělo pod formulací ‚odsouzen bez práva na korespondenci‘, což znamenalo ‚zastřelení‘“(Citation: 258).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov popisují i „odsuzování podle alb“ - vynášení rozsudků v nepřítomnosti podle stručného výpisu, „bez seznámení se samotným trestním spisem“(Citation: 125): takový postup byl stanoven rozkazy k „národnostním liniím“ teroru, počínaje rozkazem NKVD č. 00485.
+    Vyšetřování případu „buržoazně nacionalistického centra“ trvalo podle čečenského historika A. G. Avtorchanova - pamětníka událostí, který psal v emigraci, - přesně tři roky(Citation: 369).
+    Čekisté 137 lidí nesoudili v jednom procesu a rozdělili „centrum“ na tři skupiny: do první zařadili sovětské a stranické vedení republiky - Aliho Gorčchanova, Abdul-Chalima Salamova, Chasiho Vachajeva, Chamida Okujeva a Tučajeva; do druhé - nestraníky, které vyšetřování nazývalo kulturně ideologickým vedením, - Chalida Jandarova, Achmata Macijeva, Abdurachmana Avtorchanova, D. Malsagova, Magomeda Mamakajeva; do třetí - „teroristickou skupinu“, kam „čekisté podle logiky věci nabrali samou mládež“(Citation: 369).
+    Skupiny stanuly před vojenským tribunálem Severokavkazského vojenského okruhu; Avtorchanov píše: „z asi 120 lidí, kteří se soudu dožili, přiznal vinu jen jediný, bývalý mulla Achmat Tučajev. Všichni ostatní jedním hlasem prohlásili, že všechny zločiny, které jsou jim kladeny za vinu, – to je výmysl a jejich ‚upřímná doznání‘ jsou lživá a vymyšlená od začátku do konce“, „Celá obžaloba i důkazy v případu stály výhradně na těchto osobních výpovědích vynucených mučením“, „Jiné věcné důkazy ani svědecké výpovědi, kterými by se obžaloba dala podložit, nebyly“ - a rozsudek nad první skupinou tribunál vynesl „jedině na základě výpovědi jednoho obžalovaného – A.Tučajeva“(Citation: 369).
+    Tribunál odsoudil Abdul-Chalima Salamova, Aliho Gorčchanova a Tučajeva k zastřelení, ostatní - k vězení na 7 až 25 let(Citation: 369).
+    Z cely smrti podal Tučajev žádost o milost adresovanou předsedovi Prezidia Nejvyššího sovětu SSSR Kalininovi a napsal v ní: přiznával se ke zločinům, které nespáchal, protože jen tak NKVD sliboval, že propustí jeho rodinu a jemu zachová život(Citation: 369).
+    Moskva všem třem nahradila zastřelení jiným trestem a ostatním snížila tresty; „teroristickou skupinu“ tentýž tribunál propustil celou, případ „kulturníků-ideologů“ „vůbec nepřijal k projednání“ a ty, kdo seděli bez „případů“, čekisté poslali před Zvláštní poradu - resortní „soud“ samotného NKVD, který vynášel rozsudky bez procesu a bez obžalovaného(Citation: 369).
   en: |-
     An extrajudicial organ - the "troika" - passed sentences in Chechen-Ingushetia under operational order No. 00447 of Yezhov, the People's Commissar (minister) of Internal Affairs of the USSR, of 30 July 1937, and Yezhov confirmed the troika's composition in the text of the order: "I confirm the following personal composition of the republican, krai and oblast troikas: ... Chechen-Ingush ASSR: chairman - Dementyev; members Yegorov, Vakhayev"(Citation: 545) - Dementyev, People's Commissar (minister) of Internal Affairs of the republic; Yegorov, first secretary of the oblast committee of the party; and Vakhayev, second secretary.
     The historian G. I. Kakagasanov describes the institution: "An extrajudicial organ created for carrying out punitive policy... Its composition included: the head of the OGPU, the secretary of the party organization, the prosecutor of the republic, krai or oblast"(Citation: 258).
@@ -40,6 +40,18 @@ description:
     The tribunal sentenced Abdul-Khalim Salamov, Ali Gorchkhanov and Tuchaev to be shot, the rest - to prison terms of 7 to 25 years(Citation: 369).
     From the death cell Tuchaev submitted a petition for clemency addressed to Kalinin, chairman of the Presidium of the Supreme Soviet of the USSR, and wrote in it: he had confessed to crimes he had not committed because only so had the NKVD promised to free his family and spare his life(Citation: 369).
     Moscow commuted the death sentences of all three and reduced the terms of the others; the "terrorist group" the same tribunal released in its entirety, the case of the "culture-ideologists" it "did not accept for proceedings at all", and those who sat without "cases" the Chekists put through the Special Board - the NKVD's own departmental "court", which passed sentences with no trial and no defendant present(Citation: 369).
+  pl: |-
+    Organ pozasądowy - „trójka” - wydawał w Czeczeno-Inguszetii wyroki na podstawie rozkazu operacyjnego ludowego komisarza (ministra) spraw wewnętrznych ZSRR Jeżowa nr 00447 z 30 lipca 1937 roku, a skład trójki Jeżow zatwierdził w tekście rozkazu: „Zatwierdzam następujący skład osobowy trójek republikańskich, krajowych i obwodowych: ... Czeczeno-Inguska ASRR: przewodniczący - Diemientjew; członkowie Jegorow, Wachajew”(Citation: 545) - ludowy komisarz (minister) spraw wewnętrznych republiki Diemientjew, pierwszy sekretarz komitetu obwodowego partii Jegorow i drugi sekretarz Wachajew.
+    Historyk G. I. Kakagasanow opisuje tę instytucję: „Organ pozasądowy, utworzony do prowadzenia polityki represyjnej... W jej skład wchodzili: naczelnik OGPU, sekretarz organizacji partyjnej, prokurator republiki, kraju, obwodu”(Citation: 258).
+    Tryb pracy trójki i zasady tajności zapisano w tekście rozkazu: trójki rozpatrują „materiały dotyczące każdego aresztowanego lub grupy aresztowanych”, a wyroki pierwszej kategorii wykonuje się „z obowiązkowym zachowaniem w pełnej tajemnicy czasu i miejsca wykonania wyroku”(Citation: 545).
+    O rozstrzelaniu NKWD (Ludowy Komisariat (ministerstwo) Spraw Wewnętrznych - następca OGPU i poprzednik dzisiejszej FSB) nie zawiadamiało rodzin skazanych; Kakagasanow pisze: „Częściej odbywało się to pod formułą «skazany bez prawa do korespondencji», co oznaczało «rozstrzelanie»”(Citation: 258).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow opisują też „skazywanie według albumów” - zaoczne wydawanie wyroków na podstawie krótkiej notatki, „bez zapoznania się z samą sprawą karną”(Citation: 125): taki tryb ustanowiono rozkazami dotyczącymi „linii narodowościowych” terroru, począwszy od rozkazu NKWD nr 00485.
+    Śledztwo w sprawie „centrum burżuazyjno-nacjonalistycznego” trwało, według rachunku czeczeńskiego historyka A. G. Awtorchanowa - który żył w czasie tych wydarzeń i pisał na emigracji - równo trzy lata(Citation: 369).
+    Czekiści nie zdecydowali się sądzić 137 osób w jednym procesie i podzielili „centrum” na trzy grupy: do pierwszej zebrali sowieckie i partyjne kierownictwo republiki - Alego Gorczchanowa, Abduł-Chalima Sałamowa, Chasiego Wachajewa, Chamida Okujewa i Tuczajewa; do drugiej - bezpartyjnych, których śledztwo nazywało kierownictwem kulturalno-ideologicznym - Chalida Jandarowa, Achmata Macijewa, Abdurachmana Awtorchanowa, D. Malsagowa, Magomeda Mamakajewa; do trzeciej - „grupę terrorystyczną”, do której „czekiści dobrali, zgodnie z logiką rzeczy, samą młodzież”(Citation: 369).
+    Grupy stanęły przed trybunałem wojskowym Północnokaukaskiego Okręgu Wojskowego; Awtorchanow pisze: „z około 120 osób, które żywe dotrwały do sądu, do winy przyznał się tylko jeden, były mułła Achmat Tuczajew. Wszyscy pozostali jednym głosem oświadczyli, że wszystkie zarzucane im przestępstwa – to wymysł, a ich «szczere przyznania się do winy» są fałszywe i zmyślone od początku do końca”, „Całe oskarżenie i dowody w sprawie opierały się wyłącznie na tych wymuszonych torturami osobistych zeznaniach”, „Innych dowodów rzeczowych ani zeznań świadków na uzasadnienie oskarżenia nie było” - a wyrok na pierwszą grupę trybunał wydał „jedynie na podstawie zeznań jednego oskarżonego – A.Tuczajewa”(Citation: 369).
+    Trybunał skazał Abduł-Chalima Sałamowa, Alego Gorczchanowa i Tuczajewa na rozstrzelanie, pozostałych - na więzienie od 7 do 25 lat(Citation: 369).
+    Z celi śmierci Tuczajew złożył prośbę o ułaskawienie na ręce przewodniczącego Prezydium Rady Najwyższej ZSRR Kalinina i napisał w niej: przyznawał się do przestępstw, których nie popełnił, bo tylko pod tym warunkiem NKWD obiecywało uwolnić jego rodzinę i darować mu życie(Citation: 369).
+    Moskwa zamieniła wszystkim trzem rozstrzelanie na inną karę i obniżyła wyroki pozostałym; „grupę terrorystyczną” ten sam trybunał uwolnił w całości, sprawy „kulturalników-ideologów” „w ogóle nie przyjął do rozpoznania”, a tych, którzy siedzieli bez „spraw”, czekiści przepuścili przez Kolegium Specjalne - resortowy „sąd” samego NKWD, który wydawał wyroki bez procesu i bez oskarżonego(Citation: 369).
   uk: |-
     Позасудовий орган - «трійка» - виносив у Чечено-Інгушетії вироки за оперативним наказом народного комісара (міністра) внутрішніх справ СРСР Єжова № 00447 від 30 липня 1937 року, і склад трійки Єжов затвердив текстом наказу: «Затверджую такий персональний склад республіканських, крайових і обласних трійок: ... Чечено-Інгуська АРСР: голова - Дементьєв; члени Єгоров, Вахаєв»(Citation: 545) - народний комісар (міністр) внутрішніх справ республіки Дементьєв, перший секретар обласного комітету партії Єгоров і другий секретар Вахаєв.
     Історик Г. І. Какагасанов описує інститут: «Позасудовий орган, створений для проведення каральної політики... До її складу входили: начальник ОГПУ, секретар парторганізації, прокурор республіки, краю, області»(Citation: 258).

@@ -1,31 +1,28 @@
 type: procedure
 id: C1182.T0151
 campaign:
-  C1182:
-    en: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
-    uk: '«Лише помилувані»: чужа влада і придушення національного життя чеченців та інгушів (1965-1989)'
-    ru: '«Только помилованы»: чужая власть и подавление национальной жизни чеченцев и ингушей (1965-1989)'
+  C1182: '"Only Pardoned": Alien Rule and the Suppression of Chechen and Ingush National Life (1965-1989)'
 created: 2026-09-06
 modified: 2026-09-06
 version: '1.0'
 technique:
-  T0151:
-    en: Imposition of Alien Governance
-    uk: Встановлення чужорідного управління
-    ru: Установление чужеродного управления
-people: nokhchi
+  T0151: Imposition of Alien Governance
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Po návratu Čečenců a Ingušů z vyhnanství SSSR nedovoloval původním obyvatelům zastávat klíčové vedoucí posty v orgánech moci a v průmyslu a vyhrazoval je ruským osadníkům.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: „Vedoucí posty (prvního tajemníka oblastního výboru KSSS [šéfa okupační správy regionu], ministra vnitra, republikového prokurátora, vedoucího KGB [předchůdkyně dnešní FSB], ministra financí, tajemníka grozenského městského výboru KSSS [šéfa města] a předsedy grozenského městského výkonného výboru [šéfa městské správy], vedoucího ‚Grozněfti‘, vojenského komisaře republiky a některé další) se vyhrazují ruským vedoucím pracovníkům“; pro Čečence a Inguše, kteří tvořili 70 % obyvatelstva, „bylo rezervováno přibližně 30 % funkcí“(Citation: 125).
+    Podle dopisu 26 komunistů z roku 1972, který historici citují, „na začátku 70. let z 60 ministerstev a úřadů Rady ministrů ČIASSR [Čečensko-ingušské republiky] vedli Čečenci a Inguši pouhých 17. Ve většině venkovských okresů byli prvními tajemníky okresních výborů [šéfy okresů] Rusové“(Citation: 125).
+    Historici píší: „Právě proto ÚV KSSS [ústřední moc v Moskvě] neustále posílá do Čečensko-Ingušska nové první tajemníky oblastního výboru [šéfy regionu]“ - v letech 1966-1989 to byli Aprjatkin, Vlasov a Fotějev, poslaní z jiných oblastí(Citation: 125).
+    Když Inguši na mítinku v lednu 1973 požadovali, aby se do vedoucích funkcí brali místní, vedoucí představitel okupační správy regionu Bokov odpověděl na schůzi stranických pracovníků 21. ledna: „Ve svých vystoupeních zacházeli tak daleko, že je tu prý třeba provést opatření, aby se počítalo s vedoucími kádry z řad Čečenců a Ingušů, tedy provést korenizaci“(Citation: 638).
+    Historička A. B. Kuzněcovová píše podle slov svědka B. Ch. Torijeva: „Čečenci a Inguši byli při přijímání do KSSS vystaveni kruté diskriminaci – přijímali je jen z řad dělníků, a proto ti, kdo zastávali inženýrská místa, museli jít pracovat do továrny jako dělníci, aby mohli vstoupit do strany“(Citation: 265).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že teprve do poloviny 80. let se Čečenci a Inguši postavili do čela 155 vesnických sovětů ze 194 a 11 městských a okresních sovětů z 19, zatímco „ruské nomenklatuře zůstávaly nejvýznamnější posty na střední a republikové úrovni a také vedení Grozného a oblastního výboru KSSS“(Citation: 125).
+    Historici píší, že 1. července 1989 okupační správa regionu na své schůzi „poprvé v celých dějinách čečensko-ingušské stranické organizace odmítl kandidaturu navrženou ÚV KSSS (N. I. Semenova) a zvolil prvním tajemníkem Dokku Zavgajeva“(Citation: 125).
   en: |-
     After the return of the Chechens and the Ingush from exile the USSR did not let the indigenous inhabitants hold key leading posts in government and industry, reserving them for Russian settlers.
     Historians Ya.
@@ -40,6 +37,15 @@ description:
     Z. Akhmadov and E. Kh.
     Khasmagomadov write that only by the mid-1980s did Chechens and Ingush head 155 of the 194 village soviets and 11 of the 19 city and district soviets, while "the most significant posts at the middle and republican level, as well as the leadership of Grozny and of the regional committee of the CPSU, remained with the Russian nomenklatura"(Citation: 125).
     The historians write that on 1 July 1989 the region's occupation administration at its meeting "for the first time in the entire history of the Chechen-Ingush party organisation rejected the candidate proposed by the CC of the CPSU (N. I. Semenov) and elected Doku Zavgaev first secretary"(Citation: 125).
+  pl: |-
+    Po powrocie Czeczenów i Inguszów z zesłania ZSRR nie pozwalał rdzennym mieszkańcom zajmować kluczowych stanowisk kierowniczych we władzach i w przemyśle, rezerwując je dla rosyjskich osadników.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: „Czołowe stanowiska (pierwszego sekretarza obkomu KPZR [szefa okupacyjnej administracji regionu], ministra spraw wewnętrznych, prokuratora republiki, szefa KGB [poprzednika dzisiejszej FSB], ministra finansów, sekretarza groznieńskiego gorkomu KPZR [szefa miasta] i przewodniczącego groznieńskiego gorispołkomu [szefa administracji miejskiej], szefa «Groznieftu», komisarza wojskowego republiki i niektóre inne) są zastrzeżone dla rosyjskich kierowników”; dla Czeczenów i Inguszów, stanowiących 70 % ludności, „rezerwowano mniej więcej 30% stanowisk”(Citation: 125).
+    Według listu 26 komunistów z 1972 roku, który cytują historycy, „na początku lat 70. spośród 60 ministerstw i urzędów Rady Ministrów CzIASRR [republiki czeczeńsko-inguskiej] na czele zaledwie 17 stali Czeczeni i Ingusze. W większości rejonów wiejskich pierwszymi sekretarzami rajkomów [szefami rejonów] byli Rosjanie”(Citation: 125).
+    Historycy piszą: „Właśnie dlatego KC KPZR [władza centralna w Moskwie] stale kieruje do Czeczeno-Inguszetii nowych pierwszych sekretarzy obkomu [szefów regionu]” - w latach 1966-1989 byli to przysłani z innych obwodów Apriatkin, Własow i Fotiejew(Citation: 125).
+    Kiedy Ingusze na wiecu w styczniu 1973 roku zażądali, by na stanowiska kierownicze brać miejscowych, członek kierownictwa okupacyjnej administracji regionu Bokow odpowiedział na zebraniu pracowników partyjnych 21 stycznia: „Posuwali się w swoich wystąpieniach do tego, że trzeba tu przeprowadzić akcję, żeby uwzględniać kadrę kierowniczą spośród Czeczenów i Inguszów, czyli przeprowadzić korienizację”(Citation: 638).
+    Historyczka A. B. Kuzniecowa pisze na podstawie słów świadka B. Ch. Torijewa: „Czeczeni i Ingusze byli brutalnie dyskryminowani przy przyjmowaniu do KPZR – przyjmowano ich tylko spośród robotników, przez co ci, którzy mieli stanowiska inżynierskie, byli zmuszeni iść do fabryki jako robotnicy, żeby móc wstąpić do partii”(Citation: 265).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że Czeczeni i Ingusze dopiero w połowie lat 80. stanęli na czele 155 rad wiejskich ze 194 oraz 11 rad miejskich i rejonowych z 19, a „w rękach rosyjskiej nomenklatury pozostawały najważniejsze stanowiska szczebla średniego i republikańskiego, a także kierownictwo Groznego i komitetu obwodowego KPZR”(Citation: 125).
+    Historycy piszą, że 1 lipca 1989 roku okupacyjna administracja regionu na swoim zebraniu „po raz pierwszy w całej historii czeczeńsko-inguskiej organizacji partyjnej odrzuciła zaproponowaną przez KC KPZR kandydaturę (N. I. Siemionowa) i wybrała na pierwszego sekretarza Dokku Zawgajewa”(Citation: 125).
   uk: |-
     Після повернення чеченців та інгушів із заслання СРСР не давав корінним жителям обіймати ключові керівні посади у владі та промисловості, закріплюючи їх за російськими переселенцями.
     Історики Я. З. Ахмадов та Е. Х. Хасмагомадов пишуть: «Провідні посади (першого секретаря обкому КПРС [глави окупаційної адміністрації регіону], міністра МВС, республіканського прокурора, керівника КДБ [попередниці сучасної ФСБ], міністра фінансів, секретаря Грозненського міськкому КПРС [глави міста] і голови Грозненського міськвиконкому [глави міської адміністрації], керівника «Грознафти», військового комісара республіки та деякі ін.) закріплюються за російськими керівниками»; за чеченцями та інгушами при 70 % населення «резервувалося приблизно 30% посад»(Citation: 125).

@@ -1,36 +1,30 @@
 type: procedure
 id: C1167.T0117.001
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0117.001:
-    en: Migratory Replacement
-    uk: Міграційне заміщення
-    ru: Миграционное замещение
-people: nokhchi
+  T0117.001: Migratory Replacement
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Kozácké stanice dál vyrůstaly na místech čečenských aulů: v letech 1856-1857 byla na místě vesnice Čurt-Togi postavena stanice Petropavlovskaja - historici J. Z. Achmadov a E. Ch. Chasmagomadov uvádějí tuto dvojici v celkovém výčtu: „vesnice Čurt-Togi - stanice Petropavlovskaja (1856)“(Citation: 125).
+    Metodu téhož roku písemně potvrdil generál Muravjov, vrchní velitel na Kavkaze: „upevňovat naši nadvládu stanicemi přesouvanými vpřed - je způsob již s užitkem vyzkoušený a neměl by se měnit“(Citation: 125).
   en: |-
     Cossack stanitsas continued to rise on the sites of Chechen auls: in 1856-1857 on the site of the village Churt-Togi the stanitsa Petropavlovskaya was planted - historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov give the pair in their general series: "the village of Churt-Togi - the stanitsa Petropavlovskaya (1856)"(Citation: 125).
     The method was confirmed in writing the same year by General Muravyov, commander-in-chief in the Caucasus: "to consolidate our dominion by stanitsas moved forward - is a method already tried with profit, and it should not be changed"(Citation: 125).
+  pl: |-
+    Kozackie stanice dalej powstawały w miejscach czeczeńskich aułów: w latach 1856-1857 na miejscu wsi Czurt-Togi postawiono stanicę Pietropawłowskaja - historycy J. Z. Achmadow i E. Ch. Chasmagomadow podają tę parę we wspólnym szeregu: „wieś Czurt-Togi - stanica Pietropawłowskaja (1856 r.)”(Citation: 125).
+    Metodę w tym samym roku potwierdził na piśmie generał Murawjow, głównodowodzący na Kaukazie: „utrwalać nasze panowanie stanicami przesuwanymi naprzód - to sposób już z pożytkiem wypróbowany i nie należy go zmieniać”(Citation: 125).
   uk: |-
     Козачі станиці продовжували вставати на місцях чеченських аулів: у 1856-1857 роках на місці селища Чурт-Тогі поставлено станицю Петропавловську - історики Я. З. Ахмадов і Е. Х. Хасмагомадов дають пару в загальному ряду: «селище Чурт-Тогі - станиця Петропавловська (1856 р.)»(Citation: 125).
     Метод того ж року підтвердив письмово генерал Муравйов, головнокомандувач на Кавказі: «зміцнювати панування наше переселюваними вперед станицями - є спосіб, уже з користю випробуваний, і його не слід змінювати»(Citation: 125).

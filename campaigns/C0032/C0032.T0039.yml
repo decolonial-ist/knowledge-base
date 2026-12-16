@@ -1,31 +1,21 @@
 type: procedure
 id: C0032.T0039
 campaign:
-  C0032:
-    en: Russo-Turkish War and the Treaty of Küçük Kaynarca (1768–1774)
-    uk: Російсько-турецька війна та Кючук-Кайнарджійський договір (1768–1774)
-    ru: Русско-турецкая война и Кючук-Кайнарджийский договор (1768–1774)
+  C0032: Russo-Turkish War and the Treaty of Küçük Kaynarca (1768–1774)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0039:
-    en: Collusion with a Third Party Behind the People's Back
-    uk: Змова з третьою стороною за спиною народу
-    ru: Сговор с третьей стороной за спиной народа
-people: ukrainians
+  T0039: Collusion with a Third Party Behind the People's Back
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: 'Podpis Kučuk-kajnardžské smlouvy: diplomatické odříznutí Krymu od Osmanské říše prostřednictvím fiktivní „nezávislosti“ – „ani ruský dvůr, ani Osmanská Porta se nesmějí pod žádnou záminkou vměšovat ani do volby a nastolení zmíněného chána, ani do jejich domácích, politických, občanských a vnitřních záležitostí“(Citation: 146) – jako příprava následné anexe.'
   en: 'The signing of the Treaty of Küçük Kaynarca: the diplomatic severing of Crimea from the Ottoman Empire through fictitious "independence" – "neither the Russian court nor the Ottoman Porte shall interfere in the election and elevation of the said khan, nor in their domestic, political, civil, and internal affairs under any pretext"(Citation: 146) – in preparation for the subsequent annexation.'
+  pl: 'Podpisanie traktatu w Küczük Kajnardży: dyplomatyczne odcięcie Krymu od Imperium Osmańskiego przez fikcyjną „niepodległość” - „ani dwór rosyjski, ani Porta Ottomańska nie mają się wtrącać ani w wybór i wyniesienie wspomnianego chana, ani w ich sprawy domowe, polityczne, cywilne i wewnętrzne pod żadnym pozorem”(Citation: 146) - w ramach przygotowań do późniejszej aneksji.'
   uk: 'Підписання Кючук-Кайнарджійського договору: дипломатичне відсічення Криму від Османської імперії через фіктивну «незалежність» – «ні російський двір, ні Оттоманська Порта не мають втручатися як в обрання і возведення пом''янутого хана, так і в домашні, політичні, цивільні та внутрішні їхні справи під жодним виглядом»(Citation: 146) – у підготовку подальшої анексії.'
   ru: 'Подписание Кючук-Кайнарджийского договора: дипломатическое отсечение Крыма от Османской империи через фиктивную «независимость» – «ни российский двор, ни Оттоманская Порта не имеют вступаться как в избрание и возведение помянутого хана, так и в домашние, политические, гражданские и внутренние их дела ни под каким видом»(Citation: 146) – в подготовку последующей аннексии.'

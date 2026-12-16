@@ -4,25 +4,26 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Disinformation
-  uk: Дезінформація
-  ru: Дезинформация
+  TA0001: Legitimization of Domination
+  TA0004: Defense Impairment
+name: Disinformation
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou cíleně manipulovat informačním prostorem a provádět škodlivé vlivové operace (IO - Influence Operations, FIMI - Foreign Information Manipulation and Interference, FMI - Foreign Malign Influence).
+    Tato technika se používá ke koordinovanému vnášení lživých narativů na mezinárodní scénu, k podkopávání důvěry v demokratické instituce a k destabilizaci společnosti státu, který je obětí.
+    Informační vměšování má zkreslit vnímání reality, zakrýt fakta agrese a ochromit schopnost společnosti klást koordinovaný odpor.
+    Podrobněji tyto techniky popisuje specializovaný framework: [DISARM Framework](https://www.disarm.foundation/).
   en: |-
     Aggressors may carry out targeted manipulation of the information space and conduct malign influence operations (IO — Influence Operations, FIMI — Foreign Information Manipulation and Interference, FMI — Foreign Malign Influence).
     This technique is used for the coordinated injection of false narratives on the international stage, undermining trust in democratic institutions, and destabilizing the society of the victim state.
     Information interference is intended to distort the perception of reality, conceal the facts of aggression, and paralyze society's capacity for coordinated resistance.
     These techniques are covered in more detail in a specialized framework: [DISARM Framework](https://www.disarm.foundation/).
+  pl: |-
+    Agresorzy mogą celowo manipulować przestrzenią informacyjną i prowadzą szkodliwe operacje wpływu (IO - Influence Operations, FIMI - Foreign Information Manipulation and Interference, FMI - Foreign Malign Influence).
+    Tę technikę stosuje się do skoordynowanego wprowadzania do obiegu fałszywych narracji na arenie międzynarodowej, podważania zaufania do instytucji demokratycznych i destabilizowania społeczeństwa państwa-ofiary.
+    Ingerencja informacyjna ma zniekształcić postrzeganie rzeczywistości, ukryć fakty agresji i sparaliżować zdolność społeczeństwa do skoordynowanego oporu.
+    Bardziej szczegółowo techniki te opisuje wyspecjalizowany framework: [DISARM Framework](https://www.disarm.foundation/).
   uk: |-
     Агресори можуть здійснювати цілеспрямоване маніпулювання інформаційним простором і проводити зловмисні операції впливу (IO — Influence Operations, FIMI — Foreign Information Manipulation and Interference, FMI — Foreign Malign Influence).
     Ця техніка застосовується для скоординованого вкидання неправдивих наративів на міжнародній арені, підриву довіри до демократичних інституцій та дестабілізації суспільства держави-жертви.

@@ -3,17 +3,20 @@ id: C1124
 created: 2026-06-18
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1691-01-01
 first_seen_citation:
 - '94'
 last_seen: 1700-12-31
 contributors: []
-name:
-  en: Punitive Raids and the Economic Strangulation of the Nokhchi (1691–1700)
-  uk: Каральні рейди та економічне удушення Нохчі (1691–1700)
-  ru: Карательные рейды и экономическое удушение нохчи (1691–1700)
+name: Punitive Raids and the Economic Strangulation of the Nokhchi (1691–1700)
 description:
+  cs: |-
+    Na konci 17. století Moskevské carství vyvíjelo na společenství Nochčiů nepřetržitý silový, diplomatický a ekonomický tlak.
+    V odpověď na spojenectví původního obyvatelstva s ruskými kozáky starověrci vedla pravidelná armáda ozbrojené operace: historik J. Z. Achmadov konstatuje, že v letech 1691–1700 „byly ze strany carských úřadů proti kozákům-buřičům a jejich spojencům horalům v odvetu podnikány trestné výpravy“(Citation: 94), a zaznamenává „odvetné trestné nájezdy carských sil“(Citation: 94).
+    Souběžně diplomatický aparát rozšiřoval právní kontrolu nad regionem a v roce 1696 formálně stvrdil „vyjádření patronátu Ruska nad Bragunským knížectvím v Čečensku“(Citation: 94).
+    Silové metody doplňoval oficiální fiskální tlak: historik Š. B. Achmadov zdůrazňuje, že „Okočané (Čečenci-Akkinci) žijící ve městě Těrki museli povinně platit clo za různé zboží a výrobky, které vyváželi na prodej svým krajanům do Čečenska a Ingušska“(Citation: 66).
+    Ekonomické škrcení zhoršovala zvůle místní okupační správy: dodává, že „úplatnost vojevodů a jejich braní úplatků, když si dovolovali velké zneužívání moci, - to vše byl jev zdaleka ne nový“(Citation: 66).
   en: |-
     At the end of the 17th century, the Tsardom of Muscovy exerted continuous military, diplomatic, and economic pressure on the societies of the Nokhchi.
     In response to the alliance of the Indigenous population with Russian Old Believer Cossacks, the regular army conducted armed operations: the historian Ya.
@@ -22,6 +25,13 @@ description:
     Military methods were supplemented by official fiscal pressure: the historian Sh.
     B. Akhmadov emphasizes that «the Okochans (Akkin Chechens) living in the town of Terki were obligated without exception to pay duties on the various goods and wares they took out for sale to their compatriots in Chechnya and Ingushetia»(Citation: 66).
     The economic strangulation was aggravated by the arbitrariness of the local occupation administration: he adds that «the venality and bribe-taking of the voivodes, who permitted themselves great abuses — all this was a phenomenon far from new»(Citation: 66).
+  pl: |-
+    Pod koniec XVII wieku Carstwo Moskiewskie wywierało na społeczności Nochczi nieustanny nacisk siłowy, dyplomatyczny i gospodarczy.
+    W odpowiedzi na sojusz ludności rdzennej z rosyjskimi Kozakami-staroobrzędowcami armia regularna prowadziła operacje zbrojne: historyk J. Z. Achmadow stwierdza, że w latach 1691–1700 „władze carskie w odwecie urządzały ekspedycje karne przeciwko zbuntowanym Kozakom i ich sojusznikom, góralom”(Citation: 94), i odnotowuje „odwetowe rajdy karne sił carskich”(Citation: 94).
+    Równolegle aparat dyplomatyczny rozszerzał prawną kontrolę nad regionem i w 1696 roku sformalizował „wyrażenie przez Rosję protekcji nad Księstwem Braguńskim w Czeczenii”(Citation: 94).
+    Metody siłowe uzupełniał oficjalny nacisk fiskalny: historyk Sz.
+    B. Achmadow podkreśla, że „Okoczanie (Czeczeni-Akkińcy) mieszkający w mieście Terki musieli obowiązkowo płacić cło od różnych towarów i wyrobów, które wywozili na sprzedaż do swoich rodaków w Czeczenii i Inguszetii”(Citation: 66).
+    Gospodarcze dławienie pogłębiała samowola miejscowej administracji okupacyjnej: dodaje on, że „przekupność i łapownictwo wojewodów, którzy pozwalali sobie na wielkie nadużycia, - wszystko to nie było bynajmniej zjawiskiem nowym”(Citation: 66).
   uk: |-
     Наприкінці XVII століття Московське царство здійснювало безперервний силовий, дипломатичний та економічний тиск на суспільства Нохчі.
     У відповідь на союз корінного населення з російськими козаками-розкольниками регулярна армія проводила збройні операції: історик Я. З. Ахмадов констатує, що в 1691–1700 роках «з боку царської влади на козаків-бунтівників та їхніх союзників-горців у відплату здійснювалися каральні експедиції»(Citation: 94) і фіксує «відповідні каральні рейди царських сил»(Citation: 94).

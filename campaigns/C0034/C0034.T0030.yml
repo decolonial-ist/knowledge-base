@@ -1,35 +1,27 @@
 type: procedure
 id: C0034.T0030
 campaign:
-  C0034:
-    en: Administrative Dismantling and Enserfment of the Left Bank (1781–1786)
-    uk: Адміністративний демонтаж і закріпачення Лівобережжя (1781–1786)
-    ru: Административный демонтаж и закрепощение Левобережья (1781–1786)
+  C0034: Administrative Dismantling and Enserfment of the Left Bank (1781–1786)
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0030:
-    en: Administrative-Territorial Division
-    uk: Адміністративно-територіальний поділ
-    ru: Административно-территориальное деление
-people: ukrainians
+  T0030: Administrative-Territorial Division
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Zrušení kozáckého plukovního zřízení a rozdrobení Levobřeží na imperiální místodržitelství: Kyjevské místodržitelství bylo zřízeno osobním ukazem pro Senát z 16. září 1781 (PSZRI, 1. sbírka, sv. XXI, č. 15.228; provedení nařízeno od listopadu)(Citation: 397)(Citation: 391), „který s konečnou platností zrušil zbytky autonomie Hetmanátu a jeho plukovně-setninové správně-politické a vojenské zřízení“(Citation: 192); týmž ukazem byla zřízena Černihivské a Novhorod-Siverské místodržitelství.'
   en: |-
     The abolition of the Cossack regimental order and the division of the Left Bank into imperial viceroyalties: the Kyiv Viceroyalty was established by the nominal decree to the Senate of September 16, 1781 (PSZRI, coll.
     1, vol.
     XXI, no. 15,228; execution ordered from November)(Citation: 397)(Citation: 391), "which finally abolished the remnants of the Hetmanate's autonomy and its regimental-sotnia administrative-political and military order"(Citation: 192); the same decree established the Chernihiv and Novhorod-Siverskyi viceroyalties.
+  pl: |-
+    Zniesienie kozackiego ustroju pułkowego i rozdrobnienie Lewobrzeża na imperialne namiestnictwa: namiestnictwo kijowskie ustanowiono imiennym ukazem do Senatu z 16 września 1781 roku (PSZRI, zbiór 1, t.
+    XXI, № 15.228; wykonanie nakazano od listopada)(Citation: 397)(Citation: 391), „który ostatecznie zniósł resztki autonomii Hetmańszczyzny i jej pułkowo-sotniowy ustrój administracyjno-polityczny i wojskowy”(Citation: 192); tym samym ukazem ustanowiono namiestnictwa czernihowskie i nowogrodzko-siewierskie.
   uk: |-
     Скасування козацького полкового устрою та дроблення Лівобережжя на імперські намісництва: Київське намісництво засновано іменним указом Сенату від 16 вересня 1781 року (ПСЗРІ, зібр.
     1-ше, т. XXI, № 15.228; виконати приписано з листопада)(Citation: 397)(Citation: 391), «що остаточно скасував залишки автономії Гетьманщини та її полково-сотенний адм.-політ. і військ. устрій»(Citation: 192); тим самим указом засновано Чернігівське та Новгород-Сіверське намісництва.

@@ -1,34 +1,28 @@
 type: procedure
 id: C0085.T0101
 campaign:
-  C0085:
-    en: Postwar Ideological Terror ("Zhdanovshchina") (1946–1953)
-    uk: Повоєнний ідеологічний терор («Жданівщина») (1946–1953)
-    ru: Послевоенный идеологический террор («Ждановщина») (1946–1953)
+  C0085: Postwar Ideological Terror ("Zhdanovshchina") (1946–1953)
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0101:
-    en: Censorship
-    uk: Цензура
-    ru: Цензура
-people: ukrainians
+  T0101: Censorship
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0021:
-    en: Propaganda
-    uk: Пропаганда
-    ru: Пропаганда
+  S0021: Propaganda
 contributors: []
 description:
+  cs: |-
+    Totální ideologická kontrola nad uměním a tiskem, zákazy děl a očerňování spisovatelů za domnělý „buržoazní nacionalismus“.
+    Kampaň skončila rozsudkem v případu Židovského antifašistického výboru: „18. července 1952 vyneslo Vojenské kolegium Nejvyššího soudu SSSR rozsudek smrti nad 13 osobami, mezi nimi nad 5 rodáky z Ukrajiny, známými židovskými spisovateli a básníky“(Citation: 189).
   en: |-
     Total ideological control over art and the press, the banning of works and the vilification of writers for alleged "bourgeois nationalism."
     The campaign culminated in the verdict in the case of the Jewish Anti-Fascist Committee: "on July 18, 1952 the Military Collegium of the USSR Supreme Court passed death sentences on 13 people, including 5 natives of Ukraine, well-known Jewish writers and poets"(Citation: 189).
+  pl: |-
+    Totalna kontrola ideologiczna nad sztuką i prasą, zakazywanie utworów i szkalowanie pisarzy za rzekomy „burżuazyjny nacjonalizm”.
+    Kampania zakończyła się wyrokiem w sprawie Żydowskiego Komitetu Antyfaszystowskiego: „18 lipca 1952 Kolegium Wojskowe Sądu Najwyższego ZSRR wydało wyrok śmierci na 13 osób, w tym na 5 osób pochodzących z Ukrainy, znanych żydowskich pisarzy i poetów”(Citation: 189).
   uk: |-
     Тотальний ідеологічний контроль над мистецтвом і пресою, заборона творів і цькування письменників за уявний «буржуазний націоналізм».
     Кампанія завершилася вироком у справі Єврейського антифашистського комітету: «18 лип. 1952 Військ. колегія Верховного Суду СРСР винесла смертний вирок 13 особам, у т. ч. 5 вихідцям з України, відомим єврейс. письменникам і поетам»(Citation: 189).

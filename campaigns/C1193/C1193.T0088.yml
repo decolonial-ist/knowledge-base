@@ -1,31 +1,59 @@
 type: procedure
 id: C1193.T0088
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0088:
-    en: Sham Treaties
-    uk: Фіктивні договори
-    ru: Фиктивные договоры
-people: nokhchi
+  T0088: Sham Treaties
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Rusko podepisovalo s Ičkerií a jejími vesnicemi dohody, podle nichž obránci odevzdávali zbraně a ruská vojska zůstávala v republice, a tyto dohody porušovalo.
+
+    Ruské delegace zapisovaly do dohod, že ruské útvary odcházejí z republiky postupně, jak Ozbrojené síly Ičkerie odevzdávají zbraně(Citation: 27)(Citation: 1127).
+    Zatímco probíhala jednání, ruský prezident Jelcin dekrety ponechával vojska v republice trvale(Citation: 1123)(Citation: 671).
+
+    14. června 1995 bojovníci Ozbrojených sil Ičkerie vzali rukojmí v Buďonnovsku, Ruskem ovládaném městě severozápadně od republiky, a požadovali ukončení války.
+    19. června Rusko zahájilo jednání s Ičkerií v Grozném(Citation: 27).
+    20. a 21. června delegace podepsaly protokoly, podle nichž ruská vojska odcházela z republiky okres po okrese(Citation: 1325)(Citation: 1319).
+    3. července ruský prezident Jelcin podepsal dekret č. 663: „Povolit dislokovat [rozmisťovat] trvale na území Čečenské republiky… vojenské útvary… Ozbrojených sil Ruské federace“(Citation: 1123).
+    27. července vedoucí ruské delegace, ministr pro národnostní záležitosti Michajlov, na jednáních v Grozném prohlásil, že Rusko „už nespojuje podpis dohody o vojenských otázkách s politickou dohodou a statusem Čečenska“(Citation: 27).
+    30. července delegace podepsaly dohodu o zastavení bojových akcí.
+    Armádu Ičkerie v ní nazvali „nezákonnými ozbrojenými formacemi“ a zapsali, že zbraně odevzdává nejdřív ona, potom Čečenci, kteří se zbraní střežili své vesnice, a potom všichni ostatní(Citation: 1580)(Citation: 1131).
+    Ruská vojska podle dohody odcházela „současně s odzbrojením“, kdežto brigáda vnitřních vojsk ruského ministerstva vnitra (předchůdců dnešní Rosgvardie) a brigáda ruské armády v republice zůstávaly.
+    Ruská delegace připsala k textu poznámku, že legislativa Ruska Ičkerii neuznává (více: „Zbavování subjektivity“)(Citation: 1580)(Citation: 1131).
+
+    Po dohodě začali bojovníci armády Ičkerie odevzdávat zbraně a vrátili se do svých vesnic, ale ruské útvary z republiky neodešly(Citation: 27)(Citation: 1127).
+    9. října 1995, deset týdnů po dohodě, Rusko obvinilo z atentátu na velitele okupačních vojsk Romanova stoupence Džochara Dudajeva, prezidenta Ičkerie, přerušilo jednání a nařídilo vojskům obnovit ofenzivu (více: „Přivlastnění statusu oběti agresorem“)(Citation: 27).
+
+    Na jaře 1996 velení okupačních vojsk a loutková vláda v Grozném podepisovaly s vesnicemi Ičkerie „Protokoly o míru a shodě“, podle nichž se vesnice zavazovala nepouštět k sobě bojovníky armády Ičkerie a Rusko slibovalo, že ji ušetří bojů(Citation: 27)(Citation: 681).
+    Do 28. března 1996 podle údajů francouzské agentury AFP takové protokoly podepsalo více než 120 vesnic(Citation: 1385).
+    Před podpisem ruská vojska vesnici obkličovala a ostřelovala ji (více: „Kolektivní tresty“)(Citation: 988).
+    Ruští letci bombardovali vesnice, které protokoly podepsaly (více: „Falešné záruky bezpečnosti“)(Citation: 27).
+
+    27. května 1996 předseda ruské vlády Černomyrdin a Zelimchan Jandarbijev, úřadující prezident Ičkerie, podepsali v Moskvě ujednání o zastavení palby(Citation: 27).
+    10. června v Nazrani, městě v Ingušsku ovládaném Ruskem, delegace Ruska a Ičkerie ujednání doplnily protokolem, v němž se Rusko zavázalo stáhnout svá vojska z republiky do konce srpna 1996(Citation: 1124).
+    25. června ruský prezident Jelcin dekretem č. 985 nařídil stáhnout do 1. září jen útvary čtyř vojenských okruhů, kdežto svazkům, které byly v republice rozmístěny trvale, budovat zázemí(Citation: 671).
+    9. července, šest dní poté, co Jelcin vyhrál volby ruského prezidenta, zahájili okupanti novou ofenzivu (více: „Falešné příměří“)(Citation: 27).
+    22. srpna, když Ozbrojené síly Ičkerie obklíčily okupanty v Grozném, generál Lebeď, tajemník Rady bezpečnosti Ruska, a Aslan Maschadov, náčelník Hlavního štábu Ozbrojených sil Ičkerie, podepsali ve vesnici Novyje Atagi jižně od Grozného dohodu o zastavení palby.
+    Rusko se v ní zavázalo stáhnout vojska z Grozného do 26. srpna a z celé republiky - do konce srpna, ale z města začalo odcházet 28. srpna(Citation: 697)(Citation: 1316)(Citation: 1127).
+
+    Ochránci lidských práv z Memorialu píší, že Rusko nebralo jednání s Ičkerií vážně(Citation: 27).
+
+    31. srpna 1996, poté co Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů(Citation: 1127), generál Lebeď a Aslan Maschadov podepsali v Chasavjurtu, městě v Dagestánu ovládaném Ruskem, mírové dohody.
+    Rusko a Ičkerie v nich zapsaly, že se při řešení sporných otázek zříkají síly a hrozeb silou.
+    Strany se dohodly, že do 31. prosince 2001 uzavřou dohodu o základech svých vztahů(Citation: 661).
+    Poslední ruská vojska odešla z republiky 31. prosince 1996, čtyři měsíce po lhůtě z dohody z vesnice Novyje Atagi(Citation: 27).
+    Tři roky po dohodách z Chasavjurtu Rusko Ičkerii znovu napadlo.
+    21. září 1999 začali ruští letci bombardovat Groznyj a 29. září ruská armáda vtrhla do republiky(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russia signed agreements with Ichkeria and its villages under which the defenders handed over their weapons while Russian troops stayed in the republic, and violated these agreements.
@@ -66,6 +94,46 @@ description:
     The last Russian troops left the republic on 31 December 1996, four months after the deadline in the agreement of Novye Atagi(Citation: 27).
     Three years after the agreements in Khasavyurt, Russia attacked Ichkeria again.
     On 21 September 1999, Russian pilots began bombing Grozny, and on 29 September the Russian army invaded the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Rosja podpisywała z Iczkerią i jej wsiami porozumienia, na mocy których obrońcy oddawali broń, a wojska rosyjskie zostawały w republice, i łamała te porozumienia.
+
+    Rosyjskie delegacje wpisywały do porozumień, że rosyjskie jednostki opuszczają republikę w miarę tego, jak Siły Zbrojne Iczkerii oddają broń(Citation: 27)(Citation: 1127).
+    Kiedy trwały rokowania, prezydent Rosji Jelcyn dekretami zostawiał wojska w republice na stałe(Citation: 1123)(Citation: 671).
+
+    14 czerwca 1995 roku bojownicy Sił Zbrojnych Iczkerii wzięli zakładników w Budionnowsku, kontrolowanym przez Rosję mieście na północny zachód od republiki, i zażądali przerwania wojny.
+    19 czerwca Rosja rozpoczęła rokowania z Iczkerią w Groznym(Citation: 27).
+    20 i 21 czerwca delegacje podpisały protokoły, na mocy których wojska rosyjskie opuszczały republikę rejon po rejonie(Citation: 1325)(Citation: 1319).
+    3 lipca prezydent Rosji Jelcyn podpisał dekret nr 663: „Zezwolić na dyslokowanie [rozmieszczanie] na stałe na terytorium Republiki Czeczeńskiej… jednostek wojskowych… Sił Zbrojnych Federacji Rosyjskiej”(Citation: 1123).
+    27 lipca szef rosyjskiej delegacji, minister do spraw narodowości Michajłow, oświadczył na rokowaniach w Groznym, że Rosja „nie wiąże już podpisania porozumienia w sprawach wojskowych z porozumieniem politycznym i statusem Czeczenii”(Citation: 27).
+    30 lipca delegacje podpisały porozumienie o zaprzestaniu działań wojennych.
+    Armię Iczkerii nazwano w nim „nielegalnymi formacjami zbrojnymi” i zapisano, że najpierw broń oddaje ona, potem Czeczeni, którzy z bronią strzegli swoich wsi, potem wszyscy pozostali(Citation: 1580)(Citation: 1131).
+    Wojska rosyjskie według porozumienia odchodziły „jednocześnie z rozbrojeniem”, a brygada wojsk wewnętrznych MSW Rosji (poprzedników dzisiejszej Rosgwardii) i brygada armii rosyjskiej zostawały w republice.
+    Rosyjska delegacja dopisała do tekstu uwagę, że ustawodawstwo Rosji nie uznaje Iczkerii (więcej: „Pozbawianie podmiotowości”)(Citation: 1580)(Citation: 1131).
+
+    Po porozumieniu bojownicy armii Iczkerii zaczęli oddawać broń i wrócili do swoich wsi, a rosyjskie jednostki nie opuściły republiki(Citation: 27)(Citation: 1127).
+    9 października 1995 roku, dziesięć tygodni po porozumieniu, Rosja oskarżyła o zamach na dowódcę wojsk okupacyjnych Romanowa zwolenników Dżochara Dudajewa, prezydenta Iczkerii, zawiesiła rokowania i rozkazała wojskom wznowić ofensywę (więcej: „Przywłaszczanie statusu ofiary przez agresora”)(Citation: 27).
+
+    Wiosną 1996 roku dowództwo wojsk okupacyjnych i marionetkowy rząd w Groznym podpisywały ze wsiami Iczkerii „Protokoły o pokoju i zgodzie”, na mocy których wieś zobowiązywała się nie wpuszczać do siebie bojowników armii Iczkerii, a Rosja obiecywała oszczędzić jej walk(Citation: 27)(Citation: 681).
+    Do 28 marca 1996 roku, według danych francuskiej agencji AFP, takie protokoły podpisało ponad 120 wsi(Citation: 1385).
+    Przed podpisaniem wojska rosyjskie okrążały wieś i ostrzeliwały ją (więcej: „Kary zbiorowe”)(Citation: 988).
+    Rosyjscy lotnicy bombardowali wsie, które podpisały protokoły (więcej: „Fałszywe gwarancje bezpieczeństwa”)(Citation: 27).
+
+    27 maja 1996 roku szef rządu Rosji Czernomyrdin i Zelimchan Jandarbijew, pełniący obowiązki prezydenta Iczkerii, podpisali w Moskwie porozumienie o zawieszeniu broni(Citation: 27).
+    10 czerwca w Nazrani, mieście w kontrolowanej przez Rosję Inguszetii, delegacje Rosji i Iczkerii uzupełniły je protokołem, w którym Rosja zobowiązała się wycofać swoje wojska z republiki do końca sierpnia 1996 roku(Citation: 1124).
+    25 czerwca prezydent Rosji Jelcyn dekretem nr 985 kazał wycofać do 1 września tylko jednostki czterech okręgów wojskowych, a formacje, które stały w republice na stałe, urządzać na miejscu(Citation: 671).
+    9 lipca, sześć dni po tym, jak Jelcyn wygrał wybory prezydenta Rosji, okupanci rozpoczęli nową ofensywę (więcej: „Fałszywy rozejm”)(Citation: 27).
+    22 sierpnia, kiedy Siły Zbrojne Iczkerii okrążyły okupantów w Groznym, generał Lebiedź, sekretarz Rady Bezpieczeństwa Rosji, i Asłan Maschadow, szef Sztabu Głównego Sił Zbrojnych Iczkerii, podpisali w Nowych Atagach, wsi na południe od Groznego, porozumienie o zawieszeniu broni.
+    Rosja zobowiązała się w nim wycofać wojska z Groznego do 26 sierpnia, a z całej republiki - do końca sierpnia, ale zaczęła opuszczać miasto 28 sierpnia(Citation: 697)(Citation: 1316)(Citation: 1127).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że Rosja nie traktowała poważnie rokowań z Iczkerią(Citation: 27).
+
+    31 sierpnia 1996 roku, po tym jak Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów(Citation: 1127), generał Lebiedź i Asłan Maschadow podpisali w Chasawjurcie, mieście w kontrolowanym przez Rosję Dagestanie, porozumienia pokojowe.
+    Rosja i Iczkeria zapisały w nich wyrzeczenie się siły i gróźb użycia siły przy rozstrzyganiu spornych kwestii.
+    Strony uzgodniły, że zawrą porozumienie o podstawach swoich stosunków do 31 grudnia 2001 roku(Citation: 661).
+    Ostatnie wojska rosyjskie opuściły republikę 31 grudnia 1996 roku, cztery miesiące po terminie z porozumienia w Nowych Atagach(Citation: 27).
+    Trzy lata po porozumieniach w Chasawjurcie Rosja znów napadła na Iczkerię.
+    21 września 1999 roku rosyjscy lotnicy zaczęli bombardować Grozny, a 29 września armia rosyjska wtargnęła do republiki(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Росія підписувала з Ічкерією та її селами угоди, за якими захисники здавали зброю, а російські війська залишалися в республіці, і порушувала ці угоди.

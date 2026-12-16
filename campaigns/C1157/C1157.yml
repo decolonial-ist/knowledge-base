@@ -3,15 +3,21 @@ id: C1157
 created: 2026-07-15
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1836-08-27
 last_seen: 1836-08-27
 contributors: []
-name:
-  en: Coercion of Devastated Zandak into Subordination and Tribute by Colonel Pullo (1836)
-  uk: Примус зруйнованого Зандака до підпорядкування й податі полковником Пулло (1836)
-  ru: Принуждение разорённого Зандака к подчинению и подати полковником Пулло (1836)
+name: Coercion of Devastated Zandak into Subordination and Tribute by Colonel Pullo (1836)
 description:
+  cs: |-
+    23. srpna 1836 oddíl plukovníka Pulla zpustošil aul Zandak na řece Jaman-su, zajal obyvatele a odehnal dobytek (kampaň C1156).
+    Podřízení vesnice bylo naplánováno už samotným zpustošením: Pullo vypočítavě nechal část domů nespálenou, aby se rozdrcená vesnice měla kam vrátit prosit o „podrobení“.
+    V raportu generálu Petrovovi z 27. srpna 1836 přiznal: „Protože jsem si však byl jist, že obyvatelé Zandaku podle obecných pravidel Čečenců začnou po potrestání prosit o podrobení, a protože takové podrobení považuji za užitečné pro vládu, nenařídil jsem vesnici vypálit“(Citation: 126).
+    V témže raportu je zachycen mechanismus donucení: zpustošení Zandaku, který byl považován za nedobytný, „uvrhlo jak obyvatele vesnice, tak všechny, kdo žijí v jejím okolí, do strachu a sklíčenosti“(Citation: 126).
+    Pod tímto strachem se už 27. srpna 1836 staršinové zpustošené vesnice dostavili do pevnosti Groznaja s vynucenou prosbou o přijetí do poddanství; Rozen hlásil ministru války: „27. srpna se zandačtí staršinové dostavili k veliteli Sunženské linie s projevem podrobení, které od nich bylo stanoveným pořádkem také přijato“(Citation: 105).
+    „Podrobení“ se přijímalo jen za podmínek impéria: věrnost, úplný rozchod s vůdcem čečenského odporu Tašu-Hadžim, zákaz shromáždění, vydání ruských zajatců výměnou za obyvatele Zandaku, které vojska zajala při zpustošení vesnice, a placení daně podle sazby, kterou impérium stanovilo pro obce, jež považovalo za „podrobené“.
+    Pullo vypočítával: Zandačtí „se zavazují zůstat nám do budoucna věrní a nepřipustit ani nejmenší styk obyvatel s Tašav-Gadžim... nedovolovat u sebe buřičská srocení, dodat naše zajatce na výměnu za své, zajaté při zpustošení Zandaku, a platit stejně jako Auchovci a ostatní podrobené kmeny stanovenou daň“(Citation: 126).
+    Výsledek Pullo zhodnotil jako výhodu dobyvatele: „Všechny výše uvedené následky, které vzešly ze zpustošení Zandackých, nám přinesly důležité výhody“(Citation: 126).
   en: |-
     On 23 August 1836, the detachment of Colonel Pullo devastated the aul of Zandak on the Yaman-su river, taking inhabitants captive and driving away livestock (campaign C1156).
     The village's subordination was engineered by the devastation itself: Pullo calculatedly left some of the houses unburned so that the crushed village would have somewhere to return to beg for "submission".
@@ -21,6 +27,15 @@ description:
     "Submission" was accepted only on the empire's terms: loyalty, a complete break with Tashu-Hadji, the leader of the Chechen resistance, a ban on assemblies, the handover of Russian captives in exchange for the inhabitants of Zandak seized by the troops during the devastation of the village, and payment of tribute at the rate established by the empire for the societies it deemed "submissive".
     Pullo enumerated: the people of Zandak "pledge for the time to come to remain loyal to us, allowing the inhabitants not the slightest contact with Tashav-Hadji... not to permit rebellious gatherings among themselves, to deliver our captives in exchange for their own taken during the devastation of Zandak, and to pay, on a par with the Aukhovites and other submissive tribes, the established tribute"(Citation: 126).
     Pullo assessed the outcome as the conqueror's gain: "All the above-stated consequences arising from the devastation of the Zandak people have produced important advantages for us"(Citation: 126).
+  pl: |-
+    23 sierpnia 1836 roku oddział pułkownika Pułły spustoszył auł Zandak nad rzeką Jaman-su, wziął mieszkańców do niewoli i uprowadził bydło (kampania C1156).
+    Podporządkowanie wsi zaplanowano już w samym spustoszeniu: Pułło z wyrachowaniem zostawił część domów niespaloną, żeby rozgromiona wieś miała dokąd wrócić i prosić o „uległość”.
+    W raporcie dla generała Pietrowa z 27 sierpnia 1836 roku przyznał: „Będąc zaś pewien, że mieszkańcy Zandaku, zgodnie z ogólnymi zasadami Czeczenów, po ukaraniu zaczną prosić o uległość, i uważając ją za pożyteczną dla rządu, nie kazałem palić wsi”(Citation: 126).
+    W tym samym raporcie zapisano mechanizm przymusu: spustoszenie Zandaku, który uchodził za niezdobyty, „wprawiło zarówno mieszkańców wsi, jak i wszystkich żyjących w jej okolicy w strach i przygnębienie”(Citation: 126).
+    Pod wpływem tego strachu już 27 sierpnia 1836 roku starszyzna spustoszonej wsi stawiła się w twierdzy Groznaja z wymuszoną prośbą o przyjęcie w poddaństwo; Rosen meldował ministrowi wojny: „27 sierpnia starszyzna zandakowska stawiła się u dowódcy Linii Sunżeńskiej z wyrazami uległości, którą też w ustalonym trybie od niej przyjęto”(Citation: 105).
+    „Uległość” przyjmowano tylko na warunkach imperium: wierność, całkowite zerwanie z przywódcą czeczeńskiego oporu Taszu-Hadżim, zakaz zgromadzeń, wydanie rosyjskich jeńców w zamian za mieszkańców Zandaku, których wojska pojmały przy pustoszeniu wsi, i płacenie daniny według normy, którą imperium ustaliło dla społeczności uważanych przez nie za „uległe”.
+    Pułło wyliczał: mieszkańcy Zandaku „zobowiązują się na przyszłość pozostać nam wierni, nie dopuszczając mieszkańców nawet do najmniejszych kontaktów z Taszaw-Gadżim... nie pozwalać u siebie na buntownicze zgromadzenia, dostarczyć naszych jeńców na wymianę za swoich, wziętych przy spustoszeniu Zandaku, i płacić na równi z Auchowcami i innymi uległymi plemionami ustaloną daninę”(Citation: 126).
+    Wynik Pułło ocenił jako korzyść najeźdźcy: „Wszystkie wyżej wyłożone skutki, które wynikły ze zrujnowania mieszkańców Zandaku, przyniosły nam ważne korzyści”(Citation: 126).
   uk: |-
     23 серпня 1836 загін полковника Пулло зруйнував аул Зандак на річці Яман-су, захопивши в полон жителів і викравши худобу (кампанія C1156).
     Підпорядкування села було спроєктоване самим руйнуванням: Пулло розважливо залишив частину будинків неспаленою, щоб розгромленому селу було куди повернутися просити «покірності».

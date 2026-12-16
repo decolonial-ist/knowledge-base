@@ -1,34 +1,28 @@
 type: procedure
 id: C0033.T0021
 campaign:
-  C0033:
-    en: Military Liquidation of the Zaporozhian Sich (1775)
-    uk: Військова ліквідація Запорозької Січі (1775)
-    ru: Военная ликвидация Запорожской Сечи (1775)
+  C0033: Military Liquidation of the Zaporozhian Sich (1775)
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: ukrainians
+  T0021: Neutralization of the Opposition
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Zatčení a vyhnanství nejvyššího vedení Siče: „V červenci 1775, po zničení Nové Siče, byl Kalnyševskyj z nařízení císařovny Kateřiny II. zatčen a poslán do vězení Soloveckého kláštera“(Citation: 192).
+    Kalnyševskyj strávil ve vězení přes 25 let; roku 1801 byl formálně propuštěn a zemřel v klášteře.
   en: |-
     The arrest and exile of the Sich's top leadership: "In July 1775, after the destruction of the New Sich, by order of Empress Catherine II, Kalnyshevsky was arrested and sent to the prison of the Solovetsky monastery"(Citation: 192).
     Kalnyshevsky spent more than 25 years in confinement; formally freed in 1801, he died in the monastery.
+  pl: |-
+    Aresztowanie i zesłanie najwyższego kierownictwa Siczy: „W lipcu 1775, po zburzeniu Nowej Siczy, z rozkazu cesarzowej Katarzyny II Kalnyszewski został aresztowany i wysłany do więzienia Monasteru Sołowieckiego”(Citation: 192).
+    Kalnyszewski spędził w więzieniu ponad 25 lat; formalnie zwolniony w 1801 roku, umarł w monasterze.
   uk: |-
     Арешт і заслання вищого керівництва Січі: «В лип. 1775, після зруйнування Нової Січі, за розпорядженням імп. Катерини II К[алнишевського] було заарештовано і відправлено до в'язниці Соловецького монастиря»(Citation: 192).
     Калнишевський провів в ув'язненні понад 25 років; формально звільнений 1801 року, він помер у монастирі.

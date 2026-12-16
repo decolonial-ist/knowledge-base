@@ -1,31 +1,27 @@
 type: procedure
 id: C1179.T0022
 campaign:
-  C1179:
-    en: The Great Terror in Chechen-Ingushetia (1937-1940)
-    uk: Великий терор у Чечено-Інгушетії (1937-1940)
-    ru: Большой террор в Чечено-Ингушетии (1937-1940)
+  C1179: The Great Terror in Chechen-Ingushetia (1937-1940)
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: nokhchi
+  T0022: Terror
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Ráno po nočním zatýkání 31. července 1937 se byro oblastního výboru strany usneslo: uspořádat ve všech kolchozech schůze „s vysvětlením politické situace na vesnici“ a do 5. srpna - okresní a komsomolské schůze „o výsledcích operace“(Citation: 544).
+    3. srpna 1937 Ústřední výbor bolševické strany (ÚV VKS(b)) telegramem č. 1178 uložil oblastním výborům strany: zorganizovat „v každé oblasti po okresech 2-3 veřejné ukázkové procesy“ s určenými „škůdci zemědělství“ - „a průběh soudních procesů široce osvětlit v místním tisku“(Citation: 544).
+    Noviny „Grozněnskij rabočij“ psaly o veřejných soudech od srpna 1937 - 20. srpna pod titulkem: „Soud s bývalými vedoucími Čečingtorgu“(Citation: 544).
+    Od 11. září 1937 tytéž noviny tiskly obviňující články ve vlnách, den za dnem: 11. září: „Rozmotat buržoazně nacionalistické klubko“ - se zprávou o schůzi, kde „z 587 členů a 132 kandidátů strany přítomných na schůzi... vystoupilo 520 lidí“; 15. září: „Nepřátelé čečensko-ingušského lidu: vykořenit a úplně rozdrtit bandu buržoazních nacionalistů“; 16. září: „Nepřátelé lidu řádí v Čečingizdatu: vlčí smečku vede zarytý nacionalista Arsanukajev“; 17. září: „Odhalit a rozdrtit podlou bandu buržoazních nacionalistů! - takový je společný hlas stranických organizací Čečensko-Ingušska“; lidi noviny pranýřovaly jmenovitě - Gorčchanova, Salamova, Mechtijeva, Vachajeva, Okujeva, Chanijeva, Macijeva, Jandarova(Citation: 544).
+    27. září noviny otiskly oznámení: „Škůdci obilí: k nadcházejícím procesům“ - tři dny před reportáží o samotném soudu; 12. října pod titulkem: „Soud se škůdci z Arťomovského sila“ - noviny informovaly: „dělníci a ženy v domácnosti, kteří zaplnili sál, přivítali rozsudek bouřlivým potleskem“; 3. listopadu pod titulkem: „Soud se škůdci z 2. rafinerie ropy“(Citation: 544).
+    V březnu 1938 účastníci mítinku v Okťabrském obvodu Grozného žádali od Vojenského kolegia Nejvyššího soudu SSSR zastřelení „vzteklých fašistických psů“(Citation: 544), „Grozněnskij rabočij“ 11. března otiskl otevřený dopis pionýrů grozněnské školy č. 3 s požadavkem „fyzického zničení zdivočelých nepřátel lidu“(Citation: 547) a o soudu z 16.-26. března historik K. G. Dendijev píše: řízení ve věci „Buržoazně nacionalistické trockisticko-bucharinské kontrarevoluční skupiny Abastova, Kebijeva, Zarmajeva aj.“
+    „probíhalo ve veřejném zasedání, za účasti státního žalobce a orgánu obhajoby“ a obžalobu otiskl „Grozněnskij rabočij“(Citation: 544).
   en: |-
     On the morning after the night arrests of 31 July 1937 the bureau of the oblast committee of the party resolved: to hold meetings in all kolkhozes "with an explanation of the political situation in the countryside", and by 5 August - district and Komsomol meetings "on the results of the operation"(Citation: 544).
     On 3 August 1937 the Central Committee of the Bolshevik party (the TsK VKP(b)), by telegram No. 1178, obliged the oblast committees of the party: to organize "in each oblast, by districts, 2-3 open show trials" of assigned "wreckers of agriculture" - "covering the course of the trials widely in the local press"(Citation: 544).
@@ -33,6 +29,14 @@ description:
     From 11 September 1937 the same newspaper printed denunciations in waves, day after day: 11 September: "Untangle the Bourgeois-Nationalist Tangle" - with a report on a meeting at which "of the 587 members and 132 candidate members of the party present at the meeting... 520 people spoke"; 15 September: "Enemies of the Chechen-Ingush People: Root Out and Smash to the End the Band of Bourgeois Nationalists"; 16 September: "Enemies of the People Have the Run of Chechingizdat: the Wolf Pack Is Headed by the Dyed-in-the-Wool Nationalist Arsanukayev"; 17 September: "Expose and Smash the Vile Band of Bourgeois Nationalists! - Such Is the Common Voice of the Party Organizations of Chechen-Ingushetia"; the newspaper denounced people by name - Gorchkhanov, Salamov, Mekhtiev, Vakhayev, Okuyev, Khaniev, Matsiev, Yandarov(Citation: 544).
     On 27 September the newspaper printed an announcement: "Wreckers of Grain: Toward the Coming Trials" - three days before the report on the trial itself; on 12 October, under the headline: "The Trial of the Wreckers from the Artemovsky Elevator" - the newspaper reported: "the workers and housewives who filled the hall met the verdict with stormy applause"; on 3 November, under the headline: "The Trial of the Wreckers of the Second Oil Refinery"(Citation: 544).
     In March 1938 the participants of a rally in the Oktyabrsky district of Grozny demanded of the Military Collegium of the Supreme Court of the USSR the shooting of "rabid fascist dogs"(Citation: 544), "Groznensky Rabochy" on 11 March printed an open letter of the Pioneers of Grozny school No. 3 demanding "the physical annihilation of the bestial enemies of the people"(Citation: 547), and of the trial of 16-26 March the historian K. G. Dendiev writes: the proceedings in the case of the "Bourgeois-nationalist Trotskyite-Bukharinite counter-revolutionary group of Abastov, Kebiev, Zarmayev and others" "were heard in open session, with the participation of a state prosecutor and an organ of the defense", and the indictment was printed by "Groznensky Rabochy"(Citation: 544).
+  pl: |-
+    Rankiem po nocnych aresztowaniach 31 lipca 1937 roku biuro komitetu obwodowego partii postanowiło: przeprowadzić we wszystkich kołchozach zebrania „z wyjaśnieniem sytuacji politycznej na wsi”, a do 5 sierpnia - zebrania rejonowe i komsomolskie „o wynikach operacji”(Citation: 544).
+    3 sierpnia 1937 roku Komitet Centralny partii bolszewickiej (KC WKP(b)) telegramem nr 1178 zobowiązał komitety obwodowe partii: zorganizować „w każdym obwodzie w rejonach 2-3 otwarte procesy pokazowe” przeciw wyznaczonym „szkodnikom rolnictwa” - „szeroko relacjonując przebieg procesów sądowych w miejscowej prasie”(Citation: 544).
+    Gazeta „Groznienskij raboczij” relacjonowała otwarte procesy od sierpnia 1937 roku - 20 sierpnia pod tytułem: „Sąd nad byłymi kierownikami Czeczingtorgu”(Citation: 544).
+    Od 11 września 1937 roku ta sama gazeta drukowała oskarżenia falami, dzień po dniu: 11 września: „Rozplątać burżuazyjno-nacjonalistyczny kłębek” - ze sprawozdaniem z zebrania, na którym „z 587 członków i 132 kandydatów partii obecnych na zebraniu... głos zabrało 520 osób”; 15 września: „Wrogowie narodu czeczeno-inguskiego: wykorzenić i do końca rozgromić bandę burżuazyjnych nacjonalistów”; 16 września: „Wrogowie ludu panoszą się w Czeczingizdacie: wilczej zgrai przewodzi zatwardziały nacjonalista Arsanukajew”; 17 września: „Zdemaskować i rozgromić podłą bandę burżuazyjnych nacjonalistów! - taki jest wspólny głos organizacji partyjnych Czeczeno-Inguszetii”; ludzi gazeta oskarżała po nazwisku - Gorczchanowa, Sałamowa, Mechtijewa, Wachajewa, Okujewa, Chanijewa, Macijewa, Jandarowa(Citation: 544).
+    27 września gazeta wydrukowała zapowiedź: „Szkodnicy zbożowi: przed nadchodzącymi procesami” - na trzy dni przed relacją z samego procesu; 12 października pod tytułem: „Sąd nad szkodnikami z elewatora Artiomowskiego” - gazeta doniosła: „robotnicy i gospodynie domowe, którzy wypełnili salę po brzegi, przyjęli wyrok burzliwymi oklaskami”; 3 listopada pod tytułem: „Sąd nad szkodnikami z rafinerii ropy nr 2”(Citation: 544).
+    W marcu 1938 roku uczestnicy wiecu w rejonie Oktiabrskim Groznego żądali od Kolegium Wojskowego Sądu Najwyższego ZSRR rozstrzelania „wściekłych faszystowskich psów”(Citation: 544), „Groznienskij raboczij” 11 marca wydrukował list otwarty pionierów groznieńskiej szkoły nr 3 z żądaniem „fizycznego unicestwienia zezwierzęconych wrogów ludu”(Citation: 547), a o procesie z 16-26 marca historyk K. G. Dendijew pisze: sprawa „Burżuazyjno-nacjonalistycznej trockistowsko-bucharinowskiej grupy kontrrewolucyjnej Abastowa, Kebijewa, Zarmajewa i in.”
+    „była rozpatrywana na jawnym posiedzeniu, z udziałem oskarżyciela państwowego i organu obrony”, a akt oskarżenia wydrukował „Groznienskij raboczij”(Citation: 544).
   uk: |-
     Наступного ранку після нічних арештів 31 липня 1937 року бюро обласного комітету партії постановило: провести в усіх колгоспах збори «з роз'ясненням політичної обстановки на селі», а до 5 серпня - районні та комсомольські збори «про підсумки операції»(Citation: 544).
     3 серпня 1937 року Центральний комітет більшовицької партії (ЦК ВКП(б)) телеграмою № 1178 зобов'язав обласні комітети партії: організувати «в кожній області по районах 2-3 відкриті показові процеси» над призначеними «шкідниками сільського господарства» - «широко висвітливши хід судових процесів у місцевій пресі»(Citation: 544).

@@ -1,34 +1,28 @@
 type: procedure
 id: C1021.T0102
 campaign:
-  C1021:
-    en: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
-    uk: Знищення присунженських селищ Нохчі та зведення фортеці Грозної на їхньому місці (1817–1818)
-    ru: Уничтожение присунженских селений нохчи и возведение крепости Грозной на их месте (1817–1818)
+  C1021: Destruction of the Nokhchi Villages along the Sunzha and Construction of the Groznaya Fortress in Their Place (1817–1818)
 created: 2026-06-25
 modified: 2026-06-25
 version: '1.0'
 technique:
-  T0102:
-    en: Resource Exploitation
-    uk: Ресурсна експлуатація
-    ru: Ресурсная эксплуатация
-people: nokhchi
+  T0102: Resource Exploitation
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Pravidelná armáda Ruského impéria přenášela náklady na vnucenou vojenskou službu na samotné původní obyvatelstvo.
+    Imperiální generál Jermolov ve svých „Zápiscích“ dosvědčuje, že lidé povolávaní na příkaz byli vysíláni „s vlastní výzbrojí a na vlastní náklady“(Citation: 96).
   en: |-
     The Regular Army of the Russian Empire shifted the cost of the imposed military service onto the Indigenous population itself.
     Imperial general Yermolov testifies in his “Notes” that the men levied by requisition were sent out “with their own arms and at their own expense”(Citation: 96).
+  pl: |-
+    Armia regularna Imperium Rosyjskiego przerzucała koszty narzuconej służby wojskowej na samą ludność rdzenną.
+    Imperialny generał Jermołow w swoich „Zapiskach” zaświadcza, że ludzi wystawianych na żądanie wysyłano „z własnym uzbrojeniem i na własnym utrzymaniu”(Citation: 96).
   uk: |-
     Регулярна армія Російської імперії перекладала утримання нав’язаної військової служби на саме корінне населення.
     Імперський генерал Єрмолов у своїх «Записках» свідчить, що виставлювані за нарядом люди висилалися «з власним озброєнням і на своєму утриманні»(Citation: 96).

@@ -1,29 +1,17 @@
 type: procedure
 id: C1137.T0148
 campaign:
-  C1137:
-    en: '[NOT CONFIRMED - awaiting primary source] Tsitsianov''s Policy of Famine and Punitive Raids against the Nokhchi (1803-1805) [NOT CONFIRMED - awaiting primary source]'
-    uk: '[НЕ ПІДТВЕРДЖЕНО - очікує першоджерела] Ціціановська політика голоду та каральних рейдів проти Нохчі (1803-1805) [НЕ ПІДТВЕРДЖЕНО - очікує першоджерела]'
-    ru: '[НЕ ПОДТВЕРЖДЕНО - ждет первоисточника] Цициановская политика голода и карательных рейдов против нохчи (1803-1805) [НЕ ПОДТВЕРЖДЕНО - ждет первоисточника]'
+  C1137: '[NOT CONFIRMED - awaiting primary source] Tsitsianov''s Policy of Famine and Punitive Raids against the Nokhchi (1803-1805) [NOT CONFIRMED - awaiting primary source]'
 created: 2026-06-26
 modified: 2026-06-26
 version: '1.0'
 technique:
-  T0148:
-    en: Predatory Raids
-    uk: Розбійницькі набіги
-    ru: Разбойные набеги
-people: nokhchi
+  T0148: Predatory Raids
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: |-

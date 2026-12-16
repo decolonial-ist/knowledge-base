@@ -1,31 +1,21 @@
 type: procedure
 id: C0075.T0031
 campaign:
-  C0075:
-    en: Institutional Absorption through a "Military-Political Union" (1919–1921)
-    uk: Інституційне поглинання через «військово-політичний союз» (1919–1921)
-    ru: Институциональное поглощение через «военно-политический союз» (1919–1921)
+  C0075: Institutional Absorption through a "Military-Political Union" (1919–1921)
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
 technique:
-  T0031:
-    en: Restriction of Sovereignty
-    uk: Обмеження суверенітету
-    ru: Ограничение суверенитета
-people: ukrainians
+  T0031: Restriction of Sovereignty
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: 'Předání kontroly nad vojenskými záležitostmi, financemi, spoji a dopravními cestami ukrajinské republiky do rukou ústředních orgánů RSFSR(Citation: 22).'
   en: 'Transfer of control over the military affairs, finances, communications, and transport routes of the Ukrainian republic into the hands of the central bodies of the RSFSR(Citation: 22).'
+  pl: 'Przekazanie kontroli nad sprawami wojskowymi, finansami, łącznością i szlakami komunikacyjnymi republiki ukraińskiej w ręce centralnych organów RFSRR(Citation: 22).'
   uk: 'Передання контролю над військовими справами, фінансами, зв''язком і шляхами сполучення української республіки до рук центральних органів РРФСР(Citation: 22).'
   ru: 'Передача контроля над военными делами, финансами, связью и путями сообщения украинской республики в руки центральных органов РСФСР(Citation: 22).'

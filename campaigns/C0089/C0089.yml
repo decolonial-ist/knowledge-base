@@ -3,20 +3,27 @@ id: C0089
 created: 2026-04-27
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1972-01-01
 last_seen: 1985-12-31
 contributors: []
-name:
-  en: The "General Pogrom" of Human Rights Defenders and Punitive Psychiatry (1972–1985)
-  uk: «Генеральний погром» правозахисників і каральна психіатрія (1972–1985)
-  ru: «Генеральный погром» правозащитников и карательная психиатрия (1972–1985)
+name: The "General Pogrom" of Human Rights Defenders and Punitive Psychiatry (1972–1985)
 description:
+  cs: |-
+    Vrchol represí za V. Ščerbyckého.
+    Masové zatýkání členů Ukrajinské helsinské skupiny a disidentů: příznačný je osud básníka Vasyla Stuse, zatčeného v roce 1972 „spolu s dalšími ukrajinskými literáty a obránci lidských práv“ a podruhé v roce 1980 - už za účast v Helsinské skupině(Citation: 196).
+    K neutralizaci jinak smýšlejících se masově používala represivní psychiatrie - prohlašování zdravých lidí za šílence, aby je bylo možné časově neomezeně izolovat a mučit léky(Citation: 31).
+    Mnozí obránci lidských práv se na svobodu už nedostali: Stus „zemřel v karceru tábora zvláštního režimu VS-389/36“ v noci z 3. na 4. září 1985(Citation: 196).
   en: |-
     The apogee of repressions under V. Shcherbytsky.
     Mass arrests of members of the Ukrainian Helsinki Group and of dissidents: emblematic is the fate of the poet Vasyl Stus, arrested in 1972 "together with other Ukrainian writer-human rights defenders" and a second time in 1980 - for his participation in the Helsinki Group(Citation: 196).
     To neutralize dissenters, punitive psychiatry was applied on a mass scale - declaring healthy people insane in order to isolate them indefinitely and subject them to torture by medication(Citation: 31).
     Many human rights defenders never regained their freedom: Stus "died in the punishment cell of special-regime camp VS-389/36" on the night of September 3–4, 1985(Citation: 196).
+  pl: |-
+    Apogeum represji za rządów W. Szczerbyckiego.
+    Masowe aresztowania członków Ukraińskiej Grupy Helsińskiej i dysydentów: wymowny jest los poety Wasyla Stusa, aresztowanego w 1972 roku „razem z innymi ukraińskimi literatami broniącymi praw człowieka” i po raz drugi w 1980 roku - już za udział w Grupie Helsińskiej(Citation: 196).
+    Aby unieszkodliwić inaczej myślących, masowo stosowano psychiatrię represyjną - ogłaszanie zdrowych ludzi chorymi psychicznie, by bezterminowo ich izolować i torturować lekami(Citation: 31).
+    Wielu obrońców praw człowieka nigdy nie wyszło na wolność: Stus „zmarł w karcerze obozu o reżimie specjalnym WS-389/36” w nocy z 3 na 4 września 1985 roku(Citation: 196).
   uk: |-
     Апогей репресій за В. Щербицького.
     Масові арешти членів Української Гельсінської групи та дисидентів: показовою є доля поета Василя Стуса, заарештованого 1972 року «разом з ін. укр. літераторами-правозахисниками» і вдруге 1980-го - вже за участь у Гельсінській групі(Citation: 196).

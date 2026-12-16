@@ -1,31 +1,31 @@
 type: procedure
 id: C1171.T0052
 campaign:
-  C1171:
-    en: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
-    uk: 'Земельне пограбування: колоніальний переділ землі, малоземелля та козача колонізація Терської області (1860-1917)'
-    ru: 'Земельное ограбление: колониальный передел земли, малоземелье и казачья колонизация Терской области (1860-1917)'
+  C1171: 'Land plunder: the colonial repartition of land, land hunger and Cossack colonization of the Terek oblast (1860-1917)'
 created: 2026-08-04
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0052:
-    en: Expropriation of Resources
-    uk: Вилучення ресурсів
-    ru: Изъятие ресурсов
-people: nokhchi
+  T0052: Expropriation of Resources
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Podle přehledu historiků J. Z. Achmadova a E. Ch. Chasmagomadova bylo z 643 tisíc děsjatin (děsjatina - o něco víc než hektar) rovinného a podhorského Čečenska čečenským vesnicím ponecháno 347 tisíc, kozáckým stanicím předáno 222 tisíc - třetina, důstojníkům jako soukromým vlastníkům - 28 tisíc, opevněním - 17 tisíc, státní pokladně - asi 30 tisíc „rezervních“(Citation: 125).
+    Totéž dělení popsal úřad sám: Těrská zeměměřická správa, která počítala jen rovinnou část Velkého a Malého Čečenska (záběr užší než rovinné a podhorské Čečensko v přehledu historiků), shrnula: „Celá rovinná část Velkého a Malého Čečenska s přilehlým maločečenským lesem má rozlohu 271086 děsjatin. Z ní v různých dobách připadlo 6 kozáckým stanicím 650 děsjatin, Těrskému kozáckému vojsku 1560 děsjatin lesa, do soukromého vlastnictví bylo za zásluhy jednotlivých osob darováno 8645 děsjatin, městům a slobodám dáno 8266 děsjatin, 43 čečenským aulům přiděleno 234970 děsjatin, ve správě lesního úřadu bylo 16965 děsjatin. Volná půda tedy není…“(Citation: 251).
+    Lesy byly zkonfiskovány úplně: „v Čečensku a Ingušsku si carismus přivlastnil lesy o celkové rozloze 225,5 tisíce děsjatin (staly se ‚erárními‘) a dalších 33,5 tisíce děsjatin podél Sunži a jejích přítoků předal kozáckému vojsku. Lesy byly dány pod ozbrojenou stráž a nešťastné rolníky přistižené při kácení lesa stíhali těžkými tresty“(Citation: 125).
+    Horským aulům bylo podle historičky Z. Ch. Ibragimovové „zkonfiskováno ve prospěch státní pokladny 50989 děsjatin pastvin“ a potom byly tytéž pastviny předány obcím „za podmínek placeného užívání“(Citation: 251).
+    Brali i to, co si lidé vyklučili vlastníma rukama: v roce 1874 ve Veděnském okruhu vyzvali vlastníky 250 děsjatin pozemků vyklučených z lesa, aby na Korán přísahali, že klučení probíhalo se svolením obcí, - „v celém okruhu dokázal přísahat jen Š. Dolatmurzijev, obyvatel vesnice Belgatoj... všechny ostatní pozemky, jejichž vlastníci se ke své cti neodvážili křivě přísahat, byly prohlášeny za obecní“(Citation: 125); po povstání roku 1877 bylo obyvatelům Dyšni-Veděna odebráno 74 osvědčení k vyklučeným pozemkům „jako trest, za podporu povstalců“(Citation: 251).
+    V roce 1888 se čečenské obce obrátily s prosbou na císaře: stavební materiál a palivové dřevo jsou „nuceny kupovat od soukromých vlastníků nebo od státní pokladny, a dříve je užívaly zdarma“(Citation: 251).
+    V roce 1891 dostala Společnost Vladikavkazské železnice koncesi na odbočku ze železniční stanice Beslan přes Groznyj do Petrovsku(Citation: 460).
+    15. června 1891 Alexandr III. osobním ukazem ministru dopravy nařídil zábor půdy pro trať: „Poté, co jsme povolili stavbu Petrovské železnice namísto dříve určeného směru z Vladikavkazu do Petrovsku ve směru ze železniční stanice Beslan... do Petrovsku, nařizujeme: 1) učinit náležitá opatření k vyvlastnění... pozemků, které jsou k tomu účelu nezbytné“(Citation: 462).
+    Železniční těleso, nádraží a celé kolejové hospodářství se ocitly na pozemcích, které byly v té době vedeny jako majetek Těrského kozáckého vojska a stanice Grozněnskaja, - na téže rovinné půdě, která byla odebrána čečenským aulům a předána vojsku: historici J. Z. Achmadov a E. Ch. Chasmagomadov píší, že „železniční těleso (a tedy i nádraží a celé kolejové hospodářství) prošlo po pozemcích, které patřily Těrskému kozáckému vojsku“, a „grozněnské městské nádraží bylo postaveno na půdě stanice Grozněnskaja“(Citation: 125).
+    O ceně se smlouvalo mezi dráhou, městem a kozáky: městské úřady požadovaly „60 rublů za každý čtvereční sáh městských pozemků vyvlastňovaných pro stavbu nádraží, lokomotivního depa s dílnami, nákladového nádraží a příjezdových kolejí“, a kozáci ze stanice Grozněnskaja nabídli stavitelům svůj pozemek zdarma - počítali s tím, že po nádraží u nich vyrostou ropné rafinerie a další podniky(Citation: 125).
+    Peníze za vyvlastnění dostávali držitelé zabraného, čečenské obce se na tomto vyrovnání nepodílely.
   en: |-
     According to the summary by historians Ya.
     Z. Akhmadov and E. Kh.
@@ -43,6 +43,18 @@ description:
     Khasmagomadov write that "the railway trackbed (and, accordingly, the station and all the railway facilities) passed over lands belonging to the Terek Cossack Host", and "the Grozny city railway station was built on the land of the Groznenskaya stanitsa"(Citation: 125).
     The bargaining over the price went on between the railway, the town and the Cossacks: the town authorities demanded "60 rubles for every square sazhen of town land expropriated for the construction of the station, the locomotive depot with workshops, the goods station and the access tracks", while the Cossacks of the Groznenskaya stanitsa offered the builders their plot free of charge - counting on oil-refining and other enterprises rising around the station(Citation: 125).
     The money for the expropriation went to the holders of what had been seized; the Chechen communities had no part in that settlement.
+  pl: |-
+    Według zestawienia historyków J. Z. Achmadowa i E. Ch. Chasmagomadowa z 643 tysięcy dziesięcin (dziesięcina - nieco ponad hektar) równinnej i podgórskiej Czeczenii czeczeńskim wsiom zostawiono 347 tysięcy, kozackim stanicom przekazano 222 tysiące - jedną trzecią, oficerom jako prywatnym właścicielom - 28 tysięcy, fortom - 17 tysięcy, skarbowi państwa - około 30 tysięcy „zapasowych”(Citation: 125).
+    Ten sam podział urząd opisał sam: Terski Urząd Mierniczy, licząc samą tylko równinną część Wielkiej i Małej Czeczenii (zakres węższy niż równinna i podgórska Czeczenia w zestawieniu historyków), podsumował: „Cała równinna część Wielkiej i Małej Czeczenii, z przyległym lasem małoczeczeńskim, ma powierzchnię 271086 dziesięcin. Z niej w różnym czasie przeszło do 6 stanic kozackich 650 dziesięcin, do Terskiego Wojska Kozackiego 1560 dziesięcin lasu, nadano na własność prywatną za zasługi poszczególnych osób 8645 dziesięcin, oddano miastom i słobodom 8266 dziesięcin, 43 czeczeńskim aułom nadzielono 234970 dziesięcin, w zarządzie urzędu leśnego było 16965 dziesięcin. A zatem wolnych ziem nie ma…”(Citation: 251).
+    Lasy skonfiskowano w całości: „w Czeczenii i Inguszetii carat przywłaszczył sobie lasy o łącznej powierzchni 225,5 tysiąca dziesięcin (stały się «skarbowe») i jeszcze 33,5 tysiąca dziesięcin nad Sunżą i jej dopływami przekazał wojsku kozackiemu. Lasy brano pod zbrojną straż, a nieszczęsnych chłopów przyłapanych na wyrębie lasu ścigano ciężkimi karami”(Citation: 125).
+    Górskim aułom, według historyczki Z. Ch. Ibragimowej, „skonfiskowano na rzecz skarbu 50989 dziesięcin pastwisk”, a potem te same pastwiska przekazano wspólnotom „na warunkach użytkowania za czynsz”(Citation: 251).
+    Odbierano też to, co ludzie wykarczowali własnymi rękami: w 1874 roku w okręgu wiedieńskim właścicielom 250 dziesięcin działek wykarczowanych spod lasu zaproponowano, by przysięgli na Koran, że karczowali za zgodą wspólnot, - „w całym okręgu tylko Sz. Dołatmurzijew, mieszkaniec wsi Biełgatoj, mógł przysiąc... wszystkie pozostałe działki, których właściciele, co przynosi im zaszczyt, nie zaryzykowali fałszywej przysięgi, uznano za wspólnotowe”(Citation: 125); po powstaniu 1877 roku mieszkańcom Dyszni-Wiedieno odebrano 74 świadectwa na wykarczowane działki „jako karę, za poparcie powstańców”(Citation: 251).
+    W 1888 roku czeczeńskie wspólnoty zwróciły się z prośbą do cesarza: materiały budowlane i drewno na opał są „zmuszone kupować od prywatnych właścicieli albo od skarbu, a wcześniej korzystały z nich za darmo”(Citation: 251).
+    W 1891 roku Towarzystwo Kolei Władykaukaskiej dostało koncesję na odnogę od stacji Biesłan przez Grozny do Pietrowska(Citation: 460).
+    15 czerwca 1891 roku Aleksander III imiennym ukazem do ministra komunikacji nakazał zabór ziem pod trasę: „Zezwoliwszy na budowę Kolei Pietrowskiej, zamiast wcześniej wskazanego jej kierunku z Władykaukazu do Pietrowska, w kierunku od stacji Biesłan... do Pietrowska, rozkazujemy: 1) wydać stosowne zarządzenia w celu wywłaszczenia... ziem potrzebnych do tego celu”(Citation: 462).
+    Tor, stacja i całe zaplecze kolejowe znalazły się na ziemiach, które w tym czasie były zapisane na Terskie Wojsko Kozackie i stanicę Grozneńską, - na tej samej równinnej ziemi, którą odebrano czeczeńskim aułom i przekazano wojsku: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą, że „tor kolejowy (a więc także stacja i całe zaplecze kolejowe) przeszedł przez ziemie należące do Terskiego Wojska Kozackiego”, a „grozneński dworzec miejski zbudowano na ziemi stanicy Grozneńskiej”(Citation: 125).
+    Targ o cenę toczył się między koleją, miastem i Kozakami: władze miejskie zażądały „po 60 rubli za każdy sążeń kwadratowy ziem miejskich wywłaszczanych pod budowę dworca, lokomotywowni z warsztatami, stacji towarowej i torów dojazdowych”, a Kozacy ze stanicy Grozneńskiej zaproponowali budowniczym swoją działkę za darmo - licząc, że w ślad za stacją wyrosną u nich rafinerie ropy i inne przedsiębiorstwa(Citation: 125).
+    Pieniądze za wywłaszczenie dostawali posiadacze zagarniętej ziemi, czeczeńskie wspólnoty w tym rozliczeniu nie uczestniczyły.
   uk: |-
     За зведенням істориків Я. З. Ахмадова та Е. Х. Хасмагомадова, із 643 тисяч десятин (десятина - трохи більше гектара) рівнинної і передгірної Чечні чеченським селищам залишено 347 тисяч, козачим станицям передано 222 тисячі - третину, офіцерам-приватним власникам - 28 тисяч, укріпленням - 17 тисяч, скарбниці - близько 30 тисяч «запасних»(Citation: 125).
     Той самий розподіл відомство описало саме: Терське межове управління, рахуючи лише площинну частину Великої і Малої Чечні (охоплення вужче, ніж рівнинна і передгірна Чечня у зведенні істориків), підсумувало: «Уся площинна частина Великої і Малої Чечні, з прилеглим малочеченським лісом, становить площу 271086 десятин. З неї в різний час відійшло 6 козачим станицям 650 десятин, Терському козачому війську 1560 десятин лісу, надано у приватну власність за заслуги окремих осіб 8645 десятин, віддано містам і слободам 8266 десятин, 43 чеченським аулам наділено 234970 десятин, у віданні лісового відомства перебувало 16965 десятин. Таким чином, вільних земель немає…»(Citation: 251).

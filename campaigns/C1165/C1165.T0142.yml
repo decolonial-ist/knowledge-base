@@ -1,31 +1,30 @@
 type: procedure
 id: C1165.T0142
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0142:
-    en: Restriction of Settlement Geography
-    uk: Обмеження географії розселення
-    ru: Ограничение географии расселения
-people: nokhchi
+  T0142: Restriction of Settlement Geography
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Nadtěrečné Čečence (obyvatele levého břehu Těreku), kteří uprchli k povstalcům, impérium navždy zbavilo práva vrátit se domů.
+    „Zpráva kanceláře pro správu pokojných horalů“ (ne dříve než v červenci 1841) zaznamenává nařízení: „uprchlým Čečencům oznámit, že navždy pozbyli práva usazovat se na místech, která před útěkem obývali“(Citation: 126); podplukovníku Bekoviči-Čerkasskému (z kabardského vládnoucího rodu, v ruských službách, přidělenému k nadtěrečným aulům) „bylo nařízeno nepřijímat bez povolení Čečence vracející se z útěku“(Citation: 126).
+    Domy dvanácti vesnic byly v té době už rozebrány a odvezeny do kozáckých stanic - vrátit se nebylo kam a bylo to zakázáno.
+    Program dobytí Čečenska, schválený císařem Mikulášem I. v roce 1843, předepsal, kde a jak smějí Čečenci žít.
+    Ministr války Černyšev ve zprávě císaři z 16. listopadu 1843 zaznamenal vůli Mikuláše I.: povolit Čečencům znovu se usadit na pravém břehu Sunži poblíž imperiálních opevnění „ne jinak než ve velkých aulech, aby je bylo možné uzpůsobit k poněkud samostatné obraně a snáze udržet obyvatele v poslušnosti, přičemž je třeba mít na zřeteli, že budou časem převedeni do kozáckého stavu. Levý břeh Sunži a prostor až k Těreku jsou pak určeny k zakládání kozáckých stanic a k jejich zaopatření půdou“(Citation: 126).
+    Norma zakotvila dvojí vyvlastnění: žít u svých řek směli Čečenci jen ve velkých aulech pod děly opevnění a levý břeh Sunži až k Těreku byl připsán kozákům.
+    Přeživší obyvatele Malého Čečenska impérium sestěhovávalo na rovinu pod děla budovaných opevnění.
+    Voroncov, místodržitel a vrchní velitel na Kavkaze, v hlášení z léta 1846 zaznamenal postup i váznutí této politiky: „Přesídlování obyvatel Malého Čečenska na rovinu poblíž budovaného opevnění zatím nemá náležitý úspěch“(Citation: 126).
+    U fortu Ačchoj žili v srpnu 1846 už přesídlenci - právě mezi nimi se směly usadit rodiny Čečence Topiho, který slíbil sloužit impériu jako tajný zvěd v horách a průvodce vojsk(Citation: 126).
+    Volba místa k životu byla nahrazena přidělením: žít - u opevnění, na očích posádky.
   en: |-
     The Terek-side Chechens (inhabitants of the left bank of the Terek) who had fled to the insurgents the empire deprived forever of the right to return home.
     The "Report of the chancellery for the administration of peaceable highlanders" (not earlier than July 1841) records the directive: "to announce to the fugitive Chechens that they have forever lost the right to settle in the places they occupied before their flight"(Citation: 126); lieutenant-colonel Bekovich-Cherkassky (of a Kabardian ruling family, in Russian service, set over the Terek-side auls) "was instructed not to receive Chechens returning from flight without permission"(Citation: 126).
@@ -37,6 +36,17 @@ description:
     Vorontsov, viceroy and commander-in-chief in the Caucasus, in a report of summer 1846 recorded the course and the hitch of the policy: "The resettlement of the inhabitants of Lesser Chechnya onto the plain near the fortification under construction does not yet have proper success"(Citation: 126).
     By August 1846 resettlers were already living by fort Achkhoy - it was among them that the families of the Chechen Topi, who had promised to serve the empire as a secret scout in the mountains and a guide for its troops, were permitted to settle(Citation: 126).
     The choice of where to live was replaced by assignment: to live by the fortification, in view of the garrison.
+  pl: |-
+    Nadtereckich Czeczenów (mieszkańców lewego brzegu Tereku), którzy uciekli do powstańców, imperium na zawsze pozbawiło prawa powrotu do domu.
+    „Sprawozdanie kancelarii do spraw zarządzania pokojowymi góralami” (nie wcześniej niż w lipcu 1841 roku) odnotowuje rozporządzenie: „zbiegłym Czeczenom ogłosić, że na zawsze stracili prawo osiedlania się w miejscach, które zajmowali przed ucieczką”(Citation: 126); podpułkownikowi Bekowiczowi-Czerkasskiemu (z kabardyjskiego rodu władców, w rosyjskiej służbie, przydzielonemu do nadtereckich aułów) „nakazano nie przyjmować bez pozwolenia Czeczenów wracających z ucieczki”(Citation: 126).
+    Domy dwunastu wsi były do tego czasu rozebrane i wywiezione do stanic kozackich - wracać nie było dokąd i nie było wolno.
+    Program podboju Czeczenii, zatwierdzony przez cesarza Mikołaja I w 1843 roku, określił, gdzie i jak Czeczenom wolno mieszkać.
+    Minister wojny Czernyszow w sprawozdaniu dla cesarza z 16 listopada 1843 roku zapisał wolę Mikołaja I: pozwolić Czeczenom ponownie osiedlić się na prawym brzegu Sunży w pobliżu imperialnych umocnień „nie inaczej niż dużymi aułami, aby przystosować je do obrony w pewnej mierze samodzielnej i aby wygodniej utrzymać mieszkańców w posłuszeństwie, mając przy tym na uwadze, by z czasem włączyć ich do stanu kozackiego. Lewy zaś brzeg Sunży i obszar do Tereku przeznaczono na osadzenie stanic kozackich i zaopatrzenie ich w ziemię”(Citation: 126).
+    Ten przepis utrwalił podwójne wywłaszczenie: nad swoimi rzekami Czeczenom wolno było mieszkać tylko w dużych aułach pod działami umocnień, a lewy brzeg Sunży aż do Tereku przypisano Kozakom.
+    Ocalałych mieszkańców Małej Czeczenii imperium przesiedlało na równinę pod działa budowanych umocnień.
+    Woroncow, namiestnik i głównodowodzący na Kaukazie, w raporcie z lata 1846 roku odnotował przebieg tej polityki i jej zastój: „Przesiedlanie mieszkańców Małej Czeczenii na równinę w pobliżu budowanego umocnienia nie ma jeszcze należytego powodzenia”(Citation: 126).
+    Przy forcie Aczchoj do sierpnia 1846 roku mieszkali już przesiedleńcy - właśnie wśród nich pozwolono osiedlić się rodzinom Czeczena Topi, który obiecał służyć imperium jako tajny zwiadowca w górach i przewodnik dla wojsk(Citation: 126).
+    Wybór miejsca do życia zastąpiono przydziałem: mieszkać - przy umocnieniu, na oczach garnizonu.
   uk: |-
     Надтеречних чеченців (жителів лівого берега Терека), що втекли до повсталих, імперія назавжди позбавила права повернутися додому.
     «Доповідь канцелярії з управління мирними горцями» (не раніше липня 1841 року) фіксує розпорядження: «чеченцям-утікачам оголосити, що вони назавжди позбулися права селитися на місцях, які займали до втечі»(Citation: 126); підполковнику Бековичу-Черкаському (з кабардинського володарського роду, на російській службі, приставленому до надтеречних аулів) «приписано було чеченців, що повертаються з утечі, без дозволу не приймати»(Citation: 126).

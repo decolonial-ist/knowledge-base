@@ -1,31 +1,48 @@
 type: procedure
 id: C1193.T0045.002
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0045.002:
-    en: Burning of Books and Archives
-    uk: Спалення книг та архівів
-    ru: Сожжение книг и архивов
-people: nokhchi
+  T0045.002: Burning of Books and Archives
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti pálili archivy, knihovny, knihy a rukopisy Čečenců.
+
+    Ruští dělostřelci ostřelovali a letci bombardovali v Grozném budovy archivu, knihoven a vědeckých ústavů.
+    Dokumenty, knihy a rukopisy v těchto budovách shořely(Citation: 27)(Citation: 988).
+    Ruští velitelé s pomocí vojáků odváželi starobylé knihy na nákladních autech směrem k Mozdoku, městu v Severní Osetii, a k Ingušsku, které jsou ovládány Ruskem (více: „Krádež kulturních statků“)(Citation: 988).
+
+    Od 31. prosince 1994 okupační vojska útočila na střed Grozného, kde Ústřední státní archiv Čečenské republiky uchovával asi 656 tisíc spisů o dějinách čečenského a ingušského národa za více než dvě století.
+    Jedna budova archivu stála v ulici Ordžonikidze, sto metrů od paláce prezidenta Ičkerie(Citation: 27).
+    Ochránce lidských práv z Memorialu Oleg Orlov, který byl na začátku útoku ve sklepě paláce spolu se skupinou ruského zmocněnce pro lidská práva Sergeje Kovaljova, v únoru 1996 v Moskvě řekl veřejnému tribunálu ruské nadace „Glasnosť“, že v noci na 4. ledna 1995 vyšel ze sklepa: „Uviděli jsme, že celý střed města už je zničený, prakticky všechny obytné domy buď shořely, nebo dál hořely. … Ten archiv jsme viděli – úplně shořel“(Citation: 986).
+    V únoru 1995 přijel do Grozného zástupce vedoucího ruského archivního úřadu Jeremčenko a zjistil, že v budovách archivu v ulicích Ordžonikidze a Čechova okupanti zničili všechny dokumenty i se záložními kopiemi na filmu.
+    Třetí budova archivu, v Karagandinské ulici, zůstala stát.
+    Bylo v ní uloženo asi 90 tisíc spisů o Čečencích a Inguších, které SSSR v roce 1944 vysídlil do Kazachstánu.
+    21. září 1995 zástupce vedoucího úřadu Jeremčenko v odpovědi na dotaz napsal, že okupanti zničili 87 procent ze 795 tisíc spisů ve všech státních archivech Čečenské republiky(Citation: 27).
+
+    Počátkem roku 1995 ruská vojska ostřelováním úplně spálila republikovou vědeckou knihovnu pojmenovanou po Čechovovi v Grozném(Citation: 27).
+    Etnograf Jan Česnov, který studoval Čečence a viděl trosky knihovny, 24. dubna 1996 v Moskvě řekl veřejnému tribunálu nadace „Glasnosť“: „Spáleny jsou archiv, republiková knihovna. … Spálen je celý knižní fond. Knihy v čečenštině vydané ve 30. letech v latinské grafice [latinskými písmeny], starobylé arabské knihy. Zanikla jedinečná knihovna“(Citation: 988).
+
+    V lednu 1995 okupanti ostřelováním zničili Čečenské národní muzeum v Grozném i s oddělením starobylých knih a rukopisů (více: „Ničení historické paměti“)(Citation: 988).
+    Počátkem roku 1995 ruská vojska zničila v Grozném knihovnu Výzkumného ústavu humanitních věd Čečenské republiky.
+    V knihovně byly uloženy práce všech známých badatelů zabývajících se Kavkazem, záznamy expedic o jazycích Čečenců a Ingušů, originály středověkých knih a rukopisů(Citation: 27).
+
+    Ochránci lidských práv z Memorialu píší, že v Grozném shořely vědeckotechnická knihovna, tři vysokoškolské knihovny, knihovny všech vědeckých ústavů, republiková dětská knihovna a archivy svazů spisovatelů, výtvarníků, skladatelů a divadelníků.
+    Podle údajů Memorialu okupanti zničili nebo nenapravitelně poškodili folklorní centrum s archivem(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers burned the archives, libraries, books and manuscripts of the Chechens.
@@ -55,6 +72,35 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci palili archiwa, biblioteki, książki i rękopisy Czeczenów.
+
+    Rosyjscy artylerzyści ostrzeliwali, a lotnicy bombardowali w Groznym budynki archiwum, bibliotek i instytutów naukowych.
+    Dokumenty, książki i rękopisy w tych budynkach spłonęły(Citation: 27)(Citation: 988).
+    Rosyjscy dowódcy z pomocą żołnierzy wywozili starodawne księgi ciężarówkami w stronę Mozdoku, miasta w Osetii Północnej, i Inguszetii, kontrolowanych przez Rosję (więcej: „Kradzież dóbr kultury”)(Citation: 988).
+
+    Od 31 grudnia 1994 roku wojska okupacyjne szturmowały centrum Groznego, gdzie Centralne Archiwum Państwowe Republiki Czeczeńskiej przechowywało około 656 tysięcy teczek o historii narodów czeczeńskiego i inguskiego z ponad dwóch stuleci.
+    Jeden budynek archiwum stał przy ulicy Ordżonikidzego, sto metrów od pałacu prezydenta Iczkerii(Citation: 27).
+    Obrońca praw człowieka z „Memoriału” Oleg Orłow, który na początku szturmu był w piwnicy pałacu razem z grupą rosyjskiego rzecznika praw człowieka Siergieja Kowalowa, w lutym 1996 roku opowiedział w Moskwie trybunałowi społecznemu rosyjskiej fundacji „Głasnost”, że w nocy z 3 na 4 stycznia 1995 roku wyszedł z piwnicy: „Zobaczyliśmy, że całe centrum miasta jest już zniszczone, praktycznie wszystkie domy mieszkalne albo spłonęły, albo nadal płonęły. … To archiwum widzieliśmy – spłonęło całkowicie”(Citation: 986).
+    W lutym 1995 roku zastępca szefa rosyjskiego urzędu archiwalnego Jeriemczenko przyjechał do Groznego i ustalił, że w budynkach archiwum przy ulicach Ordżonikidzego i Czechowa okupanci zniszczyli wszystkie dokumenty razem z zapasowymi kopiami na taśmie filmowej.
+    Trzeci budynek archiwum, przy ulicy Karagandyjskiej, ocalał.
+    Przechowywano w nim około 90 tysięcy teczek o Czeczenach i Inguszach, których ZSRR w 1944 roku deportował do Kazachstanu.
+    21 września 1995 roku zastępca szefa urzędu Jeriemczenko napisał w odpowiedzi na zapytanie, że okupanci zniszczyli 87 procent z 795 tysięcy teczek we wszystkich archiwach państwowych Republiki Czeczeńskiej(Citation: 27).
+
+    Na początku 1995 roku wojska rosyjskie ostrzałem doszczętnie spaliły republikańską bibliotekę naukową imienia Czechowa w Groznym(Citation: 27).
+    Etnograf Jan Czesnow, który badał Czeczenów i widział ruiny biblioteki, 24 kwietnia 1996 roku opowiedział w Moskwie trybunałowi społecznemu fundacji „Głasnost”: „Spalono archiwum, bibliotekę republikańską. … Spalono cały księgozbiór. Książki w języku czeczeńskim, wydane w latach 30. w grafice łacińskiej [łacińskimi literami], starodawne księgi arabskie. Przepadła unikatowa biblioteka”(Citation: 988).
+
+    W styczniu 1995 roku okupanci ostrzałem zniszczyli Czeczeńskie Muzeum Narodowe w Groznym razem z działem starodawnych ksiąg i rękopisów (więcej: „Niszczenie pamięci historycznej”)(Citation: 988).
+    Na początku 1995 roku wojska rosyjskie zniszczyły w Groznym bibliotekę Instytutu Naukowo-Badawczego Nauk Humanistycznych Republiki Czeczeńskiej.
+    W bibliotece przechowywano prace wszystkich znanych badaczy Kaukazu, zapisy ekspedycji o językach Czeczenów i Inguszów, oryginały średniowiecznych ksiąg i rękopisów(Citation: 27).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że w Groznym spłonęły biblioteka naukowo-techniczna, trzy biblioteki uczelni, biblioteki wszystkich instytutów naukowych, republikańska biblioteka dziecięca oraz archiwa związków pisarzy, plastyków, kompozytorów i ludzi teatru.
+    Według danych „Memoriału” okupanci zburzyli lub nieodwracalnie uszkodzili ośrodek folkloru z archiwum(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти спалювали архіви, бібліотеки, книги і рукописи чеченців.

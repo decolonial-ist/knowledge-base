@@ -1,31 +1,21 @@
 type: procedure
 id: C0103.T0117.001
 campaign:
-  C0103:
-    en: Full-Scale Invasion (from February 24, 2022)
-    uk: Повномасштабне вторгнення (з 24 лютого 2022)
-    ru: Полномасштабное вторжение (с 24 февраля 2022)
+  C0103: Full-Scale Invasion (from February 24, 2022)
 created: 2026-04-27
 modified: 2026-04-27
 version: '1.0'
 technique:
-  T0117.001:
-    en: Migratory Replacement
-    uk: Міграційне заміщення
-    ru: Миграционное замещение
-people: ukrainians
+  T0117.001: Migratory Replacement
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: Umělá změna demografického složení obyvatelstva na okupovaných územích (například ve zničeném Mariupolu) tím, že se podporuje stěhování občanů Ruské federace a jejich hromadné skupování bytů, zatímco jsou původní obyvatelé vytlačováni.
   en: Artificial alteration of the demographic composition of the population in the occupied territories (for example, in destroyed Mariupol) by incentivizing the relocation of citizens of the Russian Federation and their mass purchase of housing, against the backdrop of squeezing out the indigenous residents.
+  pl: Sztuczna zmiana składu demograficznego ludności na okupowanych terytoriach (na przykład w zburzonym Mariupolu) przez zachęcanie obywateli Federacji Rosyjskiej do przeprowadzki i masowe wykupywanie przez nich mieszkań przy jednoczesnym wypieraniu rdzennych mieszkańców.
   uk: Штучна зміна демографічного складу населення на окупованих територіях (наприклад, у зруйнованому Маріуполі) шляхом стимулювання переїзду громадян РФ та масового скуповування ними житла на тлі витіснення корінних жителів.
   ru: Искусственное изменение демографического состава населения на оккупированных территориях (например, в разрушенном Мариуполе) путем стимулирования переезда граждан РФ и массовой скупки ими жилья на фоне выдавливания коренных жителей.

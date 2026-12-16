@@ -1,31 +1,27 @@
 type: procedure
 id: C1166.T0117.001
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-08-31
 version: '1.0'
 technique:
-  T0117.001:
-    en: Migratory Replacement
-    uk: Міграційне заміщення
-    ru: Миграционное замещение
-people: nokhchi
+  T0117.001: Migratory Replacement
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1847-1851 vyrůstaly kozácké stanice, jméno za jménem, na místech aulů Čečenců a Karabulaků (vajnašského společenství mezi Čečenskem a Ingušskem).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov uvádějí výčet: „V roce 1847 byla na místě aulu Gažarijn-Jurt vybudována stanice Něstěrovskaja. V roce 1847 na místě aulu Echa-Borze - postavena stanice Assinovskaja... vesnice Mochmad-Jurt - stanice Magomed-Jurtovskaja (1847), dnešní Vozněsenovskaja; vesnice Eldarchan-Jurt - stanice Karabulakskaja (1851); vesnice Semašky - stanice Samaškinskaja (1851); vesnice Zaki-Jurt - stanice Zakan-Jurtovskaja, později Romanovskaja (1851); vesnice Alchan-Kala - stanice Alchan-Jurtovskaja, později Jermolovskaja (1851)“(Citation: 125); o vypáleném Ach-Borze píší přímo: „vypálenou vesnici Karabulaků Ach-Borze v roce 1847 střídá stanice Assinovskaja“(Citation: 125).
+    Pokračování kolonizace impérium plánovalo písemně: Voroncov, místodržitel na Kavkaze, v oficiálním služebním dopise (přípisu) ministru války Černyševovi z 25. října 1847 počítal s tím, že po vykácení lesů a „odstranění nepřátelských čečenských aulů odtamtud“ „bude v roce 1849 možné položit základ osídlení 2. sunženského pluku“(Citation: 126).
+    Kým je nahrazovali, je vidět z přesídlovacích spisů impéria.
+    V roce 1847 poslali na Sunžu rodiny z Donského vojska - podle seznamů přesídlovacího spisu první skupina vyrazila 23. května 1847 a osídlovala právě postavené stanice Magomet-Jurtovskaja a Assinskaja; součet seznamů - 219 duší mužského a 221 ženského pohlaví(Citation: 313).
+    V roce 1850 impérium do stanic pluku, včetně stanic Assinskaja a Magomet-Jurtovskaja, usadilo rodiny ženatých vojáků pravidelných pluků, mezi nimi i těch, kteří „náleželi k statkářskému majetku“ - bývalých nevolníků(Citation: 313).
+    První rodiny osadníků žily podle imperiálního pojednání „v boudách krytých slámou nebo v zemljankách“(Citation: 314).
   en: |-
     In 1847-1851 Cossack stanitsas rose, name by name, on the sites of the auls of Chechens and Karabulaks (a Vainakh community between Chechnya and Ingushetia).
     Historians Ya.
@@ -36,6 +32,14 @@ description:
     In 1847 families from the Don Cossack Host were moved to the Sunzha - according to the lists of the resettlement file, the first echelon set out on 23 May 1847 to settle the just-built stanitsas Magomet-Yurtovskaya and Assinskaya; the totals of the lists - 219 souls male and 221 female(Citation: 313).
     In 1850 the empire planted in the stanitsas of the regiment, including Assinskaya and Magomet-Yurtovskaya, the families of married soldiers of the regular regiments, including those "belonging to landlord ownership" - former serfs(Citation: 313).
     The first settler families lived, according to an imperial sketch, "in shanties covered with straw, or in dugouts"(Citation: 314).
+  pl: |-
+    W latach 1847-1851 stanice kozackie stawały, nazwa po nazwie, na miejscach aułów Czeczenów i Karabułaków (wajnachskiej wspólnoty między Czeczenią a Inguszetią).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow podają szereg: „W 1847 r. na miejscu aułu Gażarijn-Jurt zbudowano stanicę Niestierowskaja. W 1847 r. na miejscu aułu Echa-Borze - wzniesiono stanicę Assinowskaja... wieś Mochmad-Jurt - stanica Magomied-Jurtowskaja (1847 r.), dzisiejsza Wozniesienowskaja; wieś Ełdarchan-Jurt - stanica Karabułakskaja (1851 r.); wieś Siemaszki - stanica Samaszkinskaja (1851 r.); wieś Zaki-Jurt - stanica Zakan-Jurtowskaja, później Romanowskaja (1851 r.); wieś Ałchan-Kała - stanica Ałchan-Jurtowskaja, później Jermołowskaja (1851 r.)”(Citation: 125); o spalonym Ach-Borze piszą oni wprost: „spaloną wieś Karabułaków Ach-Borze w 1847 r. zastępuje stanica Assinowskaja”(Citation: 125).
+    Dalszą kolonizację imperium planowało na piśmie: Woroncow, namiestnik na Kaukazie, w oficjalnym piśmie służbowym (otnoszenije) do ministra wojny Czernyszowa z 25 października 1847 roku liczył, że po wyrębie lasów i „usunięciu stamtąd wrogich czeczeńskich aułów” „w 1849 roku będzie można zapoczątkować osiedlanie 2 Pułku Sunżeńskiego”(Citation: 126).
+    Kim zastępowano, widać z akt osiedleńczych imperium.
+    W 1847 roku nad Sunżę wysłano rodziny z Wojska Dońskiego - według list z akt osiedleńczych pierwsza partia wyruszyła 23 maja 1847 roku i zasiedlała dopiero co zbudowane stanice Magomiet-Jurtowskaja i Assinskaja; suma z list - 219 dusz płci męskiej i 221 żeńskiej(Citation: 313).
+    W 1850 roku w stanicach pułku, w tym w stanicach Assinskaja i Magomiet-Jurtowskaja, imperium osadziło rodziny żonatych żołnierzy pułków regularnych, w tym „należących do dóbr ziemiańskich” - byłych chłopów pańszczyźnianych(Citation: 313).
+    Pierwsze rodziny osadników mieszkały, według imperialnego szkicu, „w szałasach krytych słomą albo w ziemiankach”(Citation: 314).
   uk: |-
     У 1847-1851 роках козачі станиці вставали поіменно на місцях аулів чеченців і карабулаків (вайнахського товариства між Чечнею та Інгушетією).
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов дають ряд: «У 1847 р. на місці аулу Гажарійн-Юрт споруджено станицю Нестеровську. У 1847 р. на місці аулу Еха-Борзе - зведено станицю Ассиновську... селище Мохьмад-Юрт - станиця Магомед-Юртовська (1847 р.), сучасна Вознесеновська; селище Елдархан-Юрт - станиця Карабулакська (1851 р.); селище Семашки - станиця Самашкинська (1851 р.); селище Закі-Юрт - станиця Закан-Юртовська, пізніше Романовська (1851 р.); селище Алхан-Кала - станиця Алхан-Юртовська, пізніше Єрмоловська (1851 р.)»(Citation: 125); про спалений Ах-Борзе вони пишуть прямо: «спалене селище карабулаків Ах-Борзе в 1847 р. змінюється станицею Ассиновською»(Citation: 125).

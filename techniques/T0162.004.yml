@@ -4,24 +4,21 @@ created: 2026-04-21
 modified: 2026-08-29
 version: '1.1'
 parent:
-  T0162:
-    en: Reprisals against Prisoners and Detainees
-    uk: Розправи над полоненими й затриманими
-    ru: Расправы над пленными и задержанными
+  T0162: Reprisals against Prisoners and Detainees
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Torture and Abuse
-  uk: Катування та знущання
-  ru: Пытки и истязания
+  TA0004: Defense Impairment
+name: Torture and Abuse
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou páchat soustavné fyzické a psychické násilí na zadržených příslušnících místního obyvatelstva, válečných zajatcích a politických aktivistech.
+    Kruté výslechy, bití a vytváření mučivých podmínek věznění neslouží jen vyšetřování, ale i tomu, aby byla vůle společnosti psychicky úplně zlomena, a ochromují její schopnost organizovaného odporu.
   en: |-
     Aggressors may apply systematic physical and psychological violence against detained members of the local population, prisoners of war, and political activists.
     The use of brutal interrogations, beatings, and the creation of torturous conditions of detention serves not only the purposes of inquiry but also the total psychological breaking of the society's will, paralyzing its capacity for organized resistance.
+  pl: |-
+    Agresorzy mogą stosować systematyczną przemoc fizyczną i psychiczną wobec zatrzymanych członków miejscowej ludności, jeńców wojennych i działaczy politycznych.
+    Brutalne przesłuchania, bicie i tworzenie warunków przetrzymywania, które same są torturą, służą nie tylko celom śledztwa, lecz także całkowitemu psychicznemu złamaniu woli społeczeństwa i paraliżują jego zdolność do zorganizowanego oporu.
   uk: |-
     Агресори можуть застосовувати систематичне фізичне та психологічне насильство щодо затриманих представників місцевого населення, військовополонених і політичних активістів.
     Застосування жорстоких допитів, побиттів і створення катівських умов утримання слугує не лише цілям дізнання, а й тотальному психологічному зламу волі суспільства, паралізуючи його здатність до організованого опору.

@@ -4,24 +4,21 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 parent:
-  T0113:
-    en: Linguistic Assimilation
-    uk: Лінгвістична асиміляція
-    ru: Лингвистическая ассимиляция
+  T0113: Linguistic Assimilation
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Legislative Ban on the Native Language
-  uk: Законодавча заборона рідної мови
-  ru: Законодательный запрет родного языка
+  TA0005: Persistence
+name: Legislative Ban on the Native Language
 contributors: []
 description:
+  cs: |-
+    V rámci jazykové asimilace mohou agresoři na státní úrovni zakazovat veřejné používání jazyka původního národa.
+    Vydávání úředních dekretů, kriminalizace tisku knih, zákaz divadelních představení a veřejných vystoupení v mateřském jazyce zbavují místní obyvatelstvo legálních mechanismů uchovávání, předávání a rozvoje vlastní kultury.
   en: |-
     As part of linguistic assimilation, aggressors may prohibit, at the state level, the public use of the Indigenous people's language.
     The issuance of official decrees, the criminalization of book printing, and the banning of theatrical performances and public speeches in the native language deprive the local population of legal mechanisms for preserving, transmitting, and developing their culture.
+  pl: |-
+    W ramach asymilacji językowej agresorzy mogą na szczeblu państwowym zakazywać publicznego używania języka rdzennego narodu.
+    Wydawanie oficjalnych dekretów, uznawanie druku książek za przestępstwo, zakaz przedstawień teatralnych i wystąpień publicznych w języku ojczystym pozbawiają miejscową ludność legalnych mechanizmów zachowywania, przekazywania i rozwijania własnej kultury.
   uk: |-
     У межах лінгвістичної асиміляції агресори можуть на державному рівні забороняти публічне використання мови корінного народу.
     Видання офіційних указів, криміналізація книгодрукування, заборона театральних вистав і публічних виступів рідною мовою позбавляють місцеве населення легальних механізмів збереження, передавання та розвитку своєї культури.

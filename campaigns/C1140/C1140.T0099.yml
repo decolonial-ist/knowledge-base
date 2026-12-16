@@ -1,34 +1,28 @@
 type: procedure
 id: C1140.T0099
 campaign:
-  C1140:
-    en: 'Bulgakov''s Punitive Expedition: Devastation of Chechen Villages and Coercion into Allegiance (1807)'
-    uk: 'Каральний похід Булгакова: розорення чеченських селищ і примус до підданства (1807)'
-    ru: 'Карательный поход Булгакова: разорение чеченских селений и принуждение к подданству (1807)'
+  C1140: 'Bulgakov''s Punitive Expedition: Devastation of Chechen Villages and Coercion into Allegiance (1807)'
 created: 2026-06-26
 modified: 2026-06-26
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium drželo rukojmí z řad Nochčiů jako záruku podřízení.
+    Podle usnesení, které předložil velitel Kavkazské linie generál Bulgakov, se čečenští staršinové zavazovali: „dáváme nejpřednější z nás jako amanáty podle výběru ruského velitele v tomto kraji“; vesnice Bolšaja Ataga, Malaja Ataga a Gechi „daly 3 amanáty z nejlepších rodin“, které vrchní velitel na Kavkaze generál Gudovič nařídil „poslat do Kizljaru… mít nad nimi dozor a vydávat na jejich živobytí každému 10 rublů měsíčně“(Citation: 99).
   en: |-
     The Russian Empire held hostages from among the Nokhchi inhabitants as a guarantee of submission.
     Under the resolution presented by the commander of the Caucasus Line, General Bulgakov, the Chechen elders undertook: “we give the foremost among us as amanats, at the choice of the Russian commander in this region”; the villages of Bolshaya Ataga, Malaya Ataga, and Gekhi “gave 3 amanats from the best families,” whom the commander-in-chief in the Caucasus, General Gudovich, ordered “to send to Kizlyar… to keep watch over them and to issue for their maintenance 10 r. per month each”(Citation: 99).
+  pl: |-
+    Imperium Rosyjskie przetrzymywało zakładników spośród Nochczi jako gwarancję podporządkowania.
+    Według postanowienia, które przedstawił dowódca Linii Kaukaskiej generał Bułgakow, czeczeńska starszyzna zobowiązywała się: „dajemy najznaczniejszych spośród nas jako amanatów według wyboru rosyjskiego naczelnika w tutejszym kraju”; wsie Wielka Ataga, Mała Ataga i Gechi „dały 3 amanatów z najlepszych rodzin”, których głównodowodzący na Kaukazie generał Gudowicz kazał „odesłać do Kizlaru… mieć nad nimi nadzór i wydawać każdemu na utrzymanie po 10 rubli miesięcznie”(Citation: 99).
   uk: |-
     Російська імперія утримувала заручників з-поміж мешканців Нохчі як гарантію підкорення.
     За постановою, пред'явленою командувачем Кавказької лінії генералом Булгаковим, чеченські старшини зобов'язувалися: «даємо найперших з нас аманатами за вибором російського начальника в тутешньому краї»; селища Великої Атаги, Малої Атаги та Гехі «дали 3-х аманатів з найкращих родин», яких головнокомандувач на Кавказі генерал Гудович приписав «відправити в Кізляр… мати над ними нагляд і видавати на їхнє утримання кожному по 10 р. на місяць»(Citation: 99).

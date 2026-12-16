@@ -3,22 +3,25 @@ id: C1126
 created: 2026-06-18
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 associated_campaigns:
-  C1124:
-    en: Punitive Raids and the Economic Strangulation of the Nokhchi (1691–1700)
-    uk: Каральні рейди та економічне удушення Нохчі (1691–1700)
-    ru: Карательные рейды и экономическое удушение нохчи (1691–1700)
+  C1124: Punitive Raids and the Economic Strangulation of the Nokhchi (1691–1700)
 first_seen: 1708-01-01
 first_seen_citation:
 - '94'
 last_seen: 1708-12-31
 contributors: []
-name:
-  en: Suppression of the Uprising of Murat Kuchukov and Terror against the Indigenous Population (1708)
-  uk: Придушення повстання Мурата Кучукова і терор проти корінного населення (1708)
-  ru: Подавление восстания Мурата Кучукова и террор против коренного населения (1708)
+name: Suppression of the Uprising of Murat Kuchukov and Terror against the Indigenous Population (1708)
 description:
+  cs: |-
+    V roce 1708 Moskevské carství použilo krajní násilí, aby potlačilo ozbrojené vystoupení původního obyvatelstva.
+    Příčinou povstání byly metody, které metropole zavedla už dříve v rámci kampaně [C1124: Trestné nájezdy a ekonomické škrcení Nochčiů, 1691–1700](/campaigns/C1124): soustavné zneužívání moci ze strany vojevodů a diskriminační ekonomická politika.
+    Historik Š. B. Achmadov konstatuje, že kvůli clům „ekonomický styk Vajnachů s Ruskem... byl prakticky ochromen“(Citation: 66).
+    V odpověď na obléhání Těrského města oddíly pod vedením Murata Kučukova zorganizovala vláda rozsáhlé operace: historik J. Z. Achmadov konstatuje, že „opatření, která Petr I. přijal k boji s bulavinskou ‚rebelií‘ a dalšími povstáními, mimo jiné na Těreku proti Čečensku, měla v podstatě trestný ráz“(Citation: 94).
+    Pravidelná armáda prováděla vyčišťovací operace: zdůrazňuje, že „na Těrek byly vyslány vojenské oddíly, které fyzicky likvidovaly obyvatelstvo projevující sebemenší neposlušnost“(Citation: 94).
+    Vojenský tlak doplňovalo spolčení s třetí stranou: badatel dodává, že 30. září 1708 diplomatický aparát uzavřel s kalmyckým chánem Ajukou dohodu, která obsahovala bod „o pronásledování Čečenců a Nogajců“(Citation: 94).
+    Aby neutralizovala opozici, metropole zajala vůdce povstalců: Achmadov uvádí, že car „osobně rozhodoval o osudu vůdců povstalců“(Citation: 94), a v důsledku toho byl velitel, „který padl raněný do zajetí, oběšen“(Citation: 94).
+    Naprosté zastrašení zajišťoval exemplární teror: autor zaznamenává, že popravu vykonali „za žebro na háku v souladu s rozkazem, který Petr I. dal P. M. Apraksinovi (‚vykonej krutý trest smrti‘)“(Citation: 94).
   en: |-
     In 1708, the Tsardom of Muscovy employed radical violence to suppress an armed uprising of the Indigenous population.
     The revolt was caused by the methods previously laid down by the metropole within the campaign [C1124: Punitive Raids and Economic Strangulation of the Nokhchi, 1691–1700](/campaigns/C1124): systematic abuses by the voevodas and a discriminatory economic policy.
@@ -30,6 +33,16 @@ description:
     Military pressure was supplemented by collusion with a third party: the researcher adds that on September 30, 1708, the diplomatic apparatus concluded an agreement with the Kalmyk khan Ayuka that included a clause “on the persecution of Chechens and Nogais”(Citation: 94).
     To neutralize the opposition, the metropole took the leader of the insurgents captive: Akhmadov points out that the tsar “personally decided the fate of the rebel leaders”(Citation: 94), as a result of which the leader, “taken prisoner while wounded, was hanged”(Citation: 94).
     Total intimidation was ensured through demonstrative terror: the author records that the execution was carried out “by the rib on a hook, in accordance with Peter I’s order to P.M. Apraksin (‘inflict a cruel death penalty’)”(Citation: 94).
+  pl: |-
+    W 1708 roku Carstwo Moskiewskie użyło skrajnej przemocy, by stłumić zbrojne wystąpienie ludności rdzennej.
+    Przyczyną powstania były metody, które metropolia wprowadziła wcześniej w ramach kampanii [C1124: Rajdy karne i gospodarcze dławienie Nochczi, 1691–1700](/campaigns/C1124): systemowe nadużycia wojewodów i dyskryminacyjna polityka gospodarcza.
+    Historyk Sz.
+    B. Achmadow stwierdza, że z powodu ceł „kontakty gospodarcze Wajnachów z Rosją... były praktycznie sparaliżowane”(Citation: 66).
+    W odpowiedzi na oblężenie Grodu Terskiego przez oddziały pod wodzą Murata Kuczukowa rząd zorganizował operacje na dużą skalę: historyk J. Z. Achmadow stwierdza, że „środki podjęte przez Piotra I do walki z «rebelią» Buławina i innymi powstaniami, w tym nad Terekiem przeciwko Czeczenii, były w istocie karne”(Citation: 94).
+    Armia regularna prowadziła obławy: podkreśla on, że „nad Terek wysłano oddziały wojskowe, które fizycznie unicestwiały ludność okazującą najmniejsze nieposłuszeństwo”(Citation: 94).
+    Nacisk wojskowy uzupełniała zmowa ze stroną trzecią: badacz dodaje, że 30 września 1708 roku aparat dyplomatyczny zawarł z kałmuckim chanem Ajuką porozumienie, które zawierało punkt „o prześladowaniu Czeczenów i Nogajów”(Citation: 94).
+    Aby zneutralizować opozycję, metropolia wzięła do niewoli przywódcę powstańców: Achmadow wskazuje, że car „osobiście decydował o losie przywódców powstańców”(Citation: 94), a w rezultacie przywódca, który „ranny dostał się do niewoli, został powieszony”(Citation: 94).
+    Powszechne zastraszenie zapewniał pokazowy terror: autor odnotowuje, że egzekucji dokonano „za żebro na haku, zgodnie z rozkazem Piotra I dla P.M. Apraksina («wykonaj okrutną karę śmierci»)”(Citation: 94).
   uk: |-
     У 1708 році Московське царство застосувало радикальне насильство для придушення збройного виступу корінного населення.
     Причиною повстання стали методи, раніше закладені метрополією в межах кампанії [C1124: Каральні рейди та економічне удушення Нохчі, 1691–1700](/campaigns/C1124): системні зловживання воєвод і дискримінаційна економічна політика.

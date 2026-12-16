@@ -3,15 +3,19 @@ id: C1140
 created: 2026-06-26
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1807-01-01
 last_seen: 1807-12-31
 contributors: []
-name:
-  en: 'Bulgakov''s Punitive Expedition: Devastation of Chechen Villages and Coercion into Allegiance (1807)'
-  uk: 'Каральний похід Булгакова: розорення чеченських селищ і примус до підданства (1807)'
-  ru: 'Карательный поход Булгакова: разорение чеченских селений и принуждение к подданству (1807)'
+name: 'Bulgakov''s Punitive Expedition: Devastation of Chechen Villages and Coercion into Allegiance (1807)'
 description:
+  cs: |-
+    V únoru - dubnu 1807 podniklo Ruské impérium trestnou výpravu do nitra Velkého Čečenska pod vedením velitele Kavkazské linie generála Bulgakova, pustošilo vesnice Nochčiů a nutilo je k poddanství.
+    Historik D. A. Chožajev píše o vojscích generála Bulgakova jako o těch, která „přišla s ohněm a mečem na čečenskou zemi“(Citation: 95).
+    Záměrem vrchního velitele na Kavkaze generála Gudoviče bylo udeřit náhle, dokud obyvatelé neukryli rodiny v horách: „i vy byste je všechny zastihl nepřipravené, svůj dobytek a rodiny by ještě nemohli ukrýt v horách, a proto by jejich potrestání a úplný úspěch věci byly jistější a snazší“(Citation: 99).
+    Velitel Kavkazské linie generál Bulgakov prorazil útokem opevněnou Chankalskou soutěsku a vydával vesnice plamenům; generál Ivelič hlásil, že Velká Čečenská Ataga je „vydána plamenům“ a že se podřídili její obyvatelé, „jejichž vesnice byly vyhlazeny ohněm“(Citation: 99).
+    Generál Gudovič, nespokojený s tím, že místo náhlého masakru vznikla krvavá válka, odmítl v pokynu z 20. března 1807 vzít útok na Chankalu „na svůj vrub“ a zdůraznil trestný, nikoli válečný ráz svěřeného úkolu: „nebyl jste vyslán proto, abyste vedl válku s čečenskými národy, nýbrž abyste je potrestal a přivedl k úplnému podrobení“(Citation: 99).
+    Po skončení výpravy velitel Kavkazské linie generál Bulgakov hlásil, že Čečenci jsou silou zbraní „přivedeni do takového stavu, že budou dlouho cítit úder, který jim byl zasazen, a jistě hned tak nenaberou sil“(Citation: 99).
   en: |-
     In February–April 1807, the Russian Empire undertook a punitive expedition deep into Greater Chechnya under the command of General Bulgakov, commander of the Caucasian Line, devastating Nokhchi villages and coercing them into allegiance.
     Historian D. A. Khozhaev writes of General Bulgakov's troops as having «come with fire and sword to the Chechen land»(Citation: 95).
@@ -19,6 +23,13 @@ description:
     General Bulgakov, commander of the Caucasian Line, broke through the fortified Khankala Gorge by storm and put villages to the torch; General Ivelich reported that Greater Chechen Ataga had been «consigned to fire», and its inhabitants had submitted, «whose villages were destroyed by fire»(Citation: 99).
     Displeased that instead of a sudden reprisal a bloody war had resulted, General Gudovich, in a directive of March 20, 1807, refused to accept the storming of Khankala «on his own account» and emphasized the punitive, rather than military, character of the assignment: «you were sent not to wage war with the Chechen peoples, but to punish them and bring them into complete submission»(Citation: 99).
     Summing up the expedition, General Bulgakov, commander of the Caucasian Line, reported that by force of arms the Chechens had been «brought to such a state that they will long feel the blow dealt to them, and, of course, will not soon regain strength»(Citation: 99).
+  pl: |-
+    Od lutego do kwietnia 1807 roku Imperium Rosyjskie prowadziło wyprawę karną w głąb Wielkiej Czeczenii pod dowództwem generała Bułgakowa, dowódcy Linii Kaukaskiej, pustoszyło wsie Nochczi i zmuszało Nochczi do poddaństwa.
+    Historyk D. A. Chożajew pisze o wojskach generała Bułgakowa jako o tych, które „przyszły z ogniem i mieczem na czeczeńską ziemię”(Citation: 95).
+    Zamysł głównodowodzącego na Kaukazie generała Gudowicza polegał na tym, by uderzyć nagle, zanim mieszkańcy ukryją rodziny w górach: „zaskoczylibyście ich wszystkich, nie zdążyliby jeszcze ukryć w górach bydła i rodzin, a więc ukaranie ich i zupełne powodzenie sprawy byłyby pewniejsze i łatwiejsze”(Citation: 99).
+    Dowódca Linii Kaukaskiej generał Bułgakow szturmem przedarł się przez umocniony Wąwóz Chankalski i palił wsie; generał Iwielicz donosił, że Wielka Czeczeńska Ataga została „oddana płomieniom”, a jej mieszkańcy, „których wsie zniszczono ogniem”, podporządkowali się(Citation: 99).
+    Niezadowolony, że zamiast nagłego rozprawienia się z ludźmi wyszła krwawa wojna, generał Gudowicz w poleceniu z 20 marca 1807 roku odmówił wzięcia szturmu Chankały „na swój rachunek” i podkreślił karny, a nie wojenny charakter zadania: „wysłano was nie po to, by prowadzić wojnę z narodami czeczeńskimi, lecz by je ukarać i doprowadzić do zupełnej uległości”(Citation: 99).
+    Po wyprawie dowódca Linii Kaukaskiej generał Bułgakow raportował, że Czeczeni zostali siłą oręża „doprowadzeni do takiego stanu, że długo będą czuć zadany im cios i oczywiście nieprędko odzyskają siły”(Citation: 99).
   uk: |-
     У лютому — квітні 1807 року Російська імперія здійснила каральний похід углиб Великої Чечні під проводом командувача Кавказької лінії генерала Булгакова, розорюючи селища Нохчі та примушуючи їх до підданства.
     Історик Д. А. Хожаєв пише про війська генерала Булгакова як про таких, що «прийшли з вогнем і мечем на чеченську землю»(Citation: 95).

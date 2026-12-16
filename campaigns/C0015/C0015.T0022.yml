@@ -1,31 +1,21 @@
 type: procedure
 id: C0015.T0022
 campaign:
-  C0015:
-    en: The Battle of Poltava and the Final Defeat of the Hetmanate (1709)
-    uk: Полтавська битва та остаточний розгром Гетьманщини (1709)
-    ru: Полтавская битва и окончательный разгром Гетманщины (1709)
+  C0015: The Battle of Poltava and the Final Defeat of the Hetmanate (1709)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0022:
-    en: Terror
-    uk: Терор
-    ru: Террор
-people: ukrainians
+  T0022: Terror
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Masové popravy zajatých kozáků po kapitulaci u Perevoločny a Poltavy, které měly stoupence autonomie definitivně zastrašit(Citation: 4).'
   en: 'Mass executions of captured Cossacks after the capitulation at Perevolochna and Poltava for the final intimidation of the supporters of autonomy(Citation: 4).'
+  pl: 'Masowe egzekucje wziętych do niewoli Kozaków po kapitulacji pod Perewołoczną i Połtawą, żeby ostatecznie zastraszyć zwolenników autonomii(Citation: 4).'
   uk: 'Масові страти полонених козаків після капітуляції під Переволочною та Полтавою для остаточного залякування прихильників автономії(Citation: 4).'
   ru: 'Массовые казни пленных казаков после капитуляции при Переволочной и Полтаве для окончательного запугивания сторонников автономии(Citation: 4).'

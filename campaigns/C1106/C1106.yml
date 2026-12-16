@@ -3,17 +3,22 @@ id: C1106
 created: 2026-06-22
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1800-01-01
 first_seen_citation:
 - '94'
 last_seen: 1864-12-31
 contributors: []
-name:
-  en: Propagandistic Inversion of Roles and Dehumanization (1800–1864)
-  uk: Пропагандистська інверсія ролей і дегуманізація (1800–1864 рр.)
-  ru: Пропагандистская инверсия ролей и дегуманизация (1800–1864 гг.)
+name: Propagandistic Inversion of Roles and Dehumanization (1800–1864)
 description:
+  cs: |-
+    V 19. století používaly okupační správa Ruského impéria a propagandistický aparát převrácení rolí a šíření logiky nadřazenosti k legitimizaci vojenské agrese.
+    Historik J. Z. Achmadov konstatuje, že „Protikoloniální a protifeudální vystoupení obyvatel Čečenska, v úředních dokumentech označovaná jako ‚nezbednosti‘, ‚loupeže‘ a ‚vraždy‘, vnímalo ruské samoděržaví jako výzvu a urážku... To všechno vyvolávalo kruté trestné akce, nepřiměřené zjevné příčině“(Citation: 94).
+    Praktické uplatnění tohoto mechanismu je zachyceno v hlášeních: v roce 1800 vrchní velitel vojsk generál B. F. Knorring zdůvodňoval výpravy proti původnímu obyvatelstvu ochranou před jeho „dravým pleněním, zločinnými loupežemi“(Citation: 94).
+    Souběžně oficiální historiografie konstruovala obraz zaostalosti: badatel uvádí, že pro předrevoluční vojenskou vědu byla příznačná „apologie uchvatitelské politiky carismu“, v níž se obranný boj místního obyvatelstva označoval za „jednání barbarů, kterým chybějí ‚civilizované‘ představy o nezávislosti a svobodě“(Citation: 66).
+    K šíření šovinismu mezi masy se využívala literatura.
+    Imperiální historik a účastník událostí V. A. Potto uvádí, že básník A. S. Puškin ve verších hlásal: „Pokoř se, Kavkaze,- jde Jermolov!“(Citation: 75), a básník V. A. Žukovskij opěvoval ničení vesnic: „Jen k vesnicím - a vesnice planou“(Citation: 74).
+    S oporou v tomto základu generál A. P. Jermolov zdůvodňoval represe tím, že „prokonzul Kavkazu nemůže krutost zdejších mravů zkrotit milosrdenstvím“(Citation: 75).
   en: |-
     In the 19th century, the occupation administration of the Russian Empire and its propaganda apparatus used inversion of roles and the broadcasting of a logic of superiority to legitimize military aggression.
     Historian Ya.
@@ -23,6 +28,14 @@ description:
     Literature was used to broadcast chauvinism to the masses.
     The imperial historian and participant in the events V. A. Potto records that the poet A. S. Pushkin proclaimed in verse: «Submit, Caucasus — Yermolov comes!»(Citation: 75), while the poet V. A. Zhukovsky glorified the destruction of villages: «Toward the villages — the villages blaze»(Citation: 74).
     Relying on this foundation, General A. P. Yermolov justified repressions on the grounds that «the proconsul of the Caucasus cannot tame the cruelty of the local mores with mercy»(Citation: 75).
+  pl: |-
+    W XIX wieku administracja okupacyjna Imperium Rosyjskiego i aparat propagandy stosowały odwrócenie ról i szerzenie logiki wyższości, by uprawomocnić agresję zbrojną.
+    Historyk J. Z. Achmadow stwierdza, że „Antykolonialne i antyfeudalne wystąpienia ludności Czeczenii, nazywane w oficjalnych dokumentach «wybrykami», «grabieżami» i «zabójstwami», rosyjskie samodzierżawie odbierało jako wyzwanie i zniewagę... Wszystko to wywoływało okrutne działania karne, niewspółmierne do widocznej przyczyny”(Citation: 94).
+    Praktyczne użycie tego mechanizmu widać w raportach: w 1800 roku głównodowodzący wojskami generał B. F. Knorring uzasadniał ekspedycje przeciwko rdzennej ludności obroną przed jej „drapieżnymi grabieżami, zbrodniczymi rozbojami”(Citation: 94).
+    Równolegle oficjalna historiografia konstruowała obraz zacofania: badacz wskazuje, że przedrewolucyjną naukę wojskową cechowała „apologia zaborczej polityki caratu”, w której obronną walkę miejscowej ludności określano jako „działania barbarzyńców pozbawionych «cywilizowanych» wyobrażeń o niepodległości i wolności”(Citation: 66).
+    Do szerzenia szowinizmu wśród mas używano literatury.
+    Imperialny historyk i uczestnik wydarzeń W. A. Potto odnotowuje, że poeta A. S. Puszkin głosił w wierszach: „Ukorz się, Kaukazie - idzie Jermołow!”(Citation: 75), a poeta W. A. Żukowski sławił niszczenie wsi: „Ledwie do wsi - a wsie już płoną”(Citation: 74).
+    Opierając się na tej podstawie, generał A. P. Jermołow uzasadniał represje tym, że „prokonsul Kaukazu nie może poskromić okrucieństwa tutejszych obyczajów miłosierdziem”(Citation: 75).
   uk: |-
     У XIX столітті окупаційна адміністрація Російської імперії та апарат пропаганди використовували інверсію ролей і трансляцію логіки вищості для легітимізації воєнної агресії.
     Історик Я. З. Ахмадов констатує, що «Антиколоніальні та антифеодальні виступи населення Чечні, іменовані в офіційних документах 'пустощами', 'грабежами' та 'вбивствами', сприймалися російським самодержавством як виклик і образа... Усе це викликало жорстокі каральні дії, несумірні з видимою причиною»(Citation: 94).

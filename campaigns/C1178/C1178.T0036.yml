@@ -1,31 +1,33 @@
 type: procedure
 id: C1178.T0036
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0036:
-    en: Installation of a New System of Governance
-    uk: Встановлення нової системи управління
-    ru: Установка новой системы управления
-people: nokhchi
+  T0036: Installation of a New System of Governance
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Kolonizátor zákonem zakázal čečenské soudy a zavedl vlastní soudní systém.
+    Do roku 1927 byly šaríatské soudy - soudy podle islámského práva - soudním systémem čečenského národa a projednávaly všechny jeho případy: trestní, pozemkové, pracovní i rodinné.
+    Okupační moc nejprve čečenský soud uznala: v dubnu 1921 se sjezd sovětů Horské republiky - sovětské autonomie, do které impérium tehdy začlenilo Čečensko, - usnesl uznat šaríatské soudnictví.
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov to nazývají „zjevným (a dočasným) ústupkem muslimskému duchovenstvu“(Citation: 125).
+    Už o měsíc později, v květnu 1921, vedení téže republiky odebralo šaríatským soudům peníze z rozpočtu i podporu svých orgánů(Citation: 125).
+    Soudy ale pracovaly dál.
+    V prosinci 1925 se vedení strany v Čečensku pustilo do jejich diskreditace a, jak píší historici J. Z. Achmadov a E. Ch. Chasmagomadov, tento pokus „zcela ztroskotal“(Citation: 125).
+    A v roce 1927 „byly šaríatské soudy direktivně omezeny ve svých právech na přímý požadavek prokurátora Nejvyššího soudu SSSR... Z jejich pravomoci byly vyňaty trestní a pozemkové věci a pracovní spory, bylo zastaveno státní financování a sovětským orgánům se přímo zakazovalo obracet se na šaríatské soudy“(Citation: 125).
+    Na jejich místo kolonizátor dosazoval své orgány: historik K. G. Dendijev píše, že v Čečenské autonomní oblasti „se zavádí celosvazový soudní systém s následným zrušením šaríatského soudního řízení“(Citation: 544).
+    Čečenci přesto raději řešili sporné věci u svých soudů.
+    Předseda Severokavkazské krajské kontrolní komise Larin v únoru 1930 hlásil, že v Urus-martanském okruhu „se pozemkové spory neřeší v soudně-pozemkových komisích“, ale u aulských starců, o jejichž vlivu řekl: „ve více či méně značné míře ještě není podlomen“(Citation: 537).
+    V prosinci 1929 povstalci v Benoji ustavili svůj orgán moci a poslali požadavky do Moskvy.
+    Jako čtvrtý bod tam stálo: „Zrušit ‚lidové‘ soudy zavedené na rozkaz shora a obnovit šaríatské orgány spravedlnosti“, jako pátý - „Ukončit vměšování regionálních vedoucích a činitelů ústředních orgánů moci do vnitřních záležitostí ‚Čečenské autonomní oblasti‘ a obnovit pravomoc Čečenského sjezdu přijímat politická rozhodnutí“(Citation: 544).
   en: |-
     The colonizer outlawed the Chechen courts by legislative acts and installed its own judicial system.
     Until 1927 the sharia courts - courts of Islamic law - were the judicial system of the Chechen people and heard all its cases: criminal, land, labor and family.
@@ -44,6 +46,20 @@ description:
     Larin, chairman of the North Caucasus krai control commission, reported in February 1930 that in the Urus-Martan okrug "land disputes are resolved not in the judicial-land commissions" but before the aul elders, of whose influence he said: it is "still not undermined to any more or less significant degree"(Citation: 537).
     In December 1929 the insurgents in Benoy established their own organ of power and sent their demands to Moscow.
     The fourth point there read: "Abolish the 'people's' courts introduced by order from above, and restore the sharia organs of justice"; the fifth - "End the interference of regional leaders and figures of the central organs of power in the internal affairs of the 'Chechen Autonomous Oblast' and restore the powers of political decision of the Chechen Congress"(Citation: 544).
+  pl: |-
+    Kolonizator ustawowo zakazał czeczeńskich sądów i ustanowił swój system sądowy.
+    Do 1927 roku sądy szariackie - sądy według prawa islamskiego - były systemem sądowym narodu czeczeńskiego i rozpatrywały wszystkie jego sprawy: karne, gruntowe, pracownicze i rodzinne.
+    Władza okupacyjna najpierw uznała czeczeński sąd: w kwietniu 1921 roku zjazd rad Republiki Górskiej - sowieckiej autonomii, do której imperium włączyło wtedy Czeczenię - postanowił uznać szariacki ustrój sądowy.
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow nazywają to „wyraźnym (i tymczasowym) ustępstwem wobec duchowieństwa muzułmańskiego”(Citation: 125).
+    Już miesiąc później, w maju 1921 roku, kierownictwo tej samej republiki pozbawiło sądy szariackie pieniędzy z budżetu i wsparcia swoich organów(Citation: 125).
+    Ale sądy działały dalej.
+    W grudniu 1925 roku kierownictwo partii w Czeczenii wzięło się za ich dyskredytowanie i, jak piszą historycy J. Z. Achmadow i E. Ch. Chasmagomadow, ta próba „zakończyła się całkowitą klęską”(Citation: 125).
+    A w 1927 roku „sądom szariackim arbitralną decyzją ograniczono prawa na bezpośrednie żądanie prokuratora Sądu Najwyższego ZSRR... Z ich kompetencji wyłączono sprawy karne, gruntowe i spory pracownicze, wstrzymano finansowanie państwowe, a organom sowieckim wprost zakazano zwracać się do sądów szariackich”(Citation: 125).
+    Na ich miejsce kolonizator ustanawiał swoje organy: historyk K. G. Dendijew pisze, że w Czeczeńskim Obwodzie Autonomicznym „wprowadza się ogólnozwiązkowy system sądowy z późniejszym zniesieniem sądownictwa szariackiego”(Citation: 544).
+    Mimo to Czeczeni woleli rozstrzygać sporne sprawy w swoich sądach.
+    Przewodniczący Północnokaukaskiej Krajowej Komisji Kontroli Łarin raportował w lutym 1930 roku, że w okręgu urus-martanowskim „spory o ziemię rozstrzyga się nie w komisjach sądowo-gruntowych”, lecz u starców w aułach, o których wpływie mówił: „w mniej lub bardziej znacznym stopniu jeszcze nie został podważony”(Citation: 537).
+    W grudniu 1929 roku powstańcy w Benoju utworzyli swój organ władzy i wysłali żądania do Moskwy.
+    Czwartym punktem było tam: „Znieść «ludowe» sądy, wprowadzone na rozkaz z góry, i przywrócić szariackie organy wymiaru sprawiedliwości”, piątym - „Zaprzestać ingerencji regionalnych kierowników i działaczy centralnych organów władzy w wewnętrzne sprawy «Czeczeńskiego Obwodu Autonomicznego» i przywrócić uprawnienia Zjazdu Czeczeńskiego do podejmowania decyzji politycznych”(Citation: 544).
   uk: |-
     Колонізатор законодавчо заборонив чеченські суди і встановив свою судову систему.
     До 1927 року шаріатські суди - суди за ісламським правом - були судовою системою чеченського народу і розбирали всі його справи: кримінальні, земельні, трудові й сімейні.

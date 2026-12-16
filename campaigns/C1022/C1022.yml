@@ -3,15 +3,23 @@ id: C1022
 created: 2026-05-12
 modified: 2026-09-18
 version: '1.4'
-people: nokhchi
+people: Nokhchi
 first_seen: 1858-01-01
 last_seen: 1872-12-31
 contributors: []
-name:
-  en: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
-  uk: 'Мухаджирство: виселення чеченців до Османської імперії, заборона повернення та заміщення населення (1858-1872)'
-  ru: 'Мухаджирство: выселение чеченцев в Османскую империю, запрет возвращения и замещение населения (1858-1872)'
+name: 'Muhajirism: the expulsion of Chechens to the Ottoman Empire, the ban on return, and population replacement (1858-1872)'
 description:
+  cs: |-
+    V letech 1858-1872 impérium vytlačilo Čečence do Osmanské říše a cestu zpět drželo zavřenou.
+    Muhádžirství - z arabského „muhádžir“, přesídlenec, který odchází kvůli víře: tak se říkalo těm, kdo odešli, a stejné jméno se vžilo pro celou vlnu vysídlení.
+    V létě 1865 odešlo z Čečenska více než 23 tisíc lidí, pětina čečenského národa; odcházeli ve vlnách, které imperiální kancelář počítala jako „partie“ - bylo jich 28; operaci řídil bývalý náčelník Čečenského okruhu generál Kunduchov, kterého imperiální úřady vysídlením pověřily(Citation: 95)(Citation: 125).
+    Vysídlení Čečenců bylo součástí širší operace: podle oficiálních údajů bylo v letech 1858-1865 ze severního Kavkazu vysídleno 493 194 lidí, z toho 443 082 byli příslušníci adygských kmenů a Abchazové(Citation: 255).
+    Na západě Kavkazu byla nástrojem válka, na východě - ekonomické škrcení a tajná agitace.
+    Cíl je formulován v korespondenci velení Kavkazské armády o ukončení války na západním Kavkaze: „...otázka, kdy válka skončí, vede za nynějších okolností k tomu – za jak dlouho stihneme odeslat do Turecka obyvatelstvo, které je nám nepřátelské“(Citation: 125).
+    Náčelník štábu Kavkazského sboru Miljutin povahu této politiky písemně přiznal už v roce 1857: „povinnosti vůči lidskému rodu vyžadují, abychom včas učinili opatření k zajištění existence i těch nám nepřátelských kmenů, které ze státní potřeby vytěsňujeme z jejich zemí“(Citation: 251).
+    Čečenská lidová píseň uchovala výčet viníků: „Muslimský car nás volá k sobě, / Ruský car – prosí, abychom zůstali! / Bez ohně a větru Čečensko vzplálo: / Ohněm byl Alchasov Musa, / Vichrem zavál Osmanov Sadulla... / Tady je, den posledního soudu!“(Citation: 251).
+    Oba jsou jmenováni po čečensku a oba jsou organizátoři vysídlení: Alchasov Musa je právě ten generál Kunduchov a Osmanov Sadulla je jeho pomocník, náib Malého Čečenska (náib - správce okruhu dosazený úřady).
+    Historik D. A. Chožajev staví vysídlení do jedné řady s deportací roku 1944: „Genocida čečenského národa byla spáchána v 19. století, za kavkazské války a po ní, při vysídlení do Turecka“(Citation: 95).
   en: |-
     In 1858-1872 the empire pushed the Chechens out into the Ottoman Empire and kept the road back closed.
     Muhajirism comes from the Arabic "muhajir," a migrant who leaves for the sake of faith: that is what those who left were called, and the same name became attached to the whole wave of expulsion.
@@ -23,6 +31,17 @@ description:
     A Chechen folk song kept the tally of the culprits: "The Muslim tsar calls us to him, / The Russian tsar begs us to stay! / Without fire or wind Chechnya burst into flame: / The fire was Alkhasov Musa, / The whirlwind's blast was Osmanov Sadulla... / Here it is, the day of the Last Judgement!"(Citation: 251).
     Both are named in the Chechen manner, and both were organizers of the expulsion: Alkhasov Musa is that same General Kundukhov, and Osmanov Sadulla was his assistant, the naib of Lesser Chechnya (a naib is an administrator of a district installed by the authorities).
     The historian D. A. Khozhayev places the expulsion in the same line as the deportation of 1944: "The genocide against the Chechen people was carried out in the 19th century, during the Caucasus War and after it, during the expulsion to Turkey"(Citation: 95).
+  pl: |-
+    W latach 1858-1872 imperium wypchnęło Czeczenów do Imperium Osmańskiego i trzymało drogę powrotną zamkniętą.
+    Muhadżyrstwo - od arabskiego „muhadżir”, przesiedleniec, który odchodzi dla wiary: tak nazywano tych, którzy odeszli, i ta sama nazwa przylgnęła do całej fali wysiedlenia.
+    Latem 1865 roku z Czeczenii odeszło ponad 23 tysiące ludzi, piąta część narodu czeczeńskiego; odchodzili falami, które imperialna kancelaria liczyła jako „partie” - zebrało się ich 28; operacją kierował były naczelnik okręgu czeczeńskiego generał Kunduchow, któremu władze imperialne zleciły wysiedlenie(Citation: 95)(Citation: 125).
+    Wysiedlenie Czeczenów było częścią wspólnej operacji: według oficjalnych danych w latach 1858-1865 z Kaukazu Północnego wysiedlono 493 194 osoby, z tego 443 082 - to przedstawiciele plemion adygejskich i Abchazowie(Citation: 255).
+    Na zachodzie Kaukazu narzędziem była wojna, na wschodzie - ekonomiczne duszenie i tajna agitacja.
+    Cel sformułowano w korespondencji dowództwa Armii Kaukaskiej o zakończeniu wojny na Kaukazie Zachodnim: „...pytanie o czas zakończenia wojny w obecnych okolicznościach sprowadza się do tego – w jakim czasie zdążymy wysłać do Turcji wrogą nam ludność”(Citation: 125).
+    Szef sztabu Korpusu Kaukaskiego Milutin przyznał charakter tej polityki na piśmie już w 1857 roku: „obowiązki wobec rodzaju ludzkiego wymagają, abyśmy zawczasu podjęli kroki, by zapewnić byt nawet wrogim nam plemionom, które z potrzeby państwowej wypieramy z ich ziem”(Citation: 251).
+    Czeczeńska pieśń ludowa zachowała rachunek winnych: „Muzułmański car wzywa nas do siebie, / Car rosyjski – prosi, byśmy zostali! / Bez ognia i wiatru Czeczenia stanęła w płomieniach: / Ogniem był Ałchasow Musa, / Wichrem powiał Osmanow Sadułła... / Oto on, dzień sądu ostatecznego!”(Citation: 251).
+    Obaj są nazwani po czeczeńsku i obaj to organizatorzy wysiedlenia: Ałchasow Musa - to ten sam generał Kunduchow, a Osmanow Sadułła - jego pomocnik, naib Małej Czeczenii (naib - wyznaczony przez władze zarządca okręgu).
+    Historyk D. A. Chożajew stawia wysiedlenie w jednym rzędzie z deportacją 1944 roku: „Ludobójstwa na narodzie czeczeńskim dokonano w XIX wieku, podczas wojny kaukaskiej i po niej, przy wysiedleniu do Turcji”(Citation: 95).
   uk: |-
     У 1858-1872 роках імперія виштовхнула чеченців до Османської імперії й тримала дорогу назад закритою.
     Мухаджирство - від арабського «мухаджир», переселенець, що йде заради віри: так називали тих, хто пішов, і це ж ім'я закріпилося за всією хвилею виселення.

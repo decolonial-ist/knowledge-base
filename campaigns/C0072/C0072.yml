@@ -3,15 +3,20 @@ id: C0072
 created: 2026-04-27
 modified: 2026-10-27
 version: '1.4'
-people: ukrainians
+people: Ukrainians
 first_seen: 1917-12-01
 last_seen: 1918-04-30
 contributors: []
-name:
-  en: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
-  uk: 'Радянсько-Українська війна: перше вторгнення і маріонетковий уряд (грудень 1917 - квітень 1918)'
-  ru: 'Советско-Украинская война: первое вторжение и марионеточное правительство (декабрь 1917 - апрель 1918)'
+name: 'Soviet-Ukrainian War: First Invasion and the Puppet Government (December 1917 - April 1918)'
 description:
+  cs: |-
+    V prosinci 1917 zahájilo sovětské Rusko první ozbrojenou invazi do Ukrajiny a zamaskovalo ji jako vnitřní válku.
+    Po porážce v Kyjevě se stoupenci bolševiků přesunuli do Charkova, uspořádali tam alternativní sjezd a vytvořili loutkovou vládu - Lidový sekretariát: „první sovětská vláda Ukrajiny“, vytvořená „jako alternativa k Ukrajinské centrální radě a Generálnímu sekretariátu Ukrajinské centrální rady“(Citation: 24).
+    Tak začala sovětsko-ukrajinská válka (1917-1921): invazi vlastních vojsk vydalo sovětské Rusko za vnitřní občanskou válku(Citation: 25)(Citation: 185).
+    V únoru 1918 se vojska RSFSR pod velením Muravjova zmocnila Kyjeva a spáchala v něm masakr; historici označují Muravjova za „iniciátora masových poprav zastřelením ve městě“(Citation: 24).
+    Invazi zastavila Brestlitevská mírová smlouva (9. února 1918) - první mezinárodní akt, který uznal Ukrajinskou lidovou republiku (UNR) za subjekt mezinárodního práva.
+    Na žádost vlády UNR vstoupila do Ukrajiny německá a rakousko-uherská vojska a do konce dubna 1918 vytlačila vojska RSFSR z celé ukrajinské země(Citation: 185).
+    Po kapitulaci Německa v listopadu 1918 tato vojska odešla - a sovětské Rusko vtrhlo znovu (kampaň C0074).
   en: |-
     In December 1917, Soviet Russia began its first armed invasion of Ukraine, disguising it as an internal war.
     Defeated in Kyiv, supporters of the Bolsheviks moved to Kharkiv, held an alternative congress there, and created a puppet government - the People's Secretariat: "the first Soviet government of Ukraine," created "as an alternative to the Ukrainian Central Rada and the General Secretariat of the Ukrainian Central Rada"(Citation: 24).
@@ -20,6 +25,14 @@ description:
     The invasion was stopped by the Brest-Litovsk peace treaty (9 February 1918) - the first international act to recognize the Ukrainian People's Republic (UNR) as a subject of international law.
     At the request of the UNR government, German and Austro-Hungarian troops entered Ukraine, and by the end of April 1918 they had driven the RSFSR troops from all Ukrainian land(Citation: 185).
     After Germany's capitulation in November 1918 these troops left - and Soviet Russia invaded again (campaign C0074).
+  pl: |-
+    W grudniu 1917 roku sowiecka Rosja rozpoczęła pierwszą zbrojną inwazję na Ukrainę i zamaskowała ją jako wojnę wewnętrzną.
+    Po porażce w Kijowie zwolennicy bolszewików przenieśli się do Charkowa, przeprowadzili tam alternatywny zjazd i utworzyli rząd marionetkowy - Sekretariat Ludowy: „pierwszy sowiecki rząd Ukrainy”, utworzony „jako alternatywa dla Ukraińskiej Centralnej Rady i Sekretariatu Generalnego Ukraińskiej Centralnej Rady”(Citation: 24).
+    Tak zaczęła się wojna sowiecko-ukraińska (1917-1921): inwazję własnych wojsk sowiecka Rosja przedstawiła jako wewnętrzną wojnę domową(Citation: 25)(Citation: 185).
+    W lutym 1918 roku wojska RFSRR pod dowództwem Murawjowa zagarnęły Kijów i urządziły w nim rzeź; historycy nazywają Murawjowa „inicjatorem masowych rozstrzeliwań w mieście”(Citation: 24).
+    Inwazję zatrzymał brzeski traktat pokojowy (9 lutego 1918 roku) - pierwszy akt międzynarodowy, który uznał Ukraińską Republikę Ludową za podmiot prawa międzynarodowego.
+    Na prośbę rządu Ukraińskiej Republiki Ludowej do Ukrainy weszły wojska niemieckie i austro-węgierskie i do końca kwietnia 1918 roku wyparły wojska RFSRR z całej ukraińskiej ziemi(Citation: 185).
+    Po kapitulacji Niemiec w listopadzie 1918 roku wojska te odeszły - i sowiecka Rosja wtargnęła znowu (kampania C0074).
   uk: |-
     У грудні 1917 року радянська Росія почала перше збройне вторгнення в Україну, замаскувавши його під внутрішню війну.
     Зазнавши поразки в Києві, прихильники більшовиків переїхали до Харкова, провели там альтернативний з'їзд і створили маріонетковий уряд - Народний секретаріат: «перший радянський уряд України», створений «як альтернатива Українській Центральній Раді і Генеральному секретаріатові Української Центральної Ради»(Citation: 24).

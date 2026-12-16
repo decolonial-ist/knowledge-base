@@ -1,36 +1,34 @@
 type: procedure
 id: C0004.T0031
 campaign:
-  C0004:
-    en: Pereiaslav Articles (1659)
-    uk: Переяславські статті (1659)
-    ru: Переяславские статьи (1659)
+  C0004: Pereiaslav Articles (1659)
 created: 2026-04-24
 modified: 2026-10-26
 version: '1.0'
 technique:
-  T0031:
-    en: Restriction of Sovereignty
-    uk: Обмеження суверенітету
-    ru: Ограничение суверенитета
-people: ukrainians
+  T0031: Restriction of Sovereignty
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Carství využilo politické krize, obklíčilo vůdce autonomie svými vojsky a donutilo je podepsat novou, naprosto zotročující smlouvu.
+    Články měnily konfederativní svazek s Moskvou ve federativní: „Perejaslavské články převáděly konfederativní vazby Ukrajiny s Ruskem do podoby federace. Ukrajinský stát ztrácel samostatnost a získával status politické autonomie v rámci Ruského státu“(Citation: 195).
+    Sám základ smlouvy byl podvržený: „kníže Trubeckoj využil své vojenské převahy nad J. Chmelnickým, odmítl Žerdivské články a donutil ukrajinskou stranu přijmout 14 bodů tzv. dávných článků z roku 1654 (které ve skutečnosti představovaly falzifikát smlouvy z roku 1654)“(Citation: 195).
+    Samotných 14 vnucených bodů je otištěno ve „Sbírce státních listin a smluv“(Citation: 398).
   en: |-
     Taking advantage of the political crisis and having surrounded the autonomy's leaders with its troops, the tsardom forced them to sign a new, utterly enslaving treaty.
     The articles turned the confederative bond with Moscow into a federative one: "the Pereiaslav Articles converted Ukraine's confederative ties with Russia into the form of a federation. The Ukrainian state lost its independence and acquired the status of a political autonomy within the Russian state"(Citation: 195).
     The very basis of the treaty was forged: "Prince Trubetskoy took advantage of his military superiority over Yu. Khmelnytsky, rejected the Zherdiv Articles and forced the Ukrainian side to accept 14 points of the so-called old articles of 1654 (which in reality constituted a falsification of the 1654 treaty)"(Citation: 195).
     The 14 imposed points themselves are published in the "Collection of State Charters and Treaties"(Citation: 398).
+  pl: |-
+    Korzystając z kryzysu politycznego i otoczywszy przywódców autonomii swoimi wojskami, carstwo zmusiło ich do podpisania nowego, całkowicie zniewalającego traktatu.
+    Artykuły zamieniały więź konfederacyjną z Moskwą w federacyjną: „Artykuły perejasławskie przenosiły konfederacyjne więzi Ukrainy z Rosją w formę federacji. Państwo ukraińskie traciło samodzielność i otrzymywało status autonomii politycznej w składzie państwa rosyjskiego”(Citation: 195).
+    Sama podstawa traktatu była sfałszowana: „książę Trubecki wykorzystał swoją przewagę wojskową nad J. Chmielnickim, odrzucił artykuły żerdowskie i zmusił stronę ukraińską do przyjęcia 14 punktów tzw. dawnych artykułów z 1654 (które w rzeczywistości były falsyfikatem traktatu z 1654)”(Citation: 195).
+    Samych 14 narzuconych punktów opublikowano w „Zbiorze państwowych gramot i traktatów”(Citation: 398).
   uk: |-
     Скориставшись політичною кризою та оточивши лідерів автономії своїми військами, царство примусило їх підписати новий, абсолютно кабальний договір.
     Статті перетворювали конфедеративний зв'язок із Москвою на федеративний: «П[ереяславські] с[татті] переводили конфедеративні зв'язки України з Росією у форму федерації. Укр. д-ва втрачала самостійність і набувала статусу політ. автономії в складі Рос. держави»(Citation: 195).

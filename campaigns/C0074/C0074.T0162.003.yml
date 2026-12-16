@@ -1,31 +1,28 @@
 type: procedure
 id: C0074.T0162.003
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0162.003:
-    en: Killing of Prisoners and Detainees
-    uk: Вбивство полонених і затриманих
-    ru: Убийство пленных и задержанных
-people: ukrainians
+  T0162.003: Killing of Prisoners and Detainees
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Při ústupu z Charkova v červnu 1919 tajná policie bolševiků zabíjela své vězně a rukojmí - Ukrajince, kteří seděli v jejích věznicích bez soudu.
+    Podle výpočtu uvedeného v souhrnu Informačního oddělení bílých bylo za měsíce bolševické okupace Charkova zastřeleno přes 1000 lidí: zabíjeli denně po 40-50, „přičemž v posledních dnech toto číslo silně vzrostlo“; mezi zabitými jsou jmenováni bývalý gubernátor Bantyš se synem, generálové Něčajev a Kuskov, kníže Puťatin(Citation: 574).
+    Vykopávky po odchodu bolševiků vydaly 239 mrtvol; soudně lékařské ohledání zjistilo případy pohřbení zaživa, trýznění a mučení.
+    V koncentračním táboře, který tajná policie zřídila v Čajkovské ulici, bylo vykopáno 33 mrtvol zastřelených rukojmí(Citation: 574).
+    Svědek z tábora nepřátelského bílým - levý eser Karelin, který seděl v charkovské věznici, - potvrdil jak zavedený pořádek, tak poslední den: komandant charkovské tajné policie Sajenko „obvykle všechny odsouzené... střílel vlastnoručně“ a „poslední den našeho pobytu v charkovské věznici... bylo na zadním dvorku naší věznice zastřeleno 120 lidí“(Citation: 562).
+    Rozsudky nebyly: vyšetřovatelé charkovské tajné policie Portugejs a Feldman podle dokumentů, které prostudoval historik Melgunov, „stříleli v roce 1919 už bez jakýchkoli protokolů“ - poznámkou tužkou „Bajevovou jako nenapravitelnou zločinku zastřelit“(Citation: 562).
+    Před odchodem ze sousedního Vovčansku bolševici zastřelili 64 rukojmí, mezi nimi - ředitelku dívčího gymnázia(Citation: 574).
+    V osadě Velykyj Burluk téhož Vovčanského újezdu bolševici popravili celou rodinu knížete Vadbolského - devět lidí, mezi nimi dvě 80leté stařeny a vychovatelku Angličanku; autoři souhrnu zapsali: „svlékli je donaha, přivedli za domácí kostel, zapálili svíčky, přikázali jim kleknout si a modlit se a potom jim za hvízdání a křiku začali uřezávat uši, sekat je šavlemi, a když oběti ztrácely vědomí, dobíjeli je výstřely“(Citation: 574).
   en: |-
     Retreating from Kharkiv in June 1919, the Bolsheviks' secret police killed its own prisoners and hostages - Ukrainians held in its jails without trial.
     By the count given in a summary of the Whites' Information Section, over the months of the Bolshevik occupation of Kharkiv more than 1,000 people were shot: 40-50 were killed daily, "and in the last days this figure rose sharply"; among the named dead were former governor Bantysh with his son, generals Nechaev and Kuskov, prince Putyatin(Citation: 574).
@@ -35,6 +32,15 @@ description:
     There were no sentences: Kharkiv secret police investigators Portugeis and Feldman, by the documents studied by the historian Melgunov, "in 1919 shot people without any protocols at all" - by a pencilled resolution, "Baeva, as an incorrigible criminal, to be shot"(Citation: 562).
     Before leaving neighbouring Vovchansk the Bolsheviks shot 64 hostages, among them the headmistress of the girls' gymnasium(Citation: 574).
     In the settlement of Velykyi Burluk in the same Vovchansk district the Bolsheviks executed the entire family of prince Vadbolsky - nine people, among them two 80-year-old women and an English governess; the compilers of the summary recorded: "they were stripped naked, led behind the house church, candles were lit, they were ordered to kneel and pray, and then, to whistling and shouting, their ears were cut off, they were hacked with sabres and, as the victims lost consciousness, finished off with shots"(Citation: 574).
+  pl: |-
+    Wycofując się z Charkowa w czerwcu 1919 roku, tajna policja bolszewików zabijała swoich więźniów i zakładników - Ukraińców, którzy siedzieli w jej więzieniach bez sądu.
+    Według obliczenia przytoczonego w zestawieniu Oddziału Informacyjnego białych w ciągu miesięcy bolszewickiej okupacji Charkowa rozstrzelano ponad 1000 osób: zabijali codziennie po 40-50, „przy czym w ostatnich dniach liczba ta mocno wzrosła”; wśród zabitych wymieniono byłego gubernatora Bantysza z synem, generałów Nieczajewa i Kuskowa, księcia Putiatina(Citation: 574).
+    Ekshumacje po odejściu bolszewików ujawniły 239 ciał; badanie sądowo-lekarskie stwierdziło fakty grzebania żywcem, znęcania się i tortur.
+    W urządzonym przez tajną policję obozie koncentracyjnym przy ulicy Czajkowskiej wykopano 33 ciała rozstrzelanych zakładników(Citation: 574).
+    Świadek z obozu wrogiego białym - lewicowy eser Karielin, który siedział w charkowskim więzieniu - potwierdził i rutynę, i ostatni dzień: komendant charkowskiej tajnej policji Sajenko „zazwyczaj wszystkich skazanych... rozstrzeliwał własnoręcznie”, a „w ostatnim dniu naszego pobytu w charkowskim więzieniu... rozstrzelano 120 osób na tylnym podwórku naszego więzienia”(Citation: 562).
+    Wyroków nie było: śledczy charkowskiej tajnej policji Portugiejs i Feldman, według dokumentów zbadanych przez historyka Mielgunowa, „rozstrzeliwali w 1919 r. już bez żadnych protokołów” - na podstawie adnotacji ołówkiem „Bajewę, jako niepoprawną przestępczynię, rozstrzelać”(Citation: 562).
+    Przed odejściem z sąsiedniego Wołczańska bolszewicy rozstrzelali 64 zakładników, wśród nich - przełożoną gimnazjum żeńskiego(Citation: 574).
+    W słobodzie Wielki Burłuk w tym samym powiecie wołczańskim bolszewicy zgładzili całą rodzinę księcia Wadbolskiego - dziewięć osób, wśród nich dwie 80-letnie staruszki i bonę Angielkę; autorzy zestawienia zapisali: „rozebrano ich do naga, zaprowadzono za domową cerkiew, zapalono świece, kazano uklęknąć i modlić się, a potem wśród gwizdów i krzyków zaczęto obcinać im uszy, rąbać szablami i, kiedy ofiary traciły przytomność, dobijano je strzałami”(Citation: 574).
   uk: |-
     Відступаючи з Харкова в червні 1919 року, таємна поліція більшовиків убивала своїх в'язнів і заручників - українців, що сиділи по її тюрмах без суду.
     За підрахунком, наведеним у зведенні Інформаційної частини білих, за місяці більшовицької окупації Харкова розстріляно понад 1000 осіб: убивали щодня по 40-50, «причому останніми днями ця цифра сильно зросла»; серед убитих названі колишній губернатор Бантиш із сином, генерали Нечаєв і Кусков, князь Путятін(Citation: 574).

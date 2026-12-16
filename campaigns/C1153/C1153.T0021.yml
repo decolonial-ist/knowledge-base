@@ -1,35 +1,31 @@
 type: procedure
 id: C1153.T0021
 campaign:
-  C1153:
-    en: Assassination of Chechen resistance leader Beibulat Taimiev, prepared by the imperial command (1831)
-    uk: Вбивство лідера чеченського опору Бейбулата Таймієва, підготовлене імперським командуванням (1831)
-    ru: Убийство лидера чеченского сопротивления Бейбулата Таймиева, подготовленное имперским командованием (1831)
+  C1153: Assassination of Chechen resistance leader Beibulat Taimiev, prepared by the imperial command (1831)
 created: 2026-07-03
 modified: 2026-07-03
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    14. července 1831 byl u opevnění Taškiču ze zálohy zabit vůdce čečenského odporu Bejbulat Tajmijev - hlava povstání z let 1825-1826, odstraněný poté, co velení uznalo otevřenou represi za příliš nebezpečnou.
+    Historik D. A. Chožajev napsal: „Carské velení se několikrát chystalo s Bejbulatem skoncovat, ale bálo se vystavit ho otevřené represi... Začala příprava vraždy Bejbulata, která byla brzy také vykonána“(Citation: 95).
+    Vrah - kníže Sali, který byl ve službách impéria, - potrestán nebyl, ačkoli jiné případy krevní msty byly krutě stíhány; vrchní velitel Paskevič odepsal, že Bejbulat „byl až do konce zrádcem, proto ani není třeba vraha trestat“(Citation: 95).
   en: |-
     On July 14, 1831, near the Tashkichu fortification, Beibulat Taimiev, leader of the Chechen resistance and head of the uprising of 1825–1826, was killed from ambush — eliminated after open repression had been deemed too dangerous by the command.
     The historian D. A. Khozhaev wrote: “The tsarist command intended several times to do away with Beibulat, but feared to repress him openly... Preparations for the murder of Beibulat began, and it was soon carried out”(Citation: 95).
     The killer — Prince Sali, who was in imperial service — went unpunished, although other cases of blood vengeance were harshly prosecuted; commander-in-chief Paskevich wrote back that Beibulat “was a traitor to the end, and therefore the killer should not be punished”(Citation: 95).
+  pl: |-
+    14 lipca 1831 roku pod umocnieniem Taszkiczu z zasadzki zabito przywódcę czeczeńskiego oporu Bejbułata Tajmijewa - stojącego na czele powstania z lat 1825-1826, usuniętego po tym, jak dowództwo uznało otwartą represję za zbyt niebezpieczną.
+    Historyk D. A. Chożajew pisał: „Carskie dowództwo kilka razy zamierzało rozprawić się z Bejbułatem, ale obawiało się otwarcie go represjonować... Zaczęto przygotowywać zabójstwo Bejbułata, którego wkrótce też dokonano”(Citation: 95).
+    Zabójca - książę Sali, pozostający w imperialnej służbie - nie został ukarany, choć inne przypadki krwawej zemsty surowo ścigano; głównodowodzący Paskiewicz odpisał, że Bejbułat „do końca był zdrajcą, dlatego też zabójcy karać nie należy”(Citation: 95).
   uk: |-
     14 липня 1831 біля укріплення Ташкічу із засідки було вбито лідера чеченського опору Бейбулата Таймієва — керівника повстання 1825–1826 років, усунутого після того, як відкриту репресію командування визнало надто небезпечною.
     Історик Д. А. Хожаєв писав: «Царське командування кілька разів мало намір розправитися з Бейбулатом, але побоювалося відкрито репресувати його... Почалася підготовка вбивства Бейбулата, яке невдовзі й було скоєно»(Citation: 95).

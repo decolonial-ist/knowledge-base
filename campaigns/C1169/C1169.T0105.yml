@@ -1,31 +1,23 @@
 type: procedure
 id: C1169.T0105
 campaign:
-  C1169:
-    en: Suppression of the 1860-1861 uprisings, the execution of Baysangur, and the shooting of the zikrists near Shali (1860-1864)
-    uk: Придушення повстань 1860-1861 років, страта Байсангура і розстріл зікристів біля Шалі (1860-1864)
-    ru: Подавление восстаний 1860-1861 годов, казнь Байсангура и расстрел зикристов у Шали (1860-1864)
+  C1169: Suppression of the 1860-1861 uprisings, the execution of Baysangur, and the shooting of the zikrists near Shali (1860-1864)
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V červnu 1860 vojska zpustošila aul Džumsoj, který jeho obyvatelé opustili: podle hlášení velitele vojsk Těrské oblasti místodržiteli z července 1860 byl „zpustošen do základů a část osevu zničena“(Citation: 109).
+    Výsledek Kunduchovovy operace v zimě 1860-1861 je shrnut v jeho vlastní zprávě, kterou uvádí historička Z. Ch. Ibragimovová: „Všechny stavby v aulech i na chutorech jsou spáleny do základů... seno nejen v aulech, ale i na samých vrcholcích hor je zničeno ohněm, čemuž se obyvatelé sami divili, když viděli, že seno hoří v nepřístupných houštinách a na výšinách“; generál Baženov 29. listopadu 1860 hlásil: „Dnes jsem skončil s Termojci. Všechny auly jsou zničeny. V Ezi se místo ani nedá poznat, tak dobře to rozebrali“(Citation: 251).
+    Celkem podle historiků J. Z. Achmadova a E. Ch. Chasmagomadova „bylo zničeno 15 vesnic a množství horských chutorů“(Citation: 125); historik D. A. Chožajev píše: „asi 15 aulů, které se na něm [povstání] podílely, bylo zničeno... Benoj byl znovu vypálen“(Citation: 95).
   en: |-
     In June 1860 the troops devastated the aul of Dzhumsoy, abandoned by its inhabitants: according to a July 1860 report from the commander of the troops of the Terek oblast to the Viceroy, it was "devastated to the ground, and part of the crops annihilated"(Citation: 109).
     The outcome of Kundukhov's operation in the winter of 1860-1861 is summed up in his own report, quoted by the historian Z. Kh.
@@ -33,6 +25,10 @@ description:
     In all, according to the historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov, "15 villages and a multitude of mountain khutors were left destroyed"(Citation: 125); the historian D. A. Khozhayev writes: "about 15 auls implicated in it [the uprising] were destroyed... Benoy was burned once again"(Citation: 95).
+  pl: |-
+    W czerwcu 1860 roku wojska spustoszyły opuszczony przez mieszkańców auł Dżumsoj: według raportu dowódcy wojsk obwodu terskiego do namiestnika z lipca 1860 roku został on „spustoszony doszczętnie i zniszczono część zasiewów”(Citation: 109).
+    Wynik operacji Kunduchowa zimą 1860-1861 roku podsumowuje jego własny meldunek, który przytacza historyczka Z. Ch. Ibragimowa: „Wszystkie zabudowania, zarówno w aułach, jak i na chutorach, spalono doszczętnie... siano nie tylko w aułach, ale nawet na samych szczytach gór zniszczono ogniem, czemu mieszkańcy sami się dziwili, widząc, że siano paliło się w niedostępnych gąszczach i na wysokościach”; generał Bażenow zameldował 29 listopada 1860 roku: „Dziś skończyłem z termojowcami. Wszystkie auły zniszczone. W Ezi nawet miejsca nie da się poznać, tak dobrze rozebrali”(Citation: 251).
+    W sumie, według historyków J. Z. Achmadowa i E. Ch. Chasmagomadowa, „zburzonych zostało 15 wsi i mnóstwo górskich chutorów”(Citation: 125); historyk D. A. Chożajew pisze: „około 15 aułów, które miały z nim [powstaniem] związek, zniszczono... Benoj znów został spalony”(Citation: 95).
   uk: |-
     У червні 1860 року війська розорили покинутий жителями аул Джумсой: за рапортом командувача військ Терської області намісникові від липня 1860 року, він «зруйнований дощенту, і винищено частину посівів»(Citation: 109).
     Підсумок операції Кундухова взимку 1860-1861 років підбито його власною доповіддю, яку наводить історик З. Х. Ібрагімова: «Усі будівлі, як в аулах, так і на хуторах, спалені дощенту... сіно не лише в аулах, а навіть на самих вершинах гір винищено вогнем, чому жителі самі дивувалися, побачивши, що в неприступних хащах і на висотах сіно горіло»; генерал Баженов доповів 29 листопада 1860 року: «Нині з термоєвцями закінчив. Усі аули знищені. В Езі й місця не впізнати, як добре розібрали»(Citation: 251).

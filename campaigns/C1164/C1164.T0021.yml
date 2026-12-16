@@ -1,31 +1,24 @@
 type: procedure
 id: C1164.T0021
 campaign:
-  C1164:
-    en: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
-    uk: Примушення Чечні до підкорення після розгрому Ахульго та придушення загального повстання 1840 року (1838-1840)
-    ru: Принуждение Чечни к подчинению после разгрома Ахульго и подавление всеобщего восстания 1840 года (1838-1840)
+  C1164: Forcing Chechnya into submission after the fall of Akhulgo and suppression of the general uprising of 1840 (1838-1840)
 created: 2026-07-24
 modified: 2026-07-24
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: nokhchi
+  T0021: Neutralization of the Opposition
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1838-1840 impérium odstraňovalo vůdce čečenského odporu vraždami na objednávku a zatýkáním.
+    Generál Golovin, velitel Samostatného kavkazského sboru (hlava imperiálních vojsk a správy na Kavkaze), si tajným pokynem ze 17. listopadu 1838 objednal u generála Pulla, který velel levému křídlu Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), vraždu Šamila (Šamil - imám, vůdce odporu horalů Dagestánu a Čečenska proti ruskému dobývání): „Mezi horaly, kteří jsou nám oddáni, se bezpochyby najdou odvážní lidé, kteří se za dobrou peněžní odměnu uvolí přinést hlavu buřiče. Ukládám vám tento prostředek vyzkoušet a tajně nabídnout zabití Šamila... se slibem odměny až 1 000 červonců“ (červoněc - zlatá mince impéria)(Citation: 106).
+    Na podzim 1839, po rozdrcení Achulga (Šamilova horského sídla v Dagestánu), Ullu-bej Erpelinskij - horal v imperiálních službách, dosazený jako pristav (dozorce jmenovaný impériem) nad společenstvím Kojsubu - dvakrát poslal za Šamilem do čečenské vesnice Vedeno traviče: Šamilův kronikář Muhammad-Tahir al-Karachi zapsal, že „Ullubij poslal s jedem Šamilova synovce Ibrahima, syna Bartichana, se dvěma druhy... když tento pobýval ve vesnici Vedeno Čečenského vilájetu“ (vilájet - správní oblast imámátu)(Citation: 128).
+    Při zimních výpravách v prosinci 1839 - lednu 1840 Pullova vojska odváděla z aulů lidi, které impérium postavilo mimo zákon: historici J. Z. Achmadov a E. Ch. Chasmagomadov píšou - „V prosinci 1839 generálmajor Pullo prošel 28 vesnic bez jediného výstřelu, vybral od Čečenců 4 tisíce rublů ve stříbře, zabavil 455 pušek a zajal 97 abreků“ (abrek - imperiální nálepka pro horala postaveného mimo zákon)(Citation: 125); při lednovém tažení podél Mičiku vojska odvedla dalších 30 lidí(Citation: 134).
   en: |-
     In 1838-1840 the empire eliminated leaders of the Chechen resistance by contract killings and arrests.
     General Golovin, commander of the Separate Caucasus Corps (head of the empire's troops and administration in the Caucasus), by a secret instruction of 17 November 1838 ordered general Pullo, who commanded the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), to arrange the assassination of Shamil (Shamil - the imam, leader of the resistance of the highlanders of Dagestan and Chechnya to the Russian conquest): "Among the highlanders devoted to us there will doubtless be daring men who, for a good monetary reward, will undertake to deliver the head of the instigator. I charge you to try this measure, secretly offering to kill Shamil... promising a reward of up to 1,000 chervonets" (chervonets - a gold coin of the empire)(Citation: 106).
@@ -33,6 +26,11 @@ description:
     During the winter expeditions of December 1839 - January 1840 Pullo's troops took from the auls people whom the empire had outlawed: historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write - "In December 1839 major-general Pullo passed through 28 villages without a single shot, collected 4 thousand rubles in silver from the Chechens, confiscated 455 rifles and seized 97 abreks" (abrek - the empire's label for an outlawed highlander)(Citation: 125); in the January march along the Michik the troops took 30 more people(Citation: 134).
+  pl: |-
+    W latach 1838-1840 imperium usuwało przywódców czeczeńskiego oporu zabójstwami na zlecenie i aresztowaniami.
+    Generał Gołowin, dowódca Samodzielnego Korpusu Kaukaskiego (zwierzchnik imperialnych wojsk i administracji na Kaukazie), tajnym poleceniem z 17 listopada 1838 roku zlecił generałowi Pulle, który dowodził lewym skrzydłem Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), zabójstwo Szamila (Szamil - imam, przywódca oporu górali Dagestanu i Czeczenii przeciw rosyjskiemu podbojowi): „Wśród oddanych nam górali bez wątpienia znajdą się odważni ludzie, którzy za dobrą nagrodę pieniężną podejmą się dostarczyć głowę wichrzyciela. Polecam Panu wypróbować ten środek, potajemnie proponując zabicie Szamila... obiecując w nagrodę do 1.000 czerwońców” (czerwoniec - złota moneta imperium)(Citation: 106).
+    Jesienią 1839 roku, po zniszczeniu Achulgo (górskiej siedziby Szamila w Dagestanie), Ułłu-bej Erpeliński - góral w służbie imperium, ustanowiony prystawem (nadzorcą mianowanym przez imperium) nad społecznością Kojsubu - dwukrotnie posyłał trucicieli do Szamila do czeczeńskiej wsi Wedeno: kronikarz Szamila Muhammed-Tahir al-Karachi zapisał, że „Ułłubij posłał z trucizną bratanka Szamila, Ibrahima, syna Bartichana, z dwoma towarzyszami... gdy ten ostatni przebywał we wsi Wedeno wilajetu czeczeńskiego” (wilajet - okręg administracyjny Imamatu)(Citation: 128).
+    Podczas zimowych ekspedycji grudnia 1839 - stycznia 1840 roku wojska Pułły zabierały z aułów ludzi, których imperium ogłosiło wyjętymi spod prawa: historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą - „W grudniu 1839 r. generał major Pułło przeszedł 28 wsi bez jednego wystrzału, zebrał od Czeczenów 4 tysiące rubli srebrem, skonfiskował 455 strzelb i schwytał 97 abreków” (abrek - imperialna etykieta górala wyjętego spod prawa)(Citation: 125); podczas styczniowej wyprawy nad Miczikiem wojska zabrały jeszcze 30 ludzi(Citation: 134).
   uk: |-
     У 1838-1840 роках імперія усувала керівників чеченського опору замовними вбивствами та арештами.
     Генерал Головін, командир Окремого Кавказького корпусу (глава імперських військ і адміністрації на Кавказі), таємним приписом від 17 листопада 1838 року замовив генералу Пулло, який командував лівим флангом Кавказької лінії (ланцюга імперських укріплень на землі нохчі), вбивство Шаміля (Шаміль - імам, керівник опору горців Дагестану і Чечні російському завоюванню): «З відданих нам горців, без сумніву, знайдуться відважні люди, які, за добру грошову винагороду, візьмуться доставити голову бунтівника. Доручаю вам випробувати цей захід, таємно запропонувавши вбити Шаміля... обіцяючи в нагороду до 1.000 червінців» (червінець - золота монета імперії)(Citation: 106).

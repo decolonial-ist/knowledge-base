@@ -1,34 +1,28 @@
 type: procedure
 id: C0007.T0010
 campaign:
-  C0007:
-    en: Kolomak Articles (1687)
-    uk: Коломацькі статті (1687)
-    ru: Коломакские статьи (1687)
+  C0007: Kolomak Articles (1687)
 created: 2026-04-24
 modified: 2026-04-24
 version: '1.0'
 technique:
-  T0010:
-    en: Denial of a Distinct Identity
-    uk: Невизнання самостійної ідентичності
-    ru: Непризнание самостоятельной идентичности
-people: ukrainians
+  T0010: Denial of a Distinct Identity
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0009:
-    en: Diplomacy
-    uk: Дипломатія
-    ru: Дипломатия
+  S0009: Diplomacy
 contributors: []
 description:
+  cs: |-
+    Zavedení tvrdé politické cenzury.
+    Obyvatelům se pod hrozbou trestu zakazovalo byť jen nahlas vyslovit, že jejich země jsou samostatným státním útvarem: „a aby nikdo nevypouštěl takové hlasy, že maloruský kraj patří pod hetmanskou vládu“(Citation: 4).
   en: |-
     The introduction of strict political censorship.
     Under threat of punishment, the population was forbidden even to say aloud that their lands constituted a separate state entity: "and let no one utter such voices, that the Little Russian land is of the hetman's regiment"(Citation: 4).
+  pl: |-
+    Wprowadzenie ostrej cenzury politycznej.
+    Ludności pod groźbą kary zakazywano nawet mówić głośno, że jej ziemie są odrębnym tworem państwowym: „i żeby nikt nie wypowiadał takich słów, że kraj małorosyjski jest pod regimentem hetmańskim”(Citation: 4).
   uk: |-
     Запровадження жорсткої політичної цензури.
     Населенню під страхом покарання заборонялося навіть уголос промовляти, що їхні землі є окремим державним утворенням: «і ніхто б голосів таких не випускав, що малоросійський край гетьманського регіменту»(Citation: 4).

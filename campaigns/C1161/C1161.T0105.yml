@@ -1,35 +1,31 @@
 type: procedure
 id: C1161.T0105
 campaign:
-  C1161:
-    en: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
-    uk: 'Примушення Чечні до присяги весняним туром Фезе: аманати з примушених до присяги громад, знищення аулів по Джалці, штраф худобою (лютий-квітень 1837)'
-    ru: 'Принуждение Чечни к присяге весенним туром Фезе: аманаты с принуждённых к присяге обществ, уничтожение аулов по Джалке, штраф скотом (февраль-апрель 1837)'
+  C1161: 'Coercion of Chechnya into Oaths by Feze''s Spring Tour: Amanats from Communities Coerced into the Oath, Destruction of Auls along the Dzhalka, a Livestock Fine (February-April 1837)'
 created: 2026-07-21
 modified: 2026-07-21
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Fezeho jarní tažení (únor-duben 1837) ničilo obydlí a zimní hospodářství čečenských společenství.
+    Rozenovo hlášení ministru války Černyšovovi z 23. února 1837: 5. února „naše vojska vyhladila auly Achoj-jurt a Ljumik-jurt ležící na cestě a chutory nepřátelských Čečenců“, 9. února byly vyhlazeny Seid-jurt a Avtur(Citation: 105).
+    Při březnovém pochodu proti proudu Džalky podle hlášení z 12. dubna „čtyři auly, které opustili, byly obsazeny a vyhlazeny bez odporu. Potom vojska pronikla do lesní houštiny, zničila kutany (zimní přístřešky pro dobytek)“; 26. března vojska ničila kutany u Šali a na své trase dělala totéž Birzulova kolona(Citation: 105).
   en: |-
     Feze's spring tour (February-April 1837) destroyed the housing and winter livelihood of the Chechen communities.
     Rozen's report to Minister of War Chernyshev of 23 February 1837: on 5 February "our troops annihilated the auls of Akhoy-yurt and Lyumik-yurt lying on the way and the khutors of the hostile Chechens"; on 9 February Seid-yurt and Avtur were annihilated(Citation: 105).
     In the March march up the Dzhalka, according to the report of 12 April, "the four auls they had abandoned were occupied and annihilated without resistance. Then the troops penetrated into the thick of the forest and destroyed the kutans (winter shelters for livestock)"; on 26 March the troops were destroying kutans near Shali, and Birzul's column did the same along its own route(Citation: 105).
+  pl: |-
+    Wiosenny objazd Fezego (luty-kwiecień 1837) niszczył domy i zimowe gospodarstwa czeczeńskich społeczności.
+    Raport Rozena dla ministra wojny Czernyszowa z 23 lutego 1837: 5 lutego „wojska nasze unicestwiły leżące na drodze auły Achoj-jurt i Lumik-jurt oraz chutory nieprzyjaznych Czeczenów”, 9 lutego unicestwiono Seid-jurt i Awtur(Citation: 105).
+    Podczas marcowego marszu w górę Dżałki, według raportu z 12 kwietnia, „cztery opuszczone przez nich auły zajęto i unicestwiono bez oporu. Potem wojska wdarły się w gąszcz lasu, zniszczyły kutany (zimowe schronienia dla bydła)”; 26 marca wojska niszczyły kutany pod Szali, a na swojej trasie to samo robiła kolumna Birzula(Citation: 105).
   uk: |-
     Весняний тур Фезе (лютий-квітень 1837) знищував житло і зимове господарство чеченських громад.
     Рапорт Розена військовому міністру Чернишову від 23 лютого 1837: 5 лютого «війська наші винищили аули Ахой-юрт і Люмік-юрт, що лежали на шляху, і хутори ворожих чеченців», 9 лютого винищені Сеїд-юрт і Автур(Citation: 105).

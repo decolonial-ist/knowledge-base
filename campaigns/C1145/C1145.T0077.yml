@@ -1,35 +1,31 @@
 type: procedure
 id: C1145.T0077
 campaign:
-  C1145:
-    en: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
-    uk: Нічний напад на аул Топлі, спалення Герменчука та примушення Нохчі до вирубування власних лісів (1820)
-    ru: Ночное нападение на аул Топли, сожжение Герменчука и принуждение нохчи к рубке своих лесов (1820)
+  C1145: Night Attack on the Aul of Topli, Burning of Germenchuk, and Coercion of the Nokhchi to Fell Their Own Forests (1820)
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium posílalo vojska na trestnou výpravu pustošit vesnice Nochčiů a prosekávat vojenské cesty jejich územím.
+    Imperiální historik Potto píše, že na jaře 1820 velitel levého křídla Grekov vytáhl na aul Germenčuk „s puškou v jedné ruce a se sekerou v druhé“ a v noci na 6. března 1820 tajně přepravil oddíl za Sunžu a nečekaně napadl aul Topli(Citation: 75).
+    Sám generál Jermolov v pokynu Grekovovi z 15. března 1820 tento záměr schválil: „jen omezování Čečenců v jejich nezbytných potřebách jim může vysvětlit výhodu poslušnosti a já jsem vám už dávno dovolil užívat k tomu všech možných prostředků“(Citation: 103).
   en: |-
     The Russian Empire sent troops on a punitive campaign to ravage Nokhchi villages and cut military roads through their lands.
     The imperial historian Potto writes that in the spring of 1820 Grekov, commander of the left flank, moved on the aul of Germenchuk “with a musket in one hand and an axe in the other,” and on the night of March 6, 1820, covertly moved a detachment across the Sunzha, falling suddenly upon the aul of Topli(Citation: 75).
     General Yermolov himself, in an order to Grekov of March 15, 1820, sanctioned the design: “only the squeezing of the Chechens in their essential needs can make plain to them the advantage of submission, and I have long since authorized you to employ every possible means to that end”(Citation: 103).
+  pl: |-
+    Imperium Rosyjskie posyłało wojska na wyprawę karną, żeby pustoszyły wsie Nochczi i wyrąbywały drogi wojskowe przez ich ziemie.
+    Imperialny historyk Potto pisze, że wiosną 1820 roku dowódca lewego skrzydła Griekow ruszył na auł Germenczuk „z karabinem w jednej ręce i z siekierą w drugiej” i w nocy na 6 marca 1820 roku skrycie przeprawił oddział za Sunżę i nagle napadł na auł Topli(Citation: 75).
+    Sam generał Jermołow w rozkazie dla Griekowa z 15 marca 1820 roku zatwierdził zamysł: „tylko ograniczenie Czeczenów w ich niezbędnych potrzebach może im wytłumaczyć korzyść z uległości, a ja już dawno pozwoliłem wam używać do tego wszelkich możliwych środków”(Citation: 103).
   uk: |-
     Російська імперія посилала війська каральним походом розоряти нохчійські села та прорубувати військові дороги через їхні землі.
     Імперський історик Потто пише, що навесні 1820 року начальник лівого флангу Греков рушив на аул Герменчук «з рушницею в одній руці та з сокирою в другій» і в ніч на 6 березня 1820 року потай переправив загін за Сунжу, раптово напавши на аул Топлі(Citation: 75).

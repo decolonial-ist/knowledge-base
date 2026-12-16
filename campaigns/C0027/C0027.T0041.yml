@@ -1,31 +1,21 @@
 type: procedure
 id: C0027.T0041
 campaign:
-  C0027:
-    en: Pylyp Orlyk's Campaign in Right-Bank Ukraine (1711)
-    uk: Похід Пилипа Орлика на Правобережжя (1711)
-    ru: Поход Пилипа Орлика на Правобережье (1711)
+  C0027: Pylyp Orlyk's Campaign in Right-Bank Ukraine (1711)
 created: 2026-04-24
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0041:
-    en: Implantation of Officials and Military Personnel
-    uk: Підселення чиновників і військових
-    ru: Подселение чиновников и военных
-people: ukrainians
+  T0041: Implantation of Officials and Military Personnel
+people: Ukrainians
 actor:
-  G0008:
-    en: Tsardom of Muscovy
-    uk: Московське царство
-    ru: Московское Царство
+  G0008: Tsardom of Muscovy
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Násilné udržení Pravobřeží impériem:bílocerkevská pevnost s moskevskou posádkou odolala a tažení po zradě Tatarů uvázlo – „Orlyk ustoupil, aniž dobyl Bílou Cerkev“(Citation: 156), a jeho armáda se rozpadla.'
   en: 'The empire''s forcible retention of the Right Bank: the Bila Tserkva fortress with its Muscovite garrison held out, and the campaign collapsed after the Tatars'' betrayal – "Orlyk retreated without taking Bila Tserkva"(Citation: 156), and his army disintegrated.'
+  pl: 'Utrzymanie Prawobrzeża siłą przez imperium: twierdza białocerkiewska z moskiewskim garnizonem wytrzymała, a wyprawa załamała się po zdradzie Tatarów - „Orłyk wycofał się, nie zdobywszy Białej Cerkwi”(Citation: 156), i jego armia się rozpadła.'
   uk: 'Силове утримання Правобережжя імперією: білоцерківська фортеця з московською залогою встояла, а похід захлинувся після зради татар – «Орлик відступив, не взявши Білої Церкви»(Citation: 156), і його військо розклалося.'
   ru: 'Силовое удержание Правобережья империей: белоцерковская крепость с московским гарнизоном устояла, а поход захлебнулся после измены татар – «Орлик отступил, не взявши Белой Церкви»(Citation: 156), и его армия разложилась.'

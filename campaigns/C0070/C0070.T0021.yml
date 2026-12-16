@@ -1,34 +1,28 @@
 type: procedure
 id: C0070.T0021
 campaign:
-  C0070:
-    en: World War I and the Occupation of Galicia (1914–1917)
-    uk: Перша світова війна та окупація Галичини (1914–1917)
-    ru: Первая мировая война и оккупация Галичины (1914–1917)
+  C0070: World War I and the Occupation of Galicia (1914–1917)
 created: 2026-04-25
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0021:
-    en: Neutralization of the Opposition
-    uk: Нейтралізація опозиції
-    ru: Нейтрализация оппозиции
-people: ukrainians
+  T0021: Neutralization of the Opposition
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Čistka ukrajinských institucí a pronásledování vůdců hnutí.
+    Hruševskyj byl „11. prosince 1914 zatčen četnictvem v Kyjevě a obviněn z austrofilství a z podílu na vytvoření Legie ukrajinských sičových střelců. Poslán do vyhnanství do Simbirsku“(Citation: 186), poté převezen do Kazaně se zákazem vyučovat a zbaven profesorského titulu.
   en: |-
     The purge of Ukrainian institutions and the persecution of the movement's leaders.
     Hrushevsky was "arrested by the gendarmerie in Kyiv on December 11, 1914, and accused of Austrophilia and involvement in creating the Legion of Ukrainian Sich Riflemen. He was sent into exile to Simbirsk"(Citation: 186), then transferred to Kazan with a teaching ban and stripped of his professorship.
+  pl: |-
+    Czystka w ukraińskich instytucjach i prześladowanie przywódców ruchu.
+    Hruszewski został „11 grudnia 1914 aresztowany przez żandarmerię w Kijowie i oskarżony o austrofilstwo oraz udział w tworzeniu Legionu Ukraińskich Strzelców Siczowych. Zesłany do Symbirska”(Citation: 186), potem przeniesiony do Kazania z zakazem nauczania i pozbawiony tytułu profesora.
   uk: |-
     Зачистка українських інституцій та переслідування лідерів руху.
     Грушевський був «11 груд. 1914 заарештований жандармерією у Києві й звинувачений в австрофільстві та причетності до створення Легіону Українських січових стрільців. Відправлений на заслання до Симбірська»(Citation: 186), потім переведений до Казані із забороною викладання та позбавлений професорського звання.

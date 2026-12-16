@@ -1,36 +1,30 @@
 type: procedure
 id: C1170.T0146
 campaign:
-  C1170:
-    en: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
-    uk: '«Військово-народне управління»: колоніальний режим Терської області (1858-1917)'
-    ru: '«Военно-народное управление»: колониальный режим Терской области (1858-1917)'
+  C1170: '"Military-Popular Administration": the Colonial Regime of the Terek Oblast (1858-1917)'
 created: 2026-08-03
 modified: 2026-08-03
 version: '1.0'
 technique:
-  T0146:
-    en: Administrative Corruption and Extortion
-    uk: Адміністративна корупція та здирництво
-    ru: Административная коррупция и вымогательство
-people: nokhchi
+  T0146: Administrative Corruption and Extortion
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov píší: peníze z pokut se vydávaly na vydržování vyhnanců a tajné agentury a někdy kryly zpronevěry úředníků - v roce 1893 náčelník Nadtěrečného úseku poručík Tomaševskij zpronevěřil přes 300 rublů vybraných od čečenských vesnic(Citation: 125).
+    Povahu této moci přiznal zevnitř plukovník Bělik, jmenovaný v roce 1860 prvním náčelníkem Čečenského okruhu; později psal: v Čečensku „většinou nevládne zákon, ale zvůle, často založená na nepoctivosti náčelníka, a tím v lidu jen zaséváme nedůvěru k sobě, dokonce nenávist“(Citation: 125).
   en: |-
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov write: fine moneys were spent on maintaining exiles and secret agents, and at times covered officials' embezzlement - in 1893 the head of the Nadterechny uchastok, lieutenant Tomashevsky, embezzled over 300 rubles collected from Chechen villages(Citation: 125).
     The nature of the power was admitted from within by colonel Belik, appointed in 1860 the first head of the Chechen okrug; he later wrote: in Chechnya "there reigns for the most part not law but arbitrary rule, often founded on the dishonesty of the chief, and thereby we only sow in the people distrust of ourselves, even hatred"(Citation: 125).
+  pl: |-
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow piszą: pieniądze z grzywien wydawano na utrzymanie zesłańców i tajnej agentury, a czasem pokrywano nimi defraudacje urzędników - w 1893 roku naczelnik rejonu nadtereckiego porucznik Tomaszewski zdefraudował ponad 300 rubli zebranych od czeczeńskich wsi(Citation: 125).
+    Charakter tej władzy przyznał od środka pułkownik Bielik, mianowany w 1860 roku pierwszym naczelnikiem okręgu czeczeńskiego; później pisał: w Czeczenii „panuje przeważnie nie prawo, lecz samowola, często oparta na nieuczciwości naczelnika, i tym samym tylko zasiewamy w narodzie nieufność do siebie, a nawet nienawiść”(Citation: 125).
   uk: |-
     Історики Я. З. Ахмадов і Е. Х. Хасмагомадов пишуть: штрафні суми витрачалися на утримання засланців і секретної агентури, а часом покривали розтрати чиновників - у 1893 році начальник Надтеречної дільниці поручик Томашевський розтратив понад 300 рублів, зібраних із чеченських селищ(Citation: 125).
     Характер влади визнав зсередини полковник Бєлік, призначений 1860 року першим начальником Чеченського округу; пізніше він писав: у Чечні «панує здебільшого не закон, а свавілля, часто засноване на недобросовісності начальника, і тим самим ми лише сіємо в народі недовіру до себе, навіть ненависть»(Citation: 125).

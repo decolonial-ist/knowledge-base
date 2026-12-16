@@ -1,34 +1,28 @@
 type: procedure
 id: C1167.T0164
 campaign:
-  C1167:
-    en: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
-    uk: '«Ні орати, ні сіяти»: погром Чечні, організований голод, перекупівля еліт та інститути підкорення (1852-1857)'
-    ru: '«Ни пахать, ни сеять»: погром Чечни, организованный голод, перекупка элит и институты подчинения (1852-1857)'
+  C1167: '"Neither plow nor sow": the pogrom of Chechnya, organized famine, the buying-up of elites and the institutions of subjugation (1852-1857)'
 created: 2026-08-07
 modified: 2026-08-10
 version: '1.0'
 technique:
-  T0164:
-    en: Pillage
-    uk: Мародерство
-    ru: Мародерство
-people: nokhchi
+  T0164: Pillage
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Při ničení aulu Chan-Kala, jinak též Sjurin-Kort, si vojska z výpravy Barjatinského, který velel na levém křídle Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), zapsala obyvatele a jejich dobytek jako svou kořist.
+    Imperiální historik Volkonskij udělal součet: „tři sta padesát lidí ze Sjurin-Kortu a více než tři tisíce kusů skotu se staly naším jměním, naším, abych tak řekl, vlastnictvím“(Citation: 119).
   en: |-
     At the destruction of the aul Khan-Kala, also known as Syurin-Kort, the troops of the march of Baryatinsky, who commanded on the left flank of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), entered the inhabitants and their cattle as their booty.
     Imperial historian Volkonsky drew up the account: "three hundred fifty Syurin-Kort people and more than three thousand head of horned cattle became our asset, our, so to speak, property"(Citation: 119).
+  pl: |-
+    Przy niszczeniu aułu Chan-Kała, zwanego też Siurin-Kort, wojska wyprawy Bariatinskiego, który dowodził na lewej flance Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), zapisały mieszkańców i ich bydło jako swój łup.
+    Imperialny historyk Wołkonski podliczył: „trzystu pięćdziesięciu ludzi z Siurin-Kortu i ponad trzy tysiące sztuk bydła rogatego stało się naszym dobrem, naszą, by tak rzec, własnością”(Citation: 119).
   uk: |-
     При знищенні аулу Хан-Кала, він же Сюрін-Корт, війська походу Барятинського, який командував на лівому фланзі Кавказької лінії (ланцюга імперських укріплень на землі нохчі), записали жителів та їхню худобу собі у здобич.
     Імперський історик Волконський підбив рахунок: «триста п’ятдесят людей сюрін-кортців і понад три тисячі голів рогатої худоби стали нашим надбанням, нашою, так би мовити, власністю»(Citation: 119).

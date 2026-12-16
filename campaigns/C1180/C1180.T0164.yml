@@ -1,31 +1,24 @@
 type: procedure
 id: C1180.T0164
 campaign:
-  C1180:
-    en: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
-    uk: 'Операція «Сочевиця»: тотальна депортація чеченського народу і режим спецпоселення (1943-1949)'
-    ru: 'Операция «Чечевица»: тотальная депортация чеченского народа и режим спецпоселения (1943-1949)'
+  C1180: 'Operation "Chechevitsa": the Total Deportation of the Chechen People and the Special Settlement Regime (1943-1949)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0164:
-    en: Pillage
-    uk: Мародерство
-    ru: Мародерство
-people: nokhchi
+  T0164: Pillage
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Když kolonizátor v únoru 1944 vysídloval čečenský národ, drancoval jeho vyprázdněné domy.
+    Čečenský historik Dalchan Chožajev píše: „Ve dnech přesídlení se souběžně s proudem lidí valily ke Groznému nepřetržitým proudem kolony vojenských aut s cennostmi naloupenými ve vyprázdněných domech Čečenců a Ingušů. Věci podle stráže nejcennější - koberce, burky, kavkazské opasky s kováním, zbraně zdobené zlatem a stříbrem (dýky, šašky, křesadlové pušky od čečenských mistrů minulého století), šperky vezli v nákladních autech krytých plachtou“(Citation: 553).
+    Vedoucí brigády Lidového komisariátu (ministerstva) státní kontroly RSFSR Drozdov, který z pověření vlády RSFSR prověřoval v srpnu 1944 okresy předané Dagestánu, hlásil „bezuzdné rozkrádání a rozhazování majetku zvláštních přesídlenců“, které začalo „brzy po vysídlení“: úřadující předseda okresního sovětu Jusupov se „úplně vybavil na účet majetku zvláštních přesídlenců“ - má manko čtyř ručních a čtyř šlapacích šicích strojů, 26 kelimů, 30 koberců a 6 jízdních kol; prokurátor Dagestánu Chašajev dostal dům, sad, zahradu a krávu „bez majitele“; lidový soudce Sulejmanov si kořist potvrdil stvrzenkou: „Věci jsem převzal, peníze jsem nezaplatil, což stvrzuji podpisem“(Citation: 553).
+    Historici J. Z. Achmadov a E. Ch. Chasmagomadov shrnují: „Do bezuzdného rozkrádání cizího majetku byly zapleteny celé stranicko-hospodářské a milicejní špičky Grozněnské oblasti, Dagestánu, Stavropolska, Severní Osetie a Gruzie“; ty, kdo byli přistiženi, odvolávali a soudili, ale „nakonec bylo nutné od zatýkání upustit, protože na svobodě nezůstával nikdo, kdo by řídil“(Citation: 125).
   en: |-
     Deporting the Chechen people in February 1944, the colonizer looted its emptied homes.
     The Chechen historian Dalkhan Khozhaev writes: "In the days of the deportation, parallel to the human stream, columns of military trucks moved toward Grozny in an unbroken flow, loaded with the valuables looted from the emptied homes of the Chechens and Ingush. The items the guards deemed most valuable - carpets, burkas, Caucasian mounted belts, weapons ornamented with gold and silver (daggers, shashkas, flintlock rifles made by Chechen masters of the last century), jewels - were carried in canvas-covered vans"(Citation: 553).
@@ -33,6 +26,11 @@ description:
     Historians Ya.
     Z. Akhmadov and E. Kh.
     Khasmagomadov sum up: "Implicated in the unrestrained theft of other people's goods was the entire party-economic and militia top brass of Grozny Oblast, Dagestan, Stavropol, North Ossetia and Georgia"; those caught were dismissed and tried, but "in the end the arrests had to be abandoned, since no one would have been left at liberty to govern"(Citation: 125).
+  pl: |-
+    Wysiedlając naród czeczeński w lutym 1944 roku, kolonizator grabił jego opustoszałe domy.
+    Czeczeński historyk Dałchan Chożajew pisze: „W dniach przesiedlenia równolegle do ludzkiego potoku ku Groznemu nieprzerwanym strumieniem sunęły kolumny samochodów wojskowych z dobrami materialnymi zrabowanymi w opustoszałych domach Czeczenów i Inguszów. Rzeczy najcenniejsze zdaniem straży - dywany, burki, kaukaskie pasy z okuciami, broń zdobioną złotem i srebrem (kindżały, szaszki, strzelby skałkowe roboty czeczeńskich mistrzów zeszłego wieku), kosztowności wieziono w krytych brezentem furgonach”(Citation: 553).
+    Kierownik brygady Ludowego Komisariatu (ministerstwa) Kontroli Państwowej RFSRR Drozdow, który na polecenie rządu RFSRR sprawdzał w sierpniu 1944 roku rejony przekazane Dagestanowi, meldował o „niepohamowanym rozkradaniu i trwonieniu mienia specjalnych przesiedleńców”, które zaczęło się „wkrótce po wysiedleniu”: pełniący obowiązki przewodniczącego rady rejonowej Jusupow „całkowicie się wyekwipował kosztem mienia specjalnych przesiedleńców” - ciąży na nim brak czterech ręcznych i czterech nożnych maszyn do szycia, 26 kilimów, 30 dywanów i 6 rowerów; prokurator Dagestanu Chaszajew dostał dom, sad, ogród warzywny i „bezpańską” krowę; sędzia ludowy Sulejmanow potwierdził łup pokwitowaniem: „Rzeczy otrzymałem, pieniędzy nie zapłaciłem, co niniejszym podpisuję”(Citation: 553).
+    Historycy J. Z. Achmadow i E. Ch. Chasmagomadow podsumowują: „W niepohamowane rozkradanie cudzego dobra zamieszana okazała się cała partyjno-gospodarcza i milicyjna wierchuszka obwodu groznieńskiego, Dagestanu, Kraju Stawropolskiego, Osetii Północnej i Gruzji”; tych, którzy wpadli, zdejmowano ze stanowisk i sądzono, ale „w końcu trzeba było zrezygnować z aresztowań, bo na wolności nie zostawał nikt, kto mógłby kierować”(Citation: 125).
   uk: |-
     Виселяючи чеченський народ у лютому 1944 року, колонізатор грабував його спустілі домівки.
     Чеченський історик Далхан Хожаєв пише: «У дні переселення паралельно людському до Грозного суцільним потоком рухалися колони військових автомобілів з матеріальними цінностями, награбованими в спустілих домівках чеченців та інгушів. Найцінніші на думку охорони речі - килими, бурки, кавказькі наборні ремені, оздоблена золотом і сріблом зброя (кинджали, шашки, кремневі рушниці роботи чеченських майстрів минулого століття), коштовності везли в критих брезентом автофургонах»(Citation: 553).

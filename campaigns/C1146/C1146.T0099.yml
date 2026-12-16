@@ -1,35 +1,31 @@
 type: procedure
 id: C1146.T0099
 campaign:
-  C1146:
-    en: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
-    uk: 'Придушення повстання Нохчі: розорення сіл і примусове вирубування лісів Грековим (1821-1822)'
-    ru: 'Подавление восстания нохчи: разорение сёл и принудительная рубка лесов Грековым (1821-1822)'
+  C1146: 'Suppression of the Nokhchi Uprising: Devastation of Villages and Forced Forest Felling by Grekov (1821-1822)'
 created: 2026-06-27
 modified: 2026-06-27
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: nokhchi
+  T0099: Hostage-Taking
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ruské impérium drželo rukojmí z řad Nochčiů a jejich pomocí vynucovalo podřízení.
+    Historik D. A. Chožajev cituje Jermolovovo „Provolání“ k Čečencům s přímou hrozbou: při sebemenší neposlušnosti „amanáti jsou pověšeni, vesnice se vyhlazují ohněm, ženy a děti vyvražďují“(Citation: 95).
+    Imperiální historik Potto potvrzuje, že velitel levého křídla Kavkazské linie Grekov si podřízení vynucoval právě rukojmími: každý útok na oddíl „nevyhnutelně povede k trestu smrti nebo k vyhnanství amanátů na Sibiř“, a proto „se Čečenci chtě nechtě smiřovali s tím, že padaly a mizely lesy — jejich odvěká ochrana“(Citation: 75).
   en: |-
     The Russian Empire held hostages from among the Nokhchi and used them to compel submission.
     Historian D. A. Khozhaev cites Yermolov's «Address» to the Chechens containing a direct threat: at the slightest disobedience, «the amanats are hanged, villages are exterminated by fire, wives and children are slaughtered»(Citation: 95).
     The imperial historian Potto confirms that Grekov, commander of the left flank of the Caucasus Line, compelled submission precisely through hostages: any attack on a detachment «will inevitably entail the death penalty or exile to Siberia for the amanats», and therefore «the Chechens willy-nilly reconciled themselves to the fact that the forests — their age-old protection — were falling and disappearing»(Citation: 75).
+  pl: |-
+    Imperium Rosyjskie przetrzymywało zakładników spośród Nochczi i za ich pomocą zmuszało do podporządkowania się.
+    Historyk D. A. Chożajew przytacza „Odezwę” Jermołowa do Czeczenów z bezpośrednią groźbą: przy najmniejszym nieposłuszeństwie „amanaci są wieszani, wsie niszczy się ogniem, żony i dzieci się wyrzyna”(Citation: 95).
+    Imperialny historyk Potto potwierdza, że dowódca lewego skrzydła Linii Kaukaskiej Griekow zmuszał właśnie zakładnikami: każdy napad na oddział „nieuchronnie pociągnie za sobą karę śmierci albo zesłanie amanatów na Syberię”, i dlatego „Czeczeni chcąc nie chcąc godzili się z tym, że padały i znikały lasy — ich odwieczna osłona”(Citation: 75).
   uk: |-
     Російська імперія утримувала заручників із Нохчі та примушувала ними до підпорядкування.
     Історик Д. А. Хожаєв наводить «Звернення» Єрмолова до Чеченців із прямою погрозою: за найменшого непослуху «аманатів вішають, села винищують вогнем, жінок і дітей вирізають»(Citation: 95).

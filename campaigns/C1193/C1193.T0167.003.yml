@@ -1,31 +1,77 @@
 type: procedure
 id: C1193.T0167.003
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0167.003:
-    en: Sham Corridor
-    uk: Фальшивий коридор
-    ru: Ложный коридор
-people: nokhchi
+  T0167.003: Sham Corridor
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti vyhlašovali Čečencům „koridory“ pro odchod z obklíčených vesnic a měst a potom odcházející ostřelovali, muže při odchodu zadržovali a vesnice bombardovali i s těmi, kdo odejít nestihli.
+
+    „Koridory“ vyhlašovalo velení okupačních vojsk, když před útokem obklíčilo vesnici nebo město(Citation: 27).
+    Ruští velitelé předávali podmínky odchodu starostovi vesnice na svém kontrolním stanovišti nebo je oznamovali přes agenturu ITAR-TASS a dávali Čečencům na odchod od dvou hodin do dvou dnů(Citation: 27)(Citation: 1260).
+    Okupanti zahajovali ostřelování před stanovenou lhůtou nebo „koridor“ zavírali dřív, než měl skončit.
+    Ruští generálové prohlašovali, že všichni čečenští civilisté odešli, a vojska ostřelovala všechny, kdo ve vesnici zůstali(Citation: 27).
+
+    7. dubna 1995 v jednu hodinu odpoledne dal ruský generál, který se odmítl představit, Čečencům v Samaškách, vesnici na západě Ičkerie, lhůtu na odchod do čtyř hodin odpoledne a 15-25 minut před jejím koncem začali okupanti vesnici ostřelovat z minometů.
+    Z pěti tisíc lidí ve vesnici stihlo před ostřelováním odejít 100-150 a ještě před stanovenou hodinou ruští vojáci zabili dva dospívající a smrtelně zranili ženu, kteří z vesnice odcházeli(Citation: 662).
+    1.-2. června 1995 otevřelo velení okupačních vojsk po dohodě s Asistenční skupinou Organizace pro bezpečnost a spolupráci v Evropě „koridor“ pro odchod Čečenců ze Šatojského okresu v horách na jihu Ičkerie, jen ve dne, od deseti dopoledne do sedmi večer.
+    Ruští tankisté ostřelovali kolonu uprchlíků z Borzoje, vesnice v tomto okrese, a letci ji bombardovali a zabili nejméně čtyři uprchlíky(Citation: 27).
+    18. prosince 1995, když ruská vojska ostřelovala Gudermes, druhé největší město Ičkerie východně od Grozného, vypálila posádka ruského vrtulníku v otevřeném poli rakety na čečenské uprchlíky, většinou ženy, kteří šli z města „humanitárním koridorem“ na východ, k Chasavjurtu, městu v Dagestánu ovládaném Ruskem.
+    Posádka zabila syna jedné z uprchlic (více: „Masové vraždění civilistů“)(Citation: 656)(Citation: 988).
+
+    19. února 1996, třetí den útoku na osadu Novogrozněnskij na východě Ičkerie, prohlásil velitel ruských vojsk na severním Kavkaze Kvašnin, že všichni čečenští civilisté odešli z osady dvěma „koridory“, a uprchlíci z Novogrozněnského to popřeli.
+    Podle údajů francouzské agentury Agence France-Presse zabili okupanti v osadě nejméně 50 čečenských civilistů(Citation: 27).
+    4. března 1996, druhý den útoku na Sernovodsk, vesnici na západě Ičkerie, otevřeli okupanti „koridor“ a na dvě hodiny pustili do vesnice auta Mezinárodní organizace pro migraci a 5. března výjezd zavřeli.
+    Ruští dělostřelci a letci obnovili ostřelování vesnice, kde zůstávalo asi 7000 lidí, a do 9. března, kdy se okupanti Sernovodsku zmocnili, tam zabili nejméně 45 čečenských civilistů (více: „Masové vraždění civilistů“)(Citation: 27)(Citation: 659).
+
+    V noci na 14. března 1996 okupanti obklíčili Samašky, kde žilo asi 12 000 lidí.
+    14. března velení okupačních vojsk požadovalo 10 tisíc dolarů za „koridor“ pro odchod Čečenců z vesnice.
+    Čečenci ze Samašek řekli ochráncům lidských práv z Memorialu, že starosta vesnice odvezl na kontrolní stanoviště tuto částku v rublech - 50 milionů vybraných od vesničanů (více: „Administrativní korupce a vydírání“)(Citation: 988).
+    15. března v šest ráno oznámili ruští vojáci na kontrolním stanovišti starostovi vesnice, že od osmi do deseti dopoledne pustí Čečence směrem k Ingušsku ovládanému Ruskem a potom zahájí útok.
+    Část rodin se vydala na jih jinou cestou, ale tam okupanti nikoho nepouštěli a rodiny se vrátily do vesnice(Citation: 27)(Citation: 988).
+    Zajnap Bajsajevová, Čečenka ze Samašek, 22. dubna vypověděla před veřejným tribunálem ruské nadace Glasnosť v Moskvě: „Všichni, kdo se o koridoru dozvěděli — někdo na traktoru… někdo autem, přijeli ke kontrolnímu stanovišti. Ale cesta už byla uzavřená — stáli tam žoldáci [ruští vojáci] a zadržovali osoby mužského pohlaví od dětí z 6.-9. třídy až po muže ve věku 65 let“(Citation: 988).
+    Na kontrolním stanovišti ruští vojáci vyvedli z autobusů a nezákonně zadrželi 91 Čečenců z těch, kdo odcházeli „koridorem“.
+    Po pěti týdnech, 19. dubna, je ruské ministerstvo vnitra propustilo bez obvinění (více: „Systém filtračních táborů“)(Citation: 657)(Citation: 27).
+    Po 16 minutách od konce „koridoru“ začala ruská vojska vesnici ostřelovat z tanků a houfnic, z vrtulníků a letadel.
+    Asi polovina vesnice odejít nestihla (více: „Nerozlišující útoky“)(Citation: 27).
+
+    16. března ruští vojáci na kontrolním stanovišti ostřelovali kolonu až 500 Čečenců, kteří se pokoušeli ze Samašek odejít, a kolona se vrátila do vesnice.
+    18. března přišlo několik tisíc Čečenců k ruským pozicím na jižním okraji vesnice a požadovalo, aby je pustili ven.
+    Ruští vojáci dovolili odejít ženám s dětmi a mužům pohrozili, že je pošlou do filtračního tábora, a ženy odmítly odejít bez manželů, otců, bratrů a synů.
+    Ráno 19. března posádka ruského vrtulníku ostřelovala Čečence u ruských pozic, jednoho Čečence zabila a šest nebo sedm zranila (více: „Masové vraždění civilistů“).
+    Teprve potom, v poledne, okupanti otevřeli „koridor“ a Čečenci začali z obklíčení odcházet a lékařka ze Samašek odvezla raněné do nemocnice v Ačchoj-Martanu, vesnici na západě Ičkerie(Citation: 27).
+    Téhož dne u jiného ruského kontrolního stanoviště vojáci ostřelovali z automatického granátometu ženy, kterým slíbili „koridor“, aby si z vesnice odvedly děti a do pěti odpoledne se vrátily.
+    Okupanti zranili osm až deset žen a raněné se dostaly do nemocnice ve stanici Slepcovskaja v Ingušsku ovládaném Ruskem(Citation: 27)(Citation: 988).
+    Během útoku zahájeného 15. března zabili okupanti v Samaškách nejméně 35 čečenských civilistů(Citation: 27).
+
+    6. května 1996 ruská vojska obklíčila Komsomolskoje, vesnici v Urus-Martanovském okrese jihozápadně od Grozného, a požadovala po obráncích, aby do noci složili zbraně, jinak že od dvou hodin v noci zahájí ostřelování.
+    Ruští dělostřelci zahájili palbu kolem třetí hodiny odpoledne, 11 hodin před termínem, když se Čečenci ve vesnici ještě chystali odvézt děti, a zabili čečenské civilisty(Citation: 988).
+    9. července 1996 ruská vojska obklíčila Gechi, vesnici jihozápadně od Grozného, a 11. července otevřela „koridor“ jen pro ženy, děti a staré lidi a ještě týž den ho zavřela.
+    Ruští vojáci oznámili, že ve vesnici zůstali jen muži, ačkoli odejít nestihlo asi 8000 Čečenců, a od 9. do 12. července zabili dělostřelci a letci okupantů v Gechi 19 čečenských civilistů(Citation: 27)(Citation: 1127)(Citation: 1364).
+
+    19. srpna 1996, když Ozbrojené síly Ičkerie obklíčily okupanty v Grozném, dal zastupující velitel okupačních vojsk Pulikovskij obyvatelům města 48 hodin na odchod jediným „koridorem“, přes předměstí Staraja Sunža na východě, a pohrozil, že potom bude město bombardovat(Citation: 1260).
+    V noci na 20. srpna, před koncem lhůty, začali okupanti Groznyj bombardovat a ostřelovat dělostřelectvem a ve dne „koridor“ zavřeli(Citation: 27)(Citation: 1271).
+    Ochránci lidských práv z Memorialu píšou, že civilní obyvatele města, které okupanti zabili v Grozném od 6. do 22. srpna, nikdo nepočítal a novináři uváděli číslo 2000(Citation: 27).
+    20. srpna posádka ruského vrtulníku u vesnice Gojty jižně od Grozného ostřelovala čečenské uprchlíky z města, kteří jeli v autobusech a osobních autech, a zabila deset až dvanáct lidí(Citation: 27).
+
+    Ochránci lidských práv z Memorialu píšou, že po celou válku ruští vojáci informovali Čečence o „koridorech“ špatně nebo je neinformovali vůbec, dávali málo času na odchod před ostřelováním a čečenské civilisty zabíjeli i při odchodu „koridory“(Citation: 27).
+
+    21. srpna 1996 přiletěl do Ičkerie tajemník Bezpečnostní rady Ruska Lebeď a zrušil hrozbu bombardovat Groznyj, kterou vyslovil Pulikovskij, zastupující velitel okupačních vojsk(Citation: 1127).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers announced "corridors" for Chechens to leave surrounded villages and towns, and then fired on those leaving, detained men at the exit and bombed the villages together with those who had not managed to get out.
@@ -84,6 +130,64 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci ogłaszali Czeczenom „korytarze” do wyjścia z okrążonych wsi i miast, a potem ostrzeliwali wychodzących, zatrzymywali mężczyzn przy wyjściu i bombardowali wsie razem z tymi, którzy nie zdążyli wyjść.
+
+    „Korytarze” ogłaszało dowództwo wojsk okupacyjnych, kiedy okrążało wieś albo miasto przed szturmem(Citation: 27).
+    Rosyjscy dowódcy przekazywali warunki wyjścia naczelnikowi wsi na swoim posterunku albo ogłaszali je przez agencję ITAR-TASS i dawali Czeczenom na wyjście od dwóch godzin do dwóch dób(Citation: 27)(Citation: 1260).
+    Okupanci zaczynali ostrzał przed wyznaczonym terminem albo zamykali „korytarz”, zanim minął jego czas.
+    Rosyjscy generałowie oświadczali, że wszyscy czeczeńscy cywile wyszli, i wojska ostrzeliwały wszystkich, którzy zostali we wsi(Citation: 27).
+
+    7 kwietnia 1995 roku rosyjski generał, który odmówił przedstawienia się, o pierwszej po południu dał Czeczenom w Samaszkach, wsi na zachodzie Iczkerii, czas na wyjście do czwartej po południu, a 15-25 minut przed terminem okupanci zaczęli ostrzeliwać wieś z moździerzy.
+    Z pięciu tysięcy ludzi we wsi przed ostrzałem zdążyło wyjść 100-150, a jeszcze przed wyznaczoną godziną rosyjscy wojskowi zabili dwóch nastolatków i śmiertelnie ranili kobietę, którzy wychodzili ze wsi(Citation: 662).
+    1-2 czerwca 1995 roku dowództwo wojsk okupacyjnych w porozumieniu z Grupą Wsparcia Organizacji Bezpieczeństwa i Współpracy w Europie otworzyło „korytarz” do wyjścia Czeczenów z rejonu szatojskiego w górach na południu Iczkerii, tylko w dzień, od dziesiątej rano do siódmej wieczorem.
+    Rosyjscy czołgiści ostrzeliwali kolumnę uchodźców z Borzoja, wsi w tym rejonie, a lotnicy bombardowali ją i zabili co najmniej czterech uchodźców(Citation: 27).
+    18 grudnia 1995 roku, kiedy wojska rosyjskie ostrzeliwały Gudermes, drugie co do wielkości miasto Iczkerii, na wschód od Groznego, załoga rosyjskiego śmigłowca ostrzelała rakietami w otwartym polu czeczeńskich uchodźców, głównie kobiety, którzy szli z miasta „korytarzem humanitarnym” na wschód, w stronę Chasawjurtu, miasta w kontrolowanym przez Rosję Dagestanie.
+    Załoga zabiła syna jednej z uchodźczyń (więcej: „Masowe zabójstwa cywilów”)(Citation: 656)(Citation: 988).
+
+    19 lutego 1996 roku, trzeciego dnia szturmu na osiedle Nowogroznienski na wschodzie Iczkerii, dowódca wojsk rosyjskich na Kaukazie Północnym Kwasznin oświadczył, że wszyscy czeczeńscy cywile wyszli z osiedla dwoma „korytarzami”, a uchodźcy z Nowogroznienskiego temu zaprzeczyli.
+    Według francuskiej agencji Agence France-Presse okupanci zabili w osiedlu co najmniej 50 czeczeńskich cywilów(Citation: 27).
+    4 marca 1996 roku, drugiego dnia szturmu na Siernowodsk, wieś na zachodzie Iczkerii, okupanci otworzyli „korytarz” i na dwie godziny wpuścili do wsi samochody Międzynarodowej Organizacji do spraw Migracji, a 5 marca zamknęli wyjazd.
+    Rosyjscy artylerzyści i lotnicy wznowili ostrzał wsi, w której zostawało około 7000 ludzi, i do 9 marca, kiedy okupanci zagarnęli Siernowodsk, zabili tam co najmniej 45 czeczeńskich cywilów (więcej: „Masowe zabójstwa cywilów”)(Citation: 27)(Citation: 659).
+
+    W nocy z 13 na 14 marca 1996 roku okupanci okrążyli Samaszki, gdzie mieszkało około 12 000 ludzi.
+    14 marca dowództwo wojsk okupacyjnych zażądało 10 tysięcy dolarów za „korytarz” do wyjścia Czeczenów ze wsi.
+    Czeczeni z Samaszek opowiedzieli obrońcom praw człowieka z „Memoriału”, że naczelnik wsi zawiózł na posterunek tę sumę w rublach - 50 milionów zebranych od mieszkańców wsi (więcej: „Korupcja administracyjna i wymuszenia”)(Citation: 988).
+    15 marca o szóstej rano rosyjscy wojskowi na posterunku oznajmili naczelnikowi wsi, że od ósmej do dziesiątej rano wypuszczą Czeczenów w stronę kontrolowanej przez Rosję Inguszetii, a potem zaczną szturm.
+    Część rodzin poszła na południe inną drogą, ale tam okupanci nikogo nie wypuszczali i rodziny wróciły do wsi(Citation: 27)(Citation: 988).
+    Zajnap Bajsajewa, Czeczenka z Samaszek, 22 kwietnia opowiedziała trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Moskwie: „Wszyscy, którzy dowiedzieli się o korytarzu — kto traktorem… kto samochodem, podjechali do posterunku. Ale droga była już zamknięta — stali najemnicy [rosyjscy wojskowi] i zatrzymywali osoby płci męskiej, od dzieci z klas 6-9 po mężczyzn w wieku 65 lat”(Citation: 988).
+    Na posterunku rosyjscy żołnierze wysadzili z autobusów i bezprawnie zatrzymali 91 Czeczenów spośród tych, którzy wychodzili „korytarzem”.
+    Po pięciu tygodniach, 19 kwietnia, MSW Rosji wypuściło ich bez zarzutów (więcej: „System obozów filtracyjnych”)(Citation: 657)(Citation: 27).
+    16 minut po zakończeniu „korytarza” wojska rosyjskie zaczęły ostrzeliwać wieś z czołgów i haubic, ze śmigłowców i samolotów.
+    Około połowy wsi nie zdążyło wyjść (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+
+    16 marca rosyjscy żołnierze na posterunku ostrzelali kolumnę do 500 Czeczenów, którzy próbowali wyjść z Samaszek, i kolumna wróciła do wsi.
+    18 marca kilka tysięcy Czeczenów podeszło do rosyjskich pozycji na południowym skraju wsi i zażądało, żeby ich wypuszczono.
+    Rosyjscy wojskowi pozwolili wyjść kobietom z dziećmi, a zagrozili, że mężczyzn wyślą do obozu filtracyjnego, i kobiety odmówiły wyjścia bez mężów, ojców, braci i synów.
+    Rano 19 marca załoga rosyjskiego śmigłowca ostrzelała Czeczenów przy rosyjskich pozycjach, zabiła jednego Czeczena i raniła sześciu albo siedmiu (więcej: „Masowe zabójstwa cywilów”).
+    Dopiero po tym, w południe, okupanci otworzyli „korytarz” i Czeczeni zaczęli wychodzić z okrążenia, a lekarka z Samaszek zawiozła rannych do szpitala w Aczchoj-Martanie, wsi na zachodzie Iczkerii(Citation: 27).
+    Tego dnia przy innym rosyjskim posterunku żołnierze ostrzelali z granatnika automatycznego kobiety, którym obiecano „korytarz”, żeby mogły zabrać dzieci ze wsi i wrócić do piątej po południu.
+    Okupanci ranili od ośmiu do dziesięciu kobiet i ranne trafiły do szpitala w Slepcowskiej, stanicy w kontrolowanej przez Rosję Inguszetii(Citation: 27)(Citation: 988).
+    W czasie szturmu rozpoczętego 15 marca okupanci zabili w Samaszkach co najmniej 35 czeczeńskich cywilów(Citation: 27).
+
+    6 maja 1996 roku wojska rosyjskie okrążyły Komsomolskoje, wieś w rejonie urus-martanowskim na południowy zachód od Groznego, i zażądały od obrońców, by do nocy złożyli broń, bo inaczej od drugiej w nocy zaczną ostrzał.
+    Rosyjscy artylerzyści otworzyli ogień około trzeciej po południu, 11 godzin przed terminem, kiedy Czeczeni we wsi dopiero szykowali się, żeby wywieźć dzieci, i zabili czeczeńskich cywilów(Citation: 988).
+    9 lipca 1996 roku wojska rosyjskie okrążyły Gechi, wieś na południowy zachód od Groznego, a 11 lipca otworzyły „korytarz” tylko dla kobiet, dzieci i starców i tego samego dnia go zamknęły.
+    Rosyjscy wojskowi ogłosili, że we wsi zostali sami mężczyźni, chociaż wyjść nie zdążyło około 8000 Czeczenów, a od 9 do 12 lipca artylerzyści i lotnicy okupantów zabili w Gechi 19 czeczeńskich cywilów(Citation: 27)(Citation: 1127)(Citation: 1364).
+
+    19 sierpnia 1996 roku, kiedy Siły Zbrojne Iczkerii okrążyły okupantów w Groznym, pełniący obowiązki dowódcy wojsk okupacyjnych Pulikowski dał mieszkańcom miasta 48 godzin na wyjście jedynym „korytarzem”, przez przedmieście Stara Sunża na wschodzie, i zagroził, że potem będzie bombardować miasto(Citation: 1260).
+    W nocy z 19 na 20 sierpnia, przed upływem terminu, okupanci zaczęli bombardować Grozny i ostrzeliwać go z artylerii, a w dzień zamknęli „korytarz”(Citation: 27)(Citation: 1271).
+    Obrońcy praw człowieka z „Memoriału” piszą, że cywilnych mieszkańców miasta, których okupanci zabili w Groznym od 6 do 22 sierpnia, nikt nie liczył, a dziennikarze podawali liczbę 2000(Citation: 27).
+    20 sierpnia załoga rosyjskiego śmigłowca koło wsi Gojty na południe od Groznego ostrzelała czeczeńskich uchodźców z miasta, którzy jechali autobusami i samochodami osobowymi, i zabiła od dziesięciu do dwunastu osób(Citation: 27).
+
+    Obrońcy praw człowieka z „Memoriału” piszą, że przez całą wojnę rosyjscy wojskowi słabo zawiadamiali Czeczenów o „korytarzach” albo nie zawiadamiali wcale, dawali mało czasu na wyjście przed ostrzałem i zabijali czeczeńskich cywilów także wtedy, gdy ci wychodzili „korytarzami”(Citation: 27).
+
+    21 sierpnia 1996 roku sekretarz Rady Bezpieczeństwa Rosji Lebiedź przyleciał do Iczkerii i cofnął groźbę Pulikowskiego, pełniącego obowiązki dowódcy wojsk okupacyjnych, że będzie bombardować Grozny(Citation: 1127).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти оголошували чеченцям «коридори» для виходу з оточених сіл і міст, а потім обстрілювали тих, хто виходив, затримували чоловіків на виході та бомбили села разом з тими, хто не встиг піти.

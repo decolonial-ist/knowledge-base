@@ -3,21 +3,28 @@ id: C1123
 created: 2026-06-15
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1677-01-01
 last_seen: 1679-01-01
 contributors: []
-name:
-  en: Forcible Mobilization of the Nokhchi for the Russo-Turkish War (1677–1679)
-  uk: Примусова мобілізація Нохчі на російсько-турецьку війну (1677–1679)
-  ru: Принудительная мобилизация нохчи на русско-турецкую войну (1677–1679)
+name: Forcible Mobilization of the Nokhchi for the Russo-Turkish War (1677–1679)
 description:
+  cs: |-
+    Okupační správa Moskevského carství masově využívala podřízené Nochčie (Okočany) jako vojenský zdroj v konfliktech s Osmanskou říší na vzdálených frontách.
+    V roce 1678 kabardský kníže Kaspulat Mucalovič Čerkasskij dostal carskou listinu, v níž historička I. Ch. Tchamokovová zaznamenává odměnu „za jeho ‚mnohé služby‘, za to, že se zúčastnil krymského a čyhyrynského tažení“(Citation: 85).
+    V soupisech archivních dokumentů za rok 1678 je zaznamenáno hlášení čuhujivského vojevody Ivana Rychtarova Razrjadnímu prikazu „o tažení pluku knížete Kaspulata Mucaloviče Čerkasského k Čuhujivu“(Citation: 92).
+    Vykořisťování vojenského potenciálu pokračovalo i v následujícím roce: v roce 1679 car Fjodor Alexejevič vydal Vyslaneckému prikazu ukaz, aby byla knížeti Kaspulatu Mucaloviči Čerkasskému poslána listina „o strážní službě jeho pluku v okolí Čuhujiva a Charkova“(Citation: 92), a v hlášení samotného Kaspulata Čerkasského Vyslaneckému prikazu z téhož roku se píše „o příchodu jeho pluku k Valujkám“(Citation: 92).
   en: |-
     The occupation administration of the Tsardom of Muscovy made mass use of the subordinated Nokhchi (the Okochans) as a military resource in conflicts with the Ottoman Empire on distant fronts.
     In 1678, the Kabardian prince Kaspulat Mutsalovich Cherkassky received a tsarist charter in which the historian I. Kh.
     Tkhamokova records a reward «for his «many services», for having taken part in the Crimean and Chyhyryn campaigns»(Citation: 85).
     The registers of archival documents for 1678 record a dispatch from the Chuhuiv voivode Ivan Rykhtarov to the Razriad Prikaz «on the march of the regiment of Prince Kaspulat Mutsalovich Cherkassky to Chuhuiv»(Citation: 92).
     The exploitation of military potential continued the following year as well: in 1679, Tsar Fedor Alekseevich issued a decree to the Ambassadorial Prikaz on sending Prince Kaspulat Mutsalovich Cherkassky a charter «on his regiment's performance of guard duty in the vicinity of Chuhuiv and Kharkiv»(Citation: 92), while a dispatch from Kaspulat Cherkassky himself to the Ambassadorial Prikaz for the same year states «on the arrival of his regiment at Valuyki»(Citation: 92).
+  pl: |-
+    Administracja okupacyjna Carstwa Moskiewskiego masowo wykorzystywała podporządkowanych Nochczi (Okoczan) jako zasób wojskowy w konfliktach z Imperium Osmańskim na odległych frontach.
+    W 1678 roku kabardyjski książę Kaspułat Mucałowicz Czerkasski otrzymał carskie pismo, w którym historyczka I. Ch. Tchamokowa odnotowuje nagrodę „za jego «liczne służby», za to, że uczestniczył w wyprawie krymskiej i czehryńskiej”(Citation: 85).
+    W spisach dokumentów archiwalnych za 1678 rok odnotowano pismo wojewody czuhujewskiego Iwana Rychtarowa do Prikazu Razriadnego „o marszu pułku księcia Kaspułata Mucałowicza Czerkasskiego pod Czuhujew”(Citation: 92).
+    Wykorzystywanie potencjału wojskowego trwało także w następnym roku: w 1679 roku car Fiodor Aleksiejewicz wydał dla Prikazu Poselskiego ukaz o wysłaniu księciu Kaspułatowi Mucałowiczowi Czerkasskiemu pisma „o pełnieniu przez jego pułk służby wartowniczej w okolicach Czuhujewa i Charkowa”(Citation: 92), a w piśmie samego Kaspułata Czerkasskiego do Prikazu Poselskiego z tego samego roku mowa jest „o przybyciu jego pułku pod Wałujki”(Citation: 92).
   uk: |-
     Окупаційна адміністрація Московського царства масово використовувала підпорядкованих Нохчі (Окочан) як воєнний ресурс у конфліктах з Османською імперією на далеких фронтах.
     У 1678 році кабардинський князь Каспулат Муцалович Черкаський отримав царську грамоту, в якій історик І. Х. Тхамокова фіксує нагороду «за його «многії служби», за те, що він брав участь у кримському і чигиринському походах»(Citation: 85).

@@ -1,34 +1,28 @@
 type: procedure
 id: C0091.T0053
 campaign:
-  C0091:
-    en: Stalling Democratic Reforms and Countering the People's Movement (Rukh) (1989–1990)
-    uk: Гальмування демократичних реформ і протидія Народному Руху (1989–1990)
-    ru: Торможение демократических реформ и противодействие Народному Руху (1989–1990)
+  C0091: Stalling Democratic Reforms and Countering the People's Movement (Rukh) (1989–1990)
 created: 2026-04-27
 modified: 2026-08-01
 version: '1.0'
 technique:
-  T0053:
-    en: Abduction of People
-    uk: Викрадення людей
-    ru: Похищение людей
-people: ukrainians
+  T0053: Abduction of People
+people: Ukrainians
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Nucené zmizení klíčového funkcionáře hnutí: „v noci z 15. na 16. ledna 1994 vtrhli dva ozbrojení neznámí muži do sekretariátu NRU v Kyjevě, vzali některé dokumenty a hledali Bojčyšyna“ - vedoucího sekretariátu Ruchu Mychajla Bojčyšyna už nikdo nikdy neviděl.
+    Vyšetřování bylo sabotováno: bezpečnostní orgány „nejprve nespěchaly s přijetím oznámení o zmizení politika a potom demonstrativně dávaly najevo nezájem o objasnění zločinu“, přičemž „vyšetřovatele nezajímaly ani tak okolnosti přepadení Sekretariátu a zmizení Bojčyšyna jako financování strany“(Citation: 238).
   en: |-
     The forced disappearance of a key functionary of the movement: "on the night of January 15–16, 1994, two armed unknown men burst into the NRU secretariat in Kyiv, took some documents, and searched for Boichyshyn" - Mykhailo Boichyshyn, head of the Rukh secretariat, was never seen again.
     The investigation was sabotaged: law enforcement "at first was in no hurry to accept the report of the politician's disappearance, and then demonstratively displayed disinterest in solving the crime," and "the investigators were interested not so much in the circumstances of the attack on the Secretariat and Boichyshyn's disappearance as in the party's financing"(Citation: 238).
+  pl: |-
+    Wymuszone zaginięcie kluczowego działacza ruchu: „w nocy z 15 na 16 stycznia 1994 dwóch uzbrojonych nieznanych sprawców wdarło się do sekretariatu NRU w Kijowie, zabrało niektóre dokumenty, szukało Bojczyszyna” - szefa sekretariatu Ruchu Mychajła Bojczyszyna nikt więcej nie widział.
+    Śledztwo sabotowano: stróże prawa „najpierw nie spieszyli się z przyjęciem zgłoszenia o zaginięciu polityka, a potem demonstracyjnie okazywali brak zainteresowania wykryciem przestępstwa”, przy czym „śledczych nie tyle interesowały okoliczności napadu na Sekretariat i zaginięcie Bojczyszyna, ile finansowanie partii”(Citation: 238).
   uk: |-
     Насильницьке зникнення ключового функціонера руху: «у ніч з 15 на 16 січня 1994 двоє озброєних невідомих увірвались в секретаріат НРУ в Києві, забрали деякі документи, шукали Бойчишина» - голову секретаріату Руху Михайла Бойчишина більше ніхто не бачив.
     Розслідування було саботоване: правоохоронці «спочатку не поспішали приймати заяву про зникнення політика, а відтак демонстративно виявляли незацікавленість в розкритті злочину», причому «слідчих не стільки цікавили обставини нападу на Секретаріат та зникнення Бойчишина, як фінансування партії»(Citation: 238).

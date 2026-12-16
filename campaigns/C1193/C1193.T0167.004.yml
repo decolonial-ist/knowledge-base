@@ -1,31 +1,84 @@
 type: procedure
 id: C1193.T0167.004
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0167.004:
-    en: Negotiations as Cover for an Attack
-    uk: Переговори як прикриття нападу
-    ru: Переговоры как прикрытие нападения
-people: nokhchi
+  T0167.004: Negotiations as Cover for an Attack
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Ruský prezident Jelcin, ruští ministři a generálové domlouvali s Ičkerií jednání, schůzky a podpisy míru, když už byli rozhodnuti ji napadnout, a ruská vojska útočila během jednání nebo hned po nich.
+
+    Ruští ministři a velitelé okupačních vojsk domlouvali s Ičkerií schůzky v Ingušsku a Severní Osetii, ovládaných Ruskem.
+    Později se jednání vedla v Grozném za zprostředkování Organizace pro bezpečnost a spolupráci v Evropě (OBSE)(Citation: 27)(Citation: 1347).
+    Ruské delegace požadovaly, aby Ozbrojené síly Ičkerie odevzdaly zbraně a republika se uznala za součást Ruska (více: „Zbavování subjektivity“)(Citation: 27).
+
+    29. listopadu 1994 se Bezpečnostní rada Ruska rozhodla zahájit válku proti Ičkerii.
+    V tajné zprávě „Vojenské aspekty operace v Čečensku. Cíle, prostředky a výsledky“ uložilo ruské ministerstvo obrany armádním jednotkám a vnitřním vojskům ruského ministerstva vnitra (předchůdcům dnešní Rosgvardie), aby se do 6. prosince shromáždily, 7.-9. prosince obklíčily Groznyj a 10.-13. prosince se města zmocnily(Citation: 27).
+    6. prosince se dva členové Bezpečnostní rady, ruský ministr obrany Gračov a ruský ministr vnitra Jerin, setkali s Džocharem Dudajevem, prezidentem Ičkerie, ve stanici Ordžonikidzevskaja v Ingušsku ovládaném Ruskem(Citation: 1078)(Citation: 27).
+    Po schůzce Džochar Dudajev na otázku novinářů, jestli nebude válka, odpověděl: „Samozřejmě že válka nebude. K čemu válka? Zatím jsme se dohodli na mírovém řešení…“(Citation: 1063).
+
+    Další jednání Rusko stanovilo na 12. prosince ve Vladikavkazu, hlavním městě Severní Osetie ovládané Ruskem, a den před ním ruská armáda do Ičkerie otevřeně vtrhla(Citation: 27).
+    V den invaze řekl ruský prezident Jelcin v projevu k občanům Ruska: „Na 12. prosince 1994 jsou naplánována jednání mezi představiteli Ruska a Čečenska. Musíme zabránit jejich zmaření“(Citation: 1380).
+    Ochránci lidských práv z Memorialu píšou o invazi v předvečer jednání: „Kroky, o nichž bylo předem jasné, že jednání zmaří, se prohlašovaly za kroky, které mají jejich zmaření zabránit“(Citation: 27).
+    12. prosince ruští vojáci zadrželi delegaci Ičkerie v čele s ministrem hospodářství a financí Tajmazem Abubakarovem na hranici Severní Osetie a Ingušska, aby do Ičkerie pustili kolonu svých vojsk(Citation: 27)(Citation: 26).
+    Po všechny tři dny jednání, 12.-14. prosince, postupovala ruská vojska na Groznyj(Citation: 1320)(Citation: 27) a první den okupanti ostřelovali dělostřelectvem a bombardovali stanici Assinovskaja na západě Ičkerie(Citation: 26).
+    14. prosince delegace Ičkerie přerušila jednání kvůli požadavku uznat republiku za součást Ruska a odjela.
+    Víckrát se už delegace ve Vladikavkazu nesešly(Citation: 1425)(Citation: 27)(Citation: 26).
+
+    Ruský prezident Jelcin a předseda ruské vlády Černomyrdin od prosince 1994 do dubna 1996 ohlašovali Ičkerii jednání, velitelé okupačních vojsk Kulikov, Tichomirov, Kvašnin a Pulikovskij v letech 1995-1996 domlouvali schůzky s armádou Ičkerie a ruská vojska ve dnech schůzek útočila.
+
+    27. prosince 1994 Jelcin pověřil vedením jednání ministra pro národnostní záležitosti Jegorova, ředitele FSK (předchůdkyně dnešní FSB) Stěpašina a velitele okupačních vojsk Kvašnina(Citation: 747).
+    Den nato řekl ředitel FSK Stěpašin představitelům Krasnodarského kraje, že se nemá mluvit o jednáních, ale o ultimátu Ičkerii, a 31. prosince ruská armáda zahájila útok na Groznyj(Citation: 1344)(Citation: 27).
+
+    18. ledna 1995 čekali ministři Ičkerie Tajmaz Abubakarov a Usman Imajev v Nazrani, městě v Ingušsku ovládaném Ruskem, na dva ruské generály, které Černomyrdin pověřil jednáním o zastavení palby.
+    Generálové nepřijeli a v noci na 19. ledna ruští letci shodili na prezidentský palác v Grozném bomby, které prorážejí beton(Citation: 27).
+    21. února 1995 ruští vojáci u Samašek, vesnice na západě Ičkerie, nepustili delegaci Ičkerie na schůzku s generálem Kulikovem do stanice Slepcovskaja v Ingušsku ovládaném Ruskem.
+    Posádky ruských vrtulníků ostřelovaly raketami a z kulometů silnici před auty delegace a Kulikov Ičkerii schůzku odmítl(Citation: 27).
+    22. května 1995 oznámil představitel ruské vlády v Ičkerii Semjonov novinářům, že za tři dny začnou jednání za zprostředkování OBSE(Citation: 1347), a 24. května okupační vojska zahájila ofenzivu v horách na jihu Ičkerie.
+    25. května delegace Ruska a Ičkerie zasedly v Grozném k jednacímu stolu a do 12. června se okupanti zmocnili horských okresních středisek Veděno, Šatoj a Nožaj-Jurt (více: „Vojenská intervence“)(Citation: 27).
+
+    Od 30. září 1995 držela vnitřní vojska ruského ministerstva vnitra a ruská milice v obklíčení Sernovodsk, vesnici na západě Ičkerie u hranice s Ingušskem ovládaným Ruskem (více: „Dopravní blokáda“)(Citation: 27).
+    Viktor Kuročkin, poslanec ruského parlamentu, v dubnu 1996 v Moskvě vypověděl před veřejným tribunálem ruské nadace Glasnosť: „Rozkaz zahájit rozsáhlé akce federálních [ruských] vojsk přišel v únoru právě tehdy, když jsme se domlouvali, že kontrolní stanoviště u Sernovodsku budou zrušena... Ale když jsme přijeli, abychom ten problém konkrétně vyřešili, sdělili nám, že přišel rozkaz zahájit bojové akce a do 1. dubna zničit všechny banditské formace“ (tak Rusové nazývali Ozbrojené síly Ičkerie)(Citation: 988).
+    Večer 2. března 1996 se představitelé Sernovodsku dohodli o míru pro vesnici s loutkovou vládou v Grozném a s velením okupačních vojsk na jihozápadě Ičkerie a podpis stanovili na ráno 3. března.
+    Po dohodě většina obránců z vesnice odešla(Citation: 27).
+    Sadyt Gisatovová, Čečenka ze Sernovodsku, v květnu 1996 v Praze vyprávěla tribunálu Glasnosti o noci na 3. března: „Té noci šly moje děti poprvé po dlouhé době spát svlečené. Uvěřili jsme ruské vládě i té naší nově vytvořené [loutkové vládě v Grozném] — slibovaly nám mír“(Citation: 988).
+
+    V 5:45 ráno 3. března 1996, víc než čtyři hodiny před podpisem, začali okupanti ve třech kolonách útočit na Sernovodsk(Citation: 27).
+    Obránci vesnice zabili v boji ruského plukovníka a zmocnili se jeho podrobné mapy útoku(Citation: 988).
+    V 7:30 obránci útok odrazili.
+    Potom okupanti vesnici ostřelovali dělostřelectvem a ruští letci na ni stříleli raketami z vrtulníků (více: „Nerozlišující útoky“).
+    9. března, šest dní po začátku útoku, se ruská vojska Sernovodsku zmocnila.
+    Od 3. do 9. března zabili okupanti ve vesnici nejméně 45 čečenských civilistů a 68 zranili (více: „Masové vraždění civilistů“)(Citation: 27).
+
+    21. dubna 1996, když prezident Ičkerie Džochar Dudajev mluvil satelitním telefonem s Konstantinem Borovým, prostředníkem v jednáních Ruska a Ičkerie o míru, zaútočili ruští vojáci raketami na mýtinu u vesnice Gechi-Ču jihozápadně od Grozného a zabili ho (více: „Neutralizace opozice“)(Citation: 712)(Citation: 27).
+    O dva dny později předseda ruské vlády Černomyrdin oznámil, že se Rusko bude držet „taktiky rozšiřování míru v kombinaci s tvrdými silovými metodami“(Citation: 27).
+
+    3. července 1996 ve vesnici Novyje Atagi jižně od Grozného prohlásili ruští členové pracovní skupiny Ruska a Ičkerie pro vojenské otázky v čele s generálem Tichomirovem, že ruší kontrolní stanoviště a stahují vojenské útvary z Ičkerie(Citation: 1124).
+    9. července, když vedoucí ruské delegace Michajlov ujišťoval Tima Guldimanna, vedoucího mise OBSE v Ičkerii, že Rusko chce v jednáních pokračovat, obklíčila Tichomirovova vojska Gechi, vesnici jihozápadně od Grozného, a do 12. července tam zabila 19 čečenských civilistů (více: „Nerozlišující útoky“)(Citation: 27)(Citation: 1364).
+    19. července velitel ruských vojsk na severním Kavkaze Kvašnin oznámil, že je připraven sejít se s Aslanem Maschadovem, náčelníkem Hlavního štábu Ozbrojených sil Ičkerie, a probrat jeho „osobní osud“, a den nato okupanti zahájili ofenzivu v horách jihozápadně od Šatoje, okresního střediska na jihu Ičkerie (více: „Nerozlišující útoky“)(Citation: 1365)(Citation: 27).
+    31. července Ičkerie schůzku odmítla(Citation: 1259).
+    Od 13. do 17. srpna 1996 se generál Pulikovskij, zastupující velitel okupačních vojsk, třikrát sešel s Aslanem Maschadovem, náčelníkem Hlavního štábu Ozbrojených sil Ičkerie, na jednáních o zastavení palby (více: „Falešné příměří“)(Citation: 1127).
+    Večer 19. srpna dal Pulikovskij obyvatelům Grozného 48 hodin na odchod a v noci na 20. srpna, před koncem lhůty, začali ruští dělostřelci a letci město ostřelovat a bombardovat (více: „Kolektivní tresty“)(Citation: 1260)(Citation: 27).
+    Podle odhadu novinářů zabili okupanti od 6. do 22. srpna v Grozném asi 2000 civilních obyvatel města.
+    Ochránci lidských práv z Memorialu píšou, že přesné počty nikdo nevedl(Citation: 27).
+
+    1. května 1995 Sergej Kovaljov, poslanec ruského parlamentu, napsal ve svědectví pro Helsinskou komisi Kongresu USA, že ruské vojenské velení a další členové vlády v Moskvě znovu a znovu záměrně mařili všechny pokusy vyřešit otázku nezávislosti Ičkerie mírovou cestou, před válkou i po jejím začátku(Citation: 1038).
+
+    22. srpna 1996 se tajemník Bezpečnostní rady Ruska Lebeď a Aslan Maschadov, náčelník Hlavního štábu Ozbrojených sil Ičkerie, dohodli na zastavení palby a stažení ruských vojsk(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     Russian president Yeltsin, Russian ministers and generals scheduled negotiations, meetings and peace signings with Ichkeria having already decided to attack, and Russian troops attacked during the negotiations or immediately after them.
@@ -91,6 +144,71 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Prezydent Rosji Jelcyn, rosyjscy ministrowie i generałowie wyznaczali Iczkerii negocjacje, spotkania i podpisania pokoju, gdy już postanowili napaść, a wojska rosyjskie atakowały w czasie negocjacji albo zaraz po nich.
+
+    Ministrowie Rosji i dowódcy wojsk okupacyjnych wyznaczali Iczkerii spotkania w kontrolowanych przez Rosję Inguszetii i Osetii Północnej.
+    Później negocjacje toczyły się w Groznym za pośrednictwem Organizacji Bezpieczeństwa i Współpracy w Europie (OBWE)(Citation: 27)(Citation: 1347).
+    Rosyjskie delegacje żądały, by Siły Zbrojne Iczkerii oddały broń, a republika uznała się za część Rosji (więcej: „Pozbawianie podmiotowości”)(Citation: 27).
+
+    29 listopada 1994 roku Rada Bezpieczeństwa Rosji postanowiła zacząć wojnę przeciw Iczkerii.
+    W tajnym raporcie „Wojskowe aspekty operacji w Czeczenii. Cele, środki i wyniki” ministerstwo obrony Rosji nakazało jednostkom armii i wojskom wewnętrznym MSW Rosji (poprzednikom dzisiejszej Rosgwardii) zebrać się do 6 grudnia, otoczyć Grozny 7-9 grudnia i zagarnąć miasto 10-13 grudnia(Citation: 27).
+    6 grudnia dwaj członkowie Rady Bezpieczeństwa, minister obrony Rosji Graczow i minister spraw wewnętrznych Rosji Jerin, spotkali się z Dżocharem Dudajewem, prezydentem Iczkerii, w stanicy Ordżonikidzewskaja w kontrolowanej przez Rosję Inguszetii(Citation: 1078)(Citation: 27).
+    Po spotkaniu Dżochar Dudajew na pytanie dziennikarzy, czy nie będzie wojny, odpowiedział: „Oczywiście, że nie będzie wojny. Po co wojna? Na razie umówiliśmy się na pokojowe rozwiązanie…”(Citation: 1063).
+
+    Rosja wyznaczyła następne negocjacje na 12 grudnia we Władykaukazie, stolicy kontrolowanej przez Rosję Osetii Północnej, a dzień przed nimi armia rosyjska otwarcie wtargnęła do Iczkerii(Citation: 27).
+    W dniu inwazji prezydent Rosji Jelcyn powiedział w orędziu do obywateli Rosji: „Na 12 grudnia 1994 r. zaplanowano negocjacje między przedstawicielami Rosji i Czeczenii. Musimy zapobiec ich zerwaniu”(Citation: 1380).
+    Obrońcy praw człowieka z „Memoriału” piszą o inwazji w przeddzień negocjacji: „Działania, o których z góry było wiadomo, że prowadzą do zerwania negocjacji, ogłaszano jako mające zapobiec ich zerwaniu”(Citation: 27).
+    12 grudnia rosyjscy wojskowi zatrzymali na granicy Osetii Północnej i Inguszetii delegację Iczkerii z ministrem gospodarki i finansów Tajmazem Abubakarowem na czele, żeby przepuścić do Iczkerii kolumnę swoich wojsk(Citation: 27)(Citation: 26).
+    Przez wszystkie trzy dni negocjacji, 12-14 grudnia, wojska rosyjskie nacierały na Grozny(Citation: 1320)(Citation: 27), a pierwszego dnia okupanci ostrzelali z artylerii i bombardowali stanicę Assinowskaja na zachodzie Iczkerii(Citation: 26).
+    14 grudnia delegacja Iczkerii przerwała negocjacje z powodu żądania, by uznała republikę za część Rosji, i wyjechała.
+    Więcej delegacje we Władykaukazie się nie spotkały(Citation: 1425)(Citation: 27)(Citation: 26).
+
+    Prezydent Rosji Jelcyn i premier Rosji Czernomyrdin od grudnia 1994 roku do kwietnia 1996 roku zapowiadali Iczkerii negocjacje, dowódcy wojsk okupacyjnych Kulikow, Tichomirow, Kwasznin i Pulikowski w latach 1995-1996 wyznaczali spotkania armii Iczkerii, a wojska rosyjskie nacierały w dniach spotkań.
+
+    27 grudnia 1994 roku Jelcyn polecił prowadzić negocjacje ministrowi do spraw narodowości Jegorowowi, dyrektorowi FSK (poprzedniczki dzisiejszej FSB) Stiepaszynowi i dowódcy wojsk okupacyjnych Kwaszninowi(Citation: 747).
+    Następnego dnia dyrektor FSK Stiepaszyn powiedział kierownictwu Kraju Krasnodarskiego, że mówić trzeba nie o negocjacjach, tylko o ultimatum dla Iczkerii, a 31 grudnia armia rosyjska zaczęła szturmować Grozny(Citation: 1344)(Citation: 27).
+
+    18 stycznia 1995 roku ministrowie Iczkerii Tajmaz Abubakarow i Usman Imajew czekali w Nazraniu, mieście w kontrolowanej przez Rosję Inguszetii, na dwóch rosyjskich generałów, którym Czernomyrdin polecił negocjować zawieszenie broni.
+    Generałowie nie przyjechali, a w nocy z 18 na 19 stycznia rosyjscy lotnicy zrzucili na pałac prezydencki w Groznym bomby, które przebijają beton(Citation: 27).
+    21 lutego 1995 roku rosyjscy wojskowi pod Samaszkami, wsią na zachodzie Iczkerii, nie przepuścili delegacji Iczkerii na spotkanie z generałem Kulikowem do stanicy Slepcowskaja w kontrolowanej przez Rosję Inguszetii.
+    Załogi rosyjskich śmigłowców ostrzelały rakietami i z karabinów maszynowych drogę przed samochodami delegacji, a Kulikow odmówił Iczkerii spotkania(Citation: 27).
+    22 maja 1995 roku przedstawiciel rosyjskiego rządu w Iczkerii Siemionow ogłosił dziennikarzom, że za trzy dni zaczną się negocjacje za pośrednictwem OBWE(Citation: 1347), a 24 maja wojska okupacyjne zaczęły ofensywę w górach na południu Iczkerii.
+    25 maja delegacje Rosji i Iczkerii zasiadły do stołu rokowań w Groznym, a do 12 czerwca okupanci zagarnęli górskie stolice rejonów Wedeno, Szatoj i Nożaj-Jurt (więcej: „Interwencja zbrojna”)(Citation: 27).
+
+    Od 30 września 1995 roku wojska wewnętrzne MSW Rosji i rosyjska milicja trzymały w okrążeniu Siernowodsk, wieś na zachodzie Iczkerii przy granicy z kontrolowaną przez Rosję Inguszetią (więcej: „Blokada transportowa”)(Citation: 27).
+    Wiktor Kuroczkin, deputowany do rosyjskiego parlamentu, w kwietniu 1996 roku opowiedział w Moskwie trybunałowi społecznemu rosyjskiej fundacji „Głasnost”: „Rozkaz, by zacząć zakrojone na szeroką skalę działania wojsk federalnych [rosyjskich], nadszedł w lutym właśnie wtedy, gdy uzgadnialiśmy, że zostaną zlikwidowane punkty kontrolne pod Siernowodskiem... Ale kiedy przyjechaliśmy, żeby konkretnie rozwiązać ten problem, powiedziano nam, że nadszedł rozkaz, by zacząć działania bojowe i do 1 kwietnia zniszczyć wszystkie formacje bandyckie” (tak Rosjanie nazywali Siły Zbrojne Iczkerii)(Citation: 988).
+    Wieczorem 2 marca 1996 roku przywódcy Siernowodska uzgodnili pokój dla wsi z marionetkowym rządem w Groznym i z dowództwem wojsk okupacyjnych na południowym zachodzie Iczkerii i wyznaczyli podpisanie na rano 3 marca.
+    Po tym uzgodnieniu większość obrońców odeszła ze wsi(Citation: 27).
+    Sadyt Gisatowa, Czeczenka z Siernowodska, w maju 1996 roku w Pradze opowiedziała trybunałowi „Głasnosti” o nocy z 2 na 3 marca: „Tej nocy pierwszy raz od dawna moje dzieci położyły się spać rozebrane. Uwierzyliśmy rosyjskiemu rządowi i naszemu nowo utworzonemu [marionetkowemu rządowi w Groznym] — obiecali nam pokój”(Citation: 988).
+
+    O 5:45 rano 3 marca 1996 roku, ponad cztery godziny przed podpisaniem, okupanci trzema kolumnami zaczęli szturmować Siernowodsk(Citation: 27).
+    Obrońcy wsi zabili w walce rosyjskiego pułkownika i zdobyli przy nim szczegółową mapę ataku(Citation: 988).
+    O 7:30 obrońcy odparli atak.
+    Potem okupanci ostrzeliwali wieś z artylerii, a rosyjscy lotnicy strzelali do niej rakietami ze śmigłowców (więcej: „Ataki bez rozróżnienia”).
+    9 marca, sześć dni po rozpoczęciu szturmu, wojska rosyjskie zagarnęły Siernowodsk.
+    Od 3 do 9 marca okupanci zabili we wsi co najmniej 45 czeczeńskich cywilów i ranili 68 (więcej: „Masowe zabójstwa cywilów”)(Citation: 27).
+
+    21 kwietnia 1996 roku, gdy prezydent Iczkerii Dżochar Dudajew rozmawiał przez telefon satelitarny z Konstantinem Borowojem, pośrednikiem w negocjacjach Rosji i Iczkerii o pokoju, rosyjscy wojskowi uderzyli rakietami w polanę koło wsi Gechi-Czu na południowy zachód od Groznego i zabili go (więcej: „Neutralizacja opozycji”)(Citation: 712)(Citation: 27).
+    Dwa dni później premier Rosji Czernomyrdin ogłosił, że Rosja będzie się trzymać „taktyki poszerzania pokoju w połączeniu z twardymi metodami siłowymi”(Citation: 27).
+
+    3 lipca 1996 roku w Nowych Atagach, wsi na południe od Groznego, rosyjscy uczestnicy grupy roboczej Rosji i Iczkerii do spraw wojskowych z generałem Tichomirowem na czele oświadczyli, że likwidują punkty kontrolne i wyprowadzają jednostki wojskowe z Iczkerii(Citation: 1124).
+    9 lipca, gdy szef rosyjskiej delegacji Michajłow zapewniał Tima Guldimanna, szefa misji OBWE w Iczkerii, że Rosja chce dalej prowadzić negocjacje, wojska Tichomirowa otoczyły Gechi, wieś na południowy zachód od Groznego, i do 12 lipca zabiły tam 19 czeczeńskich cywilów (więcej: „Ataki bez rozróżnienia”)(Citation: 27)(Citation: 1364).
+    19 lipca dowódca wojsk rosyjskich na Kaukazie Północnym Kwasznin ogłosił, że jest gotów spotkać się z Asłanem Maschadowem, szefem Sztabu Głównego Sił Zbrojnych Iczkerii, i omówić jego „osobisty los”, a następnego dnia okupanci zaczęli ofensywę w górach na południowy zachód od Szatoja, stolicy rejonu na południu Iczkerii (więcej: „Ataki bez rozróżnienia”)(Citation: 1365)(Citation: 27).
+    31 lipca Iczkeria odmówiła spotkania(Citation: 1259).
+    Od 13 do 17 sierpnia 1996 roku generał Pulikowski, pełniący obowiązki dowódcy wojsk okupacyjnych, trzy razy spotkał się z Asłanem Maschadowem, szefem Sztabu Głównego Sił Zbrojnych Iczkerii, na negocjacjach o zawieszeniu broni (więcej: „Fałszywy rozejm”)(Citation: 1127).
+    Wieczorem 19 sierpnia Pulikowski dał mieszkańcom Groznego 48 godzin na wyjście z miasta, a w nocy z 19 na 20 sierpnia, przed upływem terminu, rosyjscy artylerzyści i lotnicy zaczęli ostrzeliwać i bombardować miasto (więcej: „Kary zbiorowe”)(Citation: 1260)(Citation: 27).
+    Według szacunków dziennikarzy od 6 do 22 sierpnia okupanci zabili w Groznym około 2000 cywilnych mieszkańców miasta.
+    Obrońcy praw człowieka z „Memoriału” piszą, że nikt nie prowadził dokładnego rachunku(Citation: 27).
+
+    1 maja 1995 roku Siergiej Kowalow, deputowany do rosyjskiego parlamentu, napisał w zeznaniach dla Komisji Helsińskiej Kongresu USA, że dowództwo wojskowe Rosji i inni członkowie rządu w Moskwie raz za razem celowo udaremniali wszystkie próby pokojowego rozstrzygnięcia kwestii niepodległości Iczkerii, przed wojną i po jej rozpoczęciu(Citation: 1038).
+
+    22 sierpnia 1996 roku sekretarz Rady Bezpieczeństwa Rosji Lebiedź i Asłan Maschadow, szef Sztabu Głównego Sił Zbrojnych Iczkerii, uzgodnili zawieszenie broni i wycofanie wojsk rosyjskich(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Президент Росії Єльцин, російські міністри й генерали призначали Ічкерії переговори, зустрічі та підписання миру, вже вирішивши напасти, а російські війська атакували під час переговорів або одразу після них.

@@ -4,25 +4,26 @@ created: 2026-07-23
 modified: 2026-07-23
 version: '1.0'
 tactics:
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Forced Disarmament
-  uk: Примусове роззброєння
-  ru: Принудительное разоружение
+  TA0004: Defense Impairment
+  TA0005: Persistence
+name: Forced Disarmament
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou kolonizovanému obyvatelstvu soustavně odebírat zbraně, aby zlomili jeho schopnost bránit se a povstat.
+    Odebírání se stanoví normami podle počtu domů (například jedna puška z každých deseti domů) a maskuje se jako fiskální opatření („místo daní“) nebo jako „zástava poslušnosti“, ale cílem není příjem ani kořist: odzbrojená společnost zůstává bezbranná před vojsky agresora a kolaboranty, které si vypěstoval, a každý nový požadavek už agresor může vznést bez odporu.
+    Odzbrojení připravuje i hlubší formy podrobení - znevolnění, odvody do armády, přesídlování, které ozbrojené společnosti vnutit nelze.
+    Pro společnosti, kde je zbraň součástí důstojnosti a postavení svobodného člověka, je její odebrání navíc společenským trestem.
   en: |-
     Aggressors may systematically confiscate weapons from the colonized population in order to break its capacity for self-defense and revolt.
     The confiscation is formalized through per-household quotas (for example, one gun from every ten houses) and disguised as a fiscal measure ("in lieu of tribute") or as a "pledge of submission", but the goal is neither revenue nor loot: a disarmed society is left defenseless before the aggressor's troops and the collaborators the aggressor has cultivated, and every new demand can then be imposed without resistance.
     Disarmament also prepares deeper forms of subjugation - enserfment, conscription, resettlement - which cannot be forced upon an armed society.
     For societies in which weapons are part of the dignity and status of a free person, their seizure is also a social punishment.
+  pl: |-
+    Agresorzy mogą systematycznie odbierać broń kolonizowanej ludności, żeby złamać jej zdolność do samoobrony i powstania.
+    Odbieranie broni ujmuje się w normy liczone od gospodarstw (na przykład jedna strzelba z każdych dziesięciu domów) i maskuje jako środek fiskalny („zamiast danin”) albo jako „zastaw uległości”, ale celem nie jest dochód ani łup: rozbrojone społeczeństwo zostaje bezbronne wobec wojsk agresora i wyhodowanych przez niego kolaborantów, a każde nowe żądanie agresor może stawiać już bez oporu.
+    Rozbrojenie przygotowuje też głębsze formy podporządkowania - wprowadzenie poddaństwa chłopów, branie w rekruty, przesiedlenia, których uzbrojonemu społeczeństwu narzucić się nie da.
+    Dla społeczeństw, w których broń jest częścią godności i statusu wolnego człowieka, jej odebranie jest też karą społeczną.
   uk: |-
     Агресори можуть систематично вилучати зброю в колонізованого населення, щоб зламати його здатність до самооборони і повстання.
     Вилучення оформлюється подвірними нормами (наприклад, по одній рушниці з кожних десяти домів) і маскується під фіскальний захід («замість податей») або під «заставу покірності», але мета - не дохід і не здобич: роззброєне суспільство залишається беззахисним перед військами агресора і вирощеними ним колабораціоністами, а кожну нову вимогу агресор може висувати вже без опору.

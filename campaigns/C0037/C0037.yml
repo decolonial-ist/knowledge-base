@@ -3,18 +3,21 @@ id: C0037
 created: 2026-04-25
 modified: 2026-07-31
 version: '1.1'
-people: ukrainians
+people: Ukrainians
 first_seen: 1793-01-01
 last_seen: 1795-12-31
 contributors: []
-name:
-  en: Second and Third Partitions of the Polish-Lithuanian Commonwealth (1793–1795)
-  uk: Другий і третій поділи Речі Посполитої (1793–1795)
-  ru: Второй и третий разделы Речи Посполитой (1793–1795)
+name: Second and Third Partitions of the Polish-Lithuanian Commonwealth (1793–1795)
 description:
+  cs: |-
+    Spolčení Ruského impéria s monarchiemi Hohenzollernů a Habsburků s cílem roztrhat sousední stát.
+    Při druhém dělení „Rusko získalo střední část Běloruska, Kyjevské, Braclavské a Podolské vojvodství a východní polovinu Volyňského vojvodství — dohromady 250 tis. km2 a více než 3 mil. obyvatel“ a po třetím „Polský stát přestal existovat“(Citation: 195).
   en: |-
     The Russian Empire's collusion with the Hohenzollern and Habsburg monarchies to dismember a neighboring state.
     Under the second partition, "Russia received the central part of Belarus, the Kyiv, Bratslav, and Podillia voivodeships, and the eastern half of the Volhynian voivodeship – in total 250 thousand km2 and over 3 million inhabitants," and after the third, "the Polish state ceased to exist"(Citation: 195).
+  pl: |-
+    Zmowa Imperium Rosyjskiego z monarchiami Hohenzollernów i Habsburgów w celu rozczłonkowania sąsiedniego państwa.
+    W drugim rozbiorze „Rosja otrzymała środkową część Białorusi, województwa kijowskie, bracławskie i podolskie oraz wschodnią połowę województwa wołyńskiego — razem 250 tys. km2 i ponad 3 mln mieszkańców”, a po trzecim „Państwo polskie przestało istnieć”(Citation: 195).
   uk: |-
     Змова Російської імперії з монархіями Гогенцоллернів і Габсбургів щодо розчленування сусідньої держави.
     За другим поділом «Росія дістала центр. частину Білорусі, Київське, Брацлавське і Подільське воєводства та сх. половину Волин. воєводства — разом 250 тис. км2 і понад 3 млн жителів», а після третього «Польс. д-ва перестала існувати»(Citation: 195).

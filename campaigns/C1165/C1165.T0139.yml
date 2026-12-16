@@ -1,31 +1,28 @@
 type: procedure
 id: C1165.T0139
 campaign:
-  C1165:
-    en: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
-    uk: '«Стиснення Чечні з усіх боків»: блокада, таємна війна, каральні експедиції та Сунженська лінія (1840-1846)'
-    ru: '«Стеснение Чечни со всех сторон»: блокада, тайная война, карательные экспедиции и Сунженская линия (1840-1846)'
+  C1165: '"Constriction of Chechnya from all sides": blockade, secret war, punitive expeditions and the Sunzha Line (1840-1846)'
 created: 2026-07-24
 modified: 2026-08-04
 version: '1.0'
 technique:
-  T0139:
-    en: Construction of Fortresses
-    uk: Зведення фортець
-    ru: Возведение крепостей
-people: nokhchi
+  T0139: Construction of Fortresses
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    V letech 1841-1846 impérium zastavělo čečenské roviny řetězem opevnění.
+    Historik N. I. Pokrovskij píše o roce 1841: „v létě a na podzim ruské velení horečně opevňuje Sunženskou linii: v červenci - srpnu staví opevnění Zakan Jurt a v srpnu - říjnu - opevnění Kazach Kiču“(Citation: 129); historici J. Z. Achmadov a E. Ch. Chasmagomadov zaznamenávají funkci: „Stavba dvou nových opevnění - Kazachkiču a Zakan-Jurtovského, umožnila úplně vyloučit přesuny velkých čečenských oddílů za Sunžu a ještě víc izolovala kraj podél Těreku od zbytku Čečenska“(Citation: 125).
+    V roce 1844 - „stavba Vozdviženského opevnění na podzim 1844 na místě zbořeného aulu Čachkeri (Čachkar-Atagi), na začátku Argunské soutěsky“(Citation: 125); Pokrovskij uvádí účel: „Vozdviženskoje se teď mělo stát základnou pro časté nájezdy na čečenské auly, pro zimní kácení lesa v rovinném Čečensku“(Citation: 129).
+    V roce 1846 byl na řece Fortanga postaven fort Ačchoj.
+    Funkci Ačchoje pojmenovalo imperiální hlášení takto: „Zřízení opevnění na Fortanze, téměř v srdci Malého Čečenska, uprostřed rovin-obilnic, nemůže nemít vliv na jeho podrobení“(Citation: 126).
+    Invazi do Auchu (čečenské oblasti na severovýchodě) v červnu 1841 vojska generála Grabbeho, velitele vojsk Kavkazské linie (řetězu imperiálních opevnění na zemi Nochčiů), zajistila opevněním na zabrané zemi: 16.-17. června bylo postaveno dočasné opevnění v Aktaš-Auchu.
+    Opevnění stálo jedno léto: historik N. I. Pokrovskij píše - „21. září bylo opevnění srovnáno se zemí, oddíl odešel“(Citation: 129).
+    U tohoto opevnění impérium shromažďovalo auchovské rodiny, které mu byly „věrné“, před přesídlením pod moc kumyckých vládců.
   en: |-
     In 1841-1846 the empire built up the Chechen plains with a chain of fortifications.
     Historian N. I. Pokrovsky writes of 1841: "in summer and autumn the Russian command feverishly strengthens the Sunzha Line: in July - August they build the fortification of Zakan Yurt, and in August - October - the fortification of Kazakh Kichu"(Citation: 129); historians Ya.
@@ -37,6 +34,15 @@ description:
     The invasion of Aukh (the Chechen region in the north-east) in June 1841 the troops of general Grabbe, commander of the troops of the Caucasus Line (the chain of imperial fortifications on the land of the Nokhchi), secured with a fortification on the seized land: on 16-17 June a temporary fortification was built at Aktash-Aukh.
     The fortification stood for one summer: historian N. I. Pokrovsky writes - "on 21 September the fortification was razed, the detachment withdrew"(Citation: 129).
     At this fortification the empire gathered the "loyal" Aukh families before their resettlement under the rule of the Kumyk lords.
+  pl: |-
+    W latach 1841-1846 imperium zabudowało czeczeńskie równiny łańcuchem umocnień.
+    Historyk N. I. Pokrowski pisze o roku 1841: „latem i jesienią rosyjskie dowództwo gorączkowo umacnia Linię Sunżeńską: w lipcu - sierpniu budują umocnienie Zakan Jurt, a w sierpniu - październiku - umocnienie Kazach Kiczu”(Citation: 129); historycy J. Z. Achmadow i E. Ch. Chasmagomadow odnotowują funkcję: „Budowa dwóch nowych umocnień - Kazachkiczu i Zakan-Jurtowskiego - pozwoliła całkowicie wykluczyć przemieszczanie się dużych czeczeńskich oddziałów za Sunżę i jeszcze bardziej odizolowała ziemie nad Terekiem od reszty Czeczenii”(Citation: 125).
+    W 1844 roku - „budowa umocnienia Wozdwiżenskoje jesienią 1844 r. na miejscu zburzonego aułu Czachkieri (Czachkar-Atagi), u wejścia do wąwozu Argunu”(Citation: 125); Pokrowski nazywa przeznaczenie: „Wozdwiżenskoje miało teraz stać się bazą do częstych najazdów na czeczeńskie auły, do zimowych wyrębów lasu w równinnej Czeczenii”(Citation: 129).
+    W 1846 roku nad rzeką Fortangą zbudowano fort Aczchoj.
+    Funkcję Aczchoju imperialny raport nazwał tak: „Założenie umocnienia nad Fortangą, niemal w sercu Małej Czeczenii, wśród równin-spichlerzy, nie może nie wpłynąć na jej ujarzmienie”(Citation: 126).
+    Inwazję na Auch (czeczeńską krainę na północnym wschodzie) w czerwcu 1841 roku wojska generała Grabbego, dowódcy wojsk Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), utrwaliły umocnieniem na zagarniętej ziemi: 16-17 czerwca zbudowano tymczasowe umocnienie w Aktasz-Auchu.
+    Umocnienie stało jedno lato: historyk N. I. Pokrowski pisze - „21 września umocnienie zrównano z ziemią, oddział odszedł”(Citation: 129).
+    Przy tym umocnieniu imperium zbierało „wierne” mu auchowskie rodziny przed przesiedleniem pod władzę kumyckich władców.
   uk: |-
     У 1841-1846 роках імперія забудувала чеченські рівнини ланцюгом укріплень.
     Історик Н. І. Покровський пише про 1841 рік: «улітку та восени російське командування гарячково укріплює Сунженську лінію: у липні - серпні будують укріплення Закан Юрт, а в серпні - жовтні - укріплення Казах Кічу»(Citation: 129); історики Я. З. Ахмадов і Е. Х. Хасмагомадов фіксують функцію: «Будівництво двох нових укріплень - Казахкічу і Закан-Юртівського, дозволило повністю виключити пересування великих чеченських загонів за Сунжу і ще більше ізолювало Притереччя від решти Чечні»(Citation: 125).

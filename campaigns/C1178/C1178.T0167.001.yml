@@ -1,31 +1,27 @@
 type: procedure
 id: C1178.T0167.001
 campaign:
-  C1178:
-    en: Collectivization of Chechnya (1927-1936)
-    uk: Колективізація Чечні (1927-1936)
-    ru: Коллективизация Чечни (1927-1936)
+  C1178: Collectivization of Chechnya (1927-1936)
 created: 2026-08-27
 modified: 2026-08-27
 version: '1.0'
 technique:
-  T0167.001:
-    en: False Guarantees of Safety
-    uk: Фальшиві гарантії безпеки
-    ru: Ложные гарантии безопасности
-people: nokhchi
+  T0167.001: False Guarantees of Safety
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    SSSR bojoval s auly, které v prosinci 1929 povstaly, nejen vojsky, ale i falešnými sliby; čečenský historik A. G. Avtorchanov, který v těch letech pracoval v Čečensku a psal v emigraci, tuto mechaniku popsal.
+    K „mírové likvidaci“ povstání přijela z Moskvy vládní delegace - byli v ní členka Ústředního výboru svazové strany („ÚV VKS(b)“) Nikolajevová a místopředseda vlády RSFSR Ryskulov, - a „mírová komise“ z duchovních autorit, kterou delegace vytvořila, prohlásila povstalcům v Šali: „za události, k nimž došlo, nesou odpovědnost výhradně místní pracovníci, kteří jednali v rozporu se směrnicemi strany a vlády“, a jménem vládní komise byla přečtena výzva k čečenskému národu: „vnitřní čečenské záležitosti bude i nadále řešit sám čečenský národ“(Citation: 369).
+    Povstalci, píše Avtorchanov, „uznali tato vysvětlení za uspokojivá a souhlasili, že se vrátí domů“; oddíl GPU (politické policie, předchůdkyně dnešní FSB), který přijel vzápětí, tři dny zatýkal místní sovětské pracovníky - jak bylo slíbeno; Avtorchanov pokračuje: „a k jedné hodině v noci čtvrtého dne obklíčili dům bývalého vůdce povstalců Šity Istamulova“(Citation: 369).
+    Zajetí se nezdařilo - Čečenci Šitu Istamulova v boji vysvobodili; Avtorchanov píše: „Na ultimátum, aby se vzdali bez boje, však Šita a jeho bratr Chasan odpověděli palbou. Část Šitova domu byla v plamenech a Chasan těžce raněn, když k rozbřesku dorazila pomoc: asi stovka ozbrojených čečenských jezdců obklíčila právě tu část vojsk GPU, která oblehla Šitův dům. Po nějaké hodině boje muže proti muži byl oddíl GPU, čítající až 150 lidí, téměř úplně zničen“(Citation: 369).
+    Avtorchanov pokračuje: „Šita Istamulov, osvobozený svými přáteli, vyzval všechny Čečence ke ‚svaté válce‘ za obnovení ‚Šamilova imámátu‘ a vyhnání ‚nevěřících‘ z Kavkazu. Na tuto výzvu znovu povstaly Šali, Gojty, Benoj“(Citation: 369).
+    Druhým podvodem se stala amnestie; Avtorchanov píše: „Všem účastníkům povstání, včetně vůdců povstání, byla jménem ústřední vlády vyhlášena amnestie“ - Šita Istamulov se vrátil do Šali a „na pokyn shora“ byl dokonce jmenován předsedou Šalinského vesnického spotřebního spolku (družstva pro průmyslové zboží)(Citation: 369).
+    Avtorchanov popisuje rozuzlení takto: na podzim 1931 Šita Istamulov „byl předvolán k náčelníkovi okresní GPU Baklanovovi, aby mu byl předán oficiální akt o amnestii z Moskvy. Když mu Baklanov jednou rukou akt podával, druhou rukou do něj zpod pultu vystřílel celý zásobník z mauseru. Těžce raněný Istamulov stačil proradného Baklanova ubodat dýkou k smrti. Vnější stráž Istamulova dobila“(Citation: 369).
   en: |-
     The USSR fought the auls that revolted in December 1929 not only with troops but with false promises; the Chechen historian A. G. Avtorkhanov, who worked in Chechnya in those years and wrote in emigration, described this mechanism.
     For the "peaceful liquidation" of the uprising a government delegation arrived from Moscow - it included Nikolayeva, member of the Central Committee of the union party (the "TsK VKP(b)"), and Ryskulov, deputy head of the government of the RSFSR, - and the "peace commission" of religious authorities it created declared to the insurgents in Shali: "responsibility for the events that have occurred lies exclusively with the local functionaries, who acted contrary to the directives of the party and the government", and in the name of the government delegation an address to the Chechen people was read out: "the internal Chechen affairs will henceforth be decided by the Chechen people itself"(Citation: 369).
@@ -34,6 +30,14 @@ description:
     Avtorkhanov continues: "Freed by his friends, Shita Istamulov called all Chechens to a 'holy war' for the restoration of the 'Imamate of Shamil' and the expulsion of the 'infidels' from the Caucasus. Following this call, Shali, Goity and Benoy rose again"(Citation: 369).
     The second deception was the amnesty; Avtorkhanov writes: "To all participants of the uprising, including the leaders of the uprising, an amnesty was declared in the name of the central government" - Shita Istamulov returned to Shali and "on instructions from above" was even appointed chairman of the Shali rural consumers' society (a cooperative for manufactured goods)(Citation: 369).
     Avtorkhanov describes the denouement thus: in the autumn of 1931 Shita Istamulov "was summoned to Baklanov, head of the district GPU, to be handed the official act of amnesty from Moscow. Handing him the act with one hand, Baklanov with the other, from under the counter, emptied an entire Mauser clip into him. The gravely wounded Istamulov managed to stab the treacherous Baklanov to death with his dagger. The outside guard finished Istamulov off"(Citation: 369).
+  pl: |-
+    ZSRR walczył z aułami, które w grudniu 1929 roku podniosły powstanie, nie tylko wojskiem, ale i fałszywymi obietnicami; czeczeński historyk A. G. Awtorchanow, który w tamtych latach pracował w Czeczenii, a pisał na emigracji, opisał ten mechanizm.
+    Do „pokojowej likwidacji” powstania przybyła z Moskwy delegacja rządowa - wchodzili do niej członkini Komitetu Centralnego partii związkowej („KC WKP(b)”) Nikołajewa i zastępca szefa rządu RFSRR Ryskułow - a utworzona przez nią „komisja pokojowa” z autorytetów duchownych oświadczyła powstańcom w Szali: „za wydarzenia, do których doszło, odpowiadają wyłącznie miejscowi pracownicy, którzy działali wbrew wytycznym partii i rządu”, a w imieniu komisji rządowej odczytano odezwę do narodu czeczeńskiego: „wewnętrzne sprawy czeczeńskie także w przyszłości będzie rozstrzygał sam naród czeczeński”(Citation: 369).
+    Powstańcy, pisze Awtorchanow, „uznali te wyjaśnienia za zadowalające i zgodzili się wrócić do domów”; oddział GPU (policji politycznej, poprzedniczki dzisiejszej FSB), który przybył zaraz potem, przez trzy dni aresztował miejscowych sowieckich pracowników - tak jak obiecano; Awtorchanow pisze dalej: „a około pierwszej w nocy czwartego dnia otoczyli dom byłego wodza powstańców Szity Istamułowa”(Citation: 369).
+    Pojmanie się nie udało - Czeczeni odbili Szitę Istamułowa w walce; Awtorchanow pisze: „Na ultimatum, by poddać się bez walki, Szita i jego brat Chasan odpowiedzieli jednak ogniem. Część domu Szity stała w płomieniach, a Chasan był ciężko ranny, kiedy przed świtem nadeszła pomoc: około setki uzbrojonych czeczeńskich jeźdźców otoczyło tę właśnie część wojsk GPU, która obległa dom Szity. Po jakiejś godzinie walki wręcz oddział GPU, liczący do 150 ludzi, został prawie w całości zniszczony”(Citation: 369).
+    Awtorchanow pisze dalej: „Uwolniony przez przyjaciół Szita Istamułow wezwał wszystkich Czeczenów do «świętej wojny» o przywrócenie «Imamatu Szamila» i wypędzenie «niewiernych» z Kaukazu. Na to wezwanie znów chwyciły za broń Szali, Gojty, Benoj”(Citation: 369).
+    Drugim oszustwem była amnestia; Awtorchanow pisze: „Wszystkim uczestnikom powstania, w tym także wodzom powstania, ogłoszono amnestię w imieniu rządu centralnego” - Szita Istamułow wrócił do Szali i „na polecenie z góry” został nawet mianowany przewodniczącym wiejskiego towarzystwa spożywców w Szali (spółdzielni handlującej towarami przemysłowymi)(Citation: 369).
+    Awtorchanow opisuje finał tak: jesienią 1931 roku Szita Istamułow „został wezwany do naczelnika rejonowego GPU Bakłanowa, by odebrać oficjalny akt amnestii z Moskwy. Jedną ręką wręczając mu akt, Bakłanow drugą ręką spod lady wystrzelił w niego cały magazynek z mauzera. Ciężko ranny Istamułow zdążył jeszcze zakłuć kindżałem na śmierć wiarołomnego Bakłanowa. Zewnętrzna straż dobiła Istamułowa”(Citation: 369).
   uk: |-
     СРСР боровся з аулами, що повстали в грудні 1929 року, не лише військами, а й брехливими обіцянками; чеченський історик А. Г. Авторханов, який працював у ті роки в Чечні і писав в еміграції, описав цю механіку.
     Для «мирної ліквідації» повстання з Москви прибула урядова делегація - до неї входили член Центрального комітету союзної партії («ЦК ВКП(б)») Ніколаєва і заступник глави уряду РРФСР Рискулов, - і створена нею «мирна комісія» з духовних авторитетів заявила повстанцям у Шалі: «у подіях, що сталися, відповідальність несуть виключно місцеві працівники, які діяли всупереч настановам партії та уряду», а від імені урядової комісії було оголошено звернення до чеченського народу: «внутрішні чеченські справи вирішуватиме і надалі сам чеченський народ»(Citation: 369).

@@ -4,24 +4,23 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0006:
-    en: Extraction of Benefits
-    uk: Отримання вигоди
-    ru: Извлечение выгоды
-  TA0004:
-    en: Defense Impairment
-    uk: Ослаблення захисту
-    ru: Ослабление защиты
-name:
-  en: Forced Mobilization
-  uk: Примусова мобілізація
-  ru: Принудительная мобилизация
+  TA0006: Extraction of Benefits
+  TA0004: Defense Impairment
+name: Forced Mobilization
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou příslušníky původního národa nuceně odvádět do vlastních ozbrojených sil, aby se účastnili bojů (včetně bojů proti jejich vlastním krajanům).
+    Tato technika se používá k získávání prospěchu využíváním místního obyvatelstva jako bezplatného lidského zdroje.
+    Zároveň slouží k neutralizaci obrany: kolonizátor posílá muže na vzdálené fronty, a tak cíleně vyčerpává demografický a vojenský potenciál regionu a zbavuje společnost schopnosti sebeobrany.
   en: |-
     Aggressors may forcibly conscript members of the Indigenous people into their own armed forces to take part in combat operations (including against their own compatriots).
     This technique is used to extract benefits by exploiting the local population as a free human resource.
     At the same time, it serves the purposes of neutralizing defenses: by sending men to distant fronts, the colonizer deliberately depletes the region's demographic and military potential, depriving the society of its capacity for self-defense.
+  pl: |-
+    Agresorzy mogą przymusowo wcielać przedstawicieli rdzennego narodu w szeregi własnych sił zbrojnych do udziału w działaniach bojowych (w tym przeciwko ich własnym rodakom).
+    Ta technika służy czerpaniu korzyści przez wykorzystywanie miejscowej ludności jako darmowego zasobu ludzkiego.
+    Jednocześnie służy ona neutralizacji obrony: wysyłając mężczyzn na dalekie fronty, kolonizator celowo wyczerpuje demograficzny i wojskowy potencjał regionu, pozbawiając społeczeństwo zdolności do samoobrony.
   uk: |-
     Агресори можуть примусово забирати представників корінного народу до лав власних збройних сил для участі в бойових діях (зокрема проти їхніх власних співвітчизників).
     Ця техніка застосовується для отримання вигоди шляхом використання місцевого населення як безоплатного людського ресурсу.

@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0001:
-    en: Legitimization of Domination
-    uk: Легітимізація домінування
-    ru: Легитимизация доминирования
-name:
-  en: Dehumanization
-  uk: Дегуманізація
-  ru: Дегуманизация
+  TA0001: Legitimization of Domination
+name: Dehumanization
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou pomocí propagandistických praktik zbavovat příslušníky kolonizovaného národa lidských rysů.
+    Oběť je cíleně označována hanlivými nálepkami (například „nelidé“, „ozbrojenci“, „nacisté“, „fašisté“, „teroristé“), což má okupačním vojskům odstranit psychologické a morální zábrany a legitimizovat jakákoli zvěrstva v očích společnosti agresora a vede k úplné ztrátě empatie.
   en: |-
     Aggressors may use propaganda practices to strip members of the colonized people of their human features.
     The victim is deliberately marked with derogatory labels (e.g., “subhumans,” “militants,” “Nazis,” “fascists,” “terrorists”), which is intended to remove psychological and moral barriers among the occupation troops and to legitimize any atrocities in the eyes of the aggressor's society, leading to a complete loss of empathy.
+  pl: |-
+    Agresorzy mogą używać praktyk propagandowych, żeby odrzeć przedstawicieli kolonizowanego narodu z ludzkich cech.
+    Ofierze celowo przykleja się poniżające etykiety (na przykład „nieludzie”, „bojówkarze”, „naziści”, „faszyści”, „terroryści”), co ma znieść bariery psychologiczne i moralne u wojsk okupacyjnych i zalegitymizować wszelkie bestialstwa w oczach społeczeństwa agresora, prowadząc do całkowitej utraty empatii.
   uk: |-
     Агресори можуть використовувати пропагандистські практики для позбавлення представників колонізованого народу людських рис.
     Жертва цілеспрямовано маркується принизливими ярликами (наприклад, «нелюди», «бойовики», «нацисти», «фашисти», «терористи»), що має зняти психологічні та моральні бар'єри в окупаційних військ і легітимізувати будь-які звірства в очах суспільства агресора, призводячи до повної втрати емпатії.

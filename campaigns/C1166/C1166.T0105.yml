@@ -1,36 +1,34 @@
 type: procedure
 id: C1166.T0105
 campaign:
-  C1166:
-    en: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
-    uk: '«Смертний вирок» Малій Чечні: різанина хутора Дуби, просіки, фортеці, винищення населення і станиці на місці спалених аулів (1847-1851)'
-    ru: '«Смертный приговор» Малой Чечне: резня хутора Дубы, просеки, крепости, истребление населения и станицы на месте сожжённых аулов (1847-1851)'
+  C1166: '"Death sentence" for Lesser Chechnya: the massacre of Duba''s hamlet, forest clearings, fortresses, annihilation of the population and stanitsas on the sites of burned auls (1847-1851)'
 created: 2026-07-31
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Impérium ničilo auly a chutory Malého Čečenska (rovinné a podhorské západní části Čečenska) úder za úderem.
+    V listopadu a prosinci 1847 byly zničeny Golen-Gojta a aul náiba Saib-duly (místodržícího imáma Šamila, vůdce odporu horalů proti ruskému dobývání): důstojník impéria Poltorackij, účastník zimní výpravy v letech 1847-1848, si o spálených domech horalů (saklích) zapsal - „ohořelé kostry saklí, na zemi zčernalé husté louže krve a všude rozházené lidské mrtvoly připomínaly bohatý aul Golen-Gojta, který existoval ještě tak nedávno“, a o aulu Saib-duly: kolona „vzala aul ztečí, všechno v něm vyhladila a vypálila do základů“(Citation: 122).
+    V noci na 17. února 1850 podle příkazu vrchního velitele na Kavkaze, zaznamenaného v deníku vojenských událostí generála Iljinského, - „vyhladit tam obydlí škodlivého a v neposlušnosti zatvrzelého obyvatelstva“ - oddíl plukovníka Slepcova vypálil chutory Muzurojeva a Něchlojeva a aul Jasan-jurt: „Jen málo obyvatel se stačilo zachránit... Když plukovník Slepcov během dvou hodin dokončil vyhlazení chutorů a aulu, zahájil ústup“(Citation: 107).
+    15. června 1851 byla vyhlazena „řada chutorů a aulů“ Gechinské soutěsky(Citation: 129) a 16. listopadu 1851 - aul Dachin-Irzau: hlášení generála Kozlovského zaznamenává „obrácení aulu Dachin-irzau v popel i s obrovskými zásobami obilí a sena“(Citation: 107).
   en: |-
     The empire destroyed the auls and hamlets of Lesser Chechnya (the lowland-piedmont western part of Chechnya) blow after blow.
     In November-December 1847 Golen-Goyta and the aul of naib Saib-dula (a deputy of Imam Shamil, leader of the highlanders' resistance to the Russian conquest) were destroyed: imperial officer Poltoratsky, a participant in the winter expedition of 1847-1848, wrote of the burned highlander houses (saklias) - "the charred skeletons of saklias and, on the ground, blackened thick pools of blood and human corpses scattered everywhere recalled the rich aul of Golen-Goyta that had existed so recently," and of the aul of Saib-dula: the column "took the aul by storm, annihilated everything in it and burned it to the ground"(Citation: 122).
     On the night of 17 February 1850, under an order of the commander-in-chief in the Caucasus conveyed by the journal of military events of General Ilyinsky - "to annihilate there the dwellings of the harmful population stubborn in its insubmission" - the detachment of Colonel Sleptsov burned the hamlets of Muzuroyev and Nekhloyev and the aul Yasan-yurt: "Few of the inhabitants managed to save themselves... Having finished the annihilation of the hamlets and the aul in two hours' time, Colonel Sleptsov began his withdrawal"(Citation: 107).
     On 15 June 1851 "a series of hamlets and auls" of the Gekhi gorge was annihilated(Citation: 129), and on 16 November 1851 - the aul Dakhin-Irzau: General Kozlovsky's report notes "the turning to ashes of the aul Dakhin-Irzau with enormous stores of grain and hay"(Citation: 107).
+  pl: |-
+    Imperium niszczyło auły i chutory Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii) uderzenie po uderzeniu.
+    W listopadzie-grudniu 1847 roku zniszczono Golen-Gojtę i auł naiba Saib-duły (namiestnika imama Szamila, przywódcy oporu górali przeciw rosyjskiemu podbojowi): imperialny oficer Połtoracki, uczestnik zimowej ekspedycji 1847-1848 roku, zapisał o spalonych domach górali (saklach) - „zwęglone szkielety sakli, a na ziemi poczerniałe gęste kałuże krwi i wszędzie porozrzucane ludzkie trupy przypominały o bogatym aule Golen-Gojta, który istniał jeszcze tak niedawno”, a o aule Saib-duły: kolumna „szturmem wzięła auł, wszystko w nim wyniszczyła i spaliła go doszczętnie”(Citation: 122).
+    W nocy na 17 lutego 1850 roku zgodnie z nakazem głównodowodzącego na Kaukazie, przekazanym w dzienniku zdarzeń wojennych generała Iljinskiego - „wyniszczyć tam siedziby szkodliwej i upartej w nieposłuszeństwie ludności” - oddział pułkownika Slepcowa spalił chutory Muzurojewa, Niechłojewa i auł Jasan-jurt: „Niewielu mieszkańców zdążyło się uratować... Zakończywszy zagładę chutorów i aułu w dwie godziny czasu, płk Slepcow rozpoczął odwrót”(Citation: 107).
+    15 czerwca 1851 roku wyniszczono „szereg chutorów i aułów” wąwozu giechińskiego(Citation: 129), a 16 listopada 1851 roku - auł Dachin-Irzau: raport generała Kozłowskiego odnotowuje „obrócenie w popiół aułu Dachin-irzau z ogromnymi zapasami zboża i siana”(Citation: 107).
   uk: |-
     Імперія знищувала аули й хутори Малої Чечні (рівнинно-передгірної західної частини Чечні) удар за ударом.
     У листопаді-грудні 1847 року знищені Голен-Гойта й аул наїба Саїб-дули (намісника імама Шаміля, керівника опору горців російському завоюванню): імперський офіцер Полторацький, учасник зимової експедиції 1847-1848 років, записав про спалені будинки горців (саклі) - «обгорілі кістяки сакель і на землі почорнілі густі калюжі крові та всюди розкидані людські трупи нагадували про так недавно існуючий багатий аул Голен-Гойту», а про аул Саїб-дули: колона «приступом узяла аул, все в ньому винищила і спалила дощенту»(Citation: 122).

@@ -1,36 +1,34 @@
 type: procedure
 id: C1163.T0154
 campaign:
-  C1163:
-    en: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
-    uk: Аманатсько-податна система полковника Пулло у захоплених аулах Чечні (1836-1840)
-    ru: Аманатско-податная система полковника Пулло в захваченных аулах Чечни (1836-1840)
+  C1163: The amanat-and-tribute system of colonel Pullo in the seized auls of Chechnya (1836-1840)
 created: 2026-07-23
 modified: 2026-07-23
 version: '1.0'
 technique:
-  T0154:
-    en: Manufacturing a Collaborating Elite
-    uk: Вирощування колабораціоністської еліти
-    ru: Выращивание коллаборационистской элиты
-people: nokhchi
+  T0154: Manufacturing a Collaborating Elite
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Systém amanátů a daní Pulla, velitele levého křídla Kavkazské linie (řetězu imperiálních opevnění v zemi Nochčiů), vytvořil uvnitř čečenské společnosti privilegovanou vrstvu s mocí nad vlastními krajany.
+    Funkce dozorců nad auly jmenovaných impériem (pristavů) rozdávalo impérium samotným Čečencům: imperiální historik Jurov píše, že pristavové „byli vybráni převážně, ne-li výlučně, z milicionářů“ - z horalské milice, ozbrojených oddílů horalů ve službách impéria(Citation: 134).
+    Historik N. I. Pokrovskij ukázal mechaniku rozkolu: funkce pristava nebyla placená, proto ji mohli zastávat „jen někteří představitelé silných rodin“ a ti „využívali příhodné situace, aby svou moc použili k dalšímu hromadění majetku“; „když carismus vytvářel v Čečensku místní, národností čečenskou správu, doufal, že zároveň vytvoří i čečenskou ‚aristokracii‘, kterou tolik potřeboval“(Citation: 129).
+    Impérium dalo části společnosti moc a výsady nad ostatními a připoutalo tuto vrstvu k sobě, ne k národu: rozdávání funkcí „silným rodinám“ je doloženo; záměr vypěstovat loajální „aristokracii“ formuloval historik N. I. Pokrovskij.
   en: |-
     The amanat-and-tribute system of Pullo, commander of the left flank of the Caucasus Line (a chain of imperial fortifications on the land of the Nokhchi), created within Chechen society a privileged layer with power over its compatriots.
     The offices of the overseers appointed by the empire over the auls (the pristavs) were handed by the empire to Chechens themselves: the imperial historian Yurov writes that the pristavs "were chosen predominantly, if not exclusively, from among the militiamen" - from the highland militia, armed units of highlanders in the empire's service(Citation: 134).
     The historian N. I. Pokrovsky showed the mechanics of the split: the office of pristav was unpaid, so only "certain representatives of strong families" could take it, and they "took advantage of the opportunity to use their power for further accumulation"; "by creating in Chechnya a local administration, Chechen by nationality, tsarism hoped to create at the same time the Chechen 'aristocracy' it so needed"(Citation: 129).
     The empire gave part of the society power and privileges over the rest and bound this layer to itself, not to the people: the handing of offices to the "strong families" is documented; the calculation of growing a loyal "aristocracy" was formulated by the historian N. I. Pokrovsky.
+  pl: |-
+    System amanatów i danin Pułły, dowódcy lewego skrzydła Linii Kaukaskiej (łańcucha imperialnych umocnień na ziemi Nochczi), stworzył wewnątrz czeczeńskiego społeczeństwa uprzywilejowaną warstwę z władzą nad rodakami.
+    Stanowiska wyznaczonych przez imperium nadzorców aułów (prystawów) imperium rozdawało samym Czeczenom: imperialny historyk Jurow pisze, że prystawowie „zostali wybrani przeważnie, jeśli nie wyłącznie, spośród milicjantów” - z górskiej milicji, zbrojnych oddziałów górali w służbie imperium(Citation: 134).
+    Historyk N. I. Pokrowski pokazał mechanikę rozłamu: stanowisko prystawa nie było opłacane, dlatego objąć je mogli „tylko niektórzy przedstawiciele silnych rodzin”, a ci „korzystali z dogodnej okazji, by użyć swojej władzy do dalszego bogacenia się”; „tworząc w Czeczenii miejscową, czeczeńską z narodowości, administrację, carat liczył, że stworzy zarazem tak potrzebną mu czeczeńską «arystokrację»”(Citation: 129).
+    Imperium dało części społeczeństwa władzę i przywileje nad resztą i przywiązało tę warstwę do siebie, a nie do narodu: rozdawanie stanowisk „silnym rodzinom” jest udokumentowane; rachubę na wyhodowanie lojalnej „arystokracji” sformułował historyk N. I. Pokrowski.
   uk: |-
     Аманатсько-податна система Пулло, командувача лівого флангу Кавказької лінії (ланцюга імперських укріплень на землі нохчі), створила всередині чеченського суспільства привілейований шар із владою над співвітчизниками.
     Посади призначених імперією наглядачів над аулами (приставів) імперія роздавала самим чеченцям: імперський історик Юров пише, що пристави «були обрані переважно, якщо не виключно, з міліціонерів» - з горської міліції, озброєних загонів горців на службі імперії(Citation: 134).

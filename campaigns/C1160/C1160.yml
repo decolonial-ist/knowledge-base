@@ -3,21 +3,30 @@ id: C1160
 created: 2026-07-18
 modified: 2026-09-05
 version: '1.1'
-people: nokhchi
+people: Nokhchi
 first_seen: 1837-01-23
 last_seen: 1837-01-29
 contributors: []
-name:
-  en: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
-  uk: 'Винищення Малої Чечні експедицією Фезе: 92 полонених, понад тисяча спалених сакель (січень 1837)'
-  ru: 'Истребление Малой Чечни экспедицией Фезе: 92 пленных, более тысячи сожжённых саклей (январь 1837)'
+name: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
 description:
+  cs: |-
+    23.-29. ledna 1837 velení ruského Kavkazského sboru vyslalo z pevnosti Groznaja do Malého Čečenska (rovinné a podhorské západní části Čečenska) oddíl generála Feze - 3249 mužů s 12 děly.
+    Cíl výpravy Rozen formuloval v raportu ministru války Černyšovovi z 11. února 1837: „k potrestání Čečenců západní části Čečenska, kteří vypověděli poslušnost“(Citation: 105).
+    Deník výpravy přiložený k raportu zaznamenává průběh týdne den po dni: v noci na 24. ledna byl obklíčen Šalaž-jurt - vesnice byla vzata „bez výstřelu, přičemž na místě skolili 14 duší“, 67 obyvatel bylo odvedeno do zajetí, vesnice byla vypálena; 25. ledna Feze vyslal kolony „k vypátrání a zničení obyvatelstva v hustých lesích vzhůru po obou březích řeky Šalaži“; celkem bylo za výpravu vzato do zajetí 92 lidí, „na zpáteční cestě bylo spáleno přes tisíc saklí v Martanské a několik set v Tenginské soutěsce“ (saklja - dům horala), uprostřed zimy byly zničeny zásoby obilí a sena(Citation: 105).
+    V oddíle impérium vedlo horaly proti horalům - 800 jezdců osetské a ingušské milice (milice - pomocné oddíly z horalů v imperiálních službách): deník výpravy uvádí v koloně plukovníka Širokého „setninu kozáků a 800 jezdců z Osetů a Ingušů“(Citation: 105).
+    Od aulu Ačchoj, do něhož vojska vešla čtvrtý den vyhlazování sousedů, byly podle zápisu téhož deníku vzaty přísaha „na podrobení“ a šest rukojmí-amanátů (amanát - člověk, kterého impérium bralo obci jako záruku podřízení)(Citation: 105).
   en: |-
     On 23-29 January 1837, the command of the Russian Caucasus Corps sent from the Groznaya fortress into Lesser Chechnya (the lowland-piedmont western part of Chechnya) a detachment under General Feze - 3249 men with 12 guns.
     Rozen stated the purpose of the campaign in a report to Minister of War Chernyshev of 11 February 1837: "to punish the Chechens of the western part of Chechnya who have evaded obedience"(Citation: 105).
     The expedition journal appended to the report records the week day by day: on the night of 24 January Shalazh-yurt was surrounded - the village was taken "without a shot, laying 14 souls on the spot", 67 inhabitants were led away into captivity, and the village was burned; on 25 January Feze dispatched columns "to discover and destroy the population in the dense forests up both banks of the Shalazha river"; in all, 92 people were taken captive over the campaign, "on the way back more than a thousand saklias were burned along the Martan and Tengin gorges" (saklia - a highlander's house), and the stores of grain and hay were destroyed in the middle of winter(Citation: 105).
     Within the detachment the empire led highlanders against highlanders - 800 horsemen of the Ossetian and Ingush militia (militia - auxiliary units of highlanders in the empire's service): the expedition journal lists in Colonel Shiroky's column "a hundred Cossacks and 800 horsemen of Ossetians and Ingush"(Citation: 105).
     From the aul of Achkhoy, which the troops entered on the fourth day of the annihilation of its neighbors, by the record of the same journal an oath "of submission" and six hostages-amanats were taken (amanat - a person whom the empire took from a community as a guarantee of subordination)(Citation: 105).
+  pl: |-
+    W dniach 23-29 stycznia 1837 roku dowództwo rosyjskiego Korpusu Kaukaskiego wysłało z twierdzy Groznaja do Małej Czeczenii (równinno-podgórskiej zachodniej części Czeczenii) oddział generała Fezego - 3249 ludzi z 12 działami.
+    Cel wyprawy Rosen sformułował w raporcie dla ministra wojny Czernyszowa z 11 lutego 1837 roku: „żeby ukarać Czeczenów z zachodniej części Czeczenii, którzy uchylili się od posłuszeństwa”(Citation: 105).
+    W dołączonym do raportu dzienniku ekspedycji zapisano przebieg tygodnia dzień po dniu: w noc poprzedzającą 24 stycznia otoczono Szałaż-Jurt - wieś wzięto „bez wystrzału, kładąc trupem na miejscu 14 dusz”, 67 mieszkańców uprowadzono do niewoli, wieś spalono; 25 stycznia Feze wysłał kolumny „dla wykrycia i zniszczenia ludności w gęstych lasach w górę rzeki Szałaży po obu jej brzegach”; łącznie podczas wyprawy wzięto do niewoli 92 osoby, „w drodze powrotnej spalono ponad tysiąc sakli w wąwozie Martańskim i kilkaset w Tengińskim” (sakla - dom górala), zniszczono zapasy zboża i siana w środku zimy(Citation: 105).
+    W oddziale imperium prowadziło górali przeciwko góralom - 800 jeźdźców osetyjskiej i inguskiej milicji (milicja - pomocnicze oddziały złożone z górali w służbie imperium): dziennik ekspedycji wymienia w kolumnie pułkownika Szyrokiego „sotnię Kozaków i 800 jeźdźców spośród Osetyjczyków i Inguszów”(Citation: 105).
+    Od aułu Aczchoj, do którego wojska weszły czwartego dnia zagłady sąsiadów, według zapisu tego samego dziennika wzięto przysięgę „na uległość” i sześciu zakładników-amanatów (amanat - człowiek, którego imperium zabierało wspólnocie jako gwarancję podporządkowania)(Citation: 105).
   uk: |-
     23-29 січня 1837 року командування російського Кавказького корпусу направило з фортеці Грозна до Малої Чечні (рівнинно-передгірної західної частини Чечні) загін генерала Фезе - 3249 осіб при 12 гарматах.
     Мету походу Розен сформулював у рапорті військовому міністру Чернишову від 11 лютого 1837: «для покарання чеченців західної частини Чечні, що ухилилися від покори»(Citation: 105).

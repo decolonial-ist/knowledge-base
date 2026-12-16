@@ -3,18 +3,21 @@ id: C0061
 created: 2026-04-25
 modified: 2026-08-04
 version: '1.2'
-people: ukrainians
+people: Ukrainians
 first_seen: 1853-01-01
 last_seen: 1856-12-31
 contributors: []
-name:
-  en: The Crimean War and the Suppression of the "Kyiv Cossack Movement" (1853–1856)
-  uk: Кримська війна та придушення «Київської козаччини» (1853–1856)
-  ru: Крымская война и подавление «Киевской козаччины» (1853–1856)
+name: The Crimean War and the Suppression of the "Kyiv Cossack Movement" (1853–1856)
 description:
+  cs: |-
+    Těžká geopolitická válka impéria, kterou provázela masová mobilizace ukrajinského rolnictva.
+    Manifest Mikuláše I. o státní domobraně a ukazy o jejím odvodu z 29. ledna 1855 (č. 28.991–28.993) vzbudily naděje na svobodu - třebaže Kyjevská gubernie na seznamu povolávaných gubernií vůbec nebyla(Citation: 449): „hnutí za pokozáčtění zachvátilo v březnu—dubnu přes 500 vesnic a městeček v 8 z 12 újezdů Kyjevské gubernie… Na potlačení ‚kozáčiny‘ vláda vrhla pravidelná vojska a policii“(Citation: 192).
   en: |-
     A grueling geopolitical war of the empire, accompanied by the mass mobilization of the Ukrainian peasantry.
     Nicholas I's manifesto on the state militia and the decrees on its levy of 29 January 1855 (Nos. 28.991–28.993) gave rise to hopes of freedom - even though the Kyiv governorate was not on the list of governorates called up at all(Citation: 449): "the movement for re-Cossackization in March–April engulfed over 500 villages and towns in 8 of the 12 districts of the Kyiv governorate… To suppress the 'Cossack movement' the government threw in regular troops and police"(Citation: 192).
+  pl: |-
+    Ciężka geopolityczna wojna imperium, której towarzyszyła masowa mobilizacja ukraińskiego chłopstwa.
+    Manifest Mikołaja I o państwowym pospolitym ruszeniu i ukazy o poborze do niego z 29 stycznia 1855 roku (nr 28.991–28.993) wzbudziły nadzieje na wolność - choć guberni kijowskiej na liście guberni objętych poborem w ogóle nie było(Citation: 449): „ruch za ukozaczeniem w marcu—kwietniu objął ponad 500 wsi i miasteczek w 8 z 12 powiatów guberni kijowskiej… Do stłumienia «kozaczyzny» rząd rzucił wojska regularne i policję”(Citation: 192).
   uk: |-
     Важка геополітична війна імперії, що супроводжувалася масовою мобілізацією українського селянства.
     Маніфест Миколи I про державне ополчення та укази про його набір від 29 січня 1855 року (№ 28.991–28.993) породили надії на волю - при тому, що Київської губернії в переліку призваних губерній не було зовсім(Citation: 449): «рух за покозачення в берез.—квіт. охопив понад 500 сіл і містечок у 8 із 12 повітах Київ. губернії… На придушення «козаччини» уряд кинув регулярні війська і поліцію»(Citation: 192).

@@ -1,35 +1,31 @@
 type: procedure
 id: C1160.T0077
 campaign:
-  C1160:
-    en: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
-    uk: 'Винищення Малої Чечні експедицією Фезе: 92 полонених, понад тисяча спалених сакель (січень 1837)'
-    ru: 'Истребление Малой Чечни экспедицией Фезе: 92 пленных, более тысячи сожжённых саклей (январь 1837)'
+  C1160: 'Annihilation of Lesser Chechnya by Feze''s Expedition: 92 Captives, More Than a Thousand Saklias Burned (January 1837)'
 created: 2026-07-18
 modified: 2026-07-18
 version: '1.0'
 technique:
-  T0077:
-    en: Punitive Expeditions
-    uk: Каральні експедиції
-    ru: Карательные экспедиции
-people: nokhchi
+  T0077: Punitive Expeditions
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Ve dnech 23.-29. ledna 1837 vytáhl oddíl generála Fezeho - 4 prapory Kurinského a 2 prapory Apšeronského pluku, 257 kozáků, celkem 3249 mužů s 12 děly - z pevnosti Groznaja do Malého Čečenska.
+    Rozen v hlášení ministru války Černyšovovi z 11. února 1837 pojmenoval cíl přímo: „k potrestání Čečenců západní části Čečenska, kteří se vymkli poslušnosti“(Citation: 105).
+    Výprava pokračovala v zimních trestných operacích po prosincovém vyhlazení Kiškeroj-Jurtu (kampaň C1158): za týden byly podle deníku výpravy přiloženého k témuž hlášení vyhlazeny Šalaž-jurt a obydlí na obou březích Šalaži, spáleno přes tisíc saklí (saklja - dům horala) a zajato 92 lidí(Citation: 105).
   en: |-
     On 23-29 January 1837, a detachment under General Feze - 4 battalions of the Kurinsky and 2 of the Apsheronsky regiments, 257 Cossacks, 3249 men in all with 12 guns - marched out of the Groznaya fortress into Lesser Chechnya.
     Rozen, in a report to Minister of War Chernyshev of 11 February 1837, named the purpose plainly: "to punish the Chechens of the western part of Chechnya who have evaded obedience"(Citation: 105).
     The campaign continued the winter punitive operations after the December extermination of Kishkeroy-Yurt (campaign C1158): within a week, according to the expedition journal appended to the same report, Shalazh-yurt and the dwellings on both banks of the Shalazha were destroyed, more than a thousand saklias (saklia - a highlander's house) were burned, and 92 captives were taken(Citation: 105).
+  pl: |-
+    23-29 stycznia 1837 roku oddział generała Fezego - 4 bataliony pułku kurińskiego i 2 apszerońskiego, 257 kozaków, razem 3249 ludzi z 12 działami - wyruszył z twierdzy Groznaja do Małej Czeczenii.
+    Rozen w raporcie dla ministra wojny Czernyszowa z 11 lutego 1837 nazwał cel wprost: „dla ukarania Czeczenów zachodniej części Czeczenii, którzy uchylili się od posłuszeństwa”(Citation: 105).
+    Wyprawa kontynuowała zimowe operacje karne po grudniowej zagładzie Kiszkeroj-Jurtu (kampania C1158): w ciągu tygodnia, według dziennika ekspedycji dołączonego do tego samego raportu, unicestwiono Szałaż-jurt i domostwa po obu brzegach Szałaży, spalono ponad tysiąc sakli (sakla - dom górala), wzięto 92 jeńców(Citation: 105).
   uk: |-
     23-29 січня 1837 року загін генерала Фезе - 4 батальйони Куринського і 2 Апшеронського полків, 257 козаків, разом 3249 осіб при 12 гарматах - вийшов з фортеці Грозна до Малої Чечні.
     Розен у рапорті військовому міністру Чернишову від 11 лютого 1837 назвав мету прямо: «для покарання чеченців західної частини Чечні, що ухилилися від покори»(Citation: 105).

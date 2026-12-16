@@ -3,18 +3,21 @@ id: C1139
 created: 2026-06-26
 modified: 2026-09-05
 version: '1.2'
-people: nokhchi
+people: Nokhchi
 first_seen: 1806-01-01
 last_seen: 1806-12-31
 contributors: []
-name:
-  en: Failed Attempt to Bribe Nokhchi Elders with Economic Promises in Exchange for Allegiance (1806)
-  uk: Невдала спроба підкупу старшин Нохчі економічними обіцянками в обмін на підданство (1806)
-  ru: Неудачная попытка подкупа старшин нохчи экономическими посулами в обмен на подданство (1806)
+name: Failed Attempt to Bribe Nokhchi Elders with Economic Promises in Exchange for Allegiance (1806)
 description:
+  cs: |-
+    Ruské impérium se prostřednictvím vrchního velitele na Kavkaze generála Gudoviče obrátilo na staršiny Nochčiů s provoláním a nabízelo hospodářské výhody za přijetí poddanství a ukončení ozbrojeného odporu: za podřízení slibovali staršinům přístup k soli, že jim „bude dovoleno brát ze zdejších solných jezer na poukázky neodvolatelně za zaplacení velmi nízké stanovené ceny“, a právo „přehánět dobytek na tuto stranu Těreku a volně užívat prázdná pastvinná místa“(Citation: 99).
+    Poddanství přijato nebylo; ke konci roku impérium přešlo k přípravě ozbrojené invaze, která začala v únoru následujícího roku.
   en: |-
     The Russian Empire, through the commander-in-chief in the Caucasus, General Gudovich, addressed the Nokhchi elders with a proclamation offering economic benefits in exchange for accepting allegiance and ceasing armed resistance: for submission, the elders were promised access to salt, so that they «will be permitted to take from the local salt lakes by tickets, irrevocably, with payment of a very small fixed price», and the right «to drive cattle to this side of the Terek and freely use the vacant pasture lands»(Citation: 99).
     Allegiance was not accepted; by the end of the year the empire moved to preparing an armed invasion, which began in February of the following year.
+  pl: |-
+    Imperium Rosyjskie przez głównodowodzącego na Kaukazie generała Gudowicza zwróciło się do starszyzny Nochczi z obwieszczeniem i zaproponowało korzyści gospodarcze za przyjęcie poddaństwa i zaprzestanie zbrojnego oporu: w zamian za podporządkowanie się obiecano starszyźnie dostęp do soli, którą „wolno będzie brać z tutejszych słonych jezior na podstawie zezwoleń, bezzwrotnie, za opłatą bardzo niskiej ustalonej ceny”, oraz prawo „przepędzać bydło na tę stronę Tereku i swobodnie korzystać z pustych, niezajętych pastwisk”(Citation: 99).
+    Poddaństwa nie przyjęto; pod koniec roku imperium przeszło do przygotowań zbrojnej inwazji, która zaczęła się w lutym następnego roku.
   uk: |-
     Російська імперія через головнокомандувача на Кавказі генерала Гудовича звернулася до старшин Нохчі з оголошенням, пропонуючи економічні вигоди за прийняття підданства та припинення збройного опору: за покірність старшинам обіцяли допуск до солі, щоб їм «дозволено буде брати з тутешніх соляних озер за білетами безповоротно зі сплатою вельми малої встановленої ціни», та право «переганяти худобу на цей бік Терека і вільно користуватися пустопорожніми пасовищними місцями»(Citation: 99).
     Підданства прийнято не було; наприкінці року імперія перейшла до підготовки збройного вторгнення, що почалося в лютому наступного року.

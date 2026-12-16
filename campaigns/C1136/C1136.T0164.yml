@@ -1,35 +1,31 @@
 type: procedure
 id: C1136.T0164
 campaign:
-  C1136:
-    en: Exploitation of the village of Solzha (Sunzhenskaya) as a resource base and its punitive devastation for the armed resistance of the Nokhchi (1818)
-    uk: Експлуатація села Сольжа (Сунженська) як ресурсної бази та його каральне розорення за збройну відсіч Нохчі (1818)
-    ru: Эксплуатация села Сольжа (Сунженская) как ресурсной базы и его карательное разорение за вооружённый отпор нохчи (1818)
+  C1136: Exploitation of the village of Solzha (Sunzhenskaya) as a resource base and its punitive devastation for the armed resistance of the Nokhchi (1818)
 created: 2026-06-25
 modified: 2026-08-10
 version: '1.0'
 technique:
-  T0164:
-    en: Pillage
-    uk: Мародерство
-    ru: Мародерство
-people: nokhchi
+  T0164: Pillage
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Vesnici Solža (Sunženskaja), jednu z nejbohatších, si Ruské impérium drželo jako zdroj zásobování pevnosti Groznaja, a když se jí zmocnilo silou, několik dní z ní vyváželo zásoby.
+    Historik D. A. Chožajev zaznamenává zpustošení vesnice Solža (Sunženskaja), v jehož důsledku „větší část pokojných okolních aulů uprchla do hor a kvetoucí břehy se od té doby nadlouho vylidnily“(Citation: 95).
+    Imperiální generál Jermolov ve svých „Zápiscích“ dosvědčuje, že dříve od vojsk žádal, aby vesnici šetřila, aby pevnost „z ní mohla dostávat vše potřebné“, a když se vojska vesnice zmocnila, „obilí, píce a dřevo vhodné na stavbu se vyvážely několik dní“(Citation: 96).
   en: |-
     Solzha (Sunzhenskaya), one of the wealthiest villages, the Russian Empire kept as a source of supply for the fortress of Groznaya, and having seized the village by force, it spent several days carting away its stores.
     Historian D. A. Khozhayev records the ravaging of Solzha (Sunzhenskaya), as a consequence of which “most of the peaceful neighboring auls fled into the mountains, and the flourishing banks were left deserted for a long time thereafter”(Citation: 95).
     Imperial general Yermolov testifies in his “Notes” that he had earlier ordered the troops to spare the village so that the fortress “could obtain from it all necessary supplies,” and when the troops seized the village, “grain, forage, and timber fit for building were carted away for several days”(Citation: 96).
+  pl: |-
+    Solżę (Sunżenską), jedną z najbogatszych wsi, Imperium Rosyjskie trzymało jako źródło zaopatrzenia twierdzy Groznaja, a zagarnąwszy wieś siłą, przez kilka dni wywoziło jej zapasy.
+    Historyk D. A. Chożajew odnotowuje spustoszenie Solży (Sunżenskiej), w następstwie którego „większość pokojowych okolicznych aułów uciekła w góry, a kwitnące brzegi od tej pory na długo opustoszały”(Citation: 95).
+    Imperialny generał Jermołow w swoich „Zapiskach” zaświadcza, że wcześniej żądał od wojsk, by oszczędzały wieś, aby twierdza „mogła otrzymywać z niej wszystko, czego potrzebuje”, a gdy wojska zagarnęły wieś, „zboże, paszę i drewno zdatne na budowę wywożono przez kilka dni”(Citation: 96).
   uk: |-
     Сольжу (Сунженську), одне з найбагатших сіл, Російська імперія тримала як джерело постачання фортеці Грозної, а захопивши село силою, кілька днів вивозила його запаси.
     Історик Д. А. Хожаєв фіксує розорення Сольжі (Сунженської), наслідком якого «більша частина мирних навколишніх аулів утекла в гори, і квітучі береги відтоді надовго спорожніли»(Citation: 95).

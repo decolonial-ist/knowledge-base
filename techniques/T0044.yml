@@ -4,20 +4,22 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Destruction of Local Knowledge Systems
-  uk: Знищення локальних систем знань
-  ru: Уничтожение локальных систем знаний
+  TA0005: Persistence
+name: Destruction of Local Knowledge Systems
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou cíleně ničit vzdělávací, vědecké a teologické instituce původního národa.
+    Likvidace místních akademických škol, zákaz vydávání literatury a úřední prohlašování děl místních myslitelů za kacířská nebo extremistická umožňují kolonizátorovi uměle přetrhnout intelektuální kontinuitu.
+    Kolonizovanou společnost to zbavuje její vlastní kulturní základny a vytváří vakuum, které okamžitě zaplňují vzdělávací a ideologické standardy metropole.
   en: |-
     Aggressors may deliberately destroy the educational, scientific, and theological institutions of an Indigenous people.
     Eliminating local academic schools, banning the publication of literature, and officially declaring the works of local thinkers heretical or extremist allows the colonizer to artificially sever intellectual continuity.
     This deprives the colonized society of its own cultural foundation and creates a vacuum that is immediately filled by the educational and ideological standards of the metropole.
+  pl: |-
+    Agresorzy mogą celowo niszczyć instytucje edukacyjne, naukowe i teologiczne rdzennego narodu.
+    Likwidacja miejscowych szkół naukowych, zakaz wydawania literatury i oficjalne uznawanie dzieł lokalnych myślicieli za heretyckie lub ekstremistyczne pozwalają kolonizatorowi sztucznie zerwać ciągłość intelektualną.
+    Pozbawia to kolonizowane społeczeństwo jego własnej podstawy kulturowej i tworzy próżnię, którą natychmiast wypełniają edukacyjne i ideologiczne standardy metropolii.
   uk: |-
     Агресори можуть цілеспрямовано руйнувати освітні, наукові та теологічні інституції корінного народу.
     Ліквідація місцевих академічних шкіл, заборона на видання літератури та офіційне оголошення праць місцевих мислителів єретичними чи екстремістськими дозволяє колонізатору штучно розірвати інтелектуальну спадкоємність.

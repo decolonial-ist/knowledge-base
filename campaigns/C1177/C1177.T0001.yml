@@ -1,35 +1,31 @@
 type: procedure
 id: C1177.T0001
 campaign:
-  C1177:
-    en: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
-    uk: 'Роззброєння Чечні: військова операція з артобстрілами та бомбардуваннями аулів (1925)'
-    ru: 'Разоружение Чечни: войсковая операция с артобстрелами и бомбардировками аулов (1925)'
+  C1177: 'The disarmament of Chechnya: a military operation with artillery shelling and bombing of auls (1925)'
 created: 2026-08-13
 modified: 2026-08-13
 version: '1.0'
 technique:
-  T0001:
-    en: Imposition of a Backwardness Narrative
-    uk: Нав'язування образу відсталості
-    ru: Навязывание образа отсталости
-people: nokhchi
+  T0001: Imposition of a Backwardness Narrative
+people: Nokhchi
 actor:
-  G0010:
-    en: USSR
-    uk: СРСР
-    ru: СССР
+  G0010: USSR
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    31. července 1925 Revoluční vojenská rada SSSR v rozkazu, který zdůvodňoval operaci k odzbrojení Čečenska, prohlásila Čečence za neschopné řádného hospodaření: „Bohaté pozemky poskytnuté po revoluci na rovině Čečenci plně nevyužívají, své zemědělství vedou zaostalými formami, nejsou pracovití“(Citation: 259).
+    Obvinění stojí ve vojenském rozkazu jako jeden z důvodů pro vyslání vojsk: pozemky národu „poskytla“ sama moc, jeho způsob hospodaření prohlásila za zaostalý ona sama a závěr z tohoto hodnocení - vojenská operace.
+    Historička T. U. Elbuzdukajevová, která rozkaz publikuje, uvádí i jeho pokračování: dozrály „politické příznaky“ - únava obyvatelstva z války a požadavek boje s „banditismem“(Citation: 259) - tedy ani podle logiky dokumentu se nemělo válčit s hospodářskou zaostalostí, ale jako zdůvodnění je uvedena právě ona.
   en: |-
     On 31 July 1925 the Revolutionary Military Council of the USSR, in the order justifying the operation to disarm Chechnya, declared the Chechens incapable of proper farming: "The rich lands granted to the Chechens on the plain after the revolution are not used by them in full; they run their agriculture in backward forms, are not industrious"(Citation: 259).
     The accusation stands in a military order as one of the grounds for sending in troops: the lands were "granted" to the people by the authorities themselves, their way of farming was declared backward by the same authorities, and the conclusion drawn from this assessment was a military operation.
     Historian T. U. Elbuzdukayeva, who publishes the order, also cites its continuation: "political indications" had ripened - the population's weariness of war and the demand to fight "banditry"(Citation: 259) - that is, even by the document's own logic the war was to be waged not on economic backwardness, yet it is backwardness that is set down as a justification.
+  pl: |-
+    31 lipca 1925 roku Rewolucyjna Rada Wojenna ZSRR w rozkazie, który uzasadniał operację rozbrojenia Czeczenii, ogłosiła Czeczenów niezdolnymi do prawidłowego gospodarowania: „Przyznanych po rewolucji na równinie bogatych gruntów Czeczeni nie wykorzystują w pełni, prowadzą swoje rolnictwo w zacofanych formach, nie są pracowici”(Citation: 259).
+    Oskarżenie stoi w rozkazie wojskowym jako jedna z podstaw wprowadzenia wojsk: grunty „przyznała” narodowi sama władza, jego sposób gospodarowania ta sama władza ogłosiła zacofanym, a wniosek z tej oceny - operacja wojskowa.
+    Historyczka T. U. Elbuzdukajewa, która publikuje rozkaz, przytacza też jego dalszy ciąg: dojrzały „oznaki polityczne” - zmęczenie ludności wojną i żądanie walki z „bandytyzmem”(Citation: 259) - czyli nawet według logiki dokumentu walczyć miano nie z zacofaniem gospodarczym, a mimo to właśnie je podano jako uzasadnienie.
   uk: |-
     31 липня 1925 року Реввійськрада СРСР наказом, що обґрунтовував операцію з роззброєння Чечні, оголосила чеченців нездатними до правильного господарювання: «Надані після революції на рівнині багаті земельні угіддя чеченці повністю не використовують, ведуть відсталими формами своє сільське господарство, не працелюбні»(Citation: 259).
     Звинувачення стоїть у військовому наказі як одна з підстав для введення військ: земельні угіддя народу «надала» сама влада, його спосіб господарювати вона ж оголосила відсталим, а висновок з цієї оцінки - військова операція.

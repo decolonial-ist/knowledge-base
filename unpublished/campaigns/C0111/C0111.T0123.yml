@@ -1,29 +1,17 @@
 type: procedure
 id: C0111.T0123
 campaign:
-  C0111:
-    en: Destruction of the Kakhovka Dam and Ecocide of the Lower Dnipro (2023)
-    uk: Підрив Каховської ГЕС та екоцид пониззя Дніпра (2023)
-    ru: Подрыв Каховской ГЭС и экоцид низовьев Днепра (2023)
+  C0111: Destruction of the Kakhovka Dam and Ecocide of the Lower Dnipro (2023)
 created: 2026-08-16
 modified: 2026-08-16
 version: '1.0'
 technique:
-  T0123:
-    en: Deprivation of Drinking Water
-    uk: Позбавлення питної води
-    ru: Лишение питьевой воды
-people: ukrainians
+  T0123: Deprivation of Drinking Water
+people: Ukrainians
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
   en: ''

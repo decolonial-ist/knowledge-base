@@ -1,31 +1,84 @@
 type: procedure
 id: C1193.T0122
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0122:
-    en: Medical and Humanitarian Blockade
-    uk: Медична та гуманітарна блокада
-    ru: Медицинская и гуманитарная блокада
-people: nokhchi
+  T0122: Medical and Humanitarian Blockade
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti nepouštěli k Čečencům lékaře ani humanitární pomoc a raněné nepouštěli k lékařům.
+
+    Ruští vojáci na kontrolních stanovištích kolem vesnic a měst obklíčených před útokem tam nepouštěli lékaře, pracovníky OSN a Červeného kříže, auta s jídlem ani autobusy pro uprchlíky.
+    Okupanti nepouštěli k lékařům Čečence, které sami zranili(Citation: 27).
+    Ruští vojáci stříleli na sanitky a na auta humanitárních organizací(Citation: 27)(Citation: 1245).
+
+    17. prosince 1994 ruští vojáci rozstříleli u hranice Ingušska ovládaného Ruskem kolonu osobních aut s uprchlíky z Grozného (více: „Masové vraždění civilistů“).
+    Okupanti stříleli na lékaře záchranné služby, kteří jeli k raněným z ingušské strany, a až do půl páté ráno je k místu střelby nepouštěli(Citation: 27).
+
+    V lednu 1995 ruští úředníci posílali humanitární pomoc do severních okresů Ičkerie.
+    Na jih Ičkerie a do Dagestánu ovládaného Ruskem, kam Čečenci prchali, ruské úřady pomoc neposílaly(Citation: 658).
+    6. ledna v Troické, stanici v Ingušsku, voják hlídky ruského ministerstva vnitra zastřelil neozbrojeného řidiče Ruslana z kolony, kterou tam uprchlice z Grozného vedla pro staré lidi (více: „Masové vraždění civilistů“)(Citation: 1128).
+    Začátkem dubna 1995 ruští úředníci zdrželi na celý den na kontrolním stanovišti hned za hranicí Ičkerie kolonu Červeného kříže se zdravotnickým materiálem pro Groznyj s odkazem na to, že řidiči nemají potřebné doklady(Citation: 1334).
+
+    7. dubna 1995 vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) zaútočila na Samašky, vesnici na západě Ičkerie.
+    8. a 9. dubna speciální jednotka ruského ministerstva vnitra na kontrolním stanovišti č. 13 nepustila do vesnice lékaře Mezinárodního výboru Červeného kříže (MVČK), Lékařů bez hranic a ruského Červeného kříže(Citation: 662)(Citation: 1136).
+    Valerij Borščov, poslanec ruského parlamentu, který 8. dubna jel do vesnice s lékaři, v únoru 1996 řekl veřejnému tribunálu ruské nadace Glasnosť v Moskvě: „Jak vysvětlil major, velitel 13. stanoviště…, oni, vojáci, se neřídí ženevskými úmluvami [mezinárodními smlouvami o ochraně raněných a civilistů ve válce], ale rozkazy místního velitele generálplukovníka Kulikova“(Citation: 986).
+    9. dubna Dzeki Musajeva, narozená roku 1920, zemřela na záchvat vysokého krevního tlaku bez pomoci lékařů(Citation: 662).
+    10. dubna ruští vojáci dovolili raněné odvézt, ale sanitky do vesnice nepustili, a Čečenci ze Samašek vezli 15 raněných sousedů ke stanovišti autobusem, nákladním autem a traktorem s vlekem.
+    Ruští vojáci z pozic na Sunženském hřebeni, horském pásmu u vesnice, stříleli na vlek a podruhé zranili Tause Ibiševa, který o několik dní později zemřel v nemocnici v Ingušsku.
+    Lékaři záchranné služby odvezli ostatní raněné od stanoviště do nemocnic v Ingušsku.
+    Potom okupanti pustili do vesnice auta MVČK a 13. dubna lékaře ruského Červeného kříže.
+    Ve zprávě Pozorovatelské mise ruských lidskoprávních organizací se píše, že nejméně 13 raněných Čečenců ze Samašek zemřelo, protože včas nedostali lékařskou pomoc.
+    Mise zveřejnila jmenný seznam zabitých ve vesnici, včetně těch, kdo zemřeli na zranění bez pomoci lékařů(Citation: 662)(Citation: 27).
+
+    30. září 1995 ruská vnitřní vojska a milice obklíčily Sernovodsk, vesnici na západě Ičkerie u hranice s Ingušskem, a nepouštěly pracovníky OSN s humanitární pomocí k 3000 uprchlíků v lázních vesnice, mezi nimiž bylo 2100 dětí (více: „Dopravní blokáda“)(Citation: 27)(Citation: 1337).
+    Od 26. října vojáci nepouštěli do Sernovodsku auta s jídlem a od listopadu tam pouštěli nákladní auto s jídlem dvakrát týdně(Citation: 27).
+    Na výzvu zástupce generálního tajemníka OSN ze 7. listopadu 1995 o nedostatku jídla u uprchlíků v Sernovodsku odpověděla ruská vláda skoro o čtyři měsíce později, 29. února 1996(Citation: 658).
+    V prosinci 1995 ruští vojáci stříleli na auto Červeného kříže, které jelo do Vedena, okresního města na jihovýchodě Ičkerie.
+    Pracovníci Červeného kříže se s okupanty nedohodli a otočili se zpátky(Citation: 1351).
+
+    14. prosince 1995 Ozbrojené síly Ičkerie osvobodily Gudermes, druhé největší město Ičkerie, na východ od Grozného, a 19.-20. prosince se ho ruská vojska po pěti dnech ostřelování a bombardování zmocnila (více: „Nerozlišující útoky“)(Citation: 27).
+    Ruská vláda nedovolila humanitárním organizacím odvézt z města čečenské civilisty a obyvatelé města šli pěšky do Dagestánu ovládaného Ruskem.
+    Cestou umrzli uprchlíci, mezi nimi nejméně čtyři děti(Citation: 656).
+    V Osman-Jurtu, vesnici v Dagestánu, zemřela pětiletá Zali Zelimchanova, která šla s rodinou z Gudermesu.
+    21. ledna 1996 tam její matka Melchaš Zelimchanova vyprávěla ochráncům lidských práv z mezinárodní organizace Human Rights Watch a z Memorialu: „Když jsme byli ve sklepě [v Gudermesu], byla velká zima, a než jsme se dostali sem, moje dcera Zali onemocněla a náhle zemřela“(Citation: 656).
+    Po zabrání Gudermesu ruští vojáci několik dní nepouštěli do města pracovníky MVČK, zatímco staří lidé, ženy a děti mrzli bez jídla a vody ve sklepech zničených domů.
+    26. prosince začal MVČK v Gudermesu rozdávat pomoc(Citation: 1354).
+
+    V prosinci 1995 a lednu 1996 vojáci na ruských kontrolních stanovištích skoro nepouštěli auta belgické pobočky Lékařů bez hranic a lékaři nedovezli do Gudermesu léky(Citation: 656).
+    Před Novým rokem 1996 ruští vojáci a příslušníci ministerstva vnitra na stanovištích kolem Sernovodsku bili posádky aut, která vezla dětem novoroční dárky(Citation: 988).
+
+    V roce 1996 ruští vojáci na kontrolních stanovištích kontrolovali humanitárním organizacím propustky na cesty po Ičkerii.
+    Ruské úřady vydávaly propustku na dva týdny, často až několik dní před koncem její platnosti, nebo ji nevydávaly vůbec(Citation: 1245).
+    K 3. lednu okupanti uzavřeli pro auta MVČK silnice kolem Grozného a ke Gudermesu.
+    Velitelé okupačních vojsk v Grozném a vojenské vedení v Moskvě až do konce ledna neodpovídali na žádosti MVČK, aby uvedli, s kým má jednat(Citation: 656).
+    5. března 1996, během útoku na Sernovodsk, který vedly ruské jednotky Artěmova, velitele okupačních vojsk na jihozápadě Ičkerie, se okupanti dohodli s MVČK, že zastaví palbu a pustí jeho pracovníky k raněným a nemocným, ale 6. března vojáci na stanovišti auta MVČK nepustili a prohlásili, že rozkaz nedostali(Citation: 988)(Citation: 27).
+    Čečenci, které okupanti zranili, se dostali k lékařům až 9. března, kdy se ruská vojska zmocnila Sernovodsku(Citation: 27), a MVČK se do vesnice dostal tři týdny po začátku útoku 3. března(Citation: 988).
+    Během útoku na Samašky okupanti 16. března 1996 nepustili 17 autobusů Mezinárodní organizace pro migraci, která se s ruskými vojáky dohodla, že odveze ty, kdo ve vesnici zůstali, a nepustili raněné přes Novyj Šaroj, vesnici dál na jih, přestože za to Čečenci nabízeli 100 milionů rublů a osobní auto(Citation: 27)(Citation: 988).
+    19. března, když okupanti otevřeli cestu ze Samašek, odvezla lékařka vesnické nemocnice raněné do nemocnice v Ačchoj-Martanu, okresním městě na západě Ičkerie(Citation: 27).
+
+    Na jaře 1996 ruská vojska obkličovala horské vesnice Vedenského, Šatojského a Nožaj-Jurtovského okresu na jihu a jihovýchodě Ičkerie.
+    Vojáci tam nepouštěli lékaře ani humanitární organizace(Citation: 27).
+    10. července 1996 ruská vojska obklíčila Machkety, horskou vesnici na jihovýchodě Ičkerie, a uzavřela jedinou silnici z ní a vojáci na ruských kontrolních stanovištích kolem Šali, města na jihovýchod od Grozného, nepouštěli auta s raněnými.
+    Těžce raněné Čečence lidé vyváděli z Machket horskými stezkami, čtyři z nich zemřeli na zranění v nemocnici v Šali(Citation: 27).
+
+    Ochránci lidských práv z Human Rights Watch v přehledu za rok 1995 psali, že ruská vojska znovu a znovu nepouštěla nebo zdržovala humanitární pomoc pro civilisty v Ičkerii, zvlášť na začátku války, a nejméně jednou střílela na auto Lékařů bez hranic s dobře viditelným znakem organizace(Citation: 1301).
+    26. března 1996 generální tajemník OSN napsal ve zprávě pro Komisi pro lidská práva, že podle údajů Human Rights Watch ruské úřady kladly organizacím pomoci byrokratické překážky, bránily rozdávání pomoci a nedovolovaly odvážet nemocné a raněné z Grozného.
+    Sergej Kovaljov, ruský zmocněnec pro lidská práva, sdělil OSN, že Rusko brání dopravovat do válečné zóny humanitární pomoc, včetně léků na záchranu raněných(Citation: 658).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers did not let doctors and humanitarian aid reach the Chechens, and did not let the wounded out to the doctors.
@@ -91,6 +144,71 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci nie dopuszczali do Czeczenów lekarzy ani pomocy humanitarnej, a rannych nie wypuszczali do lekarzy.
+
+    Rosyjscy wojskowi na posterunkach kontrolnych wokół wsi i miast okrążonych przed szturmem nie przepuszczali tam lekarzy, pracowników ONZ i Czerwonego Krzyża, samochodów z jedzeniem ani autobusów dla uchodźców.
+    Okupanci nie wypuszczali do lekarzy Czeczenów, których ranili(Citation: 27).
+    Rosyjscy żołnierze ostrzeliwali karetki pogotowia i samochody organizacji humanitarnych(Citation: 27)(Citation: 1245).
+
+    17 grudnia 1994 roku rosyjscy wojskowi rozstrzelali przy granicy kontrolowanej przez Rosję Inguszetii kolumnę samochodów osobowych z uchodźcami z Groznego (więcej: „Masowe zabójstwa cywilów”).
+    Okupanci ostrzelali lekarzy pogotowia, którzy jechali do rannych od strony inguskiej, i do wpół do piątej rano nie dopuszczali ich do miejsca rozstrzelania(Citation: 27).
+
+    W styczniu 1995 roku rosyjscy urzędnicy kierowali pomoc humanitarną do północnych rejonów Iczkerii.
+    Na południe Iczkerii i do kontrolowanego przez Rosję Dagestanu, dokąd uciekali Czeczeni, rosyjskie urzędy pomocy nie kierowały(Citation: 658).
+    6 stycznia w Troickiej, stanicy w Inguszetii, żołnierz patrolu MSW Rosji zastrzelił nieuzbrojonego kierowcę Rusłana z kolumny, którą uchodźczyni z Groznego prowadziła tam po starszych ludzi (więcej: „Masowe zabójstwa cywilów”)(Citation: 1128).
+    Na początku kwietnia 1995 roku rosyjscy urzędnicy na dobę zatrzymali na posterunku kontrolnym tuż za granicą Iczkerii kolumnę Czerwonego Krzyża z ładunkiem medycznym dla Groznego, powołując się na to, że kierowcy nie mają potrzebnych dokumentów(Citation: 1334).
+
+    7 kwietnia 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) szturmowały Samaszki, wieś na zachodzie Iczkerii.
+    8 i 9 kwietnia oddziały specjalne MSW Rosji na posterunku kontrolnym nr 13 nie przepuściły do wsi lekarzy Międzynarodowego Komitetu Czerwonego Krzyża (MKCK), „Lekarzy bez Granic” i rosyjskiego Czerwonego Krzyża(Citation: 662)(Citation: 1136).
+    Walerij Borszczow, deputowany do rosyjskiego parlamentu, który 8 kwietnia jechał do wsi z lekarzami, w lutym 1996 roku opowiedział trybunałowi społecznemu rosyjskiej fundacji „Głasnost” w Moskwie: „Jak wyjaśnił major, dowódca 13. placówki…, oni, wojskowi, kierują się nie konwencjami genewskimi [umowami międzynarodowymi o ochronie rannych i cywilów na wojnie], lecz rozkazami miejscowego dowódcy, generała pułkownika Kulikowa”(Citation: 986).
+    9 kwietnia Dzeki Musajewa, urodzona w 1920 roku, zmarła na atak nadciśnienia bez pomocy lekarzy(Citation: 662).
+    10 kwietnia rosyjscy wojskowi pozwolili wywieźć rannych, ale karetek pogotowia do wsi nie wpuścili i Czeczeni z Samaszek powieźli 15 rannych współmieszkańców do posterunku autobusem, ciężarówką i traktorem z przyczepą.
+    Rosyjscy wojskowi z pozycji na Grzbiecie Sunżeńskim, paśmie górskim koło wsi, ostrzelali przyczepę i drugi raz ranili Tausa Ibiszewa, który kilka dni później zmarł w szpitalu w Inguszetii.
+    Lekarze pogotowia zabrali pozostałych rannych z posterunku do szpitali w Inguszetii.
+    Potem okupanci wpuścili do wsi samochody MKCK, a 13 kwietnia - lekarzy rosyjskiego Czerwonego Krzyża.
+    W raporcie Misji Obserwacyjnej rosyjskich organizacji praw człowieka napisano, że co najmniej 13 rannych Czeczenów z Samaszek zmarło, bo nie dostali na czas pomocy lekarzy.
+    Misja opublikowała imienną listę zabitych we wsi, w tym zmarłych z ran bez pomocy lekarzy(Citation: 662)(Citation: 27).
+
+    30 września 1995 roku rosyjskie wojska wewnętrzne i milicja okrążyły Sernowodsk, wieś na zachodzie Iczkerii przy granicy z Inguszetią, i nie dopuszczały pracowników ONZ z pomocą humanitarną do 3000 uchodźców w uzdrowisku we wsi, wśród nich 2100 dzieci (więcej: „Blokada transportowa”)(Citation: 27)(Citation: 1337).
+    Od 26 października żołnierze nie przepuszczali do Sernowodska samochodów z jedzeniem, a od listopada wpuszczali tam ciężarówkę z jedzeniem dwa razy w tygodniu(Citation: 27).
+    Na apel przedstawiciela Sekretarza Generalnego ONZ z 7 listopada 1995 roku o braku jedzenia u uchodźców w Sernowodsku rząd Rosji odpowiedział prawie cztery miesiące później, 29 lutego 1996 roku(Citation: 658).
+    W grudniu 1995 roku rosyjscy wojskowi ostrzelali samochód Czerwonego Krzyża, który jechał do Wedeno, ośrodka rejonu na południowym wschodzie Iczkerii.
+    Pracownicy Czerwonego Krzyża nie porozumieli się z okupantami i zawrócili(Citation: 1351).
+
+    14 grudnia 1995 roku Siły Zbrojne Iczkerii wyzwoliły Gudermes, drugie co do wielkości miasto Iczkerii, na wschód od Groznego, a 19-20 grudnia wojska rosyjskie po pięciu dniach ostrzałów i bombardowań je zagarnęły (więcej: „Ataki bez rozróżnienia”)(Citation: 27).
+    Rząd Rosji nie pozwolił organizacjom humanitarnym wywieźć z miasta czeczeńskich cywilów i mieszkańcy miasta szli pieszo do kontrolowanego przez Rosję Dagestanu.
+    Po drodze zamarzli na śmierć uchodźcy, wśród nich co najmniej czworo dzieci(Citation: 656).
+    W Osman-Jurcie, wsi w Dagestanie, zmarła pięcioletnia Zali Zelimchanowa, która szła z rodziną z Gudermesu.
+    21 stycznia 1996 roku jej matka Mełchasz Zelimchanowa opowiedziała tam obrońcom praw człowieka z międzynarodowej organizacji Human Rights Watch i z „Memoriału”: „Kiedy byliśmy w piwnicy [w Gudermesie], było bardzo zimno, a zanim tu dotarliśmy, moja córka Zali zachorowała i zmarła nagłą śmiercią”(Citation: 656).
+    Po zagarnięciu Gudermesu rosyjscy wojskowi przez kilka dni nie wpuszczali do miasta pracowników MKCK, podczas gdy starcy, kobiety i dzieci marzli bez jedzenia i wody w piwnicach zburzonych domów.
+    26 grudnia MKCK zaczął rozdawać w Gudermesie pomoc(Citation: 1354).
+
+    W grudniu 1995 roku i styczniu 1996 roku żołnierze na rosyjskich posterunkach kontrolnych prawie nie przepuszczali samochodów belgijskiego oddziału „Lekarzy bez Granic” i lekarze nie dowieźli do Gudermesu leków(Citation: 656).
+    Przed Nowym Rokiem 1996 rosyjscy wojskowi i funkcjonariusze MSW na posterunkach wokół Sernowodska bili załogi samochodów, które wiozły dzieciom noworoczne prezenty(Citation: 988).
+
+    W 1996 roku rosyjscy wojskowi na posterunkach kontrolnych sprawdzali u organizacji humanitarnych przepustki na przejazdy po Iczkerii.
+    Rosyjskie urzędy wydawały przepustkę na dwa tygodnie, często - kilka dni przed końcem jej ważności, albo nie wydawały jej wcale(Citation: 1245).
+    Do 3 stycznia okupanci zamknęli dla samochodów MKCK drogi wokół Groznego i do Gudermesu.
+    Dowódcy wojsk okupacyjnych w Groznym i kierownictwo wojskowe w Moskwie do końca stycznia nie odpowiadali na prośby MKCK, by wskazać, z kim prowadzić rozmowy(Citation: 656).
+    5 marca 1996 roku, podczas szturmu na Sernowodsk prowadzonego przez rosyjskie oddziały Artiemowa, dowódcy wojsk okupacyjnych na południowym zachodzie Iczkerii, okupanci uzgodnili z MKCK, że wstrzymają ogień i przepuszczą jego pracowników do rannych i chorych, ale 6 marca żołnierze na posterunku nie przepuścili samochodów MKCK, oświadczając, że nie dostali rozkazu(Citation: 988)(Citation: 27).
+    Czeczeni, których ranili okupanci, trafili do lekarzy dopiero 9 marca, gdy wojska rosyjskie zagarnęły Sernowodsk(Citation: 27), a MKCK dostał się do wsi trzy tygodnie po rozpoczęciu szturmu 3 marca(Citation: 988).
+    Podczas szturmu na Samaszki okupanci 16 marca 1996 roku nie przepuścili 17 autobusów Międzynarodowej Organizacji do spraw Migracji, która uzgodniła z rosyjskimi wojskowymi wywiezienie tych, którzy zostali we wsi, i nie wypuścili rannych przez Nowy Szaroj, wieś na południe od Samaszek, choć Czeczeni proponowali za to 100 milionów rubli i samochód osobowy(Citation: 27)(Citation: 988).
+    19 marca, gdy okupanci otworzyli wyjście z Samaszek, lekarka wiejskiego szpitala wywiozła rannych do szpitala w Aczchoj-Martanie, ośrodku rejonu na zachodzie Iczkerii(Citation: 27).
+
+    Wiosną 1996 roku wojska rosyjskie okrążały górskie wsie rejonów wedeńskiego, szatojskiego i nożaj-jurtowskiego na południu i południowym wschodzie Iczkerii.
+    Żołnierze nie wpuszczali tam lekarzy ani organizacji humanitarnych(Citation: 27).
+    10 lipca 1996 roku wojska rosyjskie okrążyły Machkety, górską wieś na południowym wschodzie Iczkerii, i zamknęły jedyną drogę z niej, a żołnierze na rosyjskich posterunkach kontrolnych wokół Szali, miasta na południowy wschód od Groznego, nie przepuszczali samochodów z rannymi.
+    Ciężko rannych Czeczenów wyprowadzano z Machketów górskimi ścieżkami, czworo z nich zmarło z ran w szpitalu w Szali(Citation: 27).
+
+    Obrońcy praw człowieka z Human Rights Watch w przeglądzie za 1995 rok pisali, że wojska rosyjskie raz po raz nie przepuszczały albo wstrzymywały pomoc humanitarną dla cywilów w Iczkerii, zwłaszcza na początku wojny, i co najmniej raz ostrzelały samochód „Lekarzy bez Granic” z dobrze widocznym emblematem organizacji(Citation: 1301).
+    26 marca 1996 roku Sekretarz Generalny ONZ napisał w raporcie dla Komisji Praw Człowieka, że według danych Human Rights Watch rosyjskie urzędy stwarzały organizacjom pomocowym biurokratyczne przeszkody, utrudniały rozdawanie pomocy i nie pozwalały wywozić chorych i rannych z Groznego.
+    Siergiej Kowalow, rosyjski rzecznik praw człowieka, poinformował ONZ, że Rosja utrudnia dostarczanie do strefy wojny pomocy humanitarnej, w tym leków ratujących rannych(Citation: 658).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти не пускали до чеченців лікарів і гуманітарну допомогу, а поранених не випускали до лікарів.

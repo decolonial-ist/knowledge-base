@@ -1,31 +1,78 @@
 type: procedure
 id: C1193.T0023
 campaign:
-  C1193:
-    en: First Russian-Chechen War (1994–1996)
-    uk: Перша російсько-чеченська війна (1994–1996)
-    ru: Первая Русско-Чеченская война (1994–1996)
+  C1193: First Russian-Chechen War (1994–1996)
 created: 2026-10-24
 modified: 2026-10-24
 version: '1.0'
 technique:
-  T0023:
-    en: Filtration Camp System
-    uk: Система фільтраційних таборів
-    ru: Система фильтрационных лагерей
-people: nokhchi
+  T0023: Filtration Camp System
+people: Nokhchi
 actor:
-  G0011:
-    en: Russian Federation
-    uk: Російська Федерація
-    ru: Российская Федерация
+  G0011: Russian Federation
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    Na podzim 1994 Rusko napadlo Čečenskou republiku Ičkerii pod hlavičkou loutkové opozice a 11. prosince 1994 ruská armáda do republiky otevřeně vtrhla.
+    Okupanti nezákonně zadržovali Čečence a bez obvinění je drželi ve filtračních táborech a v jámách u vojenských útvarů.
+
+    12. prosince 1994 ruské ministerstvo vnitra pokynem č. 247 zřídilo filtrační tábory.
+    Ministerstvo je umístilo do vězeňských vagonů v Mozdoku, městě v Ruskem ovládané Severní Osetii, do věznic ve Stavropolu a Pjatigorsku, městech na jihu Ruska, a do budovy autoparku v Grozném(Citation: 27)(Citation: 922).
+
+    Ruští vojáci spolu s milicionáři zadržovali Čečence na kontrolních stanovištích a při „začistkách“ (tak Rusové nazývali domovní prohlídky a zadržování Čečenců).
+    V usneseních o zadržení se ruské ministerstvo vnitra nejčastěji odvolávalo na dekret ruského prezidenta z 2. listopadu 1993 č. 1815 „O opatřeních k předcházení tuláctví a žebrotě“(Citation: 1256).
+    Dekret se týkal tuláků, ale většina zadržených Čečenců měla doklady u sebe(Citation: 27).
+
+    Před odesláním do táborů okupanti drželi Čečence několik dní v jámách a vězeňských vozech u kontrolních stanovišť a na svých základnách, na místech bez oficiálního statusu(Citation: 27).
+    Takové jámy byly u 503. a 506. pluku ruské armády u Šali, města jihovýchodně od Grozného(Citation: 988)(Citation: 27).
+    Od února 1995 okupanti sváželi Čečence k Assinovské, stanici na západě Ičkerie, a odtud je posílali do Mozdoku(Citation: 27).
+
+    V táborech ruští strážní zadržené Čečence při výsleších bili a mučili, mimo jiné elektrickým proudem (více: „Mučení a týrání“).
+    Stráž neléčila raněné(Citation: 922).
+    Okupanti nedovolovali zadrženým Čečencům dát příbuzným vědět, kde jsou.
+    Pro rodiny se tito lidé stávali nezvěstnými (více: „Únosy lidí“)(Citation: 27).
+
+    Z táborů ruské ministerstvo vnitra propouštělo většinu zadržených Čečenců jako nevinné.
+    Od každého si ministerstvo bralo podpis, že nemá žádné stížnosti(Citation: 27).
+
+    Podle zprávy Zlyděnka, zástupce náčelníka ruské vězeňské správy, prošlo od 11. prosince 1994 do 22. července 1995 tábory v Mozdoku a Grozném 1325 lidí.
+    Sto z nich ministerstvo vnitra předalo vyšetřovatelům (více: „Fabrikování zločinců“).
+    Dalších 141 lidí ministerstvo vydalo na výměnu za zajaté ruské vojáky (více: „Braní rukojmí“)(Citation: 27).
+
+    Ruská vojska generála Rochlina při útoku na Groznyj na začátku ledna 1995 zadržovala v protileteckých krytech u konzervárny muže, kteří se tam ukrývali před ostřelováním, a odvážela je do Mozdoku(Citation: 922).
+    3. ledna stráž vezla více než 60 z nich na korbě jednoho nákladního auta a cestou jich nejméně osm zabila (více: „Vraždění zajatců a zadržených“)(Citation: 27).
+    10. ledna ve věznici v Pjatigorsku zemřel Čečenec Umar Kasajev: ministerstvo vnitra mu neposkytlo potřebnou lékařskou pomoc(Citation: 922).
+
+    7. dubna 1995 vnitřní vojska ruského ministerstva vnitra (předchůdci dnešní Rosgvardie) zaútočila na Samašky, vesnici na západě Ičkerie.
+    Příslušníci FSK (předchůdkyně dnešní FSB) přiletěli k ruskému kontrolnímu stanovišti u vesnice se seznamy Čečenců „podléhajících filtraci“(Citation: 1136)(Citation: 662).
+    8. dubna příslušníci vnitřních vojsk a speciálních jednotek milice z Orenburgu a Moskvy prohledávali domy v Samaškách.
+    Do 10. dubna okupanti nezákonně zadrželi a odvedli z vesnice více než 200 čečenských mužů ve věku od 15 do 70 let, tři z nich eskorta cestou zastřelila (více: „Vraždění zajatců a zadržených“)(Citation: 1136)(Citation: 27).
+    Azman Ansarova ze Samašek vyprávěla pozorovatelům Memorialu: když jeden ze zadržených ukázal vojákovi pas, „ten vzal doklad a roztrhal ho na kousky. ‚Já, povídá, vaše doklady nepotřebuju. Jste Čečenci — my vás budeme zabíjet‘… Potom naše syny sebrali a odvezli“(Citation: 662).
+    Okupanti posílali jedny muže vrtulníky do Mozdoku, jiné drželi v jámách a vězeňských vozech u Assinovské.
+    Chasan Rasujev ze Samašek 5. srpna 1995 vyprávěl Memorialu, jak stráž nakládala zadržené na korbu: „A na hromady — na korbu. Ve čtyřech vrstvách, myslím, jeden na druhého“(Citation: 27)(Citation: 662).
+    U Assinovské ruští vojáci propustili většinu mužů bez potvrzení o zadržení a z Mozdoku ministerstvo vnitra do 18. dubna propustilo 65 Čečenců ze Samašek jako nevinné a 12 vydalo na výměnu(Citation: 27)(Citation: 662).
+
+    V dubnu 1995 ruští vojáci v noci odvedli z domu v Grozném bratra Čečenky Chazy Arsanukajevy s odkazem na to, že je hlášen k pobytu v Kalmycku, Ruskem ovládané republice u Kaspického moře.
+    Vojáci ho zbili ve štábu okupačních vojsk a odvezli do filtračního tábora na severovýchodním okraji města a o týden později ho stráž propustila: nemohl chodit(Citation: 986).
+
+    15. března 1996 okupanti na kontrolním stanovišti u Samašek vybrali 91 Čečenců z těch, kdo odcházeli z vesnice před útokem, a odvezli je do věznic v Pjatigorsku a Stavropolu.
+    Po pěti týdnech je ministerstvo vnitra propustilo bez obvinění(Citation: 27).
+    V březnu 1996 vojáci ruského ministerstva vnitra zadrželi tři Čečence na kontrolním stanovišti mezi vesnicemi Gojty a Staryje Atagi jižně od Grozného a 7. dubna ruští vojáci odvezli z Gikalova, vesnice u Grozného, Čečence Saidaše Šamachurova.
+    Rusové drželi všechny čtyři v Chankale, hlavní základně okupačních vojsk na východním okraji Grozného, a vyměnili je za své zajaté vojáky (více: „Braní rukojmí“)(Citation: 657).
+
+    Výbor OSN pro lidská práva v připomínkách z roku 1995 vyjádřil znepokojení nad zprávami o mučení, špatném zacházení a svévolném zadržování ve filtračních táborech(Citation: 736).
+    Na začátku roku 1997 ochránci lidských práv z Memorialu psali, že ruské úřady „nevyvíjejí podstatné úsilí k nalezení zadržených a nezvěstných Čečenců“(Citation: 987).
+    Memorial zveřejnil výpovědi zadržených a seznamy Čečenců, které ministerstvo vnitra drželo ve věznicích v Pjatigorsku a Stavropolu od ledna do února 1995(Citation: 922).
+
+    10. června 1996 se Rusko v Nazrani, městě v Ruskem ovládaném Ingušsku, zavázalo vůči Ičkerii zavřít filtrační tábory a další místa, kde nezákonně drželo Čečence(Citation: 1300).
+    V červnu ministerstvo vnitra zavřelo poslední tábory(Citation: 27).
+    Ruské soudy neodsoudily nikoho za zřízení táborů ani za nezákonná zadržování (více: „Beztrestnost pachatelů“)(Citation: 27).
+
+    V srpnu 1996 Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a donutily Rusko zasednout k jednacímu stolu(Citation: 1127).
+    31. srpna 1996 byly v Chasavjurtu podepsány mírové dohody (více: „Fiktivní smlouvy“)(Citation: 661).
+    31. prosince 1996 odešla z republiky poslední ruská vojska(Citation: 27).
   en: |-
     In the autumn of 1994, Russia attacked the Chechen Republic of Ichkeria under the name of a puppet opposition, and on 11 December 1994 the Russian army openly invaded the republic.
     The occupiers unlawfully detained Chechens and held them without charges in filtration camps and in pits at military units.
@@ -85,6 +132,65 @@ description:
     In August 1996, the Armed Forces of Ichkeria liberated Grozny from the occupiers, forcing Russia to the negotiating table(Citation: 1127).
     On 31 August 1996, peace agreements were signed in Khasavyurt (see: "Sham Treaties")(Citation: 661).
     On 31 December 1996, the last Russian troops left the republic(Citation: 27).
+  pl: |-
+    Jesienią 1994 roku Rosja napadła na Czeczeńską Republikę Iczkerii pod szyldem marionetkowej opozycji, a 11 grudnia 1994 roku armia rosyjska otwarcie wtargnęła do republiki.
+    Okupanci bezprawnie zatrzymywali Czeczenów i bez zarzutów trzymali ich w obozach filtracyjnych i dołach przy jednostkach wojskowych.
+
+    12 grudnia 1994 roku MSW Rosji poleceniem nr 247 utworzyło obozy filtracyjne.
+    Ministerstwo urządziło je w wagonach więziennych w Mozdoku, mieście w kontrolowanej przez Rosję Osetii Północnej, w więzieniach Stawropola i Piatigorska, miast na południu Rosji, i w budynku bazy samochodowej w Groznym(Citation: 27)(Citation: 922).
+
+    Rosyjscy wojskowi z milicjantami zatrzymywali Czeczenów w punktach kontrolnych i podczas „zaczystek” (tak Rosjanie nazywali przeszukania domów i zatrzymania Czeczenów).
+    W postanowieniach o zatrzymaniu MSW Rosji najczęściej powoływało się na dekret prezydenta Rosji z 2 listopada 1993 roku nr 1815 „O środkach zapobiegania włóczęgostwu i żebractwu”(Citation: 1256).
+    Dekret dotyczył włóczęgów, a większość zatrzymanych Czeczenów miała przy sobie dokumenty(Citation: 27).
+
+    Przed wysłaniem do obozów okupanci po kilka dób trzymali Czeczenów w dołach i samochodach więziennych przy punktach kontrolnych i w swoich bazach, w miejscach bez oficjalnego statusu(Citation: 27).
+    Takie doły były w 503. i 506. pułku armii rosyjskiej pod Szali, miastem na południowy wschód od Groznego(Citation: 988)(Citation: 27).
+    Od lutego 1995 roku okupanci zwozili Czeczenów pod Assinowską, stanicę na zachodzie Iczkerii, a stamtąd wysyłali do Mozdoku(Citation: 27).
+
+    W obozach rosyjscy strażnicy bili i torturowali zatrzymanych Czeczenów na przesłuchaniach, także prądem (więcej: „Tortury i znęcanie się”).
+    Strażnicy nie leczyli rannych(Citation: 922).
+    Okupanci nie pozwalali zatrzymanym Czeczenom zawiadomić bliskich, gdzie są.
+    Dla rodzin ludzie przepadali bez wieści (więcej: „Porwania ludzi”)(Citation: 27).
+
+    Z obozów MSW Rosji wypuszczało większość zatrzymanych Czeczenów jako niewinnych.
+    Od każdego ministerstwo brało podpis, że nie ma pretensji(Citation: 27).
+
+    Według notatki zastępcy szefa rosyjskiej służby więziennej Złydienki od 11 grudnia 1994 roku do 22 lipca 1995 roku przez obozy w Mozdoku i Groznym przewinęło się 1325 osób.
+    MSW przekazało śledczym sto z nich (więcej: „Fabrykowanie przestępców”).
+    Ministerstwo oddało jeszcze 141 osób na wymianę za wziętych do niewoli rosyjskich wojskowych (więcej: „Branie zakładników”)(Citation: 27).
+
+    Wojska rosyjskie generała Rochlina podczas szturmu na Grozny na początku stycznia 1995 roku zatrzymywały w schronach przeciwbombowych przy fabryce konserw mężczyzn, którzy chowali się tam przed ostrzałem, i wywoziły ich do Mozdoku(Citation: 922).
+    3 stycznia strażnicy wieźli ponad 60 z nich na skrzyni jednej ciężarówki i zabili w drodze co najmniej ośmiu (więcej: „Zabijanie jeńców i zatrzymanych”)(Citation: 27).
+    10 stycznia w więzieniu w Piatigorsku zmarł Czeczen Umar Kasajew: MSW nie udzieliło mu potrzebnej pomocy medycznej(Citation: 922).
+
+    7 kwietnia 1995 roku wojska wewnętrzne MSW Rosji (poprzednicy dzisiejszej Rosgwardii) szturmowały Samaszki, wieś na zachodzie Iczkerii.
+    Funkcjonariusze FSK (poprzedniczki dzisiejszej FSB) przylecieli do rosyjskiego punktu kontrolnego pod wsią z listami Czeczenów „podlegających filtracji”(Citation: 1136)(Citation: 662).
+    8 kwietnia żołnierze wojsk wewnętrznych i funkcjonariusze milicyjnych oddziałów specjalnych z Orenburga i Moskwy przeszukiwali domy w Samaszkach.
+    Do 10 kwietnia okupanci bezprawnie zatrzymali i wyprowadzili ze wsi ponad 200 czeczeńskich mężczyzn w wieku od 15 do 70 lat, trzech z nich konwój zastrzelił po drodze (więcej: „Zabijanie jeńców i zatrzymanych”)(Citation: 1136)(Citation: 27).
+    Azman Ansarowa z Samaszek opowiedziała obserwatorom „Memoriału”: kiedy jeden z zatrzymanych pokazał żołnierzowi paszport, „ten wziął i na strzępy podarł dokument. «Mnie, mówi, wasze dokumenty niepotrzebne. Jesteście Czeczenami — będziemy was zabijać»… Potem naszych synów zabrali i wywieźli”(Citation: 662).
+    Okupanci wysyłali jednych mężczyzn śmigłowcami do Mozdoku, innych trzymali w dołach i samochodach więziennych pod Assinowską.
+    Chasan Rasujew z Samaszek 5 sierpnia 1995 roku opowiedział „Memoriałowi”, jak strażnicy ładowali zatrzymanych na skrzynię ciężarówki: „I stosami — na skrzynię. W cztery warstwy, zdaje się, jeden na drugim”(Citation: 27)(Citation: 662).
+    Pod Assinowską rosyjscy wojskowi wypuścili większość mężczyzn bez zaświadczeń o zatrzymaniu, a z Mozdoku do 18 kwietnia MSW wypuściło 65 Czeczenów z Samaszek jako niewinnych i 12 oddało na wymianę(Citation: 27)(Citation: 662).
+
+    W kwietniu 1995 roku rosyjscy wojskowi nocą zabrali z domu w Groznym brata Czeczenki Chazy Arsanukajewej, powołując się na jego meldunek w Kałmucji, kontrolowanej przez Rosję republice nad Morzem Kaspijskim.
+    Żołnierze pobili go w sztabie wojsk okupacyjnych i wywieźli do obozu filtracyjnego na północno-wschodnim skraju miasta, a po tygodniu strażnicy go wypuścili: chodzić nie mógł(Citation: 986).
+
+    15 marca 1996 roku w punkcie kontrolnym pod Samaszkami okupanci wybrali 91 Czeczenów spośród tych, którzy wychodzili ze wsi przed szturmem, i wywieźli do więzień w Piatigorsku i Stawropolu.
+    Po pięciu tygodniach MSW wypuściło ich bez zarzutów(Citation: 27).
+    W marcu 1996 roku żołnierze MSW Rosji zatrzymali trzech Czeczenów w punkcie kontrolnym między Gojtami a Starymi Atagami, wsiami na południe od Groznego, a 7 kwietnia rosyjscy wojskowi wywieźli z Gikałowa, wsi pod Groznym, Czeczena Saidasza Szamachurowa.
+    Rosjanie trzymali wszystkich czterech w Chankale, głównej bazie wojsk okupacyjnych na wschodnim skraju Groznego, i wymienili na swoich wziętych do niewoli żołnierzy (więcej: „Branie zakładników”)(Citation: 657).
+
+    Komitet Praw Człowieka ONZ w uwagach z 1995 roku wyraził zaniepokojenie doniesieniami o torturach, okrutnym traktowaniu i samowolnych zatrzymaniach w obozach filtracyjnych(Citation: 736).
+    Na początku 1997 roku obrońcy praw człowieka z „Memoriału” pisali, że rosyjskie urzędy „nie podejmują istotnych wysiłków, by szukać Czeczenów zatrzymanych i zaginionych bez wieści”(Citation: 987).
+    „Memoriał” opublikował relacje zatrzymanych i listy Czeczenów, których MSW trzymało w więzieniach w Piatigorsku i Stawropolu od stycznia do lutego 1995 roku(Citation: 922).
+
+    10 czerwca 1996 roku w Nazraniu, mieście w kontrolowanej przez Rosję Inguszetii, Rosja zobowiązała się wobec Iczkerii zamknąć obozy filtracyjne i inne miejsca, gdzie bezprawnie trzymała Czeczenów(Citation: 1300).
+    W czerwcu MSW zamknęło ostatnie obozy(Citation: 27).
+    Rosyjskie sądy nie skazały nikogo za utworzenie obozów i bezprawne zatrzymania (więcej: „Bezkarność sprawców”)(Citation: 27).
+
+    W sierpniu 1996 roku Siły Zbrojne Iczkerii wyzwoliły Grozny od okupantów, zmuszając Rosję, by zasiadła do stołu rokowań(Citation: 1127).
+    31 sierpnia 1996 roku podpisano porozumienia pokojowe w Chasawjurcie (więcej: „Fikcyjne traktaty”)(Citation: 661).
+    31 grudnia 1996 roku ostatnie wojska rosyjskie opuściły republikę(Citation: 27).
   uk: |-
     Восени 1994 року Росія напала на Чеченську Республіку Ічкерія під іменем маріонеткової опозиції, а 11 грудня 1994 року російська армія відкрито вторглася в республіку.
     Окупанти незаконно затримували чеченців і без обвинувачень тримали їх у фільтраційних таборах та ямах при військових частинах.

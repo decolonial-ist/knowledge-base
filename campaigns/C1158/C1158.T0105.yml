@@ -1,31 +1,21 @@
 type: procedure
 id: C1158.T0105
 campaign:
-  C1158:
-    en: 'Extermination of the Inhabitants of Kishkeroy-Yurt by Pullo''s Detachment: 76 Killed, 40 Captured, Village Burned with Its Stores (December 1836)'
-    uk: 'Винищення жителів Кишкерой-Юрта загоном Пулло: 76 убитих, 40 полонених, спалення села із запасами (грудень 1836)'
-    ru: 'Истребление жителей Кишкерой-Юрта отрядом Пулло: 76 убитых, 40 пленных, сожжение села с запасами (декабрь 1836)'
+  C1158: 'Extermination of the Inhabitants of Kishkeroy-Yurt by Pullo''s Detachment: 76 Killed, 40 Captured, Village Burned with Its Stores (December 1836)'
 created: 2026-07-16
 modified: 2026-07-16
 version: '1.0'
 technique:
-  T0105:
-    en: Total Destruction of Infrastructure
-    uk: Тотальне знищення інфраструктури
-    ru: Тотальное уничтожение инфраструктуры
-people: nokhchi
+  T0105: Total Destruction of Infrastructure
+people: Nokhchi
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0010:
-    en: Regular Army
-    uk: Регулярна армія
-    ru: Регулярная армия
+  S0010: Regular Army
 contributors: []
 description:
+  cs: 'Ve dnech 29.-31. prosince 1836 Pullův oddíl úplně zničil Kiškeroj-Jurt: „vesnice Kiškeroj, sestávající z 63 usedlostí, byla se značnou zásobou obilí a sena vydána ohni“ a při odchodu 31. prosince Pullo „vytáhl z Kiškeroj-Jurtu a vydal ohni domy, které zůstaly nezničeny“(Citation: 126).'
   en: 'On 29-31 December 1836, Pullo''s detachment completely destroyed Kishkeroy-Yurt: "the village of Kishkeroy, consisting of 63 households, with a considerable stock of grain and hay, was put to the torch", and on withdrawing on 31 December Pullo "marched out of Kishkeroy-Yurt, having set fire to the houses that remained undestroyed"(Citation: 126).'
+  pl: '29-31 grudnia 1836 roku oddział Pułły całkowicie zniszczył Kiszkeroj-Jurt: „wieś Kiszkeroj, licząca 63 zagrody, ze znacznym zapasem zboża i siana, została wydana na pastwę ognia”, a przy odejściu 31 grudnia Pułło „wyruszył z Kiszkeroj-Jurtu, wydawszy na pastwę ognia domy, które pozostały niezniszczone”(Citation: 126).'
   uk: '29-31 грудня 1836 загін Пулло повністю знищив Кишкерой-Юрт: «дер. Кишкерой, що складається з 63 дворів, зі значним запасом хліба і сіна, віддана вогню», а при відході 31 грудня Пулло «виступив з Кишкерой-Юрта, віддавши вогню будинки, що залишилися не знищеними»(Citation: 126).'
   ru: '29-31 декабря 1836 отряд Пулло полностью уничтожил Кишкерой-Юрт: «дер. Кишкерой, состоящая из 63 дворов, с значительным запасом хлеба и сена, предана огню», а при отходе 31 декабря Пулло «выступил из Кишкерой-Юрта, предав огню дома, оставшиеся не истребленными»(Citation: 126).'

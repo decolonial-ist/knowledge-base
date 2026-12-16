@@ -1,31 +1,28 @@
 type: procedure
 id: C0074.T0099
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-08-29
 modified: 2026-08-29
 version: '1.0'
 technique:
-  T0099:
-    en: Hostage-Taking
-    uk: Захоплення заручників
-    ru: Захват заложников
-people: ukrainians
+  T0099: Hostage-Taking
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0017:
-    en: Secret Police and Security Services
-    uk: Таємна поліція та Спецслужби
-    ru: Тайная полиция и Спецслужбы
+  S0017: Secret Police and Security Services
 contributors: []
 description:
+  cs: |-
+    25. května 1919 velitel Ukrajinského frontu RSFSR Antonov-Ovsejenko při odzbrojování vesnic nařídil armádám: „předem brát rukojmí z kulackých živlů“(Citation: 580).
+    29. června 1919 ústřední orgán koloniální správy Ukrajiny (VUCIK) uzákonil „braní rukojmí“ usnesením o všeobecné mobilizaci(Citation: 578) a 11. prosince 1919 ministr války RSFSR Trockij zařadil „systém rukojmí“ do výčtu prostředků, jimiž jsou armády „vstupující do Ukrajiny“ povinny odzbrojovat obyvatelstvo(Citation: 579).
+
+    V Žytomyru za devět dní sovětské moci v březnu 1919 seděli rukojmí u tajné policie „do zaplacení kontribuce“ - dokud město nezaplatí částku, která mu byla uložena; tak to zapsal zmocněnec Ústředního výboru pomoci obětem pogromů Livšic a poznamenal, že značnou část zatčených „jako rukojmí“ tvořili Židé(Citation: 570).
+    Stejně tomu bylo ve Fastivu: dokud město nezaplatilo uloženou kontribuci, seděli jako rukojmí Židé(Citation: 568).
+    Rukojmí držela i okupační tajná policie v Kyjevě: šéf sovětské koloniální správy Ukrajiny Rakovskij psal Leninovi 9. srpna 1919, že po vyhlášení „rudého teroru“ kvůli Hryhorjevovu povstání zastřelila 30 rukojmí - bývalých členů monarchistické organizace „Svaz ruského lidu“, která pořádala pogromy, a carských úředníků; když se chystali zastřelit dalších 15 a Rakovskij s předsedou ukrajinské tajné policie Lacisem prověřili jejich životopisy, ukázalo se, že nebezpečnými nepřáteli jsou jen dva(Citation: 564).
+
+    Odvoz rukojmí z Kyjeva při evakuaci na konci srpna 1919 popsala očitá svědkyně Kateryna Koval-Medzvedska: „Do evidence byli zaneseni lékaři, inženýři, topografové, které v posledních dnech pod pohrůžkou zastřelení násilím odvezli do Moskvy. Kromě toho byli po stovkách jako rukojmí odvezeni statkáři a větší kupci“(Citation: 560).
   en: |-
     On 25 May 1919 Antonov-Ovseenko, commander of the RSFSR's Ukrainian Front, disarming the villages, ordered the armies: "beforehand, to take hostages from the kulak elements"(Citation: 580).
     On 29 June 1919 the central organ of the colonial administration of Ukraine (the VUTsIK) legalized "the taking of hostages" by its resolution on general mobilization(Citation: 578), and on 11 December 1919 Trotsky, war minister of the RSFSR, included "the hostage system" in the list of means by which the armies "entering Ukraine" were obliged to disarm the population(Citation: 579).
@@ -35,6 +32,15 @@ description:
     The occupation secret police in Kyiv held hostages as well: Rakovsky, head of the Soviet colonial administration of Ukraine, wrote to Lenin on 9 August 1919 that after the proclamation of "red terror" over the Hryhoriv uprising it had shot 30 hostages - former members of the monarchist organization "Union of the Russian People," which staged pogroms, and former tsarist officials; when it prepared to shoot 15 more and Rakovsky with Latsis, chairman of the Ukrainian secret police, checked their biographies, only two turned out to be dangerous enemies(Citation: 564).
 
     The removal of hostages from Kyiv during the evacuation at the end of August 1919 was described by the eyewitness Kateryna Koval-Medzvedska: "Doctors, engineers, topographers were put on record, and in the last days, under threat of execution, they were carried off by force to Moscow. Besides that, landowners and the bigger merchants were carried off by the hundreds as hostages"(Citation: 560).
+  pl: |-
+    25 maja 1919 roku dowódca Frontu Ukraińskiego RFSRR Antonow-Owsiejenko, rozbrajając wsie, rozkazał armiom: „uprzednio brać zakładników spośród elementów kułackich”(Citation: 580).
+    29 czerwca 1919 roku centralny organ administracji kolonialnej Ukrainy (WUCIK) zalegalizował „branie zakładników” uchwałą o powszechnej mobilizacji(Citation: 578), a 11 grudnia 1919 roku minister wojny RFSRR Trocki włączył „system zakładników” do wykazu środków, którymi armie „wkraczające do Ukrainy” mają obowiązek rozbrajać ludność(Citation: 579).
+
+    W Żytomierzu w ciągu dziewięciu dni władzy sowieckiej w marcu 1919 roku zakładnicy siedzieli w tajnej policji „do zapłacenia kontrybucji” - dopóki miasto nie wniesie nałożonej na nie opłaty; tak zapisał pełnomocnik Centralnego Komitetu Pomocy Ofiarom Pogromów Liwszyc, zaznaczając, że znaczną część aresztowanych „jako zakładników” stanowili Żydzi(Citation: 570).
+    Tak samo było w Fastowie: do zapłacenia nałożonej na miasto kontrybucji jako zakładnicy siedzieli Żydzi(Citation: 568).
+    Zakładników trzymała też okupacyjna tajna policja w Kijowie: szef sowieckiej administracji kolonialnej Ukrainy Rakowski pisał do Lenina 9 sierpnia 1919 roku, że po ogłoszeniu „czerwonego terroru” z powodu powstania Hryhorjewa rozstrzelała ona 30 zakładników - byłych członków monarchistycznej organizacji „Związek Narodu Rosyjskiego”, która urządzała pogromy, i carskich urzędników; kiedy szykowano się rozstrzelać jeszcze 15, a Rakowski z przewodniczącym ukraińskiej tajnej policji Łacisem sprawdzili ich życiorysy, groźnymi wrogami okazało się tylko dwóch(Citation: 564).
+
+    Wywóz zakładników z Kijowa podczas ewakuacji pod koniec sierpnia 1919 roku opisała naoczna świadkini Kateryna Kowal-Medzwedska: „Wzięto na ewidencję lekarzy, inżynierów, topografów, których w ostatnich dniach, pod groźbą rozstrzelania, siłą wywieziono do Moskwy. Poza tym setkami wywieziono, jako zakładników, ziemian i większych kupców”(Citation: 560).
   uk: |-
     25 травня 1919 року командувач Українського фронту РСФРР Антонов-Овсєєнко, роззброюючи села, наказав арміям: «попередньо брати заручників із куркульських елементів»(Citation: 580).
     29 червня 1919 року центральний орган колоніальної адміністрації України (ВУЦВК) узаконив «взяття заручників» постановою про загальну мобілізацію(Citation: 578), а 11 грудня 1919 року військовий міністр РСФРР Троцький включив «систему заручників» до переліку засобів, якими армії, «що вступають в Україну», зобов'язані роззброювати населення(Citation: 579).

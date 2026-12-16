@@ -1,31 +1,21 @@
 type: procedure
 id: C0035.T0117.001
 campaign:
-  C0035:
-    en: Military Annexation of the Crimean Khanate (1783)
-    uk: Військова анексія Кримського ханства (1783)
-    ru: Военная аннексия Крымского ханства (1783)
+  C0035: Military Annexation of the Crimean Khanate (1783)
 created: 2026-04-26
 modified: 2026-07-31
 version: '1.0'
 technique:
-  T0117.001:
-    en: Migratory Replacement
-    uk: Міграційне заміщення
-    ru: Миграционное замещение
-people: ukrainians
+  T0117.001: Migratory Replacement
+people: Ukrainians
 actor:
-  G0009:
-    en: Russian Empire
-    uk: Російська імперія
-    ru: Российская Империя
+  G0009: Russian Empire
 tool:
-  S0008:
-    en: Government
-    uk: Уряд
-    ru: Правительство
+  S0008: Government
 contributors: []
 description:
+  cs: 'Kolonizace stepí přiléhajících ke Krymu osadníky s cílem vytvořit loajální zázemí: už roku 1752 bylo ze Srbů vytvořeno Nové Srbsko – „oficiálně — k ochraně jižních hranic před tatarskými a tureckými nájezdy, ale fakticky — ke zkrocení Záporožců“(Citation: 196), a Potěmkin roku 1776 přímo rozkázal „uprchlíky nevracet“(Citation: 195), čímž urychloval osidlování jihu.'
   en: 'The colonization of the steppes adjacent to Crimea with settlers to create a loyal rear: as early as 1752, New Serbia was formed from Serbs – "officially – to guard the southern frontiers from Tatar and Turkish raids, but in fact – to subdue the Zaporozhians"(Citation: 196), and in 1776 Potemkin directly ordered "not to return fugitives"(Citation: 195), accelerating the settlement of the south.'
+  pl: 'Kolonizacja stepów przylegających do Krymu przez osadników w celu stworzenia lojalnego zaplecza: już w 1752 roku z Serbów utworzono Nową Serbię - „oficjalnie — do ochrony południowych granic przed napadami tatarskimi i tureckimi, a faktycznie — do poskromienia Zaporożców”(Citation: 196), a Potiomkin w 1776 roku wprost rozkazał „zbiegów nie zwracać”(Citation: 195), przyspieszając zasiedlanie południa.'
   uk: 'Колонізація прилеглих до Криму степів переселенцями для створення лояльного тилу: ще 1752 року із сербів було утворено Нову Сербію – «офіційно — для охорони пд. рубежів від татар. і турец. нападів, а фактично — для приборкання запорожців»(Citation: 196), а Потьомкін 1776 року прямо наказав «втікачів не повертати»(Citation: 195), прискорюючи заселення півдня.'
   ru: 'Колонизация прилегающих к Крыму степей переселенцами для создания лояльного тыла: еще в 1752 году из сербов была образована Новая Сербия – «официально — для охраны южных рубежей от татарских и турецких нападений, а фактически — для обуздания запорожцев»(Citation: 196), а Потемкин в 1776 году прямо приказал «беглецов не возвращать»(Citation: 195), ускоряя заселение юга.'

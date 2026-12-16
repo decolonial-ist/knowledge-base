@@ -1,31 +1,26 @@
 type: procedure
 id: C0074.T0036
 campaign:
-  C0074:
-    en: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
-    uk: 'Радянсько-Українська війна: друге вторгнення і ресурсне виснаження (1919)'
-    ru: 'Советско-Украинская война: второе вторжение и ресурсное истощение (1919)'
+  C0074: 'Soviet-Ukrainian War: Second Invasion and Resource Depletion (1919)'
 created: 2026-04-27
 modified: 2026-08-30
 version: '1.0'
 technique:
-  T0036:
-    en: Installation of a New System of Governance
-    uk: Встановлення нової системи управління
-    ru: Установка новой системы управления
-people: ukrainians
+  T0036: Installation of a New System of Governance
+people: Ukrainians
 actor:
-  G0013:
-    en: Soviet Russia (RSFSR)
-    uk: Радянська Росія (РРФСР)
-    ru: Советская Россия (РСФСР)
+  G0013: Soviet Russia (RSFSR)
 tool:
-  S0012:
-    en: Occupation and Controlled Administrations
-    uk: Окупаційні та підконтрольні адміністрації
-    ru: Оккупационные и подконтрольные администрации
+  S0012: Occupation and Controlled Administrations
 contributors: []
 description:
+  cs: |-
+    Ústřední sovětská moc Ruska (VCIK) se 1. června 1919 usnesla provést „těsné sjednocení 1) vojenské organizace a vojenského velení, 2) rad národního hospodářství, 3) železniční správy a hospodářství, 4) financí a 5) komisariátů práce“ Ruska, Ukrajiny, Lotyšska, Litvy, Běloruska a Krymu - „tak, aby řízení uvedených odvětví národního života bylo soustředěno v rukou jednotných kolegií“.
+    Usnesení podepsali předseda VCIK Kalinin a tajemník Serebrjakov a formuli o nezávislosti zachovávalo doslova: sjednocení se provádělo „zcela na půdě uznání nezávislosti, svobody a sebeurčení pracujících mas Ukrajiny, Lotyšska, Litvy, Běloruska a Krymu“(Citation: 559).
+    Hospodářství, železnice, finance a práce Ukrajiny přecházely pod řízení Moskvy; nezávislost zůstávala slovem na papíře.
+
+    Úřad pro zásobování potravinami se do tohoto výčtu nedostal: předseda vlády RSFSR Lenin si ho podřídil zvlášť a tajně.
+    12. června 1919 poslal do Kyjeva vzkaz: úřad pro zásobování potravinami koloniální správy Ukrajiny (USRR) přechází pod celoruský úřad penězi i řízením - bez toho, že by se to oznámilo; dole na vzkazu stála poznámka zašifrovat podtržené a předat okamžitě a 14. června otázku předložili plénu ústředního výboru bolševické strany(Citation: 573).
   en: |-
     On 1 June 1919 the central Soviet authority of Russia (the VTsIK) resolved to carry out "a close unification of 1) the military organization and military command, 2) the councils of the national economy, 3) railway administration and management, 4) finances and 5) the commissariats of labour" of Russia, Ukraine, Latvia, Lithuania, Belarus and Crimea - "so that the direction of the said branches of national life be concentrated in the hands of single collegiums."
     The resolution was signed by Kalinin, chairman of the VTsIK, and by secretary Serebryakov, while preserving the formula of independence word for word: the unification was carried out "standing fully on the ground of recognition of the independence, freedom and self-determination of the toiling masses of Ukraine, Latvia, Lithuania, Belarus and Crimea"(Citation: 559).
@@ -33,6 +28,13 @@ description:
 
     The food ministry was not on that list: Lenin, head of the RSFSR government, subordinated it separately and in secret.
     On 12 June 1919 he sent a note to Kyiv: the food ministry of the colonial administration of Ukraine (the UkrSSR) was passing under the all-Russian one in both money and management - without any announcement; at the bottom of the note stood the instruction to encipher the underlined part and transmit it immediately, and on 14 June the question was put before the plenum of the Central Committee of the Bolshevik party(Citation: 573).
+  pl: |-
+    Centralna władza sowiecka Rosji (WCIK) 1 czerwca 1919 roku postanowiła przeprowadzić „ścisłe zjednoczenie 1) organizacji wojskowej i dowództwa wojskowego, 2) rad gospodarki narodowej, 3) zarządu i gospodarki kolei, 4) finansów i 5) komisariatów pracy” Rosji, Ukrainy, Łotwy, Litwy, Białorusi i Krymu - „tak, aby kierowanie wymienionymi dziedzinami życia narodowego było skupione w rękach jednolitych kolegiów”.
+    Uchwałę podpisali przewodniczący WCIK Kalinin i sekretarz Sieriebriakow, a formułę niepodległości zachowywała ona dosłownie: zjednoczenie przeprowadzano, „stojąc w pełni na gruncie uznania niepodległości, wolności i samostanowienia mas pracujących Ukrainy, Łotwy, Litwy, Białorusi i Krymu”(Citation: 559).
+    Gospodarka, koleje, finanse i praca Ukrainy przechodziły pod zarząd Moskwy; niepodległość pozostawała słowem na papierze.
+
+    Resort żywności na tę listę nie trafił: szef rządu RFSRR Lenin podporządkował go osobno i potajemnie.
+    12 czerwca 1919 roku posłał do Kijowa notatkę: resort żywności administracji kolonialnej Ukrainy (USRR) przechodzi pod ogólnorosyjski zarówno pieniędzmi, jak i zarządem - bez ogłaszania tego; u dołu notatki stała adnotacja, by podkreślone zaszyfrować i przekazać natychmiast, a 14 czerwca sprawę postawiono na plenum Komitetu Centralnego partii bolszewickiej(Citation: 573).
   uk: |-
     Центральна радянська влада Росії (ВЦВК) 1 червня 1919 року постановила провести «тісне об'єднання 1) військової організації та військового командування, 2) рад народного господарства, 3) залізничного управління й господарства, 4) фінансів і 5) комісаріатів праці» Росії, України, Латвії, Литви, Білорусі та Криму - «з тим, щоб керівництво зазначеними галузями народного життя було зосереджене в руках єдиних колегій».
     Постанову підписали голова ВЦВК Калінін і секретар Серебряков, а формулу незалежності вона зберігала дослівно: об'єднання проводилося, «стоячи цілком на ґрунті визнання незалежності, свободи і самовизначення трудящих мас України, Латвії, Литви, Білорусі та Криму»(Citation: 559).

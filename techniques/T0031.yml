@@ -4,19 +4,19 @@ created: 2026-04-21
 modified: 2026-08-09
 version: '1.1'
 tactics:
-  TA0005:
-    en: Persistence
-    uk: Закріплення
-    ru: Закрепление
-name:
-  en: Restriction of Sovereignty
-  uk: Обмеження суверенітету
-  ru: Ограничение суверенитета
+  TA0005: Persistence
+name: Restriction of Sovereignty
 contributors: []
 description:
+  cs: |-
+    Agresoři mohou vnucovat podmínky, které radikálně oklešťují politická práva a nezávislost místní vlády.
+    Tím, že kategoricky zakáže samostatnou zahraniční politiku, zbaví původní národ práva svobodně si volit své vůdce a přímo zasahuje do vnitřního zákonodárství, agresor plánovitě mění samosprávný útvar v plně ovládanou, bezprávnou provincii.
   en: |-
     Aggressors may impose terms that radically curtail the political rights and independence of a local government.
     Through a categorical ban on conducting an independent foreign policy, depriving an Indigenous people of the right to freely elect their leaders, and direct interference in domestic legislation, the aggressor methodically transforms a self-governing entity into a fully controlled, rightless province.
+  pl: |-
+    Agresorzy mogą narzucać warunki, które radykalnie okrawają prawa polityczne i niezależność miejscowego rządu.
+    Kategorycznie zakazując prowadzenia samodzielnej polityki zagranicznej, odbierając rdzennemu narodowi prawo do swobodnego wybierania swoich przywódców i bezpośrednio ingerując w wewnętrzne ustawodawstwo, agresor planowo przekształca samorządny podmiot w całkowicie kontrolowaną, pozbawioną praw prowincję.
   uk: |-
     Агресори можуть нав'язувати умови, що радикально урізають політичні права та незалежність місцевого уряду.
     Шляхом категоричної заборони на ведення самостійної зовнішньої політики, позбавлення корінного народу права вільно обирати своїх лідерів і прямого втручання у внутрішнє законодавство агресор планомірно перетворює самоврядне утворення на повністю підконтрольну, безправну провінцію.
