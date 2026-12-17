@@ -4,12 +4,7 @@ created: 2026-11-09
 modified: 2026-12-17
 version: '1.0'
 contributors: []
-name:
-  cs: Ukrajinci
-  en: Ukrainians
-  pl: Ukraińcy
-  uk: Українці
-  ru: Украинцы
+name: Ukrainians
 coverage:
   from: 1654
   note:
