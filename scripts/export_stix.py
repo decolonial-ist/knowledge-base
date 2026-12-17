@@ -39,20 +39,6 @@ TABS = {
     "sources":    {"sheet": "Список материалов"},
 }
 
-# Народы: у каждого свои таблицы кампаний и процедур; народ проставляется объектам из этого списка.
-PEOPLES = [
-    {
-        "name": "Украинцы",
-        "campaigns":  {"sheet": "Кампании Украина"},
-        "procedures": {"sheet": "Процедуры Украина"},
-    },
-    {
-        "name": "Нохчи (Чеченцы)",
-        "campaigns":  {"sheet": "Кампании Нохчи"},
-        "procedures": {"sheet": "Процедуры Нохчи"},
-    },
-]
-
 # Языки экспорта: за один прогон пишутся три бандла — русский (OUTPUT_PATH),
 # английский и украинский (суффиксы _en/_uk к имени файла). Переводы берутся из
 # колонок «name (en)», «description (uk)» и т.п.; пустая ячейка -> русский текст.
@@ -62,14 +48,6 @@ PEOPLES = [
 LANGS = [l for l in kbformat.LANGS if l not in kbformat.DRAFT_LANGS]
 # Языки витрины архива: у остальных языков бандла карточка источника открывается по-английски.
 ARCHIVE_LANGS = ("cs", "en", "pl", "uk", "ru")
-
-# Народы (x_mitre_platforms) по языкам; значения должны совпадать со словарём
-# сайта (data.people.* в attack-website/data/translations.json)
-PEOPLE_I18N = {
-    "Украинцы": {"ru": "Украинцы", "cs": "Ukrajinci", "en": "Ukrainians", "pl": "Ukraińcy", "uk": "Українці"},
-    "Нохчи (Чеченцы)": {"ru": "Нохчи (Чеченцы)", "cs": "Nochčiové (Čečenci)", "en": "Nokhchi (Chechens)",
-                        "pl": "Nochczi (Czeczeni)", "uk": "Нохчі (Чеченці)"},
-}
 
 # Названия тактик по языкам (в техниках тактики записаны по-русски в колонке
 # tactics); значения согласованы с data.tactic.*.name словаря сайта
@@ -85,8 +63,22 @@ TACTIC_I18N = {
 }
 
 
+def peoples():
+    """Народы базы (файлы peoples/), у которых есть кампании: русское имя и названия таблиц кампаний и процедур.
+    Объектам народ проставляется отсюда; русское имя служит ключом, имя на языке бандла даёт loc_people.
+    Порядок - от конца алфавита: от него зависит порядок народов в x_mitre_platforms техник."""
+    with_campaigns = {c.get("people") for c in kb().campaigns.values()}
+    return [{"name": p["name"]["ru"],
+             "campaigns": {"sheet": f"Кампании {kbformat.people_label(pid)}"},
+             "procedures": {"sheet": f"Процедуры {kbformat.people_label(pid)}"}}
+            for pid, p in sorted(kb().peoples.items(), reverse=True) if pid in with_campaigns]
+
+
 def loc_people(ru_name, lang):
-    return PEOPLE_I18N.get(ru_name, {}).get(lang, ru_name)
+    """Имя народа (x_mitre_platforms) на языке бандла. Сайт ищет народ по этому имени: оно должно совпадать
+    со словарём сайта (data.people.* в data/translations.json)."""
+    name = next((p["name"] for p in kb().peoples.values() if p["name"]["ru"] == ru_name), {})
+    return name.get(lang) or ru_name
 
 
 def loc_tactic(ru_name, lang):
@@ -734,7 +726,7 @@ def build(lang, now):
     # Загружаем вкладки процедур всех народов; народ определяется вкладкой.
     # Ошибки (строка без техники, неизвестная техника) валят экспорт в конце build().
     peoples_procedures = []  # [(имя народа, df, ярлык вкладки)]
-    for people in PEOPLES:
+    for people in peoples():
         label = people["procedures"]["sheet"]
         df_pp = load_tab(people["procedures"])
         require_columns(df_pp, ["source name (ru)", "source group name (ru)", "source tool name (ru)",
@@ -803,6 +795,46 @@ def build(lang, now):
         "x_mitre_attack_spec_version": "3.3.0"
     })
 
+    # --- Народы (x-decolonial-people): у MITRE такого объекта нет. Из него сайт собирает страницу /peoples/<номер>/:
+    # description - рассказ, x_decolonial_coverage.note - чего в базе ещё нет, x_decolonial_lead - первая фраза
+    # рассказа без ссылок и сносок, для списка народов. Текста может ещё не быть - тогда этих полей нет.
+    for pid, p in sorted(kb().peoples.items()):
+        def text_of(field):
+            return (field or {}).get(lang) or (field or {}).get("ru") or ""
+        story, coverage = text_of(p.get("description")), p.get("coverage") or {}
+        note = kb().cell(text_of(coverage.get("note")))
+        obj = {
+            "type": "x-decolonial-people",
+            "id": get_id("x-decolonial-people", pid),
+            "spec_version": "2.1",
+            "name": p["name"].get(lang) or p["name"]["ru"],
+            "x_mitre_platforms": [loc_people(p["name"]["ru"], lang)],
+            "x_mitre_domains": ["russia-colonialism"],
+            "external_references": [{"source_name": "mitre-attack", "external_id": pid,
+                                     "url": f"{SITE_BASE_URL}{lang_prefix}/peoples/{pid}"}],
+            "created_by_ref": admin.id,
+            "created": sheet_date({"d": kb().date(p.get("created"))}, "d", now),
+            "modified": sheet_date({"d": kb().date(p.get("modified"))}, "d", now),
+            "x_mitre_modified_by_ref": admin.id,
+            "x_mitre_version": sheet_version(p),
+            "x_mitre_attack_spec_version": "3.3.0",
+            "x_decolonial_file": f"peoples/{pid}.yml",
+        }
+        if story:
+            obj["description"] = kb().cell(story)
+            obj["x_decolonial_lead"] = kbformat.plain_phrase(kbformat.without_comments(story).strip().split("\n")[0])
+        if note:
+            obj["x_decolonial_coverage"] = {"from": coverage.get("from"), "note": note}
+        if p.get("contributors"):
+            obj["x_mitre_contributors"] = [c.get(lang) or c["ru"] for c in p["contributors"]]
+        seen = set()
+        for ref in extract_refs("\n".join((obj.get("description", ""), note)), bibliography,
+                                debug_ctx=f"Народ {pid} [{lang}]", verbose=verbose):
+            if ref["source_name"] not in seen:
+                seen.add(ref["source_name"])
+                obj["external_references"].append(ref)
+        objects.append(obj)
+
     # Народы инструментов, кампаний и акторов — из процедурных вкладок народов
     tool_platforms = {}
     campaign_platforms = {}
@@ -832,7 +864,7 @@ def build(lang, now):
             # Кампании собираются из вкладок всех народов; народ вкладки
             # запоминается в служебной колонке _people
             frames = []
-            for people in PEOPLES:
+            for people in peoples():
                 c_label = people["campaigns"]["sheet"]
                 df_c = load_tab(people["campaigns"])
                 require_columns(df_c, ["name (ru)", "ID", "description (ru)", "first seen", "last seen"], c_label)

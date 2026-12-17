@@ -24,7 +24,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kbformat  # noqa: E402
 
-META_KINDS = ("tactics", "techniques", "actors", "tools", "campaigns")
+META_KINDS = ("peoples", "tactics", "techniques", "actors", "tools", "campaigns")
 # поля, смена которых содержимым не считается
 # (associated_groups - поле, которого в файлах акторов больше нет: его удаление содержимым не считается)
 SERVICE_FIELDS = ("created", "modified", "version", "campaign", "campaign_name", "technique_name", "actor_name", "tool_name",

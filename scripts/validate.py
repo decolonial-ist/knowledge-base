@@ -37,8 +37,8 @@ try:
 except ImportError:  # pragma: no cover
     sys.exit("нужен пакет jsonschema: .venv/bin/pip install jsonschema")
 
-KINDS = ("tactics", "techniques", "actors", "tools", "campaigns", "procedures")
-FLAT = ("tactics", "techniques", "actors", "tools")
+KINDS = ("peoples", "tactics", "techniques", "actors", "tools", "campaigns", "procedures")
+FLAT = ("peoples", "tactics", "techniques", "actors", "tools")
 LANGS = kbformat.LANGS
 
 
@@ -190,14 +190,37 @@ def main(root):
                 by_id[kind][str(doc.get("id"))] = doc
 
     tactics, techniques, actors, tools = by_id["tactics"], by_id["techniques"], by_id["actors"], by_id["tools"]
-    campaigns, procedures = by_id["campaigns"], by_id["procedures"]
+    campaigns, procedures, peoples = by_id["campaigns"], by_id["procedures"], by_id["peoples"]
+    partial = is_partial(root)   # часть файлов не на диске: то, чего не видно, ошибкой не считается
     materials = load_registry_ids()
     pending = []   # источники на приёмке: ссылки, библиография словами, файлы в sources/
     no_card = []   # номера без карточки на витрине архива: не ошибка
 
+    # страницы сайта, на которые ведут ссылки прямо в тексте: [слова](/procedures/C0012.T0118/)
+    pages = {"campaigns": campaigns, "procedures": procedures, "peoples": peoples,
+             "groups": actors, "software": tools, "tactics": tactics, "techniques": techniques}
+
+    def check_links(path, prose):
+        """Ссылка на страницу сайта: её файл есть в базе. Ссылку на страницу, которой ещё нет, прячут в комментарий
+        (kbformat.without_comments), он не проверяется."""
+        missing = set()
+        for lang in LANGS:
+            for section, ident in re.findall(r"\]\(/([a-z]+)/([^()\s#]+?)/?(?:#[^()\s]*)?\)",
+                                             kbformat.without_comments(prose.get(lang))):
+                if section in LANGS:
+                    err(path, f"ссылка с языком в адресе: /{section}/{ident}; язык страницы добавляет сайт")
+                    continue
+                ident = ident.replace("/", ".") if section == "techniques" else ident
+                if section in pages and ident not in pages[section]:
+                    missing.add(f"/{section}/{ident}/")
+        for address in sorted(missing):
+            if not partial:
+                err(path, f"ссылка на страницу, которой нет в базе: {address}")
+
     def check_prose(path, prose):
         if not isinstance(prose, dict):
             return
+        check_links(path, prose)
         sets = {}
         for lang in LANGS:
             keys = kbformat.citation_keys(prose.get(lang) or "")
@@ -218,12 +241,12 @@ def main(root):
         if len({tuple(v) for v in sets.values()}) > 1:
             err(path, f"разный набор сносок по языкам: { {l: len(v) for l, v in sets.items()} }")
 
-    def check_people(path, doc):
-        """people кампании и процедуры: номер известного народа в любом регистре."""
-        if not isinstance(doc, dict) or "people" not in doc:
+    def check_people(path, doc, known=peoples):
+        """people кампании и процедуры: имя файла из peoples/ в любом регистре."""
+        if not isinstance(doc, dict) or "people" not in doc or (partial and not known):
             return
-        if kbformat.people_id(doc.get("people")) not in kbformat.PEOPLES:
-            allowed = ", ".join(kbformat.people_label(x) for x in kbformat.PEOPLES)
+        if kbformat.people_id(doc.get("people")) not in known:
+            allowed = ", ".join(kbformat.people_label(x) for x in sorted(known))
             err(path, f"people: неизвестный народ «{doc.get('people')}»; допустимо: {allowed}")
 
     hint = "python scripts/procedure_names.py"
@@ -262,6 +285,21 @@ def main(root):
                 no_card.append((path, str(k)))
 
     # 2-3. ссылки и сноски
+    first_year = {}   # народ -> год начала его самой ранней кампании
+    for c in campaigns.values():
+        if re.match(r"\d{4}", str(c.get("first_seen") or "")):
+            pid, year = kbformat.people_id(c.get("people")), int(str(c["first_seen"])[:4])
+            first_year[pid] = min(first_year.get(pid, year), year)
+    for path, p in data["peoples"].items():
+        if not isinstance(p, dict):
+            continue
+        coverage = p.get("coverage") if isinstance(p.get("coverage"), dict) else {}
+        start, earliest = coverage.get("from"), first_year.get(str(p.get("id")))
+        if isinstance(start, int) and earliest and start > earliest:
+            err(path, f"coverage: from {start} позже первой кампании этого народа ({earliest})")
+        for prose in (p.get("description"), coverage.get("note"), p.get("sources")):
+            check_prose(path, prose)
+        check_cit_list(path, [x.get("citation") for x in p.get("population") or [] if isinstance(x, dict)], "population")
     for path, t in data["techniques"].items():
         if not isinstance(t, dict):
             continue
@@ -331,6 +369,7 @@ def main(root):
             if m and str(m.group(1)) in campaigns:
                 continue
             errors.append(f"unpublished/{e}")
+        unp_peoples = {str(p.get("id")): p for p in unp_data["peoples"].values() if isinstance(p, dict)}
         for kind, files in unp_data.items():
             validator = jsonschema.Draft202012Validator(schemas[kind])
             for path, doc in files.items():
@@ -346,7 +385,7 @@ def main(root):
                 if isinstance(doc, dict):
                     files[path] = doc = with_names(path, doc)
                 if kind in ("campaigns", "procedures"):
-                    check_people(path, doc)
+                    check_people(path, doc, {**peoples, **unp_peoples})
                 if kind == "procedures" and isinstance(doc, dict):
                     cid = stem.split(".")[0]
                     unp_camp = next((c for c in unp_data["campaigns"].values() if isinstance(c, dict) and c.get("id") == cid), None)
@@ -354,7 +393,7 @@ def main(root):
         unp_counts = {k: len(v) for k, v in unp_data.items() if v}
 
     # 5. translations.json: ключ, за которым нет ни сущности, ни контрибьютора (в папке одной кампании не проверить)
-    if set(names) - used_names and not is_partial(root):
+    if set(names) - used_names and not partial:
         for key in sorted(set(names) - used_names):
             errors.append(f"{kbformat.NAMES_FILE}: {key}: такой сущности или контрибьютора в базе нет")
 

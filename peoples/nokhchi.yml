@@ -1,0 +1,341 @@
+type: people
+id: nokhchi
+created: 2026-11-09
+modified: 2026-12-17
+version: '1.0'
+contributors: []
+name:
+  cs: Nochčiové (Čečenci)
+  en: Nokhchi (Chechens)
+  pl: Nochczi (Czeczeni)
+  uk: Нохчі (Чеченці)
+  ru: Нохчи (Чеченцы)
+coverage:
+  from: 1550
+  note:
+    ru: |-
+      В базе знаний на текущий момент описана история колонизации нохчи Россией с 1550 года, но не вся.
+      На сайте ещё нет подробных текстов о 1749-1805 годах, о времени с марта 1917 по февраль 1919 года, с июля 1989 по сентябрь 1994 года, кроме осени 1991 года, и после 1996 года.
+    cs: |-
+      Ve znalostní bázi je zatím popsána historie kolonizace Nochčiů Ruskem od roku 1550, ale ne celá.
+      Na webu zatím nejsou podrobné texty o letech 1749-1805, o období od března 1917 do února 1919 a od července 1989 do září 1994 kromě podzimu 1991 ani o době po roce 1996.
+    en: |-
+      The knowledge base currently describes the history of the colonization of the Nokhchi by Russia from 1550 onward, but not all of it.
+      The site does not yet have detailed texts on 1749-1805, on the period from March 1917 to February 1919, on the period from July 1989 to September 1994, except for the autumn of 1991, or on the years after 1996.
+    pl: |-
+      W bazie wiedzy opisano na razie historię kolonizacji Nochczi przez Rosję od 1550 roku, ale nie całą.
+      Na stronie nie ma jeszcze szczegółowych tekstów o latach 1749-1805, o okresie od marca 1917 do lutego 1919 roku i od lipca 1989 do września 1994 roku, z wyjątkiem jesieni 1991 roku, ani o czasach po 1996 roku.
+    uk: |-
+      У базі знань на цей момент описано історію колонізації нохчі Росією з 1550 року, але не всю.
+      На сайті ще немає докладних текстів про 1749-1805 роки, про час із березня 1917 по лютий 1919 року, з липня 1989 по вересень 1994 року, крім осені 1991 року, і після 1996 року.
+description:
+  ru: |-
+    Нохчи - коренной народ Кавказа, чья земля лежит на северо-восточных склонах гор и на равнинах у подножия, их предки живут на ней с III тысячелетия до нашей эры(Citation: 66)(Citation: 1299)(Citation: 4147).
+    Во всём мире на 2025 год проживают около 2,5 миллиона нохчи(Citation: 4148)(Citation: 4149).
+    Россия с XVII века называет их чеченцами, по названию села Чечен-Аул(Citation: 125)(Citation: 94)(Citation: 66).
+
+    В 1556 году [Московское царство](/groups/G0008/) захватило Астрахань у Каспийского моря и [двинулось дальше на юг, к Кавказу](/campaigns/C1105/)(Citation: 82)(Citation: 83)(Citation: 71)(Citation: 70).
+    Царские воеводы [ставили крепости](/procedures/C1110.T0139/) у земли нохчи, [брали у них заложников](/procedures/C1107.T0099/) и [заставляли платить дань](/procedures/C1116.T0056/)(Citation: 83)(Citation: 72)(Citation: 82).
+    В XIX веке [Российская империя](/groups/G0009/) отняла у них все леса, а [треть земли](/procedures/C1171.T0052/) на равнинах и в предгорьях [заселила казаками](/procedures/C1171.T0117.001/) - своими вооружёнными переселенцами с рек Дон, Волга и с земель нынешней Украины(Citation: 125)(Citation: 251).
+    Войска империи [жгли сёла нохчи](/procedures/C1021.T0105/), а на их месте [ставили свои укреплённые поселения](/procedures/C1166.T0139/)(Citation: 125)(Citation: 95)(Citation: 251).
+    Российская империя [забрала у народа большую часть нефтяных колодцев](/procedures/C1173.T0052/)(Citation: 125)(Citation: 251).
+    За 157 лет, до 1990 года, Российская империя и [СССР](/groups/G0010/) [добыли на земле нохчи](/procedures/C1173.T0102/) и на соседней ингушской 410 миллионов тонн нефти(Citation: 4150)(Citation: 711).
+    В 1917 году с их земли шло 22% всей нефти, которую добывала Россия(Citation: 4151).
+    Во Вторую мировую войну СССР заправлял почти все свои истребители бензином из Грозного(Citation: 125).
+    В 2000 году [Российская Федерация](/groups/G0011/) отдала добычу нефти на их оккупированной земле своей государственной компании «Роснефть»<!-- [«Роснефть»](/procedures/C1201.T0102/) -->(Citation: 4152)(Citation: 1490).
+
+    Нохчи воевали за независимость против каждого, кто на них нападал(Citation: 82)(Citation: 83)(Citation: 85)(Citation: 94)(Citation: 95)(Citation: 66)(Citation: 827)(Citation: 96)(Citation: 126)(Citation: 125)(Citation: 251)(Citation: 368)(Citation: 256)(Citation: 544)(Citation: 259)(Citation: 369)(Citation: 533)(Citation: 27).
+    Московское царство за [109 лет походов](/campaigns/C1120/), до 1721 года, не смогло захватить их землю(Citation: 82)(Citation: 94).
+    Российская империя [воевала против них](/campaigns/C1129/) 137 лет и [смогла полностью захватить эту землю](/campaigns/C1168/) только в 1859 году(Citation: 94)(Citation: 125)(Citation: 95).
+    После распада Российской империи нохчи вместе с соседними народами создали в 1918 году своё государство, [Горскую республику](/campaigns/C1174/), а через год - ещё одно, Северо-Кавказский эмират(Citation: 125)(Citation: 533)(Citation: 369)(Citation: 1299).
+    Семь лет они воевали за свободу, и только в 1925 году СССР [смог полностью захватить их землю](/campaigns/C1177/)(Citation: 125)(Citation: 259).
+    В 1990 году, когда распадался СССР, съезд чеченского народа принял декларацию о независимости, а через год нохчи [избрали парламент и президента](/campaigns/C1183/) Джохара Дудаева(Citation: 713)(Citation: 707)(Citation: 627).
+    В 1994 году Россия [напала на их независимое государство](/campaigns/C1193/), Чеченскую Республику Ичкерия, и на следующий год [захватила его столицу](/procedures/C1193.T0019/) Грозный(Citation: 27).
+    Через полтора года Вооружённые силы Ичкерии освободили Грозный от оккупантов и [вынудили Россию вывести войска](/procedures/C1193.T0088/)(Citation: 27).
+    В 1997 году Россия подписала с республикой договор о мире<!-- [договор о мире](/procedures/C1184.T0088/) -->, а спустя два года нарушила его и напала снова<!-- [напала снова](/campaigns/C1201/) -->(Citation: 667)(Citation: 27).
+    Россия смогла полностью захватить землю Ичкерии<!-- [смогла полностью захватить землю Ичкерии](/procedures/C1201.T0019/) --> только в 2000 году(Citation: 27)(Citation: 1129).
+
+    В 1865 году, после Русско-Кавказской войны, Российская империя под конвоем [выселила пятую часть нохчи](/procedures/C1022.T0127/), около 23 тысяч человек, в Османскую империю, на территорию нынешних Турции и Сирии(Citation: 95)(Citation: 125)(Citation: 255)(Citation: 251)(Citation: 49)(Citation: 4153).
+    За первый год треть из них умерла от голода и болезней(Citation: 125)(Citation: 251).
+    Российская империя [не пускала выживших домой](/procedures/C1022.T0142/), и их потомки живут там и сейчас(Citation: 125)(Citation: 49)(Citation: 4154).
+    23 февраля 1944 года СССР [начал выселять весь народ](/procedures/C1180.T0127/), больше 400 тысяч человек, на территорию нынешних Казахстана и Кыргызстана(Citation: 125)(Citation: 260).
+    В пути СССР [не обеспечил выселенных продовольствием](/procedures/C1180.T0121/), на месте [запрещал уезжать](/procedures/C1180.T0142/) и селил в холодных бараках, конюшнях и сараях(Citation: 125)(Citation: 260).
+    За первые годы почти треть из них умерла от голода, холода и болезней(Citation: 125)(Citation: 4155).
+    Спустя 11 лет нохчи стали [возвращаться домой вопреки запрету СССР](/procedures/C1181.T0142/), через заслоны советской милиции, но вернулись не все: часть до сих пор живёт в Казахстане и Кыргызстане(Citation: 267)(Citation: 125)(Citation: 4156)(Citation: 4157).
+    Через 60 лет после выселения Европейский парламент признал его геноцидом против чеченского народа, который совершил СССР(Citation: 551).
+
+    В Первой и Второй Русско-Чеченских войнах Россия убила почти 25% населения республики<!-- [убила почти 25% населения республики](/procedures/C1201.T0104/) -->: больше 300 тысяч [мирных граждан](/procedures/C1193.T0104/), из них 42 тысячи детей(Citation: 4047)(Citation: 4046)(Citation: 1299)(Citation: 2378)(Citation: 4048).
+    Россия убила как минимум десятерых лидеров народа.
+    Российская империя убила имамов Мансура<!-- [Мансура](/procedures/C1197.T0021/) -->, [Байсангура Беноевского](/procedures/C1169.T0021/) и [Алибека-Хаджи Алдамова](/procedures/C1172.T0021/)(Citation: 66)(Citation: 95)(Citation: 251)(Citation: 125).
+    СССР убил военного министра Северо-Кавказского эмирата [Шиту Истамулова](/procedures/C1178.T0021/) и лидеров Временного народно-революционного правительства Майрбека Шерипова<!-- [Майрбека Шерипова](/procedures/C1180.T0021/) --> и Хасана Исраилова<!-- [Хасана Исраилова](/procedures/C1180.T0021/) -->(Citation: 125)(Citation: 369)(Citation: 533)(Citation: 1299).
+    Российская Федерация убила четырёх президентов Ичкерии: [Джохара Дудаева](/procedures/C1193.T0021/), Зелимхана Яндарбиева<!-- [Зелимхана Яндарбиева](/procedures/C1201.T0021/) -->, Аслана Масхадова<!-- [Аслана Масхадова](/procedures/C1201.T0021/) --> и Абдул-Халима Садулаева<!-- [Абдул-Халима Садулаева](/procedures/C1201.T0021/) -->(Citation: 27)(Citation: 712)(Citation: 3128)(Citation: 2017)(Citation: 3756)(Citation: 4158).
+
+    Чтобы оправдать нападения, захваты и выселения, Россия выставляла нохчи преступниками: в XVII веке - «непослушниками» и «ворами»(Citation: 82)(Citation: 94), в XIX веке - «хищниками» и [«разбойниками»](/procedures/C1106.T0006/)(Citation: 105)(Citation: 126)(Citation: 95), в 1944 году - перешедшими [«на сторону фашистских оккупантов»](/procedures/C1180.T0007/)(Citation: 533)(Citation: 260), с 1990-х годов по сегодня - [«террористами»](/procedures/C1193.T0006/)(Citation: 747)(Citation: 1560)(Citation: 2823).
+    В войнах против них Российская империя ставила целью «истребление непокорных»(Citation: 126)(Citation: 711).
+    Генералы империи в своих обращениях [грозили сжечь сёла, убить женщин и детей](/procedures/C1021.T0022/), если нохчи не подчинятся(Citation: 103)(Citation: 95)(Citation: 126)(Citation: 125).
+    Царские войска [жгли дома и посевы](/procedures/C1148.T0121/)(Citation: 125)(Citation: 95)(Citation: 126), уничтожали скот(Citation: 125), [вырезали целые сёла](/procedures/C1143.T0104/)(Citation: 95)(Citation: 96)(Citation: 122)(Citation: 125)(Citation: 129) и [силой выгоняли нохчи с плодородных равнин](/campaigns/C1144/) в горы(Citation: 125)(Citation: 106)(Citation: 107).
+    А сегодня россияне называют нохчи «спустившимися с гор», то есть дикими(Citation: 4159)(Citation: 4160)(Citation: 4161)(Citation: 4162)(Citation: 4163).
+
+    Россия фальсифицировала историю нохчи.
+    В 1925 году СССР перевёл их письменность с арабского алфавита на латинский, а через 13 лет - на кириллицу(Citation: 633)(Citation: 125).
+    СССР [сжёг почти все их рукописные хроники](/procedures/C1180.T0045.002/) и [вычеркнул народ из энциклопедий](/procedures/C1181.T0044/)(Citation: 95)(Citation: 125)(Citation: 533)(Citation: 663).
+    В начале 1980-х годов СССР праздновал [«200-летие добровольного вхождения Чечено-Ингушетии в состав России»](/procedures/C1182.T0004/)(Citation: 125)(Citation: 82)(Citation: 663)(Citation: 1299).
+    Российская Федерация объявила себя демократией(Citation: 4164), подписывала договоры о соблюдении прав человека(Citation: 4165)(Citation: 1589)(Citation: 1441), а войны против Ичкерии и свои военные преступления в них прикрывала [ложью](/procedures/C1193.T0007.001/)(Citation: 1543)(Citation: 738), [переговорами](/procedures/C1193.T0167.004/), [марионеточными правительствами](/procedures/C1193.T0037/)(Citation: 27)(Citation: 286) и [«выборами» под оккупацией](/procedures/C1193.T0109/)(Citation: 941).
+    В 1995 году Европейский союз подписал с Россией торговое соглашение(Citation: 4166), хотя осуждал её войну против Ичкерии(Citation: 735)(Citation: 656).
+    Годом позже, посреди этой войны, Россию приняли в Совет Европы, организацию, которая защищает права человека(Citation: 656)(Citation: 4165).
+    Больше 20 лет Россия учит школьников по учебникам, в которых её войны против Ичкерии выданы за внутренний «кризис», а защитники Чеченской Республики названы «боевиками»(Citation: 4167)(Citation: 4168).
+
+    Сейчас Россия оккупирует Ичкерию(Citation: 901)(Citation: 895).
+    В 2022 году парламент Украины признал Ичкерию оккупированной и осудил геноцид нохчи, который совершала Россия(Citation: 552).
+    Ахмед Закаев руководит правительством Ичкерии в изгнании(Citation: 2823).
+    Батальоны нохчи воюют против России в Украине с 2014 года(Citation: 2969)(Citation: 3081)(Citation: 2978).
+    С 2022 года оккупационная администрация посылает нохчи воевать против Украины на стороне России, в том числе принудительно(Citation: 3723)(Citation: 3825)(Citation: 3014)(Citation: 3112).
+    К концу сентября 2026 года на этой войне в рядах российских войск погибли как минимум 1567 человек из Чеченской Республики(Citation: 4169)(Citation: 4170)(Citation: 4171)(Citation: 4172)(Citation: 4173).
+  cs: |-
+    Nochčiové jsou původní národ Kavkazu, jehož země leží na severovýchodních svazích hor a na rovinách na jejich úpatí, a jejich předkové na ní žijí od 3. tisíciletí před naším letopočtem(Citation: 66)(Citation: 1299)(Citation: 4147).
+    Na celém světě žije k roku 2025 asi 2,5 milionu Nochčiů(Citation: 4148)(Citation: 4149).
+    Rusko je od 17. století nazývá Čečenci, podle názvu vesnice Čečen-Aul(Citation: 125)(Citation: 94)(Citation: 66).
+
+    V roce 1556 se [Moskevské carství](/groups/G0008/) zmocnilo Astrachaně u Kaspického moře a [vydalo se dál na jih, ke Kavkazu](/campaigns/C1105/)(Citation: 82)(Citation: 83)(Citation: 71)(Citation: 70).
+    Carští vojevodové [stavěli pevnosti](/procedures/C1110.T0139/) u země Nochčiů, [brali od nich rukojmí](/procedures/C1107.T0099/) a [nutili je odvádět tribut](/procedures/C1116.T0056/)(Citation: 83)(Citation: 72)(Citation: 82).
+    V 19. století jim [Ruské impérium](/groups/G0009/) odebralo všechny lesy a [třetinu země](/procedures/C1171.T0052/) na rovinách a v podhůří [osídlilo kozáky](/procedures/C1171.T0117.001/) - svými ozbrojenými osadníky od řek Don a Volha a ze zemí dnešní Ukrajiny(Citation: 125)(Citation: 251).
+    Vojska impéria [vypalovala vesnice Nochčiů](/procedures/C1021.T0105/) a na jejich místě [stavěla svá opevněná sídla](/procedures/C1166.T0139/)(Citation: 125)(Citation: 95)(Citation: 251).
+    Ruské impérium [odebralo národu většinu ropných studní](/procedures/C1173.T0052/)(Citation: 125)(Citation: 251).
+    Za 157 let, do roku 1990, Ruské impérium a [SSSR](/groups/G0010/) [vytěžily na zemi Nochčiů](/procedures/C1173.T0102/) a na sousední ingušské zemi 410 milionů tun ropy(Citation: 4150)(Citation: 711).
+    V roce 1917 pocházelo z jejich země 22 % veškeré ropy, kterou Rusko těžilo(Citation: 4151).
+    Za druhé světové války SSSR tankoval téměř všechny své stíhačky benzínem z Grozného(Citation: 125).
+    V roce 2000 [Ruská federace](/groups/G0011/) předala těžbu ropy na jejich okupované zemi své státní společnosti Rosněfť<!-- [Rosněfť](/procedures/C1201.T0102/) -->(Citation: 4152)(Citation: 1490).
+
+    Nochčiové bojovali za nezávislost proti každému, kdo je napadl(Citation: 82)(Citation: 83)(Citation: 85)(Citation: 94)(Citation: 95)(Citation: 66)(Citation: 827)(Citation: 96)(Citation: 126)(Citation: 125)(Citation: 251)(Citation: 368)(Citation: 256)(Citation: 544)(Citation: 259)(Citation: 369)(Citation: 533)(Citation: 27).
+    Moskevské carství se za [109 let výprav](/campaigns/C1120/), do roku 1721, nedokázalo zmocnit jejich země(Citation: 82)(Citation: 94).
+    Ruské impérium [proti nim válčilo](/campaigns/C1129/) 137 let a [dokázalo se této země plně zmocnit](/campaigns/C1168/) teprve v roce 1859(Citation: 94)(Citation: 125)(Citation: 95).
+    Po rozpadu Ruského impéria vytvořili Nochčiové spolu se sousedními národy v roce 1918 svůj stát, [Horskou republiku](/campaigns/C1174/), a o rok později - ještě jeden, Severokavkazský emirát(Citation: 125)(Citation: 533)(Citation: 369)(Citation: 1299).
+    Sedm let bojovali za svobodu a teprve v roce 1925 se SSSR [dokázal plně zmocnit jejich země](/campaigns/C1177/)(Citation: 125)(Citation: 259).
+    V roce 1990, kdy se rozpadal SSSR, přijal sjezd čečenského národa deklaraci nezávislosti a o rok později Nochčiové [zvolili parlament a prezidenta](/campaigns/C1183/) Džochara Dudajeva(Citation: 713)(Citation: 707)(Citation: 627).
+    V roce 1994 Rusko [napadlo jejich nezávislý stát](/campaigns/C1193/), Čečenskou republiku Ičkerii, a v následujícím roce [se zmocnilo jeho hlavního města](/procedures/C1193.T0019/) Grozného(Citation: 27).
+    O rok a půl později Ozbrojené síly Ičkerie osvobodily Groznyj od okupantů a [donutily Rusko stáhnout vojska](/procedures/C1193.T0088/)(Citation: 27).
+    V roce 1997 Rusko podepsalo s republikou mírovou smlouvu<!-- [mírovou smlouvu](/procedures/C1184.T0088/) --> a o dva roky později ji porušilo a napadlo republiku znovu<!-- [napadlo republiku znovu](/campaigns/C1201/) -->(Citation: 667)(Citation: 27).
+    Rusko se dokázalo plně zmocnit země Ičkerie<!-- [dokázalo plně zmocnit země Ičkerie](/procedures/C1201.T0019/) --> teprve v roce 2000(Citation: 27)(Citation: 1129).
+
+    V roce 1865, po rusko-kavkazské válce, Ruské impérium pod eskortou [vysídlilo pětinu Nochčiů](/procedures/C1022.T0127/), asi 23 tisíc lidí, do Osmanské říše, na území dnešního Turecka a Sýrie(Citation: 95)(Citation: 125)(Citation: 255)(Citation: 251)(Citation: 49)(Citation: 4153).
+    Během prvního roku zemřela třetina z nich hladem a nemocemi(Citation: 125)(Citation: 251).
+    Ruské impérium [nepouštělo přeživší domů](/procedures/C1022.T0142/) a jejich potomci tam žijí dodnes(Citation: 125)(Citation: 49)(Citation: 4154).
+    23. února 1944 SSSR [začal vysídlovat celý národ](/procedures/C1180.T0127/), více než 400 tisíc lidí, na území dnešního Kazachstánu a Kyrgyzstánu(Citation: 125)(Citation: 260).
+    Cestou SSSR [nezajistil vysídleným potraviny](/procedures/C1180.T0121/), na místě jim [zakazoval odjíždět](/procedures/C1180.T0142/) a ubytovával je ve studených barácích, stájích a kůlnách(Citation: 125)(Citation: 260).
+    Během prvních let zemřela téměř třetina z nich hladem, zimou a nemocemi(Citation: 125)(Citation: 4155).
+    Po 11 letech se Nochčiové začali [vracet domů navzdory zákazu SSSR](/procedures/C1181.T0142/), přes kordony sovětské milice, ale nevrátili se všichni: část dodnes žije v Kazachstánu a Kyrgyzstánu(Citation: 267)(Citation: 125)(Citation: 4156)(Citation: 4157).
+    60 let po vysídlení uznal je Evropský parlament za genocidu čečenského národa, kterou spáchal SSSR(Citation: 551).
+
+    V první a druhé rusko-čečenské válce Rusko zabilo téměř 25 % obyvatel republiky<!-- [zabilo téměř 25 % obyvatel republiky](/procedures/C1201.T0104/) -->: více než 300 tisíc [civilistů](/procedures/C1193.T0104/), z toho 42 tisíc dětí(Citation: 4047)(Citation: 4046)(Citation: 1299)(Citation: 2378)(Citation: 4048).
+    Rusko zabilo nejméně deset vůdců národa.
+    Ruské impérium zabilo imámy Mansura<!-- [Mansura](/procedures/C1197.T0021/) -->, [Bajsangura Benojevského](/procedures/C1169.T0021/) a [Alibeka-Hadžiho Aldamova](/procedures/C1172.T0021/)(Citation: 66)(Citation: 95)(Citation: 251)(Citation: 125).
+    SSSR zabil ministra války Severokavkazského emirátu [Šitu Istamulova](/procedures/C1178.T0021/) a vůdce Prozatímní lidově revoluční vlády Majrbeka Šeripova<!-- [Majrbeka Šeripova](/procedures/C1180.T0021/) --> a Chasana Israilova<!-- [Chasana Israilova](/procedures/C1180.T0021/) -->(Citation: 125)(Citation: 369)(Citation: 533)(Citation: 1299).
+    Ruská federace zabila čtyři prezidenty Ičkerie: [Džochara Dudajeva](/procedures/C1193.T0021/), Zelimchana Jandarbijeva<!-- [Zelimchana Jandarbijeva](/procedures/C1201.T0021/) -->, Aslana Maschadova<!-- [Aslana Maschadova](/procedures/C1201.T0021/) --> a Abdul-Chalima Sadulajeva<!-- [Abdul-Chalima Sadulajeva](/procedures/C1201.T0021/) -->(Citation: 27)(Citation: 712)(Citation: 3128)(Citation: 2017)(Citation: 3756)(Citation: 4158).
+
+    Aby ospravedlnilo útoky, zábory a vysídlení, vykreslovalo Rusko Nochčie jako zločince: v 17. století jako „neposlušníky“ a „zloděje“(Citation: 82)(Citation: 94), v 19. století jako „dravce“ a [„lupiče“](/procedures/C1106.T0006/)(Citation: 105)(Citation: 126)(Citation: 95), v roce 1944 jako ty, kdo přešli [„na stranu fašistických okupantů“](/procedures/C1180.T0007/)(Citation: 533)(Citation: 260), od 90. let 20. století dodnes jako [„teroristy“](/procedures/C1193.T0006/)(Citation: 747)(Citation: 1560)(Citation: 2823).
+    Ve válkách proti nim si Ruské impérium kladlo za cíl „vyhlazení nepoddajných“(Citation: 126)(Citation: 711).
+    Generálové impéria ve svých provoláních [hrozili, že vypálí vesnice, zabijí ženy a děti](/procedures/C1021.T0022/), pokud se Nochčiové nepodrobí(Citation: 103)(Citation: 95)(Citation: 126)(Citation: 125).
+    Carská vojska [vypalovala domy a úrodu](/procedures/C1148.T0121/)(Citation: 125)(Citation: 95)(Citation: 126), ničila dobytek(Citation: 125), [vyvražďovala celé vesnice](/procedures/C1143.T0104/)(Citation: 95)(Citation: 96)(Citation: 122)(Citation: 125)(Citation: 129) a [silou vyháněla Nochčie z úrodných rovin](/campaigns/C1144/) do hor(Citation: 125)(Citation: 106)(Citation: 107).
+    A dnes Rusové nazývají Nochčie „těmi, kdo sestoupili z hor“, tedy divochy(Citation: 4159)(Citation: 4160)(Citation: 4161)(Citation: 4162)(Citation: 4163).
+
+    Rusko falšovalo dějiny Nochčiů.
+    V roce 1925 SSSR převedl jejich písmo z arabské abecedy na latinku a o 13 let později - na cyrilici(Citation: 633)(Citation: 125).
+    SSSR [spálil téměř všechny jejich rukopisné kroniky](/procedures/C1180.T0045.002/) a [vyškrtl národ z encyklopedií](/procedures/C1181.T0044/)(Citation: 95)(Citation: 125)(Citation: 533)(Citation: 663).
+    Na začátku 80. let 20. století SSSR slavil [„200. výročí dobrovolného vstupu Čečensko-Ingušska do Ruska“](/procedures/C1182.T0004/)(Citation: 125)(Citation: 82)(Citation: 663)(Citation: 1299).
+    Ruská federace se prohlásila za demokracii(Citation: 4164), podepisovala smlouvy o dodržování lidských práv(Citation: 4165)(Citation: 1589)(Citation: 1441), ale své války proti Ičkerii a válečné zločiny v nich zakrývala [lží](/procedures/C1193.T0007.001/)(Citation: 1543)(Citation: 738), [jednáními](/procedures/C1193.T0167.004/), [loutkovými vládami](/procedures/C1193.T0037/)(Citation: 27)(Citation: 286) a [„volbami“ pod okupací](/procedures/C1193.T0109/)(Citation: 941).
+    V roce 1995 Evropská unie podepsala s Ruskem obchodní dohodu(Citation: 4166), přestože odsuzovala jeho válku proti Ičkerii(Citation: 735)(Citation: 656).
+    O rok později, uprostřed této války, bylo Rusko přijato do Rady Evropy, organizace, která chrání lidská práva(Citation: 656)(Citation: 4165).
+    Už více než 20 let Rusko učí školáky podle učebnic, v nichž jsou jeho války proti Ičkerii vydávány za vnitřní „krizi“ a obránci Čečenské republiky nazýváni „ozbrojenci“(Citation: 4167)(Citation: 4168).
+
+    Rusko dnes okupuje Ičkerii(Citation: 901)(Citation: 895).
+    V roce 2022 parlament Ukrajiny uznal Ičkerii za okupovanou a odsoudil genocidu Nochčiů, kterou páchalo Rusko(Citation: 552).
+    Achmed Zakajev stojí v čele vlády Ičkerie v exilu(Citation: 2823).
+    Prapory Nochčiů bojují proti Rusku v Ukrajině od roku 2014(Citation: 2969)(Citation: 3081)(Citation: 2978).
+    Od roku 2022 posílá okupační správa Nochčie bojovat proti Ukrajině na straně Ruska, a to i násilím(Citation: 3723)(Citation: 3825)(Citation: 3014)(Citation: 3112).
+    Do konce září 2026 zahynulo v této válce v řadách ruských vojsk nejméně 1567 lidí z Čečenské republiky(Citation: 4169)(Citation: 4170)(Citation: 4171)(Citation: 4172)(Citation: 4173).
+  en: |-
+    The Nokhchi are an Indigenous people of the Caucasus whose land lies on the northeastern slopes of the mountains and on the plains at their foot, and their ancestors have lived on it since the 3rd millennium BCE(Citation: 66)(Citation: 1299)(Citation: 4147).
+    As of 2025, about 2.5 million Nokhchi live worldwide(Citation: 4148)(Citation: 4149).
+    Since the 17th century, Russia has called them Chechens, after the name of the village of Chechen-Aul(Citation: 125)(Citation: 94)(Citation: 66).
+
+    In 1556, the [Tsardom of Muscovy](/groups/G0008/) seized Astrakhan on the Caspian Sea and [moved further south, toward the Caucasus](/campaigns/C1105/)(Citation: 82)(Citation: 83)(Citation: 71)(Citation: 70).
+    The tsar's governors [built fortresses](/procedures/C1110.T0139/) near the land of the Nokhchi, [took hostages from them](/procedures/C1107.T0099/) and [forced them to pay tribute](/procedures/C1116.T0056/)(Citation: 83)(Citation: 72)(Citation: 82).
+    In the 19th century, the [Russian Empire](/groups/G0009/) took all their forests from them and [settled Cossacks](/procedures/C1171.T0117.001/), its armed settlers from the Don and Volga rivers and from the lands of present-day Ukraine, on [a third of the land](/procedures/C1171.T0052/) in the plains and foothills(Citation: 125)(Citation: 251).
+    Imperial troops [burned Nokhchi villages](/procedures/C1021.T0105/) and in their place [built fortified settlements of their own](/procedures/C1166.T0139/)(Citation: 125)(Citation: 95)(Citation: 251).
+    The Russian Empire [took most of the oil wells from the people](/procedures/C1173.T0052/)(Citation: 125)(Citation: 251).
+    Over 157 years, up to 1990, the Russian Empire and the [USSR](/groups/G0010/) [extracted 410 million tons of oil from the land of the Nokhchi](/procedures/C1173.T0102/) and the neighboring Ingush land(Citation: 4150)(Citation: 711).
+    In 1917, 22% of all the oil Russia produced came from their land(Citation: 4151).
+    During the Second World War, the USSR fueled almost all of its fighter planes with gasoline from Grozny(Citation: 125).
+    In 2000, the [Russian Federation](/groups/G0011/) handed over oil production on their occupied land to its state-owned company Rosneft<!-- [Rosneft](/procedures/C1201.T0102/) -->(Citation: 4152)(Citation: 1490).
+
+    The Nokhchi fought for independence against everyone who attacked them(Citation: 82)(Citation: 83)(Citation: 85)(Citation: 94)(Citation: 95)(Citation: 66)(Citation: 827)(Citation: 96)(Citation: 126)(Citation: 125)(Citation: 251)(Citation: 368)(Citation: 256)(Citation: 544)(Citation: 259)(Citation: 369)(Citation: 533)(Citation: 27).
+    Over [109 years of campaigns](/campaigns/C1120/), up to 1721, the Tsardom of Muscovy was unable to seize their land(Citation: 82)(Citation: 94).
+    The Russian Empire [waged war against them](/campaigns/C1129/) for 137 years and [was able to fully seize this land](/campaigns/C1168/) only in 1859(Citation: 94)(Citation: 125)(Citation: 95).
+    After the collapse of the Russian Empire, the Nokhchi, together with neighboring peoples, created their own state in 1918, the [Mountain Republic](/campaigns/C1174/), and a year later another one, the North Caucasian Emirate(Citation: 125)(Citation: 533)(Citation: 369)(Citation: 1299).
+    For seven years they fought for freedom, and only in 1925 was the USSR [able to fully seize their land](/campaigns/C1177/)(Citation: 125)(Citation: 259).
+    In 1990, as the USSR was falling apart, the Congress of the Chechen People adopted a declaration of independence, and a year later the Nokhchi [elected a parliament and a president](/campaigns/C1183/), Dzhokhar Dudayev(Citation: 713)(Citation: 707)(Citation: 627).
+    In 1994, Russia [attacked their independent state](/campaigns/C1193/), the Chechen Republic of Ichkeria, and the following year [seized its capital](/procedures/C1193.T0019/), Grozny(Citation: 27).
+    A year and a half later, the Armed Forces of Ichkeria liberated Grozny from the occupiers and [forced Russia to withdraw its troops](/procedures/C1193.T0088/)(Citation: 27).
+    In 1997, Russia signed a peace treaty<!-- [peace treaty](/procedures/C1184.T0088/) --> with the republic, and two years later it broke the treaty and attacked again<!-- [attacked again](/campaigns/C1201/) -->(Citation: 667)(Citation: 27).
+    Russia was able to fully seize the land of Ichkeria<!-- [was able to fully seize the land of Ichkeria](/procedures/C1201.T0019/) --> only in 2000(Citation: 27)(Citation: 1129).
+
+    In 1865, after the Russian-Caucasian War, the Russian Empire [deported a fifth of the Nokhchi](/procedures/C1022.T0127/), about 23 thousand people, under armed escort to the Ottoman Empire, to the territory of present-day Turkey and Syria(Citation: 95)(Citation: 125)(Citation: 255)(Citation: 251)(Citation: 49)(Citation: 4153).
+    Within the first year, a third of them died of hunger and disease(Citation: 125)(Citation: 251).
+    The Russian Empire [did not let the survivors return home](/procedures/C1022.T0142/), and their descendants still live there today(Citation: 125)(Citation: 49)(Citation: 4154).
+    On 23 February 1944, the USSR [began deporting the entire people](/procedures/C1180.T0127/), more than 400 thousand people, to the territory of present-day Kazakhstan and Kyrgyzstan(Citation: 125)(Citation: 260).
+    On the way, the USSR [did not provide the deportees with food](/procedures/C1180.T0121/), and at their destination it [forbade them to leave](/procedures/C1180.T0142/) and housed them in cold barracks, stables and sheds(Citation: 125)(Citation: 260).
+    In the first years, almost a third of them died of hunger, cold and disease(Citation: 125)(Citation: 4155).
+    Eleven years later, the Nokhchi began [returning home despite the Soviet ban](/procedures/C1181.T0142/), through cordons of Soviet police, but not all of them returned: some still live in Kazakhstan and Kyrgyzstan(Citation: 267)(Citation: 125)(Citation: 4156)(Citation: 4157).
+    Sixty years after the deportation, the European Parliament recognized it as a genocide against the Chechen people committed by the USSR(Citation: 551).
+
+    In the First and Second Russian-Chechen Wars, Russia killed almost 25% of the republic's population<!-- [killed almost 25% of the republic's population](/procedures/C1201.T0104/) -->: more than 300 thousand [civilians](/procedures/C1193.T0104/), including 42 thousand children(Citation: 4047)(Citation: 4046)(Citation: 1299)(Citation: 2378)(Citation: 4048).
+    Russia killed at least ten leaders of the people.
+    The Russian Empire killed Imams Mansur<!-- [Mansur](/procedures/C1197.T0021/) -->, [Baysangur Benoyevsky](/procedures/C1169.T0021/) and [Alibek-Hadji Aldamov](/procedures/C1172.T0021/)(Citation: 66)(Citation: 95)(Citation: 251)(Citation: 125).
+    The USSR killed the Minister of War of the North Caucasian Emirate, [Shita Istamulov](/procedures/C1178.T0021/), and the leaders of the Provisional People's Revolutionary Government, Mayrbek Sheripov<!-- [Mayrbek Sheripov](/procedures/C1180.T0021/) --> and Khasan Israilov<!-- [Khasan Israilov](/procedures/C1180.T0021/) -->(Citation: 125)(Citation: 369)(Citation: 533)(Citation: 1299).
+    The Russian Federation killed four presidents of Ichkeria: [Dzhokhar Dudayev](/procedures/C1193.T0021/), Zelimkhan Yandarbiyev<!-- [Zelimkhan Yandarbiyev](/procedures/C1201.T0021/) -->, Aslan Maskhadov<!-- [Aslan Maskhadov](/procedures/C1201.T0021/) --> and Abdul-Khalim Sadulayev<!-- [Abdul-Khalim Sadulayev](/procedures/C1201.T0021/) -->(Citation: 27)(Citation: 712)(Citation: 3128)(Citation: 2017)(Citation: 3756)(Citation: 4158).
+
+    To justify its attacks, seizures and deportations, Russia portrayed the Nokhchi as criminals: in the 17th century as "disobedient" and "thieves"(Citation: 82)(Citation: 94), in the 19th century as "predators" and ["brigands"](/procedures/C1106.T0006/)(Citation: 105)(Citation: 126)(Citation: 95), in 1944 as people who had gone over ["to the side of the fascist occupiers"](/procedures/C1180.T0007/)(Citation: 533)(Citation: 260), and from the 1990s to this day as ["terrorists"](/procedures/C1193.T0006/)(Citation: 747)(Citation: 1560)(Citation: 2823).
+    In its wars against them, the Russian Empire set itself the goal of "extermination of the unsubmissive"(Citation: 126)(Citation: 711).
+    In their proclamations, the empire's generals [threatened to burn villages and kill women and children](/procedures/C1021.T0022/) if the Nokhchi did not submit(Citation: 103)(Citation: 95)(Citation: 126)(Citation: 125).
+    Tsarist troops [burned houses and crops](/procedures/C1148.T0121/)(Citation: 125)(Citation: 95)(Citation: 126), destroyed livestock(Citation: 125), [massacred entire villages](/procedures/C1143.T0104/)(Citation: 95)(Citation: 96)(Citation: 122)(Citation: 125)(Citation: 129) and [forcibly drove the Nokhchi from the fertile plains](/campaigns/C1144/) into the mountains(Citation: 125)(Citation: 106)(Citation: 107).
+    And today Russians call the Nokhchi "those who came down from the mountains," meaning savages(Citation: 4159)(Citation: 4160)(Citation: 4161)(Citation: 4162)(Citation: 4163).
+
+    Russia falsified the history of the Nokhchi.
+    In 1925, the USSR switched their writing from the Arabic alphabet to the Latin one, and 13 years later to Cyrillic(Citation: 633)(Citation: 125).
+    The USSR [burned almost all their handwritten chronicles](/procedures/C1180.T0045.002/) and [erased the people from encyclopedias](/procedures/C1181.T0044/)(Citation: 95)(Citation: 125)(Citation: 533)(Citation: 663).
+    In the early 1980s, the USSR celebrated the ["200th anniversary of the voluntary entry of Checheno-Ingushetia into Russia"](/procedures/C1182.T0004/)(Citation: 125)(Citation: 82)(Citation: 663)(Citation: 1299).
+    The Russian Federation declared itself a democracy(Citation: 4164) and signed treaties on the observance of human rights(Citation: 4165)(Citation: 1589)(Citation: 1441), while it covered up its wars against Ichkeria and its war crimes in them with [lies](/procedures/C1193.T0007.001/)(Citation: 1543)(Citation: 738), [negotiations](/procedures/C1193.T0167.004/), [puppet governments](/procedures/C1193.T0037/)(Citation: 27)(Citation: 286) and ["elections" under occupation](/procedures/C1193.T0109/)(Citation: 941).
+    In 1995, the European Union signed a trade agreement with Russia(Citation: 4166), although it condemned Russia's war against Ichkeria(Citation: 735)(Citation: 656).
+    A year later, in the middle of this war, Russia was admitted to the Council of Europe, an organization that protects human rights(Citation: 656)(Citation: 4165).
+    For more than 20 years, Russia has been teaching schoolchildren from textbooks that pass off its wars against Ichkeria as an internal "crisis" and call the defenders of the Chechen Republic "militants"(Citation: 4167)(Citation: 4168).
+
+    Russia now occupies Ichkeria(Citation: 901)(Citation: 895).
+    In 2022, the Parliament of Ukraine recognized Ichkeria as occupied and condemned the genocide of the Nokhchi committed by Russia(Citation: 552).
+    Akhmed Zakayev heads the government of Ichkeria in exile(Citation: 2823).
+    Nokhchi battalions have been fighting against Russia in Ukraine since 2014(Citation: 2969)(Citation: 3081)(Citation: 2978).
+    Since 2022, the occupation administration has been sending Nokhchi to fight against Ukraine on Russia's side, including by force(Citation: 3723)(Citation: 3825)(Citation: 3014)(Citation: 3112).
+    By the end of September 2026, at least 1567 people from the Chechen Republic had died in this war in the ranks of the Russian forces(Citation: 4169)(Citation: 4170)(Citation: 4171)(Citation: 4172)(Citation: 4173).
+  pl: |-
+    Nochczi to rdzenny naród Kaukazu, którego ziemia leży na północno-wschodnich stokach gór i na równinach u ich podnóża, a ich przodkowie żyją na niej od III tysiąclecia przed naszą erą(Citation: 66)(Citation: 1299)(Citation: 4147).
+    Na całym świecie w 2025 roku żyje około 2,5 miliona Nochczi(Citation: 4148)(Citation: 4149).
+    Rosja od XVII wieku nazywa ich Czeczenami, od nazwy wsi Czeczen-Auł(Citation: 125)(Citation: 94)(Citation: 66).
+
+    W 1556 roku [Carstwo Moskiewskie](/groups/G0008/) zagarnęło Astrachań nad Morzem Kaspijskim i [ruszyło dalej na południe, ku Kaukazowi](/campaigns/C1105/)(Citation: 82)(Citation: 83)(Citation: 71)(Citation: 70).
+    Carscy wojewodowie [stawiali twierdze](/procedures/C1110.T0139/) na skraju ziemi Nochczi, [brali od nich zakładników](/procedures/C1107.T0099/) i [zmuszali ich do płacenia daniny](/procedures/C1116.T0056/)(Citation: 83)(Citation: 72)(Citation: 82).
+    W XIX wieku [Imperium Rosyjskie](/groups/G0009/) odebrało im wszystkie lasy, a [jedną trzecią ziemi](/procedures/C1171.T0052/) na równinach i na przedgórzu [zasiedliło Kozakami](/procedures/C1171.T0117.001/), swoimi uzbrojonymi osadnikami znad Donu i Wołgi oraz z ziem dzisiejszej Ukrainy(Citation: 125)(Citation: 251).
+    Wojska imperium [paliły wsie Nochczi](/procedures/C1021.T0105/), a na ich miejscu [stawiały swoje umocnione osady](/procedures/C1166.T0139/)(Citation: 125)(Citation: 95)(Citation: 251).
+    Imperium Rosyjskie [odebrało narodowi większość szybów naftowych](/procedures/C1173.T0052/)(Citation: 125)(Citation: 251).
+    W ciągu 157 lat, do 1990 roku, Imperium Rosyjskie i [ZSRR](/groups/G0010/) [wydobyły na ziemi Nochczi](/procedures/C1173.T0102/) i na sąsiedniej ziemi inguskiej 410 milionów ton ropy naftowej(Citation: 4150)(Citation: 711).
+    W 1917 roku z ich ziemi pochodziło 22% całej ropy wydobywanej przez Rosję(Citation: 4151).
+    W czasie II wojny światowej ZSRR tankował prawie wszystkie swoje myśliwce benzyną z Groznego(Citation: 125).
+    W 2000 roku [Federacja Rosyjska](/groups/G0011/) przekazała wydobycie ropy na ich okupowanej ziemi swojej państwowej spółce Rosnieft<!-- [Rosnieft](/procedures/C1201.T0102/) -->(Citation: 4152)(Citation: 1490).
+
+    Nochczi walczyli o niepodległość z każdym, kto na nich napadał(Citation: 82)(Citation: 83)(Citation: 85)(Citation: 94)(Citation: 95)(Citation: 66)(Citation: 827)(Citation: 96)(Citation: 126)(Citation: 125)(Citation: 251)(Citation: 368)(Citation: 256)(Citation: 544)(Citation: 259)(Citation: 369)(Citation: 533)(Citation: 27).
+    Carstwo Moskiewskie przez [109 lat wypraw](/campaigns/C1120/), do 1721 roku, nie zdołało zagarnąć ich ziemi(Citation: 82)(Citation: 94).
+    Imperium Rosyjskie [walczyło z nimi](/campaigns/C1129/) 137 lat i [zdołało całkowicie zagarnąć tę ziemię](/campaigns/C1168/) dopiero w 1859 roku(Citation: 94)(Citation: 125)(Citation: 95).
+    Po rozpadzie Imperium Rosyjskiego Nochczi wraz z sąsiednimi narodami utworzyli w 1918 roku swoje państwo, [Republikę Górską](/campaigns/C1174/), a rok później jeszcze jedno, Emirat Północnokaukaski(Citation: 125)(Citation: 533)(Citation: 369)(Citation: 1299).
+    Przez siedem lat walczyli o wolność i dopiero w 1925 roku ZSRR [zdołał całkowicie zagarnąć ich ziemię](/campaigns/C1177/)(Citation: 125)(Citation: 259).
+    W 1990 roku, gdy rozpadał się ZSRR, zjazd narodu czeczeńskiego przyjął deklarację niepodległości, a rok później Nochczi [wybrali parlament i prezydenta](/campaigns/C1183/) Dżochara Dudajewa(Citation: 713)(Citation: 707)(Citation: 627).
+    W 1994 roku Rosja [napadła na ich niepodległe państwo](/campaigns/C1193/), Czeczeńską Republikę Iczkerii, a w następnym roku [zagarnęła jego stolicę](/procedures/C1193.T0019/), Grozny(Citation: 27).
+    Półtora roku później Siły Zbrojne Iczkerii wyzwoliły Grozny z rąk okupantów i [zmusiły Rosję do wycofania wojsk](/procedures/C1193.T0088/)(Citation: 27).
+    W 1997 roku Rosja podpisała z republiką traktat pokojowy<!-- [traktat pokojowy](/procedures/C1184.T0088/) -->, a dwa lata później złamała go i napadła ponownie<!-- [napadła ponownie](/campaigns/C1201/) -->(Citation: 667)(Citation: 27).
+    Rosja zdołała całkowicie zagarnąć ziemię Iczkerii<!-- [zdołała całkowicie zagarnąć ziemię Iczkerii](/procedures/C1201.T0019/) --> dopiero w 2000 roku(Citation: 27)(Citation: 1129).
+
+    W 1865 roku, po wojnie rosyjsko-kaukaskiej, Imperium Rosyjskie pod konwojem [wysiedliło jedną piątą Nochczi](/procedures/C1022.T0127/), około 23 tysięcy ludzi, do Imperium Osmańskiego, na terytorium dzisiejszej Turcji i Syrii(Citation: 95)(Citation: 125)(Citation: 255)(Citation: 251)(Citation: 49)(Citation: 4153).
+    W ciągu pierwszego roku jedna trzecia z nich zmarła z głodu i chorób(Citation: 125)(Citation: 251).
+    Imperium Rosyjskie [nie pozwalało ocalałym wrócić do domu](/procedures/C1022.T0142/), a ich potomkowie żyją tam do dziś(Citation: 125)(Citation: 49)(Citation: 4154).
+    23 lutego 1944 roku ZSRR [zaczął wysiedlać cały naród](/procedures/C1180.T0127/), ponad 400 tysięcy ludzi, na terytorium dzisiejszego Kazachstanu i Kirgistanu(Citation: 125)(Citation: 260).
+    W drodze ZSRR [nie zapewnił wysiedlonym żywności](/procedures/C1180.T0121/), na miejscu [zabraniał im wyjeżdżać](/procedures/C1180.T0142/) i osiedlał ich w zimnych barakach, stajniach i szopach(Citation: 125)(Citation: 260).
+    W pierwszych latach prawie jedna trzecia z nich zmarła z głodu, zimna i chorób(Citation: 125)(Citation: 4155).
+    Po 11 latach Nochczi zaczęli [wracać do domu wbrew zakazowi ZSRR](/procedures/C1181.T0142/), przez kordony sowieckiej milicji, ale nie wrócili wszyscy: część do dziś mieszka w Kazachstanie i Kirgistanie(Citation: 267)(Citation: 125)(Citation: 4156)(Citation: 4157).
+    60 lat po wysiedleniu Parlament Europejski uznał je za ludobójstwo narodu czeczeńskiego popełnione przez ZSRR(Citation: 551).
+
+    W pierwszej i drugiej wojnie rosyjsko-czeczeńskiej Rosja zabiła prawie 25% ludności republiki<!-- [zabiła prawie 25% ludności republiki](/procedures/C1201.T0104/) -->: ponad 300 tysięcy [cywilów](/procedures/C1193.T0104/), w tym 42 tysiące dzieci(Citation: 4047)(Citation: 4046)(Citation: 1299)(Citation: 2378)(Citation: 4048).
+    Rosja zabiła co najmniej dziesięciu przywódców narodu.
+    Imperium Rosyjskie zabiło imamów Mansura<!-- [Mansura](/procedures/C1197.T0021/) -->, [Bajsangura Benojewskiego](/procedures/C1169.T0021/) i [Alibeka-Hadżi Ałdamowa](/procedures/C1172.T0021/)(Citation: 66)(Citation: 95)(Citation: 251)(Citation: 125).
+    ZSRR zabił ministra wojny Emiratu Północnokaukaskiego [Szitę Istamułowa](/procedures/C1178.T0021/) oraz przywódców Tymczasowego Ludowo-Rewolucyjnego Rządu Majrbeka Szeripowa<!-- [Majrbeka Szeripowa](/procedures/C1180.T0021/) --> i Chasana Israiłowa<!-- [Chasana Israiłowa](/procedures/C1180.T0021/) -->(Citation: 125)(Citation: 369)(Citation: 533)(Citation: 1299).
+    Federacja Rosyjska zabiła czterech prezydentów Iczkerii: [Dżochara Dudajewa](/procedures/C1193.T0021/), Zelimchana Jandarbijewa<!-- [Zelimchana Jandarbijewa](/procedures/C1201.T0021/) -->, Asłana Maschadowa<!-- [Asłana Maschadowa](/procedures/C1201.T0021/) --> i Abdul-Chalima Sadułajewa<!-- [Abdul-Chalima Sadułajewa](/procedures/C1201.T0021/) -->(Citation: 27)(Citation: 712)(Citation: 3128)(Citation: 2017)(Citation: 3756)(Citation: 4158).
+
+    Aby usprawiedliwić napady, zagarnięcia i wysiedlenia, Rosja przedstawiała Nochczi jako przestępców: w XVII wieku jako „nieposłusznych” i „złodziei”(Citation: 82)(Citation: 94), w XIX wieku jako „drapieżców” i [„rozbójników”](/procedures/C1106.T0006/)(Citation: 105)(Citation: 126)(Citation: 95), w 1944 roku jako tych, którzy przeszli [„na stronę faszystowskich okupantów”](/procedures/C1180.T0007/)(Citation: 533)(Citation: 260), a od lat 90. XX wieku do dziś jako [„terrorystów”](/procedures/C1193.T0006/)(Citation: 747)(Citation: 1560)(Citation: 2823).
+    W wojnach przeciwko nim Imperium Rosyjskie stawiało sobie za cel „wytępienie niepokornych”(Citation: 126)(Citation: 711).
+    Generałowie imperium w swoich odezwach [grozili, że spalą wsie, zabiją kobiety i dzieci](/procedures/C1021.T0022/), jeśli Nochczi się nie podporządkują(Citation: 103)(Citation: 95)(Citation: 126)(Citation: 125).
+    Wojska carskie [paliły domy i uprawy](/procedures/C1148.T0121/)(Citation: 125)(Citation: 95)(Citation: 126), niszczyły bydło(Citation: 125), [wyrzynały całe wsie](/procedures/C1143.T0104/)(Citation: 95)(Citation: 96)(Citation: 122)(Citation: 125)(Citation: 129) i [siłą wypędzały Nochczi z żyznych równin](/campaigns/C1144/) w góry(Citation: 125)(Citation: 106)(Citation: 107).
+    A dziś Rosjanie nazywają Nochczi „tymi, którzy zeszli z gór”, czyli dzikusami(Citation: 4159)(Citation: 4160)(Citation: 4161)(Citation: 4162)(Citation: 4163).
+
+    Rosja fałszowała historię Nochczi.
+    W 1925 roku ZSRR przestawił ich pismo z alfabetu arabskiego na łaciński, a 13 lat później na cyrylicę(Citation: 633)(Citation: 125).
+    ZSRR [spalił prawie wszystkie ich rękopiśmienne kroniki](/procedures/C1180.T0045.002/) i [wykreślił naród z encyklopedii](/procedures/C1181.T0044/)(Citation: 95)(Citation: 125)(Citation: 533)(Citation: 663).
+    Na początku lat 80. XX wieku ZSRR obchodził [„200-lecie dobrowolnego wejścia Czeczeno-Inguszetii w skład Rosji”](/procedures/C1182.T0004/)(Citation: 125)(Citation: 82)(Citation: 663)(Citation: 1299).
+    Federacja Rosyjska ogłosiła się demokracją(Citation: 4164), podpisywała umowy o przestrzeganiu praw człowieka(Citation: 4165)(Citation: 1589)(Citation: 1441), a wojny przeciwko Iczkerii i swoje zbrodnie wojenne w nich maskowała [kłamstwem](/procedures/C1193.T0007.001/)(Citation: 1543)(Citation: 738), [negocjacjami](/procedures/C1193.T0167.004/), [marionetkowymi rządami](/procedures/C1193.T0037/)(Citation: 27)(Citation: 286) i [„wyborami” pod okupacją](/procedures/C1193.T0109/)(Citation: 941).
+    W 1995 roku Unia Europejska podpisała z Rosją umowę handlową(Citation: 4166), choć potępiała jej wojnę przeciwko Iczkerii(Citation: 735)(Citation: 656).
+    Rok później, w środku tej wojny, Rosję przyjęto do Rady Europy, organizacji, która chroni prawa człowieka(Citation: 656)(Citation: 4165).
+    Od ponad 20 lat Rosja uczy uczniów z podręczników, w których jej wojny przeciwko Iczkerii przedstawiono jako wewnętrzny „kryzys”, a obrońców Republiki Czeczeńskiej nazwano „bojówkarzami”(Citation: 4167)(Citation: 4168).
+
+    Obecnie Rosja okupuje Iczkerię(Citation: 901)(Citation: 895).
+    W 2022 roku parlament Ukrainy uznał Iczkerię za okupowaną i potępił ludobójstwo Nochczi, którego dopuszczała się Rosja(Citation: 552).
+    Achmed Zakajew stoi na czele rządu Iczkerii na uchodźstwie(Citation: 2823).
+    Bataliony Nochczi walczą przeciwko Rosji w Ukrainie od 2014 roku(Citation: 2969)(Citation: 3081)(Citation: 2978).
+    Od 2022 roku administracja okupacyjna wysyła Nochczi do walki przeciwko Ukrainie po stronie Rosji, w tym przymusowo(Citation: 3723)(Citation: 3825)(Citation: 3014)(Citation: 3112).
+    Do końca września 2026 roku w tej wojnie w szeregach wojsk rosyjskich zginęło co najmniej 1567 osób z Republiki Czeczeńskiej(Citation: 4169)(Citation: 4170)(Citation: 4171)(Citation: 4172)(Citation: 4173).
+  uk: |-
+    Нохчі - корінний народ Кавказу, чия земля лежить на північно-східних схилах гір і на рівнинах біля їхнього підніжжя, їхні предки живуть на ній з III тисячоліття до нашої ери(Citation: 66)(Citation: 1299)(Citation: 4147).
+    У всьому світі станом на 2025 рік живе близько 2,5 мільйона нохчі(Citation: 4148)(Citation: 4149).
+    Росія з XVII століття називає їх чеченцями, за назвою села Чечен-Аул(Citation: 125)(Citation: 94)(Citation: 66).
+
+    У 1556 році [Московське царство](/groups/G0008/) захопило Астрахань біля Каспійського моря і [рушило далі на південь, до Кавказу](/campaigns/C1105/)(Citation: 82)(Citation: 83)(Citation: 71)(Citation: 70).
+    Царські воєводи [ставили фортеці](/procedures/C1110.T0139/) біля землі нохчі, [брали в них заручників](/procedures/C1107.T0099/) і [змушували платити данину](/procedures/C1116.T0056/)(Citation: 83)(Citation: 72)(Citation: 82).
+    У XIX столітті [Російська імперія](/groups/G0009/) відібрала в них усі ліси, а [третину землі](/procedures/C1171.T0052/) на рівнинах і в передгір'ях [заселила козаками](/procedures/C1171.T0117.001/) - своїми озброєними переселенцями з річок Дон і Волга та із земель нинішньої України(Citation: 125)(Citation: 251).
+    Війська імперії [палили села нохчі](/procedures/C1021.T0105/), а на їхньому місці [ставили свої укріплені поселення](/procedures/C1166.T0139/)(Citation: 125)(Citation: 95)(Citation: 251).
+    Російська імперія [забрала в народу більшу частину нафтових колодязів](/procedures/C1173.T0052/)(Citation: 125)(Citation: 251).
+    За 157 років, до 1990 року, Російська імперія та [СРСР](/groups/G0010/) [видобули на землі нохчі](/procedures/C1173.T0102/) та на сусідній інгуській 410 мільйонів тонн нафти(Citation: 4150)(Citation: 711).
+    У 1917 році з їхньої землі йшло 22% усієї нафти, яку видобувала Росія(Citation: 4151).
+    Під час Другої світової війни СРСР заправляв майже всі свої винищувачі бензином із Грозного(Citation: 125).
+    У 2000 році [Російська Федерація](/groups/G0011/) віддала видобуток нафти на їхній окупованій землі своїй державній компанії «Роснафта»<!-- [«Роснафта»](/procedures/C1201.T0102/) -->(Citation: 4152)(Citation: 1490).
+
+    Нохчі воювали за незалежність проти кожного, хто на них нападав(Citation: 82)(Citation: 83)(Citation: 85)(Citation: 94)(Citation: 95)(Citation: 66)(Citation: 827)(Citation: 96)(Citation: 126)(Citation: 125)(Citation: 251)(Citation: 368)(Citation: 256)(Citation: 544)(Citation: 259)(Citation: 369)(Citation: 533)(Citation: 27).
+    Московське царство за [109 років походів](/campaigns/C1120/), до 1721 року, не змогло захопити їхню землю(Citation: 82)(Citation: 94).
+    Російська імперія [воювала проти них](/campaigns/C1129/) 137 років і [змогла повністю захопити цю землю](/campaigns/C1168/) лише в 1859 році(Citation: 94)(Citation: 125)(Citation: 95).
+    Після розпаду Російської імперії нохчі разом із сусідніми народами створили в 1918 році свою державу, [Гірську республіку](/campaigns/C1174/), а через рік - ще одну, Північнокавказький емірат(Citation: 125)(Citation: 533)(Citation: 369)(Citation: 1299).
+    Сім років вони воювали за свободу, і лише в 1925 році СРСР [зміг повністю захопити їхню землю](/campaigns/C1177/)(Citation: 125)(Citation: 259).
+    У 1990 році, коли розпадався СРСР, з'їзд чеченського народу ухвалив декларацію про незалежність, а через рік нохчі [обрали парламент і президента](/campaigns/C1183/) Джохара Дудаєва(Citation: 713)(Citation: 707)(Citation: 627).
+    У 1994 році Росія [напала на їхню незалежну державу](/campaigns/C1193/), Чеченську Республіку Ічкерія, і наступного року [захопила її столицю](/procedures/C1193.T0019/) Грозний(Citation: 27).
+    Через півтора року Збройні сили Ічкерії звільнили Грозний від окупантів і [змусили Росію вивести війська](/procedures/C1193.T0088/)(Citation: 27).
+    У 1997 році Росія підписала з республікою договір про мир<!-- [договір про мир](/procedures/C1184.T0088/) -->, а через два роки порушила його і напала знову<!-- [напала знову](/campaigns/C1201/) -->(Citation: 667)(Citation: 27).
+    Росія змогла повністю захопити землю Ічкерії<!-- [змогла повністю захопити землю Ічкерії](/procedures/C1201.T0019/) --> лише у 2000 році(Citation: 27)(Citation: 1129).
+
+    У 1865 році, після Російсько-кавказької війни, Російська імперія під конвоєм [виселила п'яту частину нохчі](/procedures/C1022.T0127/), близько 23 тисяч людей, до Османської імперії, на територію нинішніх Туреччини та Сирії(Citation: 95)(Citation: 125)(Citation: 255)(Citation: 251)(Citation: 49)(Citation: 4153).
+    За перший рік третина з них померла від голоду й хвороб(Citation: 125)(Citation: 251).
+    Російська імперія [не пускала тих, хто вижив, додому](/procedures/C1022.T0142/), і їхні нащадки живуть там і сьогодні(Citation: 125)(Citation: 49)(Citation: 4154).
+    23 лютого 1944 року СРСР [почав виселяти весь народ](/procedures/C1180.T0127/), понад 400 тисяч людей, на територію нинішніх Казахстану та Киргизстану(Citation: 125)(Citation: 260).
+    У дорозі СРСР [не забезпечив виселених продовольством](/procedures/C1180.T0121/), на місці [забороняв виїжджати](/procedures/C1180.T0142/) й селив у холодних бараках, стайнях і сараях(Citation: 125)(Citation: 260).
+    За перші роки майже третина з них померла від голоду, холоду й хвороб(Citation: 125)(Citation: 4155).
+    Через 11 років нохчі почали [повертатися додому всупереч забороні СРСР](/procedures/C1181.T0142/), крізь заслони радянської міліції, але повернулися не всі: частина досі живе в Казахстані та Киргизстані(Citation: 267)(Citation: 125)(Citation: 4156)(Citation: 4157).
+    Через 60 років після виселення Європейський парламент визнав його геноцидом проти чеченського народу, який здійснив СРСР(Citation: 551).
+
+    У Першій і Другій російсько-чеченських війнах Росія вбила майже 25% населення республіки<!-- [вбила майже 25% населення республіки](/procedures/C1201.T0104/) -->: понад 300 тисяч [мирних громадян](/procedures/C1193.T0104/), з них 42 тисячі дітей(Citation: 4047)(Citation: 4046)(Citation: 1299)(Citation: 2378)(Citation: 4048).
+    Росія вбила щонайменше десятьох лідерів народу.
+    Російська імперія вбила імамів Мансура<!-- [Мансура](/procedures/C1197.T0021/) -->, [Байсангура Беноєвського](/procedures/C1169.T0021/) й [Алібека-Хаджі Алдамова](/procedures/C1172.T0021/)(Citation: 66)(Citation: 95)(Citation: 251)(Citation: 125).
+    СРСР убив військового міністра Північнокавказького емірату [Шиту Істамулова](/procedures/C1178.T0021/) і лідерів Тимчасового народно-революційного уряду Майрбека Шеріпова<!-- [Майрбека Шеріпова](/procedures/C1180.T0021/) --> і Хасана Ісраілова<!-- [Хасана Ісраілова](/procedures/C1180.T0021/) -->(Citation: 125)(Citation: 369)(Citation: 533)(Citation: 1299).
+    Російська Федерація вбила чотирьох президентів Ічкерії: [Джохара Дудаєва](/procedures/C1193.T0021/), Зелімхана Яндарбієва<!-- [Зелімхана Яндарбієва](/procedures/C1201.T0021/) -->, Аслана Масхадова<!-- [Аслана Масхадова](/procedures/C1201.T0021/) --> й Абдул-Халіма Садулаєва<!-- [Абдул-Халіма Садулаєва](/procedures/C1201.T0021/) -->(Citation: 27)(Citation: 712)(Citation: 3128)(Citation: 2017)(Citation: 3756)(Citation: 4158).
+
+    Щоб виправдати напади, захоплення й виселення, Росія виставляла нохчі злочинцями: у XVII столітті - «неслухами» і «злодіями»(Citation: 82)(Citation: 94), у XIX столітті - «хижаками» і [«розбійниками»](/procedures/C1106.T0006/)(Citation: 105)(Citation: 126)(Citation: 95), у 1944 році - такими, що перейшли [«на бік фашистських окупантів»](/procedures/C1180.T0007/)(Citation: 533)(Citation: 260), з 1990-х років і донині - [«терористами»](/procedures/C1193.T0006/)(Citation: 747)(Citation: 1560)(Citation: 2823).
+    У війнах проти них Російська імперія ставила за мету «винищення непокірних»(Citation: 126)(Citation: 711).
+    Генерали імперії у своїх зверненнях [погрожували спалити села, вбити жінок і дітей](/procedures/C1021.T0022/), якщо нохчі не підкоряться(Citation: 103)(Citation: 95)(Citation: 126)(Citation: 125).
+    Царські війська [палили будинки й посіви](/procedures/C1148.T0121/)(Citation: 125)(Citation: 95)(Citation: 126), знищували худобу(Citation: 125), [вирізали цілі села](/procedures/C1143.T0104/)(Citation: 95)(Citation: 96)(Citation: 122)(Citation: 125)(Citation: 129) і [силою виганяли нохчі з родючих рівнин](/campaigns/C1144/) у гори(Citation: 125)(Citation: 106)(Citation: 107).
+    А сьогодні росіяни називають нохчі «тими, що спустилися з гір», тобто дикунами(Citation: 4159)(Citation: 4160)(Citation: 4161)(Citation: 4162)(Citation: 4163).
+
+    Росія фальсифікувала історію нохчі.
+    У 1925 році СРСР перевів їхню писемність з арабської абетки на латинську, а через 13 років - на кирилицю(Citation: 633)(Citation: 125).
+    СРСР [спалив майже всі їхні рукописні хроніки](/procedures/C1180.T0045.002/) й [викреслив народ з енциклопедій](/procedures/C1181.T0044/)(Citation: 95)(Citation: 125)(Citation: 533)(Citation: 663).
+    На початку 1980-х років СРСР святкував [«200-річчя добровільного входження Чечено-Інгушетії до складу Росії»](/procedures/C1182.T0004/)(Citation: 125)(Citation: 82)(Citation: 663)(Citation: 1299).
+    Російська Федерація оголосила себе демократією(Citation: 4164), підписувала договори про дотримання прав людини(Citation: 4165)(Citation: 1589)(Citation: 1441), а війни проти Ічкерії та свої воєнні злочини в них прикривала [брехнею](/procedures/C1193.T0007.001/)(Citation: 1543)(Citation: 738), [переговорами](/procedures/C1193.T0167.004/), [маріонетковими урядами](/procedures/C1193.T0037/)(Citation: 27)(Citation: 286) й [«виборами» під окупацією](/procedures/C1193.T0109/)(Citation: 941).
+    У 1995 році Європейський Союз підписав із Росією торговельну угоду(Citation: 4166), хоча засуджував її війну проти Ічкерії(Citation: 735)(Citation: 656).
+    Через рік, посеред цієї війни, Росію прийняли до Ради Європи, організації, яка захищає права людини(Citation: 656)(Citation: 4165).
+    Понад 20 років Росія навчає школярів за підручниками, у яких її війни проти Ічкерії видано за внутрішню «кризу», а захисників Чеченської Республіки названо «бойовиками»(Citation: 4167)(Citation: 4168).
+
+    Зараз Росія окупує Ічкерію(Citation: 901)(Citation: 895).
+    У 2022 році парламент України визнав Ічкерію окупованою та засудив геноцид нохчі, який чинила Росія(Citation: 552).
+    Ахмед Закаєв очолює уряд Ічкерії у вигнанні(Citation: 2823).
+    Батальйони нохчі воюють проти Росії в Україні з 2014 року(Citation: 2969)(Citation: 3081)(Citation: 2978).
+    З 2022 року окупаційна адміністрація посилає нохчі воювати проти України на боці Росії, зокрема примусово(Citation: 3723)(Citation: 3825)(Citation: 3014)(Citation: 3112).
+    До кінця вересня 2026 року на цій війні в лавах російських військ загинули щонайменше 1567 людей із Чеченської Республіки(Citation: 4169)(Citation: 4170)(Citation: 4171)(Citation: 4172)(Citation: 4173).

@@ -18,9 +18,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kbformat  # noqa: E402
 
 LANGS = kbformat.LANGS
-PEOPLE_BY_SHEET = {"Кампании Нохчи": "nokhchi", "Процедуры Нохчи": "nokhchi",
-                   "Кампании Украина": "ukrainians", "Процедуры Украина": "ukrainians"}
-
 HEADERS = {
     "Тактики | Tactics": ["to be published", "ID", "STIX ID", "name (ru)", "name (en)", "name (uk)",
                           "description (ru)", "description (en)", "description (uk)", "shortname", "order",
@@ -85,6 +82,7 @@ class KnowledgeBase:
             t["parent"] = kbformat.ref_id(t.get("parent"))
         self.actors = {a["id"]: a for a in self._load("actors")}
         self.tools = {t["id"]: t for t in self._load("tools")}
+        self.peoples = {p["id"]: p for p in self._load("peoples")}
         self.campaigns, self.procedures = {}, []
         self._walk_campaigns(os.path.join(root, "campaigns"), None)
 
@@ -121,7 +119,7 @@ class KnowledgeBase:
     # ---- обратные преобразования
 
     def cell(self, block):
-        text = kbformat.block_to_cell(block or "")
+        text = kbformat.block_to_cell(kbformat.without_comments(block))
 
         def repl(m):
             key = m.group(1).strip()
@@ -150,6 +148,14 @@ class KnowledgeBase:
         return {f"{base} ({l})": (self.cell(d.get(l)) if prose else (d.get(l) or "")) for l in LANGS}
 
     # ---- листы
+
+    def sheet_people(self, sheet):
+        """Таблица кампаний или процедур одного народа называется по нему: «Кампании Nokhchi» -> «nokhchi»."""
+        kind, _, name = sheet.partition(" ")
+        pid = kbformat.people_id(name)
+        if kind in ("Кампании", "Процедуры") and pid not in self.peoples:
+            raise KeyError(f"таблица «{sheet}»: нет файла peoples/{pid}.yml")
+        return pid
 
     def rows(self, sheet):
         if sheet == "Тактики | Tactics":
@@ -201,7 +207,7 @@ class KnowledgeBase:
                             "ссылка на документ в архиве decolonial.ist": m.get("card") or "",
                             "ID": str(m["id"])})
             return out
-        people = PEOPLE_BY_SHEET.get(sheet)
+        people = self.sheet_people(sheet)
         if sheet.startswith("Кампании"):
             out = []
             for c in self.campaigns.values():

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Порядок языков в файлах базы: cs, en, pl, uk, ru - русский последним, остальные по алфавиту кода.
 
-    python scripts/lang_order.py [КОРЕНЬ]          # все .yml базы (tactics, techniques, actors, tools, campaigns, unpublished) и translations.json
+    python scripts/lang_order.py [КОРЕНЬ]          # все .yml базы (peoples, tactics, techniques, actors, tools, campaigns, unpublished) и translations.json
     python scripts/lang_order.py <файл.yml> [...]  # только эти файлы
     python scripts/lang_order.py --check [...]     # ничего не писать, код 1 - если порядок не тот
 
@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kbformat  # noqa: E402
 
 ORDER = kbformat.LANGS
-KINDS = ("tactics", "techniques", "actors", "tools", "campaigns")
+KINDS = ("peoples", "tactics", "techniques", "actors", "tools", "campaigns")
 
 
 def reorder(v):

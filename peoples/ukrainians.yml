@@ -1,0 +1,501 @@
+type: people
+id: ukrainians
+created: 2026-11-09
+modified: 2026-12-17
+version: '1.0'
+contributors: []
+name:
+  cs: Ukrajinci
+  en: Ukrainians
+  pl: Ukraińcy
+  uk: Українці
+  ru: Украинцы
+coverage:
+  from: 1654
+  note:
+    cs: |-
+      Ve znalostní bázi je zatím popsána historie kolonizace Ukrajinců Ruskem od roku 1654, ale ne celá.
+      Na webu ještě nejsou podrobné texty o Ukrajincích, které Ruské impérium od roku 1792 přesídlovalo na zemi Nogajců a Adygů (Čerkesů) u řeky Kubáň.
+      Nejsou tu texty o tom, jak Sovětské Rusko a SSSR mořily Ukrajince hladem v letech 1921-1923 a 1946-1947.
+      Nejsou tu texty o tom, jak Sovětský svaz v roce 1946 zakázal Ukrajinskou řeckokatolickou církev.
+      Téměř tu nejsou texty o letech 1992-2003, nejsou o roce 2005 a o době od února 2009 do roku 2011, téměř nejsou o válce Ruska proti Ukrajině na Donbasu od března 2015 do roku 2019.
+    en: |-
+      The knowledge base currently describes the history of the colonization of Ukrainians by Russia from 1654 onward, but not all of it.
+      The site does not yet have detailed texts about the Ukrainians whom the Russian Empire, from 1792, resettled on the land of the Nogais and the Adyghe (Circassians) by the Kuban River.
+      There are no texts on how Soviet Russia and the USSR starved Ukrainians in 1921-1923 and 1946-1947.
+      There are no texts on how the Soviet Union banned the Ukrainian Greek Catholic Church in 1946.
+      There are almost no texts on 1992-2003, none on 2005 or on the period from February 2009 to 2011, and almost none on the war of Russia against Ukraine in the Donbas from March 2015 to 2019.
+    pl: |-
+      W bazie wiedzy opisano na razie historię kolonizacji Ukraińców przez Rosję od 1654 roku, ale nie całą.
+      Na stronie nie ma jeszcze szczegółowych tekstów o Ukraińcach, których Imperium Rosyjskie od 1792 roku przesiedlało na ziemię Nogajów i Adygów (Czerkiesów) nad rzeką Kubań.
+      Nie ma tekstów o tym, jak Rosja Sowiecka i ZSRR morzyły Ukraińców głodem w latach 1921-1923 i 1946-1947.
+      Nie ma tekstów o tym, jak w 1946 roku Związek Sowiecki zakazał działalności Ukraińskiego Kościoła Greckokatolickiego.
+      Prawie nie ma tekstów o latach 1992-2003, nie ma o 2005 roku i o okresie od lutego 2009 do 2011 roku, prawie nie ma o wojnie Rosji przeciwko Ukrainie w Donbasie od marca 2015 do 2019 roku.
+    uk: |-
+      У базі знань на цей момент описано історію колонізації українців Росією з 1654 року, але не всю.
+      На сайті ще немає докладних текстів про українців, яких Російська імперія з 1792 року переселяла на землю ногайців та адигів (черкесів) біля річки Кубань.
+      Немає текстів про те, як Радянська Росія та СРСР морили українців голодом у 1921-1923 та 1946-1947 роках.
+      Немає текстів про те, як у 1946 році Радянський Союз заборонив Українську греко-католицьку церкву.
+      Майже немає текстів про 1992-2003 роки, немає про 2005 рік і про час із лютого 2009 по 2011 рік, майже немає про війну Росії проти України на Донбасі з березня 2015 по 2019 рік.
+    ru: |-
+      В базе знаний на текущий момент описана история колонизации украинцев Россией с 1654 года, но не вся.
+      На сайте ещё нет подробных текстов об украинцах, которых Российская империя с 1792 года переселяла на землю ногайцев и адыгов (черкесов) у реки Кубань.
+      Нет текстов о том, как Советская Россия и СССР морили украинцев голодом в 1921-1923 и 1946-1947 годах.
+      Нет текстов о том, как в 1946 году Советский Союз запретил Украинскую греко-католическую церковь.
+      Почти нет текстов о 1992-2003 годах, нет о 2005 годе и о времени с февраля 2009 по 2011 год, почти нет о войне России против Украины на Донбассе с марта 2015 по 2019 год.
+description:
+  cs: |-
+    Ukrajinci jsou národ, jehož země leží od Karpat po Černé a Azovské moře, jejich předkové na ní žijí od poloviny 1. tisíciletí našeho letopočtu(Citation: 4061)(Citation: 4067).
+    V roce 2019 jich bylo na celém světě asi 46 milionů(Citation: 4067).
+    Kolem 12. století si jejich předkové začali říkat Rusíni, podle jména Rusi, státu z 9.-13. století s hlavním městem Kyjevem(Citation: 196)(Citation: 192)(Citation: 4067).
+    [Moskevské carství](/groups/G0008/) si přivlastnilo jméno Rusi, odtud slovo „Rusko“(Citation: 196), a Ukrajince od 17. století nazývalo „maloruským národem“(Citation: 334).
+    Slovo „Ukrajinci“ se stalo společným jménem národa v 19. a na začátku 20. století(Citation: 4067).
+    V tomto textu jsou Ukrajinci nazýváni i jejich předkové, kteří si říkali jinak(Citation: 4067).
+
+    V roce 1648 Ukrajinci povstali proti Republice obou národů a vytvořili svůj stát, Hetmanát, v čele s voleným vládcem, hetmanem(Citation: 194)(Citation: 186)(Citation: 4067)(Citation: 142).
+    V roce 1654 uzavřelo Moskevské carství s Hetmanátem [spojenectví](/campaigns/C0001/) pro válku proti Republice obou národů a umístilo v Kyjevě svou vojenskou posádku(Citation: 192)(Citation: 196)(Citation: 4067).
+    O tři roky později Moskevské carství požadovalo, aby s ním byla volba hetmana dohodnuta, i když ve smlouvě o spojenectví nic takového nebylo(Citation: 4067).
+    Ukrajinští kozáci si vládce zvolili sami a v roce 1658 carská vojska poprvé [napadla Hetmanát](/procedures/C0003.T0019/)(Citation: 4067)(Citation: 193).
+    O devět let později Moskevské carství ukončilo válku proti Republice obou národů příměřím a [rozdělilo si s ní zemi Hetmanátu](/procedures/C0005.T0039/) podél řeky Dněpr, čímž porušilo smlouvu o spojenectví s Ukrajinci(Citation: 185).
+    V roce 1707, ve válce proti Švédsku, Moskevské carství odmítlo Hetmanát bránit, i když se k tomu zavázalo, a nařídilo pálit jeho vesnice, aby nepřipadly Švédům(Citation: 3)(Citation: 4).
+    Proto v roce 1708 hetman Ivan Mazepa [přešel na stranu Švédska](/campaigns/C0012/)(Citation: 3)(Citation: 194)(Citation: 4067).
+    Carská armáda [vypálila hlavní město Hetmanátu, Baturyn](/procedures/C0012.T0118/), a zabila v něm asi 15 tisíc lidí: obránce i všechny obyvatele města, včetně žen a dětí(Citation: 3)(Citation: 185).
+    O rok později carská armáda [porazila kozáky Ivana Mazepy](/campaigns/C0015/) a švédská vojska(Citation: 194).
+    Ale za půl století válek proti Ukrajincům, od roku 1658, se Moskevské carství nedokázalo zmocnit země ukrajinského národa(Citation: 193)(Citation: 156)(Citation: 185).
+    Carské vojenské posádky stály jen v Kyjevě a ve městech na východ od Dněpru(Citation: 193)(Citation: 156)(Citation: 185).
+
+    V roce 1764 [Ruské impérium](/groups/G0009/) [sesadilo hetmana](/campaigns/C0030/), nedovolilo zvolit nového a poslalo místo něj svého dosazence(Citation: 145)(Citation: 144)(Citation: 186).
+    O osm let později Rakousko okupovalo západ dnešní Ukrajiny, Halič(Citation: 4067).
+    Do roku 1795 se Ruské impérium [zmocnilo zemí dnešní Ukrajiny](/procedures/C0037.T0017/) na západ od Dněpru(Citation: 4067).
+    Teprve tehdy, více než 130 let po prvním útoku Moskevského carství, se impérium dokázalo zmocnit větší části země ukrajinského národa v hranicích dnešní Ukrajiny(Citation: 195)(Citation: 4067).
+
+    Ruské impérium vytlačovalo jazyk Ukrajinců a [vykořisťovalo zdroje](/procedures/C0066.T0102/) jejich země, včetně obilí a uhlí(Citation: 151)(Citation: 196)(Citation: 189).
+    V roce 1863 ministr vnitra impéria Valujev [zakázal tisknout v ukrajinštině](/procedures/C0046.T0113.001/) učebnice a knihy pro lid(Citation: 151).
+    Ministr napsal cenzorům, že ukrajinský jazyk [„nebyl, není a být nemůže“](/procedures/C0046.T0010/), a připsal tato slova většině Ukrajinců(Citation: 151).
+    Do roku 1913 pocházelo více než 40 % obilí, které impérium prodávalo do jiných zemí, z území dnešní Ukrajiny(Citation: 196) a více než 70 % uhlí těžilo impérium na jejím východě, na Donbasu(Citation: 189).
+
+    V roce 1917 byl v hlavním městě Ruského impéria svržen císař Mikuláš II. a o osm měsíců později strana bolševiků svrhla vládu, která ho nahradila(Citation: 4067).
+    Ukrajinci vládu bolševiků neuznali a vytvořili svůj stát, Ukrajinskou lidovou republiku(Citation: 334)(Citation: 4067).
+    [Sovětské Rusko](/groups/G0013/), stát bolševiků, [ji napadlo](/campaigns/C0072/) ještě téhož roku(Citation: 4067).
+    Následujícího roku, když se rozpadalo Rakousko-Uhersko, vytvořili Ukrajinci na západě dnešní Ukrajiny svůj stát, Západoukrajinskou lidovou republiku(Citation: 4067).
+    V roce 1919 obě ukrajinské republiky vyhlásily sjednocení(Citation: 4067).
+    Téhož roku se Polsko ve válce proti Ukrajincům zmocnilo západu dnešní Ukrajiny(Citation: 197)(Citation: 4067).
+    Tři roky Ukrajinci bojovali za svobodu a teprve v roce 1920 se Sovětské Rusko dokázalo [zmocnit větší části dnešní Ukrajiny](/procedures/C0104.T0019/)(Citation: 22)(Citation: 25)(Citation: 4067).
+
+    Sovětské Rusko a [SSSR](/groups/G0010/) třikrát mořily národ hladem, braly mu obilí a prodávaly ho do jiných zemí(Citation: 186)(Citation: 235)(Citation: 25)(Citation: 4124)(Citation: 4067).
+    V letech 1921-1923, v době sucha, Sovětské Rusko bralo ukrajinským rolníkům obilí a hladem zemřelo až 350 tisíc lidí(Citation: 186)(Citation: 4067).
+    Z úrody roku 1931 vzal Sovětský svaz ukrajinským vesnicím tolik obilí, že další rok Ukrajina znovu hladověla(Citation: 22).
+    Od konce roku 1932 SSSR při prohlídkách [bral rolníkům všechno jídlo](/procedures/C0078.T0121/)(Citation: 4125)(Citation: 22).
+    Aby Sovětský svaz donutil vesnice vydat obilí, [přestal tam dovážet potraviny](/procedures/C0078.T0108/)(Citation: 186)(Citation: 4124)(Citation: 22).
+    SSSR zakázal žít ve městech bez vnitřního pasu, rolníkům pasy nevydal a ty, kdo odjížděli z hladovějících vesnic, [zadržoval a pod stráží vracel domů](/procedures/C0078.T0107/)(Citation: 22)(Citation: 4067)(Citation: 235).
+    Kvůli tomuto umělému hladomoru, [Holodomoru z let 1932-1933](/campaigns/C0078/), zemřelo od 3,5 do více než 7 milionů lidí(Citation: 22)(Citation: 4067)(Citation: 4125)(Citation: 4127).
+    V letech 1946-1947 Sovětský svaz mořil národ hladem potřetí(Citation: 186) a zemřelo od 1 do 2,8 milionu lidí(Citation: 186)(Citation: 4123).
+
+    V roce 1939 se Sovětský svaz [spolčil s nacistickým Německem](/procedures/C0081.T0039/), napadl Polsko a [okupoval západ dnešní Ukrajiny](/procedures/C0081.T0019/)(Citation: 4067).
+    O dva roky později okupovalo Ukrajinu Německo a v roce 1944 se jí SSSR znovu zmocnil(Citation: 4067).
+    [Ukrajinská povstalecká armáda](/campaigns/C0084/) a ozbrojené podzemí bojovaly za nezávislost ještě 16 let(Citation: 4067).
+    SSSR jim říkal „banderovci“(Citation: 4122).
+    V letech 1944-1952 Sovětský svaz [vysídlil ze západu Ukrajiny](/procedures/C0084.T0127/) více než 200 tisíc lidí(Citation: 191)(Citation: 186) na Ural, na Sibiř a na území dnešního Kazachstánu(Citation: 620).
+    Osm z deseti vysídlených bylo z rodin bojovníků za nezávislost a těch, které SSSR prohlásil za jejich stoupence(Citation: 191)(Citation: 620).
+    SSSR [nutil vysídlené](/procedures/C0084.T0057/) kácet les, těžit uhlí, pracovat v kolchozech(Citation: 605)(Citation: 620).
+    Více než čtvrtina lidí poslaných na Sibiř zahynula na nemoci a kvůli těžkým životním podmínkám(Citation: 620)(Citation: 186).
+    Sovětský svaz zakázal vysídleným jet domů, ale více než 45 tisíc lidí se vrátilo(Citation: 620).
+
+    SSSR falšoval dějiny Ukrajinců(Citation: 171)(Citation: 213).
+    K 300. výročí vojenského spojenectví z roku 1654 SSSR nařídil historikům, aby ho nazývali [„znovusjednocením Ukrajiny s Ruskem“](/procedures/C0087.T0004/)(Citation: 171)(Citation: 4067).
+    Více než půl století Sovětský svaz Holodomor popíral a potom ho svedl na sucho(Citation: 213).
+    V roce 2022 Evropský parlament uznal Holodomor za genocidu, kterou SSSR spáchal na ukrajinském národě(Citation: 4143).
+
+    V roce 1991, když se rozpadal SSSR, vyhlásil parlament Ukrajiny nezávislost a v referendu ji podpořilo více než 90 % účastníků(Citation: 185).
+    O rok později [Rusko](/groups/G0011/) tajně a bez souhlasu Ukrajiny odvezlo část jejích jaderných zbraní a v roce 1994 donutilo Ukrajinu odevzdat zbytek, třetí největší arzenál na světě(Citation: 4067)(Citation: 4126).
+    Za to se Rusko spolu s USA a Velkou Británií zavázalo v Budapešťském memorandu, že proti Ukrajině nepoužije sílu(Citation: 4067).
+    O tři roky později Rusko vzalo Ukrajině za její dluhy část lodí a letadel(Citation: 4067)(Citation: 4128) a pronajalo si základny pro své loďstvo na Krymu(Citation: 4067)(Citation: 2338).
+    V roce 1999 Rusko vzalo Ukrajině za dluh za plyn 11 strategických bombardérů a více než 500 střel s plochou dráhou letu a od roku 2022 tyto zbraně používá k ostřelování ukrajinských měst<!-- [ostřelování ukrajinských měst](/procedures/C0128.T0165/) -->(Citation: 4133)(Citation: 4131)(Citation: 4138)(Citation: 4130)(Citation: 4134).
+    V roce 2013 proruský prezident Janukovyč odmítl podepsat dohodu o přidružení k Evropské unii a Ukrajinci zahájili Revoluci důstojnosti(Citation: 213)(Citation: 4067).
+    V roce 2014 donutili Janukovyče uprchnout ze země a Ukrajina podepsala dohodu(Citation: 4067)(Citation: 213).
+    Rusko vojsky z pronajatých základen loďstva zabralo ukrajinský Krym<!-- [zabralo ukrajinský Krym](/procedures/C0127.T0019/) -->(Citation: 202)(Citation: 2338)(Citation: 4067), navzdory Budapešťskému memorandu(Citation: 4067).
+    Rusko napadlo Donbas na východě Ukrajiny pod hlavičkou dvou loutkových „lidových republik“<!-- [loutkových „lidových republik“](/procedures/C0127.T0037/) --> a potom tam vtrhlo s vlastní armádou<!-- [tam vtrhlo s vlastní armádou](/campaigns/C0127/) -->(Citation: 2329)(Citation: 2333).
+    Aby ospravedlnilo válku, Rusko tvrdí, že v Ukrajině vládnou „neonacisté“<!-- [„neonacisté“](/procedures/C0127.T0006/) -->(Citation: 3273)(Citation: 2416) a že Rusové a Ukrajinci jsou [„jeden národ“](/procedures/C0102.T0004/)(Citation: 245).
+    V roce 2022 ruská armáda otevřeně vtrhla do Ukrajiny<!-- [otevřeně vtrhla do Ukrajiny](/campaigns/C0128/) -->(Citation: 221)(Citation: 2329) a válka se stala největší v Evropě od druhé světové války(Citation: 2)(Citation: 4174)(Citation: 2719).
+    Ozbrojené síly Ukrajiny nedovolily Rusku zmocnit se země<!-- [zmocnit se země](/procedures/C0128.T0019/) -->(Citation: 3196)(Citation: 473).
+    Ruská vojska zničila nejméně 32 měst a vesnic, ve kterých žilo více než 240 tisíc lidí(Citation: 4180)(Citation: 3156)(Citation: 2710)(Citation: 4175)(Citation: 4176)(Citation: 4177)(Citation: 4181)(Citation: 4182).
+    Rusko vzalo Ukrajině největší jadernou elektrárnu v Evropě, Záporožskou, a předalo ji své státní korporaci Rosatom<!-- [předalo ji své státní korporaci Rosatom](/procedures/C0128.T0036/) -->(Citation: 2208)(Citation: 2239)(Citation: 3372).
+
+    Od roku 2014 Rusko zabilo více než 100 tisíc Ukrajinců(Citation: 4129)(Citation: 4140)(Citation: 4142)(Citation: 4141).
+    Ruská armáda útočí na města Ukrajiny raketami, drony, leteckými pumami a ničí domy a nemocnice<!-- [ničí domy a nemocnice](/procedures/C0128.T0105/) -->(Citation: 2211)(Citation: 358)(Citation: 2243).
+    V prosinci 2026 Rusko vypouští proti Ukrajině více než 1700 útočných dronů týdně(Citation: 4183)(Citation: 4184).
+    Rusko ostřeluje ukrajinské elektrárny, kvůli čemuž po celé zemi dochází k nouzovým odstávkám elektřiny a topení(Citation: 2230)(Citation: 221)(Citation: 358).
+    V roce 2022 parlament Ukrajiny odsoudil tyto údery jako energetický terorismus a Evropský parlament je uznal za snahu Ruska, aby Ukrajinci umírali mrazem(Citation: 4185)(Citation: 4186)(Citation: 4143).
+    Na uchvácené zemi Rusko střílí<!-- [střílí](/procedures/C0128.T0104/) -->(Citation: 2349)(Citation: 1596), unáší<!-- [unáší](/procedures/C0128.T0053/) --> a mučí<!-- [mučí](/procedures/C0128.T0162.004/) --> Ukrajince(Citation: 1592)(Citation: 2211).
+    Komise OSN uznala únosy a mučení za zločiny proti lidskosti(Citation: 1592).
+    Rusko násilím bere do své armády občany Ukrajiny na okupovaných územích a nutí je bojovat proti vlastní zemi(Citation: 2281)(Citation: 2306)(Citation: 2286)(Citation: 2298).
+    V zabraných městech a vesnicích Rusko nařídilo ukrajinským školákům poslouchat při vyučování jeho propagandu a učit se střílet a za odmítnutí hrozí, že je vezme rodičům(Citation: 2298)(Citation: 4146).
+    Od roku 2022 Rusko uneslo<!-- [uneslo](/procedures/C0128.T0125/) --> více než 20 tisíc ukrajinských dětí(Citation: 4139).
+    Ukrajina dokázala vrátit domů méně než 3 tisíce z nich(Citation: 4139), protože Rusko nesděluje příbuzným, kam odvezlo ostatní, a předává je ruským rodinám(Citation: 2213).
+    V roce 2026 Rusko okupuje asi pětinu Ukrajiny(Citation: 473)(Citation: 4135) a odváží odtud obilí, uhlí, železnou rudu(Citation: 609)(Citation: 4145)(Citation: 4144).
+    Ozbrojené síly Ukrajiny drží frontu dlouhou více než 1200 kilometrů(Citation: 4178)(Citation: 4179).
+    Ukrajinci dál bojují za svou nezávislost(Citation: 2329).
+  en: |-
+    Ukrainians are a people whose land stretches from the Carpathian Mountains to the Black Sea and the Sea of Azov; their ancestors have lived on it since the middle of the 1st millennium CE(Citation: 4061)(Citation: 4067).
+    As of 2019, there were about 46 million of them worldwide(Citation: 4067).
+    Around the 12th century, their ancestors began to call themselves Rusyns, after Rus, a state of the 9th-13th centuries with its capital in Kyiv(Citation: 196)(Citation: 192)(Citation: 4067).
+    The [Tsardom of Muscovy](/groups/G0008/) appropriated the name of Rus, which is where the word "Russia" comes from(Citation: 196), and from the 17th century called Ukrainians the "Little Russian people"(Citation: 334).
+    The word "Ukrainians" became the common name of the people in the 19th and early 20th centuries(Citation: 4067).
+    In this text, their ancestors, who called themselves by other names, are also called Ukrainians(Citation: 4067).
+
+    In 1648, Ukrainians rose up against the Polish-Lithuanian Commonwealth and created their own state, the Hetmanate, headed by an elected ruler, the hetman(Citation: 194)(Citation: 186)(Citation: 4067)(Citation: 142).
+    In 1654, the Tsardom of Muscovy concluded [an alliance](/campaigns/C0001/) with the Hetmanate for war against the Polish-Lithuanian Commonwealth and stationed its military garrison in Kyiv(Citation: 192)(Citation: 196)(Citation: 4067).
+    Three years later, the Tsardom of Muscovy demanded that the choice of hetman be agreed with it, although the treaty of alliance said nothing of the kind(Citation: 4067).
+    The Ukrainian Cossacks chose their ruler themselves, and in 1658 the tsar's troops [attacked the Hetmanate](/procedures/C0003.T0019/) for the first time(Citation: 4067)(Citation: 193).
+    Nine years later, the Tsardom of Muscovy ended its war against the Polish-Lithuanian Commonwealth with a truce and [divided the land of the Hetmanate with it](/procedures/C0005.T0039/) along the Dnipro River, breaking the treaty of alliance with Ukrainians(Citation: 185).
+    In 1707, during the war against Sweden, the Tsardom of Muscovy refused to defend the Hetmanate, although it had pledged to do so, and ordered its villages burned so that the Swedes would not get them(Citation: 3)(Citation: 4).
+    That is why, in 1708, Hetman Ivan Mazepa [went over to the side of Sweden](/campaigns/C0012/)(Citation: 3)(Citation: 194)(Citation: 4067).
+    The tsar's army [burned Baturyn, the capital of the Hetmanate](/procedures/C0012.T0118/), and killed about 15 thousand people there: its defenders and all the townspeople, including women and children(Citation: 3)(Citation: 185).
+    The following year, the tsar's army [defeated Ivan Mazepa's Cossacks](/campaigns/C0015/) and the Swedish troops(Citation: 194).
+    But in half a century of wars against Ukrainians, from 1658 on, the Tsardom of Muscovy was unable to seize the land of the Ukrainian people(Citation: 193)(Citation: 156)(Citation: 185).
+    The tsar's military garrisons stood only in Kyiv and in towns east of the Dnipro(Citation: 193)(Citation: 156)(Citation: 185).
+
+    In 1764, the [Russian Empire](/groups/G0009/) [removed the hetman](/campaigns/C0030/), did not allow a new one to be elected, and sent its own appointee in his place(Citation: 145)(Citation: 144)(Citation: 186).
+    Eight years later, Austria occupied the west of present-day Ukraine, Galicia(Citation: 4067).
+    By 1795, the Russian Empire had [seized the lands of present-day Ukraine](/procedures/C0037.T0017/) west of the Dnipro(Citation: 4067).
+    Only then, more than 130 years after the first attack by the Tsardom of Muscovy, was the empire able to seize most of the land of the Ukrainian people within the borders of present-day Ukraine(Citation: 195)(Citation: 4067).
+
+    The Russian Empire pushed out the language of Ukrainians and [exploited the resources](/procedures/C0066.T0102/) of their land, including grain and coal(Citation: 151)(Citation: 196)(Citation: 189).
+    In 1863, Valuev, the empire's minister of internal affairs, [banned the printing in Ukrainian](/procedures/C0046.T0113.001/) of textbooks and books for the common people(Citation: 151).
+    The minister wrote to the censors that there ["was not, is not, and cannot be"](/procedures/C0046.T0010/) a Ukrainian language, and attributed these words to the majority of Ukrainians(Citation: 151).
+    By 1913, more than 40% of the grain that the empire sold to other countries came from the lands of present-day Ukraine(Citation: 196), and the empire mined more than 70% of its coal in the east of these lands, in the Donbas(Citation: 189).
+
+    In 1917, Emperor Nicholas II was overthrown in the capital of the Russian Empire, and eight months later the Bolshevik party overthrew the government that had replaced him(Citation: 4067).
+    Ukrainians did not recognize the Bolshevik government and created their own state, the Ukrainian People's Republic(Citation: 334)(Citation: 4067).
+    [Soviet Russia](/groups/G0013/), the state of the Bolsheviks, [attacked it](/campaigns/C0072/) that same year(Citation: 4067).
+    The following year, as Austria-Hungary was falling apart, Ukrainians in the west of present-day Ukraine created their own state, the West Ukrainian People's Republic(Citation: 4067).
+    In 1919, the two Ukrainian republics declared their unification(Citation: 4067).
+    That same year, Poland, in a war against Ukrainians, seized the west of present-day Ukraine(Citation: 197)(Citation: 4067).
+    For three years Ukrainians fought for freedom, and only in 1920 was Soviet Russia able to [seize most of present-day Ukraine](/procedures/C0104.T0019/)(Citation: 22)(Citation: 25)(Citation: 4067).
+
+    Soviet Russia and the [USSR](/groups/G0010/) starved the people three times, taking away their grain and selling it to other countries(Citation: 186)(Citation: 235)(Citation: 25)(Citation: 4124)(Citation: 4067).
+    In 1921-1923, during a drought, Soviet Russia took grain away from Ukrainian peasants, and up to 350 thousand people died of hunger(Citation: 186)(Citation: 4067).
+    From the harvest of 1931, the Soviet Union took so much grain from Ukrainian villages that the next year Ukraine was starving again(Citation: 22).
+    From late 1932, the USSR searched peasants' homes and [took away all their food](/procedures/C0078.T0121/)(Citation: 4125)(Citation: 22).
+    To force the villages to give up their grain, the Soviet Union [stopped delivering food to them](/procedures/C0078.T0108/)(Citation: 186)(Citation: 4124)(Citation: 22).
+    The USSR forbade people to live in cities without an internal passport, did not issue passports to peasants, and [detained those who left the starving villages and sent them back home under guard](/procedures/C0078.T0107/)(Citation: 22)(Citation: 4067)(Citation: 235).
+    This man-made famine, [the Holodomor of 1932-1933](/campaigns/C0078/), killed from 3.5 to more than 7 million people(Citation: 22)(Citation: 4067)(Citation: 4125)(Citation: 4127).
+    In 1946-1947, the Soviet Union starved the people for the third time(Citation: 186), and from 1 to 2.8 million people died(Citation: 186)(Citation: 4123).
+
+    In 1939, the Soviet Union, [in collusion with Nazi Germany](/procedures/C0081.T0039/), attacked Poland and [occupied the west of present-day Ukraine](/procedures/C0081.T0019/)(Citation: 4067).
+    Two years later, Germany occupied Ukraine, and in 1944 the USSR seized it again(Citation: 4067).
+    The [Ukrainian Insurgent Army](/campaigns/C0084/) and the armed underground fought for independence for another 16 years(Citation: 4067).
+    The USSR called them "Banderites"(Citation: 4122).
+    From 1944 to 1952, the Soviet Union [deported more than 200 thousand people from the west of Ukraine](/procedures/C0084.T0127/)(Citation: 191)(Citation: 186) to the Urals, to Siberia and to the territory of present-day Kazakhstan(Citation: 620).
+    Eight out of ten of the deported came from the families of fighters for independence and of those whom the USSR declared to be their supporters(Citation: 191)(Citation: 620).
+    The USSR [forced the deported](/procedures/C0084.T0057/) to fell timber, mine coal, work on collective farms(Citation: 605)(Citation: 620).
+    More than a quarter of those sent to Siberia perished from disease and harsh living conditions(Citation: 620)(Citation: 186).
+    The Soviet Union forbade the deported to go home, but more than 45 thousand people returned(Citation: 620).
+
+    The USSR falsified the history of Ukrainians(Citation: 171)(Citation: 213).
+    For the 300th anniversary of the military alliance of 1654, the USSR obliged historians to call it the ["reunification of Ukraine with Russia"](/procedures/C0087.T0004/)(Citation: 171)(Citation: 4067).
+    For more than half a century, the Soviet Union denied the Holodomor, and then blamed it on drought(Citation: 213).
+    In 2022, the European Parliament recognized the Holodomor as a genocide committed by the USSR against the Ukrainian people(Citation: 4143).
+
+    In 1991, as the USSR was falling apart, the parliament of Ukraine declared independence, and in a referendum more than 90% of those who voted supported it(Citation: 185).
+    A year later, [Russia](/groups/G0011/) secretly, without Ukraine's consent, took away part of Ukraine's nuclear weapons, and in 1994 it forced Ukraine to hand over the rest, the third-largest arsenal in the world(Citation: 4067)(Citation: 4126).
+    For this, Russia, together with the United States and the United Kingdom, undertook in the Budapest Memorandum not to use force against Ukraine(Citation: 4067).
+    Three years later, Russia took part of Ukraine's ships and aircraft as payment for Ukraine's debts(Citation: 4067)(Citation: 4128) and leased bases for its fleet in Crimea(Citation: 4067)(Citation: 2338).
+    In 1999, Russia took 11 strategic bombers and more than 500 cruise missiles from Ukraine for a gas debt, and since 2022 it has been using these weapons to bombard Ukrainian cities<!-- [bombard Ukrainian cities](/procedures/C0128.T0165/) -->(Citation: 4133)(Citation: 4131)(Citation: 4138)(Citation: 4130)(Citation: 4134).
+    In 2013, the pro-Russian president Yanukovych refused to sign the association agreement with the European Union, and Ukrainians began the Revolution of Dignity(Citation: 213)(Citation: 4067).
+    In 2014, they forced Yanukovych to flee the country, and Ukraine signed the agreement(Citation: 4067)(Citation: 213).
+    With troops from the leased fleet bases, Russia seized Ukrainian Crimea<!-- [seized Ukrainian Crimea](/procedures/C0127.T0019/) -->(Citation: 202)(Citation: 2338)(Citation: 4067), in violation of the Budapest Memorandum(Citation: 4067).
+    Russia attacked the Donbas in the east of Ukraine under the name of two puppet "people's republics"<!-- [puppet "people's republics"](/procedures/C0127.T0037/) -->, and then invaded it with its own army<!-- [invaded it with its own army](/campaigns/C0127/) -->(Citation: 2329)(Citation: 2333).
+    To justify the war, Russia claims that "neo-Nazis"<!-- ["neo-Nazis"](/procedures/C0127.T0006/) --> rule in Ukraine(Citation: 3273)(Citation: 2416) and that Russians and Ukrainians are ["one people"](/procedures/C0102.T0004/)(Citation: 245).
+    In 2022, the Russian army openly invaded Ukraine<!-- [openly invaded Ukraine](/campaigns/C0128/) -->(Citation: 221)(Citation: 2329), and the war became the largest in Europe since World War II(Citation: 2)(Citation: 4174)(Citation: 2719).
+    The Armed Forces of Ukraine did not let Russia seize the country<!-- [seize the country](/procedures/C0128.T0019/) -->(Citation: 3196)(Citation: 473).
+    Russian troops destroyed at least 32 towns and villages where more than 240 thousand people lived(Citation: 4180)(Citation: 3156)(Citation: 2710)(Citation: 4175)(Citation: 4176)(Citation: 4177)(Citation: 4181)(Citation: 4182).
+    Russia took the Zaporizhzhia Nuclear Power Plant, the largest in Europe, from Ukraine and handed it over to its state corporation Rosatom<!-- [handed it over to its state corporation Rosatom](/procedures/C0128.T0036/) -->(Citation: 2208)(Citation: 2239)(Citation: 3372).
+
+    Since 2014, Russia has killed more than 100 thousand Ukrainians(Citation: 4129)(Citation: 4140)(Citation: 4142)(Citation: 4141).
+    The Russian army attacks the cities of Ukraine with missiles, drones and aerial bombs, and destroys homes and hospitals<!-- [destroys homes and hospitals](/procedures/C0128.T0105/) -->(Citation: 2211)(Citation: 358)(Citation: 2243).
+    In December 2026, Russia is launching more than 1700 attack drones a week against Ukraine(Citation: 4183)(Citation: 4184).
+    Russia bombards Ukrainian power plants, causing emergency electricity and heating outages across the country(Citation: 2230)(Citation: 221)(Citation: 358).
+    In 2022, the parliament of Ukraine condemned these strikes as energy terrorism, and the European Parliament recognized them as Russia's attempt to freeze Ukrainians to death(Citation: 4185)(Citation: 4186)(Citation: 4143).
+    On the land it has seized, Russia shoots<!-- [shoots](/procedures/C0128.T0104/) -->(Citation: 2349)(Citation: 1596), abducts<!-- [abducts](/procedures/C0128.T0053/) -->, and tortures<!-- [tortures](/procedures/C0128.T0162.004/) --> Ukrainians(Citation: 1592)(Citation: 2211).
+    A UN commission found the abductions and torture to be crimes against humanity(Citation: 1592).
+    Russia forcibly takes citizens of Ukraine in the occupied lands into its army and makes them fight against their own country(Citation: 2281)(Citation: 2306)(Citation: 2286)(Citation: 2298).
+    In the towns and villages it has seized, Russia has obliged Ukrainian schoolchildren to listen to its propaganda in class and learn to shoot, and threatens to take them away from their parents if they refuse(Citation: 2298)(Citation: 4146).
+    Since 2022, Russia has abducted<!-- [abducted](/procedures/C0128.T0125/) --> more than 20 thousand Ukrainian children(Citation: 4139).
+    Ukraine has been able to bring home fewer than 3 thousand of them(Citation: 4139), because Russia does not tell relatives where it has taken the rest and places them with Russian families(Citation: 2213).
+    In 2026, Russia occupies about a fifth of Ukraine(Citation: 473)(Citation: 4135) and ships out its grain, coal, and iron ore(Citation: 609)(Citation: 4145)(Citation: 4144).
+    The Armed Forces of Ukraine are holding a front line more than 1200 kilometers long(Citation: 4178)(Citation: 4179).
+    Ukrainians continue to fight for their independence(Citation: 2329).
+  pl: |-
+    Ukraińcy to naród, którego ziemia rozciąga się od Karpat po Morze Czarne i Morze Azowskie, a ich przodkowie żyją na niej od połowy I tysiąclecia naszej ery(Citation: 4061)(Citation: 4067).
+    W 2019 roku było ich na całym świecie około 46 milionów(Citation: 4067).
+    Około XII wieku ich przodkowie zaczęli nazywać siebie Rusinami, od nazwy Rusi, państwa z IX-XIII wieku ze stolicą w Kijowie(Citation: 196)(Citation: 192)(Citation: 4067).
+    [Carstwo Moskiewskie](/groups/G0008/) przywłaszczyło sobie nazwę Rusi, stąd słowo „Rosja”(Citation: 196), a Ukraińców od XVII wieku nazywało „narodem małorosyjskim”(Citation: 334).
+    Słowo „Ukraińcy” stało się wspólną nazwą narodu w XIX i na początku XX wieku(Citation: 4067).
+    W tym tekście Ukraińcami nazwani są także ich przodkowie, którzy mówili o sobie inaczej(Citation: 4067).
+
+    W 1648 roku Ukraińcy powstali przeciwko Rzeczypospolitej i stworzyli własne państwo, Hetmańszczyznę, z obieralnym władcą, hetmanem, na czele(Citation: 194)(Citation: 186)(Citation: 4067)(Citation: 142).
+    W 1654 roku Carstwo Moskiewskie zawarło z Hetmańszczyzną [sojusz](/campaigns/C0001/) na wojnę przeciwko Rzeczypospolitej i umieściło w Kijowie swój garnizon wojskowy(Citation: 192)(Citation: 196)(Citation: 4067).
+    Trzy lata później Carstwo Moskiewskie zażądało, by uzgadniać z nim wybór hetmana, choć w umowie o sojuszu tego nie było(Citation: 4067).
+    Ukraińscy Kozacy wybrali władcę sami i w 1658 roku wojska carskie po raz pierwszy [napadły na Hetmańszczyznę](/procedures/C0003.T0019/)(Citation: 4067)(Citation: 193).
+    Dziewięć lat później Carstwo Moskiewskie zakończyło wojnę przeciwko Rzeczypospolitej rozejmem i [podzieliło się z nią ziemią Hetmańszczyzny](/procedures/C0005.T0039/) wzdłuż rzeki Dniepr, łamiąc umowę o sojuszu z Ukraińcami(Citation: 185).
+    W 1707 roku, w czasie wojny przeciwko Szwecji, Carstwo Moskiewskie odmówiło obrony Hetmańszczyzny, choć się do niej zobowiązało, i kazało palić jej wsie, żeby nie dostały się Szwedom(Citation: 3)(Citation: 4).
+    Dlatego w 1708 roku hetman Iwan Mazepa [przeszedł na stronę Szwecji](/campaigns/C0012/)(Citation: 3)(Citation: 194)(Citation: 4067).
+    Armia carska [spaliła stolicę Hetmańszczyzny, Baturyn](/procedures/C0012.T0118/), i zabiła w nim około 15 tysięcy ludzi: obrońców i wszystkich mieszkańców miasta, wraz z kobietami i dziećmi(Citation: 3)(Citation: 185).
+    Rok później armia carska [rozbiła Kozaków Iwana Mazepy](/campaigns/C0015/) i wojska szwedzkie(Citation: 194).
+    Ale przez pół wieku wojen przeciwko Ukraińcom, od 1658 roku, Carstwo Moskiewskie nie zdołało zagarnąć ziemi narodu ukraińskiego(Citation: 193)(Citation: 156)(Citation: 185).
+    Carskie garnizony wojskowe stały tylko w Kijowie i w miastach na wschód od Dniepru(Citation: 193)(Citation: 156)(Citation: 185).
+
+    W 1764 roku [Imperium Rosyjskie](/groups/G0009/) [usunęło hetmana](/campaigns/C0030/), nie pozwoliło wybrać nowego i przysłało na jego miejsce swojego nominata(Citation: 145)(Citation: 144)(Citation: 186).
+    Osiem lat później Austria rozpoczęła okupację zachodu dzisiejszej Ukrainy, Galicji(Citation: 4067).
+    Do 1795 roku Imperium Rosyjskie [zagarnęło ziemie dzisiejszej Ukrainy](/procedures/C0037.T0017/) na zachód od Dniepru(Citation: 4067).
+    Dopiero wtedy, ponad 130 lat po pierwszym napadzie Carstwa Moskiewskiego, imperium zdołało zagarnąć większą część ziemi narodu ukraińskiego w granicach dzisiejszej Ukrainy(Citation: 195)(Citation: 4067).
+
+    Imperium Rosyjskie wypierało język Ukraińców i [eksploatowało zasoby](/procedures/C0066.T0102/) ich ziemi, w tym zboże i węgiel(Citation: 151)(Citation: 196)(Citation: 189).
+    W 1863 roku minister spraw wewnętrznych imperium Wałujew [zakazał drukować po ukraińsku](/procedures/C0046.T0113.001/) podręczniki i książki dla ludu(Citation: 151).
+    Minister napisał do cenzorów, że języka ukraińskiego [„nie było, nie ma i być nie może”](/procedures/C0046.T0010/), i przypisał te słowa większości Ukraińców(Citation: 151).
+    Do 1913 roku ponad 40% zboża, które imperium sprzedawało do innych krajów, pochodziło z ziem dzisiejszej Ukrainy(Citation: 196), a ponad 70% węgla imperium wydobywało na jej wschodzie, w Donbasie(Citation: 189).
+
+    W 1917 roku w stolicy Imperium Rosyjskiego obalono cesarza Mikołaja II, a osiem miesięcy później partia bolszewików obaliła rząd, który go zastąpił(Citation: 4067).
+    Ukraińcy nie uznali rządu bolszewików i stworzyli własne państwo, Ukraińską Republikę Ludową(Citation: 334)(Citation: 4067).
+    [Rosja Sowiecka](/groups/G0013/), państwo bolszewików, w tym samym roku [napadła na nią](/campaigns/C0072/)(Citation: 4067).
+    W następnym roku, gdy rozpadały się Austro-Węgry, Ukraińcy na zachodzie dzisiejszej Ukrainy stworzyli własne państwo, Zachodnioukraińską Republikę Ludową(Citation: 4067).
+    W 1919 roku obie ukraińskie republiki ogłosiły zjednoczenie(Citation: 4067).
+    W tym samym roku Polska w wojnie przeciwko Ukraińcom zagarnęła zachód dzisiejszej Ukrainy(Citation: 197)(Citation: 4067).
+    Przez trzy lata Ukraińcy walczyli o wolność i dopiero w 1920 roku Rosja Sowiecka zdołała [zagarnąć większą część dzisiejszej Ukrainy](/procedures/C0104.T0019/)(Citation: 22)(Citation: 25)(Citation: 4067).
+
+    Rosja Sowiecka i [ZSRR](/groups/G0010/) trzy razy morzyły naród głodem, odbierając zboże i sprzedając je do innych krajów(Citation: 186)(Citation: 235)(Citation: 25)(Citation: 4124)(Citation: 4067).
+    W latach 1921-1923, w czasie suszy, Rosja Sowiecka odbierała ukraińskim chłopom zboże i z głodu zmarło do 350 tysięcy ludzi(Citation: 186)(Citation: 4067).
+    Ze zbiorów 1931 roku Związek Sowiecki zabrał ukraińskim wsiom tyle zboża, że w następnym roku Ukraina znów głodowała(Citation: 22).
+    Od końca 1932 roku ZSRR podczas rewizji [odbierał chłopom całą żywność](/procedures/C0078.T0121/)(Citation: 4125)(Citation: 22).
+    Aby zmusić wsie do oddania zboża, Związek Sowiecki [przestał dowozić tam żywność](/procedures/C0078.T0108/)(Citation: 186)(Citation: 4124)(Citation: 22).
+    ZSRR zakazał mieszkać w miastach bez paszportu wewnętrznego, nie wydał paszportów chłopom, a tych, którzy wyjeżdżali z głodujących wsi, [zatrzymywał i pod strażą odsyłał do domu](/procedures/C0078.T0107/)(Citation: 22)(Citation: 4067)(Citation: 235).
+    Z powodu tego sztucznego głodu, [Hołodomoru z lat 1932-1933](/campaigns/C0078/), zmarło od 3,5 do ponad 7 milionów ludzi(Citation: 22)(Citation: 4067)(Citation: 4125)(Citation: 4127).
+    W latach 1946-1947 Związek Sowiecki po raz trzeci morzył naród głodem(Citation: 186) i zmarło od 1 do 2,8 miliona ludzi(Citation: 186)(Citation: 4123).
+
+    W 1939 roku Związek Sowiecki [w zmowie z nazistowskimi Niemcami](/procedures/C0081.T0039/) napadł na Polskę i [rozpoczął okupację zachodu dzisiejszej Ukrainy](/procedures/C0081.T0019/)(Citation: 4067).
+    Dwa lata później Niemcy rozpoczęły okupację Ukrainy, a w 1944 roku ZSRR znów ją zagarnął(Citation: 4067).
+    [Ukraińska Powstańcza Armia](/campaigns/C0084/) i zbrojne podziemie jeszcze przez 16 lat walczyły o niepodległość(Citation: 4067).
+    ZSRR nazywał ich „banderowcami”(Citation: 4122).
+    W latach 1944-1952 Związek Sowiecki [wysiedlił z zachodu Ukrainy](/procedures/C0084.T0127/) ponad 200 tysięcy ludzi(Citation: 191)(Citation: 186) na Ural, na Syberię i na terytorium dzisiejszego Kazachstanu(Citation: 620).
+    Ośmiu na dziesięciu wysiedlonych pochodziło z rodzin bojowników o niepodległość i tych, których ZSRR ogłosił ich zwolennikami(Citation: 191)(Citation: 620).
+    ZSRR [zmuszał wysiedlonych](/procedures/C0084.T0057/), by ścinali drzewa, wydobywali węgiel, pracowali w kołchozach(Citation: 605)(Citation: 620).
+    Ponad jedna czwarta wysłanych na Syberię zginęła z powodu chorób i ciężkich warunków życia(Citation: 620)(Citation: 186).
+    Związek Sowiecki zabronił wysiedlonym jechać do domu, ale ponad 45 tysięcy ludzi wróciło(Citation: 620).
+
+    ZSRR fałszował historię Ukraińców(Citation: 171)(Citation: 213).
+    Na 300-lecie sojuszu wojskowego z 1654 roku ZSRR zobowiązał historyków, by nazywali go [„ponownym zjednoczeniem Ukrainy z Rosją”](/procedures/C0087.T0004/)(Citation: 171)(Citation: 4067).
+    Przez ponad pół wieku Związek Sowiecki zaprzeczał Hołodomorowi, a potem zrzucił winę za niego na suszę(Citation: 213).
+    W 2022 roku Parlament Europejski uznał Hołodomor za ludobójstwo popełnione przez ZSRR na narodzie ukraińskim(Citation: 4143).
+
+    W 1991 roku, gdy rozpadał się ZSRR, parlament Ukrainy ogłosił niepodległość, a w referendum poparło ją ponad 90% uczestników(Citation: 185).
+    Rok później [Rosja](/groups/G0011/) potajemnie i bez zgody Ukrainy wywiozła część jej broni jądrowej, a w 1994 roku zmusiła Ukrainę do oddania reszty, trzeciego co do wielkości arsenału na świecie(Citation: 4067)(Citation: 4126).
+    Za to Rosja razem z USA i Wielką Brytanią zobowiązała się w memorandum budapeszteńskim nie używać siły przeciwko Ukrainie(Citation: 4067).
+    Trzy lata później Rosja zabrała na poczet długów Ukrainy część jej okrętów i samolotów(Citation: 4067)(Citation: 4128) i wzięła w dzierżawę bazy dla swojej floty na Krymie(Citation: 4067)(Citation: 2338).
+    W 1999 roku Rosja za dług za gaz zabrała Ukrainie 11 bombowców strategicznych i ponad 500 pocisków manewrujących, a od 2022 roku używa tej broni do ostrzału ukraińskich miast<!-- [ostrzału ukraińskich miast](/procedures/C0128.T0165/) -->(Citation: 4133)(Citation: 4131)(Citation: 4138)(Citation: 4130)(Citation: 4134).
+    W 2013 roku prorosyjski prezydent Janukowycz odmówił podpisania umowy stowarzyszeniowej z Unią Europejską i Ukraińcy rozpoczęli Rewolucję Godności(Citation: 213)(Citation: 4067).
+    W 2014 roku zmusili Janukowycza do ucieczki z kraju i Ukraina podpisała umowę(Citation: 4067)(Citation: 213).
+    Rosja wojskami z dzierżawionych baz floty zagarnęła ukraiński Krym<!-- [zagarnęła ukraiński Krym](/procedures/C0127.T0019/) -->(Citation: 202)(Citation: 2338)(Citation: 4067), wbrew memorandum budapeszteńskiemu(Citation: 4067).
+    Rosja napadła na Donbas na wschodzie Ukrainy pod szyldem dwóch marionetkowych „republik ludowych”<!-- [marionetkowych „republik ludowych”](/procedures/C0127.T0037/) -->, a potem wtargnęła tam z własną armią<!-- [wtargnęła tam z własną armią](/campaigns/C0127/) -->(Citation: 2329)(Citation: 2333).
+    Aby usprawiedliwić wojnę, Rosja twierdzi, jakoby w Ukrainie rządzili „neonaziści”<!-- [„neonaziści”](/procedures/C0127.T0006/) -->(Citation: 3273)(Citation: 2416), a Rosjanie i Ukraińcy byli [„jednym narodem”](/procedures/C0102.T0004/)(Citation: 245).
+    W 2022 roku armia rosyjska otwarcie najechała Ukrainę<!-- [otwarcie najechała Ukrainę](/campaigns/C0128/) -->(Citation: 221)(Citation: 2329) i wojna stała się największą w Europie od czasów drugiej wojny światowej(Citation: 2)(Citation: 4174)(Citation: 2719).
+    Siły Zbrojne Ukrainy nie pozwoliły Rosji zagarnąć kraju<!-- [zagarnąć kraju](/procedures/C0128.T0019/) -->(Citation: 3196)(Citation: 473).
+    Wojska rosyjskie zniszczyły co najmniej 32 miasta i wsie, w których mieszkało ponad 240 tysięcy ludzi(Citation: 4180)(Citation: 3156)(Citation: 2710)(Citation: 4175)(Citation: 4176)(Citation: 4177)(Citation: 4181)(Citation: 4182).
+    Rosja odebrała Ukrainie największą w Europie Zaporoską Elektrownię Jądrową i oddała ją swojej państwowej korporacji „Rosatom”<!-- [oddała ją swojej państwowej korporacji „Rosatom”](/procedures/C0128.T0036/) -->(Citation: 2208)(Citation: 2239)(Citation: 3372).
+
+    Od 2014 roku Rosja zabiła ponad 100 tysięcy Ukraińców(Citation: 4129)(Citation: 4140)(Citation: 4142)(Citation: 4141).
+    Armia rosyjska atakuje miasta Ukrainy rakietami, dronami, bombami lotniczymi i niszczy domy i szpitale<!-- [niszczy domy i szpitale](/procedures/C0128.T0105/) -->(Citation: 2211)(Citation: 358)(Citation: 2243).
+    W grudniu 2026 roku Rosja wystrzeliwuje przeciwko Ukrainie ponad 1700 dronów uderzeniowych tygodniowo(Citation: 4183)(Citation: 4184).
+    Rosja ostrzeliwuje ukraińskie elektrownie, przez co w całym kraju dochodzi do awaryjnych wyłączeń prądu i ogrzewania(Citation: 2230)(Citation: 221)(Citation: 358).
+    W 2022 roku parlament Ukrainy potępił te uderzenia jako terroryzm energetyczny, a Parlament Europejski uznał je za rosyjską próbę zamrożenia Ukraińców na śmierć(Citation: 4185)(Citation: 4186)(Citation: 4143).
+    Na zagarniętej ziemi Rosja rozstrzeliwuje<!-- [rozstrzeliwuje](/procedures/C0128.T0104/) -->(Citation: 2349)(Citation: 1596), porywa<!-- [porywa](/procedures/C0128.T0053/) --> i torturuje<!-- [torturuje](/procedures/C0128.T0162.004/) --> Ukraińców(Citation: 1592)(Citation: 2211).
+    Komisja ONZ uznała porwania i tortury za zbrodnie przeciwko ludzkości(Citation: 1592).
+    Rosja siłą wciela do swojej armii obywateli Ukrainy na okupowanych ziemiach i zmusza ich do walki przeciwko ojczystemu krajowi(Citation: 2281)(Citation: 2306)(Citation: 2286)(Citation: 2298).
+    W zagarniętych miastach i wsiach Rosja nakazała ukraińskim uczniom słuchać na lekcjach jej propagandy i uczyć się strzelać, a za odmowę grozi, że odbierze ich rodzicom(Citation: 2298)(Citation: 4146).
+    Od 2022 roku Rosja porwała<!-- [porwała](/procedures/C0128.T0125/) --> ponad 20 tysięcy ukraińskich dzieci(Citation: 4139).
+    Ukraina zdołała sprowadzić do domu mniej niż 3 tysiące z nich(Citation: 4139), bo Rosja nie informuje bliskich, dokąd wywiozła pozostałe, i oddaje je rosyjskim rodzinom(Citation: 2213).
+    W 2026 roku Rosja okupuje około jednej piątej Ukrainy(Citation: 473)(Citation: 4135) i wywozi stamtąd zboże, węgiel, rudę żelaza(Citation: 609)(Citation: 4145)(Citation: 4144).
+    Siły Zbrojne Ukrainy utrzymują front o długości ponad 1200 kilometrów(Citation: 4178)(Citation: 4179).
+    Ukraińcy nadal walczą o swoją niepodległość(Citation: 2329).
+  uk: |-
+    Українці - народ, чия земля лежить від Карпатських гір до Чорного й Азовського морів, їхні предки живуть на ній із середини I тисячоліття нашої ери(Citation: 4061)(Citation: 4067).
+    В усьому світі на 2019 рік їх близько 46 мільйонів(Citation: 4067).
+    Близько XII століття їхні предки стали звати себе русинами, за іменем Русі, держави IX-XIII століть зі столицею в Києві(Citation: 196)(Citation: 192)(Citation: 4067).
+    [Московське царство](/groups/G0008/) привласнило ім'я Русі, звідси слово «Росія»(Citation: 196), а українців із XVII століття звало «малоросійським народом»(Citation: 334).
+    Слово «українці» стало спільним іменем народу в XIX - на початку XX століття(Citation: 4067).
+    У цьому тексті українцями названо і їхніх предків, які звали себе інакше(Citation: 4067).
+
+    У 1648 році українці повстали проти Речі Посполитої й створили свою державу, Гетьманщину, на чолі з виборним правителем, гетьманом(Citation: 194)(Citation: 186)(Citation: 4067)(Citation: 142).
+    У 1654 році Московське царство уклало з Гетьманщиною [союз](/campaigns/C0001/) для війни проти Речі Посполитої й поставило в Києві свій військовий гарнізон(Citation: 192)(Citation: 196)(Citation: 4067).
+    Через три роки Московське царство зажадало погоджувати з ним вибір гетьмана, хоча в договорі про союз цього не було(Citation: 4067).
+    Українські козаки обрали правителя самі, і в 1658 році царські війська вперше [напали на Гетьманщину](/procedures/C0003.T0019/)(Citation: 4067)(Citation: 193).
+    Через дев'ять років Московське царство закінчило війну проти Речі Посполитої перемир'ям і [поділило з нею землю Гетьманщини](/procedures/C0005.T0039/) по річці Дніпро, порушивши договір про союз з українцями(Citation: 185).
+    У 1707 році, у війні проти Швеції, Московське царство відмовилося захищати Гетьманщину, хоча зобов'язалося це робити, і наказало палити її села, щоб вони не дісталися шведам(Citation: 3)(Citation: 4).
+    Тому в 1708 році гетьман Іван Мазепа [перейшов на бік Швеції](/campaigns/C0012/)(Citation: 3)(Citation: 194)(Citation: 4067).
+    Царська армія [спалила столицю Гетьманщини, Батурин](/procedures/C0012.T0118/), і вбила в ньому близько 15 тисяч людей: захисників і всіх містян, із жінками й дітьми(Citation: 3)(Citation: 185).
+    Наступного року царська армія [розбила козаків Івана Мазепи](/campaigns/C0015/) та шведські війська(Citation: 194).
+    Але за пів століття воєн проти українців, від 1658 року, Московське царство не змогло захопити землю українського народу(Citation: 193)(Citation: 156)(Citation: 185).
+    Царські військові гарнізони стояли тільки в Києві та в містах на схід від Дніпра(Citation: 193)(Citation: 156)(Citation: 185).
+
+    У 1764 році [Російська імперія](/groups/G0009/) [усунула гетьмана](/campaigns/C0030/), не дала обрати нового і прислала замість нього свого ставленика(Citation: 145)(Citation: 144)(Citation: 186).
+    Через вісім років Австрія окупувала захід нинішньої України, Галичину(Citation: 4067).
+    До 1795 року Російська імперія [захопила землі нинішньої України](/procedures/C0037.T0017/) на захід від Дніпра(Citation: 4067).
+    Лише тоді, більш ніж через 130 років після першого нападу Московського царства, імперія змогла захопити більшу частину землі українського народу в межах нинішньої України(Citation: 195)(Citation: 4067).
+
+    Російська імперія витісняла мову українців і [експлуатувала ресурси](/procedures/C0066.T0102/) їхньої землі, зокрема зерно та вугілля(Citation: 151)(Citation: 196)(Citation: 189).
+    У 1863 році міністр внутрішніх справ імперії Валуєв [заборонив друкувати українською мовою](/procedures/C0046.T0113.001/) підручники та книжки для народу(Citation: 151).
+    Міністр написав цензорам, що української мови [«не було, нема і бути не може»](/procedures/C0046.T0010/), і приписав ці слова більшості українців(Citation: 151).
+    До 1913 року понад 40% зерна, яке імперія продавала в інші країни, йшло із земель нинішньої України(Citation: 196), а понад 70% вугілля імперія видобувала на її сході, на Донбасі(Citation: 189).
+
+    У 1917 році в столиці Російської імперії повалили імператора Миколу II, а через вісім місяців партія більшовиків повалила уряд, який його змінив(Citation: 4067).
+    Українці не визнали уряду більшовиків і створили свою державу, Українську Народну Республіку(Citation: 334)(Citation: 4067).
+    [Радянська Росія](/groups/G0013/), держава більшовиків, того ж року [напала на неї](/campaigns/C0072/)(Citation: 4067).
+    Наступного року, коли розпадалася Австро-Угорщина, українці на заході нинішньої України створили свою державу, Західноукраїнську Народну Республіку(Citation: 4067).
+    У 1919 році обидві українські республіки оголосили про об'єднання(Citation: 4067).
+    Того ж року Польща у війні проти українців захопила захід нинішньої України(Citation: 197)(Citation: 4067).
+    Три роки українці воювали за свободу, і лише в 1920 році Радянська Росія змогла [захопити більшу частину нинішньої України](/procedures/C0104.T0019/)(Citation: 22)(Citation: 25)(Citation: 4067).
+
+    Радянська Росія та [СРСР](/groups/G0010/) тричі морили народ голодом, відбираючи зерно і продаючи його в інші країни(Citation: 186)(Citation: 235)(Citation: 25)(Citation: 4124)(Citation: 4067).
+    У 1921-1923 роках, у посуху, Радянська Росія відбирала в українських селян зерно, і від голоду померли до 350 тисяч людей(Citation: 186)(Citation: 4067).
+    З урожаю 1931 року Радянський Союз забрав в українських сіл стільки зерна, що наступного року Україна знову голодувала(Citation: 22).
+    З кінця 1932 року СРСР під час обшуків [відбирав у селян усю їжу](/procedures/C0078.T0121/)(Citation: 4125)(Citation: 22).
+    Щоб змусити села віддати зерно, Радянський Союз [перестав завозити туди продукти](/procedures/C0078.T0108/)(Citation: 186)(Citation: 4124)(Citation: 22).
+    СРСР заборонив жити в містах без паспорта, не видав паспортів селянам, а тих, хто виїжджав із сіл, які голодували, [затримував і під конвоєм повертав додому](/procedures/C0078.T0107/)(Citation: 22)(Citation: 4067)(Citation: 235).
+    Через цей штучний голод, [Голодомор 1932-1933 років](/campaigns/C0078/), померли від 3,5 до понад 7 мільйонів людей(Citation: 22)(Citation: 4067)(Citation: 4125)(Citation: 4127).
+    У 1946-1947 роках Радянський Союз утретє морив народ голодом(Citation: 186), і померли від 1 до 2,8 мільйона людей(Citation: 186)(Citation: 4123).
+
+    У 1939 році Радянський Союз [у змові з нацистською Німеччиною](/procedures/C0081.T0039/) напав на Польщу й [окупував захід нинішньої України](/procedures/C0081.T0019/)(Citation: 4067).
+    Через два роки Німеччина окупувала Україну, а в 1944 році СРСР знову захопив її(Citation: 4067).
+    [Українська повстанська армія](/campaigns/C0084/) та збройне підпілля ще 16 років воювали за незалежність(Citation: 4067).
+    СРСР звав їх «бандерівцями»(Citation: 4122).
+    З 1944 по 1952 рік Радянський Союз [виселив із заходу України](/procedures/C0084.T0127/) понад 200 тисяч людей(Citation: 191)(Citation: 186) на Урал, до Сибіру та на територію нинішнього Казахстану(Citation: 620).
+    Вісім із десяти виселених були з родин борців за незалежність і тих, кого СРСР оголосив їхніми прихильниками(Citation: 191)(Citation: 620).
+    СРСР [змушував виселених](/procedures/C0084.T0057/) валити ліс, добувати вугілля, працювати в колгоспах(Citation: 605)(Citation: 620).
+    Понад чверть відправлених до Сибіру загинули від хвороб і тяжких умов життя(Citation: 620)(Citation: 186).
+    Радянський Союз заборонив виселеним їхати додому, але понад 45 тисяч людей повернулися(Citation: 620).
+
+    СРСР фальсифікував історію українців(Citation: 171)(Citation: 213).
+    До 300-річчя військового союзу 1654 року СРСР зобов'язав істориків називати його [«возз'єднанням України з Росією»](/procedures/C0087.T0004/)(Citation: 171)(Citation: 4067).
+    Понад пів століття Радянський Союз заперечував Голодомор, а потім списав його на посуху(Citation: 213).
+    У 2022 році Європейський парламент визнав Голодомор геноцидом, який СРСР вчинив проти українського народу(Citation: 4143).
+
+    У 1991 році, коли розпадався СРСР, парламент України проголосив незалежність, і на референдумі її підтримали понад 90% учасників(Citation: 185).
+    Через рік [Росія](/groups/G0011/) таємно і без згоди України вивезла частину її ядерної зброї, а в 1994 році змусила Україну віддати решту, третій у світі арсенал(Citation: 4067)(Citation: 4126).
+    За це Росія разом із США та Великою Британією зобов'язалася в Будапештському меморандумі не застосовувати силу проти України(Citation: 4067).
+    Через три роки Росія забрала в рахунок боргів України частину її кораблів і літаків(Citation: 4067)(Citation: 4128) та орендувала бази для свого флоту в Криму(Citation: 4067)(Citation: 2338).
+    У 1999 році Росія за борг за газ забрала в України 11 стратегічних бомбардувальників і понад 500 крилатих ракет, а з 2022 року використовує цю зброю для обстрілу українських міст<!-- [обстрілу українських міст](/procedures/C0128.T0165/) -->(Citation: 4133)(Citation: 4131)(Citation: 4138)(Citation: 4130)(Citation: 4134).
+    У 2013 році проросійський президент Янукович відмовився підписати угоду про асоціацію з Європейським Союзом, і українці почали Революцію гідності(Citation: 213)(Citation: 4067).
+    У 2014 році вони змусили Януковича втекти з країни, і Україна підписала угоду(Citation: 4067)(Citation: 213).
+    Росія військами з орендованих баз флоту захопила український Крим<!-- [захопила український Крим](/procedures/C0127.T0019/) -->(Citation: 202)(Citation: 2338)(Citation: 4067), всупереч Будапештському меморандуму(Citation: 4067).
+    Росія напала на Донбас на сході України під іменем двох маріонеткових «народних республік»<!-- [маріонеткових «народних республік»](/procedures/C0127.T0037/) -->, а потім вторглася туди своєю армією<!-- [вторглася туди своєю армією](/campaigns/C0127/) -->(Citation: 2329)(Citation: 2333).
+    Щоб виправдати війну, Росія заявляє, ніби в Україні правлять «неонацисти»<!-- [«неонацисти»](/procedures/C0127.T0006/) -->(Citation: 3273)(Citation: 2416), а росіяни й українці - [«один народ»](/procedures/C0102.T0004/)(Citation: 245).
+    У 2022 році російська армія відкрито вторглася в Україну<!-- [відкрито вторглася в Україну](/campaigns/C0128/) -->(Citation: 221)(Citation: 2329), і війна стала найбільшою в Європі з часів Другої світової(Citation: 2)(Citation: 4174)(Citation: 2719).
+    Збройні сили України не дали Росії захопити країну<!-- [захопити країну](/procedures/C0128.T0019/) -->(Citation: 3196)(Citation: 473).
+    Російські війська зруйнували щонайменше 32 міста й села, у яких жили понад 240 тисяч людей(Citation: 4180)(Citation: 3156)(Citation: 2710)(Citation: 4175)(Citation: 4176)(Citation: 4177)(Citation: 4181)(Citation: 4182).
+    Росія відібрала в України найбільшу в Європі Запорізьку атомну електростанцію і віддала її своїй державній корпорації «Росатом»<!-- [віддала її своїй державній корпорації «Росатом»](/procedures/C0128.T0036/) -->(Citation: 2208)(Citation: 2239)(Citation: 3372).
+
+    З 2014 року Росія вбила понад 100 тисяч українців(Citation: 4129)(Citation: 4140)(Citation: 4142)(Citation: 4141).
+    Російська армія атакує міста України ракетами, дронами, авіабомбами та руйнує будинки й лікарні<!-- [руйнує будинки й лікарні](/procedures/C0128.T0105/) -->(Citation: 2211)(Citation: 358)(Citation: 2243).
+    У грудні 2026 року Росія запускає по Україні понад 1700 ударних дронів на тиждень(Citation: 4183)(Citation: 4184).
+    Росія обстрілює українські електростанції, через що по всій країні аварійно відключаються електроенергія та опалення(Citation: 2230)(Citation: 221)(Citation: 358).
+    У 2022 році парламент України засудив ці удари як енергетичний тероризм, а Європейський парламент визнав їх спробою Росії заморозити українців насмерть(Citation: 4185)(Citation: 4186)(Citation: 4143).
+    На захопленій землі Росія розстрілює<!-- [розстрілює](/procedures/C0128.T0104/) -->(Citation: 2349)(Citation: 1596), викрадає<!-- [викрадає](/procedures/C0128.T0053/) --> й катує<!-- [катує](/procedures/C0128.T0162.004/) --> українців(Citation: 1592)(Citation: 2211).
+    Комісія ООН визнала викрадення й катування злочинами проти людяності(Citation: 1592).
+    Росія силою забирає до своєї армії громадян України на окупованих землях і змушує їх воювати проти рідної країни(Citation: 2281)(Citation: 2306)(Citation: 2286)(Citation: 2298).
+    У захоплених містах і селах Росія зобов'язала українських школярів слухати на уроках її пропаганду та вчитися стріляти, а за відмову погрожує відібрати їх у батьків(Citation: 2298)(Citation: 4146).
+    З 2022 року Росія викрала<!-- [викрала](/procedures/C0128.T0125/) --> понад 20 тисяч українських дітей(Citation: 4139).
+    Україна змогла повернути додому менше ніж 3 тисячі з них(Citation: 4139), бо Росія не повідомляє рідним, куди вивезла інших, і віддає їх у російські родини(Citation: 2213).
+    У 2026 році Росія окупує близько п'ятої частини України(Citation: 473)(Citation: 4135) і вивозить звідти зерно, вугілля, залізну руду(Citation: 609)(Citation: 4145)(Citation: 4144).
+    Збройні сили України тримають фронт завдовжки понад 1200 кілометрів(Citation: 4178)(Citation: 4179).
+    Українці продовжують воювати за свою незалежність(Citation: 2329).
+  ru: |-
+    Украинцы - народ, чья земля лежит от Карпатских гор до Чёрного и Азовского морей, их предки живут на ней с середины I тысячелетия нашей эры(Citation: 4061)(Citation: 4067).
+    Во всём мире на 2019 год их около 46 миллионов человек(Citation: 4067).
+    Около XII века их предки стали звать себя русинами, по имени Руси, государства IX-XIII веков со столицей в Киеве(Citation: 196)(Citation: 192)(Citation: 4067).
+    [Московское царство](/groups/G0008/) присвоило имя Руси, отсюда слово «Россия»(Citation: 196), а украинцев с XVII века звало «малороссийским народом»(Citation: 334).
+    Слово «украинцы» стало общим именем народа в XIX - начале XX века(Citation: 4067).
+    В этом тексте украинцами названы и их предки, которые звали себя иначе(Citation: 4067).
+
+    В 1648 году украинцы восстали против Речи Посполитой и создали своё государство, Гетманщину, во главе с выборным правителем, гетманом(Citation: 194)(Citation: 186)(Citation: 4067)(Citation: 142).
+    В 1654 году Московское царство заключило с Гетманщиной [союз](/campaigns/C0001/) для войны против Речи Посполитой и поставило в Киеве свой военный гарнизон(Citation: 192)(Citation: 196)(Citation: 4067).
+    Через три года Московское царство потребовало согласовывать с ним выбор гетмана, хотя в договоре о союзе этого не было(Citation: 4067).
+    Украинские казаки выбрали правителя сами, и в 1658 году царские войска впервые [напали на Гетманщину](/procedures/C0003.T0019/)(Citation: 4067)(Citation: 193).
+    Через девять лет Московское царство закончило войну против Речи Посполитой перемирием и [поделило с ней землю Гетманщины](/procedures/C0005.T0039/) по реке Днепр, нарушив договор о союзе с украинцами(Citation: 185).
+    В 1707 году, в войне против Швеции, Московское царство отказалось защищать Гетманщину, хотя обязалось это делать, и приказало жечь её сёла, чтобы они не достались шведам(Citation: 3)(Citation: 4).
+    Поэтому в 1708 году гетман Иван Мазепа [перешёл на сторону Швеции](/campaigns/C0012/)(Citation: 3)(Citation: 194)(Citation: 4067).
+    Царская армия [сожгла столицу Гетманщины, Батурин](/procedures/C0012.T0118/), и убила в нём около 15 тысяч человек: защитников и всех горожан, с женщинами и детьми(Citation: 3)(Citation: 185).
+    На следующий год царская армия [разбила казаков Ивана Мазепы](/campaigns/C0015/) и шведские войска(Citation: 194).
+    Но за полвека войн против украинцев, с 1658 года, Московское царство не смогло захватить землю украинского народа(Citation: 193)(Citation: 156)(Citation: 185).
+    Царские военные гарнизоны стояли только в Киеве и в городах к востоку от Днепра(Citation: 193)(Citation: 156)(Citation: 185).
+
+    В 1764 году [Российская империя](/groups/G0009/) [сняла гетмана](/campaigns/C0030/), не дала выбрать нового и прислала вместо него своего ставленника(Citation: 145)(Citation: 144)(Citation: 186).
+    Через восемь лет Австрия оккупировала запад нынешней Украины, Галичину(Citation: 4067).
+    К 1795 году Российская империя [захватила земли нынешней Украины](/procedures/C0037.T0017/) к западу от Днепра(Citation: 4067).
+    Только тогда, больше чем через 130 лет после первого нападения Московского царства, империя смогла захватить большую часть земли украинского народа в границах нынешней Украины(Citation: 195)(Citation: 4067).
+
+    Российская империя вытесняла язык украинцев и [эксплуатировала ресурсы](/procedures/C0066.T0102/) их земли, в том числе зерно и уголь(Citation: 151)(Citation: 196)(Citation: 189).
+    В 1863 году министр внутренних дел империи Валуев [запретил печатать на украинском языке](/procedures/C0046.T0113.001/) учебники и книги для народа(Citation: 151).
+    Министр написал цензорам, что украинского языка [«не было, нет и быть не может»](/procedures/C0046.T0010/), и приписал эти слова большинству украинцев(Citation: 151).
+    К 1913 году больше 40% зерна, которое империя продавала в другие страны, шло с земель нынешней Украины(Citation: 196), а больше 70% угля империя добывала на её востоке, на Донбассе(Citation: 189).
+
+    В 1917 году в столице Российской империи свергли императора Николая II, а через восемь месяцев партия большевиков свергла правительство, которое его сменило(Citation: 4067).
+    Украинцы не признали правительство большевиков и создали своё государство, Украинскую Народную Республику(Citation: 334)(Citation: 4067).
+    [Советская Россия](/groups/G0013/), государство большевиков, в том же году [напала на неё](/campaigns/C0072/)(Citation: 4067).
+    На следующий год, когда распадалась Австро-Венгрия, украинцы на западе нынешней Украины создали своё государство, Западно-Украинскую Народную Республику(Citation: 4067).
+    В 1919 году обе украинские республики объявили об объединении(Citation: 4067).
+    В том же году Польша в войне против украинцев захватила запад нынешней Украины(Citation: 197)(Citation: 4067).
+    Три года украинцы воевали за свободу, и только в 1920 году Советская Россия смогла [захватить большую часть нынешней Украины](/procedures/C0104.T0019/)(Citation: 22)(Citation: 25)(Citation: 4067).
+
+    Советская Россия и [СССР](/groups/G0010/) трижды морили народ голодом, отбирая зерно и продавая его в другие страны(Citation: 186)(Citation: 235)(Citation: 25)(Citation: 4124)(Citation: 4067).
+    В 1921-1923 годах, в засуху, Советская Россия отбирала у украинских селян зерно, и от голода умерли до 350 тысяч человек(Citation: 186)(Citation: 4067).
+    Из урожая 1931 года Советский Союз забрал у украинских сёл столько зерна, что на следующий год Украина снова голодала(Citation: 22).
+    С конца 1932 года СССР при обысках [отбирал у селян всю еду](/procedures/C0078.T0121/)(Citation: 4125)(Citation: 22).
+    Чтобы заставить сёла отдать зерно, Советский Союз [перестал завозить туда продукты](/procedures/C0078.T0108/)(Citation: 186)(Citation: 4124)(Citation: 22).
+    СССР запретил жить в городах без паспорта, не выдал паспортов селянам, а тех, кто уезжал из голодающих сёл, [задерживал и под конвоем возвращал домой](/procedures/C0078.T0107/)(Citation: 22)(Citation: 4067)(Citation: 235).
+    Из-за этого искусственного голода, [Голодомора 1932-1933 годов](/campaigns/C0078/), умерли от 3,5 до 7 с лишним миллионов человек(Citation: 22)(Citation: 4067)(Citation: 4125)(Citation: 4127).
+    В 1946-1947 годах Советский Союз в третий раз морил народ голодом(Citation: 186), и умерли от 1 до 2,8 миллиона человек(Citation: 186)(Citation: 4123).
+
+    В 1939 году Советский Союз [по сговору с нацистской Германией](/procedures/C0081.T0039/) напал на Польшу и [оккупировал запад нынешней Украины](/procedures/C0081.T0019/)(Citation: 4067).
+    Через два года Германия оккупировала Украину, а в 1944 году СССР снова захватил её(Citation: 4067).
+    [Украинская повстанческая армия](/campaigns/C0084/) и вооружённое подполье ещё 16 лет воевали за независимость(Citation: 4067).
+    СССР звал их «бандеровцами»(Citation: 4122).
+    С 1944 по 1952 год Советский Союз [выселил с запада Украины](/procedures/C0084.T0127/) больше 200 тысяч человек(Citation: 191)(Citation: 186) на Урал, в Сибирь и на территорию нынешнего Казахстана(Citation: 620).
+    Восемь из десяти выселенных были из семей борцов за независимость и тех, кого СССР объявил их сторонниками(Citation: 191)(Citation: 620).
+    СССР [заставлял выселенных](/procedures/C0084.T0057/) валить лес, добывать уголь, работать в колхозах(Citation: 605)(Citation: 620).
+    Больше четверти отправленных в Сибирь погибли от болезней и тяжёлых условий жизни(Citation: 620)(Citation: 186).
+    Советский Союз запретил выселенным ехать домой, но больше 45 тысяч человек вернулись(Citation: 620).
+
+    СССР фальсифицировал историю украинцев(Citation: 171)(Citation: 213).
+    К 300-летию военного союза 1654 года СССР обязал историков называть его [«воссоединением Украины с Россией»](/procedures/C0087.T0004/)(Citation: 171)(Citation: 4067).
+    Больше полувека Советский Союз отрицал Голодомор, а потом списал его на засуху(Citation: 213).
+    В 2022 году Европейский парламент признал Голодомор геноцидом, который СССР совершил против украинского народа(Citation: 4143).
+
+    В 1991 году, когда распадался СССР, парламент Украины объявил независимость, и на референдуме её поддержали больше 90% участников(Citation: 185).
+    Через год [Россия](/groups/G0011/) тайно и без согласия Украины вывезла часть её ядерного оружия, а в 1994 году вынудила Украину отдать остальное, третий в мире арсенал(Citation: 4067)(Citation: 4126).
+    За это Россия вместе с США и Великобританией обязалась в Будапештском меморандуме не применять силу против Украины(Citation: 4067).
+    Через три года Россия забрала в счёт долгов Украины часть её кораблей и самолётов(Citation: 4067)(Citation: 4128) и арендовала базы для своего флота в Крыму(Citation: 4067)(Citation: 2338).
+    В 1999 году Россия за долг по газу забрала у Украины 11 стратегических бомбардировщиков и больше 500 крылатых ракет, а с 2022 года использует это оружие для обстрела украинских городов<!-- [обстрела украинских городов](/procedures/C0128.T0165/) -->(Citation: 4133)(Citation: 4131)(Citation: 4138)(Citation: 4130)(Citation: 4134).
+    В 2013 году пророссийский президент Янукович отказался подписать соглашение об ассоциации с Европейским союзом, и украинцы начали Революцию достоинства(Citation: 213)(Citation: 4067).
+    В 2014 году они заставили Януковича бежать из страны, и Украина подписала соглашение(Citation: 4067)(Citation: 213).
+    Россия войсками с арендованных баз флота захватила украинский Крым<!-- [захватила украинский Крым](/procedures/C0127.T0019/) -->(Citation: 202)(Citation: 2338)(Citation: 4067), вопреки Будапештскому меморандуму(Citation: 4067).
+    Россия напала на Донбасс на востоке Украины под именем двух марионеточных «народных республик»<!-- [марионеточных «народных республик»](/procedures/C0127.T0037/) -->, а потом вторглась туда своей армией<!-- [вторглась туда своей армией](/campaigns/C0127/) -->(Citation: 2329)(Citation: 2333).
+    Чтобы оправдать войну, Россия заявляет, будто в Украине правят «неонацисты»<!-- [«неонацисты»](/procedures/C0127.T0006/) -->(Citation: 3273)(Citation: 2416), а русские и украинцы - [«один народ»](/procedures/C0102.T0004/)(Citation: 245).
+    В 2022 году российская армия открыто вторглась в Украину<!-- [открыто вторглась в Украину](/campaigns/C0128/) -->(Citation: 221)(Citation: 2329), и война стала самой большой в Европе со времён Второй мировой(Citation: 2)(Citation: 4174)(Citation: 2719).
+    Вооружённые силы Украины не дали России захватить страну<!-- [захватить страну](/procedures/C0128.T0019/) -->(Citation: 3196)(Citation: 473).
+    Российские войска разрушили как минимум 32 города и села, в которых жили больше 240 тысяч человек(Citation: 4180)(Citation: 3156)(Citation: 2710)(Citation: 4175)(Citation: 4176)(Citation: 4177)(Citation: 4181)(Citation: 4182).
+    Россия отняла у Украины самую большую в Европе Запорожскую атомную электростанцию и отдала её своей государственной корпорации «Росатом»<!-- [отдала её своей государственной корпорации «Росатом»](/procedures/C0128.T0036/) -->(Citation: 2208)(Citation: 2239)(Citation: 3372).
+
+    С 2014 года Россия убила больше 100 тысяч украинцев(Citation: 4129)(Citation: 4140)(Citation: 4142)(Citation: 4141).
+    Российская армия атакует города Украины ракетами, дронами, авиабомбами и разрушает дома и больницы<!-- [разрушает дома и больницы](/procedures/C0128.T0105/) -->(Citation: 2211)(Citation: 358)(Citation: 2243).
+    В декабре 2026 года Россия запускает по Украине больше 1700 ударных дронов в неделю(Citation: 4183)(Citation: 4184).
+    Россия обстреливает украинские электростанции, из-за чего по всей стране аварийно отключаются электричество и отопление(Citation: 2230)(Citation: 221)(Citation: 358).
+    В 2022 году парламент Украины осудил эти удары как энергетический терроризм, а Европейский парламент признал их попыткой России заморозить украинцев насмерть(Citation: 4185)(Citation: 4186)(Citation: 4143).
+    На захваченной земле Россия расстреливает<!-- [расстреливает](/procedures/C0128.T0104/) -->(Citation: 2349)(Citation: 1596), похищает<!-- [похищает](/procedures/C0128.T0053/) --> и пытает<!-- [пытает](/procedures/C0128.T0162.004/) --> украинцев(Citation: 1592)(Citation: 2211).
+    Комиссия ООН признала похищения и пытки преступлениями против человечности(Citation: 1592).
+    Россия силой забирает в свою армию граждан Украины на оккупированных землях и заставляет их воевать против родной страны(Citation: 2281)(Citation: 2306)(Citation: 2286)(Citation: 2298).
+    В захваченных городах и сёлах Россия обязала украинских школьников слушать на уроках её пропаганду и учиться стрелять, а за отказ угрожает отнять их у родителей(Citation: 2298)(Citation: 4146).
+    С 2022 года Россия похитила<!-- [похитила](/procedures/C0128.T0125/) --> больше 20 тысяч украинских детей(Citation: 4139).
+    Украина смогла вернуть домой меньше 3 тысяч из них(Citation: 4139), потому что Россия не сообщает родным, куда увезла остальных, и отдаёт их в российские семьи(Citation: 2213).
+    В 2026 году Россия оккупирует около пятой части Украины(Citation: 473)(Citation: 4135) и вывозит оттуда зерно, уголь, железную руду(Citation: 609)(Citation: 4145)(Citation: 4144).
+    Вооружённые силы Украины держат фронт длиной больше 1200 километров(Citation: 4178)(Citation: 4179).
+    Украинцы продолжают воевать за свою независимость(Citation: 2329).

@@ -222,7 +222,7 @@ def process_entity(root, path, check):
     return "written", None
 
 
-NAMED_KINDS = ("tactics", "techniques", "actors", "tools", "campaigns")
+NAMED_KINDS = ("peoples", "tactics", "techniques", "actors", "tools", "campaigns")
 
 
 def collapse_names(root):
