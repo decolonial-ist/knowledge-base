@@ -61,7 +61,7 @@ PEOPLES = [
 # Язык, перевод на который ещё идёт (kbformat.DRAFT_LANGS), в этот список не входит: его бандл собирает ключ --langs.
 LANGS = [l for l in kbformat.LANGS if l not in kbformat.DRAFT_LANGS]
 # Языки витрины архива: у остальных языков бандла карточка источника открывается по-английски.
-ARCHIVE_LANGS = ("en", "uk", "ru")
+ARCHIVE_LANGS = ("cs", "en", "pl", "uk", "ru")
 
 # Народы (x_mitre_platforms) по языкам; значения должны совпадать со словарём
 # сайта (data.people.* в attack-website/data/translations.json)
@@ -392,7 +392,7 @@ def localize_card_url(url, lang):
 
     Трогаем только витрину archive.decolonial.ist; github-адреса и всё прочее
     возвращаем без изменений. Уже локализованный адрес (/uk/137) не задваиваем.
-    Языка нет на витрине архива (cs, pl) - карточка по-английски.
+    Языка нет на витрине архива (ARCHIVE_LANGS) - карточка по-английски.
     """
     if not url or lang == "ru":
         return url
