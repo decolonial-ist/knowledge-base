@@ -34,7 +34,7 @@ jobs:
         run: |
           # первый коммит истории сравнивать не с чем - штамп пропускается
           if git rev-parse -q --verify HEAD~1 >/dev/null; then
-            CHANGED=$(git diff --name-only HEAD~1 HEAD -- tactics techniques actors tools campaigns translations.json | grep -E '\.yml$|^translations\.json$' || true)
+            CHANGED=$(git diff --name-only HEAD~1 HEAD -- peoples tactics techniques actors tools campaigns translations.json | grep -E '\.yml$|^translations\.json$' || true)
             if [ -n "$CHANGED" ]; then python scripts/stamp_meta.py $CHANGED; fi
           fi
       - name: entity names, English in the file, other languages in translations.json
@@ -49,7 +49,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A tactics techniques actors tools campaigns unpublished translations.json MATERIALS.md
+          git add -A peoples tactics techniques actors tools campaigns unpublished translations.json MATERIALS.md
           git diff --cached --quiet || git commit -m "meta: modified/version для изменённых файлов"
           git push
 

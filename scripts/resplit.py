@@ -3,7 +3,7 @@
 
     python scripts/resplit.py [--check] [файл.yml | папка ...]
 
-Без аргументов проходит tactics, techniques, actors, tools, campaigns и unpublished рядом со scripts/.
+Без аргументов проходит peoples, tactics, techniques, actors, tools, campaigns и unpublished рядом со scripts/.
 Абзац блока `|` переразбивается делителем kbformat.split_sentences: текст и абзацы не меняются,
 меняется только то, где кончаются строки. Абзац, разбивка которого не меняется, остаётся байт в байт.
 Однострочное описание (description.<язык>) из нескольких фраз становится блоком `|-`, а блок,
@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kbformat  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_DIRS = ("tactics", "techniques", "actors", "tools", "campaigns", "unpublished")
+DEFAULT_DIRS = ("peoples", "tactics", "techniques", "actors", "tools", "campaigns", "unpublished")
 
 _BLOCK_RE = re.compile(r"^( *)([^\s#-][^:]*):[ ]+\|([+-]?)\d?[ ]*$")
 _PLAIN_RE = re.compile(r"^( *)(" + "|".join(kbformat.LANGS) + r"):[ ]+(?![|>])(\S.*)$")

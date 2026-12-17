@@ -34,6 +34,8 @@ DRAFT_LANGS = ("cs", "pl")
 NAMES_FILE = "translations.json"
 NAME_LANGS = tuple(x for x in LANGS if x != "en")
 _KEY_RANK = (("TA", 0), ("T", 1), ("G", 2), ("S", 3), ("C", 4))
+# номер народа - его имя строчными («nokhchi»), он же имя файла в peoples/
+PEOPLE_KEY = re.compile(r"[a-z][a-z0-9-]{1,40}")
 
 
 def _no_duplicates(pairs):
@@ -61,11 +63,13 @@ def load_names(root) -> dict:
 
 def _name_key(key):
     m = re.fullmatch(r"(TA|T|G|S|C)\d{4}(\.\d{3})?", key)
-    return (dict(_KEY_RANK)[m.group(1)] if m else len(_KEY_RANK), key)
+    if m:
+        return (dict(_KEY_RANK)[m.group(1)], key)
+    return (len(_KEY_RANK) + (0 if PEOPLE_KEY.fullmatch(key) else 1), key)
 
 
 def dump_names(names: dict) -> str:
-    """Словарь имён -> текст translations.json: тактики, техники, акторы, инструменты, кампании, люди;
+    """Словарь имён -> текст translations.json: тактики, техники, акторы, инструменты, кампании, народы, люди;
     внутри - по номеру, языки в порядке LANGS."""
     out = {}
     for key in sorted(names, key=_name_key):
@@ -170,9 +174,8 @@ def canonical_refs(doc):
 
 # ---------------------------------------------------------------- народ
 
-# Номера народов: значение `people` кампаний и процедур, приведённое к строчным.
-PEOPLES = ("nokhchi", "ukrainians")
-
+# Народы базы - файлы peoples/<номер>.yml. Значение `people` кампаний и процедур, приведённое к строчным,
+# - номер народа. Новый народ - новый файл, код не правится.
 
 def people_id(v):
     """Народ из поля `people` -> номер народа: строчные, без пробелов по краям («Nokhchi» -> «nokhchi»)."""
@@ -406,6 +409,20 @@ def cell_to_block(text: str) -> str:
     # лишние пустые строки ячейки (два Enter подряд) не переносятся: абзац - одна пустая строка
     paras = [p.strip() for p in text.split("\n") if p.strip()]
     return "\n\n".join("\n".join(split_sentences(p)) for p in paras)
+
+
+_COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
+
+
+def without_comments(text: str) -> str:
+    """Проза без комментариев HTML. В комментарий автор убирает то, что на сайт пока не идёт, например ссылку
+    на страницу, которой ещё нет: «слова<!-- [слова](/procedures/C1193.T0023/) -->» -> «слова»."""
+    return _COMMENT_RE.sub("", text or "")
+
+
+def plain_phrase(text: str) -> str:
+    """Фраза без сносок и ссылок: «[слова](/адрес/)(Citation: 12)» -> «слова»."""
+    return re.sub(r"\[([^\[\]]+)\]\([^()\s]*\)", r"\1", CIT_RE.sub("", text or "")).strip()
 
 
 def block_to_cell(block: str) -> str:

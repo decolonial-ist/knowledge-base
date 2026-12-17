@@ -1,0 +1,253 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Народ",
+  "description": "Файл peoples/nokhchi.yml. Имя файла - номер народа, он же стоит в поле people его кампаний и процедур. Из файла собирается страница сайта /peoples/<номер>/: рассказ о народе, карта, кампании, матрица техник. Рассказа может ещё не быть.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "id",
+    "created",
+    "modified",
+    "version",
+    "contributors",
+    "name"
+  ],
+  "properties": {
+    "type": {
+      "const": "people"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{1,40}$"
+    },
+    "created": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "modified": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+$"
+    },
+    "contributors": {
+      "description": "Имена контрибьюторов по-английски. Остальные языки - в translations.json, ключ - английское имя.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "name": {
+      "description": "Имя по-английски. Остальные языки - в translations.json в корне базы, ключ - номер сущности. scripts/validate.py принимает и словарь по языкам, пока сущность готовится; после merge scripts/procedure_names.py --names приводит его к этому виду.",
+      "type": "string",
+      "minLength": 1
+    },
+    "endonym": {
+      "description": "Как народ называет себя на своём языке.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "language"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}$",
+          "description": "код языка ISO 639"
+        }
+      }
+    },
+    "coverage": {
+      "description": "Что о народе в базе уже описано, а чего ещё нет. На сайте - плашка под рассказом.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "note"
+      ],
+      "properties": {
+        "from": {
+          "type": "integer",
+          "minimum": 800,
+          "maximum": 2100,
+          "description": "с какого года описана история; не позже начала первой кампании народа"
+        },
+        "note": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "en",
+            "uk",
+            "ru"
+          ],
+          "properties": {
+            "cs": {
+              "type": "string",
+              "minLength": 0
+            },
+            "en": {
+              "type": "string",
+              "minLength": 0
+            },
+            "pl": {
+              "type": "string",
+              "minLength": 0
+            },
+            "uk": {
+              "type": "string",
+              "minLength": 0
+            },
+            "ru": {
+              "type": "string",
+              "minLength": 0
+            }
+          }
+        }
+      }
+    },
+    "population": {
+      "description": "Численность: кто считал, где, когда. У каждого числа сноска.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "value",
+          "year",
+          "scope",
+          "citation"
+        ],
+        "properties": {
+          "value": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1000,
+            "maximum": 2100
+          },
+          "scope": {
+            "description": "где и кто считал",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "en",
+              "uk",
+              "ru"
+            ],
+            "properties": {
+              "cs": {
+                "type": "string",
+                "minLength": 0
+              },
+              "en": {
+                "type": "string",
+                "minLength": 0
+              },
+              "pl": {
+                "type": "string",
+                "minLength": 0
+              },
+              "uk": {
+                "type": "string",
+                "minLength": 0
+              },
+              "ru": {
+                "type": "string",
+                "minLength": 0
+              }
+            }
+          },
+          "citation": {
+            "type": [
+              "integer",
+              "string"
+            ]
+          }
+        }
+      }
+    },
+    "sources": {
+      "description": "На каких материалах стоит рассказ и почему им можно верить.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en",
+        "uk",
+        "ru"
+      ],
+      "properties": {
+        "cs": {
+          "type": "string",
+          "minLength": 0
+        },
+        "en": {
+          "type": "string",
+          "minLength": 0
+        },
+        "pl": {
+          "type": "string",
+          "minLength": 0
+        },
+        "uk": {
+          "type": "string",
+          "minLength": 0
+        },
+        "ru": {
+          "type": "string",
+          "minLength": 0
+        }
+      }
+    },
+    "description": {
+      "description": "Рассказ о том, как Россия колонизировала этот народ. Ссылка на страницу сайта - прямо в словах: [слова](/procedures/C1193.T0023/), без языка в адресе. Ссылка на страницу, которой ещё нет, прячется в комментарий: слова<!-- [слова](/procedures/C1193.T0023/) -->.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en",
+        "uk",
+        "ru"
+      ],
+      "properties": {
+        "cs": {
+          "type": "string",
+          "minLength": 0
+        },
+        "en": {
+          "type": "string",
+          "minLength": 0
+        },
+        "pl": {
+          "type": "string",
+          "minLength": 0
+        },
+        "uk": {
+          "type": "string",
+          "minLength": 0
+        },
+        "ru": {
+          "type": "string",
+          "minLength": 0
+        }
+      }
+    }
+  }
+}
