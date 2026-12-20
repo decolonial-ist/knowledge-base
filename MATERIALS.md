@@ -30,6 +30,7 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 36 | MITRE ATT&CK® | APT28 Nearest Neighbor Campaign | 2025 | [36](https://archive.decolonial.ist/36) |
 | 37 | MITRE ATT&CK® | Campaign C0026 | 2023 | [37](https://archive.decolonial.ist/37) |
 | 38 | Obozrevatel | Двойное преступление СССР: как советы скрывали Чернобыльскую катастрофу | 2026 | [38](https://archive.decolonial.ist/38) |
+| 49 | Чапанов А. К. | Чеченцы и ингуши в Османской империи во второй половине XIX в.: процессы эмиграции и реэмиграции | 2024 | [49](https://archive.decolonial.ist/49) |
 | 58 | Paine J., Qiu X., Ricart-Huguet J. | African Borders: Neither Random Nor Decided at the Berlin Conference | 2025 | [58](https://archive.decolonial.ist/58) |
 | 59 | von Löwis S., Eschment B. | Post-Soviet Borders: A Kaleidoscope of Shifting Lives and Lands | 2023 | [59](https://archive.decolonial.ist/59) |
 | 62 | Zevelev I. A. | Russia's Policy Toward Compatriots in the Former Soviet Union | 2008 | [62](https://archive.decolonial.ist/62) |
@@ -199,6 +200,7 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 274 | Ельцин Б. Н. | Указ Президента РСФСР № 178 О введении чрезвычайного положения в Чечено-Ингушской Республике | 1991 | [274](https://archive.decolonial.ist/274) |
 | 275 | Верховный Совет РСФСР | Постановление ВС РСФСР № 1855-I | 1991 | [275](https://archive.decolonial.ist/275) |
 | 276 | versia.ru | Десять дней которые отменили мир | 2021 | [276](https://archive.decolonial.ist/276) |
+| 286 | Международная федерация за права человека, Правозащитный центр «Мемориал» | Пытки в Чечне: «стабилизация» кошмара | 2007 | [286](https://archive.decolonial.ist/286) |
 | 310 | Сахаровский центр | Памятники и памятные знаки жертвам политических репрессий - мемориал в Грозном | 2014 | [310](https://archive.decolonial.ist/310) |
 | 312 | Второе отделение Собственной Его Императорского Величества канцелярии | Полное собрание законов Российской империи. Т. I | 1830 | [312](https://archive.decolonial.ist/312) |
 | 313 | Zolin | База переселенцев Сунженского полка 1830-1860 (выписки из дел РГВИА) | 2020 | [313](https://archive.decolonial.ist/313) |
@@ -220,6 +222,7 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 332 | Орлик П. С. | Договори і постанови прав і свобод військових (Конституція Пилипа Орлика) | 1710 | [332](https://archive.decolonial.ist/332) |
 | 333 | Россия, Речь Посполитая | Договор о Вечном мире с Польшей | 1686 | [333](https://archive.decolonial.ist/333) |
 | 334 | Інститут історії України НАН України | Енциклопедія історії України: Т. 10 | 2013 | [334](https://archive.decolonial.ist/334) |
+| 358 | Управление Верховного комиссара ООН по правам человека | 2025 deadliest year for civilians in Ukraine since 2022, UN human rights monitors find | 2026 | [358](https://archive.decolonial.ist/358) |
 | 360 | Государственный комитет обороны СССР | Постановление ГКО СССР № 5074сс | 1944 | [360](https://archive.decolonial.ist/360) |
 | 361 | Національний музей історії України | Пам'ятник Богдану Хмельницькому в Києві | 2022 | [361](https://archive.decolonial.ist/361) |
 | 362 | Український інститут національної пам'яті | 1876 - підписано Емський указ | 2020 | [362](https://archive.decolonial.ist/362) |
@@ -387,7 +390,9 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 600 | Известия Юга | Сообщение о решении III съезда Советов Донецкого и Криворожского бассейнов в Харькове объединиться с делегатами Советов, прибывшими из Киева, и провозгласить себя Всеукраинским съездом Советов | 1917 | [600](https://archive.decolonial.ist/600) |
 | 601 | I Всеукраинский съезд Советов | Резолюции I Всеукраинского съезда Советов | 1917 | [601](https://archive.decolonial.ist/601) |
 | 602 | ЦИК Советов Украины | Извещение ЦИК Советов Украины | 1917 | [602](https://archive.decolonial.ist/602) |
+| 605 | Царевская-Дякина Т. В. | История сталинского Гулага. Конец 1920-х — первая половина 1950-х годов. Том 5. Спецпереселенцы в СССР | 2004 | [605](https://archive.decolonial.ist/605) |
 | 606 | Совет Министров СССР | Постановление Совета Министров СССР № 1439-649с «О снятии некоторых ограничений в правовом положении спецпоселенцев» | 1954 | [606](https://archive.decolonial.ist/606) |
+| 609 | Polityuk P. | Russia boosts grain exports with crops from parts of Ukraine it controls | 2025 | [609](https://archive.decolonial.ist/609) |
 | 610 | Институт военной истории Министерства обороны СССР | Директивы командования фронтов Красной армии (1917–1922). Т. 1 | 1971 | [610](https://archive.decolonial.ist/610) |
 | 611 | Антонов-Овсеенко В. А. | Записки о гражданской войне. Т. 1 | 1924 | [611](https://archive.decolonial.ist/611) |
 | 613 | Институт истории партии при ЦК КП Украины | Великая Октябрьская социалистическая революция на Украине. Т. 3 | 1957 | [613](https://archive.decolonial.ist/613) |
@@ -435,6 +440,7 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 661 | Совместное заявление и Принципы определения основ взаимоотношений между Российской Федерацией и Чеченской Республикой | Хасавюртовские соглашения | 1996 | [661](https://archive.decolonial.ist/661) |
 | 662 | Блинушов А., Гурьянов А., Орлов О. П., Рачинский Я., Соколов А. | Всеми имеющимися средствами… Результаты независимого расследования Наблюдательной миссии правозащитных общественных организаций в зоне вооруженного конфликта в Чечне | 1995 | [662](https://archive.decolonial.ist/662) |
 | 663 | Шнирельман В. А. | Быть аланами: интеллектуалы и политика на Северном Кавказе в XX веке | 2006 | [663](https://archive.decolonial.ist/663) |
+| 667 | Российская Федерация; Чеченская Республика Ичкерия | Договор о мире и принципах взаимоотношений между Российской Федерацией и Чеченской Республикой Ичкерия от 12 мая 1997 года | 1997 | [667](https://archive.decolonial.ist/667) |
 | 671 | Ельцин Б. Н. | Указ Президента Российской Федерации от 25 июня 1996 г. № 985 о выводе сил и средств, входящих в состав Временных объединенных сил, с территории Чеченской Республики | 1996 | [671](https://archive.decolonial.ist/671) |
 | 681 | Guldimann T. | Supporting the Doves against the Hawks: Experiences of the OSCE Assistance Group to Chechnya | 1998 | [681](https://archive.decolonial.ist/681) |
 | 687 | Коммерсантъ Власть | Премьер в загоне | 1999 | [687](https://archive.decolonial.ist/687) |
@@ -449,6 +455,7 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 708 | Временный Совет Чеченской Республики | Постановление Временного Совета Чеченской Республики О прекращении деятельности Комитета Государственной безопасности Чечено-Ингушской Республики | 1991 | [708](https://archive.decolonial.ist/708) |
 | 709 | Филатов С. А. | Совершенно несекретно | 1999 | [709](https://archive.decolonial.ist/709) |
 | 710 | Dunlop J. B. | Russia Confronts Chechnya: Roots of a Separatist Conflict | 1998 | [710](https://archive.decolonial.ist/710) |
+| 711 | Правительство Чеченской Республики | Тернистый путь к свободе. Правительственные документы Чеченской Республики, статьи, интервью | 1993 | [711](https://archive.decolonial.ist/711) |
 | 712 | Дудаева А. | Миллион первый | 2002 | [712](https://archive.decolonial.ist/712) |
 | 713 | Яндарбиев З. | Чечения - битва за свободу | 1996 | [713](https://archive.decolonial.ist/713) |
 | 717 | Шпак В. | Оппозиция перешла в наступление | 1994 | [717](https://archive.decolonial.ist/717) |
@@ -461,9 +468,13 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 739 | Комиссия ООН по правам человека | Extrajudicial, summary or arbitrary executions. Report by the Special Rapporteur, Bacre Waly Ndiaye (E/CN.4/1996/4) | 1996 | [739](https://archive.decolonial.ist/739) |
 | 747 | Центральное телевидение России | Обращение Президента РФ Б. Н. Ельцина к гражданам в связи с ситуацией в Чечне (телеэфир 27 декабря 1994 года) | 1994 | [747](https://archive.decolonial.ist/747) |
 | 799 | Черномырдин В., Лебедь А., Яндарбиев З., Закаев А. | Заявление от 3 октября 1996 года, подписанное руководителями делегаций на переговорах в Москве | 1996 | [799](https://archive.decolonial.ist/799) |
+| 827 | Бутков П. Г. | Материалы для новой истории Кавказа с 1722 по 1803 год. Часть вторая (с пятью планами) | 1869 | [827](https://archive.decolonial.ist/827) |
+| 895 | Путин В. В. | Указ Президента Российской Федерации от 15 февраля 2007 г. № 172 «О досрочном прекращении полномочий Президента Чеченской Республики» | 2007 | [895](https://archive.decolonial.ist/895) |
+| 901 | NEWSru.com | Власти отменили режим контртеррористической операции в Чечне | 2009 | [901](https://archive.decolonial.ist/901) |
 | 919 | Ковалёв С. | Death in Chechnya | 1995 | [919](https://archive.decolonial.ist/919) |
 | 921 | Правозащитный центр «Мемориал» | За спинами мирных жителей. Захват заложников и использование гражданского населения в качестве «живого щита» федеральными войсками России в ходе вооруженного конфликта в Чечне | 1996 | [921](https://archive.decolonial.ist/921) |
 | 922 | Наблюдательная миссия правозащитных общественных организаций в зоне вооруженного конфликта в Чечне | Условия содержания задержанных в зоне вооруженного конфликта в Чеченской Республике. Обращение с задержанными | 1995 | [922](https://archive.decolonial.ist/922) |
+| 941 | Joint Publication of the International Helsinki Federation for Human Rights, International Federation for Human Rights, Norwegian Helsinki Committee, Center "Demos", Human Rights Center "Memorial" | In a Climate of Fear: "Political Process" and Parliamentary Elections in Chechnya | 2005 | [941](https://archive.decolonial.ist/941) |
 | 985 | Ельцин Б. Н. | Указ Президента Российской Федерации № 2200 О восстановлении федеральных территориальных органов исполнительной власти на территории Чеченской Республики | 1994 | [985](https://archive.decolonial.ist/985) |
 | 986 | Международный неправительственный трибунал по делу о преступлениях против человечности и военных преступлениях в Чеченской Республике. Комитет обвинителей | Война в Чечне: Международный трибунал: Материалы опроса свидетелей: Первая сессия | 1996 | [986](https://archive.decolonial.ist/986) |
 | 987 | Трусевич О., Черкасов А. В. | Неизвестный солдат кавказской войны, 1994-1996: Потери российских войск: погибшие, пропавшие без вести, пленные | 1997 | [987](https://archive.decolonial.ist/987) |
@@ -489,6 +500,7 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 1124 | Комиссии по переговорам Правительства Российской Федерации и Кабинета министров Чеченской Республики Ичкерия | Протокол заседания Комиссий по переговорам о прекращении огня, военных действий и мерах по урегулированию вооруженного конфликта на территории Чеченской Республики | 1996 | [1124](https://archive.decolonial.ist/1124) |
 | 1127 | Knezys S., Sedlickas R. | The War in Chechnya | 1999 | [1127](https://archive.decolonial.ist/1127) |
 | 1128 | Human Rights Watch/Helsinki | Russia. War in Chechnya. New Report From the Field | 1995 | [1128](https://archive.decolonial.ist/1128) |
+| 1129 | Трошев Г. Н. | Моя война. Чеченский дневник окопного генерала | 2001 | [1129](https://archive.decolonial.ist/1129) |
 | 1130 | Трошев Г. Н. | Чеченский излом. Дневники и воспоминания | 2009 | [1130](https://archive.decolonial.ist/1130) |
 | 1131 | Delegations of the Russian Federation and the Chechen Republic of Ichkeria | Agreement on the peaceful regulation of the situation in the Chechen Republic (on a set of military issues) | 1995 | [1131](https://archive.decolonial.ist/1131) |
 | 1134 | НТВ | Итоги: переговоры Ельцина и Яндарбиева в Кремле | 1996 | [1134](https://archive.decolonial.ist/1134) |
@@ -532,6 +544,7 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 1294 | Капустина Ю. | План Ельцина по Чечне | 1996 | [1294](https://archive.decolonial.ist/1294) |
 | 1297 | ОРТ | Чечня - радиоперехват Грозный 96 | 1996 | [1297](https://archive.decolonial.ist/1297) |
 | 1298 | Телекомпания ВИД | Взгляд 06.09.1996 | 1996 | [1298](https://archive.decolonial.ist/1298) |
+| 1299 | Музаев Т. М. | Чеченская Республика Ичкерия. Общий обзор | 1997 | [1299](https://archive.decolonial.ist/1299) |
 | 1300 | Bezborodov N., Makhashev K. | Protocol of the Meeting of the Working Groups, Formed under the Negotiations Commissions, to Locate Missing Persons and to Free Forcibly Detained Persons | 1996 | [1300](https://archive.decolonial.ist/1300) |
 | 1301 | Human Rights Watch | Human Rights Watch World Report 1996: The Russian Federation | 1996 | [1301](https://archive.decolonial.ist/1301) |
 | 1303 | Коммерсантъ | Госдума о чеченском кризисе | 1995 | [1303](https://archive.decolonial.ist/1303) |
@@ -616,14 +629,120 @@ Powstaje automatycznie z [registry.json](https://archive.decolonial.ist/registry
 | 1435 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-199) | 1995 | [1435](https://archive.decolonial.ist/1435) |
 | 1436 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-95-201) | 1995 | [1436](https://archive.decolonial.ist/1436) |
 | 1437 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-062) | 1996 | [1437](https://archive.decolonial.ist/1437) |
+| 1441 | Skagestad O. G. | Chechnia - the OSCE experience 1995-2003 | 2008 | [1441](https://archive.decolonial.ist/1441) |
+| 1490 | Пыльнова Д., Шкрылев Д. | Война за чеченскую нефть. Остросюжетный сериал. Премьера | 2009 | [1490](https://archive.decolonial.ist/1490) |
+| 1543 | Правительство Российской Федерации | Распоряжение Правительства Российской Федерации от 1 октября 1999 г. № 1538-р «Об образовании Российского информационного центра (Росинформцентра)» | 1999 | [1543](https://archive.decolonial.ist/1543) |
+| 1560 | Государственная Дума Федерального Собрания РФ | Стенограмма заседания 14 сентября 1999 г. | 1999 | [1560](https://archive.decolonial.ist/1560) |
 | 1580 | Сосламбеков Ю. | Чечня (Нохчичьо) - взгляд изнутри | 1995 | [1580](https://archive.decolonial.ist/1580) |
+| 1589 | Human Rights Watch | «Грязная война»: исчезновения, пытки и внесудебные расправы | 2001 | [1589](https://archive.decolonial.ist/1589) |
+| 1592 | Совет ООН по правам человека | Доклад Независимой международной комиссии по расследованию событий на Украине | 2025 | [1592](https://archive.decolonial.ist/1592) |
+| 1596 | Малыхин В., Морозова Н., Орлов О. П., при участии А. Черкасова | Украина: военные преступления российских агрессоров. Доклад миссии российских правозащитников. Часть I | 2025 | [1596](https://archive.decolonial.ist/1596) |
 | 1608 | Gall C. | Hunt for War Dead Mired in Mistrust | 1995 | [1608](https://archive.decolonial.ist/1608) |
 | 1609 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-96-080) | 1996 | [1609](https://archive.decolonial.ist/1609) |
 | 1611 | The Globe and Mail | Grozny's war-torn treasures | 2002 | [1611](https://archive.decolonial.ist/1611) |
 | 1613 | Doukaev A. | Chechnya's Literary Pyre | 2004 | [1613](https://archive.decolonial.ist/1613) |
+| 2017 | Политковская А. С. | Тайна уничтожения Масхадова | 2005 | [2017](https://archive.decolonial.ist/2017) |
+| 2208 | Independent International Commission of Inquiry on Ukraine | Conference room paper of the Independent International Commission of Inquiry on Ukraine (A/HRC/52/CRP.4) | 2023 | [2208](https://archive.decolonial.ist/2208) |
+| 2211 | Independent International Commission of Inquiry on Ukraine | Independent International Commission of Inquiry on Ukraine, Note by the Secretary-General (A/79/549) | 2024 | [2211](https://archive.decolonial.ist/2211) |
+| 2213 | Independent International Commission of Inquiry on Ukraine | Report of the Independent International Commission of Inquiry on Ukraine (A/HRC/61/61) | 2026 | [2213](https://archive.decolonial.ist/2213) |
 | 2229 | Office of the United Nations High Commissioner for Human Rights (HRMMU) | Arbitrary detention, torture and ill-treatment in the context of armed conflict in eastern Ukraine, 2014-2021 | 2021 | [2229](https://archive.decolonial.ist/2229) |
+| 2230 | Office of the United Nations High Commissioner for Human Rights (HRMMU) | Attacks against Ukraine’s energy infrastructure and update on the human rights situation in Ukraine, 1 December 2025 – 31 May 2026 | 2026 | [2230](https://archive.decolonial.ist/2230) |
+| 2239 | Office of the United Nations High Commissioner for Human Rights (HRMMU) | Human rights situation during the Russian occupation of territory of Ukraine and its aftermath, 24 February 2022 to 31 December 2023 | 2023 | [2239](https://archive.decolonial.ist/2239) |
+| 2243 | Office of the United Nations High Commissioner for Human Rights (HRMMU) | Report on the Human Rights Situation in Ukraine, 1 June – 30 November 2025 | 2025 | [2243](https://archive.decolonial.ist/2243) |
+| 2281 | Office of the United Nations High Commissioner for Human Rights (HRMMU) | Ten Years of Occupation by the Russian Federation: Human Rights in the Autonomous Republic of Crimea and the City of Sevastopol, Ukraine | 2024 | [2281](https://archive.decolonial.ist/2281) |
 | 2286 | Office of the United Nations High Commissioner for Human Rights (HRMMU) | Treatment of prisoners of war and persons hors de combat in the context of the armed attack by the Russian Federation against Ukraine, 24 February 2022 – 23 February 2023 | 2023 | [2286](https://archive.decolonial.ist/2286) |
+| 2298 | OSCE ODIHR, Moscow Mechanism mission of experts | Report on Violations and Abuses of International Humanitarian, Human Rights and Criminal Law related to Militarization and Indoctrination of Ukrainian Children by the Russian Federation (ODIHR.GAL/34/26/Corr.1*, with note verbale 201/2026) | 2026 | [2298](https://archive.decolonial.ist/2298) |
+| 2306 | OSCE Office for Democratic Institutions and Human Rights | Eighth Interim Report on reported violations of international humanitarian law and international human rights law in Ukraine (16 December 2025) | 2025 | [2306](https://archive.decolonial.ist/2306) |
+| 2329 | European Court of Human Rights | Case of Ukraine and the Netherlands v. Russia (Applications nos. 8019/16, 43800/14, 28525/20 and 11055/22), Judgment, Grand Chamber | 2025 | [2329](https://archive.decolonial.ist/2329) |
+| 2333 | European Court of Human Rights | Ukraine and the Netherlands v. Russia (Applications nos. 8019/16, 43800/14 and 28525/20), Decision on admissibility, Grand Chamber, 30 November 2022 | 2022 | [2333](https://archive.decolonial.ist/2333) |
+| 2338 | European Court of Human Rights | Ukraine v. Russia (re Crimea) (Applications nos. 20958/14 and 38334/18), Decision on admissibility, Grand Chamber, 16 December 2020 | 2020 | [2338](https://archive.decolonial.ist/2338) |
+| 2349 | Human Rights Watch | Ukraine: Russian Forces’ Trail of Death in Bucha | 2022 | [2349](https://archive.decolonial.ist/2349) |
 | 2375 | Foreign Broadcast Information Service | Daily Report: Central Eurasia (FBIS-SOV-94-197) | 1994 | [2375](https://archive.decolonial.ist/2375) |
+| 2378 | Свинаренко И. | Рамзан Кадыров: Сегодня нам необходимо многоженство | 2009 | [2378](https://archive.decolonial.ist/2378) |
 | 2380 | Коммерсантъ | Войны с Чечней | 2001 | [2380](https://archive.decolonial.ist/2380) |
 | 2381 | Ведомости | Первая чеченская война: хроника конфликта | 2024 | [2381](https://archive.decolonial.ist/2381) |
 | 2382 | РИА Новости | Первая чеченская кампания 1994-1996 годов | 2014 | [2382](https://archive.decolonial.ist/2382) |
+| 2416 | Путин В. В. | Обращение Президента Российской Федерации 24 февраля 2022 года | 2022 | [2416](https://archive.decolonial.ist/2416) |
+| 2710 | Исак А. | Донбасс – безводный регион. Недостаток воды в оккупации | 2023 | [2710](https://archive.decolonial.ist/2710) |
+| 2719 | Religious Freedom Initiative | Continued War Against Faith: Religious Genocide in the Occupied Territories of Ukraine, 2022-2025 | 2025 | [2719](https://archive.decolonial.ist/2719) |
+| 2823 | Chukharova E. | Grozny court recognises the Chechen Republic of Ichkeria as a terrorist organisation | 2026 | [2823](https://archive.decolonial.ist/2823) |
+| 2969 | Правозащитный центр «Мемориал» | Бюллетень Правозащитного центра «Мемориал». Ситуация в зоне конфликта на Северном Кавказе: оценка правозащитников. Осень 2017 г. | 2017 | [2969](https://archive.decolonial.ist/2969) |
+| 2978 | Медиазона | В Ростове‑на‑Дону заочно назначили 20 и 19 лет заключения Ахмеду Закаеву и Мураду Юсупову по делу о создании чеченского батальона в Украине | 2025 | [2978](https://archive.decolonial.ist/2978) |
+| 3014 | The Insider | Ибрагим Янгулбаев: В Чечне похитили сыновей и мужей выступавших против мобилизации женщин и силой отправили их на войну | 2022 | [3014](https://archive.decolonial.ist/3014) |
+| 3081 | Новая газета Европа | Рамзан Кадыров пообещал 1 миллион долларов за информацию о местонахождении батальонов Мансура и Дудаева в Украине | 2022 | [3081](https://archive.decolonial.ist/3081) |
+| 3112 | Отдел расследований «Новой газеты Европа» | Чеченский рекрутинг: подарок падишаха | 2026 | [3112](https://archive.decolonial.ist/3112) |
+| 3128 | NEWSru.co.il | Глава МИД Катара напомнит Путину о "долгах" по делу Зелимхана Яндарбиева | 2006 | [3128](https://archive.decolonial.ist/3128) |
+| 3156 | Bellingcat Investigation Team | How Russia’s Invasion Flattened a Ukrainian Border City | 2024 | [3156](https://archive.decolonial.ist/3156) |
+| 3196 | Суспільне Новини | Новини за 2 квітня 2022 | 2022 | [3196](https://archive.decolonial.ist/3196) |
+| 3273 | Путин В. В. | Обращение Президента Российской Федерации 18 марта 2014 года | 2014 | [3273](https://archive.decolonial.ist/3273) |
+| 3372 | Радіо Свобода | «Росатом» перетворив окуповану ЗАЕС на катівню, одного співробітника вбили – Truth Hounds | 2023 | [3372](https://archive.decolonial.ist/3372) |
+| 3723 | Отдел расследований «Новой газеты Европа» | Чеченский рекрутинг. Провал операции «Танцы на Крещатике». Как устроена «кадыровская армия», обеспечившая чеченскому главе политическое бессмертие | 2026 | [3723](https://archive.decolonial.ist/3723) |
+| 3756 | Абубакаров С. | Год назад в Чечне был убит президент Ичкерии Абдул-Халим Садулаев | 2007 | [3756](https://archive.decolonial.ist/3756) |
+| 3825 | The Insider | «Угрожают матери и сестрам». Как в Чечне «добровольцев» насильно отправляют воевать в Украину | 2022 | [3825](https://archive.decolonial.ist/3825) |
+| 4046 | Закаев А. | Ахмед Закаев в Турине. Правда об агрессии РФ с 1992 года прозвучала в Европе | 2026 | [4046](https://archive.decolonial.ist/4046) |
+| 4047 | Мельник В. | Россия подменяет понятия, чтобы освободить себя от норм и правил войны: интервью с Ахмедом Закаевым | 2023 | [4047](https://archive.decolonial.ist/4047) |
+| 4048 | Al Jazeera | Official: Chechen wars killed 300,000 | 2005 | [4048](https://archive.decolonial.ist/4048) |
+| 4061 | Інститут історії України НАН України | Енциклопедія історії України: Том «Україна — українці». Кн. 1 | 2018 | [4061](https://archive.decolonial.ist/4061) |
+| 4067 | Інститут історії України НАН України | Енциклопедія історії України: Том «Україна — українці». Кн. 2 | 2019 | [4067](https://archive.decolonial.ist/4067) |
+| 4122 | Вовк О. | Літопис УПА. Нова серія. Т. 3: Боротьба проти УПА і націоналістичного підпілля: директивні документи ЦК Компартії України 1943-1959 | 2001 | [4122](https://archive.decolonial.ist/4122) |
+| 4123 | Веселова О. М. | Післявоєнна трагедія: голод 1946-1947 рр. в Україні | 2006 | [4123](https://archive.decolonial.ist/4123) |
+| 4124 | Пиріг Р. Я. | Голодомор 1932-1933 років в Україні: документи і матеріали | 2007 | [4124](https://archive.decolonial.ist/4124) |
+| 4125 | Апеляційний суд міста Києва | Ruling in the criminal proceedings over genocide in Ukraine in 1932-1933 | 2010 | [4125](https://archive.decolonial.ist/4125) |
+| 4126 | Pifer S. | The Trilateral Process: The United States, Ukraine, Russia and Nuclear Weapons | 2011 | [4126](https://archive.decolonial.ist/4126) |
+| 4127 | Еспресо | Українські вчені назвали реальну кількість загиблих під час Голодомору | 2018 | [4127](https://archive.decolonial.ist/4127) |
+| 4128 | Тимчасова слідча комісія Верховної Ради України | Інформація про обставини втрати Україною управління над Чорноморським флотом колишнього СРСР, обставини його поділу між Україною та РФ та факти, що свідчать про наявність ознак розкрадання військового майна флоту | 2019 | [4128](https://archive.decolonial.ist/4128) |
+| 4129 | Радіо Свобода | ООН підрахувала кількість жертв бойових дій на Донбасі | 2021 | [4129](https://archive.decolonial.ist/4129) |
+| 4130 | Newdick T. | Ukraine Once Had The World’s Largest Tu-160 Blackjack Bomber Fleet | 2021 | [4130](https://archive.decolonial.ist/4130) |
+| 4131 | Данилов О. | Тепер офіційно: частина ракет Х-55, якими Росія обстрілює Україну, були українськими | 2023 | [4131](https://archive.decolonial.ist/4131) |
+| 4133 | Крым.Реалии | «Схемы»: РФ использует стратегические бомбардировщики Ту-160, которые Украина отдала ей 25 лет назад | 2024 | [4133](https://archive.decolonial.ist/4133) |
+| 4134 | Ступак І. | Сага про українські ракетоносці | 2025 | [4134](https://archive.decolonial.ist/4134) |
+| 4135 | Oliynyk T. | Russia occupied more than 4,000 sq km of Ukrainian territory in 2025 – military analysts | 2026 | [4135](https://archive.decolonial.ist/4135) |
+| 4138 | Bashynskyi P. | From the most powerful fleet to “disarmament for gas” - how Ukraine lost its strategic aviation | 2026 | [4138](https://archive.decolonial.ist/4138) |
+| 4139 | Міністерство з питань реінтеграції тимчасово окупованих територій України | Діти війни: зведені дані про дітей, які постраждали внаслідок війни Росії проти України | 2026 | [4139](https://archive.decolonial.ist/4139) |
+| 4140 | Jones S. G., McCabe R. | Russian Blood and Treasure: The Ballooning Costs of Putin’s War | 2026 | [4140](https://archive.decolonial.ist/4140) |
+| 4141 | Diakonov I. | UN: Russia killed at least 372 civilians in Ukraine in October – 95% more than last year | 2026 | [4141](https://archive.decolonial.ist/4141) |
+| 4142 | UALosses | Ukraine's losses in the war | 2026 | [4142](https://archive.decolonial.ist/4142) |
+| 4143 | Европейский парламент | European Parliament resolution of 15 December 2022 on 90 years after the Holodomor: recognising the mass killing through starvation as genocide | 2022 | [4143](https://archive.decolonial.ist/4143) |
+| 4144 | Yurchenko A. | Investigation: The hidden journey of Ukrainian coal stolen by Russia — and who profits from it | 2025 | [4144](https://archive.decolonial.ist/4144) |
+| 4145 | Укрінформ | Russia exported $400M worth of grain from occupied territories in 2025 – intelligence | 2026 | [4145](https://archive.decolonial.ist/4145) |
+| 4146 | UN News | Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds | 2026 | [4146](https://archive.decolonial.ist/4146) |
+| 4147 | Ghalichi A. и др. | The rise and transformation of Bronze Age pastoralists in the Caucasus | 2024 | [4147](https://archive.decolonial.ist/4147) |
+| 4148 | Закаев А. | Разговор с Карпенко. Ахмед Закаев указал на ошибки | 2025 | [4148](https://archive.decolonial.ist/4148) |
+| 4149 | Закаев А. | Ахмед Закаев о главном на украинском канале | 2025 | [4149](https://archive.decolonial.ist/4149) |
+| 4150 | Istratov I. V. | Chechnya sees potential for 'nontraditional' deposits | 2004 | [4150](https://archive.decolonial.ist/4150) |
+| 4151 | Сулумов З. Х. | Становление и развитие нефтяной промышленности Чечни (ХIХ-ХХ вв.): монография | 2021 | [4151](https://archive.decolonial.ist/4151) |
+| 4152 | Билалов М. | Куда уходит чеченская нефть? | 2019 | [4152](https://archive.decolonial.ist/4152) |
+| 4153 | Hamed-Troyansky V. | Population Transfer: Negotiating the Resettlement of Chechen Refugees in the Ottoman Empire (1865, 1870) | 2023 | [4153](https://archive.decolonial.ist/4153) |
+| 4154 | Вачагаев М. М. | Северокавказцы в Турции – кто они и чем живут | 2021 | [4154](https://archive.decolonial.ist/4154) |
+| 4155 | Эдиев Д. | Демографические потери депортированных народов СССР | 2004 | [4155](https://archive.decolonial.ist/4155) |
+| 4156 | Бюро национальной статистики Агентства по стратегическому планированию и реформам Республики Казахстан | Численность населения Республики Казахстан по этносам, населенным пунктам и возрасту. Итоги Национальной переписи населения 2021 года в Республике Казахстан | 2025 | [4156](https://archive.decolonial.ist/4156) |
+| 4157 | Национальный статистический комитет Кыргызской Республики | Перепись населения и жилищного фонда Кыргызской Республики 2022 года. Книга II (часть первая) в таблицах: Население Кыргызстана | 2023 | [4157](https://archive.decolonial.ist/4157) |
+| 4158 | I NEWS | Тектонический сдвиг! Ахмед Закаев в Киеве | 2024 | [4158](https://archive.decolonial.ist/4158) |
+| 4159 | Мокиенко В. М., Никитина Т. Г. | Спустились с гор за солью | 2007 | [4159](https://archive.decolonial.ist/4159) |
+| 4160 | Телеканал Дождь | 25 лет. Чеченская война глазами журналистов — с Павлом Лобковым и Вячеславом Измайловым | 2019 | [4160](https://archive.decolonial.ist/4160) |
+| 4161 | Марков А. | II Международная биеннале современного искусства Кавказа открылась в Москве | 2022 | [4161](https://archive.decolonial.ist/4161) |
+| 4162 | Захарченко С. С. | Этнофолизмы в контексте ассоциативного эксперимента (представления студенческой молодежи) | 2023 | [4162](https://archive.decolonial.ist/4162) |
+| 4163 | Ицлаев А. | О сынах народа на примере одной сельской улицы («Вести республики») | 2012 | [4163](https://archive.decolonial.ist/4163) |
+| 4164 | Российская Федерация | Конституция Российской Федерации. Глава 1. Основы конституционного строя | 1993 | [4164](https://archive.decolonial.ist/4164) |
+| 4165 | Parliamentary Assembly of the Council of Europe | Opinion No. 193 (1996) on Russia's request for membership of the Council of Europe | 1996 | [4165](https://archive.decolonial.ist/4165) |
+| 4166 | Европейское сообщество; Российская Федерация | Временное соглашение о торговле и связанных с торговлей вопросах между Европейским сообществом, Европейским объединением угля и стали и Европейским сообществом по атомной энергии, с одной стороны, и Правительством Российской Федерации, с другой стороны | 1995 | [4166](https://archive.decolonial.ist/4166) |
+| 4167 | Kadykało A. | Wojny czeczeńskie – „błąd”, „hańba” czy „narodowa tragedia” Rosji? Obraz konfliktów rosyjsko-czeczeńskich w rosyjskich podręcznikach do historii | 2017 | [4167](https://archive.decolonial.ist/4167) |
+| 4168 | Мединский В. Р., Торкунов А. В. | История России. 1945 год - начало XXI века. 11 класс. Базовый уровень: учебник | 2023 | [4168](https://archive.decolonial.ist/4168) |
+| 4169 | Агентство | Каждая восьмая смерть в ЕАО и каждая девятая на Чукотке оказались связаны с войной. В Москве — лишь каждая 85-я, в Чечне — каждая 21-я | 2026 | [4169](https://archive.decolonial.ist/4169) |
+| 4170 | Радио Свобода | Каждая 21 смерть в Чечне связана с войной. Больше всего погибших – на Кубани | 2026 | [4170](https://archive.decolonial.ist/4170) |
+| 4171 | Центр «Досье» | Утечка Росстата | 2026 | [4171](https://archive.decolonial.ist/4171) |
+| 4172 | Медиазона | Чеченская Республика — список погибших в СВО | 2026 | [4172](https://archive.decolonial.ist/4172) |
+| 4173 | Медиазона | География войны. Узнайте, кто погиб в вашем родном городе или селе: «Медиазона» публикует карту потерь | 2026 | [4173](https://archive.decolonial.ist/4173) |
+| 4174 | Pillai A. | Harvard prof. Serhii Plokhii traces historical path to Ukraine War | 2023 | [4174](https://archive.decolonial.ist/4174) |
+| 4175 | Главред | Міста, яких більше немає | 2026 | [4175](https://archive.decolonial.ist/4175) |
+| 4176 | Kuzmenko S., Schreck C. | The Ukrainian Cities Obliterated In Russia's Self-Proclaimed 'Liberation' | 2023 | [4176](https://archive.decolonial.ist/4176) |
+| 4177 | Іщенко М. | Залишилася лише точка на карті: як виглядають знищені Росією міста України | 2025 | [4177](https://archive.decolonial.ist/4177) |
+| 4178 | Радіо Свобода | Сирський: зараз лінія фронту становить 1218 кілометрів, за останній місяць вона зменшилася | 2025 | [4178](https://archive.decolonial.ist/4178) |
+| 4179 | Rozgon O. | Russia plans to increase the length of the front - Syrskyi | 2026 | [4179](https://archive.decolonial.ist/4179) |
+| 4180 | Державна служба статистики України | Чисельність наявного населення України на 1 січня 2022 року | 2022 | [4180](https://archive.decolonial.ist/4180) |
+| 4181 | Александров А. | Россия признала "непригодными" для жизни 25 городов и поселков Донбасса. Что это значит для экономики и остающихся там людей? | 2026 | [4181](https://archive.decolonial.ist/4181) |
+| 4182 | Луганский информационный центр | Перечень населенных пунктов прифронтовых муниципальных образований ЛНР, относящихся (из-за боевых действий) к категориям: «непригодные для проживания» и «недоступные для посещения» | 2026 | [4182](https://archive.decolonial.ist/4182) |
+| 4183 | Слово і Діло | Зеленський назвав кількість дронів та ракет, якими рф атакувала Україну за тиждень | 2026 | [4183](https://archive.decolonial.ist/4183) |
+| 4184 | Капустянська І. | Зеленський: за тиждень Росія випустила по Україні майже 1500 авіабомб і понад 80 ракет | 2026 | [4184](https://archive.decolonial.ist/4184) |
+| 4185 | Верховна Рада України | Draft Resolution “On the Statement of the Verkhovna Rada of Ukraine on Energy Terrorism of the russian federation” (Reg. No. 8230) was registered in the Parliament | 2022 | [4185](https://archive.decolonial.ist/4185) |
+| 4186 | Interfax-Ukraine | Rada calls on international community to condemn Russia's energy terrorism | 2022 | [4186](https://archive.decolonial.ist/4186) |
