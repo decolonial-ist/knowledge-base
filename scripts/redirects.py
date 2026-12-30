@@ -2,26 +2,26 @@
 """Реестр переносов адресов: `redirects.yml` в корне базы.
 
 Адрес страницы сайта - идентификатор файла: кампания `C0103` -> /campaigns/C0103/, процедура
-`C0103.T0019` -> /procedures/C0103.T0019/. Файл ушёл из `campaigns/` (кампанию слили в другую,
-технику разделили, текст сняли с сайта) - адрес умирает, а на него ведут посты Telegram, поисковики
+`C0103.T0019` -> /procedures/C0103.T0019/, техника `T0162.004` -> /techniques/T0162/004/. Файл ушёл из
+`campaigns/` или `techniques/` (кампанию слили в другую, технику разделили, текст сняли с сайта) - адрес умирает, а на него ведут посты Telegram, поисковики
 и чужие ссылки. Реестр говорит сайту, куда вести читателя со старого адреса.
 
     python scripts/redirects.py --check [КОРЕНЬ]        # CI и локально: код 1, если адрес пропал молча
     python scripts/redirects.py --suggest [КОРЕНЬ]      # черновик строк для пропавших адресов (в stdout)
     python scripts/redirects.py --export ФАЙЛ [КОРЕНЬ]  # JSON для сайта (CI кладёт в релиз `stix`)
 
-Правило: каждый идентификатор, который когда-либо лежал в `campaigns/` ветки main и которого там
-больше нет, должен стоять в реестре как `from`. Иначе проверка красная и merge не проходит.
+Правило: каждый идентификатор, который когда-либо лежал в `campaigns/` или `techniques/` ветки main и
+которого там больше нет, должен стоять в реестре как `from`. Иначе проверка красная и merge не проходит.
 Пишет строку тот, кто переносит файл; `--suggest` подсказывает черновик по истории git.
 
 Запись реестра:
     - from: C0103.T0019          # старый адрес
-      to: [C1205.T0019]          # новые адреса; при разделении - несколько; при снятии с сайта - кампания или []
+      to: [C1205.T0019]          # новые адреса; при разделении - несколько; при снятии с сайта - кампания, техника или []
       reason: merged             # merged - слили в другую сущность; split - разделили; renamed - сменили номер;
                                  # unpublished - сняли с сайта (файл лежит в unpublished/)
       date: 2026-11-07           # когда перенесли
 
-Цепочек нет: `to` всегда существующий файл в `campaigns/`, не другой `from`.
+Цепочек нет: `to` всегда существующий файл в `campaigns/` или `techniques/`, не другой `from`.
 """
 import datetime
 import json
@@ -32,7 +32,7 @@ import sys
 
 import yaml
 
-ID_RE = re.compile(r"^C\d{4}(\.T\d{4}(\.\d{3})?)?$")
+ID_RE = re.compile(r"^(C\d{4}(\.T\d{4}(\.\d{3})?)?|T\d{4}(\.\d{3})?)$")
 REASONS = ("merged", "split", "renamed", "unpublished")
 REGISTRY = "redirects.yml"
 
@@ -62,17 +62,27 @@ def ids_in(folder):
     return out
 
 
+def ids_published(root, sub=""):
+    """Идентификаторы кампаний, процедур и техник; sub="unpublished" - то, что не на сайте."""
+    base = os.path.join(root, sub)
+    out = ids_in(os.path.join(base, "campaigns"))
+    techniques = os.path.join(base, "techniques")
+    if os.path.isdir(techniques):
+        out |= {f[:-4] for f in os.listdir(techniques) if f.endswith(".yml")}
+    return out
+
+
 def ids_ever(root):
-    """Идентификаторы, когда-либо добавленные в campaigns/ (история текущей ветки; в CI - fetch-depth: 0)."""
+    """Идентификаторы, когда-либо добавленные в campaigns/ и techniques/ (история текущей ветки; в CI - fetch-depth: 0)."""
     try:
         out = subprocess.run(
-            ["git", "-C", root, "log", "--format=", "--name-only", "--diff-filter=A", "--", "campaigns"],
+            ["git", "-C", root, "log", "--format=", "--name-only", "--diff-filter=A", "--", "campaigns", "techniques"],
             capture_output=True, text=True, check=True).stdout
     except (subprocess.CalledProcessError, FileNotFoundError) as e:
         sys.exit(f"git log не отработал: {e}")
     ids = set()
     for line in out.splitlines():
-        m = re.match(r"^campaigns/[^/]+/([^/]+)\.yml$", line.strip())
+        m = re.match(r"^(?:campaigns/[^/]+|techniques)/([^/]+)\.yml$", line.strip())
         if m:
             ids.add(m.group(1))
     return ids
@@ -92,8 +102,8 @@ def check(root):
     reg = load_registry(root)
     if not isinstance(reg, list):
         return [f"{REGISTRY}: ожидается список записей"]
-    current = ids_in(os.path.join(root, "campaigns"))
-    unpublished = ids_in(os.path.join(root, "unpublished", "campaigns"))
+    current = ids_published(root)
+    unpublished = ids_published(root, "unpublished")
     froms = {e.get("from") for e in reg if isinstance(e, dict)}
     seen = set()
     for i, e in enumerate(reg, 1):
@@ -106,14 +116,14 @@ def check(root):
             errors.append(f"{where}: лишние поля {sorted(extra)}")
         src, dst, reason, date = e.get("from"), e.get("to"), e.get("reason"), e.get("date")
         if not isinstance(src, str) or not ID_RE.match(src):
-            errors.append(f"{where}: from должен быть идентификатором кампании или процедуры, не {src!r}")
+            errors.append(f"{where}: from должен быть идентификатором кампании, процедуры или техники, не {src!r}")
             continue
         where = f"{REGISTRY} {src}"
         if src in seen:
             errors.append(f"{where}: повтор from")
         seen.add(src)
         if src in current:
-            errors.append(f"{where}: файл ещё лежит в campaigns/, переносить адрес нечего")
+            errors.append(f"{where}: файл ещё лежит в campaigns/ или techniques/, переносить адрес нечего")
         if reason not in REASONS:
             errors.append(f"{where}: reason должен быть одним из {REASONS}, не {reason!r}")
         if not isinstance(date, (datetime.date, str)) or not re.match(r"^\d{4}-\d{2}-\d{2}$", str(date)):
@@ -127,14 +137,14 @@ def check(root):
             elif t in froms:
                 errors.append(f"{where}: to {t} сам перенесён - цепочки запрещены, веди сразу на конечный адрес")
             elif t not in current:
-                errors.append(f"{where}: to {t} нет в campaigns/")
+                errors.append(f"{where}: to {t} нет в campaigns/ и techniques/")
             if t == src:
                 errors.append(f"{where}: to совпадает с from")
         if reason == "unpublished":
             if src not in unpublished:
-                errors.append(f"{where}: reason unpublished, но файла нет в unpublished/campaigns/")
+                errors.append(f"{where}: reason unpublished, но файла нет в unpublished/")
             if len(dst) > 1:
-                errors.append(f"{where}: при снятии с сайта to - кампания или пустой список")
+                errors.append(f"{where}: при снятии с сайта to - один адрес или пустой список")
         elif reason == "split":
             if len(dst) < 2:
                 errors.append(f"{where}: split - два и больше новых адресов")
@@ -144,14 +154,14 @@ def check(root):
     silent = sorted(gone - seen)
     for g in silent:
         hint = " (лежит в unpublished/)" if g in unpublished else ""
-        errors.append(f"адрес {g} пропал из campaigns/ без записи в {REGISTRY}{hint}; черновик: --suggest")
+        errors.append(f"адрес {g} пропал без записи в {REGISTRY}{hint}; черновик: --suggest")
     return errors
 
 
 def suggest(root):
     reg = {e.get("from") for e in load_registry(root) if isinstance(e, dict)}
-    current = ids_in(os.path.join(root, "campaigns"))
-    unpublished = ids_in(os.path.join(root, "unpublished", "campaigns"))
+    current = ids_published(root)
+    unpublished = ids_published(root, "unpublished")
     gone = sorted((ids_ever(root) - current) - reg)
     today = datetime.date.today().isoformat()
     if not gone:
