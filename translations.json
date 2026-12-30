@@ -380,10 +380,10 @@
         "ru": "Ресурсная эксплуатация"
     },
     "T0104": {
-        "cs": "Masové vraždění civilistů",
-        "pl": "Masowe zabójstwa cywilów",
-        "uk": "Масові вбивства цивільних",
-        "ru": "Массовые убийства гражданских"
+        "cs": "Vraždění civilistů",
+        "pl": "Zabijanie cywilów",
+        "uk": "Вбивство цивільних",
+        "ru": "Убийство гражданских"
     },
     "T0105": {
         "cs": "Totální ničení infrastruktury",

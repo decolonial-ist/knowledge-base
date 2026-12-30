@@ -1,5 +1,5 @@
-# Address moves: an id that used to live in campaigns/ and does not any more (campaign merged into
-# another, technique split, text taken off the site). The site sends readers from the old address to
+# Address moves: an id that used to live in campaigns/ or techniques/ and does not any more (campaign
+# merged into another, technique split, text taken off the site). The site sends readers from the old address to
 # the new one. Every vanished id must have an entry, or `scripts/redirects.py --check` fails in CI.
 # Draft entries: `python scripts/redirects.py --suggest`. Fields: from, to (list), reason
 # (merged | split | renamed | unpublished), date (YYYY-MM-DD). See scripts/redirects.py.
@@ -11,4 +11,31 @@
 # Переноси адрес: ідентифікатор, який лежав у campaigns/ і більше там не лежить. Кожен має бути тут.
 #
 # Переносы адресов: идентификатор, который лежал в campaigns/ и больше там не лежит. Каждый должен быть здесь.
-[]
+- from: C0048
+  to: [C0047]
+  reason: merged
+  date: 2026-12-27
+- from: C1172.T0028
+  to: [C1172.T0167.001]
+  reason: renamed
+  date: 2026-12-27
+- from: C1176.T0028
+  to: [C1176.T0036]
+  reason: merged
+  date: 2026-12-27
+- from: C1178.T0028
+  to: [C1178.T0167.001]
+  reason: renamed
+  date: 2026-12-27
+- from: C1180.T0028
+  to: [C1180.T0167.001]
+  reason: renamed
+  date: 2026-12-27
+- from: T0028
+  to: [T0167]
+  reason: merged
+  date: 2026-12-27
+- from: T0110
+  to: [T0162.004]
+  reason: renamed
+  date: 2026-12-27
