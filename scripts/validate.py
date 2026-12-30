@@ -351,8 +351,6 @@ def main(root):
                 err(path, f"связанная кампания {a} не существует")
         if parent_of.get(str(c.get("id"))) and kbformat.people_id(campaigns[parent_of[str(c["id"])]].get("people")) != kbformat.people_id(c.get("people")):
             err(path, f"народ эпизода не совпадает с народом родителя {parent_of[str(c['id'])]}")
-        check_cit_list(path, c.get("first_seen_citation"), "first_seen_citation")
-        check_cit_list(path, c.get("last_seen_citation"), "last_seen_citation")
         check_prose(path, c.get("description"))
 
     # 4. unpublished/ - то, чего на сайте нет:

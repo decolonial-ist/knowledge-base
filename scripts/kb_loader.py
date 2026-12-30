@@ -37,8 +37,8 @@ HEADERS = {
     "campaigns": ["to be published", "ID", "STIX ID", "name (ru)", "name (en)", "name (uk)", "description (ru)",
                   "description (en)", "description (uk)", "contributors (ru)", "contributors (en)", "contributors (uk)",
                   "url", "created", "last modified", "domain", "version", "associated campaigns",
-                  "associated campaigns citations", "first seen", "first seen citation", "last seen",
-                  "last seen citation", "relationship citations", "sub-campaign of"],
+                  "associated campaigns citations", "first seen", "last seen",
+                  "relationship citations", "sub-campaign of"],
     "procedures": ["to be published", "source ID", "source name (ru)", "source group id", "source group name (ru)",
                    "source tool id", "source tool name (ru)", "target technique ID", "target technique name (ru)",
                    "mapping description (ru)", "mapping description (en)", "mapping description (uk)",
@@ -140,9 +140,6 @@ class KnowledgeBase:
     def contribs(lst, lang):
         return "; ".join(c.get(lang) or c["ru"] for c in (lst or []))
 
-    def cit_list(self, lst):
-        return "".join(f"(Citation: {self.cit_key.get(int(k), k) if str(k).isdigit() else k})" for k in (lst or []))
-
     def tri(self, d, base, prose=False):
         d = d or {}
         return {f"{base} ({l})": (self.cell(d.get(l)) if prose else (d.get(l) or "")) for l in LANGS}
@@ -220,9 +217,7 @@ class KnowledgeBase:
                             "domain": "russia-colonialism", "version": c.get("version") or "1.0",
                             "associated campaigns": ", ".join(c.get("associated_campaigns") or []),
                             "first seen": self.date(c.get("first_seen")),
-                            "first seen citation": self.cit_list(c.get("first_seen_citation")),
                             "last seen": self.date(c.get("last_seen")),
-                            "last seen citation": self.cit_list(c.get("last_seen_citation")),
                             "sub-campaign of": c.get("parent") or "", "file": c.get("file", "")})
             return out
         if sheet.startswith("Процедуры"):
