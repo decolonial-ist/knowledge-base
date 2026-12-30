@@ -77,15 +77,6 @@
       "format": "date",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
     },
-    "first_seen_citation": {
-      "type": "array",
-      "items": {
-        "type": [
-          "integer",
-          "string"
-        ]
-      }
-    },
     "last_seen": {
       "type": [
         "string",
@@ -93,15 +84,6 @@
       ],
       "format": "date",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
-    },
-    "last_seen_citation": {
-      "type": "array",
-      "items": {
-        "type": [
-          "integer",
-          "string"
-        ]
-      }
     },
     "contributors": {
       "description": "Имена контрибьюторов по-английски. Остальные языки - в translations.json, ключ - английское имя.",
