@@ -1,8 +1,8 @@
 type: technique
 id: T0165
 created: 2026-08-06
-modified: 2026-09-24
-version: '1.1'
+modified: 2026-12-30
+version: '1.2'
 tactics:
   TA0004: Defense Impairment
 name: Indiscriminate Attacks
