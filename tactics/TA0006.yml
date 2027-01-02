@@ -1,8 +1,8 @@
 type: tactic
 id: TA0006
 created: 2026-05-23
-modified: 2026-07-12
-version: '1.0'
+modified: 2027-01-02
+version: '1.1'
 shortname: extraction
 order: 6
 name: Extraction of Benefits
